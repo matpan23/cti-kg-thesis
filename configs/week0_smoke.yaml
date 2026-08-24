@@ -1,0 +1,13 @@
+experiment:
+  id: week0-smoke-v1
+  seed: 42
+  purpose: "Verify local environment, Neo4j connectivity and Azure Structured Outputs"
+
+neo4j:
+  smoke_node_label: Week0Smoke
+  smoke_node_id: week0
+
+llm:
+  task: "Extract one named entity and a free-form type from a CTI sentence"
+  prompt_version: v1
+  schema_version: v1

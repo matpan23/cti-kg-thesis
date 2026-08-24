@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Neo4j local bind data (if used in future)
+neo4j-data/
+neo4j-logs/
+
+# Temporary outputs
+*.log
