@@ -1,0 +1,56 @@
+{
+  "experiment_id": "week1-combined-dedup-v6",
+  "seed": 42,
+  "inputs": {
+    "panza_after_prior_exact_dedup": 96,
+    "panza_after_prior_manual_near_dedup": 95,
+    "aptnotes_unique_sha1_documents": 259,
+    "aptnotes_usable_text_documents": 258,
+    "aptnotes_manual_quality_exclusions": 1
+  },
+  "combined_pre_exact_reports": 353,
+  "combined_exact_duplicate_groups": 0,
+  "combined_exact_duplicate_extra_reports": 0,
+  "reports_after_combined_exact_dedup": 353,
+  "pairwise_comparisons": 62128,
+  "method": {
+    "normalization": "NFKC + lowercase + generic tokenization",
+    "shingle_size_words": 5,
+    "minhash_permutations": 128,
+    "candidate_generation": "exact shingle Jaccard at current corpus size",
+    "minhash_role": "recorded scalable similarity estimator"
+  },
+  "thresholds": {
+    "candidate_jaccard": 0.6,
+    "likely_near_duplicate_jaccard": 0.8,
+    "strong_near_duplicate_jaccard": 0.9
+  },
+  "near_duplicate_candidate_pairs": 0,
+  "likely_near_duplicate_pairs": 0,
+  "strong_near_duplicate_pairs": 0,
+  "exact_jaccard_all_pairs": {
+    "median": 0.0,
+    "mean": 8.504268511439794e-05,
+    "max": 0.5563703024747938
+  },
+  "gate1_report_count_target": 300,
+  "gate1_count_status": "PASS",
+  "similarity_text_handling": {
+    "strategy": "in-memory text cache; no filesystem reopen during exact/near similarity",
+    "reason": "avoid Windows path reopening errors after successful snapshot materialization"
+  },
+  "aptnotes_text_regeneration": {
+    "strategy": "regenerate every usable APTnotes document from immutable raw PDF bytes",
+    "pymupdf_version": "1.28.2",
+    "page_extraction": "page.get_text('text', sort=False)",
+    "page_separator": "\\n\\f\\n",
+    "audit_counts": {
+      "previous_text_hash_match": 258,
+      "pdf_header_at_byte_0": 257,
+      "usable_regenerated": 258,
+      "pdf_with_prefix_before_header": 1,
+      "manual_quality_excluded": 1
+    }
+  },
+  "important_note": "Near-duplicate candidates are never removed automatically. The Gate 1 report-count decision is final only after manual review and finalization."
+}

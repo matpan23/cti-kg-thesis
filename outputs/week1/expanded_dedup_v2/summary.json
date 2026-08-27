@@ -1,0 +1,75 @@
+{
+  "experiment_id": "week1-expanded-global-dedup-v2",
+  "seed": 42,
+  "input_audit": {
+    "baseline": {
+      "baseline_manifest_rows": 353,
+      "baseline_old_text_snapshots_reopened": 0,
+      "baseline_reconstructed_from_raw": 353,
+      "baseline_reconstructed_text_hash_verified": 353,
+      "baseline_collections": {
+        "aptnotes": 258,
+        "panza": 95
+      },
+      "reconstruction_counts": {
+        "aptnotes_reconstructed": 258,
+        "panza_reconstructed": 95
+      },
+      "strategy": "V2 raw-source reconstruction + in-memory similarity; old baseline .txt snapshot paths are never reopened"
+    },
+    "cybermonitor": {
+      "cybermonitor_text_manifest_rows": 700,
+      "cybermonitor_flagged_rows": 8,
+      "cybermonitor_manual_review_rows": 8,
+      "cybermonitor_usable_reports": 692,
+      "cybermonitor_excluded_by_manual_review": 8,
+      "cybermonitor_raw_sha1_verified": 692,
+      "cybermonitor_reconstructed_text_sha256_verified": 692,
+      "cybermonitor_old_text_snapshots_reopened": 0,
+      "counts": {
+        "usable_reconstructed": 692,
+        "manual_excluded": 8
+      },
+      "strategy": "V2 raw-PDF reconstruction + in-memory similarity; previous CyberMonitor .txt snapshots are never reopened"
+    }
+  },
+  "combined_pre_exact_reports": 1045,
+  "collection_counts_pre_exact": {
+    "aptnotes": 258,
+    "panza": 95,
+    "cybermonitor": 692
+  },
+  "combined_exact_duplicate_groups": 5,
+  "combined_exact_duplicate_extra_reports": 5,
+  "reports_after_expanded_exact_dedup": 1040,
+  "collection_counts_after_exact": {
+    "aptnotes": 258,
+    "cybermonitor": 687,
+    "panza": 95
+  },
+  "near_duplicate_method": {
+    "normalization": "NFKC + lowercase + generic tokenization",
+    "shingle_size_words": 5,
+    "minhash_permutations": 128,
+    "pair_screening": "exhaustive all-pairs MinHash estimate; exact Jaccard only for screened pairs; same-normalized-title pairs are an additional deterministic safety net",
+    "minhash_screen_similarity": 0.25,
+    "candidate_exact_jaccard": 0.6,
+    "likely_near_duplicate_jaccard": 0.8,
+    "strong_near_duplicate_jaccard": 0.9
+  },
+  "pairwise_minhash_comparisons": 540280,
+  "pairs_screened_for_exact_jaccard": 105,
+  "title_safety_pairs_added": 42,
+  "near_duplicate_candidate_pairs": 52,
+  "likely_near_duplicate_pairs": 28,
+  "strong_near_duplicate_pairs": 15,
+  "exact_jaccard_among_screened_pairs": {
+    "evaluated_pairs": 105,
+    "median": 0.5996649916247906,
+    "mean": 0.466573380709444,
+    "max": 0.9958793781607043
+  },
+  "gate1_report_count_target": 300,
+  "gate1_count_status": "PENDING_NEAR_DUPLICATE_REVIEW",
+  "important_note": "V2 reconstructs all analytical text from immutable raw sources and keeps it in memory; old .txt snapshots are never reopened. This stage evaluates only corpus deduplication/report count. Gate 1 cross-vendor density must be rerun on the finalized expanded manifest. Near-duplicate candidates are never removed automatically."
+}

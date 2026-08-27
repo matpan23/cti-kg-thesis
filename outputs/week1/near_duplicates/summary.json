@@ -1,0 +1,32 @@
+{
+  "experiment_id": "week1-near-duplicates-v1",
+  "seed": 42,
+  "source_zip": "corpus\\source\\reports-Panza.zip",
+  "inventory_csv": "outputs\\week1\\inventory\\inventory.csv",
+  "input_reports_from_inventory": 98,
+  "exact_duplicate_extra_files_excluded": 2,
+  "reports_compared_after_exact_dedup": 96,
+  "pairwise_comparisons": 4560,
+  "method": {
+    "normalization": "NFKC + lowercase + generic tokenization",
+    "shingle_size_words": 5,
+    "minhash_permutations": 128,
+    "exact_jaccard_used_for_final_candidate ranking": true
+  },
+  "thresholds": {
+    "candidate_jaccard": 0.6,
+    "likely_near_duplicate_jaccard": 0.8,
+    "strong_near_duplicate_jaccard": 0.9
+  },
+  "candidate_pairs": 1,
+  "likely_near_duplicate_pairs": 0,
+  "strong_near_duplicate_pairs": 0,
+  "likely_near_duplicate_clusters": 0,
+  "manual_review_pairs_written": 1,
+  "exact_jaccard_all_pairs": {
+    "median": 0.0,
+    "mean": 0.00039263699153796157,
+    "max": 0.6819645732689211
+  },
+  "important_note": "Near-duplicate candidates are not removed automatically. Manual review is required before producing the cleaned corpus manifest."
+}

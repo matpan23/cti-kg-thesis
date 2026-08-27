@@ -1,0 +1,12 @@
+{
+  "experiment_id": "week1-combined-dedup-v6-finalized",
+  "reports_after_combined_exact_dedup": 353,
+  "manual_duplicate_pairs_confirmed": 0,
+  "manual_not_duplicate_pairs": 0,
+  "manual_uncertain_pairs": 0,
+  "reports_excluded_by_manual_near_dedup": 0,
+  "final_usable_reports_after_dedup": 353,
+  "gate1_report_count_target": 300,
+  "gate1_report_count_pass": true,
+  "important_note": "This result evaluates only the report-count half of Gate 1. The cross-vendor alias-density requirement must still be measured separately."
+}

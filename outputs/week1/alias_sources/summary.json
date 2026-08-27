@@ -1,0 +1,29 @@
+{
+  "experiment_id": "week1-alias-sources-prepare-v1",
+  "seed": 42,
+  "sources": {
+    "mitre": {
+      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-19.1.json",
+      "sha256": "bdf1ce86a4e604214c5076d37ae4dcb322678afc528df8492e6fdc1b554f5da3",
+      "active_intrusion_set_clusters": 174,
+      "name_alias_rows": 592
+    },
+    "malpedia": {
+      "api_base": "https://malpedia.caad.fkie.fraunhofer.de/api",
+      "version_response": {
+        "version": 26104,
+        "date": "2026-08-24T09:04:50Z"
+      },
+      "version_sha256": "485a9277d2d8d1f0e03b3791818dfce3b0ab2b26b3f0c39f1599284635c25122",
+      "actors_sha256": "adea82a1fa61b6a46d6ef2f4913dd7355f9a0ea974e1ec0e46f1f81856cc39d8",
+      "acquisition_method": "get_actors_bulk",
+      "actor_clusters": 1044,
+      "alias_rows_total": 2527,
+      "name_alias_rows": 2440,
+      "mitre_identifier_alias_rows": 87
+    }
+  },
+  "cross_source_exact_alias_overlap_rows": 542,
+  "non_contamination_rule": "OPTION_A: MITRE/Malpedia aliases are reference/evaluation data only and must not be fed to the final entity resolver as input features.",
+  "important_note": "No corpus report is searched in this step. This step freezes and audits the two external alias reference sources before exact matching."
+}

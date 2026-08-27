@@ -1,0 +1,3120 @@
+﻿source,source_cluster_id,canonical_name,alias,alias_casefold,alias_kind
+MITRE_ATT&CK,G0018,admin@338,admin@338,admin@338,name
+MITRE_ATT&CK,G1030,Agrius,Agonizing Serpens,agonizing serpens,name
+MITRE_ATT&CK,G1030,Agrius,Agrius,agrius,name
+MITRE_ATT&CK,G1030,Agrius,AMERICIUM,americium,name
+MITRE_ATT&CK,G1030,Agrius,BlackShadow,blackshadow,name
+MITRE_ATT&CK,G1030,Agrius,Pink Sandstorm,pink sandstorm,name
+MITRE_ATT&CK,G0130,Ajax Security Team,Ajax Security Team,ajax security team,name
+MITRE_ATT&CK,G0130,Ajax Security Team,AjaxTM,ajaxtm,name
+MITRE_ATT&CK,G0130,Ajax Security Team,Flying Kitten,flying kitten,name
+MITRE_ATT&CK,G0130,Ajax Security Team,Operation Saffron Rose,operation saffron rose,name
+MITRE_ATT&CK,G0130,Ajax Security Team,Operation Woolen-Goldfish,operation woolen-goldfish,name
+MITRE_ATT&CK,G0130,Ajax Security Team,Rocket Kitten,rocket kitten,name
+MITRE_ATT&CK,G1024,Akira,Akira,akira,name
+MITRE_ATT&CK,G1024,Akira,GOLD SAHARA,gold sahara,name
+MITRE_ATT&CK,G1024,Akira,Howling Scorpius,howling scorpius,name
+MITRE_ATT&CK,G1024,Akira,PUNK SPIDER,punk spider,name
+MITRE_ATT&CK,G0138,Andariel,Andariel,andariel,name
+MITRE_ATT&CK,G0138,Andariel,Onyx Sleet,onyx sleet,name
+MITRE_ATT&CK,G0138,Andariel,PLUTONIUM,plutonium,name
+MITRE_ATT&CK,G0138,Andariel,Silent Chollima,silent chollima,name
+MITRE_ATT&CK,G1007,Aoqin Dragon,Aoqin Dragon,aoqin dragon,name
+MITRE_ATT&CK,G1049,AppleJeus,AppleJeus,applejeus,name
+MITRE_ATT&CK,G1049,AppleJeus,Citrine Sleet,citrine sleet,name
+MITRE_ATT&CK,G1049,AppleJeus,Gleaming Pisces,gleaming pisces,name
+MITRE_ATT&CK,G1049,AppleJeus,UNC1720,unc1720,name
+MITRE_ATT&CK,G1049,AppleJeus,UNC4736,unc4736,name
+MITRE_ATT&CK,G1028,APT-C-23,APT-C-23,apt-c-23,name
+MITRE_ATT&CK,G1028,APT-C-23,Arid Viper,arid viper,name
+MITRE_ATT&CK,G1028,APT-C-23,Big Bang APT,big bang apt,name
+MITRE_ATT&CK,G1028,APT-C-23,Desert Falcon,desert falcon,name
+MITRE_ATT&CK,G1028,APT-C-23,Grey Karkadann,grey karkadann,name
+MITRE_ATT&CK,G1028,APT-C-23,Mantis,mantis,name
+MITRE_ATT&CK,G1028,APT-C-23,TAG-63,tag-63,name
+MITRE_ATT&CK,G1028,APT-C-23,Two-tailed Scorpion,two-tailed scorpion,name
+MITRE_ATT&CK,G0099,APT-C-36,AguilaCiega,aguilaciega,name
+MITRE_ATT&CK,G0099,APT-C-36,APT-C-36,apt-c-36,name
+MITRE_ATT&CK,G0099,APT-C-36,APT-Q-98,apt-q-98,name
+MITRE_ATT&CK,G0099,APT-C-36,Blind Eagle,blind eagle,name
+MITRE_ATT&CK,G0099,APT-C-36,TAG-144,tag-144,name
+MITRE_ATT&CK,G0006,APT1,APT1,apt1,name
+MITRE_ATT&CK,G0006,APT1,Comment Crew,comment crew,name
+MITRE_ATT&CK,G0006,APT1,Comment Group,comment group,name
+MITRE_ATT&CK,G0006,APT1,Comment Panda,comment panda,name
+MITRE_ATT&CK,G0005,APT12,APT12,apt12,name
+MITRE_ATT&CK,G0005,APT12,DNSCALC,dnscalc,name
+MITRE_ATT&CK,G0005,APT12,DynCalc,dyncalc,name
+MITRE_ATT&CK,G0005,APT12,IXESHE,ixeshe,name
+MITRE_ATT&CK,G0005,APT12,Numbered Panda,numbered panda,name
+MITRE_ATT&CK,G0023,APT16,APT16,apt16,name
+MITRE_ATT&CK,G0025,APT17,APT17,apt17,name
+MITRE_ATT&CK,G0025,APT17,Deputy Dog,deputy dog,name
+MITRE_ATT&CK,G0026,APT18,APT18,apt18,name
+MITRE_ATT&CK,G0026,APT18,Dynamite Panda,dynamite panda,name
+MITRE_ATT&CK,G0026,APT18,TG-0416,tg-0416,name
+MITRE_ATT&CK,G0026,APT18,Threat Group-0416,threat group-0416,name
+MITRE_ATT&CK,G0073,APT19,APT19,apt19,name
+MITRE_ATT&CK,G0073,APT19,C0d0so0,c0d0so0,name
+MITRE_ATT&CK,G0073,APT19,Codoso,codoso,name
+MITRE_ATT&CK,G0073,APT19,Codoso Team,codoso team,name
+MITRE_ATT&CK,G0073,APT19,Sunshop Group,sunshop group,name
+MITRE_ATT&CK,G0007,APT28,APT28,apt28,name
+MITRE_ATT&CK,G0007,APT28,Fancy Bear,fancy bear,name
+MITRE_ATT&CK,G0007,APT28,Forest Blizzard,forest blizzard,name
+MITRE_ATT&CK,G0007,APT28,FROZENLAKE,frozenlake,name
+MITRE_ATT&CK,G0007,APT28,Group 74,group 74,name
+MITRE_ATT&CK,G0007,APT28,GruesomeLarch,gruesomelarch,name
+MITRE_ATT&CK,G0007,APT28,IRON TWILIGHT,iron twilight,name
+MITRE_ATT&CK,G0007,APT28,Pawn Storm,pawn storm,name
+MITRE_ATT&CK,G0007,APT28,Sednit,sednit,name
+MITRE_ATT&CK,G0007,APT28,SNAKEMACKEREL,snakemackerel,name
+MITRE_ATT&CK,G0007,APT28,Sofacy,sofacy,name
+MITRE_ATT&CK,G0007,APT28,STRONTIUM,strontium,name
+MITRE_ATT&CK,G0007,APT28,Swallowtail,swallowtail,name
+MITRE_ATT&CK,G0007,APT28,TG-4127,tg-4127,name
+MITRE_ATT&CK,G0007,APT28,Threat Group-4127,threat group-4127,name
+MITRE_ATT&CK,G0007,APT28,Tsar Team,tsar team,name
+MITRE_ATT&CK,G0016,APT29,APT29,apt29,name
+MITRE_ATT&CK,G0016,APT29,Blue Kitsune,blue kitsune,name
+MITRE_ATT&CK,G0016,APT29,Cozy Bear,cozy bear,name
+MITRE_ATT&CK,G0016,APT29,CozyDuke,cozyduke,name
+MITRE_ATT&CK,G0016,APT29,Dark Halo,dark halo,name
+MITRE_ATT&CK,G0016,APT29,IRON HEMLOCK,iron hemlock,name
+MITRE_ATT&CK,G0016,APT29,IRON RITUAL,iron ritual,name
+MITRE_ATT&CK,G0016,APT29,Midnight Blizzard,midnight blizzard,name
+MITRE_ATT&CK,G0016,APT29,NOBELIUM,nobelium,name
+MITRE_ATT&CK,G0016,APT29,NobleBaron,noblebaron,name
+MITRE_ATT&CK,G0016,APT29,SolarStorm,solarstorm,name
+MITRE_ATT&CK,G0016,APT29,The Dukes,the dukes,name
+MITRE_ATT&CK,G0016,APT29,UNC2452,unc2452,name
+MITRE_ATT&CK,G0016,APT29,UNC3524,unc3524,name
+MITRE_ATT&CK,G0016,APT29,YTTRIUM,yttrium,name
+MITRE_ATT&CK,G0022,APT3,APT3,apt3,name
+MITRE_ATT&CK,G0022,APT3,Buckeye,buckeye,name
+MITRE_ATT&CK,G0022,APT3,Gothic Panda,gothic panda,name
+MITRE_ATT&CK,G0022,APT3,Pirpi,pirpi,name
+MITRE_ATT&CK,G0022,APT3,TG-0110,tg-0110,name
+MITRE_ATT&CK,G0022,APT3,Threat Group-0110,threat group-0110,name
+MITRE_ATT&CK,G0022,APT3,UPS Team,ups team,name
+MITRE_ATT&CK,G0013,APT30,APT30,apt30,name
+MITRE_ATT&CK,G0050,APT32,APT-C-00,apt-c-00,name
+MITRE_ATT&CK,G0050,APT32,APT32,apt32,name
+MITRE_ATT&CK,G0050,APT32,BISMUTH,bismuth,name
+MITRE_ATT&CK,G0050,APT32,Canvas Cyclone,canvas cyclone,name
+MITRE_ATT&CK,G0050,APT32,OceanLotus,oceanlotus,name
+MITRE_ATT&CK,G0050,APT32,SeaLotus,sealotus,name
+MITRE_ATT&CK,G0064,APT33,APT33,apt33,name
+MITRE_ATT&CK,G0064,APT33,Elfin,elfin,name
+MITRE_ATT&CK,G0064,APT33,HOLMIUM,holmium,name
+MITRE_ATT&CK,G0064,APT33,Peach Sandstorm,peach sandstorm,name
+MITRE_ATT&CK,G0067,APT37,APT37,apt37,name
+MITRE_ATT&CK,G0067,APT37,Group123,group123,name
+MITRE_ATT&CK,G0067,APT37,InkySquid,inkysquid,name
+MITRE_ATT&CK,G0067,APT37,Reaper,reaper,name
+MITRE_ATT&CK,G0067,APT37,Ricochet Chollima,ricochet chollima,name
+MITRE_ATT&CK,G0067,APT37,ScarCruft,scarcruft,name
+MITRE_ATT&CK,G0067,APT37,TEMP.Reaper,temp.reaper,name
+MITRE_ATT&CK,G0082,APT38,APT38,apt38,name
+MITRE_ATT&CK,G0082,APT38,BeagleBoyz,beagleboyz,name
+MITRE_ATT&CK,G0082,APT38,Bluenoroff,bluenoroff,name
+MITRE_ATT&CK,G0082,APT38,COPERNICIUM,copernicium,name
+MITRE_ATT&CK,G0082,APT38,NICKEL GLADSTONE,nickel gladstone,name
+MITRE_ATT&CK,G0082,APT38,Sapphire Sleet,sapphire sleet,name
+MITRE_ATT&CK,G0082,APT38,Stardust Chollima,stardust chollima,name
+MITRE_ATT&CK,G0087,APT39,APT39,apt39,name
+MITRE_ATT&CK,G0087,APT39,Chafer,chafer,name
+MITRE_ATT&CK,G0087,APT39,ITG07,itg07,name
+MITRE_ATT&CK,G0087,APT39,Remix Kitten,remix kitten,name
+MITRE_ATT&CK,G0096,APT41,APT41,apt41,name
+MITRE_ATT&CK,G0096,APT41,BARIUM,barium,name
+MITRE_ATT&CK,G0096,APT41,Brass Typhoon,brass typhoon,name
+MITRE_ATT&CK,G0096,APT41,Wicked Panda,wicked panda,name
+MITRE_ATT&CK,G1044,APT42,APT42,apt42,name
+MITRE_ATT&CK,G1023,APT5,APT5,apt5,name
+MITRE_ATT&CK,G1023,APT5,BRONZE FLEETWOOD,bronze fleetwood,name
+MITRE_ATT&CK,G1023,APT5,Keyhole Panda,keyhole panda,name
+MITRE_ATT&CK,G1023,APT5,MANGANESE,manganese,name
+MITRE_ATT&CK,G1023,APT5,Mulberry Typhoon,mulberry typhoon,name
+MITRE_ATT&CK,G1023,APT5,UNC2630,unc2630,name
+MITRE_ATT&CK,G0143,Aquatic Panda,Aquatic Panda,aquatic panda,name
+MITRE_ATT&CK,G0001,Axiom,Axiom,axiom,name
+MITRE_ATT&CK,G0001,Axiom,Group 72,group 72,name
+MITRE_ATT&CK,G0135,BackdoorDiplomacy,BackdoorDiplomacy,backdoordiplomacy,name
+MITRE_ATT&CK,G1002,BITTER,BITTER,bitter,name
+MITRE_ATT&CK,G1002,BITTER,T-APT-17,t-apt-17,name
+MITRE_ATT&CK,G1043,BlackByte,BlackByte,blackbyte,name
+MITRE_ATT&CK,G1043,BlackByte,Hecamede,hecamede,name
+MITRE_ATT&CK,G0063,BlackOasis,BlackOasis,blackoasis,name
+MITRE_ATT&CK,G0098,BlackTech,BlackTech,blacktech,name
+MITRE_ATT&CK,G0098,BlackTech,Palmerworm,palmerworm,name
+MITRE_ATT&CK,G0108,Blue Mockingbird,Blue Mockingbird,blue mockingbird,name
+MITRE_ATT&CK,G0060,BRONZE BUTLER,BRONZE BUTLER,bronze butler,name
+MITRE_ATT&CK,G0060,BRONZE BUTLER,REDBALDKNIGHT,redbaldknight,name
+MITRE_ATT&CK,G0060,BRONZE BUTLER,Tick,tick,name
+MITRE_ATT&CK,G0008,Carbanak,Anunak,anunak,name
+MITRE_ATT&CK,G0008,Carbanak,Carbanak,carbanak,name
+MITRE_ATT&CK,G0114,Chimera,Chimera,chimera,name
+MITRE_ATT&CK,G1021,Cinnamon Tempest,BRONZE STARLIGHT,bronze starlight,name
+MITRE_ATT&CK,G1021,Cinnamon Tempest,Cinnamon Tempest,cinnamon tempest,name
+MITRE_ATT&CK,G1021,Cinnamon Tempest,DEV-0401,dev-0401,name
+MITRE_ATT&CK,G1021,Cinnamon Tempest,Emperor Dragonfly,emperor dragonfly,name
+MITRE_ATT&CK,G0003,Cleaver,Cleaver,cleaver,name
+MITRE_ATT&CK,G0003,Cleaver,TG-2889,tg-2889,name
+MITRE_ATT&CK,G0003,Cleaver,Threat Group 2889,threat group 2889,name
+MITRE_ATT&CK,G0080,Cobalt Group,Cobalt Gang,cobalt gang,name
+MITRE_ATT&CK,G0080,Cobalt Group,Cobalt Group,cobalt group,name
+MITRE_ATT&CK,G0080,Cobalt Group,Cobalt Spider,cobalt spider,name
+MITRE_ATT&CK,G0080,Cobalt Group,GOLD KINGSWOOD,gold kingswood,name
+MITRE_ATT&CK,G0142,Confucius,Confucius,confucius,name
+MITRE_ATT&CK,G0142,Confucius,Confucius APT,confucius apt,name
+MITRE_ATT&CK,G1052,Contagious Interview,Contagious Interview,contagious interview,name
+MITRE_ATT&CK,G1052,Contagious Interview,DeceptiveDevelopment,deceptivedevelopment,name
+MITRE_ATT&CK,G1052,Contagious Interview,DEV#POPPER,dev#popper,name
+MITRE_ATT&CK,G1052,Contagious Interview,Gwisin Gang,gwisin gang,name
+MITRE_ATT&CK,G1052,Contagious Interview,PurpleBravo,purplebravo,name
+MITRE_ATT&CK,G1052,Contagious Interview,TAG-121,tag-121,name
+MITRE_ATT&CK,G1052,Contagious Interview,Tenacious Pungsan,tenacious pungsan,name
+MITRE_ATT&CK,G0052,CopyKittens,CopyKittens,copykittens,name
+MITRE_ATT&CK,G1012,CURIUM,Crimson Sandstorm,crimson sandstorm,name
+MITRE_ATT&CK,G1012,CURIUM,CURIUM,curium,name
+MITRE_ATT&CK,G1012,CURIUM,TA456,ta456,name
+MITRE_ATT&CK,G1012,CURIUM,Tortoise Shell,tortoise shell,name
+MITRE_ATT&CK,G1012,CURIUM,Yellow Liderc,yellow liderc,name
+MITRE_ATT&CK,G1034,Daggerfly,BRONZE HIGHLAND,bronze highland,name
+MITRE_ATT&CK,G1034,Daggerfly,Daggerfly,daggerfly,name
+MITRE_ATT&CK,G1034,Daggerfly,Evasive Panda,evasive panda,name
+MITRE_ATT&CK,G0070,Dark Caracal,Dark Caracal,dark caracal,name
+MITRE_ATT&CK,G0012,Darkhotel,Darkhotel,darkhotel,name
+MITRE_ATT&CK,G0012,Darkhotel,DUBNIUM,dubnium,name
+MITRE_ATT&CK,G0012,Darkhotel,Zigzag Hail,zigzag hail,name
+MITRE_ATT&CK,G0079,DarkHydrus,DarkHydrus,darkhydrus,name
+MITRE_ATT&CK,G0105,DarkVishnya,DarkVishnya,darkvishnya,name
+MITRE_ATT&CK,G0009,Deep Panda,Black Vine,black vine,name
+MITRE_ATT&CK,G0009,Deep Panda,Deep Panda,deep panda,name
+MITRE_ATT&CK,G0009,Deep Panda,KungFu Kittens,kungfu kittens,name
+MITRE_ATT&CK,G0009,Deep Panda,PinkPanther,pinkpanther,name
+MITRE_ATT&CK,G0009,Deep Panda,Shell Crew,shell crew,name
+MITRE_ATT&CK,G0009,Deep Panda,WebMasters,webmasters,name
+MITRE_ATT&CK,G0035,Dragonfly,Berserk Bear,berserk bear,name
+MITRE_ATT&CK,G0035,Dragonfly,BROMINE,bromine,name
+MITRE_ATT&CK,G0035,Dragonfly,Crouching Yeti,crouching yeti,name
+MITRE_ATT&CK,G0035,Dragonfly,Dragonfly,dragonfly,name
+MITRE_ATT&CK,G0035,Dragonfly,DYMALLOY,dymalloy,name
+MITRE_ATT&CK,G0035,Dragonfly,Energetic Bear,energetic bear,name
+MITRE_ATT&CK,G0035,Dragonfly,Ghost Blizzard,ghost blizzard,name
+MITRE_ATT&CK,G0035,Dragonfly,IRON LIBERTY,iron liberty,name
+MITRE_ATT&CK,G0035,Dragonfly,TEMP.Isotope,temp.isotope,name
+MITRE_ATT&CK,G0035,Dragonfly,TG-4192,tg-4192,name
+MITRE_ATT&CK,G0017,DragonOK,DragonOK,dragonok,name
+MITRE_ATT&CK,G1006,Earth Lusca,Charcoal Typhoon,charcoal typhoon,name
+MITRE_ATT&CK,G1006,Earth Lusca,CHROMIUM,chromium,name
+MITRE_ATT&CK,G1006,Earth Lusca,ControlX,controlx,name
+MITRE_ATT&CK,G1006,Earth Lusca,Earth Lusca,earth lusca,name
+MITRE_ATT&CK,G1006,Earth Lusca,TAG-22,tag-22,name
+MITRE_ATT&CK,G0066,Elderwood,Beijing Group,beijing group,name
+MITRE_ATT&CK,G0066,Elderwood,Elderwood,elderwood,name
+MITRE_ATT&CK,G0066,Elderwood,Elderwood Gang,elderwood gang,name
+MITRE_ATT&CK,G0066,Elderwood,Sneaky Panda,sneaky panda,name
+MITRE_ATT&CK,G1003,Ember Bear,Bleeding Bear,bleeding bear,name
+MITRE_ATT&CK,G1003,Ember Bear,Cadet Blizzard,cadet blizzard,name
+MITRE_ATT&CK,G1003,Ember Bear,DEV-0586,dev-0586,name
+MITRE_ATT&CK,G1003,Ember Bear,Ember Bear,ember bear,name
+MITRE_ATT&CK,G1003,Ember Bear,Frozenvista,frozenvista,name
+MITRE_ATT&CK,G1003,Ember Bear,UAC-0056,uac-0056,name
+MITRE_ATT&CK,G1003,Ember Bear,UNC2589,unc2589,name
+MITRE_ATT&CK,G0020,Equation,Equation,equation,name
+MITRE_ATT&CK,G0120,Evilnum,Evilnum,evilnum,name
+MITRE_ATT&CK,G1011,EXOTIC LILY,EXOTIC LILY,exotic lily,name
+MITRE_ATT&CK,G0137,Ferocious Kitten,Ferocious Kitten,ferocious kitten,name
+MITRE_ATT&CK,G0051,FIN10,FIN10,fin10,name
+MITRE_ATT&CK,G1016,FIN13,Elephant Beetle,elephant beetle,name
+MITRE_ATT&CK,G1016,FIN13,FIN13,fin13,name
+MITRE_ATT&CK,G0085,FIN4,FIN4,fin4,name
+MITRE_ATT&CK,G0053,FIN5,FIN5,fin5,name
+MITRE_ATT&CK,G0037,FIN6,Camouflage Tempest,camouflage tempest,name
+MITRE_ATT&CK,G0037,FIN6,FIN6,fin6,name
+MITRE_ATT&CK,G0037,FIN6,ITG08,itg08,name
+MITRE_ATT&CK,G0037,FIN6,Magecart Group 6,magecart group 6,name
+MITRE_ATT&CK,G0037,FIN6,Skeleton Spider,skeleton spider,name
+MITRE_ATT&CK,G0037,FIN6,TAAL,taal,name
+MITRE_ATT&CK,G0046,FIN7,Carbon Spider,carbon spider,name
+MITRE_ATT&CK,G0046,FIN7,ELBRUS,elbrus,name
+MITRE_ATT&CK,G0046,FIN7,FIN7,fin7,name
+MITRE_ATT&CK,G0046,FIN7,GOLD NIAGARA,gold niagara,name
+MITRE_ATT&CK,G0046,FIN7,ITG14,itg14,name
+MITRE_ATT&CK,G0046,FIN7,Sangria Tempest,sangria tempest,name
+MITRE_ATT&CK,G0061,FIN8,FIN8,fin8,name
+MITRE_ATT&CK,G0061,FIN8,Syssphinx,syssphinx,name
+MITRE_ATT&CK,G0117,Fox Kitten,Fox Kitten,fox kitten,name
+MITRE_ATT&CK,G0117,Fox Kitten,Lemon Sandstorm,lemon sandstorm,name
+MITRE_ATT&CK,G0117,Fox Kitten,Parisite,parisite,name
+MITRE_ATT&CK,G0117,Fox Kitten,Pioneer Kitten,pioneer kitten,name
+MITRE_ATT&CK,G0117,Fox Kitten,RUBIDIUM,rubidium,name
+MITRE_ATT&CK,G0117,Fox Kitten,UNC757,unc757,name
+MITRE_ATT&CK,G0093,GALLIUM,GALLIUM,gallium,name
+MITRE_ATT&CK,G0093,GALLIUM,Granite Typhoon,granite typhoon,name
+MITRE_ATT&CK,G0084,Gallmaker,Gallmaker,gallmaker,name
+MITRE_ATT&CK,G0047,Gamaredon Group,ACTINIUM,actinium,name
+MITRE_ATT&CK,G0047,Gamaredon Group,Aqua Blizzard,aqua blizzard,name
+MITRE_ATT&CK,G0047,Gamaredon Group,Armageddon,armageddon,name
+MITRE_ATT&CK,G0047,Gamaredon Group,DEV-0157,dev-0157,name
+MITRE_ATT&CK,G0047,Gamaredon Group,Gamaredon Group,gamaredon group,name
+MITRE_ATT&CK,G0047,Gamaredon Group,IRON TILDEN,iron tilden,name
+MITRE_ATT&CK,G0047,Gamaredon Group,NastyShrew,nastyshrew,name
+MITRE_ATT&CK,G0047,Gamaredon Group,Primitive Bear,primitive bear,name
+MITRE_ATT&CK,G0047,Gamaredon Group,Shuckworm,shuckworm,name
+MITRE_ATT&CK,G0036,GCMAN,GCMAN,gcman,name
+MITRE_ATT&CK,G0115,GOLD SOUTHFIELD,GOLD SOUTHFIELD,gold southfield,name
+MITRE_ATT&CK,G0115,GOLD SOUTHFIELD,Pinchy Spider,pinchy spider,name
+MITRE_ATT&CK,G0078,Gorgon Group,Gorgon Group,gorgon group,name
+MITRE_ATT&CK,G0043,Group5,Group5,group5,name
+MITRE_ATT&CK,G0125,HAFNIUM,HAFNIUM,hafnium,name
+MITRE_ATT&CK,G0125,HAFNIUM,Operation Exchange Marauder,operation exchange marauder,name
+MITRE_ATT&CK,G0125,HAFNIUM,Silk Typhoon,silk typhoon,name
+MITRE_ATT&CK,G1001,HEXANE,HEXANE,hexane,name
+MITRE_ATT&CK,G1001,HEXANE,Lyceum,lyceum,name
+MITRE_ATT&CK,G1001,HEXANE,Siamesekitten,siamesekitten,name
+MITRE_ATT&CK,G1001,HEXANE,Spirlin,spirlin,name
+MITRE_ATT&CK,G0126,Higaisa,Higaisa,higaisa,name
+MITRE_ATT&CK,G1032,INC Ransom,GOLD IONIC,gold ionic,name
+MITRE_ATT&CK,G1032,INC Ransom,INC Ransom,inc ransom,name
+MITRE_ATT&CK,G0100,Inception,Cloud Atlas,cloud atlas,name
+MITRE_ATT&CK,G0100,Inception,Inception,inception,name
+MITRE_ATT&CK,G0100,Inception,Inception Framework,inception framework,name
+MITRE_ATT&CK,G0136,IndigoZebra,IndigoZebra,indigozebra,name
+MITRE_ATT&CK,G0119,Indrik Spider,DEV-0243,dev-0243,name
+MITRE_ATT&CK,G0119,Indrik Spider,Evil Corp,evil corp,name
+MITRE_ATT&CK,G0119,Indrik Spider,Indrik Spider,indrik spider,name
+MITRE_ATT&CK,G0119,Indrik Spider,Manatee Tempest,manatee tempest,name
+MITRE_ATT&CK,G0119,Indrik Spider,UNC2165,unc2165,name
+MITRE_ATT&CK,G0004,Ke3chang,APT15,apt15,name
+MITRE_ATT&CK,G0004,Ke3chang,GREF,gref,name
+MITRE_ATT&CK,G0004,Ke3chang,Ke3chang,ke3chang,name
+MITRE_ATT&CK,G0004,Ke3chang,Mirage,mirage,name
+MITRE_ATT&CK,G0004,Ke3chang,NICKEL,nickel,name
+MITRE_ATT&CK,G0004,Ke3chang,Nylon Typhoon,nylon typhoon,name
+MITRE_ATT&CK,G0004,Ke3chang,Playful Dragon,playful dragon,name
+MITRE_ATT&CK,G0004,Ke3chang,RoyalAPT,royalapt,name
+MITRE_ATT&CK,G0004,Ke3chang,Vixen Panda,vixen panda,name
+MITRE_ATT&CK,G0094,Kimsuky,APT43,apt43,name
+MITRE_ATT&CK,G0094,Kimsuky,Black Banshee,black banshee,name
+MITRE_ATT&CK,G0094,Kimsuky,Earth Kumiho,earth kumiho,name
+MITRE_ATT&CK,G0094,Kimsuky,Emerald Sleet,emerald sleet,name
+MITRE_ATT&CK,G0094,Kimsuky,Kimsuky,kimsuky,name
+MITRE_ATT&CK,G0094,Kimsuky,PatheticSlug,patheticslug,name
+MITRE_ATT&CK,G0094,Kimsuky,Springtail,springtail,name
+MITRE_ATT&CK,G0094,Kimsuky,TA427,ta427,name
+MITRE_ATT&CK,G0094,Kimsuky,THALLIUM,thallium,name
+MITRE_ATT&CK,G0094,Kimsuky,Velvet Chollima,velvet chollima,name
+MITRE_ATT&CK,G1004,LAPSUS$,DEV-0537,dev-0537,name
+MITRE_ATT&CK,G1004,LAPSUS$,LAPSUS$,lapsus$,name
+MITRE_ATT&CK,G1004,LAPSUS$,Strawberry Tempest,strawberry tempest,name
+MITRE_ATT&CK,G0032,Lazarus Group,Diamond Sleet,diamond sleet,name
+MITRE_ATT&CK,G0032,Lazarus Group,Guardians of Peace,guardians of peace,name
+MITRE_ATT&CK,G0032,Lazarus Group,HIDDEN COBRA,hidden cobra,name
+MITRE_ATT&CK,G0032,Lazarus Group,Labyrinth Chollima,labyrinth chollima,name
+MITRE_ATT&CK,G0032,Lazarus Group,Lazarus Group,lazarus group,name
+MITRE_ATT&CK,G0032,Lazarus Group,NICKEL ACADEMY,nickel academy,name
+MITRE_ATT&CK,G0032,Lazarus Group,ZINC,zinc,name
+MITRE_ATT&CK,G0140,LazyScripter,LazyScripter,lazyscripter,name
+MITRE_ATT&CK,G0077,Leafminer,Leafminer,leafminer,name
+MITRE_ATT&CK,G0077,Leafminer,Raspite,raspite,name
+MITRE_ATT&CK,G0065,Leviathan,APT40,apt40,name
+MITRE_ATT&CK,G0065,Leviathan,BRONZE MOHAWK,bronze mohawk,name
+MITRE_ATT&CK,G0065,Leviathan,Gadolinium,gadolinium,name
+MITRE_ATT&CK,G0065,Leviathan,Gingham Typhoon,gingham typhoon,name
+MITRE_ATT&CK,G0065,Leviathan,Kryptonite Panda,kryptonite panda,name
+MITRE_ATT&CK,G0065,Leviathan,Leviathan,leviathan,name
+MITRE_ATT&CK,G0065,Leviathan,MUDCARP,mudcarp,name
+MITRE_ATT&CK,G0065,Leviathan,TEMP.Jumper,temp.jumper,name
+MITRE_ATT&CK,G0065,Leviathan,TEMP.Periscope,temp.periscope,name
+MITRE_ATT&CK,G0030,Lotus Blossom,Bilbug,bilbug,name
+MITRE_ATT&CK,G0030,Lotus Blossom,DRAGONFISH,dragonfish,name
+MITRE_ATT&CK,G0030,Lotus Blossom,Lotus Blossom,lotus blossom,name
+MITRE_ATT&CK,G0030,Lotus Blossom,RADIUM,radium,name
+MITRE_ATT&CK,G0030,Lotus Blossom,Raspberry Typhoon,raspberry typhoon,name
+MITRE_ATT&CK,G0030,Lotus Blossom,Spring Dragon,spring dragon,name
+MITRE_ATT&CK,G0030,Lotus Blossom,Thrip,thrip,name
+MITRE_ATT&CK,G1014,LuminousMoth,LuminousMoth,luminousmoth,name
+MITRE_ATT&CK,G0095,Machete,APT-C-43,apt-c-43,name
+MITRE_ATT&CK,G0095,Machete,El Machete,el machete,name
+MITRE_ATT&CK,G0095,Machete,Machete,machete,name
+MITRE_ATT&CK,G0059,Magic Hound,APT35,apt35,name
+MITRE_ATT&CK,G0059,Magic Hound,Charming Kitten,charming kitten,name
+MITRE_ATT&CK,G0059,Magic Hound,COBALT ILLUSION,cobalt illusion,name
+MITRE_ATT&CK,G0059,Magic Hound,ITG18,itg18,name
+MITRE_ATT&CK,G0059,Magic Hound,Magic Hound,magic hound,name
+MITRE_ATT&CK,G0059,Magic Hound,Mint Sandstorm,mint sandstorm,name
+MITRE_ATT&CK,G0059,Magic Hound,Newscaster,newscaster,name
+MITRE_ATT&CK,G0059,Magic Hound,Phosphorus,phosphorus,name
+MITRE_ATT&CK,G0059,Magic Hound,TA453,ta453,name
+MITRE_ATT&CK,G1026,Malteiro,Malteiro,malteiro,name
+MITRE_ATT&CK,G1051,Medusa Group,Medusa Group,medusa group,name
+MITRE_ATT&CK,G0045,menuPass,APT10,apt10,name
+MITRE_ATT&CK,G0045,menuPass,BRONZE RIVERSIDE,bronze riverside,name
+MITRE_ATT&CK,G0045,menuPass,Cicada,cicada,name
+MITRE_ATT&CK,G0045,menuPass,CVNX,cvnx,name
+MITRE_ATT&CK,G0045,menuPass,HOGFISH,hogfish,name
+MITRE_ATT&CK,G0045,menuPass,menuPass,menupass,name
+MITRE_ATT&CK,G0045,menuPass,POTASSIUM,potassium,name
+MITRE_ATT&CK,G0045,menuPass,Red Apollo,red apollo,name
+MITRE_ATT&CK,G0045,menuPass,Stone Panda,stone panda,name
+MITRE_ATT&CK,G1013,Metador,Metador,metador,name
+MITRE_ATT&CK,G1054,MirrorFace,Earth Kasha,earth kasha,name
+MITRE_ATT&CK,G1054,MirrorFace,MirrorFace,mirrorface,name
+MITRE_ATT&CK,G0002,Moafee,Moafee,moafee,name
+MITRE_ATT&CK,G0103,Mofang,Mofang,mofang,name
+MITRE_ATT&CK,G0021,Molerats,Gaza Cybergang,gaza cybergang,name
+MITRE_ATT&CK,G0021,Molerats,Molerats,molerats,name
+MITRE_ATT&CK,G0021,Molerats,Operation Molerats,operation molerats,name
+MITRE_ATT&CK,G1036,Moonstone Sleet,Moonstone Sleet,moonstone sleet,name
+MITRE_ATT&CK,G1036,Moonstone Sleet,Storm-1789,storm-1789,name
+MITRE_ATT&CK,G1009,Moses Staff,DEV-0500,dev-0500,name
+MITRE_ATT&CK,G1009,Moses Staff,Marigold Sandstorm,marigold sandstorm,name
+MITRE_ATT&CK,G1009,Moses Staff,Moses Staff,moses staff,name
+MITRE_ATT&CK,G1019,MoustachedBouncer,MoustachedBouncer,moustachedbouncer,name
+MITRE_ATT&CK,G0069,MuddyWater,Earth Vetala,earth vetala,name
+MITRE_ATT&CK,G0069,MuddyWater,Mango Sandstorm,mango sandstorm,name
+MITRE_ATT&CK,G0069,MuddyWater,MERCURY,mercury,name
+MITRE_ATT&CK,G0069,MuddyWater,MuddyKrill,muddykrill,name
+MITRE_ATT&CK,G0069,MuddyWater,MuddyWater,muddywater,name
+MITRE_ATT&CK,G0069,MuddyWater,Seedworm,seedworm,name
+MITRE_ATT&CK,G0069,MuddyWater,Static Kitten,static kitten,name
+MITRE_ATT&CK,G0069,MuddyWater,TA450,ta450,name
+MITRE_ATT&CK,G0069,MuddyWater,TEMP.Zagros,temp.zagros,name
+MITRE_ATT&CK,G0129,Mustang Panda,BRONZE PRESIDENT,bronze president,name
+MITRE_ATT&CK,G0129,Mustang Panda,CAMARO DRAGON,camaro dragon,name
+MITRE_ATT&CK,G0129,Mustang Panda,ClumsyToad,clumsytoad,name
+MITRE_ATT&CK,G0129,Mustang Panda,EARTH PRETA,earth preta,name
+MITRE_ATT&CK,G0129,Mustang Panda,FIREANT,fireant,name
+MITRE_ATT&CK,G0129,Mustang Panda,HIVE0154,hive0154,name
+MITRE_ATT&CK,G0129,Mustang Panda,LUMINOUS MOTH,luminous moth,name
+MITRE_ATT&CK,G0129,Mustang Panda,Mustang Panda,mustang panda,name
+MITRE_ATT&CK,G0129,Mustang Panda,Red Lich,red lich,name
+MITRE_ATT&CK,G0129,Mustang Panda,RedDelta,reddelta,name
+MITRE_ATT&CK,G0129,Mustang Panda,STATELY TAURUS,stately taurus,name
+MITRE_ATT&CK,G0129,Mustang Panda,TA416,ta416,name
+MITRE_ATT&CK,G0129,Mustang Panda,TANTALUM,tantalum,name
+MITRE_ATT&CK,G0129,Mustang Panda,TEMP.Hex,temp.hex,name
+MITRE_ATT&CK,G0129,Mustang Panda,TWILL TYPHOON,twill typhoon,name
+MITRE_ATT&CK,G0129,Mustang Panda,UNC6384,unc6384,name
+MITRE_ATT&CK,G1020,Mustard Tempest,DEV-0206,dev-0206,name
+MITRE_ATT&CK,G1020,Mustard Tempest,GOLD PRELUDE,gold prelude,name
+MITRE_ATT&CK,G1020,Mustard Tempest,Mustard Tempest,mustard tempest,name
+MITRE_ATT&CK,G1020,Mustard Tempest,TA569,ta569,name
+MITRE_ATT&CK,G1020,Mustard Tempest,UNC1543,unc1543,name
+MITRE_ATT&CK,G0019,Naikon,Naikon,naikon,name
+MITRE_ATT&CK,G0055,NEODYMIUM,NEODYMIUM,neodymium,name
+MITRE_ATT&CK,G0133,Nomadic Octopus,DustSquad,dustsquad,name
+MITRE_ATT&CK,G0133,Nomadic Octopus,Nomadic Octopus,nomadic octopus,name
+MITRE_ATT&CK,G0049,OilRig,APT34,apt34,name
+MITRE_ATT&CK,G0049,OilRig,COBALT GYPSY,cobalt gypsy,name
+MITRE_ATT&CK,G0049,OilRig,Crambus,crambus,name
+MITRE_ATT&CK,G0049,OilRig,Earth Simnavaz,earth simnavaz,name
+MITRE_ATT&CK,G0049,OilRig,EUROPIUM,europium,name
+MITRE_ATT&CK,G0049,OilRig,Evasive Serpens,evasive serpens,name
+MITRE_ATT&CK,G0049,OilRig,Hazel Sandstorm,hazel sandstorm,name
+MITRE_ATT&CK,G0049,OilRig,Helix Kitten,helix kitten,name
+MITRE_ATT&CK,G0049,OilRig,IRN2,irn2,name
+MITRE_ATT&CK,G0049,OilRig,ITG13,itg13,name
+MITRE_ATT&CK,G0049,OilRig,OilRig,oilrig,name
+MITRE_ATT&CK,G0049,OilRig,TA452,ta452,name
+MITRE_ATT&CK,G0071,Orangeworm,Orangeworm,orangeworm,name
+MITRE_ATT&CK,G0040,Patchwork,Chinastrats,chinastrats,name
+MITRE_ATT&CK,G0040,Patchwork,Dropping Elephant,dropping elephant,name
+MITRE_ATT&CK,G0040,Patchwork,Hangover Group,hangover group,name
+MITRE_ATT&CK,G0040,Patchwork,MONSOON,monsoon,name
+MITRE_ATT&CK,G0040,Patchwork,Operation Hangover,operation hangover,name
+MITRE_ATT&CK,G0040,Patchwork,Patchwork,patchwork,name
+MITRE_ATT&CK,G0011,PittyTiger,PittyTiger,pittytiger,name
+MITRE_ATT&CK,G0068,PLATINUM,PLATINUM,platinum,name
+MITRE_ATT&CK,G1040,Play,Play,play,name
+MITRE_ATT&CK,G1005,POLONIUM,Plaid Rain,plaid rain,name
+MITRE_ATT&CK,G1005,POLONIUM,POLONIUM,polonium,name
+MITRE_ATT&CK,G0033,Poseidon Group,Poseidon Group,poseidon group,name
+MITRE_ATT&CK,G0056,PROMETHIUM,PROMETHIUM,promethium,name
+MITRE_ATT&CK,G0056,PROMETHIUM,StrongPity,strongpity,name
+MITRE_ATT&CK,G0024,Putter Panda,APT2,apt2,name
+MITRE_ATT&CK,G0024,Putter Panda,MSUpdater,msupdater,name
+MITRE_ATT&CK,G0024,Putter Panda,Putter Panda,putter panda,name
+MITRE_ATT&CK,G0075,Rancor,Rancor,rancor,name
+MITRE_ATT&CK,G1039,RedCurl,RedCurl,redcurl,name
+MITRE_ATT&CK,G1042,RedEcho,RedEcho,redecho,name
+MITRE_ATT&CK,G0106,Rocke,Rocke,rocke,name
+MITRE_ATT&CK,G0048,RTM,RTM,rtm,name
+MITRE_ATT&CK,G1031,Saint Bear,Lorec53,lorec53,name
+MITRE_ATT&CK,G1031,Saint Bear,Saint Bear,saint bear,name
+MITRE_ATT&CK,G1031,Saint Bear,Storm-0587,storm-0587,name
+MITRE_ATT&CK,G1031,Saint Bear,TA471,ta471,name
+MITRE_ATT&CK,G1031,Saint Bear,UAC-0056,uac-0056,name
+MITRE_ATT&CK,G1045,Salt Typhoon,Salt Typhoon,salt typhoon,name
+MITRE_ATT&CK,G0034,Sandworm Team,APT44,apt44,name
+MITRE_ATT&CK,G0034,Sandworm Team,BlackEnergy (Group),blackenergy (group),name
+MITRE_ATT&CK,G0034,Sandworm Team,ELECTRUM,electrum,name
+MITRE_ATT&CK,G0034,Sandworm Team,FROZENBARENTS,frozenbarents,name
+MITRE_ATT&CK,G0034,Sandworm Team,IRIDIUM,iridium,name
+MITRE_ATT&CK,G0034,Sandworm Team,IRON VIKING,iron viking,name
+MITRE_ATT&CK,G0034,Sandworm Team,Quedagh,quedagh,name
+MITRE_ATT&CK,G0034,Sandworm Team,Sandworm Team,sandworm team,name
+MITRE_ATT&CK,G0034,Sandworm Team,Seashell Blizzard,seashell blizzard,name
+MITRE_ATT&CK,G0034,Sandworm Team,Telebots,telebots,name
+MITRE_ATT&CK,G0034,Sandworm Team,Voodoo Bear,voodoo bear,name
+MITRE_ATT&CK,G0029,Scarlet Mimic,Scarlet Mimic,scarlet mimic,name
+MITRE_ATT&CK,G1015,Scattered Spider,Octo Tempest,octo tempest,name
+MITRE_ATT&CK,G1015,Scattered Spider,Roasted 0ktapus,roasted 0ktapus,name
+MITRE_ATT&CK,G1015,Scattered Spider,Scattered Spider,scattered spider,name
+MITRE_ATT&CK,G1015,Scattered Spider,Storm-0875,storm-0875,name
+MITRE_ATT&CK,G1015,Scattered Spider,UNC3944,unc3944,name
+MITRE_ATT&CK,G1041,Sea Turtle,Cosmic Wolf,cosmic wolf,name
+MITRE_ATT&CK,G1041,Sea Turtle,Marbled Dust,marbled dust,name
+MITRE_ATT&CK,G1041,Sea Turtle,Sea Turtle,sea turtle,name
+MITRE_ATT&CK,G1041,Sea Turtle,SILICON,silicon,name
+MITRE_ATT&CK,G1041,Sea Turtle,Teal Kurma,teal kurma,name
+MITRE_ATT&CK,G1008,SideCopy,SideCopy,sidecopy,name
+MITRE_ATT&CK,G0121,Sidewinder,Rattlesnake,rattlesnake,name
+MITRE_ATT&CK,G0121,Sidewinder,Sidewinder,sidewinder,name
+MITRE_ATT&CK,G0121,Sidewinder,T-APT-04,t-apt-04,name
+MITRE_ATT&CK,G0091,Silence,Silence,silence,name
+MITRE_ATT&CK,G0091,Silence,Whisper Spider,whisper spider,name
+MITRE_ATT&CK,G0122,Silent Librarian,COBALT DICKENS,cobalt dickens,name
+MITRE_ATT&CK,G0122,Silent Librarian,Silent Librarian,silent librarian,name
+MITRE_ATT&CK,G0122,Silent Librarian,TA407,ta407,name
+MITRE_ATT&CK,G0083,SilverTerrier,SilverTerrier,silverterrier,name
+MITRE_ATT&CK,G0054,Sowbug,Sowbug,sowbug,name
+MITRE_ATT&CK,G1033,Star Blizzard,Callisto Group,callisto group,name
+MITRE_ATT&CK,G1033,Star Blizzard,COLDRIVER,coldriver,name
+MITRE_ATT&CK,G1033,Star Blizzard,SEABORGIUM,seaborgium,name
+MITRE_ATT&CK,G1033,Star Blizzard,Star Blizzard,star blizzard,name
+MITRE_ATT&CK,G1033,Star Blizzard,TA446,ta446,name
+MITRE_ATT&CK,G0038,Stealth Falcon,Stealth Falcon,stealth falcon,name
+MITRE_ATT&CK,G1053,Storm-0501,Storm-0501,storm-0501,name
+MITRE_ATT&CK,G1046,Storm-1811,Storm-1811,storm-1811,name
+MITRE_ATT&CK,G0041,Strider,ProjectSauron,projectsauron,name
+MITRE_ATT&CK,G0041,Strider,Strider,strider,name
+MITRE_ATT&CK,G0039,Suckfly,Suckfly,suckfly,name
+MITRE_ATT&CK,G1018,TA2541,TA2541,ta2541,name
+MITRE_ATT&CK,G0062,TA459,TA459,ta459,name
+MITRE_ATT&CK,G0092,TA505,CHIMBORAZO,chimborazo,name
+MITRE_ATT&CK,G0092,TA505,Hive0065,hive0065,name
+MITRE_ATT&CK,G0092,TA505,Spandex Tempest,spandex tempest,name
+MITRE_ATT&CK,G0092,TA505,TA505,ta505,name
+MITRE_ATT&CK,G0127,TA551,GOLD CABIN,gold cabin,name
+MITRE_ATT&CK,G0127,TA551,Shathak,shathak,name
+MITRE_ATT&CK,G0127,TA551,TA551,ta551,name
+MITRE_ATT&CK,G1037,TA577,TA577,ta577,name
+MITRE_ATT&CK,G1038,TA578,TA578,ta578,name
+MITRE_ATT&CK,G0139,TeamTNT,TeamTNT,teamtnt,name
+MITRE_ATT&CK,G0088,TEMP.Veles,TEMP.Veles,temp.veles,name
+MITRE_ATT&CK,G0088,TEMP.Veles,XENOTIME,xenotime,name
+MITRE_ATT&CK,G0089,The White Company,The White Company,the white company,name
+MITRE_ATT&CK,G0028,Threat Group-1314,TG-1314,tg-1314,name
+MITRE_ATT&CK,G0028,Threat Group-1314,Threat Group-1314,threat group-1314,name
+MITRE_ATT&CK,G0027,Threat Group-3390,APT27,apt27,name
+MITRE_ATT&CK,G0027,Threat Group-3390,BRONZE UNION,bronze union,name
+MITRE_ATT&CK,G0027,Threat Group-3390,Earth Smilodon,earth smilodon,name
+MITRE_ATT&CK,G0027,Threat Group-3390,Emissary Panda,emissary panda,name
+MITRE_ATT&CK,G0027,Threat Group-3390,Iron Tiger,iron tiger,name
+MITRE_ATT&CK,G0027,Threat Group-3390,Linen Typhoon,linen typhoon,name
+MITRE_ATT&CK,G0027,Threat Group-3390,LuckyMouse,luckymouse,name
+MITRE_ATT&CK,G0027,Threat Group-3390,TG-3390,tg-3390,name
+MITRE_ATT&CK,G0027,Threat Group-3390,Threat Group-3390,threat group-3390,name
+MITRE_ATT&CK,G0076,Thrip,Thrip,thrip,name
+MITRE_ATT&CK,G1022,ToddyCat,ToddyCat,toddycat,name
+MITRE_ATT&CK,G0131,Tonto Team,BRONZE HUNTLEY,bronze huntley,name
+MITRE_ATT&CK,G0131,Tonto Team,CactusPete,cactuspete,name
+MITRE_ATT&CK,G0131,Tonto Team,Earth Akhlut,earth akhlut,name
+MITRE_ATT&CK,G0131,Tonto Team,Karma Panda,karma panda,name
+MITRE_ATT&CK,G0131,Tonto Team,Tonto Team,tonto team,name
+MITRE_ATT&CK,G0134,Transparent Tribe,APT36,apt36,name
+MITRE_ATT&CK,G0134,Transparent Tribe,COPPER FIELDSTONE,copper fieldstone,name
+MITRE_ATT&CK,G0134,Transparent Tribe,Mythic Leopard,mythic leopard,name
+MITRE_ATT&CK,G0134,Transparent Tribe,ProjectM,projectm,name
+MITRE_ATT&CK,G0134,Transparent Tribe,Transparent Tribe,transparent tribe,name
+MITRE_ATT&CK,G0081,Tropic Trooper,KeyBoy,keyboy,name
+MITRE_ATT&CK,G0081,Tropic Trooper,Pirate Panda,pirate panda,name
+MITRE_ATT&CK,G0081,Tropic Trooper,Tropic Trooper,tropic trooper,name
+MITRE_ATT&CK,G0010,Turla,BELUGASTURGEON,belugasturgeon,name
+MITRE_ATT&CK,G0010,Turla,Group 88,group 88,name
+MITRE_ATT&CK,G0010,Turla,IRON HUNTER,iron hunter,name
+MITRE_ATT&CK,G0010,Turla,Krypton,krypton,name
+MITRE_ATT&CK,G0010,Turla,Secret Blizzard,secret blizzard,name
+MITRE_ATT&CK,G0010,Turla,Snake,snake,name
+MITRE_ATT&CK,G0010,Turla,Turla,turla,name
+MITRE_ATT&CK,G0010,Turla,Venomous Bear,venomous bear,name
+MITRE_ATT&CK,G0010,Turla,Waterbug,waterbug,name
+MITRE_ATT&CK,G0010,Turla,WhiteBear,whitebear,name
+MITRE_ATT&CK,G1048,UNC3886,UNC3886,unc3886,name
+MITRE_ATT&CK,G1047,Velvet Ant,Velvet Ant,velvet ant,name
+MITRE_ATT&CK,G1055,VOID MANTICORE,BANISHED KITTEN,banished kitten,name
+MITRE_ATT&CK,G1055,VOID MANTICORE,COBALT MYSTIQUE,cobalt mystique,name
+MITRE_ATT&CK,G1055,VOID MANTICORE,Handala Hack,handala hack,name
+MITRE_ATT&CK,G1055,VOID MANTICORE,Homeland Justice,homeland justice,name
+MITRE_ATT&CK,G1055,VOID MANTICORE,Karma,karma,name
+MITRE_ATT&CK,G1055,VOID MANTICORE,Karmabelow80,karmabelow80,name
+MITRE_ATT&CK,G1055,VOID MANTICORE,Red Sandstorm,red sandstorm,name
+MITRE_ATT&CK,G1055,VOID MANTICORE,VOID MANTICORE,void manticore,name
+MITRE_ATT&CK,G0123,Volatile Cedar,Lebanese Cedar,lebanese cedar,name
+MITRE_ATT&CK,G0123,Volatile Cedar,Volatile Cedar,volatile cedar,name
+MITRE_ATT&CK,G1017,Volt Typhoon,BRONZE SILHOUETTE,bronze silhouette,name
+MITRE_ATT&CK,G1017,Volt Typhoon,DazedToad,dazedtoad,name
+MITRE_ATT&CK,G1017,Volt Typhoon,DEV-0391,dev-0391,name
+MITRE_ATT&CK,G1017,Volt Typhoon,Insidious Taurus,insidious taurus,name
+MITRE_ATT&CK,G1017,Volt Typhoon,UNC3236,unc3236,name
+MITRE_ATT&CK,G1017,Volt Typhoon,Vanguard Panda,vanguard panda,name
+MITRE_ATT&CK,G1017,Volt Typhoon,Volt Typhoon,volt typhoon,name
+MITRE_ATT&CK,G1017,Volt Typhoon,Voltzite,voltzite,name
+MITRE_ATT&CK,G1050,Water Galura,GOLD FEATHER,gold feather,name
+MITRE_ATT&CK,G1050,Water Galura,Water Galura,water galura,name
+MITRE_ATT&CK,G0107,Whitefly,Whitefly,whitefly,name
+MITRE_ATT&CK,G0124,Windigo,Windigo,windigo,name
+MITRE_ATT&CK,G0112,Windshift,Bahamut,bahamut,name
+MITRE_ATT&CK,G0112,Windshift,Windshift,windshift,name
+MITRE_ATT&CK,G0044,Winnti Group,Blackfly,blackfly,name
+MITRE_ATT&CK,G0044,Winnti Group,Winnti Group,winnti group,name
+MITRE_ATT&CK,G1035,Winter Vivern,TA473,ta473,name
+MITRE_ATT&CK,G1035,Winter Vivern,UAC-0114,uac-0114,name
+MITRE_ATT&CK,G1035,Winter Vivern,Winter Vivern,winter vivern,name
+MITRE_ATT&CK,G0090,WIRTE,Ashen Lepus,ashen lepus,name
+MITRE_ATT&CK,G0090,WIRTE,WIRTE,wirte,name
+MITRE_ATT&CK,G0102,Wizard Spider,DEV-0193,dev-0193,name
+MITRE_ATT&CK,G0102,Wizard Spider,DEV-0237,dev-0237,name
+MITRE_ATT&CK,G0102,Wizard Spider,FIN12,fin12,name
+MITRE_ATT&CK,G0102,Wizard Spider,GOLD BLACKBURN,gold blackburn,name
+MITRE_ATT&CK,G0102,Wizard Spider,Grim Spider,grim spider,name
+MITRE_ATT&CK,G0102,Wizard Spider,ITG23,itg23,name
+MITRE_ATT&CK,G0102,Wizard Spider,Periwinkle Tempest,periwinkle tempest,name
+MITRE_ATT&CK,G0102,Wizard Spider,Pistachio Tempest,pistachio tempest,name
+MITRE_ATT&CK,G0102,Wizard Spider,TEMP.MixMaster,temp.mixmaster,name
+MITRE_ATT&CK,G0102,Wizard Spider,UNC1878,unc1878,name
+MITRE_ATT&CK,G0102,Wizard Spider,Wizard Spider,wizard spider,name
+MITRE_ATT&CK,G0128,ZIRCONIUM,APT31,apt31,name
+MITRE_ATT&CK,G0128,ZIRCONIUM,Violet Typhoon,violet typhoon,name
+MITRE_ATT&CK,G0128,ZIRCONIUM,ZIRCONIUM,zirconium,name
+Malpedia,1937CN,1937CN,1937CN,1937cn,name
+Malpedia,313 Team,313 Team,313 Team,313 team,name
+Malpedia,[Unnamed group],[Unnamed group],[Unnamed group],[unnamed group],name
+Malpedia,[Vault 7/8],[Vault 7/8],[Vault 7/8],[vault 7/8],name
+Malpedia,Ababil of Minab,Ababil of Minab,Ababil of Minab,ababil of minab,name
+Malpedia,Actor240524,Actor240524,Actor240524,actor240524,name
+Malpedia,Adrastea,Adrastea,Adrastea,adrastea,name
+Malpedia,AeroBlade,AeroBlade,AeroBlade,aeroblade,name
+Malpedia,Aggressive Inventory Zombies,Aggressive Inventory Zombies,Aggressive Inventory Zombies,aggressive inventory zombies,name
+Malpedia,Aggressive Inventory Zombies,Aggressive Inventory Zombies,AIZ,aiz,name
+Malpedia,ALLANITE,ALLANITE,ALLANITE,allanite,name
+Malpedia,ALLANITE,ALLANITE,Palmetto Fusion,palmetto fusion,name
+Malpedia,Alpha Spider,Alpha Spider,Alpha Spider,alpha spider,name
+Malpedia,Alpha Spider,Alpha Spider,ALPHV Ransomware Group,alphv ransomware group,name
+Malpedia,Altahrea Team,Altahrea Team,Altahrea Team,altahrea team,name
+Malpedia,ALTDOS,ALTDOS,ALTDOS,altdos,name
+Malpedia,Altoufan Team,Altoufan Team,Altoufan Team,altoufan team,name
+Malpedia,Amaranth-Dragon,Amaranth-Dragon,Amaranth-Dragon,amaranth-dragon,name
+Malpedia,Amethyst Rain,Amethyst Rain,Amethyst Rain,amethyst rain,name
+Malpedia,Amethyst Rain,Amethyst Rain,Volatile Cedar,volatile cedar,name
+Malpedia,Amethyst Rain,Amethyst Rain,VolcanicTimber,volcanictimber,name
+Malpedia,ANDROMEDA SPIDER,ANDROMEDA SPIDER,ANDROMEDA SPIDER,andromeda spider,name
+Malpedia,Angry Likho,Angry Likho,Angry Likho,angry likho,name
+Malpedia,Angry Likho,Angry Likho,Sticky Werewolf,sticky werewolf,name
+Malpedia,Anonymous KSA,Anonymous KSA,Anonymous KSA,anonymous ksa,name
+Malpedia,Anonymous Sudan,Anonymous Sudan,Anonymous Sudan,anonymous sudan,name
+Malpedia,Anonymous64,Anonymous64,Anonymous 64,anonymous 64,name
+Malpedia,Anonymous64,Anonymous64,Anonymous64,anonymous64,name
+Malpedia,ANTHROPOID SPIDER,ANTHROPOID SPIDER,ANTHROPOID SPIDER,anthropoid spider,name
+Malpedia,ANTHROPOID SPIDER,ANTHROPOID SPIDER,CobaltGoblin,cobaltgoblin,name
+Malpedia,ANTHROPOID SPIDER,ANTHROPOID SPIDER,Empire Monkey,empire monkey,name
+Malpedia,Antlion,Antlion,Antlion,antlion,name
+Malpedia,Aoqin Dragon,Aoqin Dragon,Aoqin Dragon,aoqin dragon,name
+Malpedia,Aoqin Dragon,Aoqin Dragon,UNC94,unc94,name
+Malpedia,AppMilad,AppMilad,AppMilad,appmilad,name
+Malpedia,APT-C-12,APT-C-12,APT-C-12,apt-c-12,name
+Malpedia,APT-C-12,APT-C-12,Blue Mushroom,blue mushroom,name
+Malpedia,APT-C-12,APT-C-12,NuclearCrisis,nuclearcrisis,name
+Malpedia,APT-C-12,APT-C-12,Sapphire Mushroom,sapphire mushroom,name
+Malpedia,APT-C-27,APT-C-27,APT-C-27,apt-c-27,name
+Malpedia,APT-C-27,APT-C-27,ATK80,atk80,name
+Malpedia,APT-C-27,APT-C-27,Golden RAT,golden rat,name
+Malpedia,APT-C-27,APT-C-27,GoldMouse,goldmouse,name
+Malpedia,APT-C-34,APT-C-34,APT-C-34,apt-c-34,name
+Malpedia,APT-C-34,APT-C-34,Golden Falcon,golden falcon,name
+Malpedia,APT-C-36,APT-C-36,APT-C-36,apt-c-36,name
+Malpedia,APT-C-36,APT-C-36,Blind Eagle,blind eagle,name
+Malpedia,APT-C-60,APT-C-60,APT-C-60,apt-c-60,name
+Malpedia,APT-C-60,APT-C-60,APT-Q-12,apt-q-12,name
+Malpedia,APT.3102,APT.3102,APT.3102,apt.3102,name
+Malpedia,APT1,APT1,APT1,apt1,name
+Malpedia,APT1,APT1,Brown Fox,brown fox,name
+Malpedia,APT1,APT1,Byzantine Candor,byzantine candor,name
+Malpedia,APT1,APT1,Comment Crew,comment crew,name
+Malpedia,APT1,APT1,Comment Group,comment group,name
+Malpedia,APT1,APT1,COMMENT PANDA,comment panda,name
+Malpedia,APT1,APT1,G0006,g0006,mitre_external_id
+Malpedia,APT1,APT1,GIF89a,gif89a,name
+Malpedia,APT1,APT1,Group 3,group 3,name
+Malpedia,APT1,APT1,PLA Unit 61398,pla unit 61398,name
+Malpedia,APT1,APT1,ShadyRAT,shadyrat,name
+Malpedia,APT1,APT1,TG-8223,tg-8223,name
+Malpedia,APT10,APT10,APT10,apt10,name
+Malpedia,APT10,APT10,ATK41,atk41,name
+Malpedia,APT10,APT10,BRONZE RIVERSIDE,bronze riverside,name
+Malpedia,APT10,APT10,Cicada,cicada,name
+Malpedia,APT10,APT10,Cloud Hopper,cloud hopper,name
+Malpedia,APT10,APT10,CVNX,cvnx,name
+Malpedia,APT10,APT10,G0045,g0045,mitre_external_id
+Malpedia,APT10,APT10,Granite Taurus,granite taurus,name
+Malpedia,APT10,APT10,happyyongzi,happyyongzi,name
+Malpedia,APT10,APT10,HOGFISH,hogfish,name
+Malpedia,APT10,APT10,Menupass Team,menupass team,name
+Malpedia,APT10,APT10,POTASSIUM,potassium,name
+Malpedia,APT10,APT10,Purple Typhoon,purple typhoon,name
+Malpedia,APT10,APT10,Red Apollo,red apollo,name
+Malpedia,APT10,APT10,STONE PANDA,stone panda,name
+Malpedia,APT10,APT10,TA429,ta429,name
+Malpedia,APT12,APT12,APT12,apt12,name
+Malpedia,APT12,APT12,BeeBus,beebus,name
+Malpedia,APT12,APT12,BRONZE GLOBE,bronze globe,name
+Malpedia,APT12,APT12,Calc Team,calc team,name
+Malpedia,APT12,APT12,Crimson Iron,crimson iron,name
+Malpedia,APT12,APT12,DNSCalc,dnscalc,name
+Malpedia,APT12,APT12,DynCalc,dyncalc,name
+Malpedia,APT12,APT12,Group 22,group 22,name
+Malpedia,APT12,APT12,Hexagon Typhoon,hexagon typhoon,name
+Malpedia,APT12,APT12,IXESHE,ixeshe,name
+Malpedia,APT12,APT12,NUMBERED PANDA,numbered panda,name
+Malpedia,APT12,APT12,TG-2754,tg-2754,name
+Malpedia,APT14,APT14,ALUMINUM,aluminum,name
+Malpedia,APT14,APT14,ANCHOR PANDA,anchor panda,name
+Malpedia,APT14,APT14,APT14,apt14,name
+Malpedia,APT14,APT14,QAZTeam,qazteam,name
+Malpedia,APT15,APT15,APT15,apt15,name
+Malpedia,APT15,APT15,BRONZE DAVENPORT,bronze davenport,name
+Malpedia,APT15,APT15,BRONZE IDLEWOOD,bronze idlewood,name
+Malpedia,APT15,APT15,BRONZE PALACE,bronze palace,name
+Malpedia,APT15,APT15,G0004,g0004,mitre_external_id
+Malpedia,APT15,APT15,Ke3Chang,ke3chang,name
+Malpedia,APT15,APT15,Lurid,lurid,name
+Malpedia,APT15,APT15,Metushy,metushy,name
+Malpedia,APT15,APT15,Mirage,mirage,name
+Malpedia,APT15,APT15,NICKEL,nickel,name
+Malpedia,APT15,APT15,Nylon Typhoon,nylon typhoon,name
+Malpedia,APT15,APT15,Playful Dragon,playful dragon,name
+Malpedia,APT15,APT15,Red Vulture,red vulture,name
+Malpedia,APT15,APT15,RedRiver,redriver,name
+Malpedia,APT15,APT15,RIVER CASTLE,river castle,name
+Malpedia,APT15,APT15,Royal APT,royal apt,name
+Malpedia,APT15,APT15,Social Network Team,social network team,name
+Malpedia,APT15,APT15,VIXEN PANDA,vixen panda,name
+Malpedia,APT16,APT16,APT16,apt16,name
+Malpedia,APT16,APT16,G0023,g0023,mitre_external_id
+Malpedia,APT16,APT16,SVCMONDR,svcmondr,name
+Malpedia,APT17,APT17,APT17,apt17,name
+Malpedia,APT17,APT17,AURORA PANDA,aurora panda,name
+Malpedia,APT17,APT17,Axiom,axiom,name
+Malpedia,APT17,APT17,BRONZE KEYSTONE,bronze keystone,name
+Malpedia,APT17,APT17,Dogfish,dogfish,name
+Malpedia,APT17,APT17,G0001,g0001,mitre_external_id
+Malpedia,APT17,APT17,G0025,g0025,mitre_external_id
+Malpedia,APT17,APT17,Group 72,group 72,name
+Malpedia,APT17,APT17,Group 8,group 8,name
+Malpedia,APT17,APT17,Heart Typhoon,heart typhoon,name
+Malpedia,APT17,APT17,HELIUM,helium,name
+Malpedia,APT17,APT17,Hidden Lynx,hidden lynx,name
+Malpedia,APT17,APT17,Tailgater Team,tailgater team,name
+Malpedia,APT18,APT18,APT18,apt18,name
+Malpedia,APT18,APT18,DYNAMITE PANDA,dynamite panda,name
+Malpedia,APT18,APT18,G0026,g0026,mitre_external_id
+Malpedia,APT18,APT18,PLA Navy,pla navy,name
+Malpedia,APT18,APT18,Satin Typhoon,satin typhoon,name
+Malpedia,APT18,APT18,SCANDIUM,scandium,name
+Malpedia,APT18,APT18,TG-0416,tg-0416,name
+Malpedia,APT18,APT18,Wekby,wekby,name
+Malpedia,APT19,APT19,APT19,apt19,name
+Malpedia,APT19,APT19,Black Vine,black vine,name
+Malpedia,APT19,APT19,BRONZE FIRESTONE,bronze firestone,name
+Malpedia,APT19,APT19,Checkered Typhoon,checkered typhoon,name
+Malpedia,APT19,APT19,Codoso,codoso,name
+Malpedia,APT19,APT19,DEEP PANDA,deep panda,name
+Malpedia,APT19,APT19,G0009,g0009,mitre_external_id
+Malpedia,APT19,APT19,G0073,g0073,mitre_external_id
+Malpedia,APT19,APT19,Group 13,group 13,name
+Malpedia,APT19,APT19,KungFu Kittens,kungfu kittens,name
+Malpedia,APT19,APT19,PinkPanther,pinkpanther,name
+Malpedia,APT19,APT19,Pupa,pupa,name
+Malpedia,APT19,APT19,Shell Crew,shell crew,name
+Malpedia,APT19,APT19,Sunshop Group,sunshop group,name
+Malpedia,APT19,APT19,TEMP.Avengers,temp.avengers,name
+Malpedia,APT19,APT19,WebMasters,webmasters,name
+Malpedia,APT2,APT2,4HCrew,4hcrew,name
+Malpedia,APT2,APT2,APT2,apt2,name
+Malpedia,APT2,APT2,G0024,g0024,mitre_external_id
+Malpedia,APT2,APT2,MSUpdater,msupdater,name
+Malpedia,APT2,APT2,PLA Unit 61486,pla unit 61486,name
+Malpedia,APT2,APT2,PUTTER PANDA,putter panda,name
+Malpedia,APT2,APT2,SearchFire,searchfire,name
+Malpedia,APT2,APT2,SULPHUR,sulphur,name
+Malpedia,APT2,APT2,TG-6952,tg-6952,name
+Malpedia,APT20,APT20,APT20,apt20,name
+Malpedia,APT20,APT20,Crawling Taurus,crawling taurus,name
+Malpedia,APT20,APT20,RIDGE CASTLE,ridge castle,name
+Malpedia,APT20,APT20,TH3Bug,th3bug,name
+Malpedia,APT20,APT20,VIOLIN PANDA,violin panda,name
+Malpedia,APT21,APT21,APT21,apt21,name
+Malpedia,APT21,APT21,HAMMER PANDA,hammer panda,name
+Malpedia,APT21,APT21,NetTraveler,nettraveler,name
+Malpedia,APT21,APT21,TEMP.Zhenbao,temp.zhenbao,name
+Malpedia,APT22,APT22,APT22,apt22,name
+Malpedia,APT22,APT22,BRONZE OLIVE,bronze olive,name
+Malpedia,APT22,APT22,G0039,g0039,mitre_external_id
+Malpedia,APT22,APT22,Group 46,group 46,name
+Malpedia,APT22,APT22,Suckfly,suckfly,name
+Malpedia,APT23,APT23,APT23,apt23,name
+Malpedia,APT23,APT23,BRONZE HOBART,bronze hobart,name
+Malpedia,APT23,APT23,Earth Centaur,earth centaur,name
+Malpedia,APT23,APT23,G0081,g0081,mitre_external_id
+Malpedia,APT23,APT23,KeyBoy,keyboy,name
+Malpedia,APT23,APT23,PIRATE PANDA,pirate panda,name
+Malpedia,APT23,APT23,Red Orthrus,red orthrus,name
+Malpedia,APT23,APT23,Tropic Trooper,tropic trooper,name
+Malpedia,APT24,APT24,APT24,apt24,name
+Malpedia,APT24,APT24,G0011,g0011,mitre_external_id
+Malpedia,APT24,APT24,PITTY PANDA,pitty panda,name
+Malpedia,APT24,APT24,Temp.Pittytiger,temp.pittytiger,name
+Malpedia,APT26,APT26,APT26,apt26,name
+Malpedia,APT26,APT26,BRONZE EXPRESS,bronze express,name
+Malpedia,APT26,APT26,JerseyMikes,jerseymikes,name
+Malpedia,APT26,APT26,Taffeta Typhoon,taffeta typhoon,name
+Malpedia,APT26,APT26,TECHNETIUM,technetium,name
+Malpedia,APT26,APT26,TURBINE PANDA,turbine panda,name
+Malpedia,APT27,APT27,APT27,apt27,name
+Malpedia,APT27,APT27,BRONZE UNION,bronze union,name
+Malpedia,APT27,APT27,Budworm,budworm,name
+Malpedia,APT27,APT27,Circle Typhoon,circle typhoon,name
+Malpedia,APT27,APT27,Earth Smilodon,earth smilodon,name
+Malpedia,APT27,APT27,EMISSARY PANDA,emissary panda,name
+Malpedia,APT27,APT27,G0027,g0027,mitre_external_id
+Malpedia,APT27,APT27,GreedyTaotie,greedytaotie,name
+Malpedia,APT27,APT27,Group 35,group 35,name
+Malpedia,APT27,APT27,Iron Taurus,iron taurus,name
+Malpedia,APT27,APT27,Iron Tiger,iron tiger,name
+Malpedia,APT27,APT27,Linen Typhoon,linen typhoon,name
+Malpedia,APT27,APT27,Lucky Mouse,lucky mouse,name
+Malpedia,APT27,APT27,Red Phoenix,red phoenix,name
+Malpedia,APT27,APT27,SHORE CASTLE,shore castle,name
+Malpedia,APT27,APT27,TEMP.Hippo,temp.hippo,name
+Malpedia,APT27,APT27,TG-3390,tg-3390,name
+Malpedia,APT27,APT27,ZipToken,ziptoken,name
+Malpedia,APT28,APT28,APT 28,apt 28,name
+Malpedia,APT28,APT28,APT-C-20,apt-c-20,name
+Malpedia,APT28,APT28,APT28,apt28,name
+Malpedia,APT28,APT28,ATG2,atg2,name
+Malpedia,APT28,APT28,ATK5,atk5,name
+Malpedia,APT28,APT28,Blue Athena,blue athena,name
+Malpedia,APT28,APT28,BlueDelta,bluedelta,name
+Malpedia,APT28,APT28,CrisisFour,crisisfour,name
+Malpedia,APT28,APT28,FANCY BEAR,fancy bear,name
+Malpedia,APT28,APT28,Fighting Ursa,fighting ursa,name
+Malpedia,APT28,APT28,Forest Blizzard,forest blizzard,name
+Malpedia,APT28,APT28,FROZENLAKE,frozenlake,name
+Malpedia,APT28,APT28,G0007,g0007,mitre_external_id
+Malpedia,APT28,APT28,Grey-Cloud,grey-cloud,name
+Malpedia,APT28,APT28,Grizzly Steppe,grizzly steppe,name
+Malpedia,APT28,APT28,Group 74,group 74,name
+Malpedia,APT28,APT28,Group-4127,group-4127,name
+Malpedia,APT28,APT28,GruesomeLarch,gruesomelarch,name
+Malpedia,APT28,APT28,HELLFIRE,hellfire,name
+Malpedia,APT28,APT28,IRON TWILIGHT,iron twilight,name
+Malpedia,APT28,APT28,ITG05,itg05,name
+Malpedia,APT28,APT28,LAKE RELIC,lake relic,name
+Malpedia,APT28,APT28,Operation Pawn Storm,operation pawn storm,name
+Malpedia,APT28,APT28,Pawn Storm,pawn storm,name
+Malpedia,APT28,APT28,Sednit,sednit,name
+Malpedia,APT28,APT28,SIG40,sig40,name
+Malpedia,APT28,APT28,SNAKEMACKEREL,snakemackerel,name
+Malpedia,APT28,APT28,Sofacy,sofacy,name
+Malpedia,APT28,APT28,STRONTIUM,strontium,name
+Malpedia,APT28,APT28,Swallowtail,swallowtail,name
+Malpedia,APT28,APT28,T-APT-12,t-apt-12,name
+Malpedia,APT28,APT28,TA422,ta422,name
+Malpedia,APT28,APT28,TG-4127,tg-4127,name
+Malpedia,APT28,APT28,Tsar Team,tsar team,name
+Malpedia,APT28,APT28,TsarTeam,tsarteam,name
+Malpedia,APT28,APT28,UAC-0001,uac-0001,name
+Malpedia,APT28,APT28,UAC-0028,uac-0028,name
+Malpedia,APT28,APT28,Z-Lom Team,z-lom team,name
+Malpedia,APT29,APT29,APT29,apt29,name
+Malpedia,APT29,APT29,ATK7,atk7,name
+Malpedia,APT29,APT29,Blue Kitsune,blue kitsune,name
+Malpedia,APT29,APT29,BlueBravo,bluebravo,name
+Malpedia,APT29,APT29,Cloaked Ursa,cloaked ursa,name
+Malpedia,APT29,APT29,COZY BEAR,cozy bear,name
+Malpedia,APT29,APT29,G0016,g0016,mitre_external_id
+Malpedia,APT29,APT29,Grizzly Steppe,grizzly steppe,name
+Malpedia,APT29,APT29,Group 100,group 100,name
+Malpedia,APT29,APT29,ICE RELIC,ice relic,name
+Malpedia,APT29,APT29,ICECAP,icecap,name
+Malpedia,APT29,APT29,IRON HEMLOCK,iron hemlock,name
+Malpedia,APT29,APT29,ITG11,itg11,name
+Malpedia,APT29,APT29,Midnight Blizzard,midnight blizzard,name
+Malpedia,APT29,APT29,Minidionis,minidionis,name
+Malpedia,APT29,APT29,Nobelium,nobelium,name
+Malpedia,APT29,APT29,SeaDuke,seaduke,name
+Malpedia,APT29,APT29,TA421,ta421,name
+Malpedia,APT29,APT29,The Dukes,the dukes,name
+Malpedia,APT29,APT29,UAC-0029,uac-0029,name
+Malpedia,APT29,APT29,UNC2452,unc2452,name
+Malpedia,APT29,APT29,YTTRIUM,yttrium,name
+Malpedia,APT3,APT3,APT3,apt3,name
+Malpedia,APT3,APT3,BORON,boron,name
+Malpedia,APT3,APT3,Boyusec,boyusec,name
+Malpedia,APT3,APT3,Brocade Typhoon,brocade typhoon,name
+Malpedia,APT3,APT3,BRONZE MAYFAIR,bronze mayfair,name
+Malpedia,APT3,APT3,Buckeye,buckeye,name
+Malpedia,APT3,APT3,GOTHIC PANDA,gothic panda,name
+Malpedia,APT3,APT3,Group 6,group 6,name
+Malpedia,APT3,APT3,Red Sylvan,red sylvan,name
+Malpedia,APT3,APT3,TG-0110,tg-0110,name
+Malpedia,APT3,APT3,UPS,ups,name
+Malpedia,APT30,APT30,APT30,apt30,name
+Malpedia,APT30,APT30,G0013,g0013,mitre_external_id
+Malpedia,APT30,APT30,ISTHMUS CASTLE,isthmus castle,name
+Malpedia,APT30,APT30,LOTUS PANDA,lotus panda,name
+Malpedia,APT30,APT30,LotusBlossom,lotusblossom,name
+Malpedia,APT30,APT30,RADIUM,radium,name
+Malpedia,APT30,APT30,Raspberry Typhoon,raspberry typhoon,name
+Malpedia,APT31,APT31,APT31,apt31,name
+Malpedia,APT31,APT31,BRONZE VINEWOOD,bronze vinewood,name
+Malpedia,APT31,APT31,Chameleon,chameleon,name
+Malpedia,APT31,APT31,JUDGMENT PANDA,judgment panda,name
+Malpedia,APT31,APT31,Red keres,red keres,name
+Malpedia,APT31,APT31,TA412,ta412,name
+Malpedia,APT31,APT31,TIDE CASTLE,tide castle,name
+Malpedia,APT31,APT31,Violet Typhoon,violet typhoon,name
+Malpedia,APT31,APT31,WebFans,webfans,name
+Malpedia,APT31,APT31,ZIRCONIUM,zirconium,name
+Malpedia,APT32,APT32,APT 32,apt 32,name
+Malpedia,APT32,APT32,APT-32,apt-32,name
+Malpedia,APT32,APT32,APT-C-00,apt-c-00,name
+Malpedia,APT32,APT32,APT32,apt32,name
+Malpedia,APT32,APT32,ATK17,atk17,name
+Malpedia,APT32,APT32,BISMUTH,bismuth,name
+Malpedia,APT32,APT32,Canvas Cyclone,canvas cyclone,name
+Malpedia,APT32,APT32,Cobalt Kitty,cobalt kitty,name
+Malpedia,APT32,APT32,G0050,g0050,mitre_external_id
+Malpedia,APT32,APT32,Ocean Buffalo,ocean buffalo,name
+Malpedia,APT32,APT32,Ocean Lotus,ocean lotus,name
+Malpedia,APT32,APT32,OceanLotus,oceanlotus,name
+Malpedia,APT32,APT32,OceanLotus Group,oceanlotus group,name
+Malpedia,APT32,APT32,POND LOACH,pond loach,name
+Malpedia,APT32,APT32,Sea Lotus,sea lotus,name
+Malpedia,APT32,APT32,SeaLotus,sealotus,name
+Malpedia,APT32,APT32,TIN WOODLAWN,tin woodlawn,name
+Malpedia,APT33,APT33,APT 33,apt 33,name
+Malpedia,APT33,APT33,APT33,apt33,name
+Malpedia,APT33,APT33,ATK35,atk35,name
+Malpedia,APT33,APT33,BLEAK ION,bleak ion,name
+Malpedia,APT33,APT33,COBALT TRINITY,cobalt trinity,name
+Malpedia,APT33,APT33,Elfin,elfin,name
+Malpedia,APT33,APT33,G0064,g0064,mitre_external_id
+Malpedia,APT33,APT33,HOLMIUM,holmium,name
+Malpedia,APT33,APT33,MAGNALLIUM,magnallium,name
+Malpedia,APT33,APT33,Peach Sandstorm,peach sandstorm,name
+Malpedia,APT33,APT33,Refined Kitten,refined kitten,name
+Malpedia,APT33,APT33,TA451,ta451,name
+Malpedia,APT35,APT35,Agent Serpens,agent serpens,name
+Malpedia,APT35,APT35,APT35,apt35,name
+Malpedia,APT35,APT35,Charming Kitten,charming kitten,name
+Malpedia,APT35,APT35,COBALT MIRAGE,cobalt mirage,name
+Malpedia,APT35,APT35,G0059,g0059,mitre_external_id
+Malpedia,APT35,APT35,Magic Hound,magic hound,name
+Malpedia,APT35,APT35,Mint Sandstorm,mint sandstorm,name
+Malpedia,APT35,APT35,Newscaster,newscaster,name
+Malpedia,APT35,APT35,Newscaster Team,newscaster team,name
+Malpedia,APT35,APT35,Parastoo,parastoo,name
+Malpedia,APT35,APT35,Phosphorus,phosphorus,name
+Malpedia,APT35,APT35,RICH ION,rich ion,name
+Malpedia,APT35,APT35,TunnelVision,tunnelvision,name
+Malpedia,APT37,APT37,APT 37,apt 37,name
+Malpedia,APT37,APT37,APT-C-28,apt-c-28,name
+Malpedia,APT37,APT37,APT37,apt37,name
+Malpedia,APT37,APT37,ATK4,atk4,name
+Malpedia,APT37,APT37,G0067,g0067,mitre_external_id
+Malpedia,APT37,APT37,Group 123,group 123,name
+Malpedia,APT37,APT37,Group123,group123,name
+Malpedia,APT37,APT37,InkySquid,inkysquid,name
+Malpedia,APT37,APT37,Moldy Pisces,moldy pisces,name
+Malpedia,APT37,APT37,Operation Daybreak,operation daybreak,name
+Malpedia,APT37,APT37,Operation Erebus,operation erebus,name
+Malpedia,APT37,APT37,PLAIN NEPTUNE,plain neptune,name
+Malpedia,APT37,APT37,Reaper,reaper,name
+Malpedia,APT37,APT37,Reaper Group,reaper group,name
+Malpedia,APT37,APT37,Red Eyes,red eyes,name
+Malpedia,APT37,APT37,Ricochet Chollima,ricochet chollima,name
+Malpedia,APT37,APT37,ScarCruft,scarcruft,name
+Malpedia,APT37,APT37,Venus 121,venus 121,name
+Malpedia,APT39,APT39,APT39,apt39,name
+Malpedia,APT39,APT39,Burgundy Sandstorm,burgundy sandstorm,name
+Malpedia,APT39,APT39,Chafer,chafer,name
+Malpedia,APT39,APT39,CINDER ION,cinder ion,name
+Malpedia,APT39,APT39,COBALT HICKMAN,cobalt hickman,name
+Malpedia,APT39,APT39,G0087,g0087,mitre_external_id
+Malpedia,APT39,APT39,ITG07,itg07,name
+Malpedia,APT39,APT39,Radio Serpens,radio serpens,name
+Malpedia,APT39,APT39,REMIX KITTEN,remix kitten,name
+Malpedia,APT39,APT39,TA454,ta454,name
+Malpedia,APT4,APT4,APT4,apt4,name
+Malpedia,APT4,APT4,BRONZE EDISON,bronze edison,name
+Malpedia,APT4,APT4,MAVERICK PANDA,maverick panda,name
+Malpedia,APT4,APT4,PLA Navy,pla navy,name
+Malpedia,APT4,APT4,Salmon Typhoon,salmon typhoon,name
+Malpedia,APT4,APT4,SODIUM,sodium,name
+Malpedia,APT40,APT40,APT40,apt40,name
+Malpedia,APT40,APT40,ATK29,atk29,name
+Malpedia,APT40,APT40,BRONZE MOHAWK,bronze mohawk,name
+Malpedia,APT40,APT40,Feverdream,feverdream,name
+Malpedia,APT40,APT40,G0065,g0065,mitre_external_id
+Malpedia,APT40,APT40,GADOLINIUM,gadolinium,name
+Malpedia,APT40,APT40,Gingham Typhoon,gingham typhoon,name
+Malpedia,APT40,APT40,ISLAND CASTLE,island castle,name
+Malpedia,APT40,APT40,ISLANDDREAMS,islanddreams,name
+Malpedia,APT40,APT40,ITG09,itg09,name
+Malpedia,APT40,APT40,JJDoor,jjdoor,name
+Malpedia,APT40,APT40,KRYPTONITE PANDA,kryptonite panda,name
+Malpedia,APT40,APT40,Leviathan,leviathan,name
+Malpedia,APT40,APT40,MUDCARP,mudcarp,name
+Malpedia,APT40,APT40,Red Ladon,red ladon,name
+Malpedia,APT40,APT40,TA423,ta423,name
+Malpedia,APT40,APT40,TEMP.Jumper,temp.jumper,name
+Malpedia,APT40,APT40,TEMP.Periscope,temp.periscope,name
+Malpedia,APT41,APT41,Amoeba,amoeba,name
+Malpedia,APT41,APT41,APT41,apt41,name
+Malpedia,APT41,APT41,BARIUM,barium,name
+Malpedia,APT41,APT41,Blackfly,blackfly,name
+Malpedia,APT41,APT41,Brass Typhoon,brass typhoon,name
+Malpedia,APT41,APT41,BRONZE ATLAS,bronze atlas,name
+Malpedia,APT41,APT41,BRONZE EXPORT,bronze export,name
+Malpedia,APT41,APT41,Double Dragon,double dragon,name
+Malpedia,APT41,APT41,Earth Baku,earth baku,name
+Malpedia,APT41,APT41,G0044,g0044,mitre_external_id
+Malpedia,APT41,APT41,G0096,g0096,mitre_external_id
+Malpedia,APT41,APT41,Grayfly,grayfly,name
+Malpedia,APT41,APT41,HOODOO,hoodoo,name
+Malpedia,APT41,APT41,LEAD,lead,name
+Malpedia,APT41,APT41,Leopard Typhoon,leopard typhoon,name
+Malpedia,APT41,APT41,Red Kelpie,red kelpie,name
+Malpedia,APT41,APT41,SPIRE CASTLE,spire castle,name
+Malpedia,APT41,APT41,TA415,ta415,name
+Malpedia,APT41,APT41,TG-2633,tg-2633,name
+Malpedia,APT41,APT41,WICKED PANDA,wicked panda,name
+Malpedia,APT41,APT41,WICKED SPIDER,wicked spider,name
+Malpedia,APT41,APT41,Winnti,winnti,name
+Malpedia,APT42,APT42,APT42,apt42,name
+Malpedia,APT42,APT42,CALANQUE,calanque,name
+Malpedia,APT42,APT42,CALANQUE ION,calanque ion,name
+Malpedia,APT42,APT42,UNC788,unc788,name
+Malpedia,APT43,APT43,APT43,apt43,name
+Malpedia,APT45,APT45,APT45,apt45,name
+Malpedia,APT45,APT45,GRASS NEPTUNE,grass neptune,name
+Malpedia,APT5,APT5,APT5,apt5,name
+Malpedia,APT5,APT5,ATG48,atg48,name
+Malpedia,APT5,APT5,Auriga,auriga,name
+Malpedia,APT5,APT5,Backdoor-DPD,backdoor-dpd,name
+Malpedia,APT5,APT5,BASALT CASTLE,basalt castle,name
+Malpedia,APT5,APT5,Bottle,bottle,name
+Malpedia,APT5,APT5,BRONZE FLEETWOOD,bronze fleetwood,name
+Malpedia,APT5,APT5,COVENANT,covenant,name
+Malpedia,APT5,APT5,CYSERVICE,cyservice,name
+Malpedia,APT5,APT5,KEYHOLE PANDA,keyhole panda,name
+Malpedia,APT5,APT5,MANGANESE,manganese,name
+Malpedia,APT5,APT5,Mulberry Typhoon,mulberry typhoon,name
+Malpedia,APT5,APT5,Poisoned Flight,poisoned flight,name
+Malpedia,APT5,APT5,Red Horus,red horus,name
+Malpedia,APT5,APT5,Red Naga,red naga,name
+Malpedia,APT5,APT5,TABCTENG,tabcteng,name
+Malpedia,APT5,APT5,TEMP.Bottle,temp.bottle,name
+Malpedia,APT5,APT5,TG-2754,tg-2754,name
+Malpedia,APT6,APT6,1.php Group,1.php group,name
+Malpedia,APT6,APT6,APT6,apt6,name
+Malpedia,APT73,APT73,APT73,apt73,name
+Malpedia,APT73,APT73,Eraleig,eraleig,name
+Malpedia,APT9,APT9,APT9,apt9,name
+Malpedia,APT9,APT9,Group 27,group 27,name
+Malpedia,APT9,APT9,NIGHTSHADE PANDA,nightshade panda,name
+Malpedia,APT9,APT9,Red Pegasus,red pegasus,name
+Malpedia,APTIran,APTIran,APTIran,aptiran,name
+Malpedia,ArcaneDoor,ArcaneDoor,ArcaneDoor,arcanedoor,name
+Malpedia,AridViper,AridViper,APT-C-23,apt-c-23,name
+Malpedia,AridViper,AridViper,Arid Viper,arid viper,name
+Malpedia,AridViper,AridViper,AridViper,aridviper,name
+Malpedia,AridViper,AridViper,Bearded Barbie,bearded barbie,name
+Malpedia,AridViper,AridViper,Desert Falcon,desert falcon,name
+Malpedia,AridViper,AridViper,Two-tailed Scorpion,two-tailed scorpion,name
+Malpedia,Armored Likho,Armored Likho,Armored Likho,armored likho,name
+Malpedia,Armored Likho,Armored Likho,Eagle Werewolf,eagle werewolf,name
+Malpedia,Aslan Neferler Tim,Aslan Neferler Tim,Aslan Neferler Tim,aslan neferler tim,name
+Malpedia,Aslan Neferler Tim,Aslan Neferler Tim,Lion Soldiers Team,lion soldiers team,name
+Malpedia,Aslan Neferler Tim,Aslan Neferler Tim,Phantom Turk,phantom turk,name
+Malpedia,Asnarök,Asnarök,Asnarök,asnarök,name
+Malpedia,Asnarök,Asnarök,Personal Panda,personal panda,name
+Malpedia,AtlasCross,AtlasCross,AtlasCross,atlascross,name
+Malpedia,Attor,Attor,Attor,attor,name
+Malpedia,Avivore,Avivore,Avivore,avivore,name
+Malpedia,Awaken Likho,Awaken Likho,Awaken Likho,awaken likho,name
+Malpedia,Awaken Likho,Awaken Likho,Core Werewolf,core werewolf,name
+Malpedia,Ayyıldız Tim,Ayyıldız Tim,Ayyıldız Tim,ayyıldız tim,name
+Malpedia,Ayyıldız Tim,Ayyıldız Tim,Crescent and Star,crescent and star,name
+Malpedia,AzzaSec,AzzaSec,AzzaSec,azzasec,name
+Malpedia,BackdoorDiplomacy,BackdoorDiplomacy,BackDip,backdip,name
+Malpedia,BackdoorDiplomacy,BackdoorDiplomacy,BackdoorDiplomacy,backdoordiplomacy,name
+Malpedia,BackdoorDiplomacy,BackdoorDiplomacy,CloudComputating,cloudcomputating,name
+Malpedia,BackdoorDiplomacy,BackdoorDiplomacy,Quarian,quarian,name
+Malpedia,BadRory,BadRory,BadRory,badrory,name
+Malpedia,Bahamut,Bahamut,Bahamut,bahamut,name
+Malpedia,BAMBOO SPIDER,BAMBOO SPIDER,BAMBOO SPIDER,bamboo spider,name
+Malpedia,BANISHED KITTEN,BANISHED KITTEN,BANISHED KITTEN,banished kitten,name
+Malpedia,BANISHED KITTEN,BANISHED KITTEN,DUNE,dune,name
+Malpedia,BANISHED KITTEN,BANISHED KITTEN,Red Sandstorm,red sandstorm,name
+Malpedia,BANISHED KITTEN,BANISHED KITTEN,Storm-0842,storm-0842,name
+Malpedia,BatShadow,BatShadow,BatShadow,batshadow,name
+Malpedia,BazarCall,BazarCall,BazaCall,bazacall,name
+Malpedia,BazarCall,BazarCall,BazarCall,bazarcall,name
+Malpedia,BazarCall,BazarCall,BazzarCall,bazzarcall,name
+Malpedia,Bearlyfy,Bearlyfy,Bearlyfy,bearlyfy,name
+Malpedia,Bearlyfy,Bearlyfy,Labubu,labubu,name
+Malpedia,Beijing Group,Beijing Group,Beijing Group,beijing group,name
+Malpedia,Beijing Group,Beijing Group,Elderwood,elderwood,name
+Malpedia,Beijing Group,Beijing Group,Elderwood Gang,elderwood gang,name
+Malpedia,Beijing Group,Beijing Group,G0066,g0066,mitre_external_id
+Malpedia,Beijing Group,Beijing Group,SIG22,sig22,name
+Malpedia,Beijing Group,Beijing Group,SNEAKY PANDA,sneaky panda,name
+Malpedia,BelialDemon,BelialDemon,BelialDemon,belialdemon,name
+Malpedia,BelialDemon,BelialDemon,Matanbuchus,matanbuchus,name
+Malpedia,Belsen Group,Belsen Group,Belsen Group,belsen group,name
+Malpedia,BiBiGun,BiBiGun,BiBiGun,bibigun,name
+Malpedia,BIG PANDA,BIG PANDA,BIG PANDA,big panda,name
+Malpedia,Bignosa,Bignosa,Bignosa,bignosa,name
+Malpedia,BITWISE SPIDER,BITWISE SPIDER,BITWISE SPIDER,bitwise spider,name
+Malpedia,Blackatom,Blackatom,Blackatom,blackatom,name
+Malpedia,Blackgear,Blackgear,Blackgear,blackgear,name
+Malpedia,Blackgear,Blackgear,Comnie,comnie,name
+Malpedia,Blackgear,Blackgear,Topgear,topgear,name
+Malpedia,BlackJack,BlackJack,BlackJack,blackjack,name
+Malpedia,BlackMaskers,BlackMaskers,BlackMaskers,blackmaskers,name
+Malpedia,BlackMaskers,BlackMaskers,BlackMaskers Team,blackmaskers team,name
+Malpedia,Blackmeta,Blackmeta,Blackmeta,blackmeta,name
+Malpedia,Blackmeta,Blackmeta,SN Blackmeta,sn blackmeta,name
+Malpedia,BlackOasis,BlackOasis,BlackOasis,blackoasis,name
+Malpedia,BlackOasis,BlackOasis,G0063,g0063,mitre_external_id
+Malpedia,Blacktail,Blacktail,Blacktail,blacktail,name
+Malpedia,BlackTech,BlackTech,BlackTech,blacktech,name
+Malpedia,BlackTech,BlackTech,Canary Typhoon,canary typhoon,name
+Malpedia,BlackTech,BlackTech,CAVERN CASTLE,cavern castle,name
+Malpedia,BlackTech,BlackTech,CIRCUIT PANDA,circuit panda,name
+Malpedia,BlackTech,BlackTech,Earth Hundun,earth hundun,name
+Malpedia,BlackTech,BlackTech,G0098,g0098,mitre_external_id
+Malpedia,BlackTech,BlackTech,HUAPI,huapi,name
+Malpedia,BlackTech,BlackTech,Manga Taurus,manga taurus,name
+Malpedia,BlackTech,BlackTech,Mobwork,mobwork,name
+Malpedia,BlackTech,BlackTech,Palmerworm,palmerworm,name
+Malpedia,BlackTech,BlackTech,Red Djinn,red djinn,name
+Malpedia,BlackTech,BlackTech,T-APT-03,t-apt-03,name
+Malpedia,BlackTech,BlackTech,Temp.Overboard,temp.overboard,name
+Malpedia,Blackwood,Blackwood,Blackwood,blackwood,name
+Malpedia,BladedFeline,BladedFeline,BladedFeline,bladedfeline,name
+Malpedia,BladeHawk,BladeHawk,BladeHawk,bladehawk,name
+Malpedia,Blue Termite,Blue Termite,Blue Termite,blue termite,name
+Malpedia,Blue Termite,Blue Termite,Cloudy Omega,cloudy omega,name
+Malpedia,Blue Termite,Blue Termite,Emdivi,emdivi,name
+Malpedia,Blue Tsunami,Blue Tsunami,Black Cube,black cube,name
+Malpedia,Blue Tsunami,Blue Tsunami,Blue Tsunami,blue tsunami,name
+Malpedia,BlueBottle,BlueBottle,BlueBottle,bluebottle,name
+Malpedia,BlueHornet,BlueHornet,AgainstTheWest,againstthewest,name
+Malpedia,BlueHornet,BlueHornet,APT49,apt49,name
+Malpedia,BlueHornet,BlueHornet,BlueHornet,bluehornet,name
+Malpedia,Bohrium,Bohrium,Bohrium,bohrium,name
+Malpedia,Bohrium,Bohrium,IMPERIAL KITTEN,imperial kitten,name
+Malpedia,Bohrium,Bohrium,Smoke Sandstorm,smoke sandstorm,name
+Malpedia,Bondnet,Bondnet,Bondnet,bondnet,name
+Malpedia,Booba Project,Booba Project,Booba Project,booba project,name
+Malpedia,Boolka,Boolka,Boolka,boolka,name
+Malpedia,BOSON SPIDER,BOSON SPIDER,BOSON SPIDER,boson spider,name
+Malpedia,BOSS SPIDER,BOSS SPIDER,BOSS SPIDER,boss spider,name
+Malpedia,BOSS SPIDER,BOSS SPIDER,GOLD LOWELL,gold lowell,name
+Malpedia,Boulder Bear,Boulder Bear,Boulder Bear,boulder bear,name
+Malpedia,BrazenBamboo,BrazenBamboo,BrazenBamboo,brazenbamboo,name
+Malpedia,BreachLaboratory,BreachLaboratory,BreachLaboratory,breachlaboratory,name
+Malpedia,BRONZE EDGEWOOD,BRONZE EDGEWOOD,BRONZE EDGEWOOD,bronze edgewood,name
+Malpedia,BRONZE EDGEWOOD,BRONZE EDGEWOOD,Red Hariasa,red hariasa,name
+Malpedia,BRONZE HIGHLAND,BRONZE HIGHLAND,BRONZE HIGHLAND,bronze highland,name
+Malpedia,BRONZE HIGHLAND,BRONZE HIGHLAND,Daggerfly,daggerfly,name
+Malpedia,BRONZE HIGHLAND,BRONZE HIGHLAND,Evasive Panda,evasive panda,name
+Malpedia,BRONZE SPIRAL,BRONZE SPIRAL,BRONZE SPIRAL,bronze spiral,name
+Malpedia,BRONZE SPRING,BRONZE SPRING,BRONZE SPRING,bronze spring,name
+Malpedia,BRONZE SPRING,BRONZE SPRING,UNC302,unc302,name
+Malpedia,BRONZE STARLIGHT,BRONZE STARLIGHT,BRONZE STARLIGHT,bronze starlight,name
+Malpedia,BRONZE STARLIGHT,BRONZE STARLIGHT,Cinnamon Tempest,cinnamon tempest,name
+Malpedia,BRONZE STARLIGHT,BRONZE STARLIGHT,DEV-0401,dev-0401,name
+Malpedia,BRONZE STARLIGHT,BRONZE STARLIGHT,Emperor Dragonfly,emperor dragonfly,name
+Malpedia,BRONZE STARLIGHT,BRONZE STARLIGHT,HighGround,highground,name
+Malpedia,BRONZE STARLIGHT,BRONZE STARLIGHT,SLIME34,slime34,name
+Malpedia,BRONZE VAPOR,BRONZE VAPOR,BRONZE VAPOR,bronze vapor,name
+Malpedia,Budminer,Budminer,Budminer,budminer,name
+Malpedia,Budminer,Budminer,Budminer cyberespionage group,budminer cyberespionage group,name
+Malpedia,BuhTrap,BuhTrap,BuhTrap,buhtrap,name
+Malpedia,ByteToBreach,ByteToBreach,ByteToBreach,bytetobreach,name
+Malpedia,Cadelle,Cadelle,Cadelle,cadelle,name
+Malpedia,Caliente Bandits,Caliente Bandits,Caliente Bandits,caliente bandits,name
+Malpedia,Caliente Bandits,Caliente Bandits,TA2721,ta2721,name
+Malpedia,Callisto,Callisto,Blue Callisto,blue callisto,name
+Malpedia,Callisto,Callisto,BlueCharlie,bluecharlie,name
+Malpedia,Callisto,Callisto,Callisto,callisto,name
+Malpedia,Callisto,Callisto,Callisto Group,callisto group,name
+Malpedia,Callisto,Callisto,COLD RELIC,cold relic,name
+Malpedia,Callisto,Callisto,COLDRIVER,coldriver,name
+Malpedia,Callisto,Callisto,GOSSAMER BEAR,gossamer bear,name
+Malpedia,Callisto,Callisto,IRON FRONTIER,iron frontier,name
+Malpedia,Callisto,Callisto,Reuse Team,reuse team,name
+Malpedia,Callisto,Callisto,SEABORGIUM,seaborgium,name
+Malpedia,Callisto,Callisto,Star Blizzard,star blizzard,name
+Malpedia,Callisto,Callisto,TA446,ta446,name
+Malpedia,Callisto,Callisto,TAG-53,tag-53,name
+Malpedia,Callisto,Callisto,UNC4057,unc4057,name
+Malpedia,Calypso,Calypso,BRONZE MEDLEY,bronze medley,name
+Malpedia,Calypso,Calypso,Calypso,calypso,name
+Malpedia,Calypso,Calypso,Red Lamassu,red lamassu,name
+Malpedia,Camaro Dragon,Camaro Dragon,Camaro Dragon,camaro dragon,name
+Malpedia,Caracal Kitten,Caracal Kitten,APT-Q-58,apt-q-58,name
+Malpedia,Caracal Kitten,Caracal Kitten,Caracal Kitten,caracal kitten,name
+Malpedia,Caramel Tsunami,Caramel Tsunami,Candiru,candiru,name
+Malpedia,Caramel Tsunami,Caramel Tsunami,Caramel Tsunami,caramel tsunami,name
+Malpedia,Caramel Tsunami,Caramel Tsunami,SOURGUM,sourgum,name
+Malpedia,Carderbee,Carderbee,Carderbee,carderbee,name
+Malpedia,CardinalLizard,CardinalLizard,CardinalLizard,cardinallizard,name
+Malpedia,Careto,Careto,Careto,careto,name
+Malpedia,Careto,Careto,Mask,mask,name
+Malpedia,Careto,Careto,The Mask,the mask,name
+Malpedia,Careto,Careto,Ugly Face,ugly face,name
+Malpedia,Carmine Tsunami,Carmine Tsunami,Carmine Tsunami,carmine tsunami,name
+Malpedia,Carmine Tsunami,Carmine Tsunami,DEV-0196,dev-0196,name
+Malpedia,Carmine Tsunami,Carmine Tsunami,QuaDream,quadream,name
+Malpedia,CashRewindo,CashRewindo,CashRewindo,cashrewindo,name
+Malpedia,Cavern Manticore,Cavern Manticore,Cavern Manticore,cavern manticore,name
+Malpedia,CeranaKeeper,CeranaKeeper,CeranaKeeper,ceranakeeper,name
+Malpedia,ChainedShark,ChainedShark,Actor240820,actor240820,name
+Malpedia,ChainedShark,ChainedShark,ChainedShark,chainedshark,name
+Malpedia,Chamelgang,Chamelgang,CamoFei,camofei,name
+Malpedia,Chamelgang,Chamelgang,Chamelgang,chamelgang,name
+Malpedia,Charming Kitten,Charming Kitten,APT35,apt35,name
+Malpedia,Charming Kitten,Charming Kitten,Charming Kitten,charming kitten,name
+Malpedia,Charming Kitten,Charming Kitten,CharmingCypress,charmingcypress,name
+Malpedia,Charming Kitten,Charming Kitten,G0058,g0058,mitre_external_id
+Malpedia,Charming Kitten,Charming Kitten,Group 83,group 83,name
+Malpedia,Charming Kitten,Charming Kitten,iKittens,ikittens,name
+Malpedia,Charming Kitten,Charming Kitten,Mint Sandstorm,mint sandstorm,name
+Malpedia,Charming Kitten,Charming Kitten,NewsBeef,newsbeef,name
+Malpedia,Charming Kitten,Charming Kitten,Newscaster,newscaster,name
+Malpedia,Charming Kitten,Charming Kitten,Parastoo,parastoo,name
+Malpedia,Charming Kitten,Charming Kitten,PHOSPHORUS,phosphorus,name
+Malpedia,Chaya_004,Chaya_004,Chaya_004,chaya_004,name
+Malpedia,Chernovite,Chernovite,Chernovite,chernovite,name
+Malpedia,Chronus Group,Chronus Group,Chronus Group,chronus group,name
+Malpedia,CHRYSENE,CHRYSENE,APT34,apt34,name
+Malpedia,CHRYSENE,CHRYSENE,CHRYSENE,chrysene,name
+Malpedia,CHRYSENE,CHRYSENE,Cobalt Gypsy,cobalt gypsy,name
+Malpedia,CHRYSENE,CHRYSENE,Crambus,crambus,name
+Malpedia,CHRYSENE,CHRYSENE,EUROPIUM,europium,name
+Malpedia,CHRYSENE,CHRYSENE,Greenbug,greenbug,name
+Malpedia,CHRYSENE,CHRYSENE,Hazel Sandstorm,hazel sandstorm,name
+Malpedia,CHRYSENE,CHRYSENE,HELIX KITTEN,helix kitten,name
+Malpedia,CHRYSENE,CHRYSENE,OilRig,oilrig,name
+Malpedia,CiberInteligenciaSV,CiberInteligenciaSV,CiberInteligenciaSV,ciberinteligenciasv,name
+Malpedia,CIRCUS SPIDER,CIRCUS SPIDER,CIRCUS SPIDER,circus spider,name
+Malpedia,CL-STA-0043,CL-STA-0043,CL-STA-0043,cl-sta-0043,name
+Malpedia,CL-STA-0043,CL-STA-0043,Phantom Taurus,phantom taurus,name
+Malpedia,CL-STA-0043,CL-STA-0043,TGR-STA-0043,tgr-sta-0043,name
+Malpedia,CL-STA-0048,CL-STA-0048,CL STA 0048,cl sta 0048,name
+Malpedia,CL-STA-0048,CL-STA-0048,CL-STA-0048,cl-sta-0048,name
+Malpedia,CL-STA-1009,CL-STA-1009,CL-STA-1009,cl-sta-1009,name
+Malpedia,CL-STA-1020,CL-STA-1020,CL-STA-1020,cl-sta-1020,name
+Malpedia,CL-STA-1087,CL-STA-1087,CL-STA-1087,cl-sta-1087,name
+Malpedia,CL-UNK-1068,CL-UNK-1068,CL-UNK-1068,cl-unk-1068,name
+Malpedia,Cleaver,Cleaver,Alibaba,alibaba,name
+Malpedia,Cleaver,Cleaver,APT34,apt34,name
+Malpedia,Cleaver,Cleaver,Cleaver,cleaver,name
+Malpedia,Cleaver,Cleaver,Cobalt Gypsy,cobalt gypsy,name
+Malpedia,Cleaver,Cleaver,Crambus,crambus,name
+Malpedia,Cleaver,Cleaver,EUROPIUM,europium,name
+Malpedia,Cleaver,Cleaver,G0003,g0003,mitre_external_id
+Malpedia,Cleaver,Cleaver,Hazel Sandstorm,hazel sandstorm,name
+Malpedia,Cleaver,Cleaver,HELIX KITTEN,helix kitten,name
+Malpedia,Cleaver,Cleaver,OilRig,oilrig,name
+Malpedia,Cleaver,Cleaver,Op Cleaver,op cleaver,name
+Malpedia,Cleaver,Cleaver,Operation Cleaver,operation cleaver,name
+Malpedia,Cleaver,Cleaver,Tarh Andishan,tarh andishan,name
+Malpedia,Cleaver,Cleaver,TG-2889,tg-2889,name
+Malpedia,Clever Kitten,Clever Kitten,Clever Kitten,clever kitten,name
+Malpedia,Clever Kitten,Clever Kitten,Group 41,group 41,name
+Malpedia,CLOCKWORK SPIDER,CLOCKWORK SPIDER,CLOCKWORK SPIDER,clockwork spider,name
+Malpedia,CloudSorcerer,CloudSorcerer,CloudSorcerer,cloudsorcerer,name
+Malpedia,Cobalt,Cobalt,Cobalt,cobalt,name
+Malpedia,Cobalt,Cobalt,Cobalt Gang,cobalt gang,name
+Malpedia,Cobalt,Cobalt,Cobalt Group,cobalt group,name
+Malpedia,Cobalt,Cobalt,COBALT SPIDER,cobalt spider,name
+Malpedia,Cobalt,Cobalt,G0080,g0080,mitre_external_id
+Malpedia,Cobalt,Cobalt,GOLD KINGSWOOD,gold kingswood,name
+Malpedia,Cobalt,Cobalt,Mule Libra,mule libra,name
+Malpedia,COBALT JUNO,COBALT JUNO,APT-C-38 (QiAnXin),apt-c-38 (qianxin),name
+Malpedia,COBALT JUNO,COBALT JUNO,COBALT JUNO,cobalt juno,name
+Malpedia,COBALT JUNO,COBALT JUNO,SABER LION,saber lion,name
+Malpedia,COBALT JUNO,COBALT JUNO,TG-2884 (SCWX CTU),tg-2884 (scwx ctu),name
+Malpedia,COBALT KATANA,COBALT KATANA,COBALT KATANA,cobalt katana,name
+Malpedia,COBALT KATANA,COBALT KATANA,Hive0081 (IBM),hive0081 (ibm),name
+Malpedia,COBALT KATANA,COBALT KATANA,Hunter Serpens,hunter serpens,name
+Malpedia,COBALT KATANA,COBALT KATANA,SectorD01 (NHSC),sectord01 (nhsc),name
+Malpedia,COBALT KATANA,COBALT KATANA,xHunt campaign (Palo Alto),xhunt campaign (palo alto),name
+Malpedia,Codefinger,Codefinger,Codefinger,codefinger,name
+Malpedia,Coinbase Cartel,Coinbase Cartel,Coinbase Cartel,coinbase cartel,name
+Malpedia,Cold River,Cold River,Cold River,cold river,name
+Malpedia,Cold River,Cold River,Nahr el bared,nahr el bared,name
+Malpedia,Cold River,Cold River,Nahr Elbard,nahr elbard,name
+Malpedia,ComicForm,ComicForm,ComicForm,comicform,name
+Malpedia,Common Raven,Common Raven,Common Raven,common raven,name
+Malpedia,Common Raven,Common Raven,DESKTOP-GROUP,desktop-group,name
+Malpedia,Common Raven,Common Raven,NXSMS,nxsms,name
+Malpedia,Common Raven,Common Raven,OPERA1ER,opera1er,name
+Malpedia,Conference Crew,Conference Crew,CONFERENCE CASTLE,conference castle,name
+Malpedia,Conference Crew,Conference Crew,Conference Crew,conference crew,name
+Malpedia,Confucious,Confucious,Confucious,confucious,name
+Malpedia,Conquerors Electronic Army,Conquerors Electronic Army,Conquerors Electronic Army,conquerors electronic army,name
+Malpedia,Contagious Interview,Contagious Interview,Contagious Interview,contagious interview,name
+Malpedia,Copy-Paste,Copy-Paste,Copy-Paste,copy-paste,name
+Malpedia,CopyKittens,CopyKittens,CopyKittens,copykittens,name
+Malpedia,CopyKittens,CopyKittens,G0052,g0052,mitre_external_id
+Malpedia,CopyKittens,CopyKittens,Slayer Kitten,slayer kitten,name
+Malpedia,CoralRaider,CoralRaider,CoralRaider,coralraider,name
+Malpedia,Corsair Jackal,Corsair Jackal,Corsair Jackal,corsair jackal,name
+Malpedia,Corsair Jackal,Corsair Jackal,TunisianCyberArmy,tunisiancyberarmy,name
+Malpedia,Cosmic Lynx,Cosmic Lynx,Cosmic Lynx,cosmic lynx,name
+Malpedia,CosmicBeetle,CosmicBeetle,CosmicBeetle,cosmicbeetle,name
+Malpedia,CostaRicto,CostaRicto,CostaRicto,costaricto,name
+Malpedia,Cotton Sandstorm,Cotton Sandstorm,Cotton Sandstorm,cotton sandstorm,name
+Malpedia,Cotton Sandstorm,Cotton Sandstorm,Emennet Pasargad,emennet pasargad,name
+Malpedia,Cotton Sandstorm,Cotton Sandstorm,HAYWIRE KITTEN,haywire kitten,name
+Malpedia,Cotton Sandstorm,Cotton Sandstorm,Holy Souls,holy souls,name
+Malpedia,Cotton Sandstorm,Cotton Sandstorm,MARNANBRIDGE,marnanbridge,name
+Malpedia,Cotton Sandstorm,Cotton Sandstorm,NEPTUNIUM,neptunium,name
+Malpedia,CoughingDown,CoughingDown,CoughingDown,coughingdown,name
+Malpedia,Crimson Collective,Crimson Collective,Crimson Collective,crimson collective,name
+Malpedia,CryptoChameleon,CryptoChameleon,CryptoChameleon,cryptochameleon,name
+Malpedia,CryptoChameleon,CryptoChameleon,UNC5356,unc5356,name
+Malpedia,CRYSTALRAY,CRYSTALRAY,CRYSTALRAY,crystalray,name
+Malpedia,Cuboid Sandstorm,Cuboid Sandstorm,Cuboid Sandstorm,cuboid sandstorm,name
+Malpedia,Cuboid Sandstorm,Cuboid Sandstorm,DEV-0228,dev-0228,name
+Malpedia,Curious Gorge,Curious Gorge,Curious Gorge,curious gorge,name
+Malpedia,Curious Gorge,Curious Gorge,UNC3742,unc3742,name
+Malpedia,Curly COMrades,Curly COMrades,Curly COMrades,curly comrades,name
+Malpedia,Cutting Kitten,Cutting Kitten,Cutting Kitten,cutting kitten,name
+Malpedia,Cutting Kitten,Cutting Kitten,ITsecTeam,itsecteam,name
+Malpedia,Cyber Alliance,Cyber Alliance,Cyber Alliance,cyber alliance,name
+Malpedia,Cyber Army of Russia Reborn,Cyber Army of Russia Reborn,Cyber Army of Russia Reborn,cyber army of russia reborn,name
+Malpedia,Cyber Av3ngers,Cyber Av3ngers,Cyber Av3ngers,cyber av3ngers,name
+Malpedia,Cyber Av3ngers,Cyber Av3ngers,CyberAv3ngers,cyberav3ngers,name
+Malpedia,Cyber Av3ngers,Cyber Av3ngers,Shahid Kaveh Group,shahid kaveh group,name
+Malpedia,Cyber Berkut,Cyber Berkut,Cyber Berkut,cyber berkut,name
+Malpedia,Cyber Caliphate Army,Cyber Caliphate Army,CCA,cca,name
+Malpedia,Cyber Caliphate Army,Cyber Caliphate Army,Cyber Caliphate Army,cyber caliphate army,name
+Malpedia,Cyber Caliphate Army,Cyber Caliphate Army,CyberCaliphate,cybercaliphate,name
+Malpedia,Cyber Caliphate Army,Cyber Caliphate Army,Islamic State Hacking Division,islamic state hacking division,name
+Malpedia,Cyber Caliphate Army,Cyber Caliphate Army,United Cyber Caliphate,united cyber caliphate,name
+Malpedia,Cyber Caliphate Army,Cyber Caliphate Army,UUC,uuc,name
+Malpedia,Cyber fighters of Izz Ad-Din Al Qassam,Cyber fighters of Izz Ad-Din Al Qassam,Cyber fighters of Izz Ad-Din Al Qassam,cyber fighters of izz ad-din al qassam,name
+Malpedia,Cyber fighters of Izz Ad-Din Al Qassam,Cyber fighters of Izz Ad-Din Al Qassam,Fraternal Jackal,fraternal jackal,name
+Malpedia,Cyber Islamic Resistance,Cyber Islamic Resistance,Cyber Islamic Resistance,cyber islamic resistance,name
+Malpedia,Cyber Partisans,Cyber Partisans,Cyber Partisans,cyber partisans,name
+Malpedia,Cyber Serp,Cyber Serp,Cyber Serp,cyber serp,name
+Malpedia,Cyber Serp,Cyber Serp,UAC-0255,uac-0255,name
+Malpedia,Cyber Toufan,Cyber Toufan,Cyber Toufan,cyber toufan,name
+Malpedia,Cyber.Anarchy.Squad,Cyber.Anarchy.Squad,Cyber Anarchy Squad,cyber anarchy squad,name
+Malpedia,Cyber.Anarchy.Squad,Cyber.Anarchy.Squad,Cyber.Anarchy.Squad,cyber.anarchy.squad,name
+Malpedia,CyberNiggers,CyberNiggers,CyberNiggers,cyberniggers,name
+Malpedia,DAGGER PANDA,DAGGER PANDA,DAGGER PANDA,dagger panda,name
+Malpedia,DAGGER PANDA,DAGGER PANDA,IceFog,icefog,name
+Malpedia,DAGGER PANDA,DAGGER PANDA,PLA Unit 69010,pla unit 69010,name
+Malpedia,DAGGER PANDA,DAGGER PANDA,Red Foxtrot,red foxtrot,name
+Malpedia,DAGGER PANDA,DAGGER PANDA,Red Wendigo,red wendigo,name
+Malpedia,DAGGER PANDA,DAGGER PANDA,RedFoxtrot,redfoxtrot,name
+Malpedia,DAGGER PANDA,DAGGER PANDA,Trident,trident,name
+Malpedia,DAGGER PANDA,DAGGER PANDA,UAT-7290,uat-7290,name
+Malpedia,Daixin Team,Daixin Team,Daixin Team,daixin team,name
+Malpedia,Dalbit,Dalbit,Dalbit,dalbit,name
+Malpedia,Dancing Salome,Dancing Salome,Dancing Salome,dancing salome,name
+Malpedia,DangerousSavanna,DangerousSavanna,DangerousSavanna,dangeroussavanna,name
+Malpedia,Danti,Danti,Danti,danti,name
+Malpedia,Dark Basin,Dark Basin,Dark Basin,dark basin,name
+Malpedia,Dark Caracal,Dark Caracal,Dark Caracal,dark caracal,name
+Malpedia,Dark Caracal,Dark Caracal,G0070,g0070,mitre_external_id
+Malpedia,DarkCasino,DarkCasino,DarkCasino,darkcasino,name
+Malpedia,DarkGaboon,DarkGaboon,DarkGaboon,darkgaboon,name
+Malpedia,DarkGaboon,DarkGaboon,room155,room155,name
+Malpedia,DarkGaboon,DarkGaboon,Vengeful Wolf,vengeful wolf,name
+Malpedia,DarkHotel,DarkHotel,APT-C-06,apt-c-06,name
+Malpedia,DarkHotel,DarkHotel,APT-C-60,apt-c-60,name
+Malpedia,DarkHotel,DarkHotel,ATK52,atk52,name
+Malpedia,DarkHotel,DarkHotel,Dark Hotel,dark hotel,name
+Malpedia,DarkHotel,DarkHotel,DarkHotel,darkhotel,name
+Malpedia,DarkHotel,DarkHotel,DUBNIUM,dubnium,name
+Malpedia,DarkHotel,DarkHotel,Egobot,egobot,name
+Malpedia,DarkHotel,DarkHotel,Fallout Team,fallout team,name
+Malpedia,DarkHotel,DarkHotel,G0012,g0012,mitre_external_id
+Malpedia,DarkHotel,DarkHotel,Karba,karba,name
+Malpedia,DarkHotel,DarkHotel,Luder,luder,name
+Malpedia,DarkHotel,DarkHotel,Nemim,nemim,name
+Malpedia,DarkHotel,DarkHotel,Nemin,nemin,name
+Malpedia,DarkHotel,DarkHotel,PALADIN,paladin,name
+Malpedia,DarkHotel,DarkHotel,Pioneer,pioneer,name
+Malpedia,DarkHotel,DarkHotel,Purple Pygmy,purple pygmy,name
+Malpedia,DarkHotel,DarkHotel,Shadow Crane,shadow crane,name
+Malpedia,DarkHotel,DarkHotel,SIG25,sig25,name
+Malpedia,DarkHotel,DarkHotel,T-APT-02,t-apt-02,name
+Malpedia,DarkHotel,DarkHotel,Tapaoux,tapaoux,name
+Malpedia,DarkHotel,DarkHotel,TEMPLAR,templar,name
+Malpedia,DarkHotel,DarkHotel,TieOnJoe,tieonjoe,name
+Malpedia,DarkHotel,DarkHotel,TUNGSTEN BRIDGE,tungsten bridge,name
+Malpedia,DarkHotel,DarkHotel,Zigzag Hail,zigzag hail,name
+Malpedia,DarkHydrus,DarkHydrus,DarkHydrus,darkhydrus,name
+Malpedia,DarkHydrus,DarkHydrus,G0079,g0079,mitre_external_id
+Malpedia,DarkHydrus,DarkHydrus,LazyMeerkat,lazymeerkat,name
+Malpedia,DarkHydrus,DarkHydrus,Obscure Serpens,obscure serpens,name
+Malpedia,DarkPink,DarkPink,DarkPink,darkpink,name
+Malpedia,DarkPink,DarkPink,Saaiwc,saaiwc,name
+Malpedia,DarkRaaS,DarkRaaS,DarkRaaS,darkraas,name
+Malpedia,DarkSpectre,DarkSpectre,DarkSpectre,darkspectre,name
+Malpedia,DarkVishnya,DarkVishnya,DarkVishnya,darkvishnya,name
+Malpedia,Deadeye Jackal,Deadeye Jackal,Deadeye Jackal,deadeye jackal,name
+Malpedia,Deadeye Jackal,Deadeye Jackal,SEA,sea,name
+Malpedia,Deadeye Jackal,Deadeye Jackal,SyrianElectronicArmy,syrianelectronicarmy,name
+Malpedia,DefrayX,DefrayX,DefrayX,defrayx,name
+Malpedia,DefrayX,DefrayX,Hive0091,hive0091,name
+Malpedia,Denim Tsunami,Denim Tsunami,Denim Tsunami,denim tsunami,name
+Malpedia,Denim Tsunami,Denim Tsunami,DSIRF,dsirf,name
+Malpedia,Denim Tsunami,Denim Tsunami,KNOTWEED,knotweed,name
+Malpedia,Desorden Group,Desorden Group,Desorden Group,desorden group,name
+Malpedia,DEV-0147,DEV-0147,DEV-0147,dev-0147,name
+Malpedia,DEV-0270,DEV-0270,DEV-0270,dev-0270,name
+Malpedia,DEV-0270,DEV-0270,Nemesis Kitten,nemesis kitten,name
+Malpedia,DEV-0270,DEV-0270,Storm-0270,storm-0270,name
+Malpedia,DEV-0569,DEV-0569,DEV-0569,dev-0569,name
+Malpedia,DEV-0569,DEV-0569,Storm-0569,storm-0569,name
+Malpedia,DEV-0586,DEV-0586,Cadet Blizzard,cadet blizzard,name
+Malpedia,DEV-0586,DEV-0586,DEV-0586,dev-0586,name
+Malpedia,DEV-0586,DEV-0586,EMBER BEAR,ember bear,name
+Malpedia,DEV-0586,DEV-0586,Ruinous Ursa,ruinous ursa,name
+Malpedia,DEV-0928,DEV-0928,DEV-0928,dev-0928,name
+Malpedia,DEV-0950,DEV-0950,DEV-0950,dev-0950,name
+Malpedia,DEV-0950,DEV-0950,Lace Tempest,lace tempest,name
+Malpedia,DEV-1028,DEV-1028,DEV-1028,dev-1028,name
+Malpedia,DEXTOROUS SPIDER,DEXTOROUS SPIDER,DEXTOROUS SPIDER,dextorous spider,name
+Malpedia,DiceyF,DiceyF,DiceyF,diceyf,name
+Malpedia,DieNet,DieNet,DieNet,dienet,name
+Malpedia,DieNet,DieNet,Shiite_Harvest,shiite_harvest,name
+Malpedia,DIZZY PANDA,DIZZY PANDA,DIZZY PANDA,dizzy panda,name
+Malpedia,DIZZY PANDA,DIZZY PANDA,LadyBoyle,ladyboyle,name
+Malpedia,DNSpionage,DNSpionage,COBALT EDGEWATER,cobalt edgewater,name
+Malpedia,DNSpionage,DNSpionage,DNSpionage,dnspionage,name
+Malpedia,Domestic Kitten,Domestic Kitten,APT-C-50,apt-c-50,name
+Malpedia,Domestic Kitten,Domestic Kitten,Bouncing Golf,bouncing golf,name
+Malpedia,Domestic Kitten,Domestic Kitten,Domestic Kitten,domestic kitten,name
+Malpedia,DOPPEL SPIDER,DOPPEL SPIDER,DOPPEL SPIDER,doppel spider,name
+Malpedia,DOPPEL SPIDER,DOPPEL SPIDER,GOLD HERON,gold heron,name
+Malpedia,DragonBreath,DragonBreath,"APT-Q-27,","apt-q-27,",name
+Malpedia,DragonBreath,DragonBreath,DragonBreath,dragonbreath,name
+Malpedia,DragonBreath,DragonBreath,Golden Eye Dog,golden eye dog,name
+Malpedia,Dragonbridge,Dragonbridge,Dragonbridge,dragonbridge,name
+Malpedia,Dragonbridge,Dragonbridge,Spamouflage Dragon,spamouflage dragon,name
+Malpedia,DragonForce,DragonForce,DragonForce,dragonforce,name
+Malpedia,DragonOK,DragonOK,BRONZE OVERBROOK,bronze overbrook,name
+Malpedia,DragonOK,DragonOK,DragonOK,dragonok,name
+Malpedia,DragonOK,DragonOK,G0002,g0002,mitre_external_id
+Malpedia,DragonOK,DragonOK,G0017,g0017,mitre_external_id
+Malpedia,DragonOK,DragonOK,Moafee,moafee,name
+Malpedia,DragonOK,DragonOK,Shallow Taurus,shallow taurus,name
+Malpedia,DragonRank,DragonRank,DragonRank,dragonrank,name
+Malpedia,DragonSpark,DragonSpark,DragonSpark,dragonspark,name
+Malpedia,DriftingCloud,DriftingCloud,DriftingCloud,driftingcloud,name
+Malpedia,DriveSurge,DriveSurge,DriveSurge,drivesurge,name
+Malpedia,DUNGEON SPIDER,DUNGEON SPIDER,DUNGEON SPIDER,dungeon spider,name
+Malpedia,Dust Storm,Dust Storm,Dust Storm,dust storm,name
+Malpedia,Dust Storm,Dust Storm,G0031,g0031,mitre_external_id
+Malpedia,DustSquad,DustSquad,DustSquad,dustsquad,name
+Malpedia,DustSquad,DustSquad,Nomadic Octopus,nomadic octopus,name
+Malpedia,Earth Alux,Earth Alux,Earth Alux,earth alux,name
+Malpedia,Earth Baxia,Earth Baxia,Earth Baxia,earth baxia,name
+Malpedia,Earth Berberoka,Earth Berberoka,Earth Berberoka,earth berberoka,name
+Malpedia,Earth Berberoka,Earth Berberoka,GamblingPuppet,gamblingpuppet,name
+Malpedia,Earth Estries,Earth Estries,Earth Estries,earth estries,name
+Malpedia,Earth Freybug,Earth Freybug,Earth Freybug,earth freybug,name
+Malpedia,Earth Kapre,Earth Kapre,Earth Kapre,earth kapre,name
+Malpedia,Earth Kapre,Earth Kapre,GOLD BLADE,gold blade,name
+Malpedia,Earth Kapre,Earth Kapre,Red Wolf,red wolf,name
+Malpedia,Earth Kapre,Earth Kapre,RedCurl,redcurl,name
+Malpedia,Earth Kitsune,Earth Kitsune,Earth Kitsune,earth kitsune,name
+Malpedia,Earth Krahang,Earth Krahang,Earth Krahang,earth krahang,name
+Malpedia,Earth Kurma,Earth Kurma,Earth Kurma,earth kurma,name
+Malpedia,Earth Lamia,Earth Lamia,Earth Lamia,earth lamia,name
+Malpedia,Earth Lamia,Earth Lamia,UNC5454,unc5454,name
+Malpedia,Earth Longzhi,Earth Longzhi,Earth Longzhi,earth longzhi,name
+Malpedia,Earth Longzhi,Earth Longzhi,SnakeCharmer,snakecharmer,name
+Malpedia,Earth Lusca,Earth Lusca,AQUATIC PANDA,aquatic panda,name
+Malpedia,Earth Lusca,Earth Lusca,BountyGlad,bountyglad,name
+Malpedia,Earth Lusca,Earth Lusca,BRONZE UNIVERSITY,bronze university,name
+Malpedia,Earth Lusca,Earth Lusca,Charcoal Typhoon,charcoal typhoon,name
+Malpedia,Earth Lusca,Earth Lusca,CHROMIUM,chromium,name
+Malpedia,Earth Lusca,Earth Lusca,ControlX,controlx,name
+Malpedia,Earth Lusca,Earth Lusca,Earth Lusca,earth lusca,name
+Malpedia,Earth Lusca,Earth Lusca,FISHMONGER,fishmonger,name
+Malpedia,Earth Lusca,Earth Lusca,Red Dev 10,red dev 10,name
+Malpedia,Earth Lusca,Earth Lusca,Red Scylla,red scylla,name
+Malpedia,Earth Lusca,Earth Lusca,RedHotel,redhotel,name
+Malpedia,Earth Lusca,Earth Lusca,TAG-22,tag-22,name
+Malpedia,Earth Naga,Earth Naga,Earth Naga,earth naga,name
+Malpedia,Earth Wendigo,Earth Wendigo,Earth Wendigo,earth wendigo,name
+Malpedia,Earth Yako,Earth Yako,Earth Yako,earth yako,name
+Malpedia,Earth Yako,Earth Yako,Enelink,enelink,name
+Malpedia,Earth Yako,Earth Yako,Operation RestyLink,operation restylink,name
+Malpedia,EC2 Grouper,EC2 Grouper,EC2 Grouper,ec2 grouper,name
+Malpedia,Edalat-e Ali,Edalat-e Ali,Edalat-e Ali,edalat-e ali,name
+Malpedia,Educated Manticore,Educated Manticore,Educated Manticore,educated manticore,name
+Malpedia,El Machete,El Machete,APT-C-43,apt-c-43,name
+Malpedia,El Machete,El Machete,El Machete,el machete,name
+Malpedia,El Machete,El Machete,G0095,g0095,mitre_external_id
+Malpedia,El Machete,El Machete,Machete,machete,name
+Malpedia,El Machete,El Machete,machete-apt,machete-apt,name
+Malpedia,ELECTRIC PANDA,ELECTRIC PANDA,ELECTRIC PANDA,electric panda,name
+Malpedia,ELOQUENT PANDA,ELOQUENT PANDA,ELOQUENT PANDA,eloquent panda,name
+Malpedia,ELUSIVE COMET,ELUSIVE COMET,ELUSIVE COMET,elusive comet,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,ALLANITE,allanite,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,ATK6,atk6,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,BERSERK BEAR,berserk bear,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,Blue Kraken,blue kraken,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,BROMINE,bromine,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,CASTLE,castle,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,Crouching Yeti,crouching yeti,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,Dragonfly,dragonfly,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,DYMALLOY,dymalloy,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,ENERGETIC BEAR,energetic bear,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,G0035,g0035,mitre_external_id
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,Ghost Blizzard,ghost blizzard,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,Group 24,group 24,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,Havex,havex,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,IRON LIBERTY,iron liberty,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,ITG15,itg15,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,Koala Team,koala team,name
+Malpedia,ENERGETIC BEAR,ENERGETIC BEAR,TG-4192,tg-4192,name
+Malpedia,Equation Group,Equation Group,EQGRP,eqgrp,name
+Malpedia,Equation Group,Equation Group,Equation Group,equation group,name
+Malpedia,Equation Group,Equation Group,G0020,g0020,mitre_external_id
+Malpedia,Equation Group,Equation Group,Tilded Team,tilded team,name
+Malpedia,Evasive Panda,Evasive Panda,BRONZE HIGHLAND,bronze highland,name
+Malpedia,Evasive Panda,Evasive Panda,Evasive Panda,evasive panda,name
+Malpedia,Evil Corp,Evil Corp,Evil Corp,evil corp,name
+Malpedia,Evil Corp,Evil Corp,GOLD DRAKE,gold drake,name
+Malpedia,Evilbyte,Evilbyte,Evilbyte,evilbyte,name
+Malpedia,Evilnum,Evilnum,DeathStalker,deathstalker,name
+Malpedia,Evilnum,Evilnum,Evilnum,evilnum,name
+Malpedia,Evilnum,Evilnum,Jointworm,jointworm,name
+Malpedia,Evilnum,Evilnum,KNOCKOUT SPIDER,knockout spider,name
+Malpedia,Evilnum,Evilnum,TA4563,ta4563,name
+Malpedia,EvilPost,EvilPost,EvilPost,evilpost,name
+Malpedia,EvilTraffic,EvilTraffic,EvilTraffic,eviltraffic,name
+Malpedia,EvilTraffic,EvilTraffic,Operation EvilTraffic,operation eviltraffic,name
+Malpedia,EvilWeb,EvilWeb,EvilWeb,evilweb,name
+Malpedia,ExCobalt,ExCobalt,ExCobalt,excobalt,name
+Malpedia,ExfilSquad,ExfilSquad,ExfilSquad,exfilsquad,name
+Malpedia,EXOTIC LILY,EXOTIC LILY,DEV-0413,dev-0413,name
+Malpedia,EXOTIC LILY,EXOTIC LILY,EXOTIC LILY,exotic lily,name
+Malpedia,Fail0verflow,Fail0verflow,Fail0verflow,fail0verflow,name
+Malpedia,Fail0verflow,Fail0verflow,Team Twiizer,team twiizer,name
+Malpedia,FASTCash,FASTCash,FASTCash,fastcash,name
+Malpedia,Femwar02,Femwar02,Femwar02,femwar02,name
+Malpedia,Ferocious Kitten,Ferocious Kitten,Ferocious Kitten,ferocious kitten,name
+Malpedia,FIN1,FIN1,FIN1,fin1,name
+Malpedia,FIN10,FIN10,FIN10,fin10,name
+Malpedia,FIN10,FIN10,G0051,g0051,mitre_external_id
+Malpedia,FIN11,FIN11,DEV-0950,dev-0950,name
+Malpedia,FIN11,FIN11,FIN11,fin11,name
+Malpedia,FIN11,FIN11,Lace Tempest,lace tempest,name
+Malpedia,FIN11,FIN11,RAZOR COMET,razor comet,name
+Malpedia,FIN11,FIN11,TA505,ta505,name
+Malpedia,FIN11,FIN11,TEMP.Warlock,temp.warlock,name
+Malpedia,FIN11,FIN11,UNC902,unc902,name
+Malpedia,FIN13,FIN13,Elephant Beetle,elephant beetle,name
+Malpedia,FIN13,FIN13,FIN13,fin13,name
+Malpedia,FIN13,FIN13,TG2003,tg2003,name
+Malpedia,FIN5,FIN5,FIN5,fin5,name
+Malpedia,FIN5,FIN5,G0053,g0053,mitre_external_id
+Malpedia,FIN6,FIN6,ATK88,atk88,name
+Malpedia,FIN6,FIN6,Camouflage Tempest,camouflage tempest,name
+Malpedia,FIN6,FIN6,FIN6,fin6,name
+Malpedia,FIN6,FIN6,G0037,g0037,mitre_external_id
+Malpedia,FIN6,FIN6,GOLD FRANKLIN,gold franklin,name
+Malpedia,FIN6,FIN6,ITG08,itg08,name
+Malpedia,FIN6,FIN6,MageCart Group 6,magecart group 6,name
+Malpedia,FIN6,FIN6,SKELETON SPIDER,skeleton spider,name
+Malpedia,FIN6,FIN6,SQUID COMET,squid comet,name
+Malpedia,FIN6,FIN6,Storm-0538,storm-0538,name
+Malpedia,FIN6,FIN6,TA4557,ta4557,name
+Malpedia,FIN6,FIN6,TAAL,taal,name
+Malpedia,FIN6,FIN6,White Giant,white giant,name
+Malpedia,FIN7,FIN7,ATK32,atk32,name
+Malpedia,FIN7,FIN7,Calcium,calcium,name
+Malpedia,FIN7,FIN7,Carbanak,carbanak,name
+Malpedia,FIN7,FIN7,CARBON SPIDER,carbon spider,name
+Malpedia,FIN7,FIN7,Coreid,coreid,name
+Malpedia,FIN7,FIN7,ELBRUS,elbrus,name
+Malpedia,FIN7,FIN7,FIN7,fin7,name
+Malpedia,FIN7,FIN7,G0008,g0008,mitre_external_id
+Malpedia,FIN7,FIN7,G0046,g0046,mitre_external_id
+Malpedia,FIN7,FIN7,GOLD NIAGARA,gold niagara,name
+Malpedia,FIN7,FIN7,JokerStash,jokerstash,name
+Malpedia,FIN7,FIN7,Sangria Tempest,sangria tempest,name
+Malpedia,FIN7,FIN7,WILD COMET,wild comet,name
+Malpedia,FIN8,FIN8,ATK113,atk113,name
+Malpedia,FIN8,FIN8,FIN8,fin8,name
+Malpedia,FIN8,FIN8,G0061,g0061,mitre_external_id
+Malpedia,FIN8,FIN8,PUNCH COMET,punch comet,name
+Malpedia,Fishing Elephant,Fishing Elephant,Fishing Elephant,fishing elephant,name
+Malpedia,Fishing Elephant,Fishing Elephant,Outrider Tiger,outrider tiger,name
+Malpedia,FishMedley,FishMedley,FishMedley,fishmedley,name
+Malpedia,Flash Kitten,Flash Kitten,Flash Kitten,flash kitten,name
+Malpedia,Flax Typhoon,Flax Typhoon,Ethereal Panda,ethereal panda,name
+Malpedia,Flax Typhoon,Flax Typhoon,Flax Typhoon,flax typhoon,name
+Malpedia,Flax Typhoon,Flax Typhoon,Storm-0919,storm-0919,name
+Malpedia,FlowerStorm,FlowerStorm,FlowerStorm,flowerstorm,name
+Malpedia,Flying Kitten,Flying Kitten,Ajax Security Team,ajax security team,name
+Malpedia,Flying Kitten,Flying Kitten,AjaxSecurityTeam,ajaxsecurityteam,name
+Malpedia,Flying Kitten,Flying Kitten,Flying Kitten,flying kitten,name
+Malpedia,Flying Kitten,Flying Kitten,Group 26,group 26,name
+Malpedia,Flying Kitten,Flying Kitten,Saffron Rose,saffron rose,name
+Malpedia,Flying Kitten,Flying Kitten,SaffronRose,saffronrose,name
+Malpedia,Flying Kitten,Flying Kitten,Sayad,sayad,name
+Malpedia,FlyingYeti,FlyingYeti,Flying Yeti,flying yeti,name
+Malpedia,FlyingYeti,FlyingYeti,FlyingYeti,flyingyeti,name
+Malpedia,FlyingYeti,FlyingYeti,Storm-1837,storm-1837,name
+Malpedia,Fox Kitten,Fox Kitten,Fox Kitten,fox kitten,name
+Malpedia,Fox Kitten,Fox Kitten,Lemon Sandstorm,lemon sandstorm,name
+Malpedia,Fox Kitten,Fox Kitten,PARISITE,parisite,name
+Malpedia,Fox Kitten,Fox Kitten,PIONEER KITTEN,pioneer kitten,name
+Malpedia,Fox Kitten,Fox Kitten,PioneerKitten,pioneerkitten,name
+Malpedia,Fox Kitten,Fox Kitten,RUBIDIUM,rubidium,name
+Malpedia,Fox Kitten,Fox Kitten,UNC757,unc757,name
+Malpedia,Fox Tempest,Fox Tempest,Fox Tempest,fox tempest,name
+Malpedia,FOXY PANDA,FOXY PANDA,FOXY PANDA,foxy panda,name
+Malpedia,FrostyNeighbor,FrostyNeighbor,FrostyNeighbor,frostyneighbor,name
+Malpedia,FulcrumSec,FulcrumSec,FulcrumSec,fulcrumsec,name
+Malpedia,FunkSec,FunkSec,FunkSec,funksec,name
+Malpedia,FusionCore,FusionCore,FusionCore,fusioncore,name
+Malpedia,Fxmsp,Fxmsp,Fxmsp,fxmsp,name
+Malpedia,GALLIUM,GALLIUM,Alloy Taurus,alloy taurus,name
+Malpedia,GALLIUM,GALLIUM,GALLIUM,gallium,name
+Malpedia,GALLIUM,GALLIUM,Granite Typhoon,granite typhoon,name
+Malpedia,GALLIUM,GALLIUM,Operation Soft Cell,operation soft cell,name
+Malpedia,GALLIUM,GALLIUM,PHANTOM PANDA,phantom panda,name
+Malpedia,GALLIUM,GALLIUM,Red Dev 4,red dev 4,name
+Malpedia,Gallmaker,Gallmaker,Gallmaker,gallmaker,name
+Malpedia,GamaCopy,GamaCopy,GamaCopy,gamacopy,name
+Malpedia,Gamaredon Group,Gamaredon Group,ACTINIUM,actinium,name
+Malpedia,Gamaredon Group,Gamaredon Group,Aqua Blizzard,aqua blizzard,name
+Malpedia,Gamaredon Group,Gamaredon Group,Armageddon,armageddon,name
+Malpedia,Gamaredon Group,Gamaredon Group,Blue Otso,blue otso,name
+Malpedia,Gamaredon Group,Gamaredon Group,BlueAlpha,bluealpha,name
+Malpedia,Gamaredon Group,Gamaredon Group,DEV-0157,dev-0157,name
+Malpedia,Gamaredon Group,Gamaredon Group,G0047,g0047,mitre_external_id
+Malpedia,Gamaredon Group,Gamaredon Group,Gamaredon,gamaredon,name
+Malpedia,Gamaredon Group,Gamaredon Group,Gamaredon Group,gamaredon group,name
+Malpedia,Gamaredon Group,Gamaredon Group,IRON TILDEN,iron tilden,name
+Malpedia,Gamaredon Group,Gamaredon Group,PRIMITIVE BEAR,primitive bear,name
+Malpedia,Gamaredon Group,Gamaredon Group,SectorC08,sectorc08,name
+Malpedia,Gamaredon Group,Gamaredon Group,Shuckworm,shuckworm,name
+Malpedia,Gamaredon Group,Gamaredon Group,Trident Ursa,trident ursa,name
+Malpedia,Gamaredon Group,Gamaredon Group,UAC-0010,uac-0010,name
+Malpedia,Gamaredon Group,Gamaredon Group,UNC530,unc530,name
+Malpedia,Gamaredon Group,Gamaredon Group,Winterflounder,winterflounder,name
+Malpedia,GambleForce,GambleForce,GambleForce,gambleforce,name
+Malpedia,Gammax,Gammax,Gammax,gammax,name
+Malpedia,GC01,GC01,GC01,gc01,name
+Malpedia,GC01,GC01,Golden Chickens,golden chickens,name
+Malpedia,GC01,GC01,Golden Chickens 01,golden chickens 01,name
+Malpedia,GC01,GC01,Golden Chickens01,golden chickens01,name
+Malpedia,GC02,GC02,GC02,gc02,name
+Malpedia,GC02,GC02,Golden Chickens,golden chickens,name
+Malpedia,GC02,GC02,Golden Chickens 02,golden chickens 02,name
+Malpedia,GC02,GC02,Golden Chickens02,golden chickens02,name
+Malpedia,GCMAN,GCMAN,G0036,g0036,mitre_external_id
+Malpedia,GCMAN,GCMAN,GCMAN,gcman,name
+Malpedia,Gelsemium,Gelsemium,Gelsemium,gelsemium,name
+Malpedia,Gelsemium,Gelsemium,狼毒草,狼毒草,name
+Malpedia,Ghost Jackal,Ghost Jackal,Ghost Jackal,ghost jackal,name
+Malpedia,GHOST STADIUM,GHOST STADIUM,GHOST STADIUM,ghost stadium,name
+Malpedia,GhostEmperor,GhostEmperor,FamousSparrow,famoussparrow,name
+Malpedia,GhostEmperor,GhostEmperor,GhostEmperor,ghostemperor,name
+Malpedia,GhostEmperor,GhostEmperor,OPERATOR PANDA,operator panda,name
+Malpedia,GhostEmperor,GhostEmperor,RedMike,redmike,name
+Malpedia,GhostEmperor,GhostEmperor,Salt Typhoon,salt typhoon,name
+Malpedia,GhostEmperor,GhostEmperor,UNC2286,unc2286,name
+Malpedia,GhostNet,GhostNet,GhostNet,ghostnet,name
+Malpedia,GhostNet,GhostNet,Snooping Dragon,snooping dragon,name
+Malpedia,GhostR,GhostR,GhostR,ghostr,name
+Malpedia,GhostRedirector,GhostRedirector,GhostRedirector,ghostredirector,name
+Malpedia,GhostSec,GhostSec,Ghost Security,ghost security,name
+Malpedia,GhostSec,GhostSec,GhostSec,ghostsec,name
+Malpedia,Ghostwriter,Ghostwriter,DEV-0257,dev-0257,name
+Malpedia,Ghostwriter,Ghostwriter,Ghostwriter,ghostwriter,name
+Malpedia,Ghostwriter,Ghostwriter,PUSHCHA,pushcha,name
+Malpedia,Ghostwriter,Ghostwriter,Storm-0257,storm-0257,name
+Malpedia,Ghostwriter,Ghostwriter,TA445,ta445,name
+Malpedia,Ghostwriter,Ghostwriter,UAC-0057,uac-0057,name
+Malpedia,Ghostwriter,Ghostwriter,UNC1151,unc1151,name
+Malpedia,GIBBERISH PANDA,GIBBERISH PANDA,GIBBERISH PANDA,gibberish panda,name
+Malpedia,Gitloker,Gitloker,Gitloker,gitloker,name
+Malpedia,GlobalSecretGroup,GlobalSecretGroup,GlobalSecretGroup,globalsecretgroup,name
+Malpedia,Gnosticplayers,Gnosticplayers,Gnosticplayers,gnosticplayers,name
+Malpedia,GOBLIN PANDA,GOBLIN PANDA,Conimes,conimes,name
+Malpedia,GOBLIN PANDA,GOBLIN PANDA,Cycldek,cycldek,name
+Malpedia,GOBLIN PANDA,GOBLIN PANDA,GOBLIN PANDA,goblin panda,name
+Malpedia,GOFFEE,GOFFEE,GOFFEE,goffee,name
+Malpedia,GOLD BURLAP,GOLD BURLAP,CYBORG SPIDER,cyborg spider,name
+Malpedia,GOLD BURLAP,GOLD BURLAP,GOLD BURLAP,gold burlap,name
+Malpedia,GOLD CABIN,GOLD CABIN,ATK236,atk236,name
+Malpedia,GOLD CABIN,GOLD CABIN,G0127,g0127,mitre_external_id
+Malpedia,GOLD CABIN,GOLD CABIN,GOLD CABIN,gold cabin,name
+Malpedia,GOLD CABIN,GOLD CABIN,Monster Libra,monster libra,name
+Malpedia,GOLD CABIN,GOLD CABIN,Shakthak,shakthak,name
+Malpedia,GOLD CABIN,GOLD CABIN,TA551,ta551,name
+Malpedia,GOLD DUPONT,GOLD DUPONT,GOLD DUPONT,gold dupont,name
+Malpedia,GOLD DUPONT,GOLD DUPONT,SPRITE SPIDER,sprite spider,name
+Malpedia,GOLD EVERGREEN,GOLD EVERGREEN,GOLD EVERGREEN,gold evergreen,name
+Malpedia,GOLD FAIRFAX,GOLD FAIRFAX,GOLD FAIRFAX,gold fairfax,name
+Malpedia,GOLD FLANDERS,GOLD FLANDERS,GOLD FLANDERS,gold flanders,name
+Malpedia,GOLD GALLEON,GOLD GALLEON,GOLD GALLEON,gold galleon,name
+Malpedia,GOLD GARDEN,GOLD GARDEN,GOLD GARDEN,gold garden,name
+Malpedia,GOLD MANSARD,GOLD MANSARD,GOLD MANSARD,gold mansard,name
+Malpedia,GOLD NORTHFIELD,GOLD NORTHFIELD,GOLD NORTHFIELD,gold northfield,name
+Malpedia,GOLD PRELUDE,GOLD PRELUDE,GOLD PRELUDE,gold prelude,name
+Malpedia,GOLD PRELUDE,GOLD PRELUDE,TA569,ta569,name
+Malpedia,GOLD PRELUDE,GOLD PRELUDE,UNC1543,unc1543,name
+Malpedia,GOLD REBELLION,GOLD REBELLION,Dark Scorpius,dark scorpius,name
+Malpedia,GOLD REBELLION,GOLD REBELLION,GOLD REBELLION,gold rebellion,name
+Malpedia,GOLD REBELLION,GOLD REBELLION,WANDERING SPIDER,wandering spider,name
+Malpedia,GOLD REBELLION,GOLD REBELLION,White Dev 115,white dev 115,name
+Malpedia,GOLD RIVERVIEW,GOLD RIVERVIEW,GOLD RIVERVIEW,gold riverview,name
+Malpedia,GOLD SKYLINE,GOLD SKYLINE,GOLD SKYLINE,gold skyline,name
+Malpedia,GOLD SOUTHFIELD,GOLD SOUTHFIELD,GOLD SOUTHFIELD,gold southfield,name
+Malpedia,GOLD SYMPHONY,GOLD SYMPHONY,GOLD SYMPHONY,gold symphony,name
+Malpedia,GOLD WATERFALL,GOLD WATERFALL,GOLD WATERFALL,gold waterfall,name
+Malpedia,GOLD WINTER,GOLD WINTER,GOLD WINTER,gold winter,name
+Malpedia,GoldenJackal,GoldenJackal,GoldenJackal,goldenjackal,name
+Malpedia,GoldFactory,GoldFactory,GoldFactory,goldfactory,name
+Malpedia,GopherWhisper,GopherWhisper,GopherWhisper,gopherwhisper,name
+Malpedia,Gorilla,Gorilla,Gorilla,gorilla,name
+Malpedia,GozNym,GozNym,GozNym,goznym,name
+Malpedia,Gray Sandstorm,Gray Sandstorm,DEV-0343,dev-0343,name
+Malpedia,Gray Sandstorm,Gray Sandstorm,Gray Sandstorm,gray sandstorm,name
+Malpedia,GrayBravo,GrayBravo,GrayBravo,graybravo,name
+Malpedia,GrayBravo,GrayBravo,TAG-150,tag-150,name
+Malpedia,GrayCharlie,GrayCharlie,GrayCharlie,graycharlie,name
+Malpedia,Grayling,Grayling,Grayling,grayling,name
+Malpedia,GreedyBear,GreedyBear,GreedyBear,greedybear,name
+Malpedia,Greenbug,Greenbug,Greenbug,greenbug,name
+Malpedia,GreenSpot,GreenSpot,APT-Q-20,apt-q-20,name
+Malpedia,GreenSpot,GreenSpot,GreenSpot,greenspot,name
+Malpedia,GreenSpot,GreenSpot,PoisonVine,poisonvine,name
+Malpedia,GREF,GREF,GREF,gref,name
+Malpedia,GreyEnergy,GreyEnergy,GreyEnergy,greyenergy,name
+Malpedia,GreyVibe,GreyVibe,GreyVibe,greyvibe,name
+Malpedia,GRIM SPIDER,GRIM SPIDER,GOLD ULRICK,gold ulrick,name
+Malpedia,GRIM SPIDER,GRIM SPIDER,GRIM SPIDER,grim spider,name
+Malpedia,Groundbait,Groundbait,Groundbait,groundbait,name
+Malpedia,Group5,Group5,G0043,g0043,mitre_external_id
+Malpedia,Group5,Group5,Group5,group5,name
+Malpedia,GTFire,GTFire,GTFire,gtfire,name
+Malpedia,GTG-1002,GTG-1002,GTG-1002,gtg-1002,name
+Malpedia,Guacamaya,Guacamaya,Guacamaya,guacamaya,name
+Malpedia,GURU SPIDER,GURU SPIDER,GURU SPIDER,guru spider,name
+Malpedia,Hacking Team,Hacking Team,Hacking Team,hacking team,name
+Malpedia,HAFNIUM,HAFNIUM,ATK233,atk233,name
+Malpedia,HAFNIUM,HAFNIUM,G0125,g0125,mitre_external_id
+Malpedia,HAFNIUM,HAFNIUM,HAFNIUM,hafnium,name
+Malpedia,HAFNIUM,HAFNIUM,MURKY PANDA,murky panda,name
+Malpedia,HAFNIUM,HAFNIUM,Operation Exchange Marauder,operation exchange marauder,name
+Malpedia,HAFNIUM,HAFNIUM,Red Dev 13,red dev 13,name
+Malpedia,HAFNIUM,HAFNIUM,Silk Typhoon,silk typhoon,name
+Malpedia,HAFNIUM,HAFNIUM,timmy,timmy,name
+Malpedia,Hagga,Hagga,Aggah,aggah,name
+Malpedia,Hagga,Hagga,Hagga,hagga,name
+Malpedia,Hagga,Hagga,TH-157,th-157,name
+Malpedia,Handala,Handala,Handala,handala,name
+Malpedia,HAZY TIGER,HAZY TIGER,APT-C-08,apt-c-08,name
+Malpedia,HAZY TIGER,HAZY TIGER,Bitter,bitter,name
+Malpedia,HAZY TIGER,HAZY TIGER,HAZY TIGER,hazy tiger,name
+Malpedia,HAZY TIGER,HAZY TIGER,Orange Yali,orange yali,name
+Malpedia,HAZY TIGER,HAZY TIGER,T-APT-17,t-apt-17,name
+Malpedia,HAZY TIGER,HAZY TIGER,TA397,ta397,name
+Malpedia,Head Mare,Head Mare,Head Mare,head mare,name
+Malpedia,HellHounds,HellHounds,HellHounds,hellhounds,name
+Malpedia,Hellsing,Hellsing,Hellsing,hellsing,name
+Malpedia,HenBox,HenBox,HenBox,henbox,name
+Malpedia,HexagonalRodent,HexagonalRodent,HexagonalRodent,hexagonalrodent,name
+Malpedia,Hezb,Hezb,Hezb,hezb,name
+Malpedia,Hezb,Hezb,Mimo,mimo,name
+Malpedia,HiddenArt,HiddenArt,HiddenArt,hiddenart,name
+Malpedia,Higaisa,Higaisa,Higaisa,higaisa,name
+Malpedia,HikkI-Chan,HikkI-Chan,HikkI-Chan,hikki-chan,name
+Malpedia,HIVE-0145,HIVE-0145,HIVE-0145,hive-0145,name
+Malpedia,HIVE-0145,HIVE-0145,Hive0145,hive0145,name
+Malpedia,Hive0117,Hive0117,Hive0117,hive0117,name
+Malpedia,Hive0137,Hive0137,Hive0137,hive0137,name
+Malpedia,Hive0163,Hive0163,Hive0163,hive0163,name
+Malpedia,HollowQuill,HollowQuill,HollowQuill,hollowquill,name
+Malpedia,HomeLand Justice,HomeLand Justice,HomeLand Justice,homeland justice,name
+Malpedia,Honeybee,Honeybee,G0072,g0072,mitre_external_id
+Malpedia,Honeybee,Honeybee,Honeybee,honeybee,name
+Malpedia,HookAds,HookAds,HookAds,hookads,name
+Malpedia,Houken,Houken,Houken,houken,name
+Malpedia,HOUND SPIDER,HOUND SPIDER,HOUND SPIDER,hound spider,name
+Malpedia,Houndstooth Typhoon,Houndstooth Typhoon,deepclif,deepclif,name
+Malpedia,Houndstooth Typhoon,Houndstooth Typhoon,DRAGNET PANDA,dragnet panda,name
+Malpedia,Houndstooth Typhoon,Houndstooth Typhoon,HASSIUM,hassium,name
+Malpedia,Houndstooth Typhoon,Houndstooth Typhoon,Houndstooth Typhoon,houndstooth typhoon,name
+Malpedia,Houndstooth Typhoon,Houndstooth Typhoon,isoon,isoon,name
+Malpedia,HummingBad,HummingBad,HummingBad,hummingbad,name
+Malpedia,Hunt3r Kill3rs,Hunt3r Kill3rs,Hunt3r Kill3rs,hunt3r kill3rs,name
+Malpedia,HURRICANE PANDA,HURRICANE PANDA,HURRICANE PANDA,hurricane panda,name
+Malpedia,Hyadina,Hyadina,Hyadina,hyadina,name
+Malpedia,IcePeony,IcePeony,IcePeony,icepeony,name
+Malpedia,IMPERSONATING PANDA,IMPERSONATING PANDA,IMPERSONATING PANDA,impersonating panda,name
+Malpedia,Inception Framework,Inception Framework,ATK116,atk116,name
+Malpedia,Inception Framework,Inception Framework,Blue Odin,blue odin,name
+Malpedia,Inception Framework,Inception Framework,Clean Ursa,clean ursa,name
+Malpedia,Inception Framework,Inception Framework,Cloud Atlas,cloud atlas,name
+Malpedia,Inception Framework,Inception Framework,G0100,g0100,mitre_external_id
+Malpedia,Inception Framework,Inception Framework,Inception Framework,inception framework,name
+Malpedia,Inception Framework,Inception Framework,OXYGEN,oxygen,name
+Malpedia,IndigoZebra,IndigoZebra,IndigoZebra,indigozebra,name
+Malpedia,INDOHAXSEC TEAM,INDOHAXSEC TEAM,INDOHAXSEC TEAM,indohaxsec team,name
+Malpedia,INDRIK SPIDER,INDRIK SPIDER,DEV-0243,dev-0243,name
+Malpedia,INDRIK SPIDER,INDRIK SPIDER,EvilCorp,evilcorp,name
+Malpedia,INDRIK SPIDER,INDRIK SPIDER,INDRIK SPIDER,indrik spider,name
+Malpedia,INDRIK SPIDER,INDRIK SPIDER,Manatee Tempest,manatee tempest,name
+Malpedia,INDRIK SPIDER,INDRIK SPIDER,UNC2165,unc2165,name
+Malpedia,Infrastructure Destruction Squad,Infrastructure Destruction Squad,Dark Engine,dark engine,name
+Malpedia,Infrastructure Destruction Squad,Infrastructure Destruction Squad,Infrastructure Destruction Squad,infrastructure destruction squad,name
+Malpedia,Infy,Infy,Foudre,foudre,name
+Malpedia,Infy,Infy,Infy,infy,name
+Malpedia,Infy,Infy,Operation Mermaid,operation mermaid,name
+Malpedia,Infy,Infy,Prince of Persia,prince of persia,name
+Malpedia,INJ3CTOR3,INJ3CTOR3,INJ3CTOR3,inj3ctor3,name
+Malpedia,Inteid,Inteid,Inteid,inteid,name
+Malpedia,IntelBroker,IntelBroker,IntelBroker,intelbroker,name
+Malpedia,InvisiMole,InvisiMole,InvisiMole,invisimole,name
+Malpedia,IRIDIUM,IRIDIUM,APT44,apt44,name
+Malpedia,IRIDIUM,IRIDIUM,BE2,be2,name
+Malpedia,IRIDIUM,IRIDIUM,BlackEnergy Lite,blackenergy lite,name
+Malpedia,IRIDIUM,IRIDIUM,Blue Echidna,blue echidna,name
+Malpedia,IRIDIUM,IRIDIUM,IRIDIUM,iridium,name
+Malpedia,IRIDIUM,IRIDIUM,PHANTOM,phantom,name
+Malpedia,IRIDIUM,IRIDIUM,Sandworm,sandworm,name
+Malpedia,IRIDIUM,IRIDIUM,Seashell Blizzard,seashell blizzard,name
+Malpedia,IRIDIUM,IRIDIUM,UAC-0113,uac-0113,name
+Malpedia,IRIDIUM,IRIDIUM,VOODOO BEAR,voodoo bear,name
+Malpedia,IRLeaks,IRLeaks,IRLeaks,irleaks,name
+Malpedia,Iron Group,Iron Group,Iron Cyber Group,iron cyber group,name
+Malpedia,Iron Group,Iron Group,Iron Group,iron group,name
+Malpedia,IronErn440,IronErn440,IronErn440,ironern440,name
+Malpedia,IronHusky,IronHusky,IronHusky,ironhusky,name
+Malpedia,ItaDuke,ItaDuke,DarkUniverse,darkuniverse,name
+Malpedia,ItaDuke,ItaDuke,ItaDuke,itaduke,name
+Malpedia,ItaDuke,ItaDuke,SIG27,sig27,name
+Malpedia,Jabaroot,Jabaroot,Jabaroot,jabaroot,name
+Malpedia,Jabaroot,Jabaroot,Jabaroot DZ,jabaroot dz,name
+Malpedia,JACKPOT PANDA,JACKPOT PANDA,JACKPOT PANDA,jackpot panda,name
+Malpedia,JadePuffer,JadePuffer,JadePuffer,jadepuffer,name
+Malpedia,JavaGhost,JavaGhost,JavaGhost,javaghost,name
+Malpedia,JINX-0126,JINX-0126,JINX-0126,jinx-0126,name
+Malpedia,JINX-0164,JINX-0164,JINX-0164,jinx-0164,name
+Malpedia,JuiceLedger,JuiceLedger,JuiceLedger,juiceledger,name
+Malpedia,Kairos,Kairos,Kairos,kairos,name
+Malpedia,Karakurt,Karakurt,Karakurt,karakurt,name
+Malpedia,Karakurt,Karakurt,Karakurt Lair,karakurt lair,name
+Malpedia,Karkadann,Karkadann,Karkadann,karkadann,name
+Malpedia,Karkadann,Karkadann,Piwiks,piwiks,name
+Malpedia,Kasablanka,Kasablanka,Kasablanka,kasablanka,name
+Malpedia,KAX17,KAX17,KAX17,kax17,name
+Malpedia,Kazu,Kazu,Kazu,kazu,name
+Malpedia,Keksec,Keksec,Keksec,keksec,name
+Malpedia,KelvinSecurity,KelvinSecurity,KelvinSecurity,kelvinsecurity,name
+Malpedia,Keymous+,Keymous+,keymous,keymous,name
+Malpedia,Keymous+,Keymous+,Keymous Plus,keymous plus,name
+Malpedia,Keymous+,Keymous+,Keymous+,keymous+,name
+Malpedia,Killnet,Killnet,Killnet,killnet,name
+Malpedia,Kimsuky,Kimsuky,APT43,apt43,name
+Malpedia,Kimsuky,Kimsuky,Black Banshee,black banshee,name
+Malpedia,Kimsuky,Kimsuky,Emerald Sleet,emerald sleet,name
+Malpedia,Kimsuky,Kimsuky,G0086,g0086,mitre_external_id
+Malpedia,Kimsuky,Kimsuky,Greendinosa,greendinosa,name
+Malpedia,Kimsuky,Kimsuky,Kimsuky,kimsuky,name
+Malpedia,Kimsuky,Kimsuky,Operation Stolen Pencil,operation stolen pencil,name
+Malpedia,Kimsuky,Kimsuky,RGB-D5,rgb-d5,name
+Malpedia,Kimsuky,Kimsuky,Sparkling Pisces,sparkling pisces,name
+Malpedia,Kimsuky,Kimsuky,Springtail,springtail,name
+Malpedia,Kimsuky,Kimsuky,Thallium,thallium,name
+Malpedia,Kimsuky,Kimsuky,Velvet Chollima,velvet chollima,name
+Malpedia,Kinsing,Kinsing,Kinsing,kinsing,name
+Malpedia,Kinsing,Kinsing,Money Libra,money libra,name
+Malpedia,Kiss-a-Dog,Kiss-a-Dog,Kiss-a-Dog,kiss-a-dog,name
+Malpedia,KromSec,KromSec,KromSec,kromsec,name
+Malpedia,Krybit,Krybit,Krybit,krybit,name
+Malpedia,LabHost,LabHost,LabHost,labhost,name
+Malpedia,Lamashtu,Lamashtu,Lamashtu,lamashtu,name
+Malpedia,Lancefly,Lancefly,Lancefly,lancefly,name
+Malpedia,LAPSUS,LAPSUS,DEV-0537,dev-0537,name
+Malpedia,LAPSUS,LAPSUS,LAPSUS,lapsus,name
+Malpedia,LAPSUS,LAPSUS,LAPSUS$,lapsus$,name
+Malpedia,LAPSUS,LAPSUS,SLIPPY SPIDER,slippy spider,name
+Malpedia,LAPSUS,LAPSUS,Strawberry Tempest,strawberry tempest,name
+Malpedia,LAPSUS,LAPSUS,UNC3661,unc3661,name
+Malpedia,Larva-208,Larva-208,EncryptHub,encrypthub,name
+Malpedia,Larva-208,Larva-208,Larva-208,larva-208,name
+Malpedia,Larva-24005,Larva-24005,Larva-24005,larva-24005,name
+Malpedia,Larva-24009,Larva-24009,Larva-24009,larva-24009,name
+Malpedia,Larva-24010,Larva-24010,Larva-24010,larva-24010,name
+Malpedia,Larva-26002,Larva-26002,Larva-26002,larva-26002,name
+Malpedia,Larva-26005,Larva-26005,Larva-26005,larva-26005,name
+Malpedia,Larva-26009,Larva-26009,Larva-26009,larva-26009,name
+Malpedia,Larva-26010,Larva-26010,Larva-26010,larva-26010,name
+Malpedia,Larva‑25012,Larva‑25012,Larva‑25012,larva‑25012,name
+Malpedia,Lazarus Group,Lazarus Group,Alluring Pisces,alluring pisces,name
+Malpedia,Lazarus Group,Lazarus Group,Andariel,andariel,name
+Malpedia,Lazarus Group,Lazarus Group,Appleworm,appleworm,name
+Malpedia,Lazarus Group,Lazarus Group,APT 38,apt 38,name
+Malpedia,Lazarus Group,Lazarus Group,APT-C-26,apt-c-26,name
+Malpedia,Lazarus Group,Lazarus Group,APT38,apt38,name
+Malpedia,Lazarus Group,Lazarus Group,ATK117,atk117,name
+Malpedia,Lazarus Group,Lazarus Group,ATK3,atk3,name
+Malpedia,Lazarus Group,Lazarus Group,BeagleBoyz,beagleboyz,name
+Malpedia,Lazarus Group,Lazarus Group,Black Artemis,black artemis,name
+Malpedia,Lazarus Group,Lazarus Group,Bluenoroff,bluenoroff,name
+Malpedia,Lazarus Group,Lazarus Group,Bureau 121,bureau 121,name
+Malpedia,Lazarus Group,Lazarus Group,CageyChameleon,cageychameleon,name
+Malpedia,Lazarus Group,Lazarus Group,Citrine Sleet,citrine sleet,name
+Malpedia,Lazarus Group,Lazarus Group,COPERNICIUM,copernicium,name
+Malpedia,Lazarus Group,Lazarus Group,COVELLITE,covellite,name
+Malpedia,Lazarus Group,Lazarus Group,CryptoCore,cryptocore,name
+Malpedia,Lazarus Group,Lazarus Group,Dark Seoul,dark seoul,name
+Malpedia,Lazarus Group,Lazarus Group,DEV-0139,dev-0139,name
+Malpedia,Lazarus Group,Lazarus Group,DEV-1222,dev-1222,name
+Malpedia,Lazarus Group,Lazarus Group,Diamond Sleet,diamond sleet,name
+Malpedia,Lazarus Group,Lazarus Group,G0032,g0032,mitre_external_id
+Malpedia,Lazarus Group,Lazarus Group,G0082,g0082,mitre_external_id
+Malpedia,Lazarus Group,Lazarus Group,Genie Spider,genie spider,name
+Malpedia,Lazarus Group,Lazarus Group,Group 77,group 77,name
+Malpedia,Lazarus Group,Lazarus Group,Hastati Group,hastati group,name
+Malpedia,Lazarus Group,Lazarus Group,Hidden Cobra,hidden cobra,name
+Malpedia,Lazarus Group,Lazarus Group,Labyrinth Chollima,labyrinth chollima,name
+Malpedia,Lazarus Group,Lazarus Group,Lazarus,lazarus,name
+Malpedia,Lazarus Group,Lazarus Group,Lazarus Group,lazarus group,name
+Malpedia,Lazarus Group,Lazarus Group,Moonstone Sleet,moonstone sleet,name
+Malpedia,Lazarus Group,Lazarus Group,NewRomanic Cyber Army Team,newromanic cyber army team,name
+Malpedia,Lazarus Group,Lazarus Group,Nickel Academy,nickel academy,name
+Malpedia,Lazarus Group,Lazarus Group,NICKEL GLADSTONE,nickel gladstone,name
+Malpedia,Lazarus Group,Lazarus Group,Operation AppleJeus,operation applejeus,name
+Malpedia,Lazarus Group,Lazarus Group,Operation DarkSeoul,operation darkseoul,name
+Malpedia,Lazarus Group,Lazarus Group,Operation GhostSecret,operation ghostsecret,name
+Malpedia,Lazarus Group,Lazarus Group,Operation Troy,operation troy,name
+Malpedia,Lazarus Group,Lazarus Group,Sapphire Sleet,sapphire sleet,name
+Malpedia,Lazarus Group,Lazarus Group,Stardust Chollima,stardust chollima,name
+Malpedia,Lazarus Group,Lazarus Group,Subgroup: Bluenoroff,subgroup: bluenoroff,name
+Malpedia,Lazarus Group,Lazarus Group,TA404,ta404,name
+Malpedia,Lazarus Group,Lazarus Group,UNC1069,unc1069,name
+Malpedia,Lazarus Group,Lazarus Group,Unit 121,unit 121,name
+Malpedia,Lazarus Group,Lazarus Group,Whois Hacking Team,whois hacking team,name
+Malpedia,Lazarus Group,Lazarus Group,Zinc,zinc,name
+Malpedia,Libyan Scorpions,Libyan Scorpions,Libyan Scorpions,libyan scorpions,name
+Malpedia,Lifting Zmiy,Lifting Zmiy,Lifting Zmiy,lifting zmiy,name
+Malpedia,LightBasin,LightBasin,CL-CRI-0025,cl-cri-0025,name
+Malpedia,LightBasin,LightBasin,LightBasin,lightbasin,name
+Malpedia,LightBasin,LightBasin,UNC1945,unc1945,name
+Malpedia,Lilac Typhoon,Lilac Typhoon,DEV-0234,dev-0234,name
+Malpedia,Lilac Typhoon,Lilac Typhoon,Lilac Typhoon,lilac typhoon,name
+Malpedia,LilacSquid,LilacSquid,LilacSquid,lilacsquid,name
+Malpedia,LIMINAL PANDA,LIMINAL PANDA,LIMINAL PANDA,liminal panda,name
+Malpedia,LinkC Pub,LinkC Pub,LinkC,linkc,name
+Malpedia,LinkC Pub,LinkC Pub,LinkC Pub,linkc pub,name
+Malpedia,LofyGang,LofyGang,LofyGang,lofygang,name
+Malpedia,Longhorn,Longhorn,APT-C-39,apt-c-39,name
+Malpedia,Longhorn,Longhorn,Lamberts,lamberts,name
+Malpedia,Longhorn,Longhorn,Longhorn,longhorn,name
+Malpedia,Longhorn,Longhorn,PLATINUM TERMINAL,platinum terminal,name
+Malpedia,Longhorn,Longhorn,the Lamberts,the lamberts,name
+Malpedia,LongNosedGoblin,LongNosedGoblin,LongNosedGoblin,longnosedgoblin,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,ATK1,atk1,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,Billbug,billbug,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,BRONZE ELGIN,bronze elgin,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,DRAGONFISH,dragonfish,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,G0030,g0030,mitre_external_id
+Malpedia,LOTUS PANDA,LOTUS PANDA,Lotus BLossom,lotus blossom,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,LOTUS PANDA,lotus panda,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,Red Salamander,red salamander,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,Spring Dragon,spring dragon,name
+Malpedia,LOTUS PANDA,LOTUS PANDA,ST Group,st group,name
+Malpedia,Lucky Cat,Lucky Cat,Lucky Cat,lucky cat,name
+Malpedia,Lucky Cat,Lucky Cat,TA413,ta413,name
+Malpedia,Lucky Cat,Lucky Cat,White Dev 9,white dev 9,name
+Malpedia,LulzIntel,LulzIntel,LulzIntel,lulzintel,name
+Malpedia,LulzSec Black,LulzSec Black,LulzSec Black,lulzsec black,name
+Malpedia,Luna Moth,Luna Moth,Luna Moth,luna moth,name
+Malpedia,Luna Moth,Luna Moth,Silent Ransom,silent ransom,name
+Malpedia,Luna Moth,Luna Moth,TG2729,tg2729,name
+Malpedia,LUNAR SPIDER,LUNAR SPIDER,GOLD SWATHMORE,gold swathmore,name
+Malpedia,LUNAR SPIDER,LUNAR SPIDER,LUNAR SPIDER,lunar spider,name
+Malpedia,luoxk,luoxk,luoxk,luoxk,name
+Malpedia,LYCEUM,LYCEUM,Chrono Kitten,chrono kitten,name
+Malpedia,LYCEUM,LYCEUM,COBALT LYCEUM,cobalt lyceum,name
+Malpedia,LYCEUM,LYCEUM,HEXANE,hexane,name
+Malpedia,LYCEUM,LYCEUM,LYCEUM,lyceum,name
+Malpedia,LYCEUM,LYCEUM,MYSTICDOME,mysticdome,name
+Malpedia,LYCEUM,LYCEUM,siamesekitten,siamesekitten,name
+Malpedia,LYCEUM,LYCEUM,Spirlin,spirlin,name
+Malpedia,LYCEUM,LYCEUM,Storm-0133,storm-0133,name
+Malpedia,LYCEUM,LYCEUM,UNC1530,unc1530,name
+Malpedia,Madi,Madi,Madi,madi,name
+Malpedia,MageCart,MageCart,MageCart,magecart,name
+Malpedia,Magic Kitten,Magic Kitten,Group 42,group 42,name
+Malpedia,Magic Kitten,Magic Kitten,Magic Kitten,magic kitten,name
+Malpedia,Magic Kitten,Magic Kitten,VOYEUR,voyeur,name
+Malpedia,MAGNETIC SPIDER,MAGNETIC SPIDER,MAGNETIC SPIDER,magnetic spider,name
+Malpedia,MalKamak,MalKamak,MalKamak,malkamak,name
+Malpedia,MALLARD SPIDER,MALLARD SPIDER,GOLD LAGOON,gold lagoon,name
+Malpedia,MALLARD SPIDER,MALLARD SPIDER,MALLARD SPIDER,mallard spider,name
+Malpedia,Malsmoke,Malsmoke,Malsmoke,malsmoke,name
+Malpedia,Malteiro,Malteiro,Malteiro,malteiro,name
+Malpedia,Mana Team,Mana Team,Mana Team,mana team,name
+Malpedia,Markopolo,Markopolo,Markopolo,markopolo,name
+Malpedia,Massgrave,Massgrave,Massgrave,massgrave,name
+Malpedia,Metador,Metador,Metador,metador,name
+Malpedia,MIMIC SPIDER,MIMIC SPIDER,MIMIC SPIDER,mimic spider,name
+Malpedia,Mirage Tiger,Mirage Tiger,Mirage Tiger,mirage tiger,name
+Malpedia,MirrorFace,MirrorFace,Earth Kasha,earth kasha,name
+Malpedia,MirrorFace,MirrorFace,MirrorFace,mirrorface,name
+Malpedia,Mocha Manakin,Mocha Manakin,Mocha Manakin,mocha manakin,name
+Malpedia,ModernStealer,ModernStealer,ModernStealer,modernstealer,name
+Malpedia,ModifiedElephant,ModifiedElephant,ModifiedElephant,modifiedelephant,name
+Malpedia,Mofang,Mofang,BRONZE WALKER,bronze walker,name
+Malpedia,Mofang,Mofang,Mofang,mofang,name
+Malpedia,Mofang,Mofang,Superman,superman,name
+Malpedia,Mogilevich,Mogilevich,Mogilevich,mogilevich,name
+Malpedia,Molatori,Molatori,Molatori,molatori,name
+Malpedia,Molerats,Molerats,ALUMINUM SARATOGA,aluminum saratoga,name
+Malpedia,Molerats,Molerats,BLACKSTEM,blackstem,name
+Malpedia,Molerats,Molerats,Extreme Jackal,extreme jackal,name
+Malpedia,Molerats,Molerats,G0021,g0021,mitre_external_id
+Malpedia,Molerats,Molerats,Gaza cybergang,gaza cybergang,name
+Malpedia,Molerats,Molerats,Gaza Hackers Team,gaza hackers team,name
+Malpedia,Molerats,Molerats,Molerats,molerats,name
+Malpedia,Molerats,Molerats,Moonlight,moonlight,name
+Malpedia,Molerats,Molerats,Operation Molerats,operation molerats,name
+Malpedia,MoneyTaker,MoneyTaker,MoneyTaker,moneytaker,name
+Malpedia,MONTY SPIDER,MONTY SPIDER,MONTY SPIDER,monty spider,name
+Malpedia,MONTY SPIDER,MONTY SPIDER,Spandex Tempest,spandex tempest,name
+Malpedia,Mora_001,Mora_001,Mora_001,mora_001,name
+Malpedia,MORH4x,MORH4x,MORH4x,morh4x,name
+Malpedia,MosesStaff,MosesStaff,DEV-0500,dev-0500,name
+Malpedia,MosesStaff,MosesStaff,DEV-500,dev-500,name
+Malpedia,MosesStaff,MosesStaff,Marigold Sandstorm,marigold sandstorm,name
+Malpedia,MosesStaff,MosesStaff,Moses Staff,moses staff,name
+Malpedia,MosesStaff,MosesStaff,MosesStaff,mosesstaff,name
+Malpedia,MosesStaff,MosesStaff,VENGEFUL KITTEN,vengeful kitten,name
+Malpedia,Moshen Dragon,Moshen Dragon,Moshen Dragon,moshen dragon,name
+Malpedia,Moskalvzapoe,Moskalvzapoe,MAN1,man1,name
+Malpedia,Moskalvzapoe,Moskalvzapoe,Moskalvzapoe,moskalvzapoe,name
+Malpedia,Moskalvzapoe,Moskalvzapoe,TA511,ta511,name
+Malpedia,MoustachedBouncer,MoustachedBouncer,MoustachedBouncer,moustachedbouncer,name
+Malpedia,Mr_Rot13,Mr_Rot13,Mr_Rot13,mr_rot13,name
+Malpedia,MuddyWater,MuddyWater,ATK51,atk51,name
+Malpedia,MuddyWater,MuddyWater,Boggy Serpens,boggy serpens,name
+Malpedia,MuddyWater,MuddyWater,COBALT ULSTER,cobalt ulster,name
+Malpedia,MuddyWater,MuddyWater,Earth Vetala,earth vetala,name
+Malpedia,MuddyWater,MuddyWater,G0069,g0069,mitre_external_id
+Malpedia,MuddyWater,MuddyWater,Mango Sandstorm,mango sandstorm,name
+Malpedia,MuddyWater,MuddyWater,MERCURY,mercury,name
+Malpedia,MuddyWater,MuddyWater,MUDDY ION,muddy ion,name
+Malpedia,MuddyWater,MuddyWater,MUDDYCOAST,muddycoast,name
+Malpedia,MuddyWater,MuddyWater,MuddyWater,muddywater,name
+Malpedia,MuddyWater,MuddyWater,Seedworm,seedworm,name
+Malpedia,MuddyWater,MuddyWater,Static Kitten,static kitten,name
+Malpedia,MuddyWater,MuddyWater,TA450,ta450,name
+Malpedia,MuddyWater,MuddyWater,TEMP.Zagros,temp.zagros,name
+Malpedia,MUMMY SPIDER,MUMMY SPIDER,GOLD CRESTWOOD,gold crestwood,name
+Malpedia,MUMMY SPIDER,MUMMY SPIDER,MUMMY SPIDER,mummy spider,name
+Malpedia,MUMMY SPIDER,MUMMY SPIDER,TA542,ta542,name
+Malpedia,MurenShark,MurenShark,Actor210426,actor210426,name
+Malpedia,MurenShark,MurenShark,MurenShark,murenshark,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,BASIN,basin,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,BASIN CASTLE,basin castle,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,BRONZE PRESIDENT,bronze president,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,Earth Preta,earth preta,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,HoneyMyte,honeymyte,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,LuminousMoth,luminousmoth,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,MUSTANG PANDA,mustang panda,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,Polaris,polaris,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,Red Lich,red lich,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,Stately Taurus,stately taurus,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,TA416,ta416,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,TANTALUM,tantalum,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,TEMP.HEX,temp.hex,name
+Malpedia,MUSTANG PANDA,MUSTANG PANDA,Twill Typhoon,twill typhoon,name
+Malpedia,Mustard Tempest,Mustard Tempest,DEV-0206,dev-0206,name
+Malpedia,Mustard Tempest,Mustard Tempest,Mustard Tempest,mustard tempest,name
+Malpedia,Mustard Tempest,Mustard Tempest,Purple Vallhund,purple vallhund,name
+Malpedia,Mysterious Elephant,Mysterious Elephant,Mysterious Elephant,mysterious elephant,name
+Malpedia,Mythic Likho,Mythic Likho,Arcane Werewolf,arcane werewolf,name
+Malpedia,Mythic Likho,Mythic Likho,Mythic Likho,mythic likho,name
+Malpedia,N4ughtysecTU,N4ughtysecTU,N4ughtysecTU,n4ughtysectu,name
+Malpedia,Naikon,Naikon,BRONZE GENEVA,bronze geneva,name
+Malpedia,Naikon,Naikon,BRONZE STERLING,bronze sterling,name
+Malpedia,Naikon,Naikon,Camerashy,camerashy,name
+Malpedia,Naikon,Naikon,G0013,g0013,mitre_external_id
+Malpedia,Naikon,Naikon,G0019,g0019,mitre_external_id
+Malpedia,Naikon,Naikon,Naikon,naikon,name
+Malpedia,Naikon,Naikon,NAIKON CASTLE,naikon castle,name
+Malpedia,Naikon,Naikon,OVERRIDE PANDA,override panda,name
+Malpedia,Naikon,Naikon,PLA Unit 78020,pla unit 78020,name
+Malpedia,Nam3L3ss,Nam3L3ss,Nam3L3ss,nam3l3ss,name
+Malpedia,Narketing163,Narketing163,Narketing163,narketing163,name
+Malpedia,NARWHAL SPIDER,NARWHAL SPIDER,GOLD ESSEX,gold essex,name
+Malpedia,NARWHAL SPIDER,NARWHAL SPIDER,NARWHAL SPIDER,narwhal spider,name
+Malpedia,NARWHAL SPIDER,NARWHAL SPIDER,Storm-0302,storm-0302,name
+Malpedia,NARWHAL SPIDER,NARWHAL SPIDER,TA544,ta544,name
+Malpedia,Natohub,Natohub,Natohub,natohub,name
+Malpedia,Nazar,Nazar,Nazar,nazar,name
+Malpedia,Nazar,Nazar,SIG37,sig37,name
+Malpedia,NB65,NB65,NB65,nb65,name
+Malpedia,NB65,NB65,Network Battalion 65,network battalion 65,name
+Malpedia,NEODYMIUM,NEODYMIUM,G0055,g0055,mitre_external_id
+Malpedia,NEODYMIUM,NEODYMIUM,NEODYMIUM,neodymium,name
+Malpedia,NetRunnerPR,NetRunnerPR,NetRunnerPR,netrunnerpr,name
+Malpedia,NewsPenguin,NewsPenguin,NewsPenguin,newspenguin,name
+Malpedia,Nexus Zeta,Nexus Zeta,Nexus Zeta,nexus zeta,name
+Malpedia,Nickel Alley,Nickel Alley,Nickel Alley,nickel alley,name
+Malpedia,Night Dragon,Night Dragon,G0014,g0014,mitre_external_id
+Malpedia,Night Dragon,Night Dragon,Night Dragon,night dragon,name
+Malpedia,NightEagle,NightEagle,APT-Q-95,apt-q-95,name
+Malpedia,NightEagle,NightEagle,NightEagle,nighteagle,name
+Malpedia,Nitro,Nitro,Covert Grove,covert grove,name
+Malpedia,Nitro,Nitro,Nitro,nitro,name
+Malpedia,NOCTURNAL SPIDER,NOCTURNAL SPIDER,NOCTURNAL SPIDER,nocturnal spider,name
+Malpedia,NOMAD PANDA,NOMAD PANDA,NOMAD PANDA,nomad panda,name
+Malpedia,NoName057(16),NoName057(16),05716nnm,05716nnm,name
+Malpedia,NoName057(16),NoName057(16),Nnm05716,nnm05716,name
+Malpedia,NoName057(16),NoName057(16),NoName057,noname057,name
+Malpedia,NoName057(16),NoName057(16),NoName057(16),noname057(16),name
+Malpedia,NoName057(16),NoName057(16),NoName05716,noname05716,name
+Malpedia,NOTROBIN,NOTROBIN,NOTROBIN,notrobin,name
+Malpedia,Nullbulge,Nullbulge,Nullbulge,nullbulge,name
+Malpedia,NyxarGroup,NyxarGroup,NyxarGroup,nyxargroup,name
+Malpedia,OilAlpha,OilAlpha,OilAlpha,oilalpha,name
+Malpedia,OilRig,OilRig,APT 34,apt 34,name
+Malpedia,OilRig,OilRig,APT34,apt34,name
+Malpedia,OilRig,OilRig,ATK40,atk40,name
+Malpedia,OilRig,OilRig,Cobalt Gypsy,cobalt gypsy,name
+Malpedia,OilRig,OilRig,Crambus,crambus,name
+Malpedia,OilRig,OilRig,Earth Simnavaz,earth simnavaz,name
+Malpedia,OilRig,OilRig,EUROPIUM,europium,name
+Malpedia,OilRig,OilRig,Evasive Serpens,evasive serpens,name
+Malpedia,OilRig,OilRig,G0049,g0049,mitre_external_id
+Malpedia,OilRig,OilRig,Hazel Sandstorm,hazel sandstorm,name
+Malpedia,OilRig,OilRig,Helix Kitten,helix kitten,name
+Malpedia,OilRig,OilRig,IRN2,irn2,name
+Malpedia,OilRig,OilRig,OilRig,oilrig,name
+Malpedia,OilRig,OilRig,SOLAR ION,solar ion,name
+Malpedia,OilRig,OilRig,TA452,ta452,name
+Malpedia,OilRig,OilRig,Twisted Kitten,twisted kitten,name
+Malpedia,OldGremlin,OldGremlin,OldGremlin,oldgremlin,name
+Malpedia,OnionDog,OnionDog,OnionDog,oniondog,name
+Malpedia,Opal Sleet,Opal Sleet,Konni,konni,name
+Malpedia,Opal Sleet,Opal Sleet,Opal Sleet,opal sleet,name
+Malpedia,Opal Sleet,Opal Sleet,OSMIUM,osmium,name
+Malpedia,Opal Sleet,Opal Sleet,Vedalia,vedalia,name
+Malpedia,Operation BugDrop,Operation BugDrop,Operation BugDrop,operation bugdrop,name
+Malpedia,Operation C-Major,Operation C-Major,APT 36,apt 36,name
+Malpedia,Operation C-Major,Operation C-Major,APT36,apt36,name
+Malpedia,Operation C-Major,Operation C-Major,C-Major,c-major,name
+Malpedia,Operation C-Major,Operation C-Major,COPPER FIELDSTONE,copper fieldstone,name
+Malpedia,Operation C-Major,Operation C-Major,Earth Karkaddan,earth karkaddan,name
+Malpedia,Operation C-Major,Operation C-Major,Green Havildar,green havildar,name
+Malpedia,Operation C-Major,Operation C-Major,Mythic Leopard,mythic leopard,name
+Malpedia,Operation C-Major,Operation C-Major,Operation C-Major,operation c-major,name
+Malpedia,Operation C-Major,Operation C-Major,ProjectM,projectm,name
+Malpedia,Operation C-Major,Operation C-Major,Storm-0156,storm-0156,name
+Malpedia,Operation C-Major,Operation C-Major,TMP.Lapis,tmp.lapis,name
+Malpedia,Operation C-Major,Operation C-Major,Transparent Tribe,transparent tribe,name
+Malpedia,Operation Cobalt Whisper,Operation Cobalt Whisper,Operation Cobalt Whisper,operation cobalt whisper,name
+Malpedia,Operation Comando,Operation Comando,Operation Comando,operation comando,name
+Malpedia,Operation DRBControl,Operation DRBControl,Operation DRBControl,operation drbcontrol,name
+Malpedia,Operation Emmental,Operation Emmental,Operation Emmental,operation emmental,name
+Malpedia,Operation Emmental,Operation Emmental,Retefe Gang,retefe gang,name
+Malpedia,Operation Emmental,Operation Emmental,Retefe Group,retefe group,name
+Malpedia,Operation ForumTroll,Operation ForumTroll,Operation ForumTroll,operation forumtroll,name
+Malpedia,Operation Ghoul,Operation Ghoul,Operation Ghoul,operation ghoul,name
+Malpedia,Operation Kabar Cobra,Operation Kabar Cobra,Operation Kabar Cobra,operation kabar cobra,name
+Malpedia,Operation Parliament,Operation Parliament,Operation Parliament,operation parliament,name
+Malpedia,Operation Poison Needles,Operation Poison Needles,Operation Poison Needles,operation poison needles,name
+Malpedia,Operation Red Signature,Operation Red Signature,Operation Red Signature,operation red signature,name
+Malpedia,Operation Shadow Force,Operation Shadow Force,Larva-24013,larva-24013,name
+Malpedia,Operation Shadow Force,Operation Shadow Force,Operation Shadow Force,operation shadow force,name
+Malpedia,Operation Shadow Force,Operation Shadow Force,TA-ShadowCricket,ta-shadowcricket,name
+Malpedia,Operation ShadowHammer,Operation ShadowHammer,Operation ShadowHammer,operation shadowhammer,name
+Malpedia,Operation Sharpshooter,Operation Sharpshooter,Operation Sharpshooter,operation sharpshooter,name
+Malpedia,Operation Soft Cell,Operation Soft Cell,GALLIUM,gallium,name
+Malpedia,Operation Soft Cell,Operation Soft Cell,Operation Soft Cell,operation soft cell,name
+Malpedia,Operation Triangulation,Operation Triangulation,Operation Triangulation,operation triangulation,name
+Malpedia,Operation WizardOpium,Operation WizardOpium,Operation WizardOpium,operation wizardopium,name
+Malpedia,Operation Wocao,Operation Wocao,Operation Wocao,operation wocao,name
+Malpedia,Orangeworm,Orangeworm,Orangeworm,orangeworm,name
+Malpedia,Orova,Orova,Orova,orova,name
+Malpedia,OurMine,OurMine,OurMine,ourmine,name
+Malpedia,OUTLAW SPIDER,OUTLAW SPIDER,OUTLAW SPIDER,outlaw spider,name
+Malpedia,OverFlame,OverFlame,OverFlame,overflame,name
+Malpedia,OVERLORD SPIDER,OVERLORD SPIDER,OVERLORD SPIDER,overlord spider,name
+Malpedia,Pacha Group,Pacha Group,Pacha Group,pacha group,name
+Malpedia,Packrat,Packrat,Packrat,packrat,name
+Malpedia,PALE PANDA,PALE PANDA,PALE PANDA,pale panda,name
+Malpedia,PARINACOTA,PARINACOTA,PARINACOTA,parinacota,name
+Malpedia,PARINACOTA,PARINACOTA,Wadhrama,wadhrama,name
+Malpedia,PARINACOTA,PARINACOTA,Wine Tempest,wine tempest,name
+Malpedia,PassCV,PassCV,PassCV,passcv,name
+Malpedia,Patched Lightning,Patched Lightning,Patched Lightning,patched lightning,name
+Malpedia,Patched Lightning,Patched Lightning,Storm-0113,storm-0113,name
+Malpedia,PayTool,PayTool,PayTool,paytool,name
+Malpedia,Pearl Sleet,Pearl Sleet,DEV-0215,dev-0215,name
+Malpedia,Pearl Sleet,Pearl Sleet,LAWRENCIUM,lawrencium,name
+Malpedia,Pearl Sleet,Pearl Sleet,Pearl Sleet,pearl sleet,name
+Malpedia,People's Cyber Army of Russia,People's Cyber Army of Russia,People's Cyber Army of Russia,people's cyber army of russia,name
+Malpedia,PerSwaysion,PerSwaysion,PerSwaysion,perswaysion,name
+Malpedia,PhantomControl,PhantomControl,PhantomControl,phantomcontrol,name
+Malpedia,Phlox Tempest,Phlox Tempest,DEV-0796,dev-0796,name
+Malpedia,Phlox Tempest,Phlox Tempest,Phlox Tempest,phlox tempest,name
+Malpedia,Pickaxe,Pickaxe,Pickaxe,pickaxe,name
+Malpedia,Pickaxe,Pickaxe,Prying Libra,prying libra,name
+Malpedia,PINCHY SPIDER,PINCHY SPIDER,PINCHY SPIDER,pinchy spider,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,Agonizing Serpens,agonizing serpens,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,Agrius,agrius,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,AMERICIUM,americium,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,Black Shadow,black shadow,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,BlackShadow,blackshadow,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,DEV-0022,dev-0022,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,Pink Sandstorm,pink sandstorm,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,SPECTRAL KITTEN,spectral kitten,name
+Malpedia,Pink Sandstorm,Pink Sandstorm,UNC2428,unc2428,name
+Malpedia,Pinstripe Lightning,Pinstripe Lightning,Arid Viper,arid viper,name
+Malpedia,Pinstripe Lightning,Pinstripe Lightning,Desert Falcons,desert falcons,name
+Malpedia,Pinstripe Lightning,Pinstripe Lightning,NIOBIUM,niobium,name
+Malpedia,Pinstripe Lightning,Pinstripe Lightning,Pinstripe Lightning,pinstripe lightning,name
+Malpedia,Pinstripe Lightning,Pinstripe Lightning,RENEGADE JACKAL,renegade jackal,name
+Malpedia,Pinstripe Lightning,Pinstripe Lightning,Scimitar,scimitar,name
+Malpedia,PIZZO SPIDER,PIZZO SPIDER,Ambiorx,ambiorx,name
+Malpedia,PIZZO SPIDER,PIZZO SPIDER,DD4BC,dd4bc,name
+Malpedia,PIZZO SPIDER,PIZZO SPIDER,PIZZO SPIDER,pizzo spider,name
+Malpedia,PLATINUM,PLATINUM,ATK33,atk33,name
+Malpedia,PLATINUM,PLATINUM,G0068,g0068,mitre_external_id
+Malpedia,PLATINUM,PLATINUM,PLATINUM,platinum,name
+Malpedia,PLATINUM,PLATINUM,TwoForOne,twoforone,name
+Malpedia,PlushDaemon,PlushDaemon,PlushDaemon,plushdaemon,name
+Malpedia,POISON CARP,POISON CARP,Earth Empusa,earth empusa,name
+Malpedia,POISON CARP,POISON CARP,Evil Eye,evil eye,name
+Malpedia,POISON CARP,POISON CARP,POISON CARP,poison carp,name
+Malpedia,POISON CARP,POISON CARP,Red Dev 16,red dev 16,name
+Malpedia,PoisonSeed,PoisonSeed,PoisonSeed,poisonseed,name
+Malpedia,POISONUS PANDA,POISONUS PANDA,POISONUS PANDA,poisonus panda,name
+Malpedia,POLONIUM,POLONIUM,GREATRIFT,greatrift,name
+Malpedia,POLONIUM,POLONIUM,INCENDIARY JACKAL,incendiary jackal,name
+Malpedia,POLONIUM,POLONIUM,Plaid Rain,plaid rain,name
+Malpedia,POLONIUM,POLONIUM,POLONIUM,polonium,name
+Malpedia,POLONIUM,POLONIUM,UNC4453,unc4453,name
+Malpedia,Poseidon Group,Poseidon Group,G0033,g0033,mitre_external_id
+Malpedia,Poseidon Group,Poseidon Group,Poseidon Group,poseidon group,name
+Malpedia,PowerPool,PowerPool,IAmTheKing,iamtheking,name
+Malpedia,PowerPool,PowerPool,PowerPool,powerpool,name
+Malpedia,PREDATOR PANDA,PREDATOR PANDA,PREDATOR PANDA,predator panda,name
+Malpedia,Predatory Sparrow,Predatory Sparrow,Gonjeshke Darande,gonjeshke darande,name
+Malpedia,Predatory Sparrow,Predatory Sparrow,Indra,indra,name
+Malpedia,Predatory Sparrow,Predatory Sparrow,Predatory Sparrow,predatory sparrow,name
+Malpedia,ProCC,ProCC,ProCC,procc,name
+Malpedia,ProjectSauron,ProjectSauron,G0041,g0041,mitre_external_id
+Malpedia,ProjectSauron,ProjectSauron,Project Sauron,project sauron,name
+Malpedia,ProjectSauron,ProjectSauron,ProjectSauron,projectsauron,name
+Malpedia,ProjectSauron,ProjectSauron,Sauron,sauron,name
+Malpedia,ProjectSauron,ProjectSauron,Strider,strider,name
+Malpedia,Prolific Puma,Prolific Puma,Prolific Puma,prolific puma,name
+Malpedia,PROMETHIUM,PROMETHIUM,APT-C-41,apt-c-41,name
+Malpedia,PROMETHIUM,PROMETHIUM,G0056,g0056,mitre_external_id
+Malpedia,PROMETHIUM,PROMETHIUM,PROMETHIUM,promethium,name
+Malpedia,PROMETHIUM,PROMETHIUM,StrongPity,strongpity,name
+Malpedia,Prophet Spider,Prophet Spider,GOLD MELODY,gold melody,name
+Malpedia,Prophet Spider,Prophet Spider,Prophet Spider,prophet spider,name
+Malpedia,Prophet Spider,Prophet Spider,UNC961,unc961,name
+Malpedia,puNK-003,puNK-003,puNK-003,punk-003,name
+Malpedia,PurpleHaze,PurpleHaze,PurpleHaze,purplehaze,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,APT-C-09,apt-c-09,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,ATK11,atk11,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,Chinastrats,chinastrats,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,Dropping Elephant,dropping elephant,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,G0040,g0040,mitre_external_id
+Malpedia,QUILTED TIGER,QUILTED TIGER,Monsoon,monsoon,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,Orange Athos,orange athos,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,Patchwork,patchwork,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,QUILTED TIGER,quilted tiger,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,Sarit,sarit,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,Thirsty Gemini,thirsty gemini,name
+Malpedia,QUILTED TIGER,QUILTED TIGER,ZINC EMERSON,zinc emerson,name
+Malpedia,R00tK1T,R00tK1T,R00tK1T,r00tk1t,name
+Malpedia,RADIO PANDA,RADIO PANDA,RADIO PANDA,radio panda,name
+Malpedia,RADIO PANDA,RADIO PANDA,Shrouded Crossbow,shrouded crossbow,name
+Malpedia,RaHDit,RaHDit,RaHDit,rahdit,name
+Malpedia,RaHDit,RaHDit,Russian Angry Hackers Did It,russian angry hackers did it,name
+Malpedia,RANCOR,RANCOR,G0075,g0075,mitre_external_id
+Malpedia,RANCOR,RANCOR,RANCOR,rancor,name
+Malpedia,RANCOR,RANCOR,Rancor group,rancor group,name
+Malpedia,RANCOR,RANCOR,Rancor Taurus,rancor taurus,name
+Malpedia,RansomHouse,RansomHouse,RansomHouse,ransomhouse,name
+Malpedia,RansomHub,RansomHub,RansomHub,ransomhub,name
+Malpedia,RansomVC,RansomVC,Ransomed.vc,ransomed.vc,name
+Malpedia,RansomVC,RansomVC,RansomVC,ransomvc,name
+Malpedia,Raspberry Typhoon,Raspberry Typhoon,RADIUM,radium,name
+Malpedia,Raspberry Typhoon,Raspberry Typhoon,Raspberry Typhoon,raspberry typhoon,name
+Malpedia,RASPITE,RASPITE,LeafMiner,leafminer,name
+Malpedia,RASPITE,RASPITE,RASPITE,raspite,name
+Malpedia,RATPAK SPIDER,RATPAK SPIDER,RATPAK SPIDER,ratpak spider,name
+Malpedia,RAZOR TIGER,RAZOR TIGER,APT-C-17,apt-c-17,name
+Malpedia,RAZOR TIGER,RAZOR TIGER,Rattlesnake,rattlesnake,name
+Malpedia,RAZOR TIGER,RAZOR TIGER,RAZOR TIGER,razor tiger,name
+Malpedia,RAZOR TIGER,RAZOR TIGER,SideWinder,sidewinder,name
+Malpedia,RAZOR TIGER,RAZOR TIGER,T-APT-04,t-apt-04,name
+Malpedia,Rebel Jackal,Rebel Jackal,FallagaTeam,fallagateam,name
+Malpedia,Rebel Jackal,Rebel Jackal,Rebel Jackal,rebel jackal,name
+Malpedia,Reckless Rabbit,Reckless Rabbit,Reckless Rabbit,reckless rabbit,name
+Malpedia,Red Charon,Red Charon,Red Charon,red charon,name
+Malpedia,Red Dev 17,Red Dev 17,Red Dev 17,red dev 17,name
+Malpedia,Red Menshen,Red Menshen,Earth Bluecrow,earth bluecrow,name
+Malpedia,Red Menshen,Red Menshen,Red Dev 18,red dev 18,name
+Malpedia,Red Menshen,Red Menshen,Red Menshen,red menshen,name
+Malpedia,Red Nue,Red Nue,LuoYu,luoyu,name
+Malpedia,Red Nue,Red Nue,Red Nue,red nue,name
+Malpedia,Red-Lili,Red-Lili,Red-Lili,red-lili,name
+Malpedia,RedAlpha,RedAlpha,DeepCliff,deepcliff,name
+Malpedia,RedAlpha,RedAlpha,Red Dev 3,red dev 3,name
+Malpedia,RedAlpha,RedAlpha,RedAlpha,redalpha,name
+Malpedia,RedDelta,RedDelta,RedDelta,reddelta,name
+Malpedia,RedEcho,RedEcho,RedEcho,redecho,name
+Malpedia,Redfly,Redfly,Redfly,redfly,name
+Malpedia,RedGolf,RedGolf,RedGolf,redgolf,name
+Malpedia,RedJuliett,RedJuliett,RedJuliett,redjuliett,name
+Malpedia,RedKitten,RedKitten,RedKitten,redkitten,name
+Malpedia,RedStinger,RedStinger,Bad Magic,bad magic,name
+Malpedia,RedStinger,RedStinger,RedStinger,redstinger,name
+Malpedia,REF2924,REF2924,REF2924,ref2924,name
+Malpedia,REF5961,REF5961,REF5961,ref5961,name
+Malpedia,REF7707,REF7707,CL-STA-0049,cl-sta-0049,name
+Malpedia,REF7707,REF7707,Jewelbug,jewelbug,name
+Malpedia,REF7707,REF7707,REF7707,ref7707,name
+Malpedia,ResumeLooters,ResumeLooters,ResumeLooters,resumelooters,name
+Malpedia,Returned Libra,Returned Libra,8220 Mining Group,8220 mining group,name
+Malpedia,Returned Libra,Returned Libra,Returned Libra,returned libra,name
+Malpedia,RevengeHotels,RevengeHotels,RevengeHotels,revengehotels,name
+Malpedia,RGB-TEAM,RGB-TEAM,RGB-TEAM,rgb-team,name
+Malpedia,RIDDLE SPIDER,RIDDLE SPIDER,RIDDLE SPIDER,riddle spider,name
+Malpedia,RipperSec,RipperSec,RipperSec,rippersec,name
+Malpedia,Roaming Mantis,Roaming Mantis,Roaming Mantis,roaming mantis,name
+Malpedia,Roaming Mantis,Roaming Mantis,Roaming Mantis Group,roaming mantis group,name
+Malpedia,Roaming Tiger,Roaming Tiger,BRONZE WOODLAND,bronze woodland,name
+Malpedia,Roaming Tiger,Roaming Tiger,Roaming Tiger,roaming tiger,name
+Malpedia,Roaming Tiger,Roaming Tiger,Rotten Tomato,rotten tomato,name
+Malpedia,Rocke,Rocke,Aged Libra,aged libra,name
+Malpedia,Rocke,Rocke,Rocke,rocke,name
+Malpedia,Rocket Kitten,Rocket Kitten,Operation Woolen Goldfish,operation woolen goldfish,name
+Malpedia,Rocket Kitten,Rocket Kitten,Operation Woolen-Goldfish,operation woolen-goldfish,name
+Malpedia,Rocket Kitten,Rocket Kitten,Rocket Kitten,rocket kitten,name
+Malpedia,Rocket Kitten,Rocket Kitten,TEMP.Beanie,temp.beanie,name
+Malpedia,Rocket Kitten,Rocket Kitten,Thamar Reservoir,thamar reservoir,name
+Malpedia,Rocket Kitten,Rocket Kitten,Timberworm,timberworm,name
+Malpedia,RomCom,RomCom,RomCom,romcom,name
+Malpedia,RomCom,RomCom,Storm-0978,storm-0978,name
+Malpedia,RomCom,RomCom,UAT-5647,uat-5647,name
+Malpedia,RTM,RTM,G0048,g0048,mitre_external_id
+Malpedia,RTM,RTM,RTM,rtm,name
+Malpedia,Ruby Sleet,Ruby Sleet,CERIUM,cerium,name
+Malpedia,Ruby Sleet,Ruby Sleet,Ruby Sleet,ruby sleet,name
+Malpedia,RUBYCARP,RUBYCARP,RUBYCARP,rubycarp,name
+Malpedia,RuskiNet,RuskiNet,RuskiNet,ruskinet,name
+Malpedia,Ruthless Rabbit,Ruthless Rabbit,Ruthless Rabbit,ruthless rabbit,name
+Malpedia,Saad Tycoon,Saad Tycoon,Saad Tycoon,saad tycoon,name
+Malpedia,SABRE PANDA,SABRE PANDA,SABRE PANDA,sabre panda,name
+Malpedia,SaintBear,SaintBear,Bleeding Bear,bleeding bear,name
+Malpedia,SaintBear,SaintBear,Cadet Blizzard,cadet blizzard,name
+Malpedia,SaintBear,SaintBear,DEV-0587,dev-0587,name
+Malpedia,SaintBear,SaintBear,EMBER BEAR,ember bear,name
+Malpedia,SaintBear,SaintBear,FROZENVISTA,frozenvista,name
+Malpedia,SaintBear,SaintBear,Lorec Bear,lorec bear,name
+Malpedia,SaintBear,SaintBear,Lorec53,lorec53,name
+Malpedia,SaintBear,SaintBear,Nascent Ursa,nascent ursa,name
+Malpedia,SaintBear,SaintBear,Nodaria,nodaria,name
+Malpedia,SaintBear,SaintBear,Saint Bear,saint bear,name
+Malpedia,SaintBear,SaintBear,SaintBear,saintbear,name
+Malpedia,SaintBear,SaintBear,Storm-0587,storm-0587,name
+Malpedia,SaintBear,SaintBear,TA471,ta471,name
+Malpedia,SaintBear,SaintBear,UAC-0056,uac-0056,name
+Malpedia,SaintBear,SaintBear,UNC2589,unc2589,name
+Malpedia,SALTY SPIDER,SALTY SPIDER,SALTY SPIDER,salty spider,name
+Malpedia,SAMBASPIDER,SAMBASPIDER,SAMBASPIDER,sambaspider,name
+Malpedia,SAMURAI PANDA,SAMURAI PANDA,PLA Navy,pla navy,name
+Malpedia,SAMURAI PANDA,SAMURAI PANDA,SAMURAI PANDA,samurai panda,name
+Malpedia,SAMURAI PANDA,SAMURAI PANDA,Wisp Team,wisp team,name
+Malpedia,SandCat,SandCat,SandCat,sandcat,name
+Malpedia,Sandman APT,Sandman APT,Sandman APT,sandman apt,name
+Malpedia,Sands Casino,Sands Casino,Sands Casino,sands casino,name
+Malpedia,Sandworm,Sandworm,APT44,apt44,name
+Malpedia,Sandworm,Sandworm,BE2,be2,name
+Malpedia,Sandworm,Sandworm,BlackEnergy Lite,blackenergy lite,name
+Malpedia,Sandworm,Sandworm,Blue Echidna,blue echidna,name
+Malpedia,Sandworm,Sandworm,ELECTRUM,electrum,name
+Malpedia,Sandworm,Sandworm,FROZENBARENTS,frozenbarents,name
+Malpedia,Sandworm,Sandworm,G0034,g0034,mitre_external_id
+Malpedia,Sandworm,Sandworm,IRIDIUM,iridium,name
+Malpedia,Sandworm,Sandworm,IRON VIKING,iron viking,name
+Malpedia,Sandworm,Sandworm,PHANTOM,phantom,name
+Malpedia,Sandworm,Sandworm,Quedagh,quedagh,name
+Malpedia,Sandworm,Sandworm,Sandworm,sandworm,name
+Malpedia,Sandworm,Sandworm,SANDWORM RELIC,sandworm relic,name
+Malpedia,Sandworm,Sandworm,Seashell Blizzard,seashell blizzard,name
+Malpedia,Sandworm,Sandworm,TeleBots,telebots,name
+Malpedia,Sandworm,Sandworm,TEMP.Noble,temp.noble,name
+Malpedia,Sandworm,Sandworm,UAC-0082,uac-0082,name
+Malpedia,Sandworm,Sandworm,UAC-0113,uac-0113,name
+Malpedia,Sandworm,Sandworm,UAC-0145,uac-0145,name
+Malpedia,Sandworm,Sandworm,VOODOO BEAR,voodoo bear,name
+Malpedia,Sath-ı Müdafaa,Sath-ı Müdafaa,Sath-ı Müdafaa,sath-ı müdafaa,name
+Malpedia,ScamClub,ScamClub,ScamClub,scamclub,name
+Malpedia,Scarab,Scarab,Scarab,scarab,name
+Malpedia,Scarlet Mimic,Scarlet Mimic,G0029,g0029,mitre_external_id
+Malpedia,Scarlet Mimic,Scarlet Mimic,Golfing Taurus,golfing taurus,name
+Malpedia,Scarlet Mimic,Scarlet Mimic,Scarlet Mimic,scarlet mimic,name
+Malpedia,SCARLETEEL,SCARLETEEL,SCARLETEEL,scarleteel,name
+Malpedia,Scarred Manticore,Scarred Manticore,Scarred Manticore,scarred manticore,name
+Malpedia,Scattered Canary,Scattered Canary,Scattered Canary,scattered canary,name
+Malpedia,Scattered Lapsus Hunters,Scattered Lapsus Hunters,Scattered Lapsus Hunters,scattered lapsus hunters,name
+Malpedia,Scattered Lapsus Hunters,Scattered Lapsus Hunters,Scattered Lapsus$ Hunters,scattered lapsus$ hunters,name
+Malpedia,Scattered Spider,Scattered Spider,0ktapus,0ktapus,name
+Malpedia,Scattered Spider,Scattered Spider,DEV-0971,dev-0971,name
+Malpedia,Scattered Spider,Scattered Spider,Muddled Libra,muddled libra,name
+Malpedia,Scattered Spider,Scattered Spider,Octo Tempest,octo tempest,name
+Malpedia,Scattered Spider,Scattered Spider,Oktapus,oktapus,name
+Malpedia,Scattered Spider,Scattered Spider,Scatter Swine,scatter swine,name
+Malpedia,Scattered Spider,Scattered Spider,Scattered Spider,scattered spider,name
+Malpedia,Scattered Spider,Scattered Spider,Scattered Swine,scattered swine,name
+Malpedia,Scattered Spider,Scattered Spider,Starfraud,starfraud,name
+Malpedia,Scattered Spider,Scattered Spider,Storm-0971,storm-0971,name
+Malpedia,Scattered Spider,Scattered Spider,UNC3944,unc3944,name
+Malpedia,ScreamedJungle,ScreamedJungle,ScreamedJungle,screamedjungle,name
+Malpedia,Scripted Sparrow,Scripted Sparrow,Scripted Sparrow,scripted sparrow,name
+Malpedia,SCULLY SPIDER,SCULLY SPIDER,SCULLY SPIDER,scully spider,name
+Malpedia,Sea Turtle,Sea Turtle,COSMIC WOLF,cosmic wolf,name
+Malpedia,Sea Turtle,Sea Turtle,Marbled Dust,marbled dust,name
+Malpedia,Sea Turtle,Sea Turtle,Sea Turtle,sea turtle,name
+Malpedia,Sea Turtle,Sea Turtle,SILICON,silicon,name
+Malpedia,Sea Turtle,Sea Turtle,Teal Kurma,teal kurma,name
+Malpedia,Sea Turtle,Sea Turtle,UNC1326,unc1326,name
+Malpedia,SEXi,SEXi,SEXi,sexi,name
+Malpedia,Shadow Network,Shadow Network,Shadow Network,shadow network,name
+Malpedia,SHADOW-AETHER-015,SHADOW-AETHER-015,SHADOW-AETHER-015,shadow-aether-015,name
+Malpedia,Shadow-Earth-053,Shadow-Earth-053,Shadow-Earth-053,shadow-earth-053,name
+Malpedia,SHADOW-VOID-042,SHADOW-VOID-042,SHADOW-VOID-042,shadow-void-042,name
+Malpedia,SHADOW-WATER-063,SHADOW-WATER-063,SHADOW-WATER-063,shadow-water-063,name
+Malpedia,ShadowSyndicate,ShadowSyndicate,ShadowSyndicate,shadowsyndicate,name
+Malpedia,ShadyPanda,ShadyPanda,ShadyPanda,shadypanda,name
+Malpedia,ShaggyPanther,ShaggyPanther,ShaggyPanther,shaggypanther,name
+Malpedia,Shahid Hemmat,Shahid Hemmat,Shahid Hemmat,shahid hemmat,name
+Malpedia,Shamoon Group,Shamoon Group,Cutting Sword of Justice,cutting sword of justice,name
+Malpedia,Shamoon Group,Shamoon Group,Shamoon Group,shamoon group,name
+Malpedia,SHARK SPIDER,SHARK SPIDER,SHARK SPIDER,shark spider,name
+Malpedia,SharpPanda,SharpPanda,Sharp Dragon,sharp dragon,name
+Malpedia,SharpPanda,SharpPanda,SharpPanda,sharppanda,name
+Malpedia,ShinyHunters,ShinyHunters,ShinyHunters,shinyhunters,name
+Malpedia,ShroudedSnooper,ShroudedSnooper,ShroudedSnooper,shroudedsnooper,name
+Malpedia,SideCopy,SideCopy,SideCopy,sidecopy,name
+Malpedia,SiegedSec,SiegedSec,SiegedSec,siegedsec,name
+Malpedia,Siesta,Siesta,Siesta,siesta,name
+Malpedia,Silence group,Silence group,Silence,silence,name
+Malpedia,Silence group,Silence group,Silence group,silence group,name
+Malpedia,Silence group,Silence group,WHISPER SPIDER,whisper spider,name
+Malpedia,Silent Chollima,Silent Chollima,Andariel,andariel,name
+Malpedia,Silent Chollima,Silent Chollima,GOP,gop,name
+Malpedia,Silent Chollima,Silent Chollima,Guardian of Peace,guardian of peace,name
+Malpedia,Silent Chollima,Silent Chollima,Onyx Sleet,onyx sleet,name
+Malpedia,Silent Chollima,Silent Chollima,OperationTroy,operationtroy,name
+Malpedia,Silent Chollima,Silent Chollima,PLUTONIUM,plutonium,name
+Malpedia,Silent Chollima,Silent Chollima,Silent Chollima,silent chollima,name
+Malpedia,Silent Chollima,Silent Chollima,Subgroup: Andariel,subgroup: andariel,name
+Malpedia,Silent Chollima,Silent Chollima,WHOis Team,whois team,name
+Malpedia,Silent Librarian,Silent Librarian,COBALT DICKENS,cobalt dickens,name
+Malpedia,Silent Librarian,Silent Librarian,Mabna Institute,mabna institute,name
+Malpedia,Silent Librarian,Silent Librarian,Mabna Institute Group,mabna institute group,name
+Malpedia,Silent Librarian,Silent Librarian,Silent Librarian,silent librarian,name
+Malpedia,Silent Librarian,Silent Librarian,TA407,ta407,name
+Malpedia,Silent Librarian,Silent Librarian,TA4900,ta4900,name
+Malpedia,Silent Librarian,Silent Librarian,Yellow Nabu,yellow nabu,name
+Malpedia,SilitNetwork,SilitNetwork,SilitNetwork,silitnetwork,name
+Malpedia,SILKFIN AGENCY,SILKFIN AGENCY,SILKFIN AGENCY,silkfin agency,name
+Malpedia,SilkParasite,SilkParasite,SilkParasite,silkparasite,name
+Malpedia,SilkSpecter,SilkSpecter,SilkSpecter,silkspecter,name
+Malpedia,SilverFish,SilverFish,SilverFish,silverfish,name
+Malpedia,SilverTerrier,SilverTerrier,SilverTerrier,silverterrier,name
+Malpedia,Sima,Sima,Sima,sima,name
+Malpedia,SINGING SPIDER,SINGING SPIDER,SINGING SPIDER,singing spider,name
+Malpedia,SingularityMD,SingularityMD,SingularityMD,singularitymd,name
+Malpedia,Sinobi,Sinobi,Sinobi,sinobi,name
+Malpedia,SkidSec,SkidSec,SkidSec,skidsec,name
+Malpedia,SkidSec,SkidSec,SkidSec Leaks,skidsec leaks,name
+Malpedia,SLIME29,SLIME29,SLIME29,slime29,name
+Malpedia,SLIME88,SLIME88,SLIME88,slime88,name
+Malpedia,Slingshot,Slingshot,Slingshot,slingshot,name
+Malpedia,SlopAds,SlopAds,SlopAds,slopads,name
+Malpedia,SloppyLemming,SloppyLemming,SloppyLemming,sloppylemming,name
+Malpedia,Smishing Triad,Smishing Triad,Smishing Triad,smishing triad,name
+Malpedia,SMOKY SPIDER,SMOKY SPIDER,SMOKY SPIDER,smoky spider,name
+Malpedia,SmugX,SmugX,SmugX,smugx,name
+Malpedia,Snake Wine,Snake Wine,Snake Wine,snake wine,name
+Malpedia,SneakyChef,SneakyChef,SneakyChef,sneakychef,name
+Malpedia,SNOWGLOBE,SNOWGLOBE,Animal Farm,animal farm,name
+Malpedia,SNOWGLOBE,SNOWGLOBE,ATK8,atk8,name
+Malpedia,SNOWGLOBE,SNOWGLOBE,SNOWGLOBE,snowglobe,name
+Malpedia,SnowSoul,SnowSoul,SnowSoul,snowsoul,name
+Malpedia,SOLAR SPIDER,SOLAR SPIDER,SOLAR SPIDER,solar spider,name
+Malpedia,Solntsepek,Solntsepek,Solntsepek,solntsepek,name
+Malpedia,SongXY,SongXY,SongXY,songxy,name
+Malpedia,Sowbug,Sowbug,G0054,g0054,mitre_external_id
+Malpedia,Sowbug,Sowbug,Sowbug,sowbug,name
+Malpedia,Sp1d3r,Sp1d3r,Sp1d3r,sp1d3r,name
+Malpedia,SpaceBears,SpaceBears,SpaceBears,spacebears,name
+Malpedia,SparklingGoblin,SparklingGoblin,SparklingGoblin,sparklinggoblin,name
+Malpedia,SPICY PANDA,SPICY PANDA,SPICY PANDA,spicy panda,name
+Malpedia,SPIKEDWINE,SPIKEDWINE,SPIKEDWINE,spikedwine,name
+Malpedia,STAC5143,STAC5143,STAC5143,stac5143,name
+Malpedia,STARDUST CHOLLIMA,STARDUST CHOLLIMA,Sapphire Sleet,sapphire sleet,name
+Malpedia,STARDUST CHOLLIMA,STARDUST CHOLLIMA,STARDUST CHOLLIMA,stardust chollima,name
+Malpedia,Stargazer Goblin,Stargazer Goblin,Stargazer Goblin,stargazer goblin,name
+Malpedia,Starry Addax,Starry Addax,Starry Addax,starry addax,name
+Malpedia,Stealth Falcon,Stealth Falcon,FruityArmor,fruityarmor,name
+Malpedia,Stealth Falcon,Stealth Falcon,G0038,g0038,mitre_external_id
+Malpedia,Stealth Falcon,Stealth Falcon,Stealth Falcon,stealth falcon,name
+Malpedia, Stealth Mango and Tangelo ,Stealth Mango and Tangelo,Stealth Mango and Tangelo,stealth mango and tangelo,name
+Malpedia,Storm Cloud,Storm Cloud,Storm Cloud,storm cloud,name
+Malpedia,Storm-0062,Storm-0062,DarkShadow,darkshadow,name
+Malpedia,Storm-0062,Storm-0062,Oro0lxy,oro0lxy,name
+Malpedia,Storm-0062,Storm-0062,Storm-0062,storm-0062,name
+Malpedia,Storm-0249,Storm-0249,DEV-0249,dev-0249,name
+Malpedia,Storm-0249,Storm-0249,Storm-0249,storm-0249,name
+Malpedia,Storm-0252,Storm-0252,CHATTY SPIDER,chatty spider,name
+Malpedia,Storm-0252,Storm-0252,Storm-0252,storm-0252,name
+Malpedia,Storm-0324,Storm-0324,DEV-0324,dev-0324,name
+Malpedia,Storm-0324,Storm-0324,Sagrid,sagrid,name
+Malpedia,Storm-0324,Storm-0324,Storm-0324,storm-0324,name
+Malpedia,Storm-0324,Storm-0324,TA543,ta543,name
+Malpedia,Storm-0381,Storm-0381,DEV-0381,dev-0381,name
+Malpedia,Storm-0381,Storm-0381,Storm-0381,storm-0381,name
+Malpedia,Storm-0473,Storm-0473,Storm-0473,storm-0473,name
+Malpedia,Storm-0473,Storm-0473,UNC2849,unc2849,name
+Malpedia,Storm-0494,Storm-0494,Storm-0494,storm-0494,name
+Malpedia,Storm-0501,Storm-0501,Storm-0501,storm-0501,name
+Malpedia,Storm-0506,Storm-0506,Storm-0506,storm-0506,name
+Malpedia,Storm-0530,Storm-0530,DEV-0530,dev-0530,name
+Malpedia,Storm-0530,Storm-0530,H0lyGh0st,h0lygh0st,name
+Malpedia,Storm-0530,Storm-0530,Storm-0530,storm-0530,name
+Malpedia,Storm-0539,Storm-0539,Storm-0539,storm-0539,name
+Malpedia,Storm-0558,Storm-0558,Storm-0558,storm-0558,name
+Malpedia,Storm-0826,Storm-0826,Storm-0826,storm-0826,name
+Malpedia,Storm-0829,Storm-0829,DEV-0829,dev-0829,name
+Malpedia,Storm-0829,Storm-0829,Nwgen Team,nwgen team,name
+Malpedia,Storm-0829,Storm-0829,Storm-0829,storm-0829,name
+Malpedia,Storm-0835,Storm-0835,Storm-0835,storm-0835,name
+Malpedia,Storm-0867,Storm-0867,DEV-0867,dev-0867,name
+Malpedia,Storm-0867,Storm-0867,Storm-0867,storm-0867,name
+Malpedia,Storm-0940,Storm-0940,CovertNetwork-1658,covertnetwork-1658,name
+Malpedia,Storm-0940,Storm-0940,ORB07,orb07,name
+Malpedia,Storm-0940,Storm-0940,Storm-0940,storm-0940,name
+Malpedia,Storm-1044,Storm-1044,DEV-1044,dev-1044,name
+Malpedia,Storm-1044,Storm-1044,Storm-1044,storm-1044,name
+Malpedia,Storm-1084,Storm-1084,DEV-1084,dev-1084,name
+Malpedia,Storm-1084,Storm-1084,Storm-1084,storm-1084,name
+Malpedia,Storm-1099,Storm-1099,Storm-1099,storm-1099,name
+Malpedia,Storm-1101,Storm-1101,DEV-1101,dev-1101,name
+Malpedia,Storm-1101,Storm-1101,Storm-1101,storm-1101,name
+Malpedia,Storm-1113,Storm-1113,APOTHECARY SPIDER,apothecary spider,name
+Malpedia,Storm-1113,Storm-1113,Storm-1113,storm-1113,name
+Malpedia,Storm-1133,Storm-1133,Storm-1133,storm-1133,name
+Malpedia,Storm-1152,Storm-1152,Storm-1152,storm-1152,name
+Malpedia,Storm-1167,Storm-1167,DEV-1167,dev-1167,name
+Malpedia,Storm-1167,Storm-1167,Storm-1167,storm-1167,name
+Malpedia,Storm-1175,Storm-1175,Storm-1175,storm-1175,name
+Malpedia,Storm-1283,Storm-1283,Storm-1283,storm-1283,name
+Malpedia,Storm-1286,Storm-1286,Storm-1286,storm-1286,name
+Malpedia,Storm-1295,Storm-1295,DEV-1295,dev-1295,name
+Malpedia,Storm-1295,Storm-1295,Storm-1295,storm-1295,name
+Malpedia,Storm-1516,Storm-1516,CopyCop,copycop,name
+Malpedia,Storm-1516,Storm-1516,Storm-1516,storm-1516,name
+Malpedia,Storm-1567,Storm-1567,Akira,akira,name
+Malpedia,Storm-1567,Storm-1567,GOLD SAHARA,gold sahara,name
+Malpedia,Storm-1567,Storm-1567,PUNK SPIDER,punk spider,name
+Malpedia,Storm-1567,Storm-1567,Storm-1567,storm-1567,name
+Malpedia,Storm-1575,Storm-1575,Storm-1575,storm-1575,name
+Malpedia,Storm-1674,Storm-1674,Storm-1674,storm-1674,name
+Malpedia,Storm-1679,Storm-1679,Storm-1679,storm-1679,name
+Malpedia,Storm-1747,Storm-1747,Storm-1747,storm-1747,name
+Malpedia,Storm-1849,Storm-1849,Storm-1849,storm-1849,name
+Malpedia,Storm-1849,Storm-1849,UAT4356,uat4356,name
+Malpedia,Storm-1977,Storm-1977,Storm-1977,storm-1977,name
+Malpedia,Storm-2077,Storm-2077,RedNovember,rednovember,name
+Malpedia,Storm-2077,Storm-2077,Storm-2077,storm-2077,name
+Malpedia,Storm-2077,Storm-2077,TAG-100,tag-100,name
+Malpedia,Storm-2139,Storm-2139,Storm-2139,storm-2139,name
+Malpedia,Storm-2372,Storm-2372,Storm-2372,storm-2372,name
+Malpedia,Storm-2460,Storm-2460,Storm-2460,storm-2460,name
+Malpedia,Storm-2561,Storm-2561,Storm-2561,storm-2561,name
+Malpedia,Storm-2603,Storm-2603,Storm-2603,storm-2603,name
+Malpedia,Storm-2657,Storm-2657,Storm-2657,storm-2657,name
+Malpedia,Storm-2945,Storm-2945,Storm-2945,storm-2945,name
+Malpedia,Storm-2949,Storm-2949,Storm-2949,storm-2949,name
+Malpedia,StucxTeam,StucxTeam,StucxTeam,stucxteam,name
+Malpedia,Sunglow Blizzard,Sunglow Blizzard,DEV-0665,dev-0665,name
+Malpedia,Sunglow Blizzard,Sunglow Blizzard,Sunglow Blizzard,sunglow blizzard,name
+Malpedia,Swan Vector,Swan Vector,Swan Vector,swan vector,name
+Malpedia,SWEED,SWEED,SWEED,sweed,name
+Malpedia,SYLHET GANG-SG,SYLHET GANG-SG,SYLHET GANG-SG,sylhet gang-sg,name
+Malpedia,TA2101,TA2101,DEV-0216,dev-0216,name
+Malpedia,TA2101,TA2101,GOLD VILLAGE,gold village,name
+Malpedia,TA2101,TA2101,Maze Team,maze team,name
+Malpedia,TA2101,TA2101,Storm-0216,storm-0216,name
+Malpedia,TA2101,TA2101,TA2101,ta2101,name
+Malpedia,TA2101,TA2101,TUNNEL SPIDER,tunnel spider,name
+Malpedia,TA2101,TA2101,TWISTED SPIDER,twisted spider,name
+Malpedia,TA2101,TA2101,UNC2198,unc2198,name
+Malpedia,TA2536,TA2536,TA2536,ta2536,name
+Malpedia,TA2541,TA2541,TA2541,ta2541,name
+Malpedia,TA2552,TA2552,TA2552,ta2552,name
+Malpedia,TA2719,TA2719,TA2719,ta2719,name
+Malpedia,TA2722,TA2722,Balikbayan Foxes,balikbayan foxes,name
+Malpedia,TA2722,TA2722,TA2722,ta2722,name
+Malpedia,TA2723,TA2723,TA2723,ta2723,name
+Malpedia,TA2725,TA2725,TA2725,ta2725,name
+Malpedia,TA402,TA402,TA402,ta402,name
+Malpedia,TA406,TA406,TA406,ta406,name
+Malpedia,TA410,TA410,TA410,ta410,name
+Malpedia,TA428,TA428,BRONZE DUDLEY,bronze dudley,name
+Malpedia,TA428,TA428,Colourful Panda,colourful panda,name
+Malpedia,TA428,TA428,TA428,ta428,name
+Malpedia,TA444,TA444,TA444,ta444,name
+Malpedia,TA453,TA453,TA453,ta453,name
+Malpedia,TA455,TA455,TA455,ta455,name
+Malpedia,TA459,TA459,G0062,g0062,mitre_external_id
+Malpedia,TA459,TA459,TA459,ta459,name
+Malpedia,TA482,TA482,TA482,ta482,name
+Malpedia,TA4903,TA4903,TA4903,ta4903,name
+Malpedia,TA4922,TA4922,TA4922,ta4922,name
+Malpedia,TA499,TA499,Lexus,lexus,name
+Malpedia,TA499,TA499,TA499,ta499,name
+Malpedia,TA499,TA499,Vovan,vovan,name
+Malpedia,TA505,TA505,ATK103,atk103,name
+Malpedia,TA505,TA505,CHIMBORAZO,chimborazo,name
+Malpedia,TA505,TA505,DEV-0950,dev-0950,name
+Malpedia,TA505,TA505,Dudear,dudear,name
+Malpedia,TA505,TA505,FIN11,fin11,name
+Malpedia,TA505,TA505,G0092,g0092,mitre_external_id
+Malpedia,TA505,TA505,GOLD TAHOE,gold tahoe,name
+Malpedia,TA505,TA505,GRACEFUL SPIDER,graceful spider,name
+Malpedia,TA505,TA505,Hive0065,hive0065,name
+Malpedia,TA505,TA505,Lace Tempest,lace tempest,name
+Malpedia,TA505,TA505,MONTY SPIDER,monty spider,name
+Malpedia,TA505,TA505,SectorJ04,sectorj04,name
+Malpedia,TA505,TA505,SectorJ04 Group,sectorj04 group,name
+Malpedia,TA505,TA505,Spandex Tempest,spandex tempest,name
+Malpedia,TA505,TA505,TA505,ta505,name
+Malpedia,TA516,TA516,TA516,ta516,name
+Malpedia,TA530,TA530,TA530,ta530,name
+Malpedia,TA547,TA547,TA547,ta547,name
+Malpedia,TA554,TA554,TA554,ta554,name
+Malpedia,TA554,TA554,TH-163,th-163,name
+Malpedia,TA555,TA555,TA555,ta555,name
+Malpedia,TA558,TA558,TA558,ta558,name
+Malpedia,TA570,TA570,DEV-0450,dev-0450,name
+Malpedia,TA570,TA570,TA570,ta570,name
+Malpedia,TA571,TA571,TA571,ta571,name
+Malpedia,TA575,TA575,TA575,ta575,name
+Malpedia,TA577,TA577,Hive0118,hive0118,name
+Malpedia,TA577,TA577,TA577,ta577,name
+Malpedia,TA578,TA578,TA578,ta578,name
+Malpedia,TA579,TA579,TA579,ta579,name
+Malpedia,TA584,TA584,Storm-0900,storm-0900,name
+Malpedia,TA584,TA584,TA584,ta584,name
+Malpedia,TA800,TA800,TA800,ta800,name
+Malpedia,TA829,TA829,TA829,ta829,name
+Malpedia,TA866,TA866,TA866,ta866,name
+Malpedia,TAG-112,TAG-112,TAG-112,tag-112,name
+Malpedia,TAG-124,TAG-124,LandUpdate808,landupdate808,name
+Malpedia,TAG-124,TAG-124,TAG-124,tag-124,name
+Malpedia,TAG-140,TAG-140,TAG-140,tag-140,name
+Malpedia,TAG-28,TAG-28,TAG-28,tag-28,name
+Malpedia,TAG-56,TAG-56,TAG-56,tag-56,name
+Malpedia,Taidoor,Taidoor,Earth Aughisky,earth aughisky,name
+Malpedia,Taidoor,Taidoor,G0015,g0015,mitre_external_id
+Malpedia,Taidoor,Taidoor,Taidoor,taidoor,name
+Malpedia,TaskMasters,TaskMasters,BlueTraveller,bluetraveller,name
+Malpedia,TaskMasters,TaskMasters,TaskMasters,taskmasters,name
+Malpedia,Team-Xecuter,Team-Xecuter,Team-Xecuter,team-xecuter,name
+Malpedia,Team46,Team46,TaxOff,taxoff,name
+Malpedia,Team46,Team46,Team46,team46,name
+Malpedia,TeamPCP,TeamPCP,Altered Spider,altered spider,name
+Malpedia,TeamPCP,TeamPCP,CanisterWorm,canisterworm,name
+Malpedia,TeamPCP,TeamPCP,DeadCatx3,deadcatx3,name
+Malpedia,TeamPCP,TeamPCP,PCPcat,pcpcat,name
+Malpedia,TeamPCP,TeamPCP,ShellForce,shellforce,name
+Malpedia,TeamPCP,TeamPCP,TeamPCP,teampcp,name
+Malpedia,TeamSpy Crew,TeamSpy Crew,Anger Bear,anger bear,name
+Malpedia,TeamSpy Crew,TeamSpy Crew,IRON LYRIC,iron lyric,name
+Malpedia,TeamSpy Crew,TeamSpy Crew,Team Bear,team bear,name
+Malpedia,TeamSpy Crew,TeamSpy Crew,TeamSpy,teamspy,name
+Malpedia,TeamSpy Crew,TeamSpy Crew,TeamSpy Crew,teamspy crew,name
+Malpedia,TeamTNT,TeamTNT,Adept Libra,adept libra,name
+Malpedia,TeamTNT,TeamTNT,TeamTNT,teamtnt,name
+Malpedia,TeamXRat,TeamXRat,CorporacaoXRat,corporacaoxrat,name
+Malpedia,TeamXRat,TeamXRat,CorporationXRat,corporationxrat,name
+Malpedia,TeamXRat,TeamXRat,TeamXRat,teamxrat,name
+Malpedia,Teleboyi,Teleboyi,Teleboyi,teleboyi,name
+Malpedia,TEMP.Hermit,TEMP.Hermit,HERMIT NEPTUNE,hermit neptune,name
+Malpedia,TEMP.Hermit,TEMP.Hermit,TEMP.Hermit,temp.hermit,name
+Malpedia,TEMP.Veles,TEMP.Veles,ATK91,atk91,name
+Malpedia,TEMP.Veles,TEMP.Veles,G0088,g0088,mitre_external_id
+Malpedia,TEMP.Veles,TEMP.Veles,TEMP.Veles,temp.veles,name
+Malpedia,TEMP.Veles,TEMP.Veles,Xenotime,xenotime,name
+Malpedia,TEMP_Heretic,TEMP_Heretic,TEMP_Heretic,temp_heretic,name
+Malpedia,TEMPER PANDA,TEMPER PANDA,Admin338,admin338,name
+Malpedia,TEMPER PANDA,TEMPER PANDA,admin@338,admin@338,name
+Malpedia,TEMPER PANDA,TEMPER PANDA,G0018,g0018,mitre_external_id
+Malpedia,TEMPER PANDA,TEMPER PANDA,MAGNESIUM,magnesium,name
+Malpedia,TEMPER PANDA,TEMPER PANDA,Team338,team338,name
+Malpedia,TEMPER PANDA,TEMPER PANDA,TEMPER PANDA,temper panda,name
+Malpedia,TempTick,TempTick,TempTick,temptick,name
+Malpedia,TERBIUM,TERBIUM,TERBIUM,terbium,name
+Malpedia,TEST PANDA,TEST PANDA,TEST PANDA,test panda,name
+Malpedia,TetrisPhantom,TetrisPhantom,TetrisPhantom,tetrisphantom,name
+Malpedia,The Big Bang,The Big Bang,The Big Bang,the big bang,name
+Malpedia,The Gentlemen,The Gentlemen,The Gentlemen,the gentlemen,name
+Malpedia,The Gorgon Group,The Gorgon Group,ATK92,atk92,name
+Malpedia,The Gorgon Group,The Gorgon Group,G0078,g0078,mitre_external_id
+Malpedia,The Gorgon Group,The Gorgon Group,Gorgon Group,gorgon group,name
+Malpedia,The Gorgon Group,The Gorgon Group,Pasty Gemini,pasty gemini,name
+Malpedia,The Gorgon Group,The Gorgon Group,Subaat,subaat,name
+Malpedia,The Gorgon Group,The Gorgon Group,The Gorgon Group,the gorgon group,name
+Malpedia,The Shadow Brokers,The Shadow Brokers,Shadow Brokers,shadow brokers,name
+Malpedia,The Shadow Brokers,The Shadow Brokers,ShadowBrokers,shadowbrokers,name
+Malpedia,The Shadow Brokers,The Shadow Brokers,The Shadow Brokers,the shadow brokers,name
+Malpedia,The Shadow Brokers,The Shadow Brokers,The ShadowBrokers,the shadowbrokers,name
+Malpedia,The Shadow Brokers,The Shadow Brokers,TSB,tsb,name
+Malpedia,TheDarkOverlord,TheDarkOverlord,TheDarkOverlord,thedarkoverlord,name
+Malpedia,TheWizards,TheWizards,TheWizards,thewizards,name
+Malpedia,Threat Actor 888,Threat Actor 888,Threat Actor 888,threat actor 888,name
+Malpedia,Threatsec,Threatsec,Threatsec,threatsec,name
+Malpedia,Thrip,Thrip,ATK78,atk78,name
+Malpedia,Thrip,Thrip,G0076,g0076,mitre_external_id
+Malpedia,Thrip,Thrip,Thrip,thrip,name
+Malpedia,TianWu,TianWu,TianWu,tianwu,name
+Malpedia,Tick,Tick,BRONZE BUTLER,bronze butler,name
+Malpedia,Tick,Tick,G0060,g0060,mitre_external_id
+Malpedia,Tick,Tick,Nian,nian,name
+Malpedia,Tick,Tick,PLA Unit 61419,pla unit 61419,name
+Malpedia,Tick,Tick,REDBALDKNIGHT,redbaldknight,name
+Malpedia,Tick,Tick,STALKER PANDA,stalker panda,name
+Malpedia,Tick,Tick,Stalker Taurus,stalker taurus,name
+Malpedia,Tick,Tick,Swirl Typhoon,swirl typhoon,name
+Malpedia,Tick,Tick,TEMP.Tick,temp.tick,name
+Malpedia,Tick,Tick,Tick,tick,name
+Malpedia,Tick,Tick,TICK CASTLE,tick castle,name
+Malpedia,TIDRONE,TIDRONE,Earth Ammit,earth ammit,name
+Malpedia,TIDRONE,TIDRONE,TIDRONE,tidrone,name
+Malpedia,TIDRONE,TIDRONE,VENOM,venom,name
+Malpedia,TiltedTemple,TiltedTemple,Circle Typhoon,circle typhoon,name
+Malpedia,TiltedTemple,TiltedTemple,DEV-0322,dev-0322,name
+Malpedia,TiltedTemple,TiltedTemple,TiltedTemple,tiltedtemple,name
+Malpedia,TINY SPIDER,TINY SPIDER,TINY SPIDER,tiny spider,name
+Malpedia,ToddyCat,ToddyCat,ToddyCat,toddycat,name
+Malpedia,ToddyCat,ToddyCat,Websiic,websiic,name
+Malpedia,Tonto Team,Tonto Team,BRONZE HUNTLEY,bronze huntley,name
+Malpedia,Tonto Team,Tonto Team,CactusPete,cactuspete,name
+Malpedia,Tonto Team,Tonto Team,COPPER,copper,name
+Malpedia,Tonto Team,Tonto Team,Earth Akhlut,earth akhlut,name
+Malpedia,Tonto Team,Tonto Team,G0131,g0131,mitre_external_id
+Malpedia,Tonto Team,Tonto Team,KARMA PANDA,karma panda,name
+Malpedia,Tonto Team,Tonto Team,LONE CASTLE,lone castle,name
+Malpedia,Tonto Team,Tonto Team,PLA Unit 65017,pla unit 65017,name
+Malpedia,Tonto Team,Tonto Team,Red Beifang,red beifang,name
+Malpedia,Tonto Team,Tonto Team,TAG-74,tag-74,name
+Malpedia,Tonto Team,Tonto Team,Tonto Team,tonto team,name
+Malpedia,Tortoiseshell,Tortoiseshell,Crimson Sandstorm,crimson sandstorm,name
+Malpedia,Tortoiseshell,Tortoiseshell,Cuboid Sandstorm,cuboid sandstorm,name
+Malpedia,Tortoiseshell,Tortoiseshell,CURIUM,curium,name
+Malpedia,Tortoiseshell,Tortoiseshell,DUSTYCAVE,dustycave,name
+Malpedia,Tortoiseshell,Tortoiseshell,IMPERIAL KITTEN,imperial kitten,name
+Malpedia,Tortoiseshell,Tortoiseshell,Smoke Sandstorm,smoke sandstorm,name
+Malpedia,Tortoiseshell,Tortoiseshell,TA456,ta456,name
+Malpedia,Tortoiseshell,Tortoiseshell,Tortoiseshell,tortoiseshell,name
+Malpedia,Tortoiseshell,Tortoiseshell,Yellow Liderc,yellow liderc,name
+Malpedia,TOXCAR CYBER TEAM,TOXCAR CYBER TEAM,TOXCAR CYBER TEAM,toxcar cyber team,name
+Malpedia,TOXIC PANDA,TOXIC PANDA,TOXIC PANDA,toxic panda,name
+Malpedia,TRACER KITTEN,TRACER KITTEN,TRACER KITTEN,tracer kitten,name
+Malpedia,TraderTraitor,TraderTraitor,Jade Sleet,jade sleet,name
+Malpedia,TraderTraitor,TraderTraitor,Pukchong,pukchong,name
+Malpedia,TraderTraitor,TraderTraitor,TraderTraitor,tradertraitor,name
+Malpedia,TraderTraitor,TraderTraitor,UNC4899,unc4899,name
+Malpedia,TRAVELING SPIDER,TRAVELING SPIDER,TRAVELING SPIDER,traveling spider,name
+Malpedia,TridentLocker,TridentLocker,TridentLocker,tridentlocker,name
+Malpedia,TRIPLESTRENGTH,TRIPLESTRENGTH,TRIPLESTRENGTH,triplestrength,name
+Malpedia,Tstark,Tstark,Tstark,tstark,name
+Malpedia,TunnelSnake,TunnelSnake,TunnelSnake,tunnelsnake,name
+Malpedia,TurkHackTeam,TurkHackTeam,Turk Hack Team,turk hack team,name
+Malpedia,TurkHackTeam,TurkHackTeam,TurkHackTeam,turkhackteam,name
+Malpedia,Turla,Turla,ATG26,atg26,name
+Malpedia,Turla,Turla,ATK13,atk13,name
+Malpedia,Turla,Turla,Blue Python,blue python,name
+Malpedia,Turla,Turla,G0010,g0010,mitre_external_id
+Malpedia,Turla,Turla,Group 88,group 88,name
+Malpedia,Turla,Turla,Hippo Team,hippo team,name
+Malpedia,Turla,Turla,IRON HUNTER,iron hunter,name
+Malpedia,Turla,Turla,ITG12,itg12,name
+Malpedia,Turla,Turla,KRYPTON,krypton,name
+Malpedia,Turla,Turla,MAKERSMARK,makersmark,name
+Malpedia,Turla,Turla,Pacifier APT,pacifier apt,name
+Malpedia,Turla,Turla,Pfinet,pfinet,name
+Malpedia,Turla,Turla,Popeye,popeye,name
+Malpedia,Turla,Turla,Secret Blizzard,secret blizzard,name
+Malpedia,Turla,Turla,SIG23,sig23,name
+Malpedia,Turla,Turla,Snake,snake,name
+Malpedia,Turla,Turla,SUMMIT,summit,name
+Malpedia,Turla,Turla,TAG_0530,tag_0530,name
+Malpedia,Turla,Turla,Turla,turla,name
+Malpedia,Turla,Turla,TURLA RELIC,turla relic,name
+Malpedia,Turla,Turla,UAC-0003,uac-0003,name
+Malpedia,Turla,Turla,UAC-0024,uac-0024,name
+Malpedia,Turla,Turla,UAC-0144,uac-0144,name
+Malpedia,Turla,Turla,UNC4210,unc4210,name
+Malpedia,Turla,Turla,Uroburos,uroburos,name
+Malpedia,Turla,Turla,VENOMOUS Bear,venomous bear,name
+Malpedia,Turla,Turla,Waterbug,waterbug,name
+Malpedia,Turla,Turla,WRAITH,wraith,name
+Malpedia,TwoSail Junk,TwoSail Junk,Operation Poisoned News,operation poisoned news,name
+Malpedia,TwoSail Junk,TwoSail Junk,TwoSail Junk,twosail junk,name
+Malpedia,UAC-0006,UAC-0006,UAC-0006,uac-0006,name
+Malpedia,UAC-0020,UAC-0020,SickSync,sicksync,name
+Malpedia,UAC-0020,UAC-0020,TEMP.Vermin,temp.vermin,name
+Malpedia,UAC-0020,UAC-0020,UAC-0020,uac-0020,name
+Malpedia,UAC-0020,UAC-0020,Vermin,vermin,name
+Malpedia,UAC-0020,UAC-0020,VERMIN RELIC,vermin relic,name
+Malpedia,UAC-0050,UAC-0050,UAC-0050,uac-0050,name
+Malpedia,UAC-0063,UAC-0063,UAC-0063,uac-0063,name
+Malpedia,UAC-0094,UAC-0094,UAC-0094,uac-0094,name
+Malpedia,UAC-0099,UAC-0099,UAC-0099,uac-0099,name
+Malpedia,UAC-0102,UAC-0102,UAC-0102,uac-0102,name
+Malpedia,UAC-0118,UAC-0118,FromRussiaWithLove,fromrussiawithlove,name
+Malpedia,UAC-0118,UAC-0118,FRwL,frwl,name
+Malpedia,UAC-0118,UAC-0118,UAC-0118,uac-0118,name
+Malpedia,UAC-0149,UAC-0149,UAC-0149,uac-0149,name
+Malpedia,UAC-0154,UAC-0154,UAC-0154,uac-0154,name
+Malpedia,UAC-0184,UAC-0184,UAC-0184,uac-0184,name
+Malpedia,UAC-0185,UAC-0185,UAC-0185,uac-0185,name
+Malpedia,UAC-0185,UAC-0185,UNC4221,unc4221,name
+Malpedia,UAC-0194,UAC-0194,UAC-0194,uac-0194,name
+Malpedia,UAC-0215,UAC-0215,UAC-0215,uac-0215,name
+Malpedia,UAC-0219,UAC-0219,UAC-0219,uac-0219,name
+Malpedia,UAC-0226,UAC-0226,UAC-0226,uac-0226,name
+Malpedia,UAC-0227,UAC-0227,UAC-0227,uac-0227,name
+Malpedia,UAC-0239,UAC-0239,UAC-0239,uac-0239,name
+Malpedia,UAC-0241,UAC-0241,UAC-0241,uac-0241,name
+Malpedia,UAC-0245,UAC-0245,UAC-0245,uac-0245,name
+Malpedia,UAT-10362,UAT-10362,UAT-10362,uat-10362,name
+Malpedia,UAT-10608,UAT-10608,UAT-10608,uat-10608,name
+Malpedia,UAT-11795,UAT-11795,UAT-11795,uat-11795,name
+Malpedia,UAT-5394,UAT-5394,UAT-5394,uat-5394,name
+Malpedia,UAT-5918,UAT-5918,UAT-5918,uat-5918,name
+Malpedia,UAT-6382,UAT-6382,UAT-6382,uat-6382,name
+Malpedia,UAT-7237,UAT-7237,CL-STA-1062,cl-sta-1062,name
+Malpedia,UAT-7237,UAT-7237,UAT-7237,uat-7237,name
+Malpedia,UAT-7810,UAT-7810,UAT-7810,uat-7810,name
+Malpedia,UAT-8099,UAT-8099,UAT-8099,uat-8099,name
+Malpedia,UAT-8302,UAT-8302,UAT-8302,uat-8302,name
+Malpedia,UAT-8616,UAT-8616,UAT-8616,uat-8616,name
+Malpedia,UAT-8837,UAT-8837,UAT-8837,uat-8837,name
+Malpedia,UAT-9244,UAT-9244,UAT-9244,uat-9244,name
+Malpedia,UAT-9686,UAT-9686,UAT-9686,uat-9686,name
+Malpedia,UAT-9921,UAT-9921,UAT-9921,uat-9921,name
+Malpedia,UAT-9921,UAT-9921,VoidLink Operator,voidlink operator,name
+Malpedia,Ukrainian Cyber Alliance,Ukrainian Cyber Alliance,UCA,uca,name
+Malpedia,Ukrainian Cyber Alliance,Ukrainian Cyber Alliance,Ukrainian Cyber Alliance,ukrainian cyber alliance,name
+Malpedia,UNC1069,UNC1069,CryptoCore,cryptocore,name
+Malpedia,UNC1069,UNC1069,MASAN,masan,name
+Malpedia,UNC1069,UNC1069,MIDNIGHT NEPTUNE,midnight neptune,name
+Malpedia,UNC1069,UNC1069,UNC1069,unc1069,name
+Malpedia,UNC1088,UNC1088,RAVINE CASTLE,ravine castle,name
+Malpedia,UNC1088,UNC1088,UNC1088,unc1088,name
+Malpedia,UNC1549,UNC1549,Nimbus Manticore,nimbus manticore,name
+Malpedia,UNC1549,UNC1549,UNC1549,unc1549,name
+Malpedia,UNC1860,UNC1860,UNC1860,unc1860,name
+Malpedia,UNC1878,UNC1878,UNC1878,unc1878,name
+Malpedia,UNC215,UNC215,UNC215,unc215,name
+Malpedia,UNC2447,UNC2447,UNC2447,unc2447,name
+Malpedia,UNC2452,UNC2452,APT29,apt29,name
+Malpedia,UNC2452,UNC2452,Cozy Bear,cozy bear,name
+Malpedia,UNC2452,UNC2452,DarkHalo,darkhalo,name
+Malpedia,UNC2452,UNC2452,Midnight Blizzard,midnight blizzard,name
+Malpedia,UNC2452,UNC2452,NOBELIUM,nobelium,name
+Malpedia,UNC2452,UNC2452,Solar Phoenix,solar phoenix,name
+Malpedia,UNC2452,UNC2452,StellarParticle,stellarparticle,name
+Malpedia,UNC2452,UNC2452,UNC2452,unc2452,name
+Malpedia,UNC2465,UNC2465,UNC2465,unc2465,name
+Malpedia,UNC2529,UNC2529,UNC2529,unc2529,name
+Malpedia,UNC2565,UNC2565,Hive0127,hive0127,name
+Malpedia,UNC2565,UNC2565,UNC2565,unc2565,name
+Malpedia,UNC2630,UNC2630,UNC2630,unc2630,name
+Malpedia,UNC2659,UNC2659,UNC2659,unc2659,name
+Malpedia,UNC2717,UNC2717,UNC2717,unc2717,name
+Malpedia,UNC2814,UNC2814,DARK CASTLE,dark castle,name
+Malpedia,UNC2814,UNC2814,UNC2814,unc2814,name
+Malpedia,UNC2970,UNC2970,UNC2970,unc2970,name
+Malpedia,UNC3524,UNC3524,UNC3524,unc3524,name
+Malpedia,UNC3569,UNC3569,UNC3569,unc3569,name
+Malpedia,UNC3886,UNC3886,UNC3886,unc3886,name
+Malpedia,UNC3890,UNC3890,UNC3890,unc3890,name
+Malpedia,UNC3973,UNC3973,UNC3973,unc3973,name
+Malpedia,UNC4191,UNC4191,UNC4191,unc4191,name
+Malpedia,UNC4393,UNC4393,Cardinal,cardinal,name
+Malpedia,UNC4393,UNC4393,CURLY SPIDER,curly spider,name
+Malpedia,UNC4393,UNC4393,STAC5777,stac5777,name
+Malpedia,UNC4393,UNC4393,Storm-1811,storm-1811,name
+Malpedia,UNC4393,UNC4393,UNC4393,unc4393,name
+Malpedia,UNC4487,UNC4487,UNC4487,unc4487,name
+Malpedia,UNC4536,UNC4536,UNC4536,unc4536,name
+Malpedia,UNC4540,UNC4540,UNC4540,unc4540,name
+Malpedia,UNC4736,UNC4736,UNC4736,unc4736,name
+Malpedia,UNC4841,UNC4841,SLIME57,slime57,name
+Malpedia,UNC4841,UNC4841,UNC4841,unc4841,name
+Malpedia,UNC4990,UNC4990,UNC4990,unc4990,name
+Malpedia,UNC5174,UNC5174,UNC5174,unc5174,name
+Malpedia,UNC5174,UNC5174,Uteus,uteus,name
+Malpedia,UNC5266,UNC5266,UNC5266,unc5266,name
+Malpedia,UNC5291,UNC5291,UNC5291,unc5291,name
+Malpedia,UNC5325,UNC5325,UNC5325,unc5325,name
+Malpedia,UNC5330,UNC5330,UNC5330,unc5330,name
+Malpedia,UNC5337,UNC5337,UNC5337,unc5337,name
+Malpedia,UNC5342,UNC5342,UNC5342,unc5342,name
+Malpedia,UNC5537,UNC5537,UNC5537,unc5537,name
+Malpedia,UNC5820,UNC5820,UNC5820,unc5820,name
+Malpedia,UNC6032,UNC6032,UNC6032,unc6032,name
+Malpedia,UNC6040,UNC6040,UNC6040,unc6040,name
+Malpedia,UNC6148,UNC6148,UNC6148,unc6148,name
+Malpedia,UNC6201,UNC6201,UNC6201,unc6201,name
+Malpedia,UNC6293,UNC6293,UNC6293,unc6293,name
+Malpedia,UNC6353,UNC6353,UNC6353,unc6353,name
+Malpedia,UNC6384,UNC6384,UNC6384,unc6384,name
+Malpedia,UNC6384,UNC6384,Vertigo Panda,vertigo panda,name
+Malpedia,UNC6395,UNC6395,UNC6395,unc6395,name
+Malpedia,UNC6426,UNC6426,UNC6426,unc6426,name
+Malpedia,UNC6485,UNC6485,UNC6485,unc6485,name
+Malpedia,UNC6508,UNC6508,UNC6508,unc6508,name
+Malpedia,UNC6619,UNC6619,Shadow Campaigns,shadow campaigns,name
+Malpedia,UNC6619,UNC6619,TGR-STA-1030,tgr-sta-1030,name
+Malpedia,UNC6619,UNC6619,UNC6619,unc6619,name
+Malpedia,UNC6671,UNC6671,UNC6671,unc6671,name
+Malpedia,UNC6691,UNC6691,UNC6691,unc6691,name
+Malpedia,UNC6692,UNC6692,UNC6692,unc6692,name
+Malpedia,UNC6748,UNC6748,UNC6748,unc6748,name
+Malpedia,Unfading Sea Haze,Unfading Sea Haze,Unfading Sea Haze,unfading sea haze,name
+Malpedia,UNG0002,UNG0002,UNG0002,ung0002,name
+Malpedia,UNG0901,UNG0901,Operation CargoTalon,operation cargotalon,name
+Malpedia,UNG0901,UNG0901,UNG0901,ung0901,name
+Malpedia,UNG0901,UNG0901,Unknown-Group-901,unknown-group-901,name
+Malpedia,UNION PANDA,UNION PANDA,UNION PANDA,union panda,name
+Malpedia,UNION SPIDER,UNION SPIDER,UNION SPIDER,union spider,name
+Malpedia,Unit 8200,Unit 8200,Duqu Group,duqu group,name
+Malpedia,Unit 8200,Unit 8200,Unit 8200,unit 8200,name
+Malpedia,UNK_AcademicFlare,UNK_AcademicFlare,UNK_AcademicFlare,unk_academicflare,name
+Malpedia,UNK_DropPitch,UNK_DropPitch,UNK_DropPitch,unk_droppitch,name
+Malpedia,UNK_FistBump,UNK_FistBump,UNK_FistBump,unk_fistbump,name
+Malpedia,UNK_RemoteRogue,UNK_RemoteRogue,UNK_RemoteRogue,unk_remoterogue,name
+Malpedia,UNK_SparkyCarp,UNK_SparkyCarp,UNK_SparkyCarp,unk_sparkycarp,name
+Malpedia,Unnamed Actor,Unnamed Actor,Unnamed Actor,unnamed actor,name
+Malpedia,UnsolicitedBooker,UnsolicitedBooker,UnsolicitedBooker,unsolicitedbooker,name
+Malpedia,Urpage,Urpage,Urpage,urpage,name
+Malpedia,USDoD,USDoD,USDoD,usdod,name
+Malpedia,UserSec,UserSec,UserSec,usersec,name
+Malpedia,UTA0178,UTA0178,Red Dev 61,red dev 61,name
+Malpedia,UTA0178,UTA0178,UNC5221,unc5221,name
+Malpedia,UTA0178,UTA0178,UTA0178,uta0178,name
+Malpedia,UTA0218,UTA0218,UTA0218,uta0218,name
+Malpedia,UTA0352,UTA0352,UTA0352,uta0352,name
+Malpedia,UTA0355,UTA0355,UTA0355,uta0355,name
+Malpedia,UTA0388,UTA0388,UTA0388,uta0388,name
+Malpedia,UTA0533,UTA0533,UTA0533,uta0533,name
+Malpedia,UTG-Q-008,UTG-Q-008,UTG-Q-008,utg-q-008,name
+Malpedia,UTG-Q-010,UTG-Q-010,UTG-Q-010,utg-q-010,name
+Malpedia,Vanilla Tempest,Vanilla Tempest,DEV-0832,dev-0832,name
+Malpedia,Vanilla Tempest,Vanilla Tempest,Vanilla Tempest,vanilla tempest,name
+Malpedia,Vanilla Tempest,Vanilla Tempest,Vice Society,vice society,name
+Malpedia,Vanilla Tempest,Vanilla Tempest,VICE SPIDER,vice spider,name
+Malpedia,Velvet Tempest,Velvet Tempest,ALPHA SPIDER,alpha spider,name
+Malpedia,Velvet Tempest,Velvet Tempest,DEV-0504,dev-0504,name
+Malpedia,Velvet Tempest,Velvet Tempest,Velvet Tempest,velvet tempest,name
+Malpedia,VENOM SPIDER,VENOM SPIDER,badbullz,badbullz,name
+Malpedia,VENOM SPIDER,VENOM SPIDER,badbullzvenom,badbullzvenom,name
+Malpedia,VENOM SPIDER,VENOM SPIDER,VENOM SPIDER,venom spider,name
+Malpedia,VICE SPIDER,VICE SPIDER,VICE SPIDER,vice spider,name
+Malpedia,ViceLeaker,ViceLeaker,ViceLeaker,viceleaker,name
+Malpedia,VICEROY TIGER,VICEROY TIGER,APT-C-35,apt-c-35,name
+Malpedia,VICEROY TIGER,VICEROY TIGER,Donot Team,donot team,name
+Malpedia,VICEROY TIGER,VICEROY TIGER,OPERATION HANGOVER,operation hangover,name
+Malpedia,VICEROY TIGER,VICEROY TIGER,Orange Kala,orange kala,name
+Malpedia,VICEROY TIGER,VICEROY TIGER,SectorE02,sectore02,name
+Malpedia,VICEROY TIGER,VICEROY TIGER,VICEROY TIGER,viceroy tiger,name
+Malpedia,Vicious Panda,Vicious Panda,SixLittleMonkeys,sixlittlemonkeys,name
+Malpedia,Vicious Panda,Vicious Panda,Vicious Panda,vicious panda,name
+Malpedia,ViciousTrap,ViciousTrap,ViciousTrap,vicioustrap,name
+Malpedia,Viking Jackal,Viking Jackal,Viking Jackal,viking jackal,name
+Malpedia,Viking Jackal,Viking Jackal,Vikingdom,vikingdom,name
+Malpedia,VIKING SPIDER,VIKING SPIDER,VIKING SPIDER,viking spider,name
+Malpedia,Void Arachne,Void Arachne,Silver Fox,silver fox,name
+Malpedia,Void Arachne,Void Arachne,Void Arachne,void arachne,name
+Malpedia,Void Balaur,Void Balaur,Void Balaur,void balaur,name
+Malpedia,Void Banshee,Void Banshee,Void Banshee,void banshee,name
+Malpedia,Void Blizzard,Void Blizzard,LAUNDRY BEAR,laundry bear,name
+Malpedia,Void Blizzard,Void Blizzard,TA488,ta488,name
+Malpedia,Void Blizzard,Void Blizzard,UAC-0190,uac-0190,name
+Malpedia,Void Blizzard,Void Blizzard,Void Blizzard,void blizzard,name
+Malpedia,Void Manticore,Void Manticore,Void Manticore,void manticore,name
+Malpedia,Void Rabisu,Void Rabisu,Tropical Scorpius,tropical scorpius,name
+Malpedia,Void Rabisu,Void Rabisu,Void Rabisu,void rabisu,name
+Malpedia,Volatile Cedar,Volatile Cedar,DeftTorero,defttorero,name
+Malpedia,Volatile Cedar,Volatile Cedar,Lebanese Cedar,lebanese cedar,name
+Malpedia,Volatile Cedar,Volatile Cedar,Volatile Cedar,volatile cedar,name
+Malpedia,Volt Typhoon,Volt Typhoon,BRONZE SILHOUETTE,bronze silhouette,name
+Malpedia,Volt Typhoon,Volt Typhoon,Dev-0391,dev-0391,name
+Malpedia,Volt Typhoon,Volt Typhoon,Insidious Taurus,insidious taurus,name
+Malpedia,Volt Typhoon,Volt Typhoon,Storm-0391,storm-0391,name
+Malpedia,Volt Typhoon,Volt Typhoon,UNC3236,unc3236,name
+Malpedia,Volt Typhoon,Volt Typhoon,VANGUARD PANDA,vanguard panda,name
+Malpedia,Volt Typhoon,Volt Typhoon,Volt Typhoon,volt typhoon,name
+Malpedia,Volt Typhoon,Volt Typhoon,VOLTZITE,voltzite,name
+Malpedia,VulzSecTeam,VulzSecTeam,VulzSec,vulzsec,name
+Malpedia,VulzSecTeam,VulzSecTeam,VulzSecTeam,vulzsecteam,name
+Malpedia,WageMole,WageMole,Famous Chollima,famous chollima,name
+Malpedia,WageMole,WageMole,Nickel Tapestry,nickel tapestry,name
+Malpedia,WageMole,WageMole,PurpleBravo,purplebravo,name
+Malpedia,WageMole,WageMole,Storm-1877,storm-1877,name
+Malpedia,WageMole,WageMole,UNC5267,unc5267,name
+Malpedia,WageMole,WageMole,Void Dokkaebi,void dokkaebi,name
+Malpedia,WageMole,WageMole,WageMole,wagemole,name
+Malpedia,WageMole,WageMole,WaterPlum,waterplum,name
+Malpedia,WARP PANDA,WARP PANDA,WARP PANDA,warp panda,name
+Malpedia,Wassonite,Wassonite,Wassonite,wassonite,name
+Malpedia,Watchdog,Watchdog,Thief Libra,thief libra,name
+Malpedia,Watchdog,Watchdog,Watchdog,watchdog,name
+Malpedia,Water Bakunawa,Water Bakunawa,Water Bakunawa,water bakunawa,name
+Malpedia,Water Barghest,Water Barghest,Water Barghest,water barghest,name
+Malpedia,Water Curupira,Water Curupira,Water Curupira,water curupira,name
+Malpedia,Water Gamayun,Water Gamayun,Water Gamayun,water gamayun,name
+Malpedia,Water Kurita,Water Kurita,Water Kurita,water kurita,name
+Malpedia,Water Labbu,Water Labbu,Water Labbu,water labbu,name
+Malpedia,Water Makara,Water Makara,Water Makara,water makara,name
+Malpedia,Water Orthrus,Water Orthrus,Water Orthrus,water orthrus,name
+Malpedia,Water Saci,Water Saci,Water Saci,water saci,name
+Malpedia,Water Sigbin,Water Sigbin,8220 Gang,8220 gang,name
+Malpedia,Water Sigbin,Water Sigbin,Water Sigbin,water sigbin,name
+Malpedia,Webworm,Webworm,Space Pirates,space pirates,name
+Malpedia,Webworm,Webworm,Webworm,webworm,name
+Malpedia,WeedSec,WeedSec,WeedSec,weedsec,name
+Malpedia,WeRedEvils,WeRedEvils,WeRedEvils,weredevils,name
+Malpedia,WET PANDA,WET PANDA,Red Chimera,red chimera,name
+Malpedia,WET PANDA,WET PANDA,WET PANDA,wet panda,name
+Malpedia,White Bear,White Bear,Skipper Turla,skipper turla,name
+Malpedia,White Bear,White Bear,White Bear,white bear,name
+Malpedia,WhiteCobra,WhiteCobra,WhiteCobra,whitecobra,name
+Malpedia,Whitefly,Whitefly,Whitefly,whitefly,name
+Malpedia,WildCard,WildCard,WildCard,wildcard,name
+Malpedia,WildNeutron,WildNeutron,Butterfly,butterfly,name
+Malpedia,WildNeutron,WildNeutron,Morpho,morpho,name
+Malpedia,WildNeutron,WildNeutron,Sphinx Moth,sphinx moth,name
+Malpedia,WildNeutron,WildNeutron,WildNeutron,wildneutron,name
+Malpedia,WildPressure,WildPressure,WildPressure,wildpressure,name
+Malpedia,WindShift,WindShift,WindShift,windshift,name
+Malpedia,WindShift,WindShift,Windy Phoenix,windy phoenix,name
+Malpedia,Winter Vivern,Winter Vivern,TA-473,ta-473,name
+Malpedia,Winter Vivern,Winter Vivern,TA473,ta473,name
+Malpedia,Winter Vivern,Winter Vivern,TAG-70,tag-70,name
+Malpedia,Winter Vivern,Winter Vivern,UAC-0114,uac-0114,name
+Malpedia,Winter Vivern,Winter Vivern,Winter Vivern,winter vivern,name
+Malpedia,WIP19,WIP19,WIP19,wip19,name
+Malpedia,WIRTE,WIRTE,Ashen Lepus,ashen lepus,name
+Malpedia,WIRTE,WIRTE,WIRTE,wirte,name
+Malpedia,Wisteria Tsunami,Wisteria Tsunami,CyberRoot,cyberroot,name
+Malpedia,Wisteria Tsunami,Wisteria Tsunami,DEV-0605,dev-0605,name
+Malpedia,Wisteria Tsunami,Wisteria Tsunami,MintedSoil,mintedsoil,name
+Malpedia,Wisteria Tsunami,Wisteria Tsunami,Wisteria Tsunami,wisteria tsunami,name
+Malpedia,Witchetty,Witchetty,LookingFrog,lookingfrog,name
+Malpedia,Witchetty,Witchetty,Witchetty,witchetty,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,DEV-0193,dev-0193,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,DEV-0237,dev-0237,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,FIN12,fin12,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,GOLD BLACKBURN,gold blackburn,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,Periwinkle Tempest,periwinkle tempest,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,Pistachio Tempest,pistachio tempest,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,Storm-0193,storm-0193,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,Storm-0230,storm-0230,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,TEMP.MixMaster,temp.mixmaster,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,Trickbot LLC,trickbot llc,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,UNC2053,unc2053,name
+Malpedia,WIZARD SPIDER,WIZARD SPIDER,WIZARD SPIDER,wizard spider,name
+Malpedia,WOLF SPIDER,WOLF SPIDER,FIN4,fin4,name
+Malpedia,WOLF SPIDER,WOLF SPIDER,G0085,g0085,mitre_external_id
+Malpedia,WOLF SPIDER,WOLF SPIDER,WOLF SPIDER,wolf spider,name
+Malpedia,Worok,Worok,Worok,worok,name
+Malpedia,XakNet,XakNet,UAC-0100,uac-0100,name
+Malpedia,XakNet,XakNet,UAC-0106,uac-0106,name
+Malpedia,XakNet,XakNet,XakNet,xaknet,name
+Malpedia,Xcatze,Xcatze,Xcatze,xcatze,name
+Malpedia,XDSpy,XDSpy,XDSpy,xdspy,name
+Malpedia,Xiaoqiying,Xiaoqiying,Genesis Day,genesis day,name
+Malpedia,Xiaoqiying,Xiaoqiying,Teng Snake,teng snake,name
+Malpedia,Xiaoqiying,Xiaoqiying,Xiaoqiying,xiaoqiying,name
+Malpedia,XinXin,XinXin,Black Technology,black technology,name
+Malpedia,XinXin,XinXin,changqixinyun,changqixinyun,name
+Malpedia,XinXin,XinXin,XinXin,xinxin,name
+Malpedia,Yanbian Gang,Yanbian Gang,Yanbian Gang,yanbian gang,name
+Malpedia,YoroTrooper,YoroTrooper,Cavalry Werewolf,cavalry werewolf,name
+Malpedia,YoroTrooper,YoroTrooper,Comrade Saiga,comrade saiga,name
+Malpedia,YoroTrooper,YoroTrooper,Salted Earth,salted earth,name
+Malpedia,YoroTrooper,YoroTrooper,ShadowSilk,shadowsilk,name
+Malpedia,YoroTrooper,YoroTrooper,Silent Lynx,silent lynx,name
+Malpedia,YoroTrooper,YoroTrooper,Sturgeon Fisher,sturgeon fisher,name
+Malpedia,YoroTrooper,YoroTrooper,SturgeonPhisher,sturgeonphisher,name
+Malpedia,YoroTrooper,YoroTrooper,YoroTrooper,yorotrooper,name
+Malpedia,Z-Pentest Alliance,Z-Pentest Alliance,Z-Pentest,z-pentest,name
+Malpedia,Z-Pentest Alliance,Z-Pentest Alliance,Z-Pentest Alliance,z-pentest alliance,name
+Malpedia,Zarya,Zarya,UAC-0109,uac-0109,name
+Malpedia,Zarya,Zarya,Zarya,zarya,name
+Malpedia,ZeffSec,ZeffSec,Zeff Security,zeff security,name
+Malpedia,ZeffSec,ZeffSec,ZeffSec,zeffsec,name
+Malpedia,ZeroBytes,ZeroBytes,ZeroBytes,zerobytes,name
+Malpedia,ZeroSevenGroup,ZeroSevenGroup,ZeroSevenGroup,zerosevengroup,name
+Malpedia,ZOMBIE SPIDER,ZOMBIE SPIDER,ZOMBIE SPIDER,zombie spider,name
+Malpedia,ZooPark,ZooPark,ZooPark,zoopark,name

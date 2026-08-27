@@ -1,0 +1,209 @@
+﻿collection,publisher_raw,canonical_vendor,vendor_normalization_rule,reports_in_final_corpus,alias_matches,matched_reference_clusters
+aptnotes,401TRG,401TRG,aptnotes_identity,1,59,8
+aptnotes,Ahnlab,AhnLab,aptnotes_alias_map,2,39,2
+aptnotes,Airbus,Airbus,aptnotes_identity,3,69,7
+aptnotes,Anomali,Anomali,aptnotes_identity,1,53,1
+aptnotes,Antiy CERT,Antiy CERT,aptnotes_identity,1,31,2
+aptnotes,Arbor,Arbor,aptnotes_identity,1,7,5
+aptnotes,Arbor Networks,Arbor Networks,aptnotes_identity,2,7,5
+aptnotes,Avast,Avast,aptnotes_identity,1,5,3
+aptnotes,BAE Systems,BAE Systems,aptnotes_identity,2,26,3
+aptnotes,BfV,BfV,aptnotes_identity,1,6,1
+aptnotes,Bitdefender,Bitdefender,aptnotes_identity,2,12,2
+aptnotes,Blackberry,BlackBerry,aptnotes_alias_map,2,22,2
+aptnotes,Blog,Blog,aptnotes_identity,1,21,2
+aptnotes,Bluecoat,Bluecoat,aptnotes_identity,2,17,5
+aptnotes,Booz Allen,Booz Allen,aptnotes_identity,1,54,5
+aptnotes,Brian Krebs,Brian Krebs,aptnotes_identity,1,5,2
+aptnotes,CA,CA,aptnotes_identity,1,6,3
+aptnotes,CERIAS,CERIAS,aptnotes_identity,1,118,10
+aptnotes,CERT-UA,CERT-UA,aptnotes_identity,2,3,2
+aptnotes,CERT_UA,CERT_UA,aptnotes_identity,1,1,1
+aptnotes,Checkpoint,Check Point,aptnotes_alias_map,2,32,8
+aptnotes,CIRCL,CIRCL,aptnotes_identity,2,85,1
+aptnotes,CISA,CISA,aptnotes_identity,1,1,1
+aptnotes,Cisco,Cisco,aptnotes_identity,3,58,4
+aptnotes,CiscoTalos,CiscoTalos,aptnotes_identity,1,11,1
+aptnotes,Citizen Lab,Citizen Lab,aptnotes_identity,3,26,10
+aptnotes,"Citizen Lab, Cyber Arabs","Citizen Lab, Cyber Arabs",aptnotes_identity,1,1,1
+aptnotes,Clearsky,Clearsky,aptnotes_identity,2,42,5
+aptnotes,Command Five Pty Ltd,Command Five Pty Ltd,aptnotes_identity,3,24,7
+aptnotes,Context,Context,aptnotes_identity,1,1,1
+aptnotes,Contextis,Contextis,aptnotes_identity,2,25,6
+aptnotes,CoreSec360,CoreSec360,aptnotes_identity,2,30,5
+aptnotes,crowdstrike,CrowdStrike,aptnotes_alias_map,1,23,2
+aptnotes,Crowdstrike,CrowdStrike,aptnotes_alias_map,1,24,5
+aptnotes,CrySyS,CrySyS,aptnotes_identity,1,3,3
+aptnotes,CrySyS Lab,CrySyS Lab,aptnotes_identity,1,17,2
+aptnotes,"CrySyS, BME","CrySyS, BME",aptnotes_identity,2,25,1
+aptnotes,Cyber Geeks,Cyber Geeks,aptnotes_identity,1,4,2
+aptnotes,Cybereason,Cybereason,aptnotes_identity,2,37,11
+aptnotes,Cyberkov Security,Cyberkov Security,aptnotes_identity,1,51,2
+aptnotes,CyberX,CyberX,aptnotes_identity,1,16,2
+aptnotes,cyble,cyble,aptnotes_identity,1,1,1
+aptnotes,Cyble,Cyble,aptnotes_identity,1,1,1
+aptnotes,Cylance,Cylance,aptnotes_identity,3,69,8
+aptnotes,Cymmetria,Cymmetria,aptnotes_identity,1,16,5
+aptnotes,Deepinstinct,Deepinstinct,aptnotes_identity,1,13,1
+aptnotes,deepinstinct,deepinstinct,aptnotes_identity,1,17,1
+aptnotes,Dell Secureworks,Dell Secureworks,aptnotes_identity,2,81,4
+aptnotes,Dongseo University,Dongseo University,aptnotes_identity,1,11,2
+aptnotes,Dragos,Dragos,aptnotes_identity,3,92,11
+aptnotes,DrWeb,DrWeb,aptnotes_identity,1,1,1
+aptnotes,Eclecticiq,Eclecticiq,aptnotes_identity,1,16,1
+aptnotes,EFF,EFF,aptnotes_identity,1,7,2
+aptnotes,ESET,ESET,aptnotes_identity,2,173,30
+aptnotes,ESTSecurity,ESTSecurity,aptnotes_identity,2,8,4
+aptnotes,F-Secure,F-Secure,aptnotes_identity,2,315,6
+aptnotes,Fidelis,Fidelis,aptnotes_identity,2,9,4
+aptnotes,Fireeye,Fireeye,aptnotes_identity,1,44,3
+aptnotes,FireEye,FireEye,aptnotes_identity,1,13,1
+aptnotes,"FireEye, Singtel","FireEye, Singtel",aptnotes_identity,1,26,4
+aptnotes,Forcepoint,Forcepoint,aptnotes_identity,3,119,5
+aptnotes,Fortinet,Fortinet,aptnotes_identity,2,18,3
+aptnotes,Fox-IT,Fox-IT,aptnotes_identity,1,121,4
+aptnotes,Gdata,Gdata,aptnotes_identity,3,29,3
+aptnotes,Georgia Gov,Georgia Gov,aptnotes_identity,1,6,5
+aptnotes,GovCERT.ch,GovCERT.ch,aptnotes_identity,1,33,2
+aptnotes,Group-ib,Group-ib,aptnotes_identity,1,6,4
+aptnotes,"Group-IB, FOX-IT","Group-IB, FOX-IT",aptnotes_identity,1,16,1
+aptnotes,HBGary,HBGary,aptnotes_identity,2,9,2
+aptnotes,HP,HP,aptnotes_identity,1,42,6
+aptnotes,HVS Consulting,HVS Consulting,aptnotes_identity,1,98,9
+aptnotes,IBM,IBM,aptnotes_identity,2,24,1
+aptnotes,ICIT,ICIT,aptnotes_identity,1,510,34
+aptnotes,iDefense,iDefense,aptnotes_identity,1,2,2
+aptnotes,Information Warfare Monitor,Information Warfare Monitor,aptnotes_identity,1,109,5
+aptnotes,Infosec Consortium,Infosec Consortium,aptnotes_identity,1,6,3
+aptnotes,Inquest,Inquest,aptnotes_identity,2,6,2
+aptnotes,Intezer,Intezer,aptnotes_identity,3,27,3
+aptnotes,Intrusiontruth,Intrusiontruth,aptnotes_identity,1,23,2
+aptnotes,Invincea,Invincea,aptnotes_identity,1,1,1
+aptnotes,iSight Partners,iSight Partners,aptnotes_identity,1,11,4
+aptnotes,Jason Fritz,Jason Fritz,aptnotes_identity,1,20,8
+aptnotes,Joshua Pitts,Joshua Pitts,aptnotes_identity,1,1,1
+aptnotes,JPCERT,JPCERT,aptnotes_identity,2,4,1
+aptnotes,Kaspersky,Kaspersky,aptnotes_identity,2,12,2
+aptnotes,KPMG,KPMG,aptnotes_identity,1,9,2
+aptnotes,Lab52,Lab52,aptnotes_identity,1,10,2
+aptnotes,Lookout,Lookout,aptnotes_identity,2,77,6
+aptnotes,"Malware.lu, itrust","Malware.lu, itrust",aptnotes_identity,1,98,2
+aptnotes,MalwareBytes,MalwareBytes,aptnotes_identity,1,13,1
+aptnotes,malwarebytes,malwarebytes,aptnotes_identity,1,6,5
+aptnotes,Mandiant,Mandiant,aptnotes_identity,1,17,3
+aptnotes,mandiant,mandiant,aptnotes_identity,1,8,1
+aptnotes,Marion Marschalek,Marion Marschalek,aptnotes_identity,1,1,1
+aptnotes,Matasano,Matasano,aptnotes_identity,1,1,1
+aptnotes,McAfee,McAfee,aptnotes_alias_map,3,34,5
+aptnotes,microsoft,microsoft,aptnotes_identity,2,79,7
+aptnotes,NAO UK,NAO UK,aptnotes_identity,1,8,1
+aptnotes,NATO,NATO,aptnotes_identity,1,156,16
+aptnotes,NCC Group,NCC Group,aptnotes_identity,1,24,1
+aptnotes,nccgroup,nccgroup,aptnotes_identity,1,38,1
+aptnotes,NCSC,NCSC,aptnotes_identity,2,29,2
+aptnotes,NERC,NERC,aptnotes_identity,1,17,1
+aptnotes,Netresec,Netresec,aptnotes_identity,2,31,2
+aptnotes,Netzpolitik,Netzpolitik,aptnotes_identity,1,1,1
+aptnotes,Norman,Norman,aptnotes_identity,3,90,6
+aptnotes,"Norman, Shadowserver","Norman, Shadowserver",aptnotes_identity,1,46,4
+aptnotes,Novetta,Novetta,aptnotes_identity,2,434,11
+aptnotes,nsfocus,nsfocus,aptnotes_identity,1,46,2
+aptnotes,Palo Alto,Palo Alto Networks,aptnotes_alias_map,3,164,5
+aptnotes,Palo Alto Networks,Palo Alto Networks,aptnotes_alias_map,2,22,4
+aptnotes,PaloAlto,PaloAlto,aptnotes_identity,1,8,3
+aptnotes,Pandalabs,Pandalabs,aptnotes_identity,1,1,1
+aptnotes,Positive Technologies,Positive Technologies,aptnotes_identity,1,13,2
+aptnotes,Proofpoint,Proofpoint,aptnotes_identity,2,48,2
+aptnotes,PWC,PWC,aptnotes_identity,3,185,13
+aptnotes,QAX,QAX,aptnotes_identity,1,3,2
+aptnotes,Qianxin,Qianxin,aptnotes_identity,1,10,2
+aptnotes,Qihoo 360,Qihoo 360,aptnotes_identity,1,3,2
+aptnotes,Rapid7,Rapid7,aptnotes_identity,2,9,3
+aptnotes,Recorded Future,Recorded Future,aptnotes_identity,3,79,9
+aptnotes,recordedfuture,recordedfuture,aptnotes_identity,1,22,7
+aptnotes,Reuters,Reuters,aptnotes_identity,1,21,1
+aptnotes,RiskIQ,RiskIQ,aptnotes_identity,1,1,1
+aptnotes,root9b,root9b,aptnotes_identity,1,23,2
+aptnotes,RSA,RSA,aptnotes_identity,2,117,2
+aptnotes,"Seculert, Zscaler","Seculert, Zscaler",aptnotes_identity,1,10,1
+aptnotes,SecureSoft,SecureSoft,aptnotes_identity,1,9,1
+aptnotes,Secureworks,Secureworks,aptnotes_identity,2,23,2
+aptnotes,SentinalOne,SentinalOne,aptnotes_identity,1,58,4
+aptnotes,Sentinelone,Sentinelone,aptnotes_identity,3,87,11
+aptnotes,Sentryo,Sentryo,aptnotes_identity,1,2,1
+aptnotes,"Shadowserver, Information warfare monitor","Shadowserver, Information warfare monitor",aptnotes_identity,1,69,8
+aptnotes,SkyEye,SkyEye,aptnotes_identity,1,64,1
+aptnotes,Sophos,Sophos,aptnotes_identity,3,24,1
+aptnotes,stairwell,stairwell,aptnotes_identity,1,7,2
+aptnotes,Symantec,Symantec,aptnotes_identity,3,58,4
+aptnotes,Talos,Talos,aptnotes_identity,1,69,5
+aptnotes,talosintelligence,talosintelligence,aptnotes_identity,1,41,1
+aptnotes,telsy,telsy,aptnotes_identity,1,1,1
+aptnotes,ThaiCERT,ThaiCERT,aptnotes_identity,1,2251,190
+aptnotes,TheDFIRreport,TheDFIRreport,aptnotes_identity,1,6,3
+aptnotes,ThreatConnect,ThreatConnect,aptnotes_identity,3,41,5
+aptnotes,tr1adx,tr1adx,aptnotes_identity,3,25,2
+aptnotes,Trellix,Trellix,aptnotes_identity,1,4,1
+aptnotes,Trend Micro,Trend Micro,aptnotes_identity,3,165,9
+aptnotes,Truesec,Truesec,aptnotes_identity,1,49,6
+aptnotes,Trustwave,Trustwave,aptnotes_identity,1,20,1
+aptnotes,Uptycs,Uptycs,aptnotes_identity,1,1,1
+aptnotes,US-CERT,US-CERT,aptnotes_identity,3,86,10
+aptnotes,Usenix Conference,Usenix Conference,aptnotes_identity,2,49,11
+aptnotes,Vanity Fair,Vanity Fair,aptnotes_identity,1,1,1
+aptnotes,Vectra Networks,Vectra Networks,aptnotes_identity,1,21,3
+aptnotes,Vincss,Vincss,aptnotes_identity,1,1,1
+aptnotes,Vinsula,Vinsula,aptnotes_identity,1,46,1
+aptnotes,Virus Bulletin,Virus Bulletin,aptnotes_identity,1,15,8
+aptnotes,Visa,Visa,aptnotes_identity,1,8,1
+aptnotes,Volexity,Volexity,aptnotes_identity,3,87,7
+aptnotes,Washington Post,Washington Post,aptnotes_identity,2,4,2
+aptnotes,William C. Ashmore,William C. Ashmore,aptnotes_identity,1,9,4
+aptnotes,zscaler,zscaler,aptnotes_identity,2,25,2
+aptnotes,"Zscaler, ThreatLabz","Zscaler, ThreatLabz",aptnotes_identity,1,8,5
+panza,censys.com,Censys,panza_domain_map,2,49,3
+panza,cert.pl,CERT.PL,panza_domain_map,1,9,1
+panza,cloud.google.com,Google,panza_domain_map,1,19,1
+panza,cyble.com,Cyble,panza_domain_map,2,61,3
+panza,opensourcemalware.com,OpenSourceMalware,panza_domain_map,1,10,4
+panza,phoenix.security,Phoenix Security,panza_domain_map,1,12,2
+panza,research.jfrog.com,JFrog,panza_domain_map,2,1,1
+panza,safedep.io,SafeDep,panza_domain_map,5,5,3
+panza,securitywall.co,SecurityWall,panza_domain_map,1,4,1
+panza,socket.dev,Socket,panza_domain_map,4,3,3
+panza,socradar.io,SOCRadar,panza_domain_map,6,58,7
+panza,spycloud.com,SpyCloud,panza_domain_map,2,3,3
+panza,the-hunters-ledger.com,The Hunters Ledger,panza_domain_map,1,4,3
+panza,thehackernews.com,The Hacker News,panza_domain_map,1,1,1
+panza,trustedsec.com,TrustedSec,panza_domain_map,1,1,1
+panza,unit42.paloaltonetworks.com,Palo Alto Networks,panza_domain_map,3,2,1
+panza,webflow.sysdig.com,Sysdig,panza_domain_map,2,3,2
+panza,www.acronis.com,Acronis,panza_domain_map,2,20,10
+panza,www.anomali.com,Anomali,panza_domain_map,1,48,14
+panza,www.bitsight.com,BitSight,panza_domain_map,1,2,1
+panza,www.derp.ca,DERP,panza_domain_map,1,32,4
+panza,www.gendigital.com,Gen Digital,panza_domain_map,2,3,2
+panza,www.genians.co.kr,Genians,panza_domain_map,2,13,1
+panza,www.group-ib.com,Group-IB,panza_domain_map,1,1,1
+panza,www.hudsonrock.com,Hudson Rock,panza_domain_map,1,1,1
+panza,www.huntress.com,Huntress,panza_domain_map,2,12,1
+panza,www.ibm.com,IBM,panza_domain_map,1,43,10
+panza,www.infoblox.com,Infoblox,panza_domain_map,1,21,4
+panza,www.microsoft.com,Microsoft,panza_domain_map,3,1,1
+panza,www.netskope.com,Netskope,panza_domain_map,1,5,2
+panza,www.picussecurity.com,Picus Security,panza_domain_map,9,135,9
+panza,www.pointwild.com,Point Wild,panza_domain_map,1,11,1
+panza,www.proofpoint.com,Proofpoint,panza_domain_map,1,17,7
+panza,www.rapid7.com,Rapid7,panza_domain_map,2,16,2
+panza,www.recordedfuture.com,Recorded Future,panza_domain_map,2,9,2
+panza,www.reversinglabs.com,ReversingLabs,panza_domain_map,2,8,2
+panza,www.silentpush.com,Silent Push,panza_domain_map,1,20,2
+panza,www.sophos.com,Sophos,panza_domain_map,1,8,3
+panza,www.stepsecurity.io,StepSecurity,panza_domain_map,1,2,1
+panza,www.sygnia.co,Sygnia,panza_domain_map,1,19,1
+panza,www.techtimes.com,Tech Times,panza_domain_map,1,4,1
+panza,www.threatlocker.com,ThreatLocker,panza_domain_map,1,3,3
+panza,www.trendmicro.com,Trend Micro,panza_domain_map,1,27,7
+panza,www.welivesecurity.com,ESET,panza_domain_map,2,84,8
+panza,www.zscaler.com,Zscaler,panza_domain_map,1,8,1
+panza,zimperium.com,Zimperium,panza_domain_map,1,1,1

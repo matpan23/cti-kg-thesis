@@ -1,0 +1,1041 @@
+﻿reference_cluster_id,canonical_name,member_source_clusters,has_mitre,has_malpedia,alias_count,aliases
+REF-0001,APT17,MITRE_ATT&CK::G0001;MITRE_ATT&CK::G0025;Malpedia::APT17,YES,YES,12,APT17 || AURORA PANDA || Axiom || BRONZE KEYSTONE || Deputy Dog || Dogfish || Group 72 || Group 8 || Heart Typhoon || HELIUM || Hidden Lynx || Tailgater Team
+REF-0002,DragonOK,MITRE_ATT&CK::G0002;MITRE_ATT&CK::G0017;Malpedia::DragonOK,YES,YES,4,BRONZE OVERBROOK || DragonOK || Moafee || Shallow Taurus
+REF-0003,Cleaver,MITRE_ATT&CK::G0003;Malpedia::Cleaver,YES,YES,14,Alibaba || APT34 || Cleaver || Cobalt Gypsy || Crambus || EUROPIUM || Hazel Sandstorm || HELIX KITTEN || OilRig || Op Cleaver || Operation Cleaver || Tarh Andishan || TG-2889 || Threat Group 2889
+REF-0004,Ke3chang,MITRE_ATT&CK::G0004;Malpedia::APT15;Malpedia::GREF,YES,YES,19,APT15 || BRONZE DAVENPORT || BRONZE IDLEWOOD || BRONZE PALACE || GREF || Ke3Chang || Lurid || Metushy || Mirage || NICKEL || Nylon Typhoon || Playful Dragon || Red Vulture || RedRiver || RIVER CASTLE || Royal APT || RoyalAPT || Social Network Team || VIXEN PANDA
+REF-0005,APT12,MITRE_ATT&CK::G0005;Malpedia::APT12,YES,YES,12,APT12 || BeeBus || BRONZE GLOBE || Calc Team || Crimson Iron || DNSCALC || DynCalc || Group 22 || Hexagon Typhoon || IXESHE || NUMBERED PANDA || TG-2754
+REF-0006,APT1,MITRE_ATT&CK::G0006;Malpedia::APT1,YES,YES,11,APT1 || Brown Fox || Byzantine Candor || Comment Crew || Comment Group || COMMENT PANDA || GIF89a || Group 3 || PLA Unit 61398 || ShadyRAT || TG-8223
+REF-0007,APT28,MITRE_ATT&CK::G0007;Malpedia::APT28,YES,YES,38,APT 28 || APT-C-20 || APT28 || ATG2 || ATK5 || Blue Athena || BlueDelta || CrisisFour || FANCY BEAR || Fighting Ursa || Forest Blizzard || FROZENLAKE || Grey-Cloud || Grizzly Steppe || Group 74 || Group-4127 || GruesomeLarch || HELLFIRE || IRON TWILIGHT || ITG05 || LAKE RELIC || Operation Pawn Storm || Pawn Storm || Sednit || SIG40 || SNAKEMACKEREL || Sofacy || STRONTIUM || Swallowtail || T-APT-12 || TA422 || TG-4127 || Threat Group-4127 || Tsar Team || TsarTeam || UAC-0001 || UAC-0028 || Z-Lom Team
+REF-0008,Carbanak,MITRE_ATT&CK::G0008;MITRE_ATT&CK::G0046;Malpedia::FIN7,YES,YES,13,Anunak || ATK32 || Calcium || Carbanak || CARBON SPIDER || Coreid || ELBRUS || FIN7 || GOLD NIAGARA || ITG14 || JokerStash || Sangria Tempest || WILD COMET
+REF-0009,APT19,MITRE_ATT&CK::G0009;MITRE_ATT&CK::G0073;Malpedia::APT19,YES,YES,16,APT19 || Black Vine || BRONZE FIRESTONE || C0d0so0 || Checkered Typhoon || Codoso || Codoso Team || DEEP PANDA || Group 13 || KungFu Kittens || PinkPanther || Pupa || Shell Crew || Sunshop Group || TEMP.Avengers || WebMasters
+REF-0010,Turla,MITRE_ATT&CK::G0010;Malpedia::Turla,YES,YES,29,ATG26 || ATK13 || BELUGASTURGEON || Blue Python || Group 88 || Hippo Team || IRON HUNTER || ITG12 || KRYPTON || MAKERSMARK || Pacifier APT || Pfinet || Popeye || Secret Blizzard || SIG23 || Snake || SUMMIT || TAG_0530 || Turla || TURLA RELIC || UAC-0003 || UAC-0024 || UAC-0144 || UNC4210 || Uroburos || VENOMOUS Bear || Waterbug || WhiteBear || WRAITH
+REF-0011,PittyTiger,MITRE_ATT&CK::G0011,YES,NO,1,PittyTiger
+REF-0012,Darkhotel,MITRE_ATT&CK::G0012;Malpedia::DarkHotel,YES,YES,23,APT-C-06 || APT-C-60 || ATK52 || Dark Hotel || DarkHotel || DUBNIUM || Egobot || Fallout Team || Karba || Luder || Nemim || Nemin || PALADIN || Pioneer || Purple Pygmy || Shadow Crane || SIG25 || T-APT-02 || Tapaoux || TEMPLAR || TieOnJoe || TUNGSTEN BRIDGE || Zigzag Hail
+REF-0013,APT30,MITRE_ATT&CK::G0013;Malpedia::APT30,YES,YES,6,APT30 || ISTHMUS CASTLE || LOTUS PANDA || LotusBlossom || RADIUM || Raspberry Typhoon
+REF-0014,APT29,MITRE_ATT&CK::G0016;Malpedia::APT29;Malpedia::UNC3524,YES,YES,27,APT29 || ATK7 || Blue Kitsune || BlueBravo || Cloaked Ursa || COZY BEAR || CozyDuke || Dark Halo || Grizzly Steppe || Group 100 || ICE RELIC || ICECAP || IRON HEMLOCK || IRON RITUAL || ITG11 || Midnight Blizzard || Minidionis || NOBELIUM || NobleBaron || SeaDuke || SolarStorm || TA421 || The Dukes || UAC-0029 || UNC2452 || UNC3524 || YTTRIUM
+REF-0015,admin@338,MITRE_ATT&CK::G0018;Malpedia::TEMPER PANDA,YES,YES,5,Admin338 || admin@338 || MAGNESIUM || Team338 || TEMPER PANDA
+REF-0016,Naikon,MITRE_ATT&CK::G0019;Malpedia::Naikon,YES,YES,7,BRONZE GENEVA || BRONZE STERLING || Camerashy || Naikon || NAIKON CASTLE || OVERRIDE PANDA || PLA Unit 78020
+REF-0017,Equation,MITRE_ATT&CK::G0020,YES,NO,1,Equation
+REF-0018,Molerats,MITRE_ATT&CK::G0021;Malpedia::Molerats,YES,YES,8,ALUMINUM SARATOGA || BLACKSTEM || Extreme Jackal || Gaza Cybergang || Gaza Hackers Team || Molerats || Moonlight || Operation Molerats
+REF-0019,APT3,MITRE_ATT&CK::G0022;Malpedia::APT3,YES,YES,14,APT3 || BORON || Boyusec || Brocade Typhoon || BRONZE MAYFAIR || Buckeye || GOTHIC PANDA || Group 6 || Pirpi || Red Sylvan || TG-0110 || Threat Group-0110 || UPS || UPS Team
+REF-0020,APT16,MITRE_ATT&CK::G0023;Malpedia::APT16,YES,YES,2,APT16 || SVCMONDR
+REF-0021,Putter Panda,MITRE_ATT&CK::G0024;Malpedia::APT2,YES,YES,8,4HCrew || APT2 || MSUpdater || PLA Unit 61486 || PUTTER PANDA || SearchFire || SULPHUR || TG-6952
+REF-0022,APT18,MITRE_ATT&CK::G0026;Malpedia::APT18,YES,YES,8,APT18 || DYNAMITE PANDA || PLA Navy || Satin Typhoon || SCANDIUM || TG-0416 || Threat Group-0416 || Wekby
+REF-0023,Threat Group-3390,MITRE_ATT&CK::G0027;Malpedia::APT27,YES,YES,19,APT27 || BRONZE UNION || Budworm || Circle Typhoon || Earth Smilodon || EMISSARY PANDA || GreedyTaotie || Group 35 || Iron Taurus || Iron Tiger || Linen Typhoon || Lucky Mouse || LuckyMouse || Red Phoenix || SHORE CASTLE || TEMP.Hippo || TG-3390 || Threat Group-3390 || ZipToken
+REF-0024,Threat Group-1314,MITRE_ATT&CK::G0028,YES,NO,2,TG-1314 || Threat Group-1314
+REF-0025,Scarlet Mimic,MITRE_ATT&CK::G0029;Malpedia::Scarlet Mimic,YES,YES,2,Golfing Taurus || Scarlet Mimic
+REF-0026,Lotus Blossom,MITRE_ATT&CK::G0030;Malpedia::LOTUS PANDA,YES,YES,13,ATK1 || Bilbug || Billbug || BRONZE ELGIN || DRAGONFISH || Lotus BLossom || LOTUS PANDA || RADIUM || Raspberry Typhoon || Red Salamander || Spring Dragon || ST Group || Thrip
+REF-0027,APT38,MITRE_ATT&CK::G0032;MITRE_ATT&CK::G0082;MITRE_ATT&CK::G1036;MITRE_ATT&CK::G1049;Malpedia::Lazarus Group;Malpedia::UNC4736,YES,YES,50,Alluring Pisces || Andariel || AppleJeus || Appleworm || APT 38 || APT-C-26 || APT38 || ATK117 || ATK3 || BeagleBoyz || Black Artemis || Bluenoroff || Bureau 121 || CageyChameleon || Citrine Sleet || COPERNICIUM || COVELLITE || CryptoCore || Dark Seoul || DEV-0139 || DEV-1222 || Diamond Sleet || Genie Spider || Gleaming Pisces || Group 77 || Guardians of Peace || Hastati Group || HIDDEN COBRA || Labyrinth Chollima || Lazarus || Lazarus Group || Moonstone Sleet || NewRomanic Cyber Army Team || NICKEL ACADEMY || NICKEL GLADSTONE || Operation AppleJeus || Operation DarkSeoul || Operation GhostSecret || Operation Troy || Sapphire Sleet || Stardust Chollima || Storm-1789 || Subgroup: Bluenoroff || TA404 || UNC1069 || UNC1720 || UNC4736 || Unit 121 || Whois Hacking Team || ZINC
+REF-0028,Poseidon Group,MITRE_ATT&CK::G0033;Malpedia::Poseidon Group,YES,YES,1,Poseidon Group
+REF-0029,Sandworm Team,MITRE_ATT&CK::G0034;Malpedia::Sandworm,YES,YES,21,APT44 || BE2 || BlackEnergy (Group) || BlackEnergy Lite || Blue Echidna || ELECTRUM || FROZENBARENTS || IRIDIUM || IRON VIKING || PHANTOM || Quedagh || Sandworm || SANDWORM RELIC || Sandworm Team || Seashell Blizzard || TeleBots || TEMP.Noble || UAC-0082 || UAC-0113 || UAC-0145 || VOODOO BEAR
+REF-0030,Dragonfly,MITRE_ATT&CK::G0035;Malpedia::ENERGETIC BEAR,YES,YES,18,ALLANITE || ATK6 || BERSERK BEAR || Blue Kraken || BROMINE || CASTLE || Crouching Yeti || Dragonfly || DYMALLOY || ENERGETIC BEAR || Ghost Blizzard || Group 24 || Havex || IRON LIBERTY || ITG15 || Koala Team || TEMP.Isotope || TG-4192
+REF-0031,GCMAN,MITRE_ATT&CK::G0036;Malpedia::GCMAN,YES,YES,1,GCMAN
+REF-0032,FIN6,MITRE_ATT&CK::G0037;Malpedia::FIN6,YES,YES,12,ATK88 || Camouflage Tempest || FIN6 || GOLD FRANKLIN || ITG08 || MageCart Group 6 || SKELETON SPIDER || SQUID COMET || Storm-0538 || TA4557 || TAAL || White Giant
+REF-0033,Stealth Falcon,MITRE_ATT&CK::G0038;Malpedia::Stealth Falcon,YES,YES,2,FruityArmor || Stealth Falcon
+REF-0034,Suckfly,MITRE_ATT&CK::G0039;Malpedia::APT22,YES,YES,4,APT22 || BRONZE OLIVE || Group 46 || Suckfly
+REF-0035,Patchwork,MITRE_ATT&CK::G0040;Malpedia::QUILTED TIGER;Malpedia::VICEROY TIGER,YES,YES,18,APT-C-09 || APT-C-35 || ATK11 || Chinastrats || Donot Team || Dropping Elephant || Hangover Group || MONSOON || OPERATION HANGOVER || Orange Athos || Orange Kala || Patchwork || QUILTED TIGER || Sarit || SectorE02 || Thirsty Gemini || VICEROY TIGER || ZINC EMERSON
+REF-0036,Strider,MITRE_ATT&CK::G0041;Malpedia::ProjectSauron,YES,YES,4,Project Sauron || ProjectSauron || Sauron || Strider
+REF-0037,Group5,MITRE_ATT&CK::G0043;Malpedia::Group5,YES,YES,1,Group5
+REF-0038,APT41,MITRE_ATT&CK::G0044;MITRE_ATT&CK::G0096;Malpedia::APT41,YES,YES,21,Amoeba || APT41 || BARIUM || Blackfly || Brass Typhoon || BRONZE ATLAS || BRONZE EXPORT || Double Dragon || Earth Baku || Grayfly || HOODOO || LEAD || Leopard Typhoon || Red Kelpie || SPIRE CASTLE || TA415 || TG-2633 || WICKED PANDA || WICKED SPIDER || Winnti || Winnti Group
+REF-0039,menuPass,MITRE_ATT&CK::G0045;Malpedia::APT10,YES,YES,16,APT10 || ATK41 || BRONZE RIVERSIDE || Cicada || Cloud Hopper || CVNX || Granite Taurus || happyyongzi || HOGFISH || menuPass || Menupass Team || POTASSIUM || Purple Typhoon || Red Apollo || STONE PANDA || TA429
+REF-0040,Gamaredon Group,MITRE_ATT&CK::G0047;Malpedia::Gamaredon Group,YES,YES,17,ACTINIUM || Aqua Blizzard || Armageddon || Blue Otso || BlueAlpha || DEV-0157 || Gamaredon || Gamaredon Group || IRON TILDEN || NastyShrew || PRIMITIVE BEAR || SectorC08 || Shuckworm || Trident Ursa || UAC-0010 || UNC530 || Winterflounder
+REF-0041,RTM,MITRE_ATT&CK::G0048;Malpedia::RTM,YES,YES,1,RTM
+REF-0042,OilRig,MITRE_ATT&CK::G0049;Malpedia::OilRig,YES,YES,16,APT 34 || APT34 || ATK40 || COBALT GYPSY || Crambus || Earth Simnavaz || EUROPIUM || Evasive Serpens || Hazel Sandstorm || Helix Kitten || IRN2 || ITG13 || OilRig || SOLAR ION || TA452 || Twisted Kitten
+REF-0043,APT32,MITRE_ATT&CK::G0050;Malpedia::APT32,YES,YES,16,APT 32 || APT-32 || APT-C-00 || APT32 || ATK17 || BISMUTH || Canvas Cyclone || Cobalt Kitty || Ocean Buffalo || Ocean Lotus || OceanLotus || OceanLotus Group || POND LOACH || Sea Lotus || SeaLotus || TIN WOODLAWN
+REF-0044,FIN10,MITRE_ATT&CK::G0051;Malpedia::FIN10,YES,YES,1,FIN10
+REF-0045,CopyKittens,MITRE_ATT&CK::G0052;Malpedia::CopyKittens,YES,YES,2,CopyKittens || Slayer Kitten
+REF-0046,FIN5,MITRE_ATT&CK::G0053;Malpedia::FIN5,YES,YES,1,FIN5
+REF-0047,Sowbug,MITRE_ATT&CK::G0054;Malpedia::Sowbug,YES,YES,1,Sowbug
+REF-0048,NEODYMIUM,MITRE_ATT&CK::G0055;Malpedia::NEODYMIUM,YES,YES,1,NEODYMIUM
+REF-0049,PROMETHIUM,MITRE_ATT&CK::G0056;Malpedia::PROMETHIUM,YES,YES,3,APT-C-41 || PROMETHIUM || StrongPity
+REF-0050,Magic Hound,MITRE_ATT&CK::G0059;Malpedia::APT35;Malpedia::TA453,YES,YES,15,Agent Serpens || APT35 || Charming Kitten || COBALT ILLUSION || COBALT MIRAGE || ITG18 || Magic Hound || Mint Sandstorm || Newscaster || Newscaster Team || Parastoo || Phosphorus || RICH ION || TA453 || TunnelVision
+REF-0051,BRONZE BUTLER,MITRE_ATT&CK::G0060;Malpedia::Tick,YES,YES,10,BRONZE BUTLER || Nian || PLA Unit 61419 || REDBALDKNIGHT || STALKER PANDA || Stalker Taurus || Swirl Typhoon || TEMP.Tick || Tick || TICK CASTLE
+REF-0052,FIN8,MITRE_ATT&CK::G0061;Malpedia::FIN8,YES,YES,4,ATK113 || FIN8 || PUNCH COMET || Syssphinx
+REF-0053,TA459,MITRE_ATT&CK::G0062;Malpedia::TA459,YES,YES,1,TA459
+REF-0054,BlackOasis,MITRE_ATT&CK::G0063;Malpedia::BlackOasis,YES,YES,1,BlackOasis
+REF-0055,APT33,MITRE_ATT&CK::G0064;Malpedia::APT33,YES,YES,11,APT 33 || APT33 || ATK35 || BLEAK ION || COBALT TRINITY || Elfin || HOLMIUM || MAGNALLIUM || Peach Sandstorm || Refined Kitten || TA451
+REF-0056,Leviathan,MITRE_ATT&CK::G0065;Malpedia::APT40,YES,YES,17,APT40 || ATK29 || BRONZE MOHAWK || Feverdream || GADOLINIUM || Gingham Typhoon || ISLAND CASTLE || ISLANDDREAMS || ITG09 || JJDoor || KRYPTONITE PANDA || Leviathan || MUDCARP || Red Ladon || TA423 || TEMP.Jumper || TEMP.Periscope
+REF-0057,Elderwood,MITRE_ATT&CK::G0066;Malpedia::Beijing Group,YES,YES,5,Beijing Group || Elderwood || Elderwood Gang || SIG22 || SNEAKY PANDA
+REF-0058,APT37,MITRE_ATT&CK::G0067;Malpedia::APT37,YES,YES,18,APT 37 || APT-C-28 || APT37 || ATK4 || Group 123 || Group123 || InkySquid || Moldy Pisces || Operation Daybreak || Operation Erebus || PLAIN NEPTUNE || Reaper || Reaper Group || Red Eyes || Ricochet Chollima || ScarCruft || TEMP.Reaper || Venus 121
+REF-0059,PLATINUM,MITRE_ATT&CK::G0068;Malpedia::PLATINUM,YES,YES,3,ATK33 || PLATINUM || TwoForOne
+REF-0060,MuddyWater,MITRE_ATT&CK::G0069;Malpedia::MuddyWater,YES,YES,14,ATK51 || Boggy Serpens || COBALT ULSTER || Earth Vetala || Mango Sandstorm || MERCURY || MUDDY ION || MUDDYCOAST || MuddyKrill || MuddyWater || Seedworm || Static Kitten || TA450 || TEMP.Zagros
+REF-0061,Dark Caracal,MITRE_ATT&CK::G0070;Malpedia::Dark Caracal,YES,YES,1,Dark Caracal
+REF-0062,Orangeworm,MITRE_ATT&CK::G0071;Malpedia::Orangeworm,YES,YES,1,Orangeworm
+REF-0063,Rancor,MITRE_ATT&CK::G0075;Malpedia::RANCOR,YES,YES,3,RANCOR || Rancor group || Rancor Taurus
+REF-0064,Thrip,MITRE_ATT&CK::G0076,YES,NO,1,Thrip
+REF-0065,Leafminer,MITRE_ATT&CK::G0077;Malpedia::RASPITE,YES,YES,2,LeafMiner || RASPITE
+REF-0066,Gorgon Group,MITRE_ATT&CK::G0078;Malpedia::The Gorgon Group,YES,YES,5,ATK92 || Gorgon Group || Pasty Gemini || Subaat || The Gorgon Group
+REF-0067,DarkHydrus,MITRE_ATT&CK::G0079;Malpedia::DarkHydrus,YES,YES,3,DarkHydrus || LazyMeerkat || Obscure Serpens
+REF-0068,Cobalt Group,MITRE_ATT&CK::G0080;Malpedia::Cobalt,YES,YES,6,Cobalt || Cobalt Gang || Cobalt Group || COBALT SPIDER || GOLD KINGSWOOD || Mule Libra
+REF-0069,Tropic Trooper,MITRE_ATT&CK::G0081;Malpedia::APT23,YES,YES,7,APT23 || BRONZE HOBART || Earth Centaur || KeyBoy || PIRATE PANDA || Red Orthrus || Tropic Trooper
+REF-0070,SilverTerrier,MITRE_ATT&CK::G0083;Malpedia::SilverTerrier,YES,YES,1,SilverTerrier
+REF-0071,Gallmaker,MITRE_ATT&CK::G0084;Malpedia::Gallmaker,YES,YES,1,Gallmaker
+REF-0072,FIN4,MITRE_ATT&CK::G0085;Malpedia::WOLF SPIDER,YES,YES,2,FIN4 || WOLF SPIDER
+REF-0073,APT39,MITRE_ATT&CK::G0087;Malpedia::APT39,YES,YES,9,APT39 || Burgundy Sandstorm || Chafer || CINDER ION || COBALT HICKMAN || ITG07 || Radio Serpens || REMIX KITTEN || TA454
+REF-0074,TEMP.Veles,MITRE_ATT&CK::G0088;Malpedia::TEMP.Veles,YES,YES,3,ATK91 || TEMP.Veles || XENOTIME
+REF-0075,The White Company,MITRE_ATT&CK::G0089,YES,NO,1,The White Company
+REF-0076,WIRTE,MITRE_ATT&CK::G0090;Malpedia::WIRTE,YES,YES,2,Ashen Lepus || WIRTE
+REF-0077,Silence,MITRE_ATT&CK::G0091;Malpedia::Silence group,YES,YES,3,Silence || Silence group || WHISPER SPIDER
+REF-0078,TA505,MITRE_ATT&CK::G0092;Malpedia::TA505,YES,YES,14,ATK103 || CHIMBORAZO || DEV-0950 || Dudear || FIN11 || GOLD TAHOE || GRACEFUL SPIDER || Hive0065 || Lace Tempest || MONTY SPIDER || SectorJ04 || SectorJ04 Group || Spandex Tempest || TA505
+REF-0079,GALLIUM,MITRE_ATT&CK::G0093;Malpedia::GALLIUM,YES,YES,6,Alloy Taurus || GALLIUM || Granite Typhoon || Operation Soft Cell || PHANTOM PANDA || Red Dev 4
+REF-0080,Kimsuky,MITRE_ATT&CK::G0094;Malpedia::Kimsuky,YES,YES,14,APT43 || Black Banshee || Earth Kumiho || Emerald Sleet || Greendinosa || Kimsuky || Operation Stolen Pencil || PatheticSlug || RGB-D5 || Sparkling Pisces || Springtail || TA427 || THALLIUM || Velvet Chollima
+REF-0081,Machete,MITRE_ATT&CK::G0095;Malpedia::El Machete,YES,YES,4,APT-C-43 || El Machete || Machete || machete-apt
+REF-0082,BlackTech,MITRE_ATT&CK::G0098;Malpedia::BlackTech,YES,YES,12,BlackTech || Canary Typhoon || CAVERN CASTLE || CIRCUIT PANDA || Earth Hundun || HUAPI || Manga Taurus || Mobwork || Palmerworm || Red Djinn || T-APT-03 || Temp.Overboard
+REF-0083,APT-C-36,MITRE_ATT&CK::G0099;Malpedia::APT-C-36,YES,YES,5,AguilaCiega || APT-C-36 || APT-Q-98 || Blind Eagle || TAG-144
+REF-0084,Inception,MITRE_ATT&CK::G0100;Malpedia::Inception Framework,YES,YES,7,ATK116 || Blue Odin || Clean Ursa || Cloud Atlas || Inception || Inception Framework || OXYGEN
+REF-0085,Wizard Spider,MITRE_ATT&CK::G0102;Malpedia::GRIM SPIDER;Malpedia::UNC1878;Malpedia::WIZARD SPIDER,YES,YES,16,DEV-0193 || DEV-0237 || FIN12 || GOLD BLACKBURN || GOLD ULRICK || GRIM SPIDER || ITG23 || Periwinkle Tempest || Pistachio Tempest || Storm-0193 || Storm-0230 || TEMP.MixMaster || Trickbot LLC || UNC1878 || UNC2053 || WIZARD SPIDER
+REF-0086,Mofang,MITRE_ATT&CK::G0103;Malpedia::Mofang,YES,YES,3,BRONZE WALKER || Mofang || Superman
+REF-0087,DarkVishnya,MITRE_ATT&CK::G0105;Malpedia::DarkVishnya,YES,YES,1,DarkVishnya
+REF-0088,Rocke,MITRE_ATT&CK::G0106;Malpedia::Rocke,YES,YES,2,Aged Libra || Rocke
+REF-0089,Whitefly,MITRE_ATT&CK::G0107;Malpedia::Whitefly,YES,YES,1,Whitefly
+REF-0090,Blue Mockingbird,MITRE_ATT&CK::G0108,YES,NO,1,Blue Mockingbird
+REF-0091,Windshift,MITRE_ATT&CK::G0112;Malpedia::Bahamut;Malpedia::WindShift,YES,YES,3,Bahamut || WindShift || Windy Phoenix
+REF-0092,Chimera,MITRE_ATT&CK::G0114,YES,NO,1,Chimera
+REF-0093,GOLD SOUTHFIELD,MITRE_ATT&CK::G0115;Malpedia::GOLD SOUTHFIELD;Malpedia::PINCHY SPIDER,YES,YES,2,GOLD SOUTHFIELD || PINCHY SPIDER
+REF-0094,Fox Kitten,MITRE_ATT&CK::G0117;Malpedia::Fox Kitten,YES,YES,7,Fox Kitten || Lemon Sandstorm || PARISITE || PIONEER KITTEN || PioneerKitten || RUBIDIUM || UNC757
+REF-0095,Indrik Spider,MITRE_ATT&CK::G0119;Malpedia::Evil Corp;Malpedia::INDRIK SPIDER,YES,YES,7,DEV-0243 || Evil Corp || EvilCorp || GOLD DRAKE || INDRIK SPIDER || Manatee Tempest || UNC2165
+REF-0096,Evilnum,MITRE_ATT&CK::G0120;Malpedia::Evilnum,YES,YES,5,DeathStalker || Evilnum || Jointworm || KNOCKOUT SPIDER || TA4563
+REF-0097,Sidewinder,MITRE_ATT&CK::G0121;Malpedia::RAZOR TIGER,YES,YES,5,APT-C-17 || Rattlesnake || RAZOR TIGER || SideWinder || T-APT-04
+REF-0098,Silent Librarian,MITRE_ATT&CK::G0122;Malpedia::Silent Librarian,YES,YES,7,COBALT DICKENS || Mabna Institute || Mabna Institute Group || Silent Librarian || TA407 || TA4900 || Yellow Nabu
+REF-0099,Volatile Cedar,MITRE_ATT&CK::G0123;Malpedia::Volatile Cedar,YES,YES,3,DeftTorero || Lebanese Cedar || Volatile Cedar
+REF-0100,Windigo,MITRE_ATT&CK::G0124,YES,NO,1,Windigo
+REF-0101,HAFNIUM,MITRE_ATT&CK::G0125;Malpedia::HAFNIUM,YES,YES,7,ATK233 || HAFNIUM || MURKY PANDA || Operation Exchange Marauder || Red Dev 13 || Silk Typhoon || timmy
+REF-0102,Higaisa,MITRE_ATT&CK::G0126;Malpedia::Higaisa,YES,YES,1,Higaisa
+REF-0103,TA551,MITRE_ATT&CK::G0127;Malpedia::GOLD CABIN,YES,YES,6,ATK236 || GOLD CABIN || Monster Libra || Shakthak || Shathak || TA551
+REF-0104,ZIRCONIUM,MITRE_ATT&CK::G0128;Malpedia::APT31,YES,YES,10,APT31 || BRONZE VINEWOOD || Chameleon || JUDGMENT PANDA || Red keres || TA412 || TIDE CASTLE || Violet Typhoon || WebFans || ZIRCONIUM
+REF-0105,LuminousMoth,MITRE_ATT&CK::G0129;MITRE_ATT&CK::G1014;Malpedia::Camaro Dragon;Malpedia::MUSTANG PANDA;Malpedia::RedDelta;Malpedia::UNC6384,YES,YES,22,BASIN || BASIN CASTLE || BRONZE PRESIDENT || CAMARO DRAGON || ClumsyToad || EARTH PRETA || FIREANT || HIVE0154 || HoneyMyte || LUMINOUS MOTH || LuminousMoth || MUSTANG PANDA || Polaris || Red Lich || RedDelta || STATELY TAURUS || TA416 || TANTALUM || TEMP.HEX || TWILL TYPHOON || UNC6384 || Vertigo Panda
+REF-0106,Ajax Security Team,MITRE_ATT&CK::G0130;Malpedia::Flying Kitten;Malpedia::Rocket Kitten,YES,YES,15,Ajax Security Team || AjaxSecurityTeam || AjaxTM || Flying Kitten || Group 26 || Operation Saffron Rose || Operation Woolen Goldfish || Operation Woolen-Goldfish || Rocket Kitten || Saffron Rose || SaffronRose || Sayad || TEMP.Beanie || Thamar Reservoir || Timberworm
+REF-0107,Tonto Team,MITRE_ATT&CK::G0131;Malpedia::Tonto Team,YES,YES,10,BRONZE HUNTLEY || CactusPete || COPPER || Earth Akhlut || KARMA PANDA || LONE CASTLE || PLA Unit 65017 || Red Beifang || TAG-74 || Tonto Team
+REF-0108,Nomadic Octopus,MITRE_ATT&CK::G0133;Malpedia::DustSquad,YES,YES,2,DustSquad || Nomadic Octopus
+REF-0109,Transparent Tribe,MITRE_ATT&CK::G0134;Malpedia::Operation C-Major,YES,YES,12,APT 36 || APT36 || C-Major || COPPER FIELDSTONE || Earth Karkaddan || Green Havildar || Mythic Leopard || Operation C-Major || ProjectM || Storm-0156 || TMP.Lapis || Transparent Tribe
+REF-0110,BackdoorDiplomacy,MITRE_ATT&CK::G0135;Malpedia::BackdoorDiplomacy,YES,YES,4,BackDip || BackdoorDiplomacy || CloudComputating || Quarian
+REF-0111,IndigoZebra,MITRE_ATT&CK::G0136;Malpedia::IndigoZebra,YES,YES,1,IndigoZebra
+REF-0112,Ferocious Kitten,MITRE_ATT&CK::G0137;Malpedia::Ferocious Kitten,YES,YES,1,Ferocious Kitten
+REF-0113,Andariel,MITRE_ATT&CK::G0138;Malpedia::Silent Chollima,YES,YES,9,Andariel || GOP || Guardian of Peace || Onyx Sleet || OperationTroy || PLUTONIUM || Silent Chollima || Subgroup: Andariel || WHOis Team
+REF-0114,TeamTNT,MITRE_ATT&CK::G0139;Malpedia::TeamTNT,YES,YES,2,Adept Libra || TeamTNT
+REF-0115,LazyScripter,MITRE_ATT&CK::G0140,YES,NO,1,LazyScripter
+REF-0116,Confucius,MITRE_ATT&CK::G0142,YES,NO,2,Confucius || Confucius APT
+REF-0117,Aquatic Panda,MITRE_ATT&CK::G0143;MITRE_ATT&CK::G1006;Malpedia::Earth Lusca,YES,YES,12,AQUATIC PANDA || BountyGlad || BRONZE UNIVERSITY || Charcoal Typhoon || CHROMIUM || ControlX || Earth Lusca || FISHMONGER || Red Dev 10 || Red Scylla || RedHotel || TAG-22
+REF-0118,HEXANE,MITRE_ATT&CK::G1001;Malpedia::LYCEUM,YES,YES,9,Chrono Kitten || COBALT LYCEUM || HEXANE || LYCEUM || MYSTICDOME || Siamesekitten || Spirlin || Storm-0133 || UNC1530
+REF-0119,BITTER,MITRE_ATT&CK::G1002;Malpedia::HAZY TIGER,YES,YES,6,APT-C-08 || BITTER || HAZY TIGER || Orange Yali || T-APT-17 || TA397
+REF-0120,Ember Bear,MITRE_ATT&CK::G1003;MITRE_ATT&CK::G1031;Malpedia::DEV-0586;Malpedia::SaintBear,YES,YES,17,Bleeding Bear || Cadet Blizzard || DEV-0586 || DEV-0587 || EMBER BEAR || FROZENVISTA || Lorec Bear || Lorec53 || Nascent Ursa || Nodaria || Ruinous Ursa || Saint Bear || SaintBear || Storm-0587 || TA471 || UAC-0056 || UNC2589
+REF-0121,LAPSUS$,MITRE_ATT&CK::G1004;Malpedia::LAPSUS,YES,YES,6,DEV-0537 || LAPSUS || LAPSUS$ || SLIPPY SPIDER || Strawberry Tempest || UNC3661
+REF-0122,POLONIUM,MITRE_ATT&CK::G1005;Malpedia::POLONIUM,YES,YES,5,GREATRIFT || INCENDIARY JACKAL || Plaid Rain || POLONIUM || UNC4453
+REF-0123,Aoqin Dragon,MITRE_ATT&CK::G1007;Malpedia::Aoqin Dragon,YES,YES,2,Aoqin Dragon || UNC94
+REF-0124,SideCopy,MITRE_ATT&CK::G1008;Malpedia::SideCopy,YES,YES,1,SideCopy
+REF-0125,Moses Staff,MITRE_ATT&CK::G1009;Malpedia::MosesStaff,YES,YES,6,DEV-0500 || DEV-500 || Marigold Sandstorm || Moses Staff || MosesStaff || VENGEFUL KITTEN
+REF-0126,EXOTIC LILY,MITRE_ATT&CK::G1011;Malpedia::EXOTIC LILY,YES,YES,2,DEV-0413 || EXOTIC LILY
+REF-0127,CURIUM,MITRE_ATT&CK::G1012;Malpedia::Tortoiseshell,YES,YES,10,Crimson Sandstorm || Cuboid Sandstorm || CURIUM || DUSTYCAVE || IMPERIAL KITTEN || Smoke Sandstorm || TA456 || Tortoise Shell || Tortoiseshell || Yellow Liderc
+REF-0128,Metador,MITRE_ATT&CK::G1013;Malpedia::Metador,YES,YES,1,Metador
+REF-0129,Scattered Spider,MITRE_ATT&CK::G1015;Malpedia::Scattered Spider,YES,YES,13,0ktapus || DEV-0971 || Muddled Libra || Octo Tempest || Oktapus || Roasted 0ktapus || Scatter Swine || Scattered Spider || Scattered Swine || Starfraud || Storm-0875 || Storm-0971 || UNC3944
+REF-0130,FIN13,MITRE_ATT&CK::G1016;Malpedia::FIN13,YES,YES,3,Elephant Beetle || FIN13 || TG2003
+REF-0131,Volt Typhoon,MITRE_ATT&CK::G1017;Malpedia::Volt Typhoon,YES,YES,9,BRONZE SILHOUETTE || DazedToad || DEV-0391 || Insidious Taurus || Storm-0391 || UNC3236 || VANGUARD PANDA || Volt Typhoon || VOLTZITE
+REF-0132,TA2541,MITRE_ATT&CK::G1018;Malpedia::TA2541,YES,YES,1,TA2541
+REF-0133,MoustachedBouncer,MITRE_ATT&CK::G1019;Malpedia::MoustachedBouncer,YES,YES,1,MoustachedBouncer
+REF-0134,Mustard Tempest,MITRE_ATT&CK::G1020;Malpedia::GOLD PRELUDE;Malpedia::Mustard Tempest,YES,YES,6,DEV-0206 || GOLD PRELUDE || Mustard Tempest || Purple Vallhund || TA569 || UNC1543
+REF-0135,Cinnamon Tempest,MITRE_ATT&CK::G1021;Malpedia::BRONZE STARLIGHT,YES,YES,6,BRONZE STARLIGHT || Cinnamon Tempest || DEV-0401 || Emperor Dragonfly || HighGround || SLIME34
+REF-0136,ToddyCat,MITRE_ATT&CK::G1022;Malpedia::ToddyCat,YES,YES,2,ToddyCat || Websiic
+REF-0137,APT5,MITRE_ATT&CK::G1023;Malpedia::APT5;Malpedia::UNC2630,YES,YES,19,APT5 || ATG48 || Auriga || Backdoor-DPD || BASALT CASTLE || Bottle || BRONZE FLEETWOOD || COVENANT || CYSERVICE || KEYHOLE PANDA || MANGANESE || Mulberry Typhoon || Poisoned Flight || Red Horus || Red Naga || TABCTENG || TEMP.Bottle || TG-2754 || UNC2630
+REF-0138,Akira,MITRE_ATT&CK::G1024;Malpedia::Storm-1567,YES,YES,5,Akira || GOLD SAHARA || Howling Scorpius || PUNK SPIDER || Storm-1567
+REF-0139,Malteiro,MITRE_ATT&CK::G1026;Malpedia::Malteiro,YES,YES,1,Malteiro
+REF-0140,APT-C-23,MITRE_ATT&CK::G1028;Malpedia::AridViper,YES,YES,10,APT-C-23 || Arid Viper || AridViper || Bearded Barbie || Big Bang APT || Desert Falcon || Grey Karkadann || Mantis || TAG-63 || Two-tailed Scorpion
+REF-0141,Agrius,MITRE_ATT&CK::G1030;Malpedia::Pink Sandstorm,YES,YES,9,Agonizing Serpens || Agrius || AMERICIUM || Black Shadow || BlackShadow || DEV-0022 || Pink Sandstorm || SPECTRAL KITTEN || UNC2428
+REF-0142,INC Ransom,MITRE_ATT&CK::G1032,YES,NO,2,GOLD IONIC || INC Ransom
+REF-0143,Star Blizzard,MITRE_ATT&CK::G1033;Malpedia::Callisto,YES,YES,14,Blue Callisto || BlueCharlie || Callisto || Callisto Group || COLD RELIC || COLDRIVER || GOSSAMER BEAR || IRON FRONTIER || Reuse Team || SEABORGIUM || Star Blizzard || TA446 || TAG-53 || UNC4057
+REF-0144,Daggerfly,MITRE_ATT&CK::G1034;Malpedia::BRONZE HIGHLAND,YES,YES,3,BRONZE HIGHLAND || Daggerfly || Evasive Panda
+REF-0145,Winter Vivern,MITRE_ATT&CK::G1035;Malpedia::Winter Vivern,YES,YES,5,TA-473 || TA473 || TAG-70 || UAC-0114 || Winter Vivern
+REF-0146,TA577,MITRE_ATT&CK::G1037;Malpedia::TA577,YES,YES,2,Hive0118 || TA577
+REF-0147,TA578,MITRE_ATT&CK::G1038;Malpedia::TA578,YES,YES,1,TA578
+REF-0148,RedCurl,MITRE_ATT&CK::G1039;Malpedia::Earth Kapre,YES,YES,4,Earth Kapre || GOLD BLADE || Red Wolf || RedCurl
+REF-0149,Play,MITRE_ATT&CK::G1040,YES,NO,1,Play
+REF-0150,Sea Turtle,MITRE_ATT&CK::G1041;Malpedia::Sea Turtle,YES,YES,6,COSMIC WOLF || Marbled Dust || Sea Turtle || SILICON || Teal Kurma || UNC1326
+REF-0151,RedEcho,MITRE_ATT&CK::G1042;Malpedia::RedEcho,YES,YES,1,RedEcho
+REF-0152,BlackByte,MITRE_ATT&CK::G1043,YES,NO,2,BlackByte || Hecamede
+REF-0153,APT42,MITRE_ATT&CK::G1044;Malpedia::APT42,YES,YES,4,APT42 || CALANQUE || CALANQUE ION || UNC788
+REF-0154,Salt Typhoon,MITRE_ATT&CK::G1045;Malpedia::GhostEmperor,YES,YES,6,FamousSparrow || GhostEmperor || OPERATOR PANDA || RedMike || Salt Typhoon || UNC2286
+REF-0155,Storm-1811,MITRE_ATT&CK::G1046;Malpedia::UNC4393,YES,YES,5,Cardinal || CURLY SPIDER || STAC5777 || Storm-1811 || UNC4393
+REF-0156,Velvet Ant,MITRE_ATT&CK::G1047,YES,NO,1,Velvet Ant
+REF-0157,UNC3886,MITRE_ATT&CK::G1048;Malpedia::UNC3886,YES,YES,1,UNC3886
+REF-0158,Water Galura,MITRE_ATT&CK::G1050,YES,NO,2,GOLD FEATHER || Water Galura
+REF-0159,Medusa Group,MITRE_ATT&CK::G1051,YES,NO,1,Medusa Group
+REF-0160,Contagious Interview,MITRE_ATT&CK::G1052;Malpedia::Contagious Interview;Malpedia::WageMole,YES,YES,14,Contagious Interview || DeceptiveDevelopment || DEV#POPPER || Famous Chollima || Gwisin Gang || Nickel Tapestry || PurpleBravo || Storm-1877 || TAG-121 || Tenacious Pungsan || UNC5267 || Void Dokkaebi || WageMole || WaterPlum
+REF-0161,Storm-0501,MITRE_ATT&CK::G1053;Malpedia::Storm-0501,YES,YES,1,Storm-0501
+REF-0162,MirrorFace,MITRE_ATT&CK::G1054;Malpedia::MirrorFace,YES,YES,2,Earth Kasha || MirrorFace
+REF-0163,VOID MANTICORE,MITRE_ATT&CK::G1055;Malpedia::BANISHED KITTEN;Malpedia::HomeLand Justice;Malpedia::Void Manticore,YES,YES,10,BANISHED KITTEN || COBALT MYSTIQUE || DUNE || Handala Hack || HomeLand Justice || Karma || Karmabelow80 || Red Sandstorm || Storm-0842 || VOID MANTICORE
+REF-0164,Stealth Mango and Tangelo,Malpedia:: Stealth Mango and Tangelo ,NO,YES,1,Stealth Mango and Tangelo
+REF-0165,1937CN,Malpedia::1937CN,NO,YES,1,1937CN
+REF-0166,313 Team,Malpedia::313 Team,NO,YES,1,313 Team
+REF-0167,ALLANITE,Malpedia::ALLANITE,NO,YES,2,ALLANITE || Palmetto Fusion
+REF-0168,ALTDOS,Malpedia::ALTDOS,NO,YES,1,ALTDOS
+REF-0169,ANDROMEDA SPIDER,Malpedia::ANDROMEDA SPIDER,NO,YES,1,ANDROMEDA SPIDER
+REF-0170,ANTHROPOID SPIDER,Malpedia::ANTHROPOID SPIDER,NO,YES,3,ANTHROPOID SPIDER || CobaltGoblin || Empire Monkey
+REF-0171,APT-C-12,Malpedia::APT-C-12,NO,YES,4,APT-C-12 || Blue Mushroom || NuclearCrisis || Sapphire Mushroom
+REF-0172,APT-C-27,Malpedia::APT-C-27,NO,YES,4,APT-C-27 || ATK80 || Golden RAT || GoldMouse
+REF-0173,APT-C-34,Malpedia::APT-C-34,NO,YES,2,APT-C-34 || Golden Falcon
+REF-0174,APT-C-60,Malpedia::APT-C-60,NO,YES,2,APT-C-60 || APT-Q-12
+REF-0175,APT.3102,Malpedia::APT.3102,NO,YES,1,APT.3102
+REF-0176,APT14,Malpedia::APT14,NO,YES,4,ALUMINUM || ANCHOR PANDA || APT14 || QAZTeam
+REF-0177,APT20,Malpedia::APT20,NO,YES,5,APT20 || Crawling Taurus || RIDGE CASTLE || TH3Bug || VIOLIN PANDA
+REF-0178,APT21,Malpedia::APT21,NO,YES,4,APT21 || HAMMER PANDA || NetTraveler || TEMP.Zhenbao
+REF-0179,APT24,Malpedia::APT24,NO,YES,3,APT24 || PITTY PANDA || Temp.Pittytiger
+REF-0180,APT26,Malpedia::APT26,NO,YES,6,APT26 || BRONZE EXPRESS || JerseyMikes || Taffeta Typhoon || TECHNETIUM || TURBINE PANDA
+REF-0181,APT4,Malpedia::APT4,NO,YES,6,APT4 || BRONZE EDISON || MAVERICK PANDA || PLA Navy || Salmon Typhoon || SODIUM
+REF-0182,APT43,Malpedia::APT43,NO,YES,1,APT43
+REF-0183,APT45,Malpedia::APT45,NO,YES,2,APT45 || GRASS NEPTUNE
+REF-0184,APT6,Malpedia::APT6,NO,YES,2,1.php Group || APT6
+REF-0185,APT73,Malpedia::APT73,NO,YES,2,APT73 || Eraleig
+REF-0186,APT9,Malpedia::APT9,NO,YES,4,APT9 || Group 27 || NIGHTSHADE PANDA || Red Pegasus
+REF-0187,APTIran,Malpedia::APTIran,NO,YES,1,APTIran
+REF-0188,Ababil of Minab,Malpedia::Ababil of Minab,NO,YES,1,Ababil of Minab
+REF-0189,Actor240524,Malpedia::Actor240524,NO,YES,1,Actor240524
+REF-0190,Adrastea,Malpedia::Adrastea,NO,YES,1,Adrastea
+REF-0191,AeroBlade,Malpedia::AeroBlade,NO,YES,1,AeroBlade
+REF-0192,Aggressive Inventory Zombies,Malpedia::Aggressive Inventory Zombies,NO,YES,2,Aggressive Inventory Zombies || AIZ
+REF-0193,Alpha Spider,Malpedia::Alpha Spider,NO,YES,2,Alpha Spider || ALPHV Ransomware Group
+REF-0194,Altahrea Team,Malpedia::Altahrea Team,NO,YES,1,Altahrea Team
+REF-0195,Altoufan Team,Malpedia::Altoufan Team,NO,YES,1,Altoufan Team
+REF-0196,Amaranth-Dragon,Malpedia::Amaranth-Dragon,NO,YES,1,Amaranth-Dragon
+REF-0197,Amethyst Rain,Malpedia::Amethyst Rain,NO,YES,3,Amethyst Rain || Volatile Cedar || VolcanicTimber
+REF-0198,Angry Likho,Malpedia::Angry Likho,NO,YES,2,Angry Likho || Sticky Werewolf
+REF-0199,Anonymous KSA,Malpedia::Anonymous KSA,NO,YES,1,Anonymous KSA
+REF-0200,Anonymous Sudan,Malpedia::Anonymous Sudan,NO,YES,1,Anonymous Sudan
+REF-0201,Anonymous64,Malpedia::Anonymous64,NO,YES,2,Anonymous 64 || Anonymous64
+REF-0202,Antlion,Malpedia::Antlion,NO,YES,1,Antlion
+REF-0203,AppMilad,Malpedia::AppMilad,NO,YES,1,AppMilad
+REF-0204,ArcaneDoor,Malpedia::ArcaneDoor,NO,YES,1,ArcaneDoor
+REF-0205,Armored Likho,Malpedia::Armored Likho,NO,YES,2,Armored Likho || Eagle Werewolf
+REF-0206,Aslan Neferler Tim,Malpedia::Aslan Neferler Tim,NO,YES,3,Aslan Neferler Tim || Lion Soldiers Team || Phantom Turk
+REF-0207,Asnarök,Malpedia::Asnarök,NO,YES,2,Asnarök || Personal Panda
+REF-0208,AtlasCross,Malpedia::AtlasCross,NO,YES,1,AtlasCross
+REF-0209,Attor,Malpedia::Attor,NO,YES,1,Attor
+REF-0210,Avivore,Malpedia::Avivore,NO,YES,1,Avivore
+REF-0211,Awaken Likho,Malpedia::Awaken Likho,NO,YES,2,Awaken Likho || Core Werewolf
+REF-0212,Ayyıldız Tim,Malpedia::Ayyıldız Tim,NO,YES,2,Ayyıldız Tim || Crescent and Star
+REF-0213,AzzaSec,Malpedia::AzzaSec,NO,YES,1,AzzaSec
+REF-0214,BAMBOO SPIDER,Malpedia::BAMBOO SPIDER,NO,YES,1,BAMBOO SPIDER
+REF-0215,BIG PANDA,Malpedia::BIG PANDA,NO,YES,1,BIG PANDA
+REF-0216,BITWISE SPIDER,Malpedia::BITWISE SPIDER,NO,YES,1,BITWISE SPIDER
+REF-0217,BOSON SPIDER,Malpedia::BOSON SPIDER,NO,YES,1,BOSON SPIDER
+REF-0218,BOSS SPIDER,Malpedia::BOSS SPIDER,NO,YES,2,BOSS SPIDER || GOLD LOWELL
+REF-0219,BRONZE EDGEWOOD,Malpedia::BRONZE EDGEWOOD,NO,YES,2,BRONZE EDGEWOOD || Red Hariasa
+REF-0220,BRONZE SPIRAL,Malpedia::BRONZE SPIRAL,NO,YES,1,BRONZE SPIRAL
+REF-0221,BRONZE SPRING,Malpedia::BRONZE SPRING,NO,YES,2,BRONZE SPRING || UNC302
+REF-0222,BRONZE VAPOR,Malpedia::BRONZE VAPOR,NO,YES,1,BRONZE VAPOR
+REF-0223,BadRory,Malpedia::BadRory,NO,YES,1,BadRory
+REF-0224,BatShadow,Malpedia::BatShadow,NO,YES,1,BatShadow
+REF-0225,BazarCall,Malpedia::BazarCall,NO,YES,3,BazaCall || BazarCall || BazzarCall
+REF-0226,Bearlyfy,Malpedia::Bearlyfy,NO,YES,2,Bearlyfy || Labubu
+REF-0227,BelialDemon,Malpedia::BelialDemon,NO,YES,2,BelialDemon || Matanbuchus
+REF-0228,Belsen Group,Malpedia::Belsen Group,NO,YES,1,Belsen Group
+REF-0229,BiBiGun,Malpedia::BiBiGun,NO,YES,1,BiBiGun
+REF-0230,Bignosa,Malpedia::Bignosa,NO,YES,1,Bignosa
+REF-0231,BlackJack,Malpedia::BlackJack,NO,YES,1,BlackJack
+REF-0232,BlackMaskers,Malpedia::BlackMaskers,NO,YES,2,BlackMaskers || BlackMaskers Team
+REF-0233,Blackatom,Malpedia::Blackatom,NO,YES,1,Blackatom
+REF-0234,Blackgear,Malpedia::Blackgear,NO,YES,3,Blackgear || Comnie || Topgear
+REF-0235,Blackmeta,Malpedia::Blackmeta,NO,YES,2,Blackmeta || SN Blackmeta
+REF-0236,Blacktail,Malpedia::Blacktail,NO,YES,1,Blacktail
+REF-0237,Blackwood,Malpedia::Blackwood,NO,YES,1,Blackwood
+REF-0238,BladeHawk,Malpedia::BladeHawk,NO,YES,1,BladeHawk
+REF-0239,BladedFeline,Malpedia::BladedFeline,NO,YES,1,BladedFeline
+REF-0240,Blue Termite,Malpedia::Blue Termite,NO,YES,3,Blue Termite || Cloudy Omega || Emdivi
+REF-0241,Blue Tsunami,Malpedia::Blue Tsunami,NO,YES,2,Black Cube || Blue Tsunami
+REF-0242,BlueBottle,Malpedia::BlueBottle,NO,YES,1,BlueBottle
+REF-0243,BlueHornet,Malpedia::BlueHornet,NO,YES,3,AgainstTheWest || APT49 || BlueHornet
+REF-0244,Bohrium,Malpedia::Bohrium,NO,YES,3,Bohrium || IMPERIAL KITTEN || Smoke Sandstorm
+REF-0245,Bondnet,Malpedia::Bondnet,NO,YES,1,Bondnet
+REF-0246,Booba Project,Malpedia::Booba Project,NO,YES,1,Booba Project
+REF-0247,Boolka,Malpedia::Boolka,NO,YES,1,Boolka
+REF-0248,Boulder Bear,Malpedia::Boulder Bear,NO,YES,1,Boulder Bear
+REF-0249,BrazenBamboo,Malpedia::BrazenBamboo,NO,YES,1,BrazenBamboo
+REF-0250,BreachLaboratory,Malpedia::BreachLaboratory,NO,YES,1,BreachLaboratory
+REF-0251,Budminer,Malpedia::Budminer,NO,YES,2,Budminer || Budminer cyberespionage group
+REF-0252,BuhTrap,Malpedia::BuhTrap,NO,YES,1,BuhTrap
+REF-0253,ByteToBreach,Malpedia::ByteToBreach,NO,YES,1,ByteToBreach
+REF-0254,CHRYSENE,Malpedia::CHRYSENE,NO,YES,9,APT34 || CHRYSENE || Cobalt Gypsy || Crambus || EUROPIUM || Greenbug || Hazel Sandstorm || HELIX KITTEN || OilRig
+REF-0255,CIRCUS SPIDER,Malpedia::CIRCUS SPIDER,NO,YES,1,CIRCUS SPIDER
+REF-0256,CL-STA-0043,Malpedia::CL-STA-0043,NO,YES,3,CL-STA-0043 || Phantom Taurus || TGR-STA-0043
+REF-0257,CL-STA-0048,Malpedia::CL-STA-0048,NO,YES,2,CL STA 0048 || CL-STA-0048
+REF-0258,CL-STA-1009,Malpedia::CL-STA-1009,NO,YES,1,CL-STA-1009
+REF-0259,CL-STA-1020,Malpedia::CL-STA-1020,NO,YES,1,CL-STA-1020
+REF-0260,CL-STA-1087,Malpedia::CL-STA-1087,NO,YES,1,CL-STA-1087
+REF-0261,CL-UNK-1068,Malpedia::CL-UNK-1068,NO,YES,1,CL-UNK-1068
+REF-0262,CLOCKWORK SPIDER,Malpedia::CLOCKWORK SPIDER,NO,YES,1,CLOCKWORK SPIDER
+REF-0263,COBALT JUNO,Malpedia::COBALT JUNO,NO,YES,4,APT-C-38 (QiAnXin) || COBALT JUNO || SABER LION || TG-2884 (SCWX CTU)
+REF-0264,COBALT KATANA,Malpedia::COBALT KATANA,NO,YES,5,COBALT KATANA || Hive0081 (IBM) || Hunter Serpens || SectorD01 (NHSC) || xHunt campaign (Palo Alto)
+REF-0265,CRYSTALRAY,Malpedia::CRYSTALRAY,NO,YES,1,CRYSTALRAY
+REF-0266,Cadelle,Malpedia::Cadelle,NO,YES,1,Cadelle
+REF-0267,Caliente Bandits,Malpedia::Caliente Bandits,NO,YES,2,Caliente Bandits || TA2721
+REF-0268,Calypso,Malpedia::Calypso,NO,YES,3,BRONZE MEDLEY || Calypso || Red Lamassu
+REF-0269,Caracal Kitten,Malpedia::Caracal Kitten,NO,YES,2,APT-Q-58 || Caracal Kitten
+REF-0270,Caramel Tsunami,Malpedia::Caramel Tsunami,NO,YES,3,Candiru || Caramel Tsunami || SOURGUM
+REF-0271,Carderbee,Malpedia::Carderbee,NO,YES,1,Carderbee
+REF-0272,CardinalLizard,Malpedia::CardinalLizard,NO,YES,1,CardinalLizard
+REF-0273,Careto,Malpedia::Careto,NO,YES,4,Careto || Mask || The Mask || Ugly Face
+REF-0274,Carmine Tsunami,Malpedia::Carmine Tsunami,NO,YES,3,Carmine Tsunami || DEV-0196 || QuaDream
+REF-0275,CashRewindo,Malpedia::CashRewindo,NO,YES,1,CashRewindo
+REF-0276,Cavern Manticore,Malpedia::Cavern Manticore,NO,YES,1,Cavern Manticore
+REF-0277,CeranaKeeper,Malpedia::CeranaKeeper,NO,YES,1,CeranaKeeper
+REF-0278,ChainedShark,Malpedia::ChainedShark,NO,YES,2,Actor240820 || ChainedShark
+REF-0279,Chamelgang,Malpedia::Chamelgang,NO,YES,2,CamoFei || Chamelgang
+REF-0280,Charming Kitten,Malpedia::Charming Kitten,NO,YES,10,APT35 || Charming Kitten || CharmingCypress || Group 83 || iKittens || Mint Sandstorm || NewsBeef || Newscaster || Parastoo || PHOSPHORUS
+REF-0281,Chaya_004,Malpedia::Chaya_004,NO,YES,1,Chaya_004
+REF-0282,Chernovite,Malpedia::Chernovite,NO,YES,1,Chernovite
+REF-0283,Chronus Group,Malpedia::Chronus Group,NO,YES,1,Chronus Group
+REF-0284,CiberInteligenciaSV,Malpedia::CiberInteligenciaSV,NO,YES,1,CiberInteligenciaSV
+REF-0285,Clever Kitten,Malpedia::Clever Kitten,NO,YES,2,Clever Kitten || Group 41
+REF-0286,CloudSorcerer,Malpedia::CloudSorcerer,NO,YES,1,CloudSorcerer
+REF-0287,Codefinger,Malpedia::Codefinger,NO,YES,1,Codefinger
+REF-0288,Coinbase Cartel,Malpedia::Coinbase Cartel,NO,YES,1,Coinbase Cartel
+REF-0289,Cold River,Malpedia::Cold River,NO,YES,3,Cold River || Nahr el bared || Nahr Elbard
+REF-0290,ComicForm,Malpedia::ComicForm,NO,YES,1,ComicForm
+REF-0291,Common Raven,Malpedia::Common Raven,NO,YES,4,Common Raven || DESKTOP-GROUP || NXSMS || OPERA1ER
+REF-0292,Conference Crew,Malpedia::Conference Crew,NO,YES,2,CONFERENCE CASTLE || Conference Crew
+REF-0293,Confucious,Malpedia::Confucious,NO,YES,1,Confucious
+REF-0294,Conquerors Electronic Army,Malpedia::Conquerors Electronic Army,NO,YES,1,Conquerors Electronic Army
+REF-0295,Copy-Paste,Malpedia::Copy-Paste,NO,YES,1,Copy-Paste
+REF-0296,CoralRaider,Malpedia::CoralRaider,NO,YES,1,CoralRaider
+REF-0297,Corsair Jackal,Malpedia::Corsair Jackal,NO,YES,2,Corsair Jackal || TunisianCyberArmy
+REF-0298,Cosmic Lynx,Malpedia::Cosmic Lynx,NO,YES,1,Cosmic Lynx
+REF-0299,CosmicBeetle,Malpedia::CosmicBeetle,NO,YES,1,CosmicBeetle
+REF-0300,CostaRicto,Malpedia::CostaRicto,NO,YES,1,CostaRicto
+REF-0301,Cotton Sandstorm,Malpedia::Cotton Sandstorm,NO,YES,6,Cotton Sandstorm || Emennet Pasargad || HAYWIRE KITTEN || Holy Souls || MARNANBRIDGE || NEPTUNIUM
+REF-0302,CoughingDown,Malpedia::CoughingDown,NO,YES,1,CoughingDown
+REF-0303,Crimson Collective,Malpedia::Crimson Collective,NO,YES,1,Crimson Collective
+REF-0304,CryptoChameleon,Malpedia::CryptoChameleon,NO,YES,2,CryptoChameleon || UNC5356
+REF-0305,Cuboid Sandstorm,Malpedia::Cuboid Sandstorm,NO,YES,2,Cuboid Sandstorm || DEV-0228
+REF-0306,Curious Gorge,Malpedia::Curious Gorge,NO,YES,2,Curious Gorge || UNC3742
+REF-0307,Curly COMrades,Malpedia::Curly COMrades,NO,YES,1,Curly COMrades
+REF-0308,Cutting Kitten,Malpedia::Cutting Kitten,NO,YES,2,Cutting Kitten || ITsecTeam
+REF-0309,Cyber Alliance,Malpedia::Cyber Alliance,NO,YES,1,Cyber Alliance
+REF-0310,Cyber Army of Russia Reborn,Malpedia::Cyber Army of Russia Reborn,NO,YES,1,Cyber Army of Russia Reborn
+REF-0311,Cyber Av3ngers,Malpedia::Cyber Av3ngers,NO,YES,3,Cyber Av3ngers || CyberAv3ngers || Shahid Kaveh Group
+REF-0312,Cyber Berkut,Malpedia::Cyber Berkut,NO,YES,1,Cyber Berkut
+REF-0313,Cyber Caliphate Army,Malpedia::Cyber Caliphate Army,NO,YES,6,CCA || Cyber Caliphate Army || CyberCaliphate || Islamic State Hacking Division || United Cyber Caliphate || UUC
+REF-0314,Cyber Islamic Resistance,Malpedia::Cyber Islamic Resistance,NO,YES,1,Cyber Islamic Resistance
+REF-0315,Cyber Partisans,Malpedia::Cyber Partisans,NO,YES,1,Cyber Partisans
+REF-0316,Cyber Serp,Malpedia::Cyber Serp,NO,YES,2,Cyber Serp || UAC-0255
+REF-0317,Cyber Toufan,Malpedia::Cyber Toufan,NO,YES,1,Cyber Toufan
+REF-0318,Cyber fighters of Izz Ad-Din Al Qassam,Malpedia::Cyber fighters of Izz Ad-Din Al Qassam,NO,YES,2,Cyber fighters of Izz Ad-Din Al Qassam || Fraternal Jackal
+REF-0319,Cyber.Anarchy.Squad,Malpedia::Cyber.Anarchy.Squad,NO,YES,2,Cyber Anarchy Squad || Cyber.Anarchy.Squad
+REF-0320,CyberNiggers,Malpedia::CyberNiggers,NO,YES,1,CyberNiggers
+REF-0321,DAGGER PANDA,Malpedia::DAGGER PANDA,NO,YES,8,DAGGER PANDA || IceFog || PLA Unit 69010 || Red Foxtrot || Red Wendigo || RedFoxtrot || Trident || UAT-7290
+REF-0322,DEV-0147,Malpedia::DEV-0147,NO,YES,1,DEV-0147
+REF-0323,DEV-0270,Malpedia::DEV-0270,NO,YES,3,DEV-0270 || Nemesis Kitten || Storm-0270
+REF-0324,DEV-0569,Malpedia::DEV-0569,NO,YES,2,DEV-0569 || Storm-0569
+REF-0325,DEV-0928,Malpedia::DEV-0928,NO,YES,1,DEV-0928
+REF-0326,DEV-0950,Malpedia::DEV-0950,NO,YES,2,DEV-0950 || Lace Tempest
+REF-0327,DEV-1028,Malpedia::DEV-1028,NO,YES,1,DEV-1028
+REF-0328,DEXTOROUS SPIDER,Malpedia::DEXTOROUS SPIDER,NO,YES,1,DEXTOROUS SPIDER
+REF-0329,DIZZY PANDA,Malpedia::DIZZY PANDA,NO,YES,2,DIZZY PANDA || LadyBoyle
+REF-0330,DNSpionage,Malpedia::DNSpionage,NO,YES,2,COBALT EDGEWATER || DNSpionage
+REF-0331,DOPPEL SPIDER,Malpedia::DOPPEL SPIDER,NO,YES,2,DOPPEL SPIDER || GOLD HERON
+REF-0332,DUNGEON SPIDER,Malpedia::DUNGEON SPIDER,NO,YES,1,DUNGEON SPIDER
+REF-0333,Daixin Team,Malpedia::Daixin Team,NO,YES,1,Daixin Team
+REF-0334,Dalbit,Malpedia::Dalbit,NO,YES,1,Dalbit
+REF-0335,Dancing Salome,Malpedia::Dancing Salome,NO,YES,1,Dancing Salome
+REF-0336,DangerousSavanna,Malpedia::DangerousSavanna,NO,YES,1,DangerousSavanna
+REF-0337,Danti,Malpedia::Danti,NO,YES,1,Danti
+REF-0338,Dark Basin,Malpedia::Dark Basin,NO,YES,1,Dark Basin
+REF-0339,DarkCasino,Malpedia::DarkCasino,NO,YES,1,DarkCasino
+REF-0340,DarkGaboon,Malpedia::DarkGaboon,NO,YES,3,DarkGaboon || room155 || Vengeful Wolf
+REF-0341,DarkPink,Malpedia::DarkPink,NO,YES,2,DarkPink || Saaiwc
+REF-0342,DarkRaaS,Malpedia::DarkRaaS,NO,YES,1,DarkRaaS
+REF-0343,DarkSpectre,Malpedia::DarkSpectre,NO,YES,1,DarkSpectre
+REF-0344,Deadeye Jackal,Malpedia::Deadeye Jackal,NO,YES,3,Deadeye Jackal || SEA || SyrianElectronicArmy
+REF-0345,DefrayX,Malpedia::DefrayX,NO,YES,2,DefrayX || Hive0091
+REF-0346,Denim Tsunami,Malpedia::Denim Tsunami,NO,YES,3,Denim Tsunami || DSIRF || KNOTWEED
+REF-0347,Desorden Group,Malpedia::Desorden Group,NO,YES,1,Desorden Group
+REF-0348,DiceyF,Malpedia::DiceyF,NO,YES,1,DiceyF
+REF-0349,DieNet,Malpedia::DieNet,NO,YES,2,DieNet || Shiite_Harvest
+REF-0350,Domestic Kitten,Malpedia::Domestic Kitten,NO,YES,3,APT-C-50 || Bouncing Golf || Domestic Kitten
+REF-0351,DragonBreath,Malpedia::DragonBreath,NO,YES,3,"APT-Q-27, || DragonBreath || Golden Eye Dog"
+REF-0352,DragonForce,Malpedia::DragonForce,NO,YES,1,DragonForce
+REF-0353,DragonRank,Malpedia::DragonRank,NO,YES,1,DragonRank
+REF-0354,DragonSpark,Malpedia::DragonSpark,NO,YES,1,DragonSpark
+REF-0355,Dragonbridge,Malpedia::Dragonbridge,NO,YES,2,Dragonbridge || Spamouflage Dragon
+REF-0356,DriftingCloud,Malpedia::DriftingCloud,NO,YES,1,DriftingCloud
+REF-0357,DriveSurge,Malpedia::DriveSurge,NO,YES,1,DriveSurge
+REF-0358,Dust Storm,Malpedia::Dust Storm,NO,YES,1,Dust Storm
+REF-0359,EC2 Grouper,Malpedia::EC2 Grouper,NO,YES,1,EC2 Grouper
+REF-0360,ELECTRIC PANDA,Malpedia::ELECTRIC PANDA,NO,YES,1,ELECTRIC PANDA
+REF-0361,ELOQUENT PANDA,Malpedia::ELOQUENT PANDA,NO,YES,1,ELOQUENT PANDA
+REF-0362,ELUSIVE COMET,Malpedia::ELUSIVE COMET,NO,YES,1,ELUSIVE COMET
+REF-0363,Earth Alux,Malpedia::Earth Alux,NO,YES,1,Earth Alux
+REF-0364,Earth Baxia,Malpedia::Earth Baxia,NO,YES,1,Earth Baxia
+REF-0365,Earth Berberoka,Malpedia::Earth Berberoka,NO,YES,2,Earth Berberoka || GamblingPuppet
+REF-0366,Earth Estries,Malpedia::Earth Estries,NO,YES,1,Earth Estries
+REF-0367,Earth Freybug,Malpedia::Earth Freybug,NO,YES,1,Earth Freybug
+REF-0368,Earth Kitsune,Malpedia::Earth Kitsune,NO,YES,1,Earth Kitsune
+REF-0369,Earth Krahang,Malpedia::Earth Krahang,NO,YES,1,Earth Krahang
+REF-0370,Earth Kurma,Malpedia::Earth Kurma,NO,YES,1,Earth Kurma
+REF-0371,Earth Lamia,Malpedia::Earth Lamia,NO,YES,2,Earth Lamia || UNC5454
+REF-0372,Earth Longzhi,Malpedia::Earth Longzhi,NO,YES,2,Earth Longzhi || SnakeCharmer
+REF-0373,Earth Naga,Malpedia::Earth Naga,NO,YES,1,Earth Naga
+REF-0374,Earth Wendigo,Malpedia::Earth Wendigo,NO,YES,1,Earth Wendigo
+REF-0375,Earth Yako,Malpedia::Earth Yako,NO,YES,3,Earth Yako || Enelink || Operation RestyLink
+REF-0376,Edalat-e Ali,Malpedia::Edalat-e Ali,NO,YES,1,Edalat-e Ali
+REF-0377,Educated Manticore,Malpedia::Educated Manticore,NO,YES,1,Educated Manticore
+REF-0378,Equation Group,Malpedia::Equation Group,NO,YES,3,EQGRP || Equation Group || Tilded Team
+REF-0379,Evasive Panda,Malpedia::Evasive Panda,NO,YES,2,BRONZE HIGHLAND || Evasive Panda
+REF-0380,EvilPost,Malpedia::EvilPost,NO,YES,1,EvilPost
+REF-0381,EvilTraffic,Malpedia::EvilTraffic,NO,YES,2,EvilTraffic || Operation EvilTraffic
+REF-0382,EvilWeb,Malpedia::EvilWeb,NO,YES,1,EvilWeb
+REF-0383,Evilbyte,Malpedia::Evilbyte,NO,YES,1,Evilbyte
+REF-0384,ExCobalt,Malpedia::ExCobalt,NO,YES,1,ExCobalt
+REF-0385,ExfilSquad,Malpedia::ExfilSquad,NO,YES,1,ExfilSquad
+REF-0386,FASTCash,Malpedia::FASTCash,NO,YES,1,FASTCash
+REF-0387,FIN1,Malpedia::FIN1,NO,YES,1,FIN1
+REF-0388,FIN11,Malpedia::FIN11,NO,YES,7,DEV-0950 || FIN11 || Lace Tempest || RAZOR COMET || TA505 || TEMP.Warlock || UNC902
+REF-0389,FOXY PANDA,Malpedia::FOXY PANDA,NO,YES,1,FOXY PANDA
+REF-0390,Fail0verflow,Malpedia::Fail0verflow,NO,YES,2,Fail0verflow || Team Twiizer
+REF-0391,Femwar02,Malpedia::Femwar02,NO,YES,1,Femwar02
+REF-0392,FishMedley,Malpedia::FishMedley,NO,YES,1,FishMedley
+REF-0393,Fishing Elephant,Malpedia::Fishing Elephant,NO,YES,2,Fishing Elephant || Outrider Tiger
+REF-0394,Flash Kitten,Malpedia::Flash Kitten,NO,YES,1,Flash Kitten
+REF-0395,Flax Typhoon,Malpedia::Flax Typhoon,NO,YES,3,Ethereal Panda || Flax Typhoon || Storm-0919
+REF-0396,FlowerStorm,Malpedia::FlowerStorm,NO,YES,1,FlowerStorm
+REF-0397,FlyingYeti,Malpedia::FlyingYeti,NO,YES,3,Flying Yeti || FlyingYeti || Storm-1837
+REF-0398,Fox Tempest,Malpedia::Fox Tempest,NO,YES,1,Fox Tempest
+REF-0399,FrostyNeighbor,Malpedia::FrostyNeighbor,NO,YES,1,FrostyNeighbor
+REF-0400,FulcrumSec,Malpedia::FulcrumSec,NO,YES,1,FulcrumSec
+REF-0401,FunkSec,Malpedia::FunkSec,NO,YES,1,FunkSec
+REF-0402,FusionCore,Malpedia::FusionCore,NO,YES,1,FusionCore
+REF-0403,Fxmsp,Malpedia::Fxmsp,NO,YES,1,Fxmsp
+REF-0404,GC01,Malpedia::GC01,NO,YES,4,GC01 || Golden Chickens || Golden Chickens 01 || Golden Chickens01
+REF-0405,GC02,Malpedia::GC02,NO,YES,4,GC02 || Golden Chickens || Golden Chickens 02 || Golden Chickens02
+REF-0406,GHOST STADIUM,Malpedia::GHOST STADIUM,NO,YES,1,GHOST STADIUM
+REF-0407,GIBBERISH PANDA,Malpedia::GIBBERISH PANDA,NO,YES,1,GIBBERISH PANDA
+REF-0408,GOBLIN PANDA,Malpedia::GOBLIN PANDA,NO,YES,3,Conimes || Cycldek || GOBLIN PANDA
+REF-0409,GOFFEE,Malpedia::GOFFEE,NO,YES,1,GOFFEE
+REF-0410,GOLD BURLAP,Malpedia::GOLD BURLAP,NO,YES,2,CYBORG SPIDER || GOLD BURLAP
+REF-0411,GOLD DUPONT,Malpedia::GOLD DUPONT,NO,YES,2,GOLD DUPONT || SPRITE SPIDER
+REF-0412,GOLD EVERGREEN,Malpedia::GOLD EVERGREEN,NO,YES,1,GOLD EVERGREEN
+REF-0413,GOLD FAIRFAX,Malpedia::GOLD FAIRFAX,NO,YES,1,GOLD FAIRFAX
+REF-0414,GOLD FLANDERS,Malpedia::GOLD FLANDERS,NO,YES,1,GOLD FLANDERS
+REF-0415,GOLD GALLEON,Malpedia::GOLD GALLEON,NO,YES,1,GOLD GALLEON
+REF-0416,GOLD GARDEN,Malpedia::GOLD GARDEN,NO,YES,1,GOLD GARDEN
+REF-0417,GOLD MANSARD,Malpedia::GOLD MANSARD,NO,YES,1,GOLD MANSARD
+REF-0418,GOLD NORTHFIELD,Malpedia::GOLD NORTHFIELD,NO,YES,1,GOLD NORTHFIELD
+REF-0419,GOLD REBELLION,Malpedia::GOLD REBELLION,NO,YES,4,Dark Scorpius || GOLD REBELLION || WANDERING SPIDER || White Dev 115
+REF-0420,GOLD RIVERVIEW,Malpedia::GOLD RIVERVIEW,NO,YES,1,GOLD RIVERVIEW
+REF-0421,GOLD SKYLINE,Malpedia::GOLD SKYLINE,NO,YES,1,GOLD SKYLINE
+REF-0422,GOLD SYMPHONY,Malpedia::GOLD SYMPHONY,NO,YES,1,GOLD SYMPHONY
+REF-0423,GOLD WATERFALL,Malpedia::GOLD WATERFALL,NO,YES,1,GOLD WATERFALL
+REF-0424,GOLD WINTER,Malpedia::GOLD WINTER,NO,YES,1,GOLD WINTER
+REF-0425,GTFire,Malpedia::GTFire,NO,YES,1,GTFire
+REF-0426,GTG-1002,Malpedia::GTG-1002,NO,YES,1,GTG-1002
+REF-0427,GURU SPIDER,Malpedia::GURU SPIDER,NO,YES,1,GURU SPIDER
+REF-0428,GamaCopy,Malpedia::GamaCopy,NO,YES,1,GamaCopy
+REF-0429,GambleForce,Malpedia::GambleForce,NO,YES,1,GambleForce
+REF-0430,Gammax,Malpedia::Gammax,NO,YES,1,Gammax
+REF-0431,Gelsemium,Malpedia::Gelsemium,NO,YES,2,Gelsemium || 狼毒草
+REF-0432,Ghost Jackal,Malpedia::Ghost Jackal,NO,YES,1,Ghost Jackal
+REF-0433,GhostNet,Malpedia::GhostNet,NO,YES,2,GhostNet || Snooping Dragon
+REF-0434,GhostR,Malpedia::GhostR,NO,YES,1,GhostR
+REF-0435,GhostRedirector,Malpedia::GhostRedirector,NO,YES,1,GhostRedirector
+REF-0436,GhostSec,Malpedia::GhostSec,NO,YES,2,Ghost Security || GhostSec
+REF-0437,Ghostwriter,Malpedia::Ghostwriter,NO,YES,7,DEV-0257 || Ghostwriter || PUSHCHA || Storm-0257 || TA445 || UAC-0057 || UNC1151
+REF-0438,Gitloker,Malpedia::Gitloker,NO,YES,1,Gitloker
+REF-0439,GlobalSecretGroup,Malpedia::GlobalSecretGroup,NO,YES,1,GlobalSecretGroup
+REF-0440,Gnosticplayers,Malpedia::Gnosticplayers,NO,YES,1,Gnosticplayers
+REF-0441,GoldFactory,Malpedia::GoldFactory,NO,YES,1,GoldFactory
+REF-0442,GoldenJackal,Malpedia::GoldenJackal,NO,YES,1,GoldenJackal
+REF-0443,GopherWhisper,Malpedia::GopherWhisper,NO,YES,1,GopherWhisper
+REF-0444,Gorilla,Malpedia::Gorilla,NO,YES,1,Gorilla
+REF-0445,GozNym,Malpedia::GozNym,NO,YES,1,GozNym
+REF-0446,Gray Sandstorm,Malpedia::Gray Sandstorm,NO,YES,2,DEV-0343 || Gray Sandstorm
+REF-0447,GrayBravo,Malpedia::GrayBravo,NO,YES,2,GrayBravo || TAG-150
+REF-0448,GrayCharlie,Malpedia::GrayCharlie,NO,YES,1,GrayCharlie
+REF-0449,Grayling,Malpedia::Grayling,NO,YES,1,Grayling
+REF-0450,GreedyBear,Malpedia::GreedyBear,NO,YES,1,GreedyBear
+REF-0451,GreenSpot,Malpedia::GreenSpot,NO,YES,3,APT-Q-20 || GreenSpot || PoisonVine
+REF-0452,Greenbug,Malpedia::Greenbug,NO,YES,1,Greenbug
+REF-0453,GreyEnergy,Malpedia::GreyEnergy,NO,YES,1,GreyEnergy
+REF-0454,GreyVibe,Malpedia::GreyVibe,NO,YES,1,GreyVibe
+REF-0455,Groundbait,Malpedia::Groundbait,NO,YES,1,Groundbait
+REF-0456,Guacamaya,Malpedia::Guacamaya,NO,YES,1,Guacamaya
+REF-0457,HIVE-0145,Malpedia::HIVE-0145,NO,YES,2,HIVE-0145 || Hive0145
+REF-0458,HOUND SPIDER,Malpedia::HOUND SPIDER,NO,YES,1,HOUND SPIDER
+REF-0459,HURRICANE PANDA,Malpedia::HURRICANE PANDA,NO,YES,1,HURRICANE PANDA
+REF-0460,Hacking Team,Malpedia::Hacking Team,NO,YES,1,Hacking Team
+REF-0461,Hagga,Malpedia::Hagga,NO,YES,3,Aggah || Hagga || TH-157
+REF-0462,Handala,Malpedia::Handala,NO,YES,1,Handala
+REF-0463,Head Mare,Malpedia::Head Mare,NO,YES,1,Head Mare
+REF-0464,HellHounds,Malpedia::HellHounds,NO,YES,1,HellHounds
+REF-0465,Hellsing,Malpedia::Hellsing,NO,YES,1,Hellsing
+REF-0466,HenBox,Malpedia::HenBox,NO,YES,1,HenBox
+REF-0467,HexagonalRodent,Malpedia::HexagonalRodent,NO,YES,1,HexagonalRodent
+REF-0468,Hezb,Malpedia::Hezb,NO,YES,2,Hezb || Mimo
+REF-0469,HiddenArt,Malpedia::HiddenArt,NO,YES,1,HiddenArt
+REF-0470,HikkI-Chan,Malpedia::HikkI-Chan,NO,YES,1,HikkI-Chan
+REF-0471,Hive0117,Malpedia::Hive0117,NO,YES,1,Hive0117
+REF-0472,Hive0137,Malpedia::Hive0137,NO,YES,1,Hive0137
+REF-0473,Hive0163,Malpedia::Hive0163,NO,YES,1,Hive0163
+REF-0474,HollowQuill,Malpedia::HollowQuill,NO,YES,1,HollowQuill
+REF-0475,Honeybee,Malpedia::Honeybee,NO,YES,1,Honeybee
+REF-0476,HookAds,Malpedia::HookAds,NO,YES,1,HookAds
+REF-0477,Houken,Malpedia::Houken,NO,YES,1,Houken
+REF-0478,Houndstooth Typhoon,Malpedia::Houndstooth Typhoon,NO,YES,5,deepclif || DRAGNET PANDA || HASSIUM || Houndstooth Typhoon || isoon
+REF-0479,HummingBad,Malpedia::HummingBad,NO,YES,1,HummingBad
+REF-0480,Hunt3r Kill3rs,Malpedia::Hunt3r Kill3rs,NO,YES,1,Hunt3r Kill3rs
+REF-0481,Hyadina,Malpedia::Hyadina,NO,YES,1,Hyadina
+REF-0482,IMPERSONATING PANDA,Malpedia::IMPERSONATING PANDA,NO,YES,1,IMPERSONATING PANDA
+REF-0483,INDOHAXSEC TEAM,Malpedia::INDOHAXSEC TEAM,NO,YES,1,INDOHAXSEC TEAM
+REF-0484,INJ3CTOR3,Malpedia::INJ3CTOR3,NO,YES,1,INJ3CTOR3
+REF-0485,IRIDIUM,Malpedia::IRIDIUM,NO,YES,10,APT44 || BE2 || BlackEnergy Lite || Blue Echidna || IRIDIUM || PHANTOM || Sandworm || Seashell Blizzard || UAC-0113 || VOODOO BEAR
+REF-0486,IRLeaks,Malpedia::IRLeaks,NO,YES,1,IRLeaks
+REF-0487,IcePeony,Malpedia::IcePeony,NO,YES,1,IcePeony
+REF-0488,Infrastructure Destruction Squad,Malpedia::Infrastructure Destruction Squad,NO,YES,2,Dark Engine || Infrastructure Destruction Squad
+REF-0489,Infy,Malpedia::Infy,NO,YES,4,Foudre || Infy || Operation Mermaid || Prince of Persia
+REF-0490,Inteid,Malpedia::Inteid,NO,YES,1,Inteid
+REF-0491,IntelBroker,Malpedia::IntelBroker,NO,YES,1,IntelBroker
+REF-0492,InvisiMole,Malpedia::InvisiMole,NO,YES,1,InvisiMole
+REF-0493,Iron Group,Malpedia::Iron Group,NO,YES,2,Iron Cyber Group || Iron Group
+REF-0494,IronErn440,Malpedia::IronErn440,NO,YES,1,IronErn440
+REF-0495,IronHusky,Malpedia::IronHusky,NO,YES,1,IronHusky
+REF-0496,ItaDuke,Malpedia::ItaDuke,NO,YES,3,DarkUniverse || ItaDuke || SIG27
+REF-0497,JACKPOT PANDA,Malpedia::JACKPOT PANDA,NO,YES,1,JACKPOT PANDA
+REF-0498,JINX-0126,Malpedia::JINX-0126,NO,YES,1,JINX-0126
+REF-0499,JINX-0164,Malpedia::JINX-0164,NO,YES,1,JINX-0164
+REF-0500,Jabaroot,Malpedia::Jabaroot,NO,YES,2,Jabaroot || Jabaroot DZ
+REF-0501,JadePuffer,Malpedia::JadePuffer,NO,YES,1,JadePuffer
+REF-0502,JavaGhost,Malpedia::JavaGhost,NO,YES,1,JavaGhost
+REF-0503,JuiceLedger,Malpedia::JuiceLedger,NO,YES,1,JuiceLedger
+REF-0504,KAX17,Malpedia::KAX17,NO,YES,1,KAX17
+REF-0505,Kairos,Malpedia::Kairos,NO,YES,1,Kairos
+REF-0506,Karakurt,Malpedia::Karakurt,NO,YES,2,Karakurt || Karakurt Lair
+REF-0507,Karkadann,Malpedia::Karkadann,NO,YES,2,Karkadann || Piwiks
+REF-0508,Kasablanka,Malpedia::Kasablanka,NO,YES,1,Kasablanka
+REF-0509,Kazu,Malpedia::Kazu,NO,YES,1,Kazu
+REF-0510,Keksec,Malpedia::Keksec,NO,YES,1,Keksec
+REF-0511,KelvinSecurity,Malpedia::KelvinSecurity,NO,YES,1,KelvinSecurity
+REF-0512,Keymous+,Malpedia::Keymous+,NO,YES,3,keymous || Keymous Plus || Keymous+
+REF-0513,Killnet,Malpedia::Killnet,NO,YES,1,Killnet
+REF-0514,Kinsing,Malpedia::Kinsing,NO,YES,2,Kinsing || Money Libra
+REF-0515,Kiss-a-Dog,Malpedia::Kiss-a-Dog,NO,YES,1,Kiss-a-Dog
+REF-0516,KromSec,Malpedia::KromSec,NO,YES,1,KromSec
+REF-0517,Krybit,Malpedia::Krybit,NO,YES,1,Krybit
+REF-0518,LIMINAL PANDA,Malpedia::LIMINAL PANDA,NO,YES,1,LIMINAL PANDA
+REF-0519,LUNAR SPIDER,Malpedia::LUNAR SPIDER,NO,YES,2,GOLD SWATHMORE || LUNAR SPIDER
+REF-0520,LabHost,Malpedia::LabHost,NO,YES,1,LabHost
+REF-0521,Lamashtu,Malpedia::Lamashtu,NO,YES,1,Lamashtu
+REF-0522,Lancefly,Malpedia::Lancefly,NO,YES,1,Lancefly
+REF-0523,Larva-208,Malpedia::Larva-208,NO,YES,2,EncryptHub || Larva-208
+REF-0524,Larva-24005,Malpedia::Larva-24005,NO,YES,1,Larva-24005
+REF-0525,Larva-24009,Malpedia::Larva-24009,NO,YES,1,Larva-24009
+REF-0526,Larva-24010,Malpedia::Larva-24010,NO,YES,1,Larva-24010
+REF-0527,Larva-26002,Malpedia::Larva-26002,NO,YES,1,Larva-26002
+REF-0528,Larva-26005,Malpedia::Larva-26005,NO,YES,1,Larva-26005
+REF-0529,Larva-26009,Malpedia::Larva-26009,NO,YES,1,Larva-26009
+REF-0530,Larva-26010,Malpedia::Larva-26010,NO,YES,1,Larva-26010
+REF-0531,Larva‑25012,Malpedia::Larva‑25012,NO,YES,1,Larva‑25012
+REF-0532,Libyan Scorpions,Malpedia::Libyan Scorpions,NO,YES,1,Libyan Scorpions
+REF-0533,Lifting Zmiy,Malpedia::Lifting Zmiy,NO,YES,1,Lifting Zmiy
+REF-0534,LightBasin,Malpedia::LightBasin,NO,YES,3,CL-CRI-0025 || LightBasin || UNC1945
+REF-0535,Lilac Typhoon,Malpedia::Lilac Typhoon,NO,YES,2,DEV-0234 || Lilac Typhoon
+REF-0536,LilacSquid,Malpedia::LilacSquid,NO,YES,1,LilacSquid
+REF-0537,LinkC Pub,Malpedia::LinkC Pub,NO,YES,2,LinkC || LinkC Pub
+REF-0538,LofyGang,Malpedia::LofyGang,NO,YES,1,LofyGang
+REF-0539,LongNosedGoblin,Malpedia::LongNosedGoblin,NO,YES,1,LongNosedGoblin
+REF-0540,Longhorn,Malpedia::Longhorn,NO,YES,5,APT-C-39 || Lamberts || Longhorn || PLATINUM TERMINAL || the Lamberts
+REF-0541,Lucky Cat,Malpedia::Lucky Cat,NO,YES,3,Lucky Cat || TA413 || White Dev 9
+REF-0542,LulzIntel,Malpedia::LulzIntel,NO,YES,1,LulzIntel
+REF-0543,LulzSec Black,Malpedia::LulzSec Black,NO,YES,1,LulzSec Black
+REF-0544,Luna Moth,Malpedia::Luna Moth,NO,YES,3,Luna Moth || Silent Ransom || TG2729
+REF-0545,MAGNETIC SPIDER,Malpedia::MAGNETIC SPIDER,NO,YES,1,MAGNETIC SPIDER
+REF-0546,MALLARD SPIDER,Malpedia::MALLARD SPIDER,NO,YES,2,GOLD LAGOON || MALLARD SPIDER
+REF-0547,MIMIC SPIDER,Malpedia::MIMIC SPIDER,NO,YES,1,MIMIC SPIDER
+REF-0548,MONTY SPIDER,Malpedia::MONTY SPIDER,NO,YES,2,MONTY SPIDER || Spandex Tempest
+REF-0549,MORH4x,Malpedia::MORH4x,NO,YES,1,MORH4x
+REF-0550,MUMMY SPIDER,Malpedia::MUMMY SPIDER,NO,YES,3,GOLD CRESTWOOD || MUMMY SPIDER || TA542
+REF-0551,Madi,Malpedia::Madi,NO,YES,1,Madi
+REF-0552,MageCart,Malpedia::MageCart,NO,YES,1,MageCart
+REF-0553,Magic Kitten,Malpedia::Magic Kitten,NO,YES,3,Group 42 || Magic Kitten || VOYEUR
+REF-0554,MalKamak,Malpedia::MalKamak,NO,YES,1,MalKamak
+REF-0555,Malsmoke,Malpedia::Malsmoke,NO,YES,1,Malsmoke
+REF-0556,Mana Team,Malpedia::Mana Team,NO,YES,1,Mana Team
+REF-0557,Markopolo,Malpedia::Markopolo,NO,YES,1,Markopolo
+REF-0558,Massgrave,Malpedia::Massgrave,NO,YES,1,Massgrave
+REF-0559,Mirage Tiger,Malpedia::Mirage Tiger,NO,YES,1,Mirage Tiger
+REF-0560,Mocha Manakin,Malpedia::Mocha Manakin,NO,YES,1,Mocha Manakin
+REF-0561,ModernStealer,Malpedia::ModernStealer,NO,YES,1,ModernStealer
+REF-0562,ModifiedElephant,Malpedia::ModifiedElephant,NO,YES,1,ModifiedElephant
+REF-0563,Mogilevich,Malpedia::Mogilevich,NO,YES,1,Mogilevich
+REF-0564,Molatori,Malpedia::Molatori,NO,YES,1,Molatori
+REF-0565,MoneyTaker,Malpedia::MoneyTaker,NO,YES,1,MoneyTaker
+REF-0566,Mora_001,Malpedia::Mora_001,NO,YES,1,Mora_001
+REF-0567,Moshen Dragon,Malpedia::Moshen Dragon,NO,YES,1,Moshen Dragon
+REF-0568,Moskalvzapoe,Malpedia::Moskalvzapoe,NO,YES,3,MAN1 || Moskalvzapoe || TA511
+REF-0569,Mr_Rot13,Malpedia::Mr_Rot13,NO,YES,1,Mr_Rot13
+REF-0570,MurenShark,Malpedia::MurenShark,NO,YES,2,Actor210426 || MurenShark
+REF-0571,Mysterious Elephant,Malpedia::Mysterious Elephant,NO,YES,1,Mysterious Elephant
+REF-0572,Mythic Likho,Malpedia::Mythic Likho,NO,YES,2,Arcane Werewolf || Mythic Likho
+REF-0573,N4ughtysecTU,Malpedia::N4ughtysecTU,NO,YES,1,N4ughtysecTU
+REF-0574,NARWHAL SPIDER,Malpedia::NARWHAL SPIDER,NO,YES,4,GOLD ESSEX || NARWHAL SPIDER || Storm-0302 || TA544
+REF-0575,NB65,Malpedia::NB65,NO,YES,2,NB65 || Network Battalion 65
+REF-0576,NOCTURNAL SPIDER,Malpedia::NOCTURNAL SPIDER,NO,YES,1,NOCTURNAL SPIDER
+REF-0577,NOMAD PANDA,Malpedia::NOMAD PANDA,NO,YES,1,NOMAD PANDA
+REF-0578,NOTROBIN,Malpedia::NOTROBIN,NO,YES,1,NOTROBIN
+REF-0579,Nam3L3ss,Malpedia::Nam3L3ss,NO,YES,1,Nam3L3ss
+REF-0580,Narketing163,Malpedia::Narketing163,NO,YES,1,Narketing163
+REF-0581,Natohub,Malpedia::Natohub,NO,YES,1,Natohub
+REF-0582,Nazar,Malpedia::Nazar,NO,YES,2,Nazar || SIG37
+REF-0583,NetRunnerPR,Malpedia::NetRunnerPR,NO,YES,1,NetRunnerPR
+REF-0584,NewsPenguin,Malpedia::NewsPenguin,NO,YES,1,NewsPenguin
+REF-0585,Nexus Zeta,Malpedia::Nexus Zeta,NO,YES,1,Nexus Zeta
+REF-0586,Nickel Alley,Malpedia::Nickel Alley,NO,YES,1,Nickel Alley
+REF-0587,Night Dragon,Malpedia::Night Dragon,NO,YES,1,Night Dragon
+REF-0588,NightEagle,Malpedia::NightEagle,NO,YES,2,APT-Q-95 || NightEagle
+REF-0589,Nitro,Malpedia::Nitro,NO,YES,2,Covert Grove || Nitro
+REF-0590,NoName057(16),Malpedia::NoName057(16),NO,YES,5,05716nnm || Nnm05716 || NoName057 || NoName057(16) || NoName05716
+REF-0591,Nullbulge,Malpedia::Nullbulge,NO,YES,1,Nullbulge
+REF-0592,NyxarGroup,Malpedia::NyxarGroup,NO,YES,1,NyxarGroup
+REF-0593,OUTLAW SPIDER,Malpedia::OUTLAW SPIDER,NO,YES,1,OUTLAW SPIDER
+REF-0594,OVERLORD SPIDER,Malpedia::OVERLORD SPIDER,NO,YES,1,OVERLORD SPIDER
+REF-0595,OilAlpha,Malpedia::OilAlpha,NO,YES,1,OilAlpha
+REF-0596,OldGremlin,Malpedia::OldGremlin,NO,YES,1,OldGremlin
+REF-0597,OnionDog,Malpedia::OnionDog,NO,YES,1,OnionDog
+REF-0598,Opal Sleet,Malpedia::Opal Sleet,NO,YES,4,Konni || Opal Sleet || OSMIUM || Vedalia
+REF-0599,Operation BugDrop,Malpedia::Operation BugDrop,NO,YES,1,Operation BugDrop
+REF-0600,Operation Cobalt Whisper,Malpedia::Operation Cobalt Whisper,NO,YES,1,Operation Cobalt Whisper
+REF-0601,Operation Comando,Malpedia::Operation Comando,NO,YES,1,Operation Comando
+REF-0602,Operation DRBControl,Malpedia::Operation DRBControl,NO,YES,1,Operation DRBControl
+REF-0603,Operation Emmental,Malpedia::Operation Emmental,NO,YES,3,Operation Emmental || Retefe Gang || Retefe Group
+REF-0604,Operation ForumTroll,Malpedia::Operation ForumTroll,NO,YES,1,Operation ForumTroll
+REF-0605,Operation Ghoul,Malpedia::Operation Ghoul,NO,YES,1,Operation Ghoul
+REF-0606,Operation Kabar Cobra,Malpedia::Operation Kabar Cobra,NO,YES,1,Operation Kabar Cobra
+REF-0607,Operation Parliament,Malpedia::Operation Parliament,NO,YES,1,Operation Parliament
+REF-0608,Operation Poison Needles,Malpedia::Operation Poison Needles,NO,YES,1,Operation Poison Needles
+REF-0609,Operation Red Signature,Malpedia::Operation Red Signature,NO,YES,1,Operation Red Signature
+REF-0610,Operation Shadow Force,Malpedia::Operation Shadow Force,NO,YES,3,Larva-24013 || Operation Shadow Force || TA-ShadowCricket
+REF-0611,Operation ShadowHammer,Malpedia::Operation ShadowHammer,NO,YES,1,Operation ShadowHammer
+REF-0612,Operation Sharpshooter,Malpedia::Operation Sharpshooter,NO,YES,1,Operation Sharpshooter
+REF-0613,Operation Soft Cell,Malpedia::Operation Soft Cell,NO,YES,2,GALLIUM || Operation Soft Cell
+REF-0614,Operation Triangulation,Malpedia::Operation Triangulation,NO,YES,1,Operation Triangulation
+REF-0615,Operation WizardOpium,Malpedia::Operation WizardOpium,NO,YES,1,Operation WizardOpium
+REF-0616,Operation Wocao,Malpedia::Operation Wocao,NO,YES,1,Operation Wocao
+REF-0617,Orova,Malpedia::Orova,NO,YES,1,Orova
+REF-0618,OurMine,Malpedia::OurMine,NO,YES,1,OurMine
+REF-0619,OverFlame,Malpedia::OverFlame,NO,YES,1,OverFlame
+REF-0620,PALE PANDA,Malpedia::PALE PANDA,NO,YES,1,PALE PANDA
+REF-0621,PARINACOTA,Malpedia::PARINACOTA,NO,YES,3,PARINACOTA || Wadhrama || Wine Tempest
+REF-0622,PIZZO SPIDER,Malpedia::PIZZO SPIDER,NO,YES,3,Ambiorx || DD4BC || PIZZO SPIDER
+REF-0623,POISON CARP,Malpedia::POISON CARP,NO,YES,4,Earth Empusa || Evil Eye || POISON CARP || Red Dev 16
+REF-0624,POISONUS PANDA,Malpedia::POISONUS PANDA,NO,YES,1,POISONUS PANDA
+REF-0625,PREDATOR PANDA,Malpedia::PREDATOR PANDA,NO,YES,1,PREDATOR PANDA
+REF-0626,Pacha Group,Malpedia::Pacha Group,NO,YES,1,Pacha Group
+REF-0627,Packrat,Malpedia::Packrat,NO,YES,1,Packrat
+REF-0628,PassCV,Malpedia::PassCV,NO,YES,1,PassCV
+REF-0629,Patched Lightning,Malpedia::Patched Lightning,NO,YES,2,Patched Lightning || Storm-0113
+REF-0630,PayTool,Malpedia::PayTool,NO,YES,1,PayTool
+REF-0631,Pearl Sleet,Malpedia::Pearl Sleet,NO,YES,3,DEV-0215 || LAWRENCIUM || Pearl Sleet
+REF-0632,People's Cyber Army of Russia,Malpedia::People's Cyber Army of Russia,NO,YES,1,People's Cyber Army of Russia
+REF-0633,PerSwaysion,Malpedia::PerSwaysion,NO,YES,1,PerSwaysion
+REF-0634,PhantomControl,Malpedia::PhantomControl,NO,YES,1,PhantomControl
+REF-0635,Phlox Tempest,Malpedia::Phlox Tempest,NO,YES,2,DEV-0796 || Phlox Tempest
+REF-0636,Pickaxe,Malpedia::Pickaxe,NO,YES,2,Pickaxe || Prying Libra
+REF-0637,Pinstripe Lightning,Malpedia::Pinstripe Lightning,NO,YES,6,Arid Viper || Desert Falcons || NIOBIUM || Pinstripe Lightning || RENEGADE JACKAL || Scimitar
+REF-0638,PlushDaemon,Malpedia::PlushDaemon,NO,YES,1,PlushDaemon
+REF-0639,PoisonSeed,Malpedia::PoisonSeed,NO,YES,1,PoisonSeed
+REF-0640,PowerPool,Malpedia::PowerPool,NO,YES,2,IAmTheKing || PowerPool
+REF-0641,Predatory Sparrow,Malpedia::Predatory Sparrow,NO,YES,3,Gonjeshke Darande || Indra || Predatory Sparrow
+REF-0642,ProCC,Malpedia::ProCC,NO,YES,1,ProCC
+REF-0643,Prolific Puma,Malpedia::Prolific Puma,NO,YES,1,Prolific Puma
+REF-0644,Prophet Spider,Malpedia::Prophet Spider,NO,YES,3,GOLD MELODY || Prophet Spider || UNC961
+REF-0645,PurpleHaze,Malpedia::PurpleHaze,NO,YES,1,PurpleHaze
+REF-0646,R00tK1T,Malpedia::R00tK1T,NO,YES,1,R00tK1T
+REF-0647,RADIO PANDA,Malpedia::RADIO PANDA,NO,YES,2,RADIO PANDA || Shrouded Crossbow
+REF-0648,RATPAK SPIDER,Malpedia::RATPAK SPIDER,NO,YES,1,RATPAK SPIDER
+REF-0649,REF2924,Malpedia::REF2924,NO,YES,1,REF2924
+REF-0650,REF5961,Malpedia::REF5961,NO,YES,1,REF5961
+REF-0651,REF7707,Malpedia::REF7707,NO,YES,3,CL-STA-0049 || Jewelbug || REF7707
+REF-0652,RGB-TEAM,Malpedia::RGB-TEAM,NO,YES,1,RGB-TEAM
+REF-0653,RIDDLE SPIDER,Malpedia::RIDDLE SPIDER,NO,YES,1,RIDDLE SPIDER
+REF-0654,RUBYCARP,Malpedia::RUBYCARP,NO,YES,1,RUBYCARP
+REF-0655,RaHDit,Malpedia::RaHDit,NO,YES,2,RaHDit || Russian Angry Hackers Did It
+REF-0656,RansomHouse,Malpedia::RansomHouse,NO,YES,1,RansomHouse
+REF-0657,RansomHub,Malpedia::RansomHub,NO,YES,1,RansomHub
+REF-0658,RansomVC,Malpedia::RansomVC,NO,YES,2,Ransomed.vc || RansomVC
+REF-0659,Raspberry Typhoon,Malpedia::Raspberry Typhoon,NO,YES,2,RADIUM || Raspberry Typhoon
+REF-0660,Rebel Jackal,Malpedia::Rebel Jackal,NO,YES,2,FallagaTeam || Rebel Jackal
+REF-0661,Reckless Rabbit,Malpedia::Reckless Rabbit,NO,YES,1,Reckless Rabbit
+REF-0662,Red Charon,Malpedia::Red Charon,NO,YES,1,Red Charon
+REF-0663,Red Dev 17,Malpedia::Red Dev 17,NO,YES,1,Red Dev 17
+REF-0664,Red Menshen,Malpedia::Red Menshen,NO,YES,3,Earth Bluecrow || Red Dev 18 || Red Menshen
+REF-0665,Red Nue,Malpedia::Red Nue,NO,YES,2,LuoYu || Red Nue
+REF-0666,Red-Lili,Malpedia::Red-Lili,NO,YES,1,Red-Lili
+REF-0667,RedAlpha,Malpedia::RedAlpha,NO,YES,3,DeepCliff || Red Dev 3 || RedAlpha
+REF-0668,RedGolf,Malpedia::RedGolf,NO,YES,1,RedGolf
+REF-0669,RedJuliett,Malpedia::RedJuliett,NO,YES,1,RedJuliett
+REF-0670,RedKitten,Malpedia::RedKitten,NO,YES,1,RedKitten
+REF-0671,RedStinger,Malpedia::RedStinger,NO,YES,2,Bad Magic || RedStinger
+REF-0672,Redfly,Malpedia::Redfly,NO,YES,1,Redfly
+REF-0673,ResumeLooters,Malpedia::ResumeLooters,NO,YES,1,ResumeLooters
+REF-0674,Returned Libra,Malpedia::Returned Libra,NO,YES,2,8220 Mining Group || Returned Libra
+REF-0675,RevengeHotels,Malpedia::RevengeHotels,NO,YES,1,RevengeHotels
+REF-0676,RipperSec,Malpedia::RipperSec,NO,YES,1,RipperSec
+REF-0677,Roaming Mantis,Malpedia::Roaming Mantis,NO,YES,2,Roaming Mantis || Roaming Mantis Group
+REF-0678,Roaming Tiger,Malpedia::Roaming Tiger,NO,YES,3,BRONZE WOODLAND || Roaming Tiger || Rotten Tomato
+REF-0679,RomCom,Malpedia::RomCom,NO,YES,3,RomCom || Storm-0978 || UAT-5647
+REF-0680,Ruby Sleet,Malpedia::Ruby Sleet,NO,YES,2,CERIUM || Ruby Sleet
+REF-0681,RuskiNet,Malpedia::RuskiNet,NO,YES,1,RuskiNet
+REF-0682,Ruthless Rabbit,Malpedia::Ruthless Rabbit,NO,YES,1,Ruthless Rabbit
+REF-0683,SABRE PANDA,Malpedia::SABRE PANDA,NO,YES,1,SABRE PANDA
+REF-0684,SALTY SPIDER,Malpedia::SALTY SPIDER,NO,YES,1,SALTY SPIDER
+REF-0685,SAMBASPIDER,Malpedia::SAMBASPIDER,NO,YES,1,SAMBASPIDER
+REF-0686,SAMURAI PANDA,Malpedia::SAMURAI PANDA,NO,YES,3,PLA Navy || SAMURAI PANDA || Wisp Team
+REF-0687,SCARLETEEL,Malpedia::SCARLETEEL,NO,YES,1,SCARLETEEL
+REF-0688,SCULLY SPIDER,Malpedia::SCULLY SPIDER,NO,YES,1,SCULLY SPIDER
+REF-0689,SEXi,Malpedia::SEXi,NO,YES,1,SEXi
+REF-0690,SHADOW-AETHER-015,Malpedia::SHADOW-AETHER-015,NO,YES,1,SHADOW-AETHER-015
+REF-0691,SHADOW-VOID-042,Malpedia::SHADOW-VOID-042,NO,YES,1,SHADOW-VOID-042
+REF-0692,SHADOW-WATER-063,Malpedia::SHADOW-WATER-063,NO,YES,1,SHADOW-WATER-063
+REF-0693,SHARK SPIDER,Malpedia::SHARK SPIDER,NO,YES,1,SHARK SPIDER
+REF-0694,SILKFIN AGENCY,Malpedia::SILKFIN AGENCY,NO,YES,1,SILKFIN AGENCY
+REF-0695,SINGING SPIDER,Malpedia::SINGING SPIDER,NO,YES,1,SINGING SPIDER
+REF-0696,SLIME29,Malpedia::SLIME29,NO,YES,1,SLIME29
+REF-0697,SLIME88,Malpedia::SLIME88,NO,YES,1,SLIME88
+REF-0698,SMOKY SPIDER,Malpedia::SMOKY SPIDER,NO,YES,1,SMOKY SPIDER
+REF-0699,SNOWGLOBE,Malpedia::SNOWGLOBE,NO,YES,3,Animal Farm || ATK8 || SNOWGLOBE
+REF-0700,SOLAR SPIDER,Malpedia::SOLAR SPIDER,NO,YES,1,SOLAR SPIDER
+REF-0701,SPICY PANDA,Malpedia::SPICY PANDA,NO,YES,1,SPICY PANDA
+REF-0702,SPIKEDWINE,Malpedia::SPIKEDWINE,NO,YES,1,SPIKEDWINE
+REF-0703,STAC5143,Malpedia::STAC5143,NO,YES,1,STAC5143
+REF-0704,STARDUST CHOLLIMA,Malpedia::STARDUST CHOLLIMA,NO,YES,2,Sapphire Sleet || STARDUST CHOLLIMA
+REF-0705,SWEED,Malpedia::SWEED,NO,YES,1,SWEED
+REF-0706,SYLHET GANG-SG,Malpedia::SYLHET GANG-SG,NO,YES,1,SYLHET GANG-SG
+REF-0707,Saad Tycoon,Malpedia::Saad Tycoon,NO,YES,1,Saad Tycoon
+REF-0708,SandCat,Malpedia::SandCat,NO,YES,1,SandCat
+REF-0709,Sandman APT,Malpedia::Sandman APT,NO,YES,1,Sandman APT
+REF-0710,Sands Casino,Malpedia::Sands Casino,NO,YES,1,Sands Casino
+REF-0711,Sath-ı Müdafaa,Malpedia::Sath-ı Müdafaa,NO,YES,1,Sath-ı Müdafaa
+REF-0712,ScamClub,Malpedia::ScamClub,NO,YES,1,ScamClub
+REF-0713,Scarab,Malpedia::Scarab,NO,YES,1,Scarab
+REF-0714,Scarred Manticore,Malpedia::Scarred Manticore,NO,YES,1,Scarred Manticore
+REF-0715,Scattered Canary,Malpedia::Scattered Canary,NO,YES,1,Scattered Canary
+REF-0716,Scattered Lapsus Hunters,Malpedia::Scattered Lapsus Hunters,NO,YES,2,Scattered Lapsus Hunters || Scattered Lapsus$ Hunters
+REF-0717,ScreamedJungle,Malpedia::ScreamedJungle,NO,YES,1,ScreamedJungle
+REF-0718,Scripted Sparrow,Malpedia::Scripted Sparrow,NO,YES,1,Scripted Sparrow
+REF-0719,Shadow Network,Malpedia::Shadow Network,NO,YES,1,Shadow Network
+REF-0720,Shadow-Earth-053,Malpedia::Shadow-Earth-053,NO,YES,1,Shadow-Earth-053
+REF-0721,ShadowSyndicate,Malpedia::ShadowSyndicate,NO,YES,1,ShadowSyndicate
+REF-0722,ShadyPanda,Malpedia::ShadyPanda,NO,YES,1,ShadyPanda
+REF-0723,ShaggyPanther,Malpedia::ShaggyPanther,NO,YES,1,ShaggyPanther
+REF-0724,Shahid Hemmat,Malpedia::Shahid Hemmat,NO,YES,1,Shahid Hemmat
+REF-0725,Shamoon Group,Malpedia::Shamoon Group,NO,YES,2,Cutting Sword of Justice || Shamoon Group
+REF-0726,SharpPanda,Malpedia::SharpPanda,NO,YES,2,Sharp Dragon || SharpPanda
+REF-0727,ShinyHunters,Malpedia::ShinyHunters,NO,YES,1,ShinyHunters
+REF-0728,ShroudedSnooper,Malpedia::ShroudedSnooper,NO,YES,1,ShroudedSnooper
+REF-0729,SiegedSec,Malpedia::SiegedSec,NO,YES,1,SiegedSec
+REF-0730,Siesta,Malpedia::Siesta,NO,YES,1,Siesta
+REF-0731,SilitNetwork,Malpedia::SilitNetwork,NO,YES,1,SilitNetwork
+REF-0732,SilkParasite,Malpedia::SilkParasite,NO,YES,1,SilkParasite
+REF-0733,SilkSpecter,Malpedia::SilkSpecter,NO,YES,1,SilkSpecter
+REF-0734,SilverFish,Malpedia::SilverFish,NO,YES,1,SilverFish
+REF-0735,Sima,Malpedia::Sima,NO,YES,1,Sima
+REF-0736,SingularityMD,Malpedia::SingularityMD,NO,YES,1,SingularityMD
+REF-0737,Sinobi,Malpedia::Sinobi,NO,YES,1,Sinobi
+REF-0738,SkidSec,Malpedia::SkidSec,NO,YES,2,SkidSec || SkidSec Leaks
+REF-0739,Slingshot,Malpedia::Slingshot,NO,YES,1,Slingshot
+REF-0740,SlopAds,Malpedia::SlopAds,NO,YES,1,SlopAds
+REF-0741,SloppyLemming,Malpedia::SloppyLemming,NO,YES,1,SloppyLemming
+REF-0742,Smishing Triad,Malpedia::Smishing Triad,NO,YES,1,Smishing Triad
+REF-0743,SmugX,Malpedia::SmugX,NO,YES,1,SmugX
+REF-0744,Snake Wine,Malpedia::Snake Wine,NO,YES,1,Snake Wine
+REF-0745,SneakyChef,Malpedia::SneakyChef,NO,YES,1,SneakyChef
+REF-0746,SnowSoul,Malpedia::SnowSoul,NO,YES,1,SnowSoul
+REF-0747,Solntsepek,Malpedia::Solntsepek,NO,YES,1,Solntsepek
+REF-0748,SongXY,Malpedia::SongXY,NO,YES,1,SongXY
+REF-0749,Sp1d3r,Malpedia::Sp1d3r,NO,YES,1,Sp1d3r
+REF-0750,SpaceBears,Malpedia::SpaceBears,NO,YES,1,SpaceBears
+REF-0751,SparklingGoblin,Malpedia::SparklingGoblin,NO,YES,1,SparklingGoblin
+REF-0752,Stargazer Goblin,Malpedia::Stargazer Goblin,NO,YES,1,Stargazer Goblin
+REF-0753,Starry Addax,Malpedia::Starry Addax,NO,YES,1,Starry Addax
+REF-0754,Storm Cloud,Malpedia::Storm Cloud,NO,YES,1,Storm Cloud
+REF-0755,Storm-0062,Malpedia::Storm-0062,NO,YES,3,DarkShadow || Oro0lxy || Storm-0062
+REF-0756,Storm-0249,Malpedia::Storm-0249,NO,YES,2,DEV-0249 || Storm-0249
+REF-0757,Storm-0252,Malpedia::Storm-0252,NO,YES,2,CHATTY SPIDER || Storm-0252
+REF-0758,Storm-0324,Malpedia::Storm-0324,NO,YES,4,DEV-0324 || Sagrid || Storm-0324 || TA543
+REF-0759,Storm-0381,Malpedia::Storm-0381,NO,YES,2,DEV-0381 || Storm-0381
+REF-0760,Storm-0473,Malpedia::Storm-0473,NO,YES,2,Storm-0473 || UNC2849
+REF-0761,Storm-0494,Malpedia::Storm-0494,NO,YES,1,Storm-0494
+REF-0762,Storm-0506,Malpedia::Storm-0506,NO,YES,1,Storm-0506
+REF-0763,Storm-0530,Malpedia::Storm-0530,NO,YES,3,DEV-0530 || H0lyGh0st || Storm-0530
+REF-0764,Storm-0539,Malpedia::Storm-0539,NO,YES,1,Storm-0539
+REF-0765,Storm-0558,Malpedia::Storm-0558,NO,YES,1,Storm-0558
+REF-0766,Storm-0826,Malpedia::Storm-0826,NO,YES,1,Storm-0826
+REF-0767,Storm-0829,Malpedia::Storm-0829,NO,YES,3,DEV-0829 || Nwgen Team || Storm-0829
+REF-0768,Storm-0835,Malpedia::Storm-0835,NO,YES,1,Storm-0835
+REF-0769,Storm-0867,Malpedia::Storm-0867,NO,YES,2,DEV-0867 || Storm-0867
+REF-0770,Storm-0940,Malpedia::Storm-0940,NO,YES,3,CovertNetwork-1658 || ORB07 || Storm-0940
+REF-0771,Storm-1044,Malpedia::Storm-1044,NO,YES,2,DEV-1044 || Storm-1044
+REF-0772,Storm-1084,Malpedia::Storm-1084,NO,YES,2,DEV-1084 || Storm-1084
+REF-0773,Storm-1099,Malpedia::Storm-1099,NO,YES,1,Storm-1099
+REF-0774,Storm-1101,Malpedia::Storm-1101,NO,YES,2,DEV-1101 || Storm-1101
+REF-0775,Storm-1113,Malpedia::Storm-1113,NO,YES,2,APOTHECARY SPIDER || Storm-1113
+REF-0776,Storm-1133,Malpedia::Storm-1133,NO,YES,1,Storm-1133
+REF-0777,Storm-1152,Malpedia::Storm-1152,NO,YES,1,Storm-1152
+REF-0778,Storm-1167,Malpedia::Storm-1167,NO,YES,2,DEV-1167 || Storm-1167
+REF-0779,Storm-1175,Malpedia::Storm-1175,NO,YES,1,Storm-1175
+REF-0780,Storm-1283,Malpedia::Storm-1283,NO,YES,1,Storm-1283
+REF-0781,Storm-1286,Malpedia::Storm-1286,NO,YES,1,Storm-1286
+REF-0782,Storm-1295,Malpedia::Storm-1295,NO,YES,2,DEV-1295 || Storm-1295
+REF-0783,Storm-1516,Malpedia::Storm-1516,NO,YES,2,CopyCop || Storm-1516
+REF-0784,Storm-1575,Malpedia::Storm-1575,NO,YES,1,Storm-1575
+REF-0785,Storm-1674,Malpedia::Storm-1674,NO,YES,1,Storm-1674
+REF-0786,Storm-1679,Malpedia::Storm-1679,NO,YES,1,Storm-1679
+REF-0787,Storm-1747,Malpedia::Storm-1747,NO,YES,1,Storm-1747
+REF-0788,Storm-1849,Malpedia::Storm-1849,NO,YES,2,Storm-1849 || UAT4356
+REF-0789,Storm-1977,Malpedia::Storm-1977,NO,YES,1,Storm-1977
+REF-0790,Storm-2077,Malpedia::Storm-2077,NO,YES,3,RedNovember || Storm-2077 || TAG-100
+REF-0791,Storm-2139,Malpedia::Storm-2139,NO,YES,1,Storm-2139
+REF-0792,Storm-2372,Malpedia::Storm-2372,NO,YES,1,Storm-2372
+REF-0793,Storm-2460,Malpedia::Storm-2460,NO,YES,1,Storm-2460
+REF-0794,Storm-2561,Malpedia::Storm-2561,NO,YES,1,Storm-2561
+REF-0795,Storm-2603,Malpedia::Storm-2603,NO,YES,1,Storm-2603
+REF-0796,Storm-2657,Malpedia::Storm-2657,NO,YES,1,Storm-2657
+REF-0797,Storm-2945,Malpedia::Storm-2945,NO,YES,1,Storm-2945
+REF-0798,Storm-2949,Malpedia::Storm-2949,NO,YES,1,Storm-2949
+REF-0799,StucxTeam,Malpedia::StucxTeam,NO,YES,1,StucxTeam
+REF-0800,Sunglow Blizzard,Malpedia::Sunglow Blizzard,NO,YES,2,DEV-0665 || Sunglow Blizzard
+REF-0801,Swan Vector,Malpedia::Swan Vector,NO,YES,1,Swan Vector
+REF-0802,TA2101,Malpedia::TA2101,NO,YES,8,DEV-0216 || GOLD VILLAGE || Maze Team || Storm-0216 || TA2101 || TUNNEL SPIDER || TWISTED SPIDER || UNC2198
+REF-0803,TA2536,Malpedia::TA2536,NO,YES,1,TA2536
+REF-0804,TA2552,Malpedia::TA2552,NO,YES,1,TA2552
+REF-0805,TA2719,Malpedia::TA2719,NO,YES,1,TA2719
+REF-0806,TA2722,Malpedia::TA2722,NO,YES,2,Balikbayan Foxes || TA2722
+REF-0807,TA2723,Malpedia::TA2723,NO,YES,1,TA2723
+REF-0808,TA2725,Malpedia::TA2725,NO,YES,1,TA2725
+REF-0809,TA402,Malpedia::TA402,NO,YES,1,TA402
+REF-0810,TA406,Malpedia::TA406,NO,YES,1,TA406
+REF-0811,TA410,Malpedia::TA410,NO,YES,1,TA410
+REF-0812,TA428,Malpedia::TA428,NO,YES,3,BRONZE DUDLEY || Colourful Panda || TA428
+REF-0813,TA444,Malpedia::TA444,NO,YES,1,TA444
+REF-0814,TA455,Malpedia::TA455,NO,YES,1,TA455
+REF-0815,TA482,Malpedia::TA482,NO,YES,1,TA482
+REF-0816,TA4903,Malpedia::TA4903,NO,YES,1,TA4903
+REF-0817,TA4922,Malpedia::TA4922,NO,YES,1,TA4922
+REF-0818,TA499,Malpedia::TA499,NO,YES,3,Lexus || TA499 || Vovan
+REF-0819,TA516,Malpedia::TA516,NO,YES,1,TA516
+REF-0820,TA530,Malpedia::TA530,NO,YES,1,TA530
+REF-0821,TA547,Malpedia::TA547,NO,YES,1,TA547
+REF-0822,TA554,Malpedia::TA554,NO,YES,2,TA554 || TH-163
+REF-0823,TA555,Malpedia::TA555,NO,YES,1,TA555
+REF-0824,TA558,Malpedia::TA558,NO,YES,1,TA558
+REF-0825,TA570,Malpedia::TA570,NO,YES,2,DEV-0450 || TA570
+REF-0826,TA571,Malpedia::TA571,NO,YES,1,TA571
+REF-0827,TA575,Malpedia::TA575,NO,YES,1,TA575
+REF-0828,TA579,Malpedia::TA579,NO,YES,1,TA579
+REF-0829,TA584,Malpedia::TA584,NO,YES,2,Storm-0900 || TA584
+REF-0830,TA800,Malpedia::TA800,NO,YES,1,TA800
+REF-0831,TA829,Malpedia::TA829,NO,YES,1,TA829
+REF-0832,TA866,Malpedia::TA866,NO,YES,1,TA866
+REF-0833,TAG-112,Malpedia::TAG-112,NO,YES,1,TAG-112
+REF-0834,TAG-124,Malpedia::TAG-124,NO,YES,2,LandUpdate808 || TAG-124
+REF-0835,TAG-140,Malpedia::TAG-140,NO,YES,1,TAG-140
+REF-0836,TAG-28,Malpedia::TAG-28,NO,YES,1,TAG-28
+REF-0837,TAG-56,Malpedia::TAG-56,NO,YES,1,TAG-56
+REF-0838,TEMP.Hermit,Malpedia::TEMP.Hermit,NO,YES,2,HERMIT NEPTUNE || TEMP.Hermit
+REF-0839,TEMP_Heretic,Malpedia::TEMP_Heretic,NO,YES,1,TEMP_Heretic
+REF-0840,TERBIUM,Malpedia::TERBIUM,NO,YES,1,TERBIUM
+REF-0841,TEST PANDA,Malpedia::TEST PANDA,NO,YES,1,TEST PANDA
+REF-0842,TIDRONE,Malpedia::TIDRONE,NO,YES,3,Earth Ammit || TIDRONE || VENOM
+REF-0843,TINY SPIDER,Malpedia::TINY SPIDER,NO,YES,1,TINY SPIDER
+REF-0844,TOXCAR CYBER TEAM,Malpedia::TOXCAR CYBER TEAM,NO,YES,1,TOXCAR CYBER TEAM
+REF-0845,TOXIC PANDA,Malpedia::TOXIC PANDA,NO,YES,1,TOXIC PANDA
+REF-0846,TRACER KITTEN,Malpedia::TRACER KITTEN,NO,YES,1,TRACER KITTEN
+REF-0847,TRAVELING SPIDER,Malpedia::TRAVELING SPIDER,NO,YES,1,TRAVELING SPIDER
+REF-0848,TRIPLESTRENGTH,Malpedia::TRIPLESTRENGTH,NO,YES,1,TRIPLESTRENGTH
+REF-0849,Taidoor,Malpedia::Taidoor,NO,YES,2,Earth Aughisky || Taidoor
+REF-0850,TaskMasters,Malpedia::TaskMasters,NO,YES,2,BlueTraveller || TaskMasters
+REF-0851,Team-Xecuter,Malpedia::Team-Xecuter,NO,YES,1,Team-Xecuter
+REF-0852,Team46,Malpedia::Team46,NO,YES,2,TaxOff || Team46
+REF-0853,TeamPCP,Malpedia::TeamPCP,NO,YES,6,Altered Spider || CanisterWorm || DeadCatx3 || PCPcat || ShellForce || TeamPCP
+REF-0854,TeamSpy Crew,Malpedia::TeamSpy Crew,NO,YES,5,Anger Bear || IRON LYRIC || Team Bear || TeamSpy || TeamSpy Crew
+REF-0855,TeamXRat,Malpedia::TeamXRat,NO,YES,3,CorporacaoXRat || CorporationXRat || TeamXRat
+REF-0856,Teleboyi,Malpedia::Teleboyi,NO,YES,1,Teleboyi
+REF-0857,TempTick,Malpedia::TempTick,NO,YES,1,TempTick
+REF-0858,TetrisPhantom,Malpedia::TetrisPhantom,NO,YES,1,TetrisPhantom
+REF-0859,The Big Bang,Malpedia::The Big Bang,NO,YES,1,The Big Bang
+REF-0860,The Gentlemen,Malpedia::The Gentlemen,NO,YES,1,The Gentlemen
+REF-0861,The Shadow Brokers,Malpedia::The Shadow Brokers,NO,YES,5,Shadow Brokers || ShadowBrokers || The Shadow Brokers || The ShadowBrokers || TSB
+REF-0862,TheDarkOverlord,Malpedia::TheDarkOverlord,NO,YES,1,TheDarkOverlord
+REF-0863,TheWizards,Malpedia::TheWizards,NO,YES,1,TheWizards
+REF-0864,Threat Actor 888,Malpedia::Threat Actor 888,NO,YES,1,Threat Actor 888
+REF-0865,Threatsec,Malpedia::Threatsec,NO,YES,1,Threatsec
+REF-0866,Thrip,Malpedia::Thrip,NO,YES,2,ATK78 || Thrip
+REF-0867,TianWu,Malpedia::TianWu,NO,YES,1,TianWu
+REF-0868,TiltedTemple,Malpedia::TiltedTemple,NO,YES,3,Circle Typhoon || DEV-0322 || TiltedTemple
+REF-0869,TraderTraitor,Malpedia::TraderTraitor,NO,YES,4,Jade Sleet || Pukchong || TraderTraitor || UNC4899
+REF-0870,TridentLocker,Malpedia::TridentLocker,NO,YES,1,TridentLocker
+REF-0871,Tstark,Malpedia::Tstark,NO,YES,1,Tstark
+REF-0872,TunnelSnake,Malpedia::TunnelSnake,NO,YES,1,TunnelSnake
+REF-0873,TurkHackTeam,Malpedia::TurkHackTeam,NO,YES,2,Turk Hack Team || TurkHackTeam
+REF-0874,TwoSail Junk,Malpedia::TwoSail Junk,NO,YES,2,Operation Poisoned News || TwoSail Junk
+REF-0875,UAC-0006,Malpedia::UAC-0006,NO,YES,1,UAC-0006
+REF-0876,UAC-0020,Malpedia::UAC-0020,NO,YES,5,SickSync || TEMP.Vermin || UAC-0020 || Vermin || VERMIN RELIC
+REF-0877,UAC-0050,Malpedia::UAC-0050,NO,YES,1,UAC-0050
+REF-0878,UAC-0063,Malpedia::UAC-0063,NO,YES,1,UAC-0063
+REF-0879,UAC-0094,Malpedia::UAC-0094,NO,YES,1,UAC-0094
+REF-0880,UAC-0099,Malpedia::UAC-0099,NO,YES,1,UAC-0099
+REF-0881,UAC-0102,Malpedia::UAC-0102,NO,YES,1,UAC-0102
+REF-0882,UAC-0118,Malpedia::UAC-0118,NO,YES,3,FromRussiaWithLove || FRwL || UAC-0118
+REF-0883,UAC-0149,Malpedia::UAC-0149,NO,YES,1,UAC-0149
+REF-0884,UAC-0154,Malpedia::UAC-0154,NO,YES,1,UAC-0154
+REF-0885,UAC-0184,Malpedia::UAC-0184,NO,YES,1,UAC-0184
+REF-0886,UAC-0185,Malpedia::UAC-0185,NO,YES,2,UAC-0185 || UNC4221
+REF-0887,UAC-0194,Malpedia::UAC-0194,NO,YES,1,UAC-0194
+REF-0888,UAC-0215,Malpedia::UAC-0215,NO,YES,1,UAC-0215
+REF-0889,UAC-0219,Malpedia::UAC-0219,NO,YES,1,UAC-0219
+REF-0890,UAC-0226,Malpedia::UAC-0226,NO,YES,1,UAC-0226
+REF-0891,UAC-0227,Malpedia::UAC-0227,NO,YES,1,UAC-0227
+REF-0892,UAC-0239,Malpedia::UAC-0239,NO,YES,1,UAC-0239
+REF-0893,UAC-0241,Malpedia::UAC-0241,NO,YES,1,UAC-0241
+REF-0894,UAC-0245,Malpedia::UAC-0245,NO,YES,1,UAC-0245
+REF-0895,UAT-10362,Malpedia::UAT-10362,NO,YES,1,UAT-10362
+REF-0896,UAT-10608,Malpedia::UAT-10608,NO,YES,1,UAT-10608
+REF-0897,UAT-11795,Malpedia::UAT-11795,NO,YES,1,UAT-11795
+REF-0898,UAT-5394,Malpedia::UAT-5394,NO,YES,1,UAT-5394
+REF-0899,UAT-5918,Malpedia::UAT-5918,NO,YES,1,UAT-5918
+REF-0900,UAT-6382,Malpedia::UAT-6382,NO,YES,1,UAT-6382
+REF-0901,UAT-7237,Malpedia::UAT-7237,NO,YES,2,CL-STA-1062 || UAT-7237
+REF-0902,UAT-7810,Malpedia::UAT-7810,NO,YES,1,UAT-7810
+REF-0903,UAT-8099,Malpedia::UAT-8099,NO,YES,1,UAT-8099
+REF-0904,UAT-8302,Malpedia::UAT-8302,NO,YES,1,UAT-8302
+REF-0905,UAT-8616,Malpedia::UAT-8616,NO,YES,1,UAT-8616
+REF-0906,UAT-8837,Malpedia::UAT-8837,NO,YES,1,UAT-8837
+REF-0907,UAT-9244,Malpedia::UAT-9244,NO,YES,1,UAT-9244
+REF-0908,UAT-9686,Malpedia::UAT-9686,NO,YES,1,UAT-9686
+REF-0909,UAT-9921,Malpedia::UAT-9921,NO,YES,2,UAT-9921 || VoidLink Operator
+REF-0910,UNC1069,Malpedia::UNC1069,NO,YES,4,CryptoCore || MASAN || MIDNIGHT NEPTUNE || UNC1069
+REF-0911,UNC1088,Malpedia::UNC1088,NO,YES,2,RAVINE CASTLE || UNC1088
+REF-0912,UNC1549,Malpedia::UNC1549,NO,YES,2,Nimbus Manticore || UNC1549
+REF-0913,UNC1860,Malpedia::UNC1860,NO,YES,1,UNC1860
+REF-0914,UNC215,Malpedia::UNC215,NO,YES,1,UNC215
+REF-0915,UNC2447,Malpedia::UNC2447,NO,YES,1,UNC2447
+REF-0916,UNC2452,Malpedia::UNC2452,NO,YES,8,APT29 || Cozy Bear || DarkHalo || Midnight Blizzard || NOBELIUM || Solar Phoenix || StellarParticle || UNC2452
+REF-0917,UNC2465,Malpedia::UNC2465,NO,YES,1,UNC2465
+REF-0918,UNC2529,Malpedia::UNC2529,NO,YES,1,UNC2529
+REF-0919,UNC2565,Malpedia::UNC2565,NO,YES,2,Hive0127 || UNC2565
+REF-0920,UNC2659,Malpedia::UNC2659,NO,YES,1,UNC2659
+REF-0921,UNC2717,Malpedia::UNC2717,NO,YES,1,UNC2717
+REF-0922,UNC2814,Malpedia::UNC2814,NO,YES,2,DARK CASTLE || UNC2814
+REF-0923,UNC2970,Malpedia::UNC2970,NO,YES,1,UNC2970
+REF-0924,UNC3569,Malpedia::UNC3569,NO,YES,1,UNC3569
+REF-0925,UNC3890,Malpedia::UNC3890,NO,YES,1,UNC3890
+REF-0926,UNC3973,Malpedia::UNC3973,NO,YES,1,UNC3973
+REF-0927,UNC4191,Malpedia::UNC4191,NO,YES,1,UNC4191
+REF-0928,UNC4487,Malpedia::UNC4487,NO,YES,1,UNC4487
+REF-0929,UNC4536,Malpedia::UNC4536,NO,YES,1,UNC4536
+REF-0930,UNC4540,Malpedia::UNC4540,NO,YES,1,UNC4540
+REF-0931,UNC4841,Malpedia::UNC4841,NO,YES,2,SLIME57 || UNC4841
+REF-0932,UNC4990,Malpedia::UNC4990,NO,YES,1,UNC4990
+REF-0933,UNC5174,Malpedia::UNC5174,NO,YES,2,UNC5174 || Uteus
+REF-0934,UNC5266,Malpedia::UNC5266,NO,YES,1,UNC5266
+REF-0935,UNC5291,Malpedia::UNC5291,NO,YES,1,UNC5291
+REF-0936,UNC5325,Malpedia::UNC5325,NO,YES,1,UNC5325
+REF-0937,UNC5330,Malpedia::UNC5330,NO,YES,1,UNC5330
+REF-0938,UNC5337,Malpedia::UNC5337,NO,YES,1,UNC5337
+REF-0939,UNC5342,Malpedia::UNC5342,NO,YES,1,UNC5342
+REF-0940,UNC5537,Malpedia::UNC5537,NO,YES,1,UNC5537
+REF-0941,UNC5820,Malpedia::UNC5820,NO,YES,1,UNC5820
+REF-0942,UNC6032,Malpedia::UNC6032,NO,YES,1,UNC6032
+REF-0943,UNC6040,Malpedia::UNC6040,NO,YES,1,UNC6040
+REF-0944,UNC6148,Malpedia::UNC6148,NO,YES,1,UNC6148
+REF-0945,UNC6201,Malpedia::UNC6201,NO,YES,1,UNC6201
+REF-0946,UNC6293,Malpedia::UNC6293,NO,YES,1,UNC6293
+REF-0947,UNC6353,Malpedia::UNC6353,NO,YES,1,UNC6353
+REF-0948,UNC6395,Malpedia::UNC6395,NO,YES,1,UNC6395
+REF-0949,UNC6426,Malpedia::UNC6426,NO,YES,1,UNC6426
+REF-0950,UNC6485,Malpedia::UNC6485,NO,YES,1,UNC6485
+REF-0951,UNC6508,Malpedia::UNC6508,NO,YES,1,UNC6508
+REF-0952,UNC6619,Malpedia::UNC6619,NO,YES,3,Shadow Campaigns || TGR-STA-1030 || UNC6619
+REF-0953,UNC6671,Malpedia::UNC6671,NO,YES,1,UNC6671
+REF-0954,UNC6691,Malpedia::UNC6691,NO,YES,1,UNC6691
+REF-0955,UNC6692,Malpedia::UNC6692,NO,YES,1,UNC6692
+REF-0956,UNC6748,Malpedia::UNC6748,NO,YES,1,UNC6748
+REF-0957,UNG0002,Malpedia::UNG0002,NO,YES,1,UNG0002
+REF-0958,UNG0901,Malpedia::UNG0901,NO,YES,3,Operation CargoTalon || UNG0901 || Unknown-Group-901
+REF-0959,UNION PANDA,Malpedia::UNION PANDA,NO,YES,1,UNION PANDA
+REF-0960,UNION SPIDER,Malpedia::UNION SPIDER,NO,YES,1,UNION SPIDER
+REF-0961,UNK_AcademicFlare,Malpedia::UNK_AcademicFlare,NO,YES,1,UNK_AcademicFlare
+REF-0962,UNK_DropPitch,Malpedia::UNK_DropPitch,NO,YES,1,UNK_DropPitch
+REF-0963,UNK_FistBump,Malpedia::UNK_FistBump,NO,YES,1,UNK_FistBump
+REF-0964,UNK_RemoteRogue,Malpedia::UNK_RemoteRogue,NO,YES,1,UNK_RemoteRogue
+REF-0965,UNK_SparkyCarp,Malpedia::UNK_SparkyCarp,NO,YES,1,UNK_SparkyCarp
+REF-0966,USDoD,Malpedia::USDoD,NO,YES,1,USDoD
+REF-0967,UTA0178,Malpedia::UTA0178,NO,YES,3,Red Dev 61 || UNC5221 || UTA0178
+REF-0968,UTA0218,Malpedia::UTA0218,NO,YES,1,UTA0218
+REF-0969,UTA0352,Malpedia::UTA0352,NO,YES,1,UTA0352
+REF-0970,UTA0355,Malpedia::UTA0355,NO,YES,1,UTA0355
+REF-0971,UTA0388,Malpedia::UTA0388,NO,YES,1,UTA0388
+REF-0972,UTA0533,Malpedia::UTA0533,NO,YES,1,UTA0533
+REF-0973,UTG-Q-008,Malpedia::UTG-Q-008,NO,YES,1,UTG-Q-008
+REF-0974,UTG-Q-010,Malpedia::UTG-Q-010,NO,YES,1,UTG-Q-010
+REF-0975,Ukrainian Cyber Alliance,Malpedia::Ukrainian Cyber Alliance,NO,YES,2,UCA || Ukrainian Cyber Alliance
+REF-0976,Unfading Sea Haze,Malpedia::Unfading Sea Haze,NO,YES,1,Unfading Sea Haze
+REF-0977,Unit 8200,Malpedia::Unit 8200,NO,YES,2,Duqu Group || Unit 8200
+REF-0978,Unnamed Actor,Malpedia::Unnamed Actor,NO,YES,1,Unnamed Actor
+REF-0979,UnsolicitedBooker,Malpedia::UnsolicitedBooker,NO,YES,1,UnsolicitedBooker
+REF-0980,Urpage,Malpedia::Urpage,NO,YES,1,Urpage
+REF-0981,UserSec,Malpedia::UserSec,NO,YES,1,UserSec
+REF-0982,VENOM SPIDER,Malpedia::VENOM SPIDER,NO,YES,3,badbullz || badbullzvenom || VENOM SPIDER
+REF-0983,VICE SPIDER,Malpedia::VICE SPIDER,NO,YES,1,VICE SPIDER
+REF-0984,VIKING SPIDER,Malpedia::VIKING SPIDER,NO,YES,1,VIKING SPIDER
+REF-0985,Vanilla Tempest,Malpedia::Vanilla Tempest,NO,YES,4,DEV-0832 || Vanilla Tempest || Vice Society || VICE SPIDER
+REF-0986,Velvet Tempest,Malpedia::Velvet Tempest,NO,YES,3,ALPHA SPIDER || DEV-0504 || Velvet Tempest
+REF-0987,ViceLeaker,Malpedia::ViceLeaker,NO,YES,1,ViceLeaker
+REF-0988,Vicious Panda,Malpedia::Vicious Panda,NO,YES,2,SixLittleMonkeys || Vicious Panda
+REF-0989,ViciousTrap,Malpedia::ViciousTrap,NO,YES,1,ViciousTrap
+REF-0990,Viking Jackal,Malpedia::Viking Jackal,NO,YES,2,Viking Jackal || Vikingdom
+REF-0991,Void Arachne,Malpedia::Void Arachne,NO,YES,2,Silver Fox || Void Arachne
+REF-0992,Void Balaur,Malpedia::Void Balaur,NO,YES,1,Void Balaur
+REF-0993,Void Banshee,Malpedia::Void Banshee,NO,YES,1,Void Banshee
+REF-0994,Void Blizzard,Malpedia::Void Blizzard,NO,YES,4,LAUNDRY BEAR || TA488 || UAC-0190 || Void Blizzard
+REF-0995,Void Rabisu,Malpedia::Void Rabisu,NO,YES,2,Tropical Scorpius || Void Rabisu
+REF-0996,VulzSecTeam,Malpedia::VulzSecTeam,NO,YES,2,VulzSec || VulzSecTeam
+REF-0997,WARP PANDA,Malpedia::WARP PANDA,NO,YES,1,WARP PANDA
+REF-0998,WET PANDA,Malpedia::WET PANDA,NO,YES,2,Red Chimera || WET PANDA
+REF-0999,WIP19,Malpedia::WIP19,NO,YES,1,WIP19
+REF-1000,Wassonite,Malpedia::Wassonite,NO,YES,1,Wassonite
+REF-1001,Watchdog,Malpedia::Watchdog,NO,YES,2,Thief Libra || Watchdog
+REF-1002,Water Bakunawa,Malpedia::Water Bakunawa,NO,YES,1,Water Bakunawa
+REF-1003,Water Barghest,Malpedia::Water Barghest,NO,YES,1,Water Barghest
+REF-1004,Water Curupira,Malpedia::Water Curupira,NO,YES,1,Water Curupira
+REF-1005,Water Gamayun,Malpedia::Water Gamayun,NO,YES,1,Water Gamayun
+REF-1006,Water Kurita,Malpedia::Water Kurita,NO,YES,1,Water Kurita
+REF-1007,Water Labbu,Malpedia::Water Labbu,NO,YES,1,Water Labbu
+REF-1008,Water Makara,Malpedia::Water Makara,NO,YES,1,Water Makara
+REF-1009,Water Orthrus,Malpedia::Water Orthrus,NO,YES,1,Water Orthrus
+REF-1010,Water Saci,Malpedia::Water Saci,NO,YES,1,Water Saci
+REF-1011,Water Sigbin,Malpedia::Water Sigbin,NO,YES,2,8220 Gang || Water Sigbin
+REF-1012,WeRedEvils,Malpedia::WeRedEvils,NO,YES,1,WeRedEvils
+REF-1013,Webworm,Malpedia::Webworm,NO,YES,2,Space Pirates || Webworm
+REF-1014,WeedSec,Malpedia::WeedSec,NO,YES,1,WeedSec
+REF-1015,White Bear,Malpedia::White Bear,NO,YES,2,Skipper Turla || White Bear
+REF-1016,WhiteCobra,Malpedia::WhiteCobra,NO,YES,1,WhiteCobra
+REF-1017,WildCard,Malpedia::WildCard,NO,YES,1,WildCard
+REF-1018,WildNeutron,Malpedia::WildNeutron,NO,YES,4,Butterfly || Morpho || Sphinx Moth || WildNeutron
+REF-1019,WildPressure,Malpedia::WildPressure,NO,YES,1,WildPressure
+REF-1020,Wisteria Tsunami,Malpedia::Wisteria Tsunami,NO,YES,4,CyberRoot || DEV-0605 || MintedSoil || Wisteria Tsunami
+REF-1021,Witchetty,Malpedia::Witchetty,NO,YES,2,LookingFrog || Witchetty
+REF-1022,Worok,Malpedia::Worok,NO,YES,1,Worok
+REF-1023,XDSpy,Malpedia::XDSpy,NO,YES,1,XDSpy
+REF-1024,XakNet,Malpedia::XakNet,NO,YES,3,UAC-0100 || UAC-0106 || XakNet
+REF-1025,Xcatze,Malpedia::Xcatze,NO,YES,1,Xcatze
+REF-1026,Xiaoqiying,Malpedia::Xiaoqiying,NO,YES,3,Genesis Day || Teng Snake || Xiaoqiying
+REF-1027,XinXin,Malpedia::XinXin,NO,YES,3,Black Technology || changqixinyun || XinXin
+REF-1028,Yanbian Gang,Malpedia::Yanbian Gang,NO,YES,1,Yanbian Gang
+REF-1029,YoroTrooper,Malpedia::YoroTrooper,NO,YES,8,Cavalry Werewolf || Comrade Saiga || Salted Earth || ShadowSilk || Silent Lynx || Sturgeon Fisher || SturgeonPhisher || YoroTrooper
+REF-1030,Z-Pentest Alliance,Malpedia::Z-Pentest Alliance,NO,YES,2,Z-Pentest || Z-Pentest Alliance
+REF-1031,ZOMBIE SPIDER,Malpedia::ZOMBIE SPIDER,NO,YES,1,ZOMBIE SPIDER
+REF-1032,Zarya,Malpedia::Zarya,NO,YES,2,UAC-0109 || Zarya
+REF-1033,ZeffSec,Malpedia::ZeffSec,NO,YES,2,Zeff Security || ZeffSec
+REF-1034,ZeroBytes,Malpedia::ZeroBytes,NO,YES,1,ZeroBytes
+REF-1035,ZeroSevenGroup,Malpedia::ZeroSevenGroup,NO,YES,1,ZeroSevenGroup
+REF-1036,ZooPark,Malpedia::ZooPark,NO,YES,1,ZooPark
+REF-1037,[Unnamed group],Malpedia::[Unnamed group],NO,YES,1,[Unnamed group]
+REF-1038,[Vault 7/8],Malpedia::[Vault 7/8],NO,YES,1,[Vault 7/8]
+REF-1039,luoxk,Malpedia::luoxk,NO,YES,1,luoxk
+REF-1040,puNK-003,Malpedia::puNK-003,NO,YES,1,puNK-003

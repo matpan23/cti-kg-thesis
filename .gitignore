@@ -19,3 +19,53 @@ neo4j-logs/
 
 # Temporary outputs
 *.log
+
+# Raw CTI corpus
+corpus/source/aptnotes/raw/
+corpus/source/cybermonitor/raw/
+
+# Large reconstructed text snapshots
+outputs/week1/**/text_snapshots/
+outputs/week1/**/text_snapshots_v2/
+outputs/week1/**/review_files/
+
+# Week 2 not started yet
+outputs/week2/
+
+# ============================================================
+# CTI raw / external source blobs
+# ============================================================
+
+corpus/source/reports-Panza.zip
+
+corpus/source/reference_aliases/mitre/enterprise-attack-*.json
+corpus/source/reference_aliases/malpedia/actors.json
+
+
+# ============================================================
+# Week 1 - extracted/reconstructed full text
+# ============================================================
+
+outputs/week1/aptnotes_text/text/
+outputs/week1/aptnotes_text_repair/text/
+outputs/week1/cybermonitor_text/text/
+
+outputs/week1/**/text_snapshots/
+outputs/week1/**/text_snapshots_v2/
+
+
+# ============================================================
+# Week 1 - temporary/manual review text copies
+# ============================================================
+
+outputs/week1/expanded_dedup_v2/review_pairs/
+outputs/week1/**/review_files/
+
+
+# ============================================================
+# Week 1 - large reproducible occurrence-level outputs
+# ============================================================
+
+outputs/week1/iocs/ioc_matches.csv
+outputs/week1/cross_vendor/alias_matches.csv
+outputs/week1/cross_vendor_expanded_v2/alias_matches.csv

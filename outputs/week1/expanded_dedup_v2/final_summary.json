@@ -1,0 +1,17 @@
+{
+  "experiment_id": "week1-expanded-global-dedup-v2-finalized",
+  "reports_after_expanded_exact_dedup": 1040,
+  "manual_duplicate_pairs_confirmed": 52,
+  "manual_not_duplicate_pairs": 0,
+  "manual_uncertain_pairs": 0,
+  "reports_excluded_by_manual_near_dedup": 52,
+  "final_usable_reports_after_dedup": 988,
+  "collection_counts_final": {
+    "aptnotes": 258,
+    "cybermonitor": 635,
+    "panza": 95
+  },
+  "gate1_report_count_target": 300,
+  "gate1_report_count_pass": true,
+  "important_note": "This result closes only the report-count half of Gate 1. The cross-vendor exact alias-density experiment must now be rerun using final_expanded_cleaned_corpus_manifest.csv."
+}

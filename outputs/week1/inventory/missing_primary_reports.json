@@ -1,0 +1,18 @@
+[
+  {
+    "report_id": "982bed19-0918-4a45-90bc-231ec69b88f5",
+    "vendor": "www.aikido.dev",
+    "path_date": "2026-06-16",
+    "report_dir": "reports-Panza/www.aikido.dev/2026-06-16/982bed19-0918-4a45-90bc-231ec69b88f5",
+    "available_files": [
+      "advanced_iocs.json",
+      "cves.json",
+      "five_whats_report.md",
+      "mindmap_code.md",
+      "stix_bundle.json",
+      "summary.txt",
+      "ttps_execution_order.txt",
+      "ttps_table.md"
+    ]
+  }
+]

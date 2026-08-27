@@ -1,0 +1,31 @@
+{
+  "experiment_id": "week1-cybermonitor-metadata-review-summary-v1",
+  "seed": 42,
+  "review_file": "outputs\\week1\\cybermonitor_prepare\\manual_cybermonitor_metadata_review_20.csv",
+  "reviewed_rows": 20,
+  "field_counts": {
+    "vendor_ok": {
+      "YES": 20,
+      "NO": 0,
+      "UNCERTAIN": 0
+    },
+    "date_ok": {
+      "YES": 19,
+      "NO": 0,
+      "UNCERTAIN": 1
+    },
+    "title_ok": {
+      "YES": 20,
+      "NO": 0,
+      "UNCERTAIN": 0
+    }
+  },
+  "row_level_counts": {
+    "rows_all_yes": 19,
+    "rows_with_any_no": 0,
+    "rows_with_any_uncertain": 1,
+    "flagged_rows_total": 1
+  },
+  "preflight_status": "REVIEW_FLAGGED_ROWS_BEFORE_DOWNLOAD",
+  "important_note": "This script validates completion and summarizes manual metadata QA. Any NO or UNCERTAIN row should be inspected before the 700-report CyberMonitor download is started."
+}

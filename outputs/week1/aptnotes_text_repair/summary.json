@@ -1,0 +1,10 @@
+{
+  "experiment_id": "week1-aptnotes-text-repair-v1",
+  "input_problem_documents": 3,
+  "status_counts": {
+    "REPAIRED_EXTRACTED_OK": 2,
+    "OCR_REVIEW_REQUIRED": 1
+  },
+  "ocr_used": false,
+  "important_note": "Files ending in .0 are checked by PDF magic bytes (%PDF-) instead of filename extension. The low-text PDF is diagnosed only; OCR is intentionally deferred."
+}

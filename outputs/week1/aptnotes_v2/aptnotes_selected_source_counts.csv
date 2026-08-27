@@ -1,0 +1,169 @@
+﻿Source_key,Source_canonical,selected_reports
+airbus,Airbus,3
+cisco,Cisco,3
+citizen lab,Citizen Lab,3
+command five pty ltd,Command Five Pty Ltd,3
+cyble,Cyble,3
+cylance,Cylance,3
+dragos,Dragos,3
+forcepoint,Forcepoint,3
+gdata,Gdata,3
+intezer,Intezer,3
+mcafee,McAfee,3
+norman,Norman,3
+palo alto,Palo Alto,3
+pwc,PWC,3
+recorded future,Recorded Future,3
+sentinelone,Sentinelone,3
+sophos,Sophos,3
+symantec,Symantec,3
+threatconnect,ThreatConnect,3
+tr1adx,tr1adx,3
+trend micro,Trend Micro,3
+us-cert,US-CERT,3
+volexity,Volexity,3
+ahnlab,Ahnlab,2
+arbor networks,Arbor Networks,2
+bae systems,BAE Systems,2
+bitdefender,Bitdefender,2
+blackberry,Blackberry,2
+bluecoat,Bluecoat,2
+cert-ua,CERT-UA,2
+checkpoint,Checkpoint,2
+circl,CIRCL,2
+cisa,CISA,2
+clearsky,Clearsky,2
+contextis,Contextis,2
+coresec360,CoreSec360,2
+crowdstrike,Crowdstrike,2
+"crysys, bme","CrySyS, BME",2
+cybereason,Cybereason,2
+cysinfo,Cysinfo,2
+deepinstinct,Deepinstinct,2
+dell secureworks,Dell Secureworks,2
+eset,ESET,2
+estsecurity,ESTSecurity,2
+f-secure,F-Secure,2
+fidelis,Fidelis,2
+fireeye,FireEye,2
+fortinet,Fortinet,2
+hbgary,HBGary,2
+ibm,IBM,2
+inquest,Inquest,2
+jpcert,JPCERT,2
+kaspersky,Kaspersky,2
+lookout,Lookout,2
+malwarebytes,MalwareBytes,2
+mandiant,Mandiant,2
+microsoft,Microsoft,2
+ncsc,NCSC,2
+netresec,Netresec,2
+novetta,Novetta,2
+palo alto networks,Palo Alto Networks,2
+proofpoint,Proofpoint,2
+rapid7,Rapid7,2
+recordedfuture,RecordedFuture,2
+rsa,RSA,2
+secureworks,Secureworks,2
+usenix conference,Usenix Conference,2
+washington post,Washington Post,2
+zscaler,zscaler,2
+401trg,401TRG,1
+alienvault,Alienvault,1
+anomali,Anomali,1
+antiy cert,Antiy CERT,1
+arbor,Arbor,1
+avast,Avast,1
+badcyber,Badcyber,1
+bfv,BfV,1
+blog,Blog,1
+booz allen,Booz Allen,1
+brian krebs,Brian Krebs,1
+ca,CA,1
+cerias,CERIAS,1
+cert_ua,CERT_UA,1
+ciscotalos,CiscoTalos,1
+"citizen lab, cyber arabs","Citizen Lab, Cyber Arabs",1
+context,Context,1
+crysys,CrySyS,1
+crysys lab,CrySyS Lab,1
+cyber geeks,Cyber Geeks,1
+cyberkov security,Cyberkov Security,1
+cyberx,CyberX,1
+cymmetria,Cymmetria,1
+damballa,Damballa,1
+dongseo university,Dongseo University,1
+dragon threat labs,Dragon Threat Labs,1
+drweb,DrWeb,1
+eclecticiq,Eclecticiq,1
+eff,EFF,1
+"fireeye, singtel","FireEye, Singtel",1
+fox-it,Fox-IT,1
+georgia gov,Georgia Gov,1
+govcert.ch,GovCERT.ch,1
+group-ib,Group-ib,1
+"group-ib, fox-it","Group-IB, FOX-IT",1
+hp,HP,1
+hvs consulting,HVS Consulting,1
+icit,ICIT,1
+idefense,iDefense,1
+information warfare monitor,Information Warfare Monitor,1
+infosec consortium,Infosec Consortium,1
+intrusiontruth,Intrusiontruth,1
+invincea,Invincea,1
+isight partners,iSight Partners,1
+jason fritz,Jason Fritz,1
+joshua pitts,Joshua Pitts,1
+kpmg,KPMG,1
+lab52,Lab52,1
+"malware.lu, itrust","Malware.lu, itrust",1
+marion marschalek,Marion Marschalek,1
+matasano,Matasano,1
+nao uk,NAO UK,1
+nato,NATO,1
+ncc group,NCC Group,1
+nccgroup,nccgroup,1
+nerc,NERC,1
+netskope,Netskope,1
+netzpolitik,Netzpolitik,1
+"norman, shadowserver","Norman, Shadowserver",1
+nsfocus,nsfocus,1
+paloalto,PaloAlto,1
+pandalabs,Pandalabs,1
+positive technologies,Positive Technologies,1
+qax,QAX,1
+qianxin,Qianxin,1
+qihoo 360,Qihoo 360,1
+r136a1,R136a1,1
+reuters,Reuters,1
+riskiq,RiskIQ,1
+root9b,root9b,1
+"seculert, zscaler","Seculert, Zscaler",1
+securesoft,SecureSoft,1
+sentinalone,SentinalOne,1
+sentryo,Sentryo,1
+"shadowserver, information warfare monitor","Shadowserver, Information warfare monitor",1
+skyeye,SkyEye,1
+stairwell,stairwell,1
+talos,Talos,1
+talosintelligence,talosintelligence,1
+telsy,telsy,1
+thaicert,ThaiCERT,1
+the intercept,The Intercept,1
+thedfirreport,TheDFIRreport,1
+trapx,Trapx,1
+trellix,Trellix,1
+triumfant,Triumfant,1
+truesec,Truesec,1
+trustwave,Trustwave,1
+uptycs,Uptycs,1
+us senate committee on armed services,US Senate Committee on Armed Services,1
+vanity fair,Vanity Fair,1
+vectra networks,Vectra Networks,1
+vincss,Vincss,1
+vinsula,Vinsula,1
+virus bulletin,Virus Bulletin,1
+visa,Visa,1
+william c. ashmore,William C. Ashmore,1
+"xecure, academia sinica","Xecure, Academia Sinica",1
+"zscaler, threatlabz","Zscaler, ThreatLabz",1

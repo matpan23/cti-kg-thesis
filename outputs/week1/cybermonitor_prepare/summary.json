@@ -1,0 +1,34 @@
+{
+  "experiment_id": "week1-cybermonitor-prepare-v1",
+  "seed": 42,
+  "source": {
+    "repository": "CyberMonitor/APT_CyberCriminal_Campagin_Collections",
+    "commit": "cbf136e24f5d2a4d89619580455aae8b9b0aeadb",
+    "index_url": "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/cbf136e24f5d2a4d89619580455aae8b9b0aeadb/index.csv",
+    "readme_url": "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/cbf136e24f5d2a4d89619580455aae8b9b0aeadb/README.md",
+    "index_sha256": "d89151bc9ed82cc665ae39063cdaf597e2f3dec0b50e74e0b668653d3bf9d0ee",
+    "readme_sha256": "d26323150bcac10e7f94df6fe4b26a906815fbbd4abe1b1004db2341beebc1ff"
+  },
+  "index_rows": 1582,
+  "valid_sha1_rows": 1582,
+  "unique_valid_sha1_documents": 1581,
+  "internal_duplicate_extra_rows": 1,
+  "readme_metadata_status_counts": {
+    "NO_README_FOLDER_MATCH": 131,
+    "MATCHED_UNIQUE": 1438,
+    "AMBIGUOUS_README_FOLDER": 13
+  },
+  "exact_sha1_overlap_with_existing_aptnotes_rows": 98,
+  "eligible_after_preselection_filters": 1342,
+  "eligible_distinct_vendors_casefold": 243,
+  "selection": {
+    "target_reports": 700,
+    "selected_reports": 700,
+    "selected_distinct_vendors_casefold": 243,
+    "year_min": 2008,
+    "year_max": 2024,
+    "method": "round_robin_by_vendor_recent_first_seed42"
+  },
+  "manual_metadata_review_sample": 20,
+  "important_note": "This step downloads only pinned metadata (index.csv + README.md), not report PDFs. APTnotes exact SHA-1 overlaps are excluded before selection. Full combined deduplication must still be repeated after the CyberMonitor PDFs are downloaded."
+}

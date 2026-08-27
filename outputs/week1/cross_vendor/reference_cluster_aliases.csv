@@ -1,0 +1,2536 @@
+﻿reference_cluster_id,canonical_name,alias,alias_lower,alias_length,eligible_for_gate_matching
+REF-0001,APT17,APT17,apt17,5,YES
+REF-0001,APT17,AURORA PANDA,aurora panda,12,YES
+REF-0001,APT17,Axiom,axiom,5,YES
+REF-0001,APT17,BRONZE KEYSTONE,bronze keystone,15,YES
+REF-0001,APT17,Deputy Dog,deputy dog,10,YES
+REF-0001,APT17,Dogfish,dogfish,7,YES
+REF-0001,APT17,Group 72,group 72,8,YES
+REF-0001,APT17,Group 8,group 8,7,YES
+REF-0001,APT17,Heart Typhoon,heart typhoon,13,YES
+REF-0001,APT17,HELIUM,helium,6,YES
+REF-0001,APT17,Hidden Lynx,hidden lynx,11,YES
+REF-0001,APT17,Tailgater Team,tailgater team,14,YES
+REF-0002,DragonOK,BRONZE OVERBROOK,bronze overbrook,16,YES
+REF-0002,DragonOK,DragonOK,dragonok,8,YES
+REF-0002,DragonOK,Moafee,moafee,6,YES
+REF-0002,DragonOK,Shallow Taurus,shallow taurus,14,YES
+REF-0003,Cleaver,Alibaba,alibaba,7,YES
+REF-0003,Cleaver,APT34,apt34,5,NO
+REF-0003,Cleaver,Cleaver,cleaver,7,YES
+REF-0003,Cleaver,Cobalt Gypsy,cobalt gypsy,12,NO
+REF-0003,Cleaver,Crambus,crambus,7,NO
+REF-0003,Cleaver,EUROPIUM,europium,8,NO
+REF-0003,Cleaver,Hazel Sandstorm,hazel sandstorm,15,NO
+REF-0003,Cleaver,HELIX KITTEN,helix kitten,12,NO
+REF-0003,Cleaver,OilRig,oilrig,6,NO
+REF-0003,Cleaver,Op Cleaver,op cleaver,10,YES
+REF-0003,Cleaver,Operation Cleaver,operation cleaver,17,YES
+REF-0003,Cleaver,Tarh Andishan,tarh andishan,13,YES
+REF-0003,Cleaver,TG-2889,tg-2889,7,YES
+REF-0003,Cleaver,Threat Group 2889,threat group 2889,17,YES
+REF-0004,Ke3chang,APT15,apt15,5,YES
+REF-0004,Ke3chang,BRONZE DAVENPORT,bronze davenport,16,YES
+REF-0004,Ke3chang,BRONZE IDLEWOOD,bronze idlewood,15,YES
+REF-0004,Ke3chang,BRONZE PALACE,bronze palace,13,YES
+REF-0004,Ke3chang,GREF,gref,4,YES
+REF-0004,Ke3chang,Ke3Chang,ke3chang,8,YES
+REF-0004,Ke3chang,Lurid,lurid,5,YES
+REF-0004,Ke3chang,Metushy,metushy,7,YES
+REF-0004,Ke3chang,Mirage,mirage,6,YES
+REF-0004,Ke3chang,NICKEL,nickel,6,YES
+REF-0004,Ke3chang,Nylon Typhoon,nylon typhoon,13,YES
+REF-0004,Ke3chang,Playful Dragon,playful dragon,14,YES
+REF-0004,Ke3chang,Red Vulture,red vulture,11,YES
+REF-0004,Ke3chang,RedRiver,redriver,8,YES
+REF-0004,Ke3chang,RIVER CASTLE,river castle,12,YES
+REF-0004,Ke3chang,Royal APT,royal apt,9,YES
+REF-0004,Ke3chang,RoyalAPT,royalapt,8,YES
+REF-0004,Ke3chang,Social Network Team,social network team,19,YES
+REF-0004,Ke3chang,VIXEN PANDA,vixen panda,11,YES
+REF-0005,APT12,APT12,apt12,5,YES
+REF-0005,APT12,BeeBus,beebus,6,YES
+REF-0005,APT12,BRONZE GLOBE,bronze globe,12,YES
+REF-0005,APT12,Calc Team,calc team,9,YES
+REF-0005,APT12,Crimson Iron,crimson iron,12,YES
+REF-0005,APT12,DNSCALC,dnscalc,7,YES
+REF-0005,APT12,DynCalc,dyncalc,7,YES
+REF-0005,APT12,Group 22,group 22,8,YES
+REF-0005,APT12,Hexagon Typhoon,hexagon typhoon,15,YES
+REF-0005,APT12,IXESHE,ixeshe,6,YES
+REF-0005,APT12,NUMBERED PANDA,numbered panda,14,YES
+REF-0005,APT12,TG-2754,tg-2754,7,NO
+REF-0006,APT1,APT1,apt1,4,YES
+REF-0006,APT1,Brown Fox,brown fox,9,YES
+REF-0006,APT1,Byzantine Candor,byzantine candor,16,YES
+REF-0006,APT1,Comment Crew,comment crew,12,YES
+REF-0006,APT1,Comment Group,comment group,13,YES
+REF-0006,APT1,COMMENT PANDA,comment panda,13,YES
+REF-0006,APT1,GIF89a,gif89a,6,YES
+REF-0006,APT1,Group 3,group 3,7,YES
+REF-0006,APT1,PLA Unit 61398,pla unit 61398,14,YES
+REF-0006,APT1,ShadyRAT,shadyrat,8,YES
+REF-0006,APT1,TG-8223,tg-8223,7,YES
+REF-0007,APT28,APT 28,apt 28,6,YES
+REF-0007,APT28,APT-C-20,apt-c-20,8,YES
+REF-0007,APT28,APT28,apt28,5,YES
+REF-0007,APT28,ATG2,atg2,4,YES
+REF-0007,APT28,ATK5,atk5,4,YES
+REF-0007,APT28,Blue Athena,blue athena,11,YES
+REF-0007,APT28,BlueDelta,bluedelta,9,YES
+REF-0007,APT28,CrisisFour,crisisfour,10,YES
+REF-0007,APT28,FANCY BEAR,fancy bear,10,YES
+REF-0007,APT28,Fighting Ursa,fighting ursa,13,YES
+REF-0007,APT28,Forest Blizzard,forest blizzard,15,YES
+REF-0007,APT28,FROZENLAKE,frozenlake,10,YES
+REF-0007,APT28,Grey-Cloud,grey-cloud,10,YES
+REF-0007,APT28,Grizzly Steppe,grizzly steppe,14,NO
+REF-0007,APT28,Group 74,group 74,8,YES
+REF-0007,APT28,Group-4127,group-4127,10,YES
+REF-0007,APT28,GruesomeLarch,gruesomelarch,13,YES
+REF-0007,APT28,HELLFIRE,hellfire,8,YES
+REF-0007,APT28,IRON TWILIGHT,iron twilight,13,YES
+REF-0007,APT28,ITG05,itg05,5,YES
+REF-0007,APT28,LAKE RELIC,lake relic,10,YES
+REF-0007,APT28,Operation Pawn Storm,operation pawn storm,20,YES
+REF-0007,APT28,Pawn Storm,pawn storm,10,YES
+REF-0007,APT28,Sednit,sednit,6,YES
+REF-0007,APT28,SIG40,sig40,5,YES
+REF-0007,APT28,SNAKEMACKEREL,snakemackerel,13,YES
+REF-0007,APT28,Sofacy,sofacy,6,YES
+REF-0007,APT28,STRONTIUM,strontium,9,YES
+REF-0007,APT28,Swallowtail,swallowtail,11,YES
+REF-0007,APT28,T-APT-12,t-apt-12,8,YES
+REF-0007,APT28,TA422,ta422,5,YES
+REF-0007,APT28,TG-4127,tg-4127,7,YES
+REF-0007,APT28,Threat Group-4127,threat group-4127,17,YES
+REF-0007,APT28,Tsar Team,tsar team,9,YES
+REF-0007,APT28,TsarTeam,tsarteam,8,YES
+REF-0007,APT28,UAC-0001,uac-0001,8,YES
+REF-0007,APT28,UAC-0028,uac-0028,8,YES
+REF-0007,APT28,Z-Lom Team,z-lom team,10,YES
+REF-0008,Carbanak,Anunak,anunak,6,YES
+REF-0008,Carbanak,ATK32,atk32,5,YES
+REF-0008,Carbanak,Calcium,calcium,7,YES
+REF-0008,Carbanak,Carbanak,carbanak,8,YES
+REF-0008,Carbanak,CARBON SPIDER,carbon spider,13,YES
+REF-0008,Carbanak,Coreid,coreid,6,YES
+REF-0008,Carbanak,ELBRUS,elbrus,6,YES
+REF-0008,Carbanak,FIN7,fin7,4,YES
+REF-0008,Carbanak,GOLD NIAGARA,gold niagara,12,YES
+REF-0008,Carbanak,ITG14,itg14,5,YES
+REF-0008,Carbanak,JokerStash,jokerstash,10,YES
+REF-0008,Carbanak,Sangria Tempest,sangria tempest,15,YES
+REF-0008,Carbanak,WILD COMET,wild comet,10,YES
+REF-0009,APT19,APT19,apt19,5,YES
+REF-0009,APT19,Black Vine,black vine,10,YES
+REF-0009,APT19,BRONZE FIRESTONE,bronze firestone,16,YES
+REF-0009,APT19,C0d0so0,c0d0so0,7,YES
+REF-0009,APT19,Checkered Typhoon,checkered typhoon,17,YES
+REF-0009,APT19,Codoso,codoso,6,YES
+REF-0009,APT19,Codoso Team,codoso team,11,YES
+REF-0009,APT19,DEEP PANDA,deep panda,10,YES
+REF-0009,APT19,Group 13,group 13,8,YES
+REF-0009,APT19,KungFu Kittens,kungfu kittens,14,YES
+REF-0009,APT19,PinkPanther,pinkpanther,11,YES
+REF-0009,APT19,Pupa,pupa,4,YES
+REF-0009,APT19,Shell Crew,shell crew,10,YES
+REF-0009,APT19,Sunshop Group,sunshop group,13,YES
+REF-0009,APT19,TEMP.Avengers,temp.avengers,13,YES
+REF-0009,APT19,WebMasters,webmasters,10,YES
+REF-0010,Turla,ATG26,atg26,5,YES
+REF-0010,Turla,ATK13,atk13,5,YES
+REF-0010,Turla,BELUGASTURGEON,belugasturgeon,14,YES
+REF-0010,Turla,Blue Python,blue python,11,YES
+REF-0010,Turla,Group 88,group 88,8,YES
+REF-0010,Turla,Hippo Team,hippo team,10,YES
+REF-0010,Turla,IRON HUNTER,iron hunter,11,YES
+REF-0010,Turla,ITG12,itg12,5,YES
+REF-0010,Turla,KRYPTON,krypton,7,YES
+REF-0010,Turla,MAKERSMARK,makersmark,10,YES
+REF-0010,Turla,Pacifier APT,pacifier apt,12,YES
+REF-0010,Turla,Pfinet,pfinet,6,YES
+REF-0010,Turla,Popeye,popeye,6,YES
+REF-0010,Turla,Secret Blizzard,secret blizzard,15,YES
+REF-0010,Turla,SIG23,sig23,5,YES
+REF-0010,Turla,Snake,snake,5,YES
+REF-0010,Turla,SUMMIT,summit,6,YES
+REF-0010,Turla,TAG_0530,tag_0530,8,YES
+REF-0010,Turla,Turla,turla,5,YES
+REF-0010,Turla,TURLA RELIC,turla relic,11,YES
+REF-0010,Turla,UAC-0003,uac-0003,8,YES
+REF-0010,Turla,UAC-0024,uac-0024,8,YES
+REF-0010,Turla,UAC-0144,uac-0144,8,YES
+REF-0010,Turla,UNC4210,unc4210,7,YES
+REF-0010,Turla,Uroburos,uroburos,8,YES
+REF-0010,Turla,VENOMOUS Bear,venomous bear,13,YES
+REF-0010,Turla,Waterbug,waterbug,8,YES
+REF-0010,Turla,WhiteBear,whitebear,9,YES
+REF-0010,Turla,WRAITH,wraith,6,YES
+REF-0011,PittyTiger,PittyTiger,pittytiger,10,YES
+REF-0012,Darkhotel,APT-C-06,apt-c-06,8,YES
+REF-0012,Darkhotel,APT-C-60,apt-c-60,8,NO
+REF-0012,Darkhotel,ATK52,atk52,5,YES
+REF-0012,Darkhotel,Dark Hotel,dark hotel,10,YES
+REF-0012,Darkhotel,DarkHotel,darkhotel,9,YES
+REF-0012,Darkhotel,DUBNIUM,dubnium,7,YES
+REF-0012,Darkhotel,Egobot,egobot,6,YES
+REF-0012,Darkhotel,Fallout Team,fallout team,12,YES
+REF-0012,Darkhotel,Karba,karba,5,YES
+REF-0012,Darkhotel,Luder,luder,5,YES
+REF-0012,Darkhotel,Nemim,nemim,5,YES
+REF-0012,Darkhotel,Nemin,nemin,5,YES
+REF-0012,Darkhotel,PALADIN,paladin,7,YES
+REF-0012,Darkhotel,Pioneer,pioneer,7,YES
+REF-0012,Darkhotel,Purple Pygmy,purple pygmy,12,YES
+REF-0012,Darkhotel,Shadow Crane,shadow crane,12,YES
+REF-0012,Darkhotel,SIG25,sig25,5,YES
+REF-0012,Darkhotel,T-APT-02,t-apt-02,8,YES
+REF-0012,Darkhotel,Tapaoux,tapaoux,7,YES
+REF-0012,Darkhotel,TEMPLAR,templar,7,YES
+REF-0012,Darkhotel,TieOnJoe,tieonjoe,8,YES
+REF-0012,Darkhotel,TUNGSTEN BRIDGE,tungsten bridge,15,YES
+REF-0012,Darkhotel,Zigzag Hail,zigzag hail,11,YES
+REF-0013,APT30,APT30,apt30,5,YES
+REF-0013,APT30,ISTHMUS CASTLE,isthmus castle,14,YES
+REF-0013,APT30,LOTUS PANDA,lotus panda,11,NO
+REF-0013,APT30,LotusBlossom,lotusblossom,12,YES
+REF-0013,APT30,RADIUM,radium,6,NO
+REF-0013,APT30,Raspberry Typhoon,raspberry typhoon,17,NO
+REF-0014,APT29,APT29,apt29,5,NO
+REF-0014,APT29,ATK7,atk7,4,YES
+REF-0014,APT29,Blue Kitsune,blue kitsune,12,YES
+REF-0014,APT29,BlueBravo,bluebravo,9,YES
+REF-0014,APT29,Cloaked Ursa,cloaked ursa,12,YES
+REF-0014,APT29,COZY BEAR,cozy bear,9,NO
+REF-0014,APT29,CozyDuke,cozyduke,8,YES
+REF-0014,APT29,Dark Halo,dark halo,9,YES
+REF-0014,APT29,Grizzly Steppe,grizzly steppe,14,NO
+REF-0014,APT29,Group 100,group 100,9,YES
+REF-0014,APT29,ICE RELIC,ice relic,9,YES
+REF-0014,APT29,ICECAP,icecap,6,YES
+REF-0014,APT29,IRON HEMLOCK,iron hemlock,12,YES
+REF-0014,APT29,IRON RITUAL,iron ritual,11,YES
+REF-0014,APT29,ITG11,itg11,5,YES
+REF-0014,APT29,Midnight Blizzard,midnight blizzard,17,NO
+REF-0014,APT29,Minidionis,minidionis,10,YES
+REF-0014,APT29,NOBELIUM,nobelium,8,NO
+REF-0014,APT29,NobleBaron,noblebaron,10,YES
+REF-0014,APT29,SeaDuke,seaduke,7,YES
+REF-0014,APT29,SolarStorm,solarstorm,10,YES
+REF-0014,APT29,TA421,ta421,5,YES
+REF-0014,APT29,The Dukes,the dukes,9,YES
+REF-0014,APT29,UAC-0029,uac-0029,8,YES
+REF-0014,APT29,UNC2452,unc2452,7,NO
+REF-0014,APT29,UNC3524,unc3524,7,YES
+REF-0014,APT29,YTTRIUM,yttrium,7,YES
+REF-0015,admin@338,Admin338,admin338,8,YES
+REF-0015,admin@338,admin@338,admin@338,9,YES
+REF-0015,admin@338,MAGNESIUM,magnesium,9,YES
+REF-0015,admin@338,Team338,team338,7,YES
+REF-0015,admin@338,TEMPER PANDA,temper panda,12,YES
+REF-0016,Naikon,BRONZE GENEVA,bronze geneva,13,YES
+REF-0016,Naikon,BRONZE STERLING,bronze sterling,15,YES
+REF-0016,Naikon,Camerashy,camerashy,9,YES
+REF-0016,Naikon,Naikon,naikon,6,YES
+REF-0016,Naikon,NAIKON CASTLE,naikon castle,13,YES
+REF-0016,Naikon,OVERRIDE PANDA,override panda,14,YES
+REF-0016,Naikon,PLA Unit 78020,pla unit 78020,14,YES
+REF-0017,Equation,Equation,equation,8,YES
+REF-0018,Molerats,ALUMINUM SARATOGA,aluminum saratoga,17,YES
+REF-0018,Molerats,BLACKSTEM,blackstem,9,YES
+REF-0018,Molerats,Extreme Jackal,extreme jackal,14,YES
+REF-0018,Molerats,Gaza Cybergang,gaza cybergang,14,YES
+REF-0018,Molerats,Gaza Hackers Team,gaza hackers team,17,YES
+REF-0018,Molerats,Molerats,molerats,8,YES
+REF-0018,Molerats,Moonlight,moonlight,9,YES
+REF-0018,Molerats,Operation Molerats,operation molerats,18,YES
+REF-0019,APT3,APT3,apt3,4,YES
+REF-0019,APT3,BORON,boron,5,YES
+REF-0019,APT3,Boyusec,boyusec,7,YES
+REF-0019,APT3,Brocade Typhoon,brocade typhoon,15,YES
+REF-0019,APT3,BRONZE MAYFAIR,bronze mayfair,14,YES
+REF-0019,APT3,Buckeye,buckeye,7,YES
+REF-0019,APT3,GOTHIC PANDA,gothic panda,12,YES
+REF-0019,APT3,Group 6,group 6,7,YES
+REF-0019,APT3,Pirpi,pirpi,5,YES
+REF-0019,APT3,Red Sylvan,red sylvan,10,YES
+REF-0019,APT3,TG-0110,tg-0110,7,YES
+REF-0019,APT3,Threat Group-0110,threat group-0110,17,YES
+REF-0019,APT3,UPS,ups,3,YES
+REF-0019,APT3,UPS Team,ups team,8,YES
+REF-0020,APT16,APT16,apt16,5,YES
+REF-0020,APT16,SVCMONDR,svcmondr,8,YES
+REF-0021,Putter Panda,4HCrew,4hcrew,6,YES
+REF-0021,Putter Panda,APT2,apt2,4,YES
+REF-0021,Putter Panda,MSUpdater,msupdater,9,YES
+REF-0021,Putter Panda,PLA Unit 61486,pla unit 61486,14,YES
+REF-0021,Putter Panda,PUTTER PANDA,putter panda,12,YES
+REF-0021,Putter Panda,SearchFire,searchfire,10,YES
+REF-0021,Putter Panda,SULPHUR,sulphur,7,YES
+REF-0021,Putter Panda,TG-6952,tg-6952,7,YES
+REF-0022,APT18,APT18,apt18,5,YES
+REF-0022,APT18,DYNAMITE PANDA,dynamite panda,14,YES
+REF-0022,APT18,PLA Navy,pla navy,8,NO
+REF-0022,APT18,Satin Typhoon,satin typhoon,13,YES
+REF-0022,APT18,SCANDIUM,scandium,8,YES
+REF-0022,APT18,TG-0416,tg-0416,7,YES
+REF-0022,APT18,Threat Group-0416,threat group-0416,17,YES
+REF-0022,APT18,Wekby,wekby,5,YES
+REF-0023,Threat Group-3390,APT27,apt27,5,YES
+REF-0023,Threat Group-3390,BRONZE UNION,bronze union,12,YES
+REF-0023,Threat Group-3390,Budworm,budworm,7,YES
+REF-0023,Threat Group-3390,Circle Typhoon,circle typhoon,14,NO
+REF-0023,Threat Group-3390,Earth Smilodon,earth smilodon,14,YES
+REF-0023,Threat Group-3390,EMISSARY PANDA,emissary panda,14,YES
+REF-0023,Threat Group-3390,GreedyTaotie,greedytaotie,12,YES
+REF-0023,Threat Group-3390,Group 35,group 35,8,YES
+REF-0023,Threat Group-3390,Iron Taurus,iron taurus,11,YES
+REF-0023,Threat Group-3390,Iron Tiger,iron tiger,10,YES
+REF-0023,Threat Group-3390,Linen Typhoon,linen typhoon,13,YES
+REF-0023,Threat Group-3390,Lucky Mouse,lucky mouse,11,YES
+REF-0023,Threat Group-3390,LuckyMouse,luckymouse,10,YES
+REF-0023,Threat Group-3390,Red Phoenix,red phoenix,11,YES
+REF-0023,Threat Group-3390,SHORE CASTLE,shore castle,12,YES
+REF-0023,Threat Group-3390,TEMP.Hippo,temp.hippo,10,YES
+REF-0023,Threat Group-3390,TG-3390,tg-3390,7,YES
+REF-0023,Threat Group-3390,Threat Group-3390,threat group-3390,17,YES
+REF-0023,Threat Group-3390,ZipToken,ziptoken,8,YES
+REF-0024,Threat Group-1314,TG-1314,tg-1314,7,YES
+REF-0024,Threat Group-1314,Threat Group-1314,threat group-1314,17,YES
+REF-0025,Scarlet Mimic,Golfing Taurus,golfing taurus,14,YES
+REF-0025,Scarlet Mimic,Scarlet Mimic,scarlet mimic,13,YES
+REF-0026,Lotus Blossom,ATK1,atk1,4,YES
+REF-0026,Lotus Blossom,Bilbug,bilbug,6,YES
+REF-0026,Lotus Blossom,Billbug,billbug,7,YES
+REF-0026,Lotus Blossom,BRONZE ELGIN,bronze elgin,12,YES
+REF-0026,Lotus Blossom,DRAGONFISH,dragonfish,10,YES
+REF-0026,Lotus Blossom,Lotus BLossom,lotus blossom,13,YES
+REF-0026,Lotus Blossom,LOTUS PANDA,lotus panda,11,NO
+REF-0026,Lotus Blossom,RADIUM,radium,6,NO
+REF-0026,Lotus Blossom,Raspberry Typhoon,raspberry typhoon,17,NO
+REF-0026,Lotus Blossom,Red Salamander,red salamander,14,YES
+REF-0026,Lotus Blossom,Spring Dragon,spring dragon,13,YES
+REF-0026,Lotus Blossom,ST Group,st group,8,YES
+REF-0026,Lotus Blossom,Thrip,thrip,5,NO
+REF-0027,APT38,Alluring Pisces,alluring pisces,15,YES
+REF-0027,APT38,Andariel,andariel,8,NO
+REF-0027,APT38,AppleJeus,applejeus,9,YES
+REF-0027,APT38,Appleworm,appleworm,9,YES
+REF-0027,APT38,APT 38,apt 38,6,YES
+REF-0027,APT38,APT-C-26,apt-c-26,8,YES
+REF-0027,APT38,APT38,apt38,5,YES
+REF-0027,APT38,ATK117,atk117,6,YES
+REF-0027,APT38,ATK3,atk3,4,YES
+REF-0027,APT38,BeagleBoyz,beagleboyz,10,YES
+REF-0027,APT38,Black Artemis,black artemis,13,YES
+REF-0027,APT38,Bluenoroff,bluenoroff,10,YES
+REF-0027,APT38,Bureau 121,bureau 121,10,YES
+REF-0027,APT38,CageyChameleon,cageychameleon,14,YES
+REF-0027,APT38,Citrine Sleet,citrine sleet,13,YES
+REF-0027,APT38,COPERNICIUM,copernicium,11,YES
+REF-0027,APT38,COVELLITE,covellite,9,YES
+REF-0027,APT38,CryptoCore,cryptocore,10,NO
+REF-0027,APT38,Dark Seoul,dark seoul,10,YES
+REF-0027,APT38,DEV-0139,dev-0139,8,YES
+REF-0027,APT38,DEV-1222,dev-1222,8,YES
+REF-0027,APT38,Diamond Sleet,diamond sleet,13,YES
+REF-0027,APT38,Genie Spider,genie spider,12,YES
+REF-0027,APT38,Gleaming Pisces,gleaming pisces,15,YES
+REF-0027,APT38,Group 77,group 77,8,YES
+REF-0027,APT38,Guardians of Peace,guardians of peace,18,YES
+REF-0027,APT38,Hastati Group,hastati group,13,YES
+REF-0027,APT38,HIDDEN COBRA,hidden cobra,12,YES
+REF-0027,APT38,Labyrinth Chollima,labyrinth chollima,18,YES
+REF-0027,APT38,Lazarus,lazarus,7,YES
+REF-0027,APT38,Lazarus Group,lazarus group,13,YES
+REF-0027,APT38,Moonstone Sleet,moonstone sleet,15,YES
+REF-0027,APT38,NewRomanic Cyber Army Team,newromanic cyber army team,26,YES
+REF-0027,APT38,NICKEL ACADEMY,nickel academy,14,YES
+REF-0027,APT38,NICKEL GLADSTONE,nickel gladstone,16,YES
+REF-0027,APT38,Operation AppleJeus,operation applejeus,19,YES
+REF-0027,APT38,Operation DarkSeoul,operation darkseoul,19,YES
+REF-0027,APT38,Operation GhostSecret,operation ghostsecret,21,YES
+REF-0027,APT38,Operation Troy,operation troy,14,YES
+REF-0027,APT38,Sapphire Sleet,sapphire sleet,14,NO
+REF-0027,APT38,Stardust Chollima,stardust chollima,17,NO
+REF-0027,APT38,Storm-1789,storm-1789,10,YES
+REF-0027,APT38,Subgroup: Bluenoroff,subgroup: bluenoroff,20,YES
+REF-0027,APT38,TA404,ta404,5,YES
+REF-0027,APT38,UNC1069,unc1069,7,NO
+REF-0027,APT38,UNC1720,unc1720,7,YES
+REF-0027,APT38,UNC4736,unc4736,7,YES
+REF-0027,APT38,Unit 121,unit 121,8,YES
+REF-0027,APT38,Whois Hacking Team,whois hacking team,18,YES
+REF-0027,APT38,ZINC,zinc,4,YES
+REF-0028,Poseidon Group,Poseidon Group,poseidon group,14,YES
+REF-0029,Sandworm Team,APT44,apt44,5,NO
+REF-0029,Sandworm Team,BE2,be2,3,NO
+REF-0029,Sandworm Team,BlackEnergy (Group),blackenergy (group),19,YES
+REF-0029,Sandworm Team,BlackEnergy Lite,blackenergy lite,16,NO
+REF-0029,Sandworm Team,Blue Echidna,blue echidna,12,NO
+REF-0029,Sandworm Team,ELECTRUM,electrum,8,YES
+REF-0029,Sandworm Team,FROZENBARENTS,frozenbarents,13,YES
+REF-0029,Sandworm Team,IRIDIUM,iridium,7,NO
+REF-0029,Sandworm Team,IRON VIKING,iron viking,11,YES
+REF-0029,Sandworm Team,PHANTOM,phantom,7,NO
+REF-0029,Sandworm Team,Quedagh,quedagh,7,YES
+REF-0029,Sandworm Team,Sandworm,sandworm,8,NO
+REF-0029,Sandworm Team,SANDWORM RELIC,sandworm relic,14,YES
+REF-0029,Sandworm Team,Sandworm Team,sandworm team,13,YES
+REF-0029,Sandworm Team,Seashell Blizzard,seashell blizzard,17,NO
+REF-0029,Sandworm Team,TeleBots,telebots,8,YES
+REF-0029,Sandworm Team,TEMP.Noble,temp.noble,10,YES
+REF-0029,Sandworm Team,UAC-0082,uac-0082,8,YES
+REF-0029,Sandworm Team,UAC-0113,uac-0113,8,NO
+REF-0029,Sandworm Team,UAC-0145,uac-0145,8,YES
+REF-0029,Sandworm Team,VOODOO BEAR,voodoo bear,11,NO
+REF-0030,Dragonfly,ALLANITE,allanite,8,NO
+REF-0030,Dragonfly,ATK6,atk6,4,YES
+REF-0030,Dragonfly,BERSERK BEAR,berserk bear,12,YES
+REF-0030,Dragonfly,Blue Kraken,blue kraken,11,YES
+REF-0030,Dragonfly,BROMINE,bromine,7,YES
+REF-0030,Dragonfly,CASTLE,castle,6,YES
+REF-0030,Dragonfly,Crouching Yeti,crouching yeti,14,YES
+REF-0030,Dragonfly,Dragonfly,dragonfly,9,YES
+REF-0030,Dragonfly,DYMALLOY,dymalloy,8,YES
+REF-0030,Dragonfly,ENERGETIC BEAR,energetic bear,14,YES
+REF-0030,Dragonfly,Ghost Blizzard,ghost blizzard,14,YES
+REF-0030,Dragonfly,Group 24,group 24,8,YES
+REF-0030,Dragonfly,Havex,havex,5,YES
+REF-0030,Dragonfly,IRON LIBERTY,iron liberty,12,YES
+REF-0030,Dragonfly,ITG15,itg15,5,YES
+REF-0030,Dragonfly,Koala Team,koala team,10,YES
+REF-0030,Dragonfly,TEMP.Isotope,temp.isotope,12,YES
+REF-0030,Dragonfly,TG-4192,tg-4192,7,YES
+REF-0031,GCMAN,GCMAN,gcman,5,YES
+REF-0032,FIN6,ATK88,atk88,5,YES
+REF-0032,FIN6,Camouflage Tempest,camouflage tempest,18,YES
+REF-0032,FIN6,FIN6,fin6,4,YES
+REF-0032,FIN6,GOLD FRANKLIN,gold franklin,13,YES
+REF-0032,FIN6,ITG08,itg08,5,YES
+REF-0032,FIN6,MageCart Group 6,magecart group 6,16,YES
+REF-0032,FIN6,SKELETON SPIDER,skeleton spider,15,YES
+REF-0032,FIN6,SQUID COMET,squid comet,11,YES
+REF-0032,FIN6,Storm-0538,storm-0538,10,YES
+REF-0032,FIN6,TA4557,ta4557,6,YES
+REF-0032,FIN6,TAAL,taal,4,YES
+REF-0032,FIN6,White Giant,white giant,11,YES
+REF-0033,Stealth Falcon,FruityArmor,fruityarmor,11,YES
+REF-0033,Stealth Falcon,Stealth Falcon,stealth falcon,14,YES
+REF-0034,Suckfly,APT22,apt22,5,YES
+REF-0034,Suckfly,BRONZE OLIVE,bronze olive,12,YES
+REF-0034,Suckfly,Group 46,group 46,8,YES
+REF-0034,Suckfly,Suckfly,suckfly,7,YES
+REF-0035,Patchwork,APT-C-09,apt-c-09,8,YES
+REF-0035,Patchwork,APT-C-35,apt-c-35,8,YES
+REF-0035,Patchwork,ATK11,atk11,5,YES
+REF-0035,Patchwork,Chinastrats,chinastrats,11,YES
+REF-0035,Patchwork,Donot Team,donot team,10,YES
+REF-0035,Patchwork,Dropping Elephant,dropping elephant,17,YES
+REF-0035,Patchwork,Hangover Group,hangover group,14,YES
+REF-0035,Patchwork,MONSOON,monsoon,7,YES
+REF-0035,Patchwork,OPERATION HANGOVER,operation hangover,18,YES
+REF-0035,Patchwork,Orange Athos,orange athos,12,YES
+REF-0035,Patchwork,Orange Kala,orange kala,11,YES
+REF-0035,Patchwork,Patchwork,patchwork,9,YES
+REF-0035,Patchwork,QUILTED TIGER,quilted tiger,13,YES
+REF-0035,Patchwork,Sarit,sarit,5,YES
+REF-0035,Patchwork,SectorE02,sectore02,9,YES
+REF-0035,Patchwork,Thirsty Gemini,thirsty gemini,14,YES
+REF-0035,Patchwork,VICEROY TIGER,viceroy tiger,13,YES
+REF-0035,Patchwork,ZINC EMERSON,zinc emerson,12,YES
+REF-0036,Strider,Project Sauron,project sauron,14,YES
+REF-0036,Strider,ProjectSauron,projectsauron,13,YES
+REF-0036,Strider,Sauron,sauron,6,YES
+REF-0036,Strider,Strider,strider,7,YES
+REF-0037,Group5,Group5,group5,6,YES
+REF-0038,APT41,Amoeba,amoeba,6,YES
+REF-0038,APT41,APT41,apt41,5,YES
+REF-0038,APT41,BARIUM,barium,6,YES
+REF-0038,APT41,Blackfly,blackfly,8,YES
+REF-0038,APT41,Brass Typhoon,brass typhoon,13,YES
+REF-0038,APT41,BRONZE ATLAS,bronze atlas,12,YES
+REF-0038,APT41,BRONZE EXPORT,bronze export,13,YES
+REF-0038,APT41,Double Dragon,double dragon,13,YES
+REF-0038,APT41,Earth Baku,earth baku,10,YES
+REF-0038,APT41,Grayfly,grayfly,7,YES
+REF-0038,APT41,HOODOO,hoodoo,6,YES
+REF-0038,APT41,LEAD,lead,4,YES
+REF-0038,APT41,Leopard Typhoon,leopard typhoon,15,YES
+REF-0038,APT41,Red Kelpie,red kelpie,10,YES
+REF-0038,APT41,SPIRE CASTLE,spire castle,12,YES
+REF-0038,APT41,TA415,ta415,5,YES
+REF-0038,APT41,TG-2633,tg-2633,7,YES
+REF-0038,APT41,WICKED PANDA,wicked panda,12,YES
+REF-0038,APT41,WICKED SPIDER,wicked spider,13,YES
+REF-0038,APT41,Winnti,winnti,6,YES
+REF-0038,APT41,Winnti Group,winnti group,12,YES
+REF-0039,menuPass,APT10,apt10,5,YES
+REF-0039,menuPass,ATK41,atk41,5,YES
+REF-0039,menuPass,BRONZE RIVERSIDE,bronze riverside,16,YES
+REF-0039,menuPass,Cicada,cicada,6,YES
+REF-0039,menuPass,Cloud Hopper,cloud hopper,12,YES
+REF-0039,menuPass,CVNX,cvnx,4,YES
+REF-0039,menuPass,Granite Taurus,granite taurus,14,YES
+REF-0039,menuPass,happyyongzi,happyyongzi,11,YES
+REF-0039,menuPass,HOGFISH,hogfish,7,YES
+REF-0039,menuPass,menuPass,menupass,8,YES
+REF-0039,menuPass,Menupass Team,menupass team,13,YES
+REF-0039,menuPass,POTASSIUM,potassium,9,YES
+REF-0039,menuPass,Purple Typhoon,purple typhoon,14,YES
+REF-0039,menuPass,Red Apollo,red apollo,10,YES
+REF-0039,menuPass,STONE PANDA,stone panda,11,YES
+REF-0039,menuPass,TA429,ta429,5,YES
+REF-0040,Gamaredon Group,ACTINIUM,actinium,8,YES
+REF-0040,Gamaredon Group,Aqua Blizzard,aqua blizzard,13,YES
+REF-0040,Gamaredon Group,Armageddon,armageddon,10,YES
+REF-0040,Gamaredon Group,Blue Otso,blue otso,9,YES
+REF-0040,Gamaredon Group,BlueAlpha,bluealpha,9,YES
+REF-0040,Gamaredon Group,DEV-0157,dev-0157,8,YES
+REF-0040,Gamaredon Group,Gamaredon,gamaredon,9,YES
+REF-0040,Gamaredon Group,Gamaredon Group,gamaredon group,15,YES
+REF-0040,Gamaredon Group,IRON TILDEN,iron tilden,11,YES
+REF-0040,Gamaredon Group,NastyShrew,nastyshrew,10,YES
+REF-0040,Gamaredon Group,PRIMITIVE BEAR,primitive bear,14,YES
+REF-0040,Gamaredon Group,SectorC08,sectorc08,9,YES
+REF-0040,Gamaredon Group,Shuckworm,shuckworm,9,YES
+REF-0040,Gamaredon Group,Trident Ursa,trident ursa,12,YES
+REF-0040,Gamaredon Group,UAC-0010,uac-0010,8,YES
+REF-0040,Gamaredon Group,UNC530,unc530,6,YES
+REF-0040,Gamaredon Group,Winterflounder,winterflounder,14,YES
+REF-0041,RTM,RTM,rtm,3,YES
+REF-0042,OilRig,APT 34,apt 34,6,YES
+REF-0042,OilRig,APT34,apt34,5,NO
+REF-0042,OilRig,ATK40,atk40,5,YES
+REF-0042,OilRig,COBALT GYPSY,cobalt gypsy,12,NO
+REF-0042,OilRig,Crambus,crambus,7,NO
+REF-0042,OilRig,Earth Simnavaz,earth simnavaz,14,YES
+REF-0042,OilRig,EUROPIUM,europium,8,NO
+REF-0042,OilRig,Evasive Serpens,evasive serpens,15,YES
+REF-0042,OilRig,Hazel Sandstorm,hazel sandstorm,15,NO
+REF-0042,OilRig,Helix Kitten,helix kitten,12,NO
+REF-0042,OilRig,IRN2,irn2,4,YES
+REF-0042,OilRig,ITG13,itg13,5,YES
+REF-0042,OilRig,OilRig,oilrig,6,NO
+REF-0042,OilRig,SOLAR ION,solar ion,9,YES
+REF-0042,OilRig,TA452,ta452,5,YES
+REF-0042,OilRig,Twisted Kitten,twisted kitten,14,YES
+REF-0043,APT32,APT 32,apt 32,6,YES
+REF-0043,APT32,APT-32,apt-32,6,YES
+REF-0043,APT32,APT-C-00,apt-c-00,8,YES
+REF-0043,APT32,APT32,apt32,5,YES
+REF-0043,APT32,ATK17,atk17,5,YES
+REF-0043,APT32,BISMUTH,bismuth,7,YES
+REF-0043,APT32,Canvas Cyclone,canvas cyclone,14,YES
+REF-0043,APT32,Cobalt Kitty,cobalt kitty,12,YES
+REF-0043,APT32,Ocean Buffalo,ocean buffalo,13,YES
+REF-0043,APT32,Ocean Lotus,ocean lotus,11,YES
+REF-0043,APT32,OceanLotus,oceanlotus,10,YES
+REF-0043,APT32,OceanLotus Group,oceanlotus group,16,YES
+REF-0043,APT32,POND LOACH,pond loach,10,YES
+REF-0043,APT32,Sea Lotus,sea lotus,9,YES
+REF-0043,APT32,SeaLotus,sealotus,8,YES
+REF-0043,APT32,TIN WOODLAWN,tin woodlawn,12,YES
+REF-0044,FIN10,FIN10,fin10,5,YES
+REF-0045,CopyKittens,CopyKittens,copykittens,11,YES
+REF-0045,CopyKittens,Slayer Kitten,slayer kitten,13,YES
+REF-0046,FIN5,FIN5,fin5,4,YES
+REF-0047,Sowbug,Sowbug,sowbug,6,YES
+REF-0048,NEODYMIUM,NEODYMIUM,neodymium,9,YES
+REF-0049,PROMETHIUM,APT-C-41,apt-c-41,8,YES
+REF-0049,PROMETHIUM,PROMETHIUM,promethium,10,YES
+REF-0049,PROMETHIUM,StrongPity,strongpity,10,YES
+REF-0050,Magic Hound,Agent Serpens,agent serpens,13,YES
+REF-0050,Magic Hound,APT35,apt35,5,NO
+REF-0050,Magic Hound,Charming Kitten,charming kitten,15,NO
+REF-0050,Magic Hound,COBALT ILLUSION,cobalt illusion,15,YES
+REF-0050,Magic Hound,COBALT MIRAGE,cobalt mirage,13,YES
+REF-0050,Magic Hound,ITG18,itg18,5,YES
+REF-0050,Magic Hound,Magic Hound,magic hound,11,YES
+REF-0050,Magic Hound,Mint Sandstorm,mint sandstorm,14,NO
+REF-0050,Magic Hound,Newscaster,newscaster,10,NO
+REF-0050,Magic Hound,Newscaster Team,newscaster team,15,YES
+REF-0050,Magic Hound,Parastoo,parastoo,8,NO
+REF-0050,Magic Hound,Phosphorus,phosphorus,10,NO
+REF-0050,Magic Hound,RICH ION,rich ion,8,YES
+REF-0050,Magic Hound,TA453,ta453,5,YES
+REF-0050,Magic Hound,TunnelVision,tunnelvision,12,YES
+REF-0051,BRONZE BUTLER,BRONZE BUTLER,bronze butler,13,YES
+REF-0051,BRONZE BUTLER,Nian,nian,4,YES
+REF-0051,BRONZE BUTLER,PLA Unit 61419,pla unit 61419,14,YES
+REF-0051,BRONZE BUTLER,REDBALDKNIGHT,redbaldknight,13,YES
+REF-0051,BRONZE BUTLER,STALKER PANDA,stalker panda,13,YES
+REF-0051,BRONZE BUTLER,Stalker Taurus,stalker taurus,14,YES
+REF-0051,BRONZE BUTLER,Swirl Typhoon,swirl typhoon,13,YES
+REF-0051,BRONZE BUTLER,TEMP.Tick,temp.tick,9,YES
+REF-0051,BRONZE BUTLER,Tick,tick,4,YES
+REF-0051,BRONZE BUTLER,TICK CASTLE,tick castle,11,YES
+REF-0052,FIN8,ATK113,atk113,6,YES
+REF-0052,FIN8,FIN8,fin8,4,YES
+REF-0052,FIN8,PUNCH COMET,punch comet,11,YES
+REF-0052,FIN8,Syssphinx,syssphinx,9,YES
+REF-0053,TA459,TA459,ta459,5,YES
+REF-0054,BlackOasis,BlackOasis,blackoasis,10,YES
+REF-0055,APT33,APT 33,apt 33,6,YES
+REF-0055,APT33,APT33,apt33,5,YES
+REF-0055,APT33,ATK35,atk35,5,YES
+REF-0055,APT33,BLEAK ION,bleak ion,9,YES
+REF-0055,APT33,COBALT TRINITY,cobalt trinity,14,YES
+REF-0055,APT33,Elfin,elfin,5,YES
+REF-0055,APT33,HOLMIUM,holmium,7,YES
+REF-0055,APT33,MAGNALLIUM,magnallium,10,YES
+REF-0055,APT33,Peach Sandstorm,peach sandstorm,15,YES
+REF-0055,APT33,Refined Kitten,refined kitten,14,YES
+REF-0055,APT33,TA451,ta451,5,YES
+REF-0056,Leviathan,APT40,apt40,5,YES
+REF-0056,Leviathan,ATK29,atk29,5,YES
+REF-0056,Leviathan,BRONZE MOHAWK,bronze mohawk,13,YES
+REF-0056,Leviathan,Feverdream,feverdream,10,YES
+REF-0056,Leviathan,GADOLINIUM,gadolinium,10,YES
+REF-0056,Leviathan,Gingham Typhoon,gingham typhoon,15,YES
+REF-0056,Leviathan,ISLAND CASTLE,island castle,13,YES
+REF-0056,Leviathan,ISLANDDREAMS,islanddreams,12,YES
+REF-0056,Leviathan,ITG09,itg09,5,YES
+REF-0056,Leviathan,JJDoor,jjdoor,6,YES
+REF-0056,Leviathan,KRYPTONITE PANDA,kryptonite panda,16,YES
+REF-0056,Leviathan,Leviathan,leviathan,9,YES
+REF-0056,Leviathan,MUDCARP,mudcarp,7,YES
+REF-0056,Leviathan,Red Ladon,red ladon,9,YES
+REF-0056,Leviathan,TA423,ta423,5,YES
+REF-0056,Leviathan,TEMP.Jumper,temp.jumper,11,YES
+REF-0056,Leviathan,TEMP.Periscope,temp.periscope,14,YES
+REF-0057,Elderwood,Beijing Group,beijing group,13,YES
+REF-0057,Elderwood,Elderwood,elderwood,9,YES
+REF-0057,Elderwood,Elderwood Gang,elderwood gang,14,YES
+REF-0057,Elderwood,SIG22,sig22,5,YES
+REF-0057,Elderwood,SNEAKY PANDA,sneaky panda,12,YES
+REF-0058,APT37,APT 37,apt 37,6,YES
+REF-0058,APT37,APT-C-28,apt-c-28,8,YES
+REF-0058,APT37,APT37,apt37,5,YES
+REF-0058,APT37,ATK4,atk4,4,YES
+REF-0058,APT37,Group 123,group 123,9,YES
+REF-0058,APT37,Group123,group123,8,YES
+REF-0058,APT37,InkySquid,inkysquid,9,YES
+REF-0058,APT37,Moldy Pisces,moldy pisces,12,YES
+REF-0058,APT37,Operation Daybreak,operation daybreak,18,YES
+REF-0058,APT37,Operation Erebus,operation erebus,16,YES
+REF-0058,APT37,PLAIN NEPTUNE,plain neptune,13,YES
+REF-0058,APT37,Reaper,reaper,6,YES
+REF-0058,APT37,Reaper Group,reaper group,12,YES
+REF-0058,APT37,Red Eyes,red eyes,8,YES
+REF-0058,APT37,Ricochet Chollima,ricochet chollima,17,YES
+REF-0058,APT37,ScarCruft,scarcruft,9,YES
+REF-0058,APT37,TEMP.Reaper,temp.reaper,11,YES
+REF-0058,APT37,Venus 121,venus 121,9,YES
+REF-0059,PLATINUM,ATK33,atk33,5,YES
+REF-0059,PLATINUM,PLATINUM,platinum,8,YES
+REF-0059,PLATINUM,TwoForOne,twoforone,9,YES
+REF-0060,MuddyWater,ATK51,atk51,5,YES
+REF-0060,MuddyWater,Boggy Serpens,boggy serpens,13,YES
+REF-0060,MuddyWater,COBALT ULSTER,cobalt ulster,13,YES
+REF-0060,MuddyWater,Earth Vetala,earth vetala,12,YES
+REF-0060,MuddyWater,Mango Sandstorm,mango sandstorm,15,YES
+REF-0060,MuddyWater,MERCURY,mercury,7,YES
+REF-0060,MuddyWater,MUDDY ION,muddy ion,9,YES
+REF-0060,MuddyWater,MUDDYCOAST,muddycoast,10,YES
+REF-0060,MuddyWater,MuddyKrill,muddykrill,10,YES
+REF-0060,MuddyWater,MuddyWater,muddywater,10,YES
+REF-0060,MuddyWater,Seedworm,seedworm,8,YES
+REF-0060,MuddyWater,Static Kitten,static kitten,13,YES
+REF-0060,MuddyWater,TA450,ta450,5,YES
+REF-0060,MuddyWater,TEMP.Zagros,temp.zagros,11,YES
+REF-0061,Dark Caracal,Dark Caracal,dark caracal,12,YES
+REF-0062,Orangeworm,Orangeworm,orangeworm,10,YES
+REF-0063,Rancor,RANCOR,rancor,6,YES
+REF-0063,Rancor,Rancor group,rancor group,12,YES
+REF-0063,Rancor,Rancor Taurus,rancor taurus,13,YES
+REF-0064,Thrip,Thrip,thrip,5,NO
+REF-0065,Leafminer,LeafMiner,leafminer,9,YES
+REF-0065,Leafminer,RASPITE,raspite,7,YES
+REF-0066,Gorgon Group,ATK92,atk92,5,YES
+REF-0066,Gorgon Group,Gorgon Group,gorgon group,12,YES
+REF-0066,Gorgon Group,Pasty Gemini,pasty gemini,12,YES
+REF-0066,Gorgon Group,Subaat,subaat,6,YES
+REF-0066,Gorgon Group,The Gorgon Group,the gorgon group,16,YES
+REF-0067,DarkHydrus,DarkHydrus,darkhydrus,10,YES
+REF-0067,DarkHydrus,LazyMeerkat,lazymeerkat,11,YES
+REF-0067,DarkHydrus,Obscure Serpens,obscure serpens,15,YES
+REF-0068,Cobalt Group,Cobalt,cobalt,6,YES
+REF-0068,Cobalt Group,Cobalt Gang,cobalt gang,11,YES
+REF-0068,Cobalt Group,Cobalt Group,cobalt group,12,YES
+REF-0068,Cobalt Group,COBALT SPIDER,cobalt spider,13,YES
+REF-0068,Cobalt Group,GOLD KINGSWOOD,gold kingswood,14,YES
+REF-0068,Cobalt Group,Mule Libra,mule libra,10,YES
+REF-0069,Tropic Trooper,APT23,apt23,5,YES
+REF-0069,Tropic Trooper,BRONZE HOBART,bronze hobart,13,YES
+REF-0069,Tropic Trooper,Earth Centaur,earth centaur,13,YES
+REF-0069,Tropic Trooper,KeyBoy,keyboy,6,YES
+REF-0069,Tropic Trooper,PIRATE PANDA,pirate panda,12,YES
+REF-0069,Tropic Trooper,Red Orthrus,red orthrus,11,YES
+REF-0069,Tropic Trooper,Tropic Trooper,tropic trooper,14,YES
+REF-0070,SilverTerrier,SilverTerrier,silverterrier,13,YES
+REF-0071,Gallmaker,Gallmaker,gallmaker,9,YES
+REF-0072,FIN4,FIN4,fin4,4,YES
+REF-0072,FIN4,WOLF SPIDER,wolf spider,11,YES
+REF-0073,APT39,APT39,apt39,5,YES
+REF-0073,APT39,Burgundy Sandstorm,burgundy sandstorm,18,YES
+REF-0073,APT39,Chafer,chafer,6,YES
+REF-0073,APT39,CINDER ION,cinder ion,10,YES
+REF-0073,APT39,COBALT HICKMAN,cobalt hickman,14,YES
+REF-0073,APT39,ITG07,itg07,5,YES
+REF-0073,APT39,Radio Serpens,radio serpens,13,YES
+REF-0073,APT39,REMIX KITTEN,remix kitten,12,YES
+REF-0073,APT39,TA454,ta454,5,YES
+REF-0074,TEMP.Veles,ATK91,atk91,5,YES
+REF-0074,TEMP.Veles,TEMP.Veles,temp.veles,10,YES
+REF-0074,TEMP.Veles,XENOTIME,xenotime,8,YES
+REF-0075,The White Company,The White Company,the white company,17,YES
+REF-0076,WIRTE,Ashen Lepus,ashen lepus,11,YES
+REF-0076,WIRTE,WIRTE,wirte,5,YES
+REF-0077,Silence,Silence,silence,7,YES
+REF-0077,Silence,Silence group,silence group,13,YES
+REF-0077,Silence,WHISPER SPIDER,whisper spider,14,YES
+REF-0078,TA505,ATK103,atk103,6,YES
+REF-0078,TA505,CHIMBORAZO,chimborazo,10,YES
+REF-0078,TA505,DEV-0950,dev-0950,8,NO
+REF-0078,TA505,Dudear,dudear,6,YES
+REF-0078,TA505,FIN11,fin11,5,NO
+REF-0078,TA505,GOLD TAHOE,gold tahoe,10,YES
+REF-0078,TA505,GRACEFUL SPIDER,graceful spider,15,YES
+REF-0078,TA505,Hive0065,hive0065,8,YES
+REF-0078,TA505,Lace Tempest,lace tempest,12,NO
+REF-0078,TA505,MONTY SPIDER,monty spider,12,NO
+REF-0078,TA505,SectorJ04,sectorj04,9,YES
+REF-0078,TA505,SectorJ04 Group,sectorj04 group,15,YES
+REF-0078,TA505,Spandex Tempest,spandex tempest,15,NO
+REF-0078,TA505,TA505,ta505,5,NO
+REF-0079,GALLIUM,Alloy Taurus,alloy taurus,12,YES
+REF-0079,GALLIUM,GALLIUM,gallium,7,NO
+REF-0079,GALLIUM,Granite Typhoon,granite typhoon,15,YES
+REF-0079,GALLIUM,Operation Soft Cell,operation soft cell,19,NO
+REF-0079,GALLIUM,PHANTOM PANDA,phantom panda,13,YES
+REF-0079,GALLIUM,Red Dev 4,red dev 4,9,YES
+REF-0080,Kimsuky,APT43,apt43,5,NO
+REF-0080,Kimsuky,Black Banshee,black banshee,13,YES
+REF-0080,Kimsuky,Earth Kumiho,earth kumiho,12,YES
+REF-0080,Kimsuky,Emerald Sleet,emerald sleet,13,YES
+REF-0080,Kimsuky,Greendinosa,greendinosa,11,YES
+REF-0080,Kimsuky,Kimsuky,kimsuky,7,YES
+REF-0080,Kimsuky,Operation Stolen Pencil,operation stolen pencil,23,YES
+REF-0080,Kimsuky,PatheticSlug,patheticslug,12,YES
+REF-0080,Kimsuky,RGB-D5,rgb-d5,6,YES
+REF-0080,Kimsuky,Sparkling Pisces,sparkling pisces,16,YES
+REF-0080,Kimsuky,Springtail,springtail,10,YES
+REF-0080,Kimsuky,TA427,ta427,5,YES
+REF-0080,Kimsuky,THALLIUM,thallium,8,YES
+REF-0080,Kimsuky,Velvet Chollima,velvet chollima,15,YES
+REF-0081,Machete,APT-C-43,apt-c-43,8,YES
+REF-0081,Machete,El Machete,el machete,10,YES
+REF-0081,Machete,Machete,machete,7,YES
+REF-0081,Machete,machete-apt,machete-apt,11,YES
+REF-0082,BlackTech,BlackTech,blacktech,9,YES
+REF-0082,BlackTech,Canary Typhoon,canary typhoon,14,YES
+REF-0082,BlackTech,CAVERN CASTLE,cavern castle,13,YES
+REF-0082,BlackTech,CIRCUIT PANDA,circuit panda,13,YES
+REF-0082,BlackTech,Earth Hundun,earth hundun,12,YES
+REF-0082,BlackTech,HUAPI,huapi,5,YES
+REF-0082,BlackTech,Manga Taurus,manga taurus,12,YES
+REF-0082,BlackTech,Mobwork,mobwork,7,YES
+REF-0082,BlackTech,Palmerworm,palmerworm,10,YES
+REF-0082,BlackTech,Red Djinn,red djinn,9,YES
+REF-0082,BlackTech,T-APT-03,t-apt-03,8,YES
+REF-0082,BlackTech,Temp.Overboard,temp.overboard,14,YES
+REF-0083,APT-C-36,AguilaCiega,aguilaciega,11,YES
+REF-0083,APT-C-36,APT-C-36,apt-c-36,8,YES
+REF-0083,APT-C-36,APT-Q-98,apt-q-98,8,YES
+REF-0083,APT-C-36,Blind Eagle,blind eagle,11,YES
+REF-0083,APT-C-36,TAG-144,tag-144,7,YES
+REF-0084,Inception,ATK116,atk116,6,YES
+REF-0084,Inception,Blue Odin,blue odin,9,YES
+REF-0084,Inception,Clean Ursa,clean ursa,10,YES
+REF-0084,Inception,Cloud Atlas,cloud atlas,11,YES
+REF-0084,Inception,Inception,inception,9,YES
+REF-0084,Inception,Inception Framework,inception framework,19,YES
+REF-0084,Inception,OXYGEN,oxygen,6,YES
+REF-0085,Wizard Spider,DEV-0193,dev-0193,8,YES
+REF-0085,Wizard Spider,DEV-0237,dev-0237,8,YES
+REF-0085,Wizard Spider,FIN12,fin12,5,YES
+REF-0085,Wizard Spider,GOLD BLACKBURN,gold blackburn,14,YES
+REF-0085,Wizard Spider,GOLD ULRICK,gold ulrick,11,YES
+REF-0085,Wizard Spider,GRIM SPIDER,grim spider,11,YES
+REF-0085,Wizard Spider,ITG23,itg23,5,YES
+REF-0085,Wizard Spider,Periwinkle Tempest,periwinkle tempest,18,YES
+REF-0085,Wizard Spider,Pistachio Tempest,pistachio tempest,17,YES
+REF-0085,Wizard Spider,Storm-0193,storm-0193,10,YES
+REF-0085,Wizard Spider,Storm-0230,storm-0230,10,YES
+REF-0085,Wizard Spider,TEMP.MixMaster,temp.mixmaster,14,YES
+REF-0085,Wizard Spider,Trickbot LLC,trickbot llc,12,YES
+REF-0085,Wizard Spider,UNC1878,unc1878,7,YES
+REF-0085,Wizard Spider,UNC2053,unc2053,7,YES
+REF-0085,Wizard Spider,WIZARD SPIDER,wizard spider,13,YES
+REF-0086,Mofang,BRONZE WALKER,bronze walker,13,YES
+REF-0086,Mofang,Mofang,mofang,6,YES
+REF-0086,Mofang,Superman,superman,8,YES
+REF-0087,DarkVishnya,DarkVishnya,darkvishnya,11,YES
+REF-0088,Rocke,Aged Libra,aged libra,10,YES
+REF-0088,Rocke,Rocke,rocke,5,YES
+REF-0089,Whitefly,Whitefly,whitefly,8,YES
+REF-0090,Blue Mockingbird,Blue Mockingbird,blue mockingbird,16,YES
+REF-0091,Windshift,Bahamut,bahamut,7,YES
+REF-0091,Windshift,WindShift,windshift,9,YES
+REF-0091,Windshift,Windy Phoenix,windy phoenix,13,YES
+REF-0092,Chimera,Chimera,chimera,7,YES
+REF-0093,GOLD SOUTHFIELD,GOLD SOUTHFIELD,gold southfield,15,YES
+REF-0093,GOLD SOUTHFIELD,PINCHY SPIDER,pinchy spider,13,YES
+REF-0094,Fox Kitten,Fox Kitten,fox kitten,10,YES
+REF-0094,Fox Kitten,Lemon Sandstorm,lemon sandstorm,15,YES
+REF-0094,Fox Kitten,PARISITE,parisite,8,YES
+REF-0094,Fox Kitten,PIONEER KITTEN,pioneer kitten,14,YES
+REF-0094,Fox Kitten,PioneerKitten,pioneerkitten,13,YES
+REF-0094,Fox Kitten,RUBIDIUM,rubidium,8,YES
+REF-0094,Fox Kitten,UNC757,unc757,6,YES
+REF-0095,Indrik Spider,DEV-0243,dev-0243,8,YES
+REF-0095,Indrik Spider,Evil Corp,evil corp,9,YES
+REF-0095,Indrik Spider,EvilCorp,evilcorp,8,YES
+REF-0095,Indrik Spider,GOLD DRAKE,gold drake,10,YES
+REF-0095,Indrik Spider,INDRIK SPIDER,indrik spider,13,YES
+REF-0095,Indrik Spider,Manatee Tempest,manatee tempest,15,YES
+REF-0095,Indrik Spider,UNC2165,unc2165,7,YES
+REF-0096,Evilnum,DeathStalker,deathstalker,12,YES
+REF-0096,Evilnum,Evilnum,evilnum,7,YES
+REF-0096,Evilnum,Jointworm,jointworm,9,YES
+REF-0096,Evilnum,KNOCKOUT SPIDER,knockout spider,15,YES
+REF-0096,Evilnum,TA4563,ta4563,6,YES
+REF-0097,Sidewinder,APT-C-17,apt-c-17,8,YES
+REF-0097,Sidewinder,Rattlesnake,rattlesnake,11,YES
+REF-0097,Sidewinder,RAZOR TIGER,razor tiger,11,YES
+REF-0097,Sidewinder,SideWinder,sidewinder,10,YES
+REF-0097,Sidewinder,T-APT-04,t-apt-04,8,YES
+REF-0098,Silent Librarian,COBALT DICKENS,cobalt dickens,14,YES
+REF-0098,Silent Librarian,Mabna Institute,mabna institute,15,YES
+REF-0098,Silent Librarian,Mabna Institute Group,mabna institute group,21,YES
+REF-0098,Silent Librarian,Silent Librarian,silent librarian,16,YES
+REF-0098,Silent Librarian,TA407,ta407,5,YES
+REF-0098,Silent Librarian,TA4900,ta4900,6,YES
+REF-0098,Silent Librarian,Yellow Nabu,yellow nabu,11,YES
+REF-0099,Volatile Cedar,DeftTorero,defttorero,10,YES
+REF-0099,Volatile Cedar,Lebanese Cedar,lebanese cedar,14,YES
+REF-0099,Volatile Cedar,Volatile Cedar,volatile cedar,14,NO
+REF-0100,Windigo,Windigo,windigo,7,YES
+REF-0101,HAFNIUM,ATK233,atk233,6,YES
+REF-0101,HAFNIUM,HAFNIUM,hafnium,7,YES
+REF-0101,HAFNIUM,MURKY PANDA,murky panda,11,YES
+REF-0101,HAFNIUM,Operation Exchange Marauder,operation exchange marauder,27,YES
+REF-0101,HAFNIUM,Red Dev 13,red dev 13,10,YES
+REF-0101,HAFNIUM,Silk Typhoon,silk typhoon,12,YES
+REF-0101,HAFNIUM,timmy,timmy,5,YES
+REF-0102,Higaisa,Higaisa,higaisa,7,YES
+REF-0103,TA551,ATK236,atk236,6,YES
+REF-0103,TA551,GOLD CABIN,gold cabin,10,YES
+REF-0103,TA551,Monster Libra,monster libra,13,YES
+REF-0103,TA551,Shakthak,shakthak,8,YES
+REF-0103,TA551,Shathak,shathak,7,YES
+REF-0103,TA551,TA551,ta551,5,YES
+REF-0104,ZIRCONIUM,APT31,apt31,5,YES
+REF-0104,ZIRCONIUM,BRONZE VINEWOOD,bronze vinewood,15,YES
+REF-0104,ZIRCONIUM,Chameleon,chameleon,9,YES
+REF-0104,ZIRCONIUM,JUDGMENT PANDA,judgment panda,14,YES
+REF-0104,ZIRCONIUM,Red keres,red keres,9,YES
+REF-0104,ZIRCONIUM,TA412,ta412,5,YES
+REF-0104,ZIRCONIUM,TIDE CASTLE,tide castle,11,YES
+REF-0104,ZIRCONIUM,Violet Typhoon,violet typhoon,14,YES
+REF-0104,ZIRCONIUM,WebFans,webfans,7,YES
+REF-0104,ZIRCONIUM,ZIRCONIUM,zirconium,9,YES
+REF-0105,LuminousMoth,BASIN,basin,5,YES
+REF-0105,LuminousMoth,BASIN CASTLE,basin castle,12,YES
+REF-0105,LuminousMoth,BRONZE PRESIDENT,bronze president,16,YES
+REF-0105,LuminousMoth,CAMARO DRAGON,camaro dragon,13,YES
+REF-0105,LuminousMoth,ClumsyToad,clumsytoad,10,YES
+REF-0105,LuminousMoth,EARTH PRETA,earth preta,11,YES
+REF-0105,LuminousMoth,FIREANT,fireant,7,YES
+REF-0105,LuminousMoth,HIVE0154,hive0154,8,YES
+REF-0105,LuminousMoth,HoneyMyte,honeymyte,9,YES
+REF-0105,LuminousMoth,LUMINOUS MOTH,luminous moth,13,YES
+REF-0105,LuminousMoth,LuminousMoth,luminousmoth,12,YES
+REF-0105,LuminousMoth,MUSTANG PANDA,mustang panda,13,YES
+REF-0105,LuminousMoth,Polaris,polaris,7,YES
+REF-0105,LuminousMoth,Red Lich,red lich,8,YES
+REF-0105,LuminousMoth,RedDelta,reddelta,8,YES
+REF-0105,LuminousMoth,STATELY TAURUS,stately taurus,14,YES
+REF-0105,LuminousMoth,TA416,ta416,5,YES
+REF-0105,LuminousMoth,TANTALUM,tantalum,8,YES
+REF-0105,LuminousMoth,TEMP.HEX,temp.hex,8,YES
+REF-0105,LuminousMoth,TWILL TYPHOON,twill typhoon,13,YES
+REF-0105,LuminousMoth,UNC6384,unc6384,7,YES
+REF-0105,LuminousMoth,Vertigo Panda,vertigo panda,13,YES
+REF-0106,Ajax Security Team,Ajax Security Team,ajax security team,18,YES
+REF-0106,Ajax Security Team,AjaxSecurityTeam,ajaxsecurityteam,16,YES
+REF-0106,Ajax Security Team,AjaxTM,ajaxtm,6,YES
+REF-0106,Ajax Security Team,Flying Kitten,flying kitten,13,YES
+REF-0106,Ajax Security Team,Group 26,group 26,8,YES
+REF-0106,Ajax Security Team,Operation Saffron Rose,operation saffron rose,22,YES
+REF-0106,Ajax Security Team,Operation Woolen Goldfish,operation woolen goldfish,25,YES
+REF-0106,Ajax Security Team,Operation Woolen-Goldfish,operation woolen-goldfish,25,YES
+REF-0106,Ajax Security Team,Rocket Kitten,rocket kitten,13,YES
+REF-0106,Ajax Security Team,Saffron Rose,saffron rose,12,YES
+REF-0106,Ajax Security Team,SaffronRose,saffronrose,11,YES
+REF-0106,Ajax Security Team,Sayad,sayad,5,YES
+REF-0106,Ajax Security Team,TEMP.Beanie,temp.beanie,11,YES
+REF-0106,Ajax Security Team,Thamar Reservoir,thamar reservoir,16,YES
+REF-0106,Ajax Security Team,Timberworm,timberworm,10,YES
+REF-0107,Tonto Team,BRONZE HUNTLEY,bronze huntley,14,YES
+REF-0107,Tonto Team,CactusPete,cactuspete,10,YES
+REF-0107,Tonto Team,COPPER,copper,6,YES
+REF-0107,Tonto Team,Earth Akhlut,earth akhlut,12,YES
+REF-0107,Tonto Team,KARMA PANDA,karma panda,11,YES
+REF-0107,Tonto Team,LONE CASTLE,lone castle,11,YES
+REF-0107,Tonto Team,PLA Unit 65017,pla unit 65017,14,YES
+REF-0107,Tonto Team,Red Beifang,red beifang,11,YES
+REF-0107,Tonto Team,TAG-74,tag-74,6,YES
+REF-0107,Tonto Team,Tonto Team,tonto team,10,YES
+REF-0108,Nomadic Octopus,DustSquad,dustsquad,9,YES
+REF-0108,Nomadic Octopus,Nomadic Octopus,nomadic octopus,15,YES
+REF-0109,Transparent Tribe,APT 36,apt 36,6,YES
+REF-0109,Transparent Tribe,APT36,apt36,5,YES
+REF-0109,Transparent Tribe,C-Major,c-major,7,YES
+REF-0109,Transparent Tribe,COPPER FIELDSTONE,copper fieldstone,17,YES
+REF-0109,Transparent Tribe,Earth Karkaddan,earth karkaddan,15,YES
+REF-0109,Transparent Tribe,Green Havildar,green havildar,14,YES
+REF-0109,Transparent Tribe,Mythic Leopard,mythic leopard,14,YES
+REF-0109,Transparent Tribe,Operation C-Major,operation c-major,17,YES
+REF-0109,Transparent Tribe,ProjectM,projectm,8,YES
+REF-0109,Transparent Tribe,Storm-0156,storm-0156,10,YES
+REF-0109,Transparent Tribe,TMP.Lapis,tmp.lapis,9,YES
+REF-0109,Transparent Tribe,Transparent Tribe,transparent tribe,17,YES
+REF-0110,BackdoorDiplomacy,BackDip,backdip,7,YES
+REF-0110,BackdoorDiplomacy,BackdoorDiplomacy,backdoordiplomacy,17,YES
+REF-0110,BackdoorDiplomacy,CloudComputating,cloudcomputating,16,YES
+REF-0110,BackdoorDiplomacy,Quarian,quarian,7,YES
+REF-0111,IndigoZebra,IndigoZebra,indigozebra,11,YES
+REF-0112,Ferocious Kitten,Ferocious Kitten,ferocious kitten,16,YES
+REF-0113,Andariel,Andariel,andariel,8,NO
+REF-0113,Andariel,GOP,gop,3,YES
+REF-0113,Andariel,Guardian of Peace,guardian of peace,17,YES
+REF-0113,Andariel,Onyx Sleet,onyx sleet,10,YES
+REF-0113,Andariel,OperationTroy,operationtroy,13,YES
+REF-0113,Andariel,PLUTONIUM,plutonium,9,YES
+REF-0113,Andariel,Silent Chollima,silent chollima,15,YES
+REF-0113,Andariel,Subgroup: Andariel,subgroup: andariel,18,YES
+REF-0113,Andariel,WHOis Team,whois team,10,YES
+REF-0114,TeamTNT,Adept Libra,adept libra,11,YES
+REF-0114,TeamTNT,TeamTNT,teamtnt,7,YES
+REF-0115,LazyScripter,LazyScripter,lazyscripter,12,YES
+REF-0116,Confucius,Confucius,confucius,9,YES
+REF-0116,Confucius,Confucius APT,confucius apt,13,YES
+REF-0117,Aquatic Panda,AQUATIC PANDA,aquatic panda,13,YES
+REF-0117,Aquatic Panda,BountyGlad,bountyglad,10,YES
+REF-0117,Aquatic Panda,BRONZE UNIVERSITY,bronze university,17,YES
+REF-0117,Aquatic Panda,Charcoal Typhoon,charcoal typhoon,16,YES
+REF-0117,Aquatic Panda,CHROMIUM,chromium,8,YES
+REF-0117,Aquatic Panda,ControlX,controlx,8,YES
+REF-0117,Aquatic Panda,Earth Lusca,earth lusca,11,YES
+REF-0117,Aquatic Panda,FISHMONGER,fishmonger,10,YES
+REF-0117,Aquatic Panda,Red Dev 10,red dev 10,10,YES
+REF-0117,Aquatic Panda,Red Scylla,red scylla,10,YES
+REF-0117,Aquatic Panda,RedHotel,redhotel,8,YES
+REF-0117,Aquatic Panda,TAG-22,tag-22,6,YES
+REF-0118,HEXANE,Chrono Kitten,chrono kitten,13,YES
+REF-0118,HEXANE,COBALT LYCEUM,cobalt lyceum,13,YES
+REF-0118,HEXANE,HEXANE,hexane,6,YES
+REF-0118,HEXANE,LYCEUM,lyceum,6,YES
+REF-0118,HEXANE,MYSTICDOME,mysticdome,10,YES
+REF-0118,HEXANE,Siamesekitten,siamesekitten,13,YES
+REF-0118,HEXANE,Spirlin,spirlin,7,YES
+REF-0118,HEXANE,Storm-0133,storm-0133,10,YES
+REF-0118,HEXANE,UNC1530,unc1530,7,YES
+REF-0119,BITTER,APT-C-08,apt-c-08,8,YES
+REF-0119,BITTER,BITTER,bitter,6,YES
+REF-0119,BITTER,HAZY TIGER,hazy tiger,10,YES
+REF-0119,BITTER,Orange Yali,orange yali,11,YES
+REF-0119,BITTER,T-APT-17,t-apt-17,8,YES
+REF-0119,BITTER,TA397,ta397,5,YES
+REF-0120,Ember Bear,Bleeding Bear,bleeding bear,13,YES
+REF-0120,Ember Bear,Cadet Blizzard,cadet blizzard,14,YES
+REF-0120,Ember Bear,DEV-0586,dev-0586,8,YES
+REF-0120,Ember Bear,DEV-0587,dev-0587,8,YES
+REF-0120,Ember Bear,EMBER BEAR,ember bear,10,YES
+REF-0120,Ember Bear,FROZENVISTA,frozenvista,11,YES
+REF-0120,Ember Bear,Lorec Bear,lorec bear,10,YES
+REF-0120,Ember Bear,Lorec53,lorec53,7,YES
+REF-0120,Ember Bear,Nascent Ursa,nascent ursa,12,YES
+REF-0120,Ember Bear,Nodaria,nodaria,7,YES
+REF-0120,Ember Bear,Ruinous Ursa,ruinous ursa,12,YES
+REF-0120,Ember Bear,Saint Bear,saint bear,10,YES
+REF-0120,Ember Bear,SaintBear,saintbear,9,YES
+REF-0120,Ember Bear,Storm-0587,storm-0587,10,YES
+REF-0120,Ember Bear,TA471,ta471,5,YES
+REF-0120,Ember Bear,UAC-0056,uac-0056,8,YES
+REF-0120,Ember Bear,UNC2589,unc2589,7,YES
+REF-0121,LAPSUS$,DEV-0537,dev-0537,8,YES
+REF-0121,LAPSUS$,LAPSUS,lapsus,6,YES
+REF-0121,LAPSUS$,LAPSUS$,lapsus$,7,YES
+REF-0121,LAPSUS$,SLIPPY SPIDER,slippy spider,13,YES
+REF-0121,LAPSUS$,Strawberry Tempest,strawberry tempest,18,YES
+REF-0121,LAPSUS$,UNC3661,unc3661,7,YES
+REF-0122,POLONIUM,GREATRIFT,greatrift,9,YES
+REF-0122,POLONIUM,INCENDIARY JACKAL,incendiary jackal,17,YES
+REF-0122,POLONIUM,Plaid Rain,plaid rain,10,YES
+REF-0122,POLONIUM,POLONIUM,polonium,8,YES
+REF-0122,POLONIUM,UNC4453,unc4453,7,YES
+REF-0123,Aoqin Dragon,Aoqin Dragon,aoqin dragon,12,YES
+REF-0123,Aoqin Dragon,UNC94,unc94,5,YES
+REF-0124,SideCopy,SideCopy,sidecopy,8,YES
+REF-0125,Moses Staff,DEV-0500,dev-0500,8,YES
+REF-0125,Moses Staff,DEV-500,dev-500,7,YES
+REF-0125,Moses Staff,Marigold Sandstorm,marigold sandstorm,18,YES
+REF-0125,Moses Staff,Moses Staff,moses staff,11,YES
+REF-0125,Moses Staff,MosesStaff,mosesstaff,10,YES
+REF-0125,Moses Staff,VENGEFUL KITTEN,vengeful kitten,15,YES
+REF-0126,EXOTIC LILY,DEV-0413,dev-0413,8,YES
+REF-0126,EXOTIC LILY,EXOTIC LILY,exotic lily,11,YES
+REF-0127,CURIUM,Crimson Sandstorm,crimson sandstorm,17,YES
+REF-0127,CURIUM,Cuboid Sandstorm,cuboid sandstorm,16,NO
+REF-0127,CURIUM,CURIUM,curium,6,YES
+REF-0127,CURIUM,DUSTYCAVE,dustycave,9,YES
+REF-0127,CURIUM,IMPERIAL KITTEN,imperial kitten,15,NO
+REF-0127,CURIUM,Smoke Sandstorm,smoke sandstorm,15,NO
+REF-0127,CURIUM,TA456,ta456,5,YES
+REF-0127,CURIUM,Tortoise Shell,tortoise shell,14,YES
+REF-0127,CURIUM,Tortoiseshell,tortoiseshell,13,YES
+REF-0127,CURIUM,Yellow Liderc,yellow liderc,13,YES
+REF-0128,Metador,Metador,metador,7,YES
+REF-0129,Scattered Spider,0ktapus,0ktapus,7,YES
+REF-0129,Scattered Spider,DEV-0971,dev-0971,8,YES
+REF-0129,Scattered Spider,Muddled Libra,muddled libra,13,YES
+REF-0129,Scattered Spider,Octo Tempest,octo tempest,12,YES
+REF-0129,Scattered Spider,Oktapus,oktapus,7,YES
+REF-0129,Scattered Spider,Roasted 0ktapus,roasted 0ktapus,15,YES
+REF-0129,Scattered Spider,Scatter Swine,scatter swine,13,YES
+REF-0129,Scattered Spider,Scattered Spider,scattered spider,16,YES
+REF-0129,Scattered Spider,Scattered Swine,scattered swine,15,YES
+REF-0129,Scattered Spider,Starfraud,starfraud,9,YES
+REF-0129,Scattered Spider,Storm-0875,storm-0875,10,YES
+REF-0129,Scattered Spider,Storm-0971,storm-0971,10,YES
+REF-0129,Scattered Spider,UNC3944,unc3944,7,YES
+REF-0130,FIN13,Elephant Beetle,elephant beetle,15,YES
+REF-0130,FIN13,FIN13,fin13,5,YES
+REF-0130,FIN13,TG2003,tg2003,6,YES
+REF-0131,Volt Typhoon,BRONZE SILHOUETTE,bronze silhouette,17,YES
+REF-0131,Volt Typhoon,DazedToad,dazedtoad,9,YES
+REF-0131,Volt Typhoon,DEV-0391,dev-0391,8,YES
+REF-0131,Volt Typhoon,Insidious Taurus,insidious taurus,16,YES
+REF-0131,Volt Typhoon,Storm-0391,storm-0391,10,YES
+REF-0131,Volt Typhoon,UNC3236,unc3236,7,YES
+REF-0131,Volt Typhoon,VANGUARD PANDA,vanguard panda,14,YES
+REF-0131,Volt Typhoon,Volt Typhoon,volt typhoon,12,YES
+REF-0131,Volt Typhoon,VOLTZITE,voltzite,8,YES
+REF-0132,TA2541,TA2541,ta2541,6,YES
+REF-0133,MoustachedBouncer,MoustachedBouncer,moustachedbouncer,17,YES
+REF-0134,Mustard Tempest,DEV-0206,dev-0206,8,YES
+REF-0134,Mustard Tempest,GOLD PRELUDE,gold prelude,12,YES
+REF-0134,Mustard Tempest,Mustard Tempest,mustard tempest,15,YES
+REF-0134,Mustard Tempest,Purple Vallhund,purple vallhund,15,YES
+REF-0134,Mustard Tempest,TA569,ta569,5,YES
+REF-0134,Mustard Tempest,UNC1543,unc1543,7,YES
+REF-0135,Cinnamon Tempest,BRONZE STARLIGHT,bronze starlight,16,YES
+REF-0135,Cinnamon Tempest,Cinnamon Tempest,cinnamon tempest,16,YES
+REF-0135,Cinnamon Tempest,DEV-0401,dev-0401,8,YES
+REF-0135,Cinnamon Tempest,Emperor Dragonfly,emperor dragonfly,17,YES
+REF-0135,Cinnamon Tempest,HighGround,highground,10,YES
+REF-0135,Cinnamon Tempest,SLIME34,slime34,7,YES
+REF-0136,ToddyCat,ToddyCat,toddycat,8,YES
+REF-0136,ToddyCat,Websiic,websiic,7,YES
+REF-0137,APT5,APT5,apt5,4,YES
+REF-0137,APT5,ATG48,atg48,5,YES
+REF-0137,APT5,Auriga,auriga,6,YES
+REF-0137,APT5,Backdoor-DPD,backdoor-dpd,12,YES
+REF-0137,APT5,BASALT CASTLE,basalt castle,13,YES
+REF-0137,APT5,Bottle,bottle,6,YES
+REF-0137,APT5,BRONZE FLEETWOOD,bronze fleetwood,16,YES
+REF-0137,APT5,COVENANT,covenant,8,YES
+REF-0137,APT5,CYSERVICE,cyservice,9,YES
+REF-0137,APT5,KEYHOLE PANDA,keyhole panda,13,YES
+REF-0137,APT5,MANGANESE,manganese,9,YES
+REF-0137,APT5,Mulberry Typhoon,mulberry typhoon,16,YES
+REF-0137,APT5,Poisoned Flight,poisoned flight,15,YES
+REF-0137,APT5,Red Horus,red horus,9,YES
+REF-0137,APT5,Red Naga,red naga,8,YES
+REF-0137,APT5,TABCTENG,tabcteng,8,YES
+REF-0137,APT5,TEMP.Bottle,temp.bottle,11,YES
+REF-0137,APT5,TG-2754,tg-2754,7,NO
+REF-0137,APT5,UNC2630,unc2630,7,YES
+REF-0138,Akira,Akira,akira,5,YES
+REF-0138,Akira,GOLD SAHARA,gold sahara,11,YES
+REF-0138,Akira,Howling Scorpius,howling scorpius,16,YES
+REF-0138,Akira,PUNK SPIDER,punk spider,11,YES
+REF-0138,Akira,Storm-1567,storm-1567,10,YES
+REF-0139,Malteiro,Malteiro,malteiro,8,YES
+REF-0140,APT-C-23,APT-C-23,apt-c-23,8,YES
+REF-0140,APT-C-23,Arid Viper,arid viper,10,NO
+REF-0140,APT-C-23,AridViper,aridviper,9,YES
+REF-0140,APT-C-23,Bearded Barbie,bearded barbie,14,YES
+REF-0140,APT-C-23,Big Bang APT,big bang apt,12,YES
+REF-0140,APT-C-23,Desert Falcon,desert falcon,13,YES
+REF-0140,APT-C-23,Grey Karkadann,grey karkadann,14,YES
+REF-0140,APT-C-23,Mantis,mantis,6,YES
+REF-0140,APT-C-23,TAG-63,tag-63,6,YES
+REF-0140,APT-C-23,Two-tailed Scorpion,two-tailed scorpion,19,YES
+REF-0141,Agrius,Agonizing Serpens,agonizing serpens,17,YES
+REF-0141,Agrius,Agrius,agrius,6,YES
+REF-0141,Agrius,AMERICIUM,americium,9,YES
+REF-0141,Agrius,Black Shadow,black shadow,12,YES
+REF-0141,Agrius,BlackShadow,blackshadow,11,YES
+REF-0141,Agrius,DEV-0022,dev-0022,8,YES
+REF-0141,Agrius,Pink Sandstorm,pink sandstorm,14,YES
+REF-0141,Agrius,SPECTRAL KITTEN,spectral kitten,15,YES
+REF-0141,Agrius,UNC2428,unc2428,7,YES
+REF-0142,INC Ransom,GOLD IONIC,gold ionic,10,YES
+REF-0142,INC Ransom,INC Ransom,inc ransom,10,YES
+REF-0143,Star Blizzard,Blue Callisto,blue callisto,13,YES
+REF-0143,Star Blizzard,BlueCharlie,bluecharlie,11,YES
+REF-0143,Star Blizzard,Callisto,callisto,8,YES
+REF-0143,Star Blizzard,Callisto Group,callisto group,14,YES
+REF-0143,Star Blizzard,COLD RELIC,cold relic,10,YES
+REF-0143,Star Blizzard,COLDRIVER,coldriver,9,YES
+REF-0143,Star Blizzard,GOSSAMER BEAR,gossamer bear,13,YES
+REF-0143,Star Blizzard,IRON FRONTIER,iron frontier,13,YES
+REF-0143,Star Blizzard,Reuse Team,reuse team,10,YES
+REF-0143,Star Blizzard,SEABORGIUM,seaborgium,10,YES
+REF-0143,Star Blizzard,Star Blizzard,star blizzard,13,YES
+REF-0143,Star Blizzard,TA446,ta446,5,YES
+REF-0143,Star Blizzard,TAG-53,tag-53,6,YES
+REF-0143,Star Blizzard,UNC4057,unc4057,7,YES
+REF-0144,Daggerfly,BRONZE HIGHLAND,bronze highland,15,NO
+REF-0144,Daggerfly,Daggerfly,daggerfly,9,YES
+REF-0144,Daggerfly,Evasive Panda,evasive panda,13,NO
+REF-0145,Winter Vivern,TA-473,ta-473,6,YES
+REF-0145,Winter Vivern,TA473,ta473,5,YES
+REF-0145,Winter Vivern,TAG-70,tag-70,6,YES
+REF-0145,Winter Vivern,UAC-0114,uac-0114,8,YES
+REF-0145,Winter Vivern,Winter Vivern,winter vivern,13,YES
+REF-0146,TA577,Hive0118,hive0118,8,YES
+REF-0146,TA577,TA577,ta577,5,YES
+REF-0147,TA578,TA578,ta578,5,YES
+REF-0148,RedCurl,Earth Kapre,earth kapre,11,YES
+REF-0148,RedCurl,GOLD BLADE,gold blade,10,YES
+REF-0148,RedCurl,Red Wolf,red wolf,8,YES
+REF-0148,RedCurl,RedCurl,redcurl,7,YES
+REF-0149,Play,Play,play,4,YES
+REF-0150,Sea Turtle,COSMIC WOLF,cosmic wolf,11,YES
+REF-0150,Sea Turtle,Marbled Dust,marbled dust,12,YES
+REF-0150,Sea Turtle,Sea Turtle,sea turtle,10,YES
+REF-0150,Sea Turtle,SILICON,silicon,7,YES
+REF-0150,Sea Turtle,Teal Kurma,teal kurma,10,YES
+REF-0150,Sea Turtle,UNC1326,unc1326,7,YES
+REF-0151,RedEcho,RedEcho,redecho,7,YES
+REF-0152,BlackByte,BlackByte,blackbyte,9,YES
+REF-0152,BlackByte,Hecamede,hecamede,8,YES
+REF-0153,APT42,APT42,apt42,5,YES
+REF-0153,APT42,CALANQUE,calanque,8,YES
+REF-0153,APT42,CALANQUE ION,calanque ion,12,YES
+REF-0153,APT42,UNC788,unc788,6,YES
+REF-0154,Salt Typhoon,FamousSparrow,famoussparrow,13,YES
+REF-0154,Salt Typhoon,GhostEmperor,ghostemperor,12,YES
+REF-0154,Salt Typhoon,OPERATOR PANDA,operator panda,14,YES
+REF-0154,Salt Typhoon,RedMike,redmike,7,YES
+REF-0154,Salt Typhoon,Salt Typhoon,salt typhoon,12,YES
+REF-0154,Salt Typhoon,UNC2286,unc2286,7,YES
+REF-0155,Storm-1811,Cardinal,cardinal,8,YES
+REF-0155,Storm-1811,CURLY SPIDER,curly spider,12,YES
+REF-0155,Storm-1811,STAC5777,stac5777,8,YES
+REF-0155,Storm-1811,Storm-1811,storm-1811,10,YES
+REF-0155,Storm-1811,UNC4393,unc4393,7,YES
+REF-0156,Velvet Ant,Velvet Ant,velvet ant,10,YES
+REF-0157,UNC3886,UNC3886,unc3886,7,YES
+REF-0158,Water Galura,GOLD FEATHER,gold feather,12,YES
+REF-0158,Water Galura,Water Galura,water galura,12,YES
+REF-0159,Medusa Group,Medusa Group,medusa group,12,YES
+REF-0160,Contagious Interview,Contagious Interview,contagious interview,20,YES
+REF-0160,Contagious Interview,DeceptiveDevelopment,deceptivedevelopment,20,YES
+REF-0160,Contagious Interview,DEV#POPPER,dev#popper,10,YES
+REF-0160,Contagious Interview,Famous Chollima,famous chollima,15,YES
+REF-0160,Contagious Interview,Gwisin Gang,gwisin gang,11,YES
+REF-0160,Contagious Interview,Nickel Tapestry,nickel tapestry,15,YES
+REF-0160,Contagious Interview,PurpleBravo,purplebravo,11,YES
+REF-0160,Contagious Interview,Storm-1877,storm-1877,10,YES
+REF-0160,Contagious Interview,TAG-121,tag-121,7,YES
+REF-0160,Contagious Interview,Tenacious Pungsan,tenacious pungsan,17,YES
+REF-0160,Contagious Interview,UNC5267,unc5267,7,YES
+REF-0160,Contagious Interview,Void Dokkaebi,void dokkaebi,13,YES
+REF-0160,Contagious Interview,WageMole,wagemole,8,YES
+REF-0160,Contagious Interview,WaterPlum,waterplum,9,YES
+REF-0161,Storm-0501,Storm-0501,storm-0501,10,YES
+REF-0162,MirrorFace,Earth Kasha,earth kasha,11,YES
+REF-0162,MirrorFace,MirrorFace,mirrorface,10,YES
+REF-0163,VOID MANTICORE,BANISHED KITTEN,banished kitten,15,YES
+REF-0163,VOID MANTICORE,COBALT MYSTIQUE,cobalt mystique,15,YES
+REF-0163,VOID MANTICORE,DUNE,dune,4,YES
+REF-0163,VOID MANTICORE,Handala Hack,handala hack,12,YES
+REF-0163,VOID MANTICORE,HomeLand Justice,homeland justice,16,YES
+REF-0163,VOID MANTICORE,Karma,karma,5,YES
+REF-0163,VOID MANTICORE,Karmabelow80,karmabelow80,12,YES
+REF-0163,VOID MANTICORE,Red Sandstorm,red sandstorm,13,YES
+REF-0163,VOID MANTICORE,Storm-0842,storm-0842,10,YES
+REF-0163,VOID MANTICORE,VOID MANTICORE,void manticore,14,YES
+REF-0164,Stealth Mango and Tangelo,Stealth Mango and Tangelo,stealth mango and tangelo,25,YES
+REF-0165,1937CN,1937CN,1937cn,6,YES
+REF-0166,313 Team,313 Team,313 team,8,YES
+REF-0167,ALLANITE,ALLANITE,allanite,8,NO
+REF-0167,ALLANITE,Palmetto Fusion,palmetto fusion,15,YES
+REF-0168,ALTDOS,ALTDOS,altdos,6,YES
+REF-0169,ANDROMEDA SPIDER,ANDROMEDA SPIDER,andromeda spider,16,YES
+REF-0170,ANTHROPOID SPIDER,ANTHROPOID SPIDER,anthropoid spider,17,YES
+REF-0170,ANTHROPOID SPIDER,CobaltGoblin,cobaltgoblin,12,YES
+REF-0170,ANTHROPOID SPIDER,Empire Monkey,empire monkey,13,YES
+REF-0171,APT-C-12,APT-C-12,apt-c-12,8,YES
+REF-0171,APT-C-12,Blue Mushroom,blue mushroom,13,YES
+REF-0171,APT-C-12,NuclearCrisis,nuclearcrisis,13,YES
+REF-0171,APT-C-12,Sapphire Mushroom,sapphire mushroom,17,YES
+REF-0172,APT-C-27,APT-C-27,apt-c-27,8,YES
+REF-0172,APT-C-27,ATK80,atk80,5,YES
+REF-0172,APT-C-27,Golden RAT,golden rat,10,YES
+REF-0172,APT-C-27,GoldMouse,goldmouse,9,YES
+REF-0173,APT-C-34,APT-C-34,apt-c-34,8,YES
+REF-0173,APT-C-34,Golden Falcon,golden falcon,13,YES
+REF-0174,APT-C-60,APT-C-60,apt-c-60,8,NO
+REF-0174,APT-C-60,APT-Q-12,apt-q-12,8,YES
+REF-0175,APT.3102,APT.3102,apt.3102,8,YES
+REF-0176,APT14,ALUMINUM,aluminum,8,YES
+REF-0176,APT14,ANCHOR PANDA,anchor panda,12,YES
+REF-0176,APT14,APT14,apt14,5,YES
+REF-0176,APT14,QAZTeam,qazteam,7,YES
+REF-0177,APT20,APT20,apt20,5,YES
+REF-0177,APT20,Crawling Taurus,crawling taurus,15,YES
+REF-0177,APT20,RIDGE CASTLE,ridge castle,12,YES
+REF-0177,APT20,TH3Bug,th3bug,6,YES
+REF-0177,APT20,VIOLIN PANDA,violin panda,12,YES
+REF-0178,APT21,APT21,apt21,5,YES
+REF-0178,APT21,HAMMER PANDA,hammer panda,12,YES
+REF-0178,APT21,NetTraveler,nettraveler,11,YES
+REF-0178,APT21,TEMP.Zhenbao,temp.zhenbao,12,YES
+REF-0179,APT24,APT24,apt24,5,YES
+REF-0179,APT24,PITTY PANDA,pitty panda,11,YES
+REF-0179,APT24,Temp.Pittytiger,temp.pittytiger,15,YES
+REF-0180,APT26,APT26,apt26,5,YES
+REF-0180,APT26,BRONZE EXPRESS,bronze express,14,YES
+REF-0180,APT26,JerseyMikes,jerseymikes,11,YES
+REF-0180,APT26,Taffeta Typhoon,taffeta typhoon,15,YES
+REF-0180,APT26,TECHNETIUM,technetium,10,YES
+REF-0180,APT26,TURBINE PANDA,turbine panda,13,YES
+REF-0181,APT4,APT4,apt4,4,YES
+REF-0181,APT4,BRONZE EDISON,bronze edison,13,YES
+REF-0181,APT4,MAVERICK PANDA,maverick panda,14,YES
+REF-0181,APT4,PLA Navy,pla navy,8,NO
+REF-0181,APT4,Salmon Typhoon,salmon typhoon,14,YES
+REF-0181,APT4,SODIUM,sodium,6,YES
+REF-0182,APT43,APT43,apt43,5,NO
+REF-0183,APT45,APT45,apt45,5,YES
+REF-0183,APT45,GRASS NEPTUNE,grass neptune,13,YES
+REF-0184,APT6,1.php Group,1.php group,11,YES
+REF-0184,APT6,APT6,apt6,4,YES
+REF-0185,APT73,APT73,apt73,5,YES
+REF-0185,APT73,Eraleig,eraleig,7,YES
+REF-0186,APT9,APT9,apt9,4,YES
+REF-0186,APT9,Group 27,group 27,8,YES
+REF-0186,APT9,NIGHTSHADE PANDA,nightshade panda,16,YES
+REF-0186,APT9,Red Pegasus,red pegasus,11,YES
+REF-0187,APTIran,APTIran,aptiran,7,YES
+REF-0188,Ababil of Minab,Ababil of Minab,ababil of minab,15,YES
+REF-0189,Actor240524,Actor240524,actor240524,11,YES
+REF-0190,Adrastea,Adrastea,adrastea,8,YES
+REF-0191,AeroBlade,AeroBlade,aeroblade,9,YES
+REF-0192,Aggressive Inventory Zombies,Aggressive Inventory Zombies,aggressive inventory zombies,28,YES
+REF-0192,Aggressive Inventory Zombies,AIZ,aiz,3,YES
+REF-0193,Alpha Spider,Alpha Spider,alpha spider,12,NO
+REF-0193,Alpha Spider,ALPHV Ransomware Group,alphv ransomware group,22,YES
+REF-0194,Altahrea Team,Altahrea Team,altahrea team,13,YES
+REF-0195,Altoufan Team,Altoufan Team,altoufan team,13,YES
+REF-0196,Amaranth-Dragon,Amaranth-Dragon,amaranth-dragon,15,YES
+REF-0197,Amethyst Rain,Amethyst Rain,amethyst rain,13,YES
+REF-0197,Amethyst Rain,Volatile Cedar,volatile cedar,14,NO
+REF-0197,Amethyst Rain,VolcanicTimber,volcanictimber,14,YES
+REF-0198,Angry Likho,Angry Likho,angry likho,11,YES
+REF-0198,Angry Likho,Sticky Werewolf,sticky werewolf,15,YES
+REF-0199,Anonymous KSA,Anonymous KSA,anonymous ksa,13,YES
+REF-0200,Anonymous Sudan,Anonymous Sudan,anonymous sudan,15,YES
+REF-0201,Anonymous64,Anonymous 64,anonymous 64,12,YES
+REF-0201,Anonymous64,Anonymous64,anonymous64,11,YES
+REF-0202,Antlion,Antlion,antlion,7,YES
+REF-0203,AppMilad,AppMilad,appmilad,8,YES
+REF-0204,ArcaneDoor,ArcaneDoor,arcanedoor,10,YES
+REF-0205,Armored Likho,Armored Likho,armored likho,13,YES
+REF-0205,Armored Likho,Eagle Werewolf,eagle werewolf,14,YES
+REF-0206,Aslan Neferler Tim,Aslan Neferler Tim,aslan neferler tim,18,YES
+REF-0206,Aslan Neferler Tim,Lion Soldiers Team,lion soldiers team,18,YES
+REF-0206,Aslan Neferler Tim,Phantom Turk,phantom turk,12,YES
+REF-0207,Asnarök,Asnarök,asnarök,7,YES
+REF-0207,Asnarök,Personal Panda,personal panda,14,YES
+REF-0208,AtlasCross,AtlasCross,atlascross,10,YES
+REF-0209,Attor,Attor,attor,5,YES
+REF-0210,Avivore,Avivore,avivore,7,YES
+REF-0211,Awaken Likho,Awaken Likho,awaken likho,12,YES
+REF-0211,Awaken Likho,Core Werewolf,core werewolf,13,YES
+REF-0212,Ayyıldız Tim,Ayyıldız Tim,ayyıldız tim,12,YES
+REF-0212,Ayyıldız Tim,Crescent and Star,crescent and star,17,YES
+REF-0213,AzzaSec,AzzaSec,azzasec,7,YES
+REF-0214,BAMBOO SPIDER,BAMBOO SPIDER,bamboo spider,13,YES
+REF-0215,BIG PANDA,BIG PANDA,big panda,9,YES
+REF-0216,BITWISE SPIDER,BITWISE SPIDER,bitwise spider,14,YES
+REF-0217,BOSON SPIDER,BOSON SPIDER,boson spider,12,YES
+REF-0218,BOSS SPIDER,BOSS SPIDER,boss spider,11,YES
+REF-0218,BOSS SPIDER,GOLD LOWELL,gold lowell,11,YES
+REF-0219,BRONZE EDGEWOOD,BRONZE EDGEWOOD,bronze edgewood,15,YES
+REF-0219,BRONZE EDGEWOOD,Red Hariasa,red hariasa,11,YES
+REF-0220,BRONZE SPIRAL,BRONZE SPIRAL,bronze spiral,13,YES
+REF-0221,BRONZE SPRING,BRONZE SPRING,bronze spring,13,YES
+REF-0221,BRONZE SPRING,UNC302,unc302,6,YES
+REF-0222,BRONZE VAPOR,BRONZE VAPOR,bronze vapor,12,YES
+REF-0223,BadRory,BadRory,badrory,7,YES
+REF-0224,BatShadow,BatShadow,batshadow,9,YES
+REF-0225,BazarCall,BazaCall,bazacall,8,YES
+REF-0225,BazarCall,BazarCall,bazarcall,9,YES
+REF-0225,BazarCall,BazzarCall,bazzarcall,10,YES
+REF-0226,Bearlyfy,Bearlyfy,bearlyfy,8,YES
+REF-0226,Bearlyfy,Labubu,labubu,6,YES
+REF-0227,BelialDemon,BelialDemon,belialdemon,11,YES
+REF-0227,BelialDemon,Matanbuchus,matanbuchus,11,YES
+REF-0228,Belsen Group,Belsen Group,belsen group,12,YES
+REF-0229,BiBiGun,BiBiGun,bibigun,7,YES
+REF-0230,Bignosa,Bignosa,bignosa,7,YES
+REF-0231,BlackJack,BlackJack,blackjack,9,YES
+REF-0232,BlackMaskers,BlackMaskers,blackmaskers,12,YES
+REF-0232,BlackMaskers,BlackMaskers Team,blackmaskers team,17,YES
+REF-0233,Blackatom,Blackatom,blackatom,9,YES
+REF-0234,Blackgear,Blackgear,blackgear,9,YES
+REF-0234,Blackgear,Comnie,comnie,6,YES
+REF-0234,Blackgear,Topgear,topgear,7,YES
+REF-0235,Blackmeta,Blackmeta,blackmeta,9,YES
+REF-0235,Blackmeta,SN Blackmeta,sn blackmeta,12,YES
+REF-0236,Blacktail,Blacktail,blacktail,9,YES
+REF-0237,Blackwood,Blackwood,blackwood,9,YES
+REF-0238,BladeHawk,BladeHawk,bladehawk,9,YES
+REF-0239,BladedFeline,BladedFeline,bladedfeline,12,YES
+REF-0240,Blue Termite,Blue Termite,blue termite,12,YES
+REF-0240,Blue Termite,Cloudy Omega,cloudy omega,12,YES
+REF-0240,Blue Termite,Emdivi,emdivi,6,YES
+REF-0241,Blue Tsunami,Black Cube,black cube,10,YES
+REF-0241,Blue Tsunami,Blue Tsunami,blue tsunami,12,YES
+REF-0242,BlueBottle,BlueBottle,bluebottle,10,YES
+REF-0243,BlueHornet,AgainstTheWest,againstthewest,14,YES
+REF-0243,BlueHornet,APT49,apt49,5,YES
+REF-0243,BlueHornet,BlueHornet,bluehornet,10,YES
+REF-0244,Bohrium,Bohrium,bohrium,7,YES
+REF-0244,Bohrium,IMPERIAL KITTEN,imperial kitten,15,NO
+REF-0244,Bohrium,Smoke Sandstorm,smoke sandstorm,15,NO
+REF-0245,Bondnet,Bondnet,bondnet,7,YES
+REF-0246,Booba Project,Booba Project,booba project,13,YES
+REF-0247,Boolka,Boolka,boolka,6,YES
+REF-0248,Boulder Bear,Boulder Bear,boulder bear,12,YES
+REF-0249,BrazenBamboo,BrazenBamboo,brazenbamboo,12,YES
+REF-0250,BreachLaboratory,BreachLaboratory,breachlaboratory,16,YES
+REF-0251,Budminer,Budminer,budminer,8,YES
+REF-0251,Budminer,Budminer cyberespionage group,budminer cyberespionage group,29,YES
+REF-0252,BuhTrap,BuhTrap,buhtrap,7,YES
+REF-0253,ByteToBreach,ByteToBreach,bytetobreach,12,YES
+REF-0254,CHRYSENE,APT34,apt34,5,NO
+REF-0254,CHRYSENE,CHRYSENE,chrysene,8,YES
+REF-0254,CHRYSENE,Cobalt Gypsy,cobalt gypsy,12,NO
+REF-0254,CHRYSENE,Crambus,crambus,7,NO
+REF-0254,CHRYSENE,EUROPIUM,europium,8,NO
+REF-0254,CHRYSENE,Greenbug,greenbug,8,NO
+REF-0254,CHRYSENE,Hazel Sandstorm,hazel sandstorm,15,NO
+REF-0254,CHRYSENE,HELIX KITTEN,helix kitten,12,NO
+REF-0254,CHRYSENE,OilRig,oilrig,6,NO
+REF-0255,CIRCUS SPIDER,CIRCUS SPIDER,circus spider,13,YES
+REF-0256,CL-STA-0043,CL-STA-0043,cl-sta-0043,11,YES
+REF-0256,CL-STA-0043,Phantom Taurus,phantom taurus,14,YES
+REF-0256,CL-STA-0043,TGR-STA-0043,tgr-sta-0043,12,YES
+REF-0257,CL-STA-0048,CL STA 0048,cl sta 0048,11,YES
+REF-0257,CL-STA-0048,CL-STA-0048,cl-sta-0048,11,YES
+REF-0258,CL-STA-1009,CL-STA-1009,cl-sta-1009,11,YES
+REF-0259,CL-STA-1020,CL-STA-1020,cl-sta-1020,11,YES
+REF-0260,CL-STA-1087,CL-STA-1087,cl-sta-1087,11,YES
+REF-0261,CL-UNK-1068,CL-UNK-1068,cl-unk-1068,11,YES
+REF-0262,CLOCKWORK SPIDER,CLOCKWORK SPIDER,clockwork spider,16,YES
+REF-0263,COBALT JUNO,APT-C-38 (QiAnXin),apt-c-38 (qianxin),18,YES
+REF-0263,COBALT JUNO,COBALT JUNO,cobalt juno,11,YES
+REF-0263,COBALT JUNO,SABER LION,saber lion,10,YES
+REF-0263,COBALT JUNO,TG-2884 (SCWX CTU),tg-2884 (scwx ctu),18,YES
+REF-0264,COBALT KATANA,COBALT KATANA,cobalt katana,13,YES
+REF-0264,COBALT KATANA,Hive0081 (IBM),hive0081 (ibm),14,YES
+REF-0264,COBALT KATANA,Hunter Serpens,hunter serpens,14,YES
+REF-0264,COBALT KATANA,SectorD01 (NHSC),sectord01 (nhsc),16,YES
+REF-0264,COBALT KATANA,xHunt campaign (Palo Alto),xhunt campaign (palo alto),26,YES
+REF-0265,CRYSTALRAY,CRYSTALRAY,crystalray,10,YES
+REF-0266,Cadelle,Cadelle,cadelle,7,YES
+REF-0267,Caliente Bandits,Caliente Bandits,caliente bandits,16,YES
+REF-0267,Caliente Bandits,TA2721,ta2721,6,YES
+REF-0268,Calypso,BRONZE MEDLEY,bronze medley,13,YES
+REF-0268,Calypso,Calypso,calypso,7,YES
+REF-0268,Calypso,Red Lamassu,red lamassu,11,YES
+REF-0269,Caracal Kitten,APT-Q-58,apt-q-58,8,YES
+REF-0269,Caracal Kitten,Caracal Kitten,caracal kitten,14,YES
+REF-0270,Caramel Tsunami,Candiru,candiru,7,YES
+REF-0270,Caramel Tsunami,Caramel Tsunami,caramel tsunami,15,YES
+REF-0270,Caramel Tsunami,SOURGUM,sourgum,7,YES
+REF-0271,Carderbee,Carderbee,carderbee,9,YES
+REF-0272,CardinalLizard,CardinalLizard,cardinallizard,14,YES
+REF-0273,Careto,Careto,careto,6,YES
+REF-0273,Careto,Mask,mask,4,YES
+REF-0273,Careto,The Mask,the mask,8,YES
+REF-0273,Careto,Ugly Face,ugly face,9,YES
+REF-0274,Carmine Tsunami,Carmine Tsunami,carmine tsunami,15,YES
+REF-0274,Carmine Tsunami,DEV-0196,dev-0196,8,YES
+REF-0274,Carmine Tsunami,QuaDream,quadream,8,YES
+REF-0275,CashRewindo,CashRewindo,cashrewindo,11,YES
+REF-0276,Cavern Manticore,Cavern Manticore,cavern manticore,16,YES
+REF-0277,CeranaKeeper,CeranaKeeper,ceranakeeper,12,YES
+REF-0278,ChainedShark,Actor240820,actor240820,11,YES
+REF-0278,ChainedShark,ChainedShark,chainedshark,12,YES
+REF-0279,Chamelgang,CamoFei,camofei,7,YES
+REF-0279,Chamelgang,Chamelgang,chamelgang,10,YES
+REF-0280,Charming Kitten,APT35,apt35,5,NO
+REF-0280,Charming Kitten,Charming Kitten,charming kitten,15,NO
+REF-0280,Charming Kitten,CharmingCypress,charmingcypress,15,YES
+REF-0280,Charming Kitten,Group 83,group 83,8,YES
+REF-0280,Charming Kitten,iKittens,ikittens,8,YES
+REF-0280,Charming Kitten,Mint Sandstorm,mint sandstorm,14,NO
+REF-0280,Charming Kitten,NewsBeef,newsbeef,8,YES
+REF-0280,Charming Kitten,Newscaster,newscaster,10,NO
+REF-0280,Charming Kitten,Parastoo,parastoo,8,NO
+REF-0280,Charming Kitten,PHOSPHORUS,phosphorus,10,NO
+REF-0281,Chaya_004,Chaya_004,chaya_004,9,YES
+REF-0282,Chernovite,Chernovite,chernovite,10,YES
+REF-0283,Chronus Group,Chronus Group,chronus group,13,YES
+REF-0284,CiberInteligenciaSV,CiberInteligenciaSV,ciberinteligenciasv,19,YES
+REF-0285,Clever Kitten,Clever Kitten,clever kitten,13,YES
+REF-0285,Clever Kitten,Group 41,group 41,8,YES
+REF-0286,CloudSorcerer,CloudSorcerer,cloudsorcerer,13,YES
+REF-0287,Codefinger,Codefinger,codefinger,10,YES
+REF-0288,Coinbase Cartel,Coinbase Cartel,coinbase cartel,15,YES
+REF-0289,Cold River,Cold River,cold river,10,YES
+REF-0289,Cold River,Nahr el bared,nahr el bared,13,YES
+REF-0289,Cold River,Nahr Elbard,nahr elbard,11,YES
+REF-0290,ComicForm,ComicForm,comicform,9,YES
+REF-0291,Common Raven,Common Raven,common raven,12,YES
+REF-0291,Common Raven,DESKTOP-GROUP,desktop-group,13,YES
+REF-0291,Common Raven,NXSMS,nxsms,5,YES
+REF-0291,Common Raven,OPERA1ER,opera1er,8,YES
+REF-0292,Conference Crew,CONFERENCE CASTLE,conference castle,17,YES
+REF-0292,Conference Crew,Conference Crew,conference crew,15,YES
+REF-0293,Confucious,Confucious,confucious,10,YES
+REF-0294,Conquerors Electronic Army,Conquerors Electronic Army,conquerors electronic army,26,YES
+REF-0295,Copy-Paste,Copy-Paste,copy-paste,10,YES
+REF-0296,CoralRaider,CoralRaider,coralraider,11,YES
+REF-0297,Corsair Jackal,Corsair Jackal,corsair jackal,14,YES
+REF-0297,Corsair Jackal,TunisianCyberArmy,tunisiancyberarmy,17,YES
+REF-0298,Cosmic Lynx,Cosmic Lynx,cosmic lynx,11,YES
+REF-0299,CosmicBeetle,CosmicBeetle,cosmicbeetle,12,YES
+REF-0300,CostaRicto,CostaRicto,costaricto,10,YES
+REF-0301,Cotton Sandstorm,Cotton Sandstorm,cotton sandstorm,16,YES
+REF-0301,Cotton Sandstorm,Emennet Pasargad,emennet pasargad,16,YES
+REF-0301,Cotton Sandstorm,HAYWIRE KITTEN,haywire kitten,14,YES
+REF-0301,Cotton Sandstorm,Holy Souls,holy souls,10,YES
+REF-0301,Cotton Sandstorm,MARNANBRIDGE,marnanbridge,12,YES
+REF-0301,Cotton Sandstorm,NEPTUNIUM,neptunium,9,YES
+REF-0302,CoughingDown,CoughingDown,coughingdown,12,YES
+REF-0303,Crimson Collective,Crimson Collective,crimson collective,18,YES
+REF-0304,CryptoChameleon,CryptoChameleon,cryptochameleon,15,YES
+REF-0304,CryptoChameleon,UNC5356,unc5356,7,YES
+REF-0305,Cuboid Sandstorm,Cuboid Sandstorm,cuboid sandstorm,16,NO
+REF-0305,Cuboid Sandstorm,DEV-0228,dev-0228,8,YES
+REF-0306,Curious Gorge,Curious Gorge,curious gorge,13,YES
+REF-0306,Curious Gorge,UNC3742,unc3742,7,YES
+REF-0307,Curly COMrades,Curly COMrades,curly comrades,14,YES
+REF-0308,Cutting Kitten,Cutting Kitten,cutting kitten,14,YES
+REF-0308,Cutting Kitten,ITsecTeam,itsecteam,9,YES
+REF-0309,Cyber Alliance,Cyber Alliance,cyber alliance,14,YES
+REF-0310,Cyber Army of Russia Reborn,Cyber Army of Russia Reborn,cyber army of russia reborn,27,YES
+REF-0311,Cyber Av3ngers,Cyber Av3ngers,cyber av3ngers,14,YES
+REF-0311,Cyber Av3ngers,CyberAv3ngers,cyberav3ngers,13,YES
+REF-0311,Cyber Av3ngers,Shahid Kaveh Group,shahid kaveh group,18,YES
+REF-0312,Cyber Berkut,Cyber Berkut,cyber berkut,12,YES
+REF-0313,Cyber Caliphate Army,CCA,cca,3,YES
+REF-0313,Cyber Caliphate Army,Cyber Caliphate Army,cyber caliphate army,20,YES
+REF-0313,Cyber Caliphate Army,CyberCaliphate,cybercaliphate,14,YES
+REF-0313,Cyber Caliphate Army,Islamic State Hacking Division,islamic state hacking division,30,YES
+REF-0313,Cyber Caliphate Army,United Cyber Caliphate,united cyber caliphate,22,YES
+REF-0313,Cyber Caliphate Army,UUC,uuc,3,YES
+REF-0314,Cyber Islamic Resistance,Cyber Islamic Resistance,cyber islamic resistance,24,YES
+REF-0315,Cyber Partisans,Cyber Partisans,cyber partisans,15,YES
+REF-0316,Cyber Serp,Cyber Serp,cyber serp,10,YES
+REF-0316,Cyber Serp,UAC-0255,uac-0255,8,YES
+REF-0317,Cyber Toufan,Cyber Toufan,cyber toufan,12,YES
+REF-0318,Cyber fighters of Izz Ad-Din Al Qassam,Cyber fighters of Izz Ad-Din Al Qassam,cyber fighters of izz ad-din al qassam,38,YES
+REF-0318,Cyber fighters of Izz Ad-Din Al Qassam,Fraternal Jackal,fraternal jackal,16,YES
+REF-0319,Cyber.Anarchy.Squad,Cyber Anarchy Squad,cyber anarchy squad,19,YES
+REF-0319,Cyber.Anarchy.Squad,Cyber.Anarchy.Squad,cyber.anarchy.squad,19,YES
+REF-0320,CyberNiggers,CyberNiggers,cyberniggers,12,YES
+REF-0321,DAGGER PANDA,DAGGER PANDA,dagger panda,12,YES
+REF-0321,DAGGER PANDA,IceFog,icefog,6,YES
+REF-0321,DAGGER PANDA,PLA Unit 69010,pla unit 69010,14,YES
+REF-0321,DAGGER PANDA,Red Foxtrot,red foxtrot,11,YES
+REF-0321,DAGGER PANDA,Red Wendigo,red wendigo,11,YES
+REF-0321,DAGGER PANDA,RedFoxtrot,redfoxtrot,10,YES
+REF-0321,DAGGER PANDA,Trident,trident,7,YES
+REF-0321,DAGGER PANDA,UAT-7290,uat-7290,8,YES
+REF-0322,DEV-0147,DEV-0147,dev-0147,8,YES
+REF-0323,DEV-0270,DEV-0270,dev-0270,8,YES
+REF-0323,DEV-0270,Nemesis Kitten,nemesis kitten,14,YES
+REF-0323,DEV-0270,Storm-0270,storm-0270,10,YES
+REF-0324,DEV-0569,DEV-0569,dev-0569,8,YES
+REF-0324,DEV-0569,Storm-0569,storm-0569,10,YES
+REF-0325,DEV-0928,DEV-0928,dev-0928,8,YES
+REF-0326,DEV-0950,DEV-0950,dev-0950,8,NO
+REF-0326,DEV-0950,Lace Tempest,lace tempest,12,NO
+REF-0327,DEV-1028,DEV-1028,dev-1028,8,YES
+REF-0328,DEXTOROUS SPIDER,DEXTOROUS SPIDER,dextorous spider,16,YES
+REF-0329,DIZZY PANDA,DIZZY PANDA,dizzy panda,11,YES
+REF-0329,DIZZY PANDA,LadyBoyle,ladyboyle,9,YES
+REF-0330,DNSpionage,COBALT EDGEWATER,cobalt edgewater,16,YES
+REF-0330,DNSpionage,DNSpionage,dnspionage,10,YES
+REF-0331,DOPPEL SPIDER,DOPPEL SPIDER,doppel spider,13,YES
+REF-0331,DOPPEL SPIDER,GOLD HERON,gold heron,10,YES
+REF-0332,DUNGEON SPIDER,DUNGEON SPIDER,dungeon spider,14,YES
+REF-0333,Daixin Team,Daixin Team,daixin team,11,YES
+REF-0334,Dalbit,Dalbit,dalbit,6,YES
+REF-0335,Dancing Salome,Dancing Salome,dancing salome,14,YES
+REF-0336,DangerousSavanna,DangerousSavanna,dangeroussavanna,16,YES
+REF-0337,Danti,Danti,danti,5,YES
+REF-0338,Dark Basin,Dark Basin,dark basin,10,YES
+REF-0339,DarkCasino,DarkCasino,darkcasino,10,YES
+REF-0340,DarkGaboon,DarkGaboon,darkgaboon,10,YES
+REF-0340,DarkGaboon,room155,room155,7,YES
+REF-0340,DarkGaboon,Vengeful Wolf,vengeful wolf,13,YES
+REF-0341,DarkPink,DarkPink,darkpink,8,YES
+REF-0341,DarkPink,Saaiwc,saaiwc,6,YES
+REF-0342,DarkRaaS,DarkRaaS,darkraas,8,YES
+REF-0343,DarkSpectre,DarkSpectre,darkspectre,11,YES
+REF-0344,Deadeye Jackal,Deadeye Jackal,deadeye jackal,14,YES
+REF-0344,Deadeye Jackal,SEA,sea,3,YES
+REF-0344,Deadeye Jackal,SyrianElectronicArmy,syrianelectronicarmy,20,YES
+REF-0345,DefrayX,DefrayX,defrayx,7,YES
+REF-0345,DefrayX,Hive0091,hive0091,8,YES
+REF-0346,Denim Tsunami,Denim Tsunami,denim tsunami,13,YES
+REF-0346,Denim Tsunami,DSIRF,dsirf,5,YES
+REF-0346,Denim Tsunami,KNOTWEED,knotweed,8,YES
+REF-0347,Desorden Group,Desorden Group,desorden group,14,YES
+REF-0348,DiceyF,DiceyF,diceyf,6,YES
+REF-0349,DieNet,DieNet,dienet,6,YES
+REF-0349,DieNet,Shiite_Harvest,shiite_harvest,14,YES
+REF-0350,Domestic Kitten,APT-C-50,apt-c-50,8,YES
+REF-0350,Domestic Kitten,Bouncing Golf,bouncing golf,13,YES
+REF-0350,Domestic Kitten,Domestic Kitten,domestic kitten,15,YES
+REF-0351,DragonBreath,"APT-Q-27,","apt-q-27,",9,YES
+REF-0351,DragonBreath,DragonBreath,dragonbreath,12,YES
+REF-0351,DragonBreath,Golden Eye Dog,golden eye dog,14,YES
+REF-0352,DragonForce,DragonForce,dragonforce,11,YES
+REF-0353,DragonRank,DragonRank,dragonrank,10,YES
+REF-0354,DragonSpark,DragonSpark,dragonspark,11,YES
+REF-0355,Dragonbridge,Dragonbridge,dragonbridge,12,YES
+REF-0355,Dragonbridge,Spamouflage Dragon,spamouflage dragon,18,YES
+REF-0356,DriftingCloud,DriftingCloud,driftingcloud,13,YES
+REF-0357,DriveSurge,DriveSurge,drivesurge,10,YES
+REF-0358,Dust Storm,Dust Storm,dust storm,10,YES
+REF-0359,EC2 Grouper,EC2 Grouper,ec2 grouper,11,YES
+REF-0360,ELECTRIC PANDA,ELECTRIC PANDA,electric panda,14,YES
+REF-0361,ELOQUENT PANDA,ELOQUENT PANDA,eloquent panda,14,YES
+REF-0362,ELUSIVE COMET,ELUSIVE COMET,elusive comet,13,YES
+REF-0363,Earth Alux,Earth Alux,earth alux,10,YES
+REF-0364,Earth Baxia,Earth Baxia,earth baxia,11,YES
+REF-0365,Earth Berberoka,Earth Berberoka,earth berberoka,15,YES
+REF-0365,Earth Berberoka,GamblingPuppet,gamblingpuppet,14,YES
+REF-0366,Earth Estries,Earth Estries,earth estries,13,YES
+REF-0367,Earth Freybug,Earth Freybug,earth freybug,13,YES
+REF-0368,Earth Kitsune,Earth Kitsune,earth kitsune,13,YES
+REF-0369,Earth Krahang,Earth Krahang,earth krahang,13,YES
+REF-0370,Earth Kurma,Earth Kurma,earth kurma,11,YES
+REF-0371,Earth Lamia,Earth Lamia,earth lamia,11,YES
+REF-0371,Earth Lamia,UNC5454,unc5454,7,YES
+REF-0372,Earth Longzhi,Earth Longzhi,earth longzhi,13,YES
+REF-0372,Earth Longzhi,SnakeCharmer,snakecharmer,12,YES
+REF-0373,Earth Naga,Earth Naga,earth naga,10,YES
+REF-0374,Earth Wendigo,Earth Wendigo,earth wendigo,13,YES
+REF-0375,Earth Yako,Earth Yako,earth yako,10,YES
+REF-0375,Earth Yako,Enelink,enelink,7,YES
+REF-0375,Earth Yako,Operation RestyLink,operation restylink,19,YES
+REF-0376,Edalat-e Ali,Edalat-e Ali,edalat-e ali,12,YES
+REF-0377,Educated Manticore,Educated Manticore,educated manticore,18,YES
+REF-0378,Equation Group,EQGRP,eqgrp,5,YES
+REF-0378,Equation Group,Equation Group,equation group,14,YES
+REF-0378,Equation Group,Tilded Team,tilded team,11,YES
+REF-0379,Evasive Panda,BRONZE HIGHLAND,bronze highland,15,NO
+REF-0379,Evasive Panda,Evasive Panda,evasive panda,13,NO
+REF-0380,EvilPost,EvilPost,evilpost,8,YES
+REF-0381,EvilTraffic,EvilTraffic,eviltraffic,11,YES
+REF-0381,EvilTraffic,Operation EvilTraffic,operation eviltraffic,21,YES
+REF-0382,EvilWeb,EvilWeb,evilweb,7,YES
+REF-0383,Evilbyte,Evilbyte,evilbyte,8,YES
+REF-0384,ExCobalt,ExCobalt,excobalt,8,YES
+REF-0385,ExfilSquad,ExfilSquad,exfilsquad,10,YES
+REF-0386,FASTCash,FASTCash,fastcash,8,YES
+REF-0387,FIN1,FIN1,fin1,4,YES
+REF-0388,FIN11,DEV-0950,dev-0950,8,NO
+REF-0388,FIN11,FIN11,fin11,5,NO
+REF-0388,FIN11,Lace Tempest,lace tempest,12,NO
+REF-0388,FIN11,RAZOR COMET,razor comet,11,YES
+REF-0388,FIN11,TA505,ta505,5,NO
+REF-0388,FIN11,TEMP.Warlock,temp.warlock,12,YES
+REF-0388,FIN11,UNC902,unc902,6,YES
+REF-0389,FOXY PANDA,FOXY PANDA,foxy panda,10,YES
+REF-0390,Fail0verflow,Fail0verflow,fail0verflow,12,YES
+REF-0390,Fail0verflow,Team Twiizer,team twiizer,12,YES
+REF-0391,Femwar02,Femwar02,femwar02,8,YES
+REF-0392,FishMedley,FishMedley,fishmedley,10,YES
+REF-0393,Fishing Elephant,Fishing Elephant,fishing elephant,16,YES
+REF-0393,Fishing Elephant,Outrider Tiger,outrider tiger,14,YES
+REF-0394,Flash Kitten,Flash Kitten,flash kitten,12,YES
+REF-0395,Flax Typhoon,Ethereal Panda,ethereal panda,14,YES
+REF-0395,Flax Typhoon,Flax Typhoon,flax typhoon,12,YES
+REF-0395,Flax Typhoon,Storm-0919,storm-0919,10,YES
+REF-0396,FlowerStorm,FlowerStorm,flowerstorm,11,YES
+REF-0397,FlyingYeti,Flying Yeti,flying yeti,11,YES
+REF-0397,FlyingYeti,FlyingYeti,flyingyeti,10,YES
+REF-0397,FlyingYeti,Storm-1837,storm-1837,10,YES
+REF-0398,Fox Tempest,Fox Tempest,fox tempest,11,YES
+REF-0399,FrostyNeighbor,FrostyNeighbor,frostyneighbor,14,YES
+REF-0400,FulcrumSec,FulcrumSec,fulcrumsec,10,YES
+REF-0401,FunkSec,FunkSec,funksec,7,YES
+REF-0402,FusionCore,FusionCore,fusioncore,10,YES
+REF-0403,Fxmsp,Fxmsp,fxmsp,5,YES
+REF-0404,GC01,GC01,gc01,4,YES
+REF-0404,GC01,Golden Chickens,golden chickens,15,NO
+REF-0404,GC01,Golden Chickens 01,golden chickens 01,18,YES
+REF-0404,GC01,Golden Chickens01,golden chickens01,17,YES
+REF-0405,GC02,GC02,gc02,4,YES
+REF-0405,GC02,Golden Chickens,golden chickens,15,NO
+REF-0405,GC02,Golden Chickens 02,golden chickens 02,18,YES
+REF-0405,GC02,Golden Chickens02,golden chickens02,17,YES
+REF-0406,GHOST STADIUM,GHOST STADIUM,ghost stadium,13,YES
+REF-0407,GIBBERISH PANDA,GIBBERISH PANDA,gibberish panda,15,YES
+REF-0408,GOBLIN PANDA,Conimes,conimes,7,YES
+REF-0408,GOBLIN PANDA,Cycldek,cycldek,7,YES
+REF-0408,GOBLIN PANDA,GOBLIN PANDA,goblin panda,12,YES
+REF-0409,GOFFEE,GOFFEE,goffee,6,YES
+REF-0410,GOLD BURLAP,CYBORG SPIDER,cyborg spider,13,YES
+REF-0410,GOLD BURLAP,GOLD BURLAP,gold burlap,11,YES
+REF-0411,GOLD DUPONT,GOLD DUPONT,gold dupont,11,YES
+REF-0411,GOLD DUPONT,SPRITE SPIDER,sprite spider,13,YES
+REF-0412,GOLD EVERGREEN,GOLD EVERGREEN,gold evergreen,14,YES
+REF-0413,GOLD FAIRFAX,GOLD FAIRFAX,gold fairfax,12,YES
+REF-0414,GOLD FLANDERS,GOLD FLANDERS,gold flanders,13,YES
+REF-0415,GOLD GALLEON,GOLD GALLEON,gold galleon,12,YES
+REF-0416,GOLD GARDEN,GOLD GARDEN,gold garden,11,YES
+REF-0417,GOLD MANSARD,GOLD MANSARD,gold mansard,12,YES
+REF-0418,GOLD NORTHFIELD,GOLD NORTHFIELD,gold northfield,15,YES
+REF-0419,GOLD REBELLION,Dark Scorpius,dark scorpius,13,YES
+REF-0419,GOLD REBELLION,GOLD REBELLION,gold rebellion,14,YES
+REF-0419,GOLD REBELLION,WANDERING SPIDER,wandering spider,16,YES
+REF-0419,GOLD REBELLION,White Dev 115,white dev 115,13,YES
+REF-0420,GOLD RIVERVIEW,GOLD RIVERVIEW,gold riverview,14,YES
+REF-0421,GOLD SKYLINE,GOLD SKYLINE,gold skyline,12,YES
+REF-0422,GOLD SYMPHONY,GOLD SYMPHONY,gold symphony,13,YES
+REF-0423,GOLD WATERFALL,GOLD WATERFALL,gold waterfall,14,YES
+REF-0424,GOLD WINTER,GOLD WINTER,gold winter,11,YES
+REF-0425,GTFire,GTFire,gtfire,6,YES
+REF-0426,GTG-1002,GTG-1002,gtg-1002,8,YES
+REF-0427,GURU SPIDER,GURU SPIDER,guru spider,11,YES
+REF-0428,GamaCopy,GamaCopy,gamacopy,8,YES
+REF-0429,GambleForce,GambleForce,gambleforce,11,YES
+REF-0430,Gammax,Gammax,gammax,6,YES
+REF-0431,Gelsemium,Gelsemium,gelsemium,9,YES
+REF-0431,Gelsemium,狼毒草,狼毒草,3,YES
+REF-0432,Ghost Jackal,Ghost Jackal,ghost jackal,12,YES
+REF-0433,GhostNet,GhostNet,ghostnet,8,YES
+REF-0433,GhostNet,Snooping Dragon,snooping dragon,15,YES
+REF-0434,GhostR,GhostR,ghostr,6,YES
+REF-0435,GhostRedirector,GhostRedirector,ghostredirector,15,YES
+REF-0436,GhostSec,Ghost Security,ghost security,14,YES
+REF-0436,GhostSec,GhostSec,ghostsec,8,YES
+REF-0437,Ghostwriter,DEV-0257,dev-0257,8,YES
+REF-0437,Ghostwriter,Ghostwriter,ghostwriter,11,YES
+REF-0437,Ghostwriter,PUSHCHA,pushcha,7,YES
+REF-0437,Ghostwriter,Storm-0257,storm-0257,10,YES
+REF-0437,Ghostwriter,TA445,ta445,5,YES
+REF-0437,Ghostwriter,UAC-0057,uac-0057,8,YES
+REF-0437,Ghostwriter,UNC1151,unc1151,7,YES
+REF-0438,Gitloker,Gitloker,gitloker,8,YES
+REF-0439,GlobalSecretGroup,GlobalSecretGroup,globalsecretgroup,17,YES
+REF-0440,Gnosticplayers,Gnosticplayers,gnosticplayers,14,YES
+REF-0441,GoldFactory,GoldFactory,goldfactory,11,YES
+REF-0442,GoldenJackal,GoldenJackal,goldenjackal,12,YES
+REF-0443,GopherWhisper,GopherWhisper,gopherwhisper,13,YES
+REF-0444,Gorilla,Gorilla,gorilla,7,YES
+REF-0445,GozNym,GozNym,goznym,6,YES
+REF-0446,Gray Sandstorm,DEV-0343,dev-0343,8,YES
+REF-0446,Gray Sandstorm,Gray Sandstorm,gray sandstorm,14,YES
+REF-0447,GrayBravo,GrayBravo,graybravo,9,YES
+REF-0447,GrayBravo,TAG-150,tag-150,7,YES
+REF-0448,GrayCharlie,GrayCharlie,graycharlie,11,YES
+REF-0449,Grayling,Grayling,grayling,8,YES
+REF-0450,GreedyBear,GreedyBear,greedybear,10,YES
+REF-0451,GreenSpot,APT-Q-20,apt-q-20,8,YES
+REF-0451,GreenSpot,GreenSpot,greenspot,9,YES
+REF-0451,GreenSpot,PoisonVine,poisonvine,10,YES
+REF-0452,Greenbug,Greenbug,greenbug,8,NO
+REF-0453,GreyEnergy,GreyEnergy,greyenergy,10,YES
+REF-0454,GreyVibe,GreyVibe,greyvibe,8,YES
+REF-0455,Groundbait,Groundbait,groundbait,10,YES
+REF-0456,Guacamaya,Guacamaya,guacamaya,9,YES
+REF-0457,HIVE-0145,HIVE-0145,hive-0145,9,YES
+REF-0457,HIVE-0145,Hive0145,hive0145,8,YES
+REF-0458,HOUND SPIDER,HOUND SPIDER,hound spider,12,YES
+REF-0459,HURRICANE PANDA,HURRICANE PANDA,hurricane panda,15,YES
+REF-0460,Hacking Team,Hacking Team,hacking team,12,YES
+REF-0461,Hagga,Aggah,aggah,5,YES
+REF-0461,Hagga,Hagga,hagga,5,YES
+REF-0461,Hagga,TH-157,th-157,6,YES
+REF-0462,Handala,Handala,handala,7,YES
+REF-0463,Head Mare,Head Mare,head mare,9,YES
+REF-0464,HellHounds,HellHounds,hellhounds,10,YES
+REF-0465,Hellsing,Hellsing,hellsing,8,YES
+REF-0466,HenBox,HenBox,henbox,6,YES
+REF-0467,HexagonalRodent,HexagonalRodent,hexagonalrodent,15,YES
+REF-0468,Hezb,Hezb,hezb,4,YES
+REF-0468,Hezb,Mimo,mimo,4,YES
+REF-0469,HiddenArt,HiddenArt,hiddenart,9,YES
+REF-0470,HikkI-Chan,HikkI-Chan,hikki-chan,10,YES
+REF-0471,Hive0117,Hive0117,hive0117,8,YES
+REF-0472,Hive0137,Hive0137,hive0137,8,YES
+REF-0473,Hive0163,Hive0163,hive0163,8,YES
+REF-0474,HollowQuill,HollowQuill,hollowquill,11,YES
+REF-0475,Honeybee,Honeybee,honeybee,8,YES
+REF-0476,HookAds,HookAds,hookads,7,YES
+REF-0477,Houken,Houken,houken,6,YES
+REF-0478,Houndstooth Typhoon,deepclif,deepclif,8,YES
+REF-0478,Houndstooth Typhoon,DRAGNET PANDA,dragnet panda,13,YES
+REF-0478,Houndstooth Typhoon,HASSIUM,hassium,7,YES
+REF-0478,Houndstooth Typhoon,Houndstooth Typhoon,houndstooth typhoon,19,YES
+REF-0478,Houndstooth Typhoon,isoon,isoon,5,YES
+REF-0479,HummingBad,HummingBad,hummingbad,10,YES
+REF-0480,Hunt3r Kill3rs,Hunt3r Kill3rs,hunt3r kill3rs,14,YES
+REF-0481,Hyadina,Hyadina,hyadina,7,YES
+REF-0482,IMPERSONATING PANDA,IMPERSONATING PANDA,impersonating panda,19,YES
+REF-0483,INDOHAXSEC TEAM,INDOHAXSEC TEAM,indohaxsec team,15,YES
+REF-0484,INJ3CTOR3,INJ3CTOR3,inj3ctor3,9,YES
+REF-0485,IRIDIUM,APT44,apt44,5,NO
+REF-0485,IRIDIUM,BE2,be2,3,NO
+REF-0485,IRIDIUM,BlackEnergy Lite,blackenergy lite,16,NO
+REF-0485,IRIDIUM,Blue Echidna,blue echidna,12,NO
+REF-0485,IRIDIUM,IRIDIUM,iridium,7,NO
+REF-0485,IRIDIUM,PHANTOM,phantom,7,NO
+REF-0485,IRIDIUM,Sandworm,sandworm,8,NO
+REF-0485,IRIDIUM,Seashell Blizzard,seashell blizzard,17,NO
+REF-0485,IRIDIUM,UAC-0113,uac-0113,8,NO
+REF-0485,IRIDIUM,VOODOO BEAR,voodoo bear,11,NO
+REF-0486,IRLeaks,IRLeaks,irleaks,7,YES
+REF-0487,IcePeony,IcePeony,icepeony,8,YES
+REF-0488,Infrastructure Destruction Squad,Dark Engine,dark engine,11,YES
+REF-0488,Infrastructure Destruction Squad,Infrastructure Destruction Squad,infrastructure destruction squad,32,YES
+REF-0489,Infy,Foudre,foudre,6,YES
+REF-0489,Infy,Infy,infy,4,YES
+REF-0489,Infy,Operation Mermaid,operation mermaid,17,YES
+REF-0489,Infy,Prince of Persia,prince of persia,16,YES
+REF-0490,Inteid,Inteid,inteid,6,YES
+REF-0491,IntelBroker,IntelBroker,intelbroker,11,YES
+REF-0492,InvisiMole,InvisiMole,invisimole,10,YES
+REF-0493,Iron Group,Iron Cyber Group,iron cyber group,16,YES
+REF-0493,Iron Group,Iron Group,iron group,10,YES
+REF-0494,IronErn440,IronErn440,ironern440,10,YES
+REF-0495,IronHusky,IronHusky,ironhusky,9,YES
+REF-0496,ItaDuke,DarkUniverse,darkuniverse,12,YES
+REF-0496,ItaDuke,ItaDuke,itaduke,7,YES
+REF-0496,ItaDuke,SIG27,sig27,5,YES
+REF-0497,JACKPOT PANDA,JACKPOT PANDA,jackpot panda,13,YES
+REF-0498,JINX-0126,JINX-0126,jinx-0126,9,YES
+REF-0499,JINX-0164,JINX-0164,jinx-0164,9,YES
+REF-0500,Jabaroot,Jabaroot,jabaroot,8,YES
+REF-0500,Jabaroot,Jabaroot DZ,jabaroot dz,11,YES
+REF-0501,JadePuffer,JadePuffer,jadepuffer,10,YES
+REF-0502,JavaGhost,JavaGhost,javaghost,9,YES
+REF-0503,JuiceLedger,JuiceLedger,juiceledger,11,YES
+REF-0504,KAX17,KAX17,kax17,5,YES
+REF-0505,Kairos,Kairos,kairos,6,YES
+REF-0506,Karakurt,Karakurt,karakurt,8,YES
+REF-0506,Karakurt,Karakurt Lair,karakurt lair,13,YES
+REF-0507,Karkadann,Karkadann,karkadann,9,YES
+REF-0507,Karkadann,Piwiks,piwiks,6,YES
+REF-0508,Kasablanka,Kasablanka,kasablanka,10,YES
+REF-0509,Kazu,Kazu,kazu,4,YES
+REF-0510,Keksec,Keksec,keksec,6,YES
+REF-0511,KelvinSecurity,KelvinSecurity,kelvinsecurity,14,YES
+REF-0512,Keymous+,keymous,keymous,7,YES
+REF-0512,Keymous+,Keymous Plus,keymous plus,12,YES
+REF-0512,Keymous+,Keymous+,keymous+,8,YES
+REF-0513,Killnet,Killnet,killnet,7,YES
+REF-0514,Kinsing,Kinsing,kinsing,7,YES
+REF-0514,Kinsing,Money Libra,money libra,11,YES
+REF-0515,Kiss-a-Dog,Kiss-a-Dog,kiss-a-dog,10,YES
+REF-0516,KromSec,KromSec,kromsec,7,YES
+REF-0517,Krybit,Krybit,krybit,6,YES
+REF-0518,LIMINAL PANDA,LIMINAL PANDA,liminal panda,13,YES
+REF-0519,LUNAR SPIDER,GOLD SWATHMORE,gold swathmore,14,YES
+REF-0519,LUNAR SPIDER,LUNAR SPIDER,lunar spider,12,YES
+REF-0520,LabHost,LabHost,labhost,7,YES
+REF-0521,Lamashtu,Lamashtu,lamashtu,8,YES
+REF-0522,Lancefly,Lancefly,lancefly,8,YES
+REF-0523,Larva-208,EncryptHub,encrypthub,10,YES
+REF-0523,Larva-208,Larva-208,larva-208,9,YES
+REF-0524,Larva-24005,Larva-24005,larva-24005,11,YES
+REF-0525,Larva-24009,Larva-24009,larva-24009,11,YES
+REF-0526,Larva-24010,Larva-24010,larva-24010,11,YES
+REF-0527,Larva-26002,Larva-26002,larva-26002,11,YES
+REF-0528,Larva-26005,Larva-26005,larva-26005,11,YES
+REF-0529,Larva-26009,Larva-26009,larva-26009,11,YES
+REF-0530,Larva-26010,Larva-26010,larva-26010,11,YES
+REF-0531,Larva‑25012,Larva‑25012,larva‑25012,11,YES
+REF-0532,Libyan Scorpions,Libyan Scorpions,libyan scorpions,16,YES
+REF-0533,Lifting Zmiy,Lifting Zmiy,lifting zmiy,12,YES
+REF-0534,LightBasin,CL-CRI-0025,cl-cri-0025,11,YES
+REF-0534,LightBasin,LightBasin,lightbasin,10,YES
+REF-0534,LightBasin,UNC1945,unc1945,7,YES
+REF-0535,Lilac Typhoon,DEV-0234,dev-0234,8,YES
+REF-0535,Lilac Typhoon,Lilac Typhoon,lilac typhoon,13,YES
+REF-0536,LilacSquid,LilacSquid,lilacsquid,10,YES
+REF-0537,LinkC Pub,LinkC,linkc,5,YES
+REF-0537,LinkC Pub,LinkC Pub,linkc pub,9,YES
+REF-0538,LofyGang,LofyGang,lofygang,8,YES
+REF-0539,LongNosedGoblin,LongNosedGoblin,longnosedgoblin,15,YES
+REF-0540,Longhorn,APT-C-39,apt-c-39,8,YES
+REF-0540,Longhorn,Lamberts,lamberts,8,YES
+REF-0540,Longhorn,Longhorn,longhorn,8,YES
+REF-0540,Longhorn,PLATINUM TERMINAL,platinum terminal,17,YES
+REF-0540,Longhorn,the Lamberts,the lamberts,12,YES
+REF-0541,Lucky Cat,Lucky Cat,lucky cat,9,YES
+REF-0541,Lucky Cat,TA413,ta413,5,YES
+REF-0541,Lucky Cat,White Dev 9,white dev 9,11,YES
+REF-0542,LulzIntel,LulzIntel,lulzintel,9,YES
+REF-0543,LulzSec Black,LulzSec Black,lulzsec black,13,YES
+REF-0544,Luna Moth,Luna Moth,luna moth,9,YES
+REF-0544,Luna Moth,Silent Ransom,silent ransom,13,YES
+REF-0544,Luna Moth,TG2729,tg2729,6,YES
+REF-0545,MAGNETIC SPIDER,MAGNETIC SPIDER,magnetic spider,15,YES
+REF-0546,MALLARD SPIDER,GOLD LAGOON,gold lagoon,11,YES
+REF-0546,MALLARD SPIDER,MALLARD SPIDER,mallard spider,14,YES
+REF-0547,MIMIC SPIDER,MIMIC SPIDER,mimic spider,12,YES
+REF-0548,MONTY SPIDER,MONTY SPIDER,monty spider,12,NO
+REF-0548,MONTY SPIDER,Spandex Tempest,spandex tempest,15,NO
+REF-0549,MORH4x,MORH4x,morh4x,6,YES
+REF-0550,MUMMY SPIDER,GOLD CRESTWOOD,gold crestwood,14,YES
+REF-0550,MUMMY SPIDER,MUMMY SPIDER,mummy spider,12,YES
+REF-0550,MUMMY SPIDER,TA542,ta542,5,YES
+REF-0551,Madi,Madi,madi,4,YES
+REF-0552,MageCart,MageCart,magecart,8,YES
+REF-0553,Magic Kitten,Group 42,group 42,8,YES
+REF-0553,Magic Kitten,Magic Kitten,magic kitten,12,YES
+REF-0553,Magic Kitten,VOYEUR,voyeur,6,YES
+REF-0554,MalKamak,MalKamak,malkamak,8,YES
+REF-0555,Malsmoke,Malsmoke,malsmoke,8,YES
+REF-0556,Mana Team,Mana Team,mana team,9,YES
+REF-0557,Markopolo,Markopolo,markopolo,9,YES
+REF-0558,Massgrave,Massgrave,massgrave,9,YES
+REF-0559,Mirage Tiger,Mirage Tiger,mirage tiger,12,YES
+REF-0560,Mocha Manakin,Mocha Manakin,mocha manakin,13,YES
+REF-0561,ModernStealer,ModernStealer,modernstealer,13,YES
+REF-0562,ModifiedElephant,ModifiedElephant,modifiedelephant,16,YES
+REF-0563,Mogilevich,Mogilevich,mogilevich,10,YES
+REF-0564,Molatori,Molatori,molatori,8,YES
+REF-0565,MoneyTaker,MoneyTaker,moneytaker,10,YES
+REF-0566,Mora_001,Mora_001,mora_001,8,YES
+REF-0567,Moshen Dragon,Moshen Dragon,moshen dragon,13,YES
+REF-0568,Moskalvzapoe,MAN1,man1,4,YES
+REF-0568,Moskalvzapoe,Moskalvzapoe,moskalvzapoe,12,YES
+REF-0568,Moskalvzapoe,TA511,ta511,5,YES
+REF-0569,Mr_Rot13,Mr_Rot13,mr_rot13,8,YES
+REF-0570,MurenShark,Actor210426,actor210426,11,YES
+REF-0570,MurenShark,MurenShark,murenshark,10,YES
+REF-0571,Mysterious Elephant,Mysterious Elephant,mysterious elephant,19,YES
+REF-0572,Mythic Likho,Arcane Werewolf,arcane werewolf,15,YES
+REF-0572,Mythic Likho,Mythic Likho,mythic likho,12,YES
+REF-0573,N4ughtysecTU,N4ughtysecTU,n4ughtysectu,12,YES
+REF-0574,NARWHAL SPIDER,GOLD ESSEX,gold essex,10,YES
+REF-0574,NARWHAL SPIDER,NARWHAL SPIDER,narwhal spider,14,YES
+REF-0574,NARWHAL SPIDER,Storm-0302,storm-0302,10,YES
+REF-0574,NARWHAL SPIDER,TA544,ta544,5,YES
+REF-0575,NB65,NB65,nb65,4,YES
+REF-0575,NB65,Network Battalion 65,network battalion 65,20,YES
+REF-0576,NOCTURNAL SPIDER,NOCTURNAL SPIDER,nocturnal spider,16,YES
+REF-0577,NOMAD PANDA,NOMAD PANDA,nomad panda,11,YES
+REF-0578,NOTROBIN,NOTROBIN,notrobin,8,YES
+REF-0579,Nam3L3ss,Nam3L3ss,nam3l3ss,8,YES
+REF-0580,Narketing163,Narketing163,narketing163,12,YES
+REF-0581,Natohub,Natohub,natohub,7,YES
+REF-0582,Nazar,Nazar,nazar,5,YES
+REF-0582,Nazar,SIG37,sig37,5,YES
+REF-0583,NetRunnerPR,NetRunnerPR,netrunnerpr,11,YES
+REF-0584,NewsPenguin,NewsPenguin,newspenguin,11,YES
+REF-0585,Nexus Zeta,Nexus Zeta,nexus zeta,10,YES
+REF-0586,Nickel Alley,Nickel Alley,nickel alley,12,YES
+REF-0587,Night Dragon,Night Dragon,night dragon,12,YES
+REF-0588,NightEagle,APT-Q-95,apt-q-95,8,YES
+REF-0588,NightEagle,NightEagle,nighteagle,10,YES
+REF-0589,Nitro,Covert Grove,covert grove,12,YES
+REF-0589,Nitro,Nitro,nitro,5,YES
+REF-0590,NoName057(16),05716nnm,05716nnm,8,YES
+REF-0590,NoName057(16),Nnm05716,nnm05716,8,YES
+REF-0590,NoName057(16),NoName057,noname057,9,YES
+REF-0590,NoName057(16),NoName057(16),noname057(16),13,YES
+REF-0590,NoName057(16),NoName05716,noname05716,11,YES
+REF-0591,Nullbulge,Nullbulge,nullbulge,9,YES
+REF-0592,NyxarGroup,NyxarGroup,nyxargroup,10,YES
+REF-0593,OUTLAW SPIDER,OUTLAW SPIDER,outlaw spider,13,YES
+REF-0594,OVERLORD SPIDER,OVERLORD SPIDER,overlord spider,15,YES
+REF-0595,OilAlpha,OilAlpha,oilalpha,8,YES
+REF-0596,OldGremlin,OldGremlin,oldgremlin,10,YES
+REF-0597,OnionDog,OnionDog,oniondog,8,YES
+REF-0598,Opal Sleet,Konni,konni,5,YES
+REF-0598,Opal Sleet,Opal Sleet,opal sleet,10,YES
+REF-0598,Opal Sleet,OSMIUM,osmium,6,YES
+REF-0598,Opal Sleet,Vedalia,vedalia,7,YES
+REF-0599,Operation BugDrop,Operation BugDrop,operation bugdrop,17,YES
+REF-0600,Operation Cobalt Whisper,Operation Cobalt Whisper,operation cobalt whisper,24,YES
+REF-0601,Operation Comando,Operation Comando,operation comando,17,YES
+REF-0602,Operation DRBControl,Operation DRBControl,operation drbcontrol,20,YES
+REF-0603,Operation Emmental,Operation Emmental,operation emmental,18,YES
+REF-0603,Operation Emmental,Retefe Gang,retefe gang,11,YES
+REF-0603,Operation Emmental,Retefe Group,retefe group,12,YES
+REF-0604,Operation ForumTroll,Operation ForumTroll,operation forumtroll,20,YES
+REF-0605,Operation Ghoul,Operation Ghoul,operation ghoul,15,YES
+REF-0606,Operation Kabar Cobra,Operation Kabar Cobra,operation kabar cobra,21,YES
+REF-0607,Operation Parliament,Operation Parliament,operation parliament,20,YES
+REF-0608,Operation Poison Needles,Operation Poison Needles,operation poison needles,24,YES
+REF-0609,Operation Red Signature,Operation Red Signature,operation red signature,23,YES
+REF-0610,Operation Shadow Force,Larva-24013,larva-24013,11,YES
+REF-0610,Operation Shadow Force,Operation Shadow Force,operation shadow force,22,YES
+REF-0610,Operation Shadow Force,TA-ShadowCricket,ta-shadowcricket,16,YES
+REF-0611,Operation ShadowHammer,Operation ShadowHammer,operation shadowhammer,22,YES
+REF-0612,Operation Sharpshooter,Operation Sharpshooter,operation sharpshooter,22,YES
+REF-0613,Operation Soft Cell,GALLIUM,gallium,7,NO
+REF-0613,Operation Soft Cell,Operation Soft Cell,operation soft cell,19,NO
+REF-0614,Operation Triangulation,Operation Triangulation,operation triangulation,23,YES
+REF-0615,Operation WizardOpium,Operation WizardOpium,operation wizardopium,21,YES
+REF-0616,Operation Wocao,Operation Wocao,operation wocao,15,YES
+REF-0617,Orova,Orova,orova,5,YES
+REF-0618,OurMine,OurMine,ourmine,7,YES
+REF-0619,OverFlame,OverFlame,overflame,9,YES
+REF-0620,PALE PANDA,PALE PANDA,pale panda,10,YES
+REF-0621,PARINACOTA,PARINACOTA,parinacota,10,YES
+REF-0621,PARINACOTA,Wadhrama,wadhrama,8,YES
+REF-0621,PARINACOTA,Wine Tempest,wine tempest,12,YES
+REF-0622,PIZZO SPIDER,Ambiorx,ambiorx,7,YES
+REF-0622,PIZZO SPIDER,DD4BC,dd4bc,5,YES
+REF-0622,PIZZO SPIDER,PIZZO SPIDER,pizzo spider,12,YES
+REF-0623,POISON CARP,Earth Empusa,earth empusa,12,YES
+REF-0623,POISON CARP,Evil Eye,evil eye,8,YES
+REF-0623,POISON CARP,POISON CARP,poison carp,11,YES
+REF-0623,POISON CARP,Red Dev 16,red dev 16,10,YES
+REF-0624,POISONUS PANDA,POISONUS PANDA,poisonus panda,14,YES
+REF-0625,PREDATOR PANDA,PREDATOR PANDA,predator panda,14,YES
+REF-0626,Pacha Group,Pacha Group,pacha group,11,YES
+REF-0627,Packrat,Packrat,packrat,7,YES
+REF-0628,PassCV,PassCV,passcv,6,YES
+REF-0629,Patched Lightning,Patched Lightning,patched lightning,17,YES
+REF-0629,Patched Lightning,Storm-0113,storm-0113,10,YES
+REF-0630,PayTool,PayTool,paytool,7,YES
+REF-0631,Pearl Sleet,DEV-0215,dev-0215,8,YES
+REF-0631,Pearl Sleet,LAWRENCIUM,lawrencium,10,YES
+REF-0631,Pearl Sleet,Pearl Sleet,pearl sleet,11,YES
+REF-0632,People's Cyber Army of Russia,People's Cyber Army of Russia,people's cyber army of russia,29,YES
+REF-0633,PerSwaysion,PerSwaysion,perswaysion,11,YES
+REF-0634,PhantomControl,PhantomControl,phantomcontrol,14,YES
+REF-0635,Phlox Tempest,DEV-0796,dev-0796,8,YES
+REF-0635,Phlox Tempest,Phlox Tempest,phlox tempest,13,YES
+REF-0636,Pickaxe,Pickaxe,pickaxe,7,YES
+REF-0636,Pickaxe,Prying Libra,prying libra,12,YES
+REF-0637,Pinstripe Lightning,Arid Viper,arid viper,10,NO
+REF-0637,Pinstripe Lightning,Desert Falcons,desert falcons,14,YES
+REF-0637,Pinstripe Lightning,NIOBIUM,niobium,7,YES
+REF-0637,Pinstripe Lightning,Pinstripe Lightning,pinstripe lightning,19,YES
+REF-0637,Pinstripe Lightning,RENEGADE JACKAL,renegade jackal,15,YES
+REF-0637,Pinstripe Lightning,Scimitar,scimitar,8,YES
+REF-0638,PlushDaemon,PlushDaemon,plushdaemon,11,YES
+REF-0639,PoisonSeed,PoisonSeed,poisonseed,10,YES
+REF-0640,PowerPool,IAmTheKing,iamtheking,10,YES
+REF-0640,PowerPool,PowerPool,powerpool,9,YES
+REF-0641,Predatory Sparrow,Gonjeshke Darande,gonjeshke darande,17,YES
+REF-0641,Predatory Sparrow,Indra,indra,5,YES
+REF-0641,Predatory Sparrow,Predatory Sparrow,predatory sparrow,17,YES
+REF-0642,ProCC,ProCC,procc,5,YES
+REF-0643,Prolific Puma,Prolific Puma,prolific puma,13,YES
+REF-0644,Prophet Spider,GOLD MELODY,gold melody,11,YES
+REF-0644,Prophet Spider,Prophet Spider,prophet spider,14,YES
+REF-0644,Prophet Spider,UNC961,unc961,6,YES
+REF-0645,PurpleHaze,PurpleHaze,purplehaze,10,YES
+REF-0646,R00tK1T,R00tK1T,r00tk1t,7,YES
+REF-0647,RADIO PANDA,RADIO PANDA,radio panda,11,YES
+REF-0647,RADIO PANDA,Shrouded Crossbow,shrouded crossbow,17,YES
+REF-0648,RATPAK SPIDER,RATPAK SPIDER,ratpak spider,13,YES
+REF-0649,REF2924,REF2924,ref2924,7,YES
+REF-0650,REF5961,REF5961,ref5961,7,YES
+REF-0651,REF7707,CL-STA-0049,cl-sta-0049,11,YES
+REF-0651,REF7707,Jewelbug,jewelbug,8,YES
+REF-0651,REF7707,REF7707,ref7707,7,YES
+REF-0652,RGB-TEAM,RGB-TEAM,rgb-team,8,YES
+REF-0653,RIDDLE SPIDER,RIDDLE SPIDER,riddle spider,13,YES
+REF-0654,RUBYCARP,RUBYCARP,rubycarp,8,YES
+REF-0655,RaHDit,RaHDit,rahdit,6,YES
+REF-0655,RaHDit,Russian Angry Hackers Did It,russian angry hackers did it,28,YES
+REF-0656,RansomHouse,RansomHouse,ransomhouse,11,YES
+REF-0657,RansomHub,RansomHub,ransomhub,9,YES
+REF-0658,RansomVC,Ransomed.vc,ransomed.vc,11,YES
+REF-0658,RansomVC,RansomVC,ransomvc,8,YES
+REF-0659,Raspberry Typhoon,RADIUM,radium,6,NO
+REF-0659,Raspberry Typhoon,Raspberry Typhoon,raspberry typhoon,17,NO
+REF-0660,Rebel Jackal,FallagaTeam,fallagateam,11,YES
+REF-0660,Rebel Jackal,Rebel Jackal,rebel jackal,12,YES
+REF-0661,Reckless Rabbit,Reckless Rabbit,reckless rabbit,15,YES
+REF-0662,Red Charon,Red Charon,red charon,10,YES
+REF-0663,Red Dev 17,Red Dev 17,red dev 17,10,YES
+REF-0664,Red Menshen,Earth Bluecrow,earth bluecrow,14,YES
+REF-0664,Red Menshen,Red Dev 18,red dev 18,10,YES
+REF-0664,Red Menshen,Red Menshen,red menshen,11,YES
+REF-0665,Red Nue,LuoYu,luoyu,5,YES
+REF-0665,Red Nue,Red Nue,red nue,7,YES
+REF-0666,Red-Lili,Red-Lili,red-lili,8,YES
+REF-0667,RedAlpha,DeepCliff,deepcliff,9,YES
+REF-0667,RedAlpha,Red Dev 3,red dev 3,9,YES
+REF-0667,RedAlpha,RedAlpha,redalpha,8,YES
+REF-0668,RedGolf,RedGolf,redgolf,7,YES
+REF-0669,RedJuliett,RedJuliett,redjuliett,10,YES
+REF-0670,RedKitten,RedKitten,redkitten,9,YES
+REF-0671,RedStinger,Bad Magic,bad magic,9,YES
+REF-0671,RedStinger,RedStinger,redstinger,10,YES
+REF-0672,Redfly,Redfly,redfly,6,YES
+REF-0673,ResumeLooters,ResumeLooters,resumelooters,13,YES
+REF-0674,Returned Libra,8220 Mining Group,8220 mining group,17,YES
+REF-0674,Returned Libra,Returned Libra,returned libra,14,YES
+REF-0675,RevengeHotels,RevengeHotels,revengehotels,13,YES
+REF-0676,RipperSec,RipperSec,rippersec,9,YES
+REF-0677,Roaming Mantis,Roaming Mantis,roaming mantis,14,YES
+REF-0677,Roaming Mantis,Roaming Mantis Group,roaming mantis group,20,YES
+REF-0678,Roaming Tiger,BRONZE WOODLAND,bronze woodland,15,YES
+REF-0678,Roaming Tiger,Roaming Tiger,roaming tiger,13,YES
+REF-0678,Roaming Tiger,Rotten Tomato,rotten tomato,13,YES
+REF-0679,RomCom,RomCom,romcom,6,YES
+REF-0679,RomCom,Storm-0978,storm-0978,10,YES
+REF-0679,RomCom,UAT-5647,uat-5647,8,YES
+REF-0680,Ruby Sleet,CERIUM,cerium,6,YES
+REF-0680,Ruby Sleet,Ruby Sleet,ruby sleet,10,YES
+REF-0681,RuskiNet,RuskiNet,ruskinet,8,YES
+REF-0682,Ruthless Rabbit,Ruthless Rabbit,ruthless rabbit,15,YES
+REF-0683,SABRE PANDA,SABRE PANDA,sabre panda,11,YES
+REF-0684,SALTY SPIDER,SALTY SPIDER,salty spider,12,YES
+REF-0685,SAMBASPIDER,SAMBASPIDER,sambaspider,11,YES
+REF-0686,SAMURAI PANDA,PLA Navy,pla navy,8,NO
+REF-0686,SAMURAI PANDA,SAMURAI PANDA,samurai panda,13,YES
+REF-0686,SAMURAI PANDA,Wisp Team,wisp team,9,YES
+REF-0687,SCARLETEEL,SCARLETEEL,scarleteel,10,YES
+REF-0688,SCULLY SPIDER,SCULLY SPIDER,scully spider,13,YES
+REF-0689,SEXi,SEXi,sexi,4,YES
+REF-0690,SHADOW-AETHER-015,SHADOW-AETHER-015,shadow-aether-015,17,YES
+REF-0691,SHADOW-VOID-042,SHADOW-VOID-042,shadow-void-042,15,YES
+REF-0692,SHADOW-WATER-063,SHADOW-WATER-063,shadow-water-063,16,YES
+REF-0693,SHARK SPIDER,SHARK SPIDER,shark spider,12,YES
+REF-0694,SILKFIN AGENCY,SILKFIN AGENCY,silkfin agency,14,YES
+REF-0695,SINGING SPIDER,SINGING SPIDER,singing spider,14,YES
+REF-0696,SLIME29,SLIME29,slime29,7,YES
+REF-0697,SLIME88,SLIME88,slime88,7,YES
+REF-0698,SMOKY SPIDER,SMOKY SPIDER,smoky spider,12,YES
+REF-0699,SNOWGLOBE,Animal Farm,animal farm,11,YES
+REF-0699,SNOWGLOBE,ATK8,atk8,4,YES
+REF-0699,SNOWGLOBE,SNOWGLOBE,snowglobe,9,YES
+REF-0700,SOLAR SPIDER,SOLAR SPIDER,solar spider,12,YES
+REF-0701,SPICY PANDA,SPICY PANDA,spicy panda,11,YES
+REF-0702,SPIKEDWINE,SPIKEDWINE,spikedwine,10,YES
+REF-0703,STAC5143,STAC5143,stac5143,8,YES
+REF-0704,STARDUST CHOLLIMA,Sapphire Sleet,sapphire sleet,14,NO
+REF-0704,STARDUST CHOLLIMA,STARDUST CHOLLIMA,stardust chollima,17,NO
+REF-0705,SWEED,SWEED,sweed,5,YES
+REF-0706,SYLHET GANG-SG,SYLHET GANG-SG,sylhet gang-sg,14,YES
+REF-0707,Saad Tycoon,Saad Tycoon,saad tycoon,11,YES
+REF-0708,SandCat,SandCat,sandcat,7,YES
+REF-0709,Sandman APT,Sandman APT,sandman apt,11,YES
+REF-0710,Sands Casino,Sands Casino,sands casino,12,YES
+REF-0711,Sath-ı Müdafaa,Sath-ı Müdafaa,sath-ı müdafaa,14,YES
+REF-0712,ScamClub,ScamClub,scamclub,8,YES
+REF-0713,Scarab,Scarab,scarab,6,YES
+REF-0714,Scarred Manticore,Scarred Manticore,scarred manticore,17,YES
+REF-0715,Scattered Canary,Scattered Canary,scattered canary,16,YES
+REF-0716,Scattered Lapsus Hunters,Scattered Lapsus Hunters,scattered lapsus hunters,24,YES
+REF-0716,Scattered Lapsus Hunters,Scattered Lapsus$ Hunters,scattered lapsus$ hunters,25,YES
+REF-0717,ScreamedJungle,ScreamedJungle,screamedjungle,14,YES
+REF-0718,Scripted Sparrow,Scripted Sparrow,scripted sparrow,16,YES
+REF-0719,Shadow Network,Shadow Network,shadow network,14,YES
+REF-0720,Shadow-Earth-053,Shadow-Earth-053,shadow-earth-053,16,YES
+REF-0721,ShadowSyndicate,ShadowSyndicate,shadowsyndicate,15,YES
+REF-0722,ShadyPanda,ShadyPanda,shadypanda,10,YES
+REF-0723,ShaggyPanther,ShaggyPanther,shaggypanther,13,YES
+REF-0724,Shahid Hemmat,Shahid Hemmat,shahid hemmat,13,YES
+REF-0725,Shamoon Group,Cutting Sword of Justice,cutting sword of justice,24,YES
+REF-0725,Shamoon Group,Shamoon Group,shamoon group,13,YES
+REF-0726,SharpPanda,Sharp Dragon,sharp dragon,12,YES
+REF-0726,SharpPanda,SharpPanda,sharppanda,10,YES
+REF-0727,ShinyHunters,ShinyHunters,shinyhunters,12,YES
+REF-0728,ShroudedSnooper,ShroudedSnooper,shroudedsnooper,15,YES
+REF-0729,SiegedSec,SiegedSec,siegedsec,9,YES
+REF-0730,Siesta,Siesta,siesta,6,YES
+REF-0731,SilitNetwork,SilitNetwork,silitnetwork,12,YES
+REF-0732,SilkParasite,SilkParasite,silkparasite,12,YES
+REF-0733,SilkSpecter,SilkSpecter,silkspecter,11,YES
+REF-0734,SilverFish,SilverFish,silverfish,10,YES
+REF-0735,Sima,Sima,sima,4,YES
+REF-0736,SingularityMD,SingularityMD,singularitymd,13,YES
+REF-0737,Sinobi,Sinobi,sinobi,6,YES
+REF-0738,SkidSec,SkidSec,skidsec,7,YES
+REF-0738,SkidSec,SkidSec Leaks,skidsec leaks,13,YES
+REF-0739,Slingshot,Slingshot,slingshot,9,YES
+REF-0740,SlopAds,SlopAds,slopads,7,YES
+REF-0741,SloppyLemming,SloppyLemming,sloppylemming,13,YES
+REF-0742,Smishing Triad,Smishing Triad,smishing triad,14,YES
+REF-0743,SmugX,SmugX,smugx,5,YES
+REF-0744,Snake Wine,Snake Wine,snake wine,10,YES
+REF-0745,SneakyChef,SneakyChef,sneakychef,10,YES
+REF-0746,SnowSoul,SnowSoul,snowsoul,8,YES
+REF-0747,Solntsepek,Solntsepek,solntsepek,10,YES
+REF-0748,SongXY,SongXY,songxy,6,YES
+REF-0749,Sp1d3r,Sp1d3r,sp1d3r,6,YES
+REF-0750,SpaceBears,SpaceBears,spacebears,10,YES
+REF-0751,SparklingGoblin,SparklingGoblin,sparklinggoblin,15,YES
+REF-0752,Stargazer Goblin,Stargazer Goblin,stargazer goblin,16,YES
+REF-0753,Starry Addax,Starry Addax,starry addax,12,YES
+REF-0754,Storm Cloud,Storm Cloud,storm cloud,11,YES
+REF-0755,Storm-0062,DarkShadow,darkshadow,10,YES
+REF-0755,Storm-0062,Oro0lxy,oro0lxy,7,YES
+REF-0755,Storm-0062,Storm-0062,storm-0062,10,YES
+REF-0756,Storm-0249,DEV-0249,dev-0249,8,YES
+REF-0756,Storm-0249,Storm-0249,storm-0249,10,YES
+REF-0757,Storm-0252,CHATTY SPIDER,chatty spider,13,YES
+REF-0757,Storm-0252,Storm-0252,storm-0252,10,YES
+REF-0758,Storm-0324,DEV-0324,dev-0324,8,YES
+REF-0758,Storm-0324,Sagrid,sagrid,6,YES
+REF-0758,Storm-0324,Storm-0324,storm-0324,10,YES
+REF-0758,Storm-0324,TA543,ta543,5,YES
+REF-0759,Storm-0381,DEV-0381,dev-0381,8,YES
+REF-0759,Storm-0381,Storm-0381,storm-0381,10,YES
+REF-0760,Storm-0473,Storm-0473,storm-0473,10,YES
+REF-0760,Storm-0473,UNC2849,unc2849,7,YES
+REF-0761,Storm-0494,Storm-0494,storm-0494,10,YES
+REF-0762,Storm-0506,Storm-0506,storm-0506,10,YES
+REF-0763,Storm-0530,DEV-0530,dev-0530,8,YES
+REF-0763,Storm-0530,H0lyGh0st,h0lygh0st,9,YES
+REF-0763,Storm-0530,Storm-0530,storm-0530,10,YES
+REF-0764,Storm-0539,Storm-0539,storm-0539,10,YES
+REF-0765,Storm-0558,Storm-0558,storm-0558,10,YES
+REF-0766,Storm-0826,Storm-0826,storm-0826,10,YES
+REF-0767,Storm-0829,DEV-0829,dev-0829,8,YES
+REF-0767,Storm-0829,Nwgen Team,nwgen team,10,YES
+REF-0767,Storm-0829,Storm-0829,storm-0829,10,YES
+REF-0768,Storm-0835,Storm-0835,storm-0835,10,YES
+REF-0769,Storm-0867,DEV-0867,dev-0867,8,YES
+REF-0769,Storm-0867,Storm-0867,storm-0867,10,YES
+REF-0770,Storm-0940,CovertNetwork-1658,covertnetwork-1658,18,YES
+REF-0770,Storm-0940,ORB07,orb07,5,YES
+REF-0770,Storm-0940,Storm-0940,storm-0940,10,YES
+REF-0771,Storm-1044,DEV-1044,dev-1044,8,YES
+REF-0771,Storm-1044,Storm-1044,storm-1044,10,YES
+REF-0772,Storm-1084,DEV-1084,dev-1084,8,YES
+REF-0772,Storm-1084,Storm-1084,storm-1084,10,YES
+REF-0773,Storm-1099,Storm-1099,storm-1099,10,YES
+REF-0774,Storm-1101,DEV-1101,dev-1101,8,YES
+REF-0774,Storm-1101,Storm-1101,storm-1101,10,YES
+REF-0775,Storm-1113,APOTHECARY SPIDER,apothecary spider,17,YES
+REF-0775,Storm-1113,Storm-1113,storm-1113,10,YES
+REF-0776,Storm-1133,Storm-1133,storm-1133,10,YES
+REF-0777,Storm-1152,Storm-1152,storm-1152,10,YES
+REF-0778,Storm-1167,DEV-1167,dev-1167,8,YES
+REF-0778,Storm-1167,Storm-1167,storm-1167,10,YES
+REF-0779,Storm-1175,Storm-1175,storm-1175,10,YES
+REF-0780,Storm-1283,Storm-1283,storm-1283,10,YES
+REF-0781,Storm-1286,Storm-1286,storm-1286,10,YES
+REF-0782,Storm-1295,DEV-1295,dev-1295,8,YES
+REF-0782,Storm-1295,Storm-1295,storm-1295,10,YES
+REF-0783,Storm-1516,CopyCop,copycop,7,YES
+REF-0783,Storm-1516,Storm-1516,storm-1516,10,YES
+REF-0784,Storm-1575,Storm-1575,storm-1575,10,YES
+REF-0785,Storm-1674,Storm-1674,storm-1674,10,YES
+REF-0786,Storm-1679,Storm-1679,storm-1679,10,YES
+REF-0787,Storm-1747,Storm-1747,storm-1747,10,YES
+REF-0788,Storm-1849,Storm-1849,storm-1849,10,YES
+REF-0788,Storm-1849,UAT4356,uat4356,7,YES
+REF-0789,Storm-1977,Storm-1977,storm-1977,10,YES
+REF-0790,Storm-2077,RedNovember,rednovember,11,YES
+REF-0790,Storm-2077,Storm-2077,storm-2077,10,YES
+REF-0790,Storm-2077,TAG-100,tag-100,7,YES
+REF-0791,Storm-2139,Storm-2139,storm-2139,10,YES
+REF-0792,Storm-2372,Storm-2372,storm-2372,10,YES
+REF-0793,Storm-2460,Storm-2460,storm-2460,10,YES
+REF-0794,Storm-2561,Storm-2561,storm-2561,10,YES
+REF-0795,Storm-2603,Storm-2603,storm-2603,10,YES
+REF-0796,Storm-2657,Storm-2657,storm-2657,10,YES
+REF-0797,Storm-2945,Storm-2945,storm-2945,10,YES
+REF-0798,Storm-2949,Storm-2949,storm-2949,10,YES
+REF-0799,StucxTeam,StucxTeam,stucxteam,9,YES
+REF-0800,Sunglow Blizzard,DEV-0665,dev-0665,8,YES
+REF-0800,Sunglow Blizzard,Sunglow Blizzard,sunglow blizzard,16,YES
+REF-0801,Swan Vector,Swan Vector,swan vector,11,YES
+REF-0802,TA2101,DEV-0216,dev-0216,8,YES
+REF-0802,TA2101,GOLD VILLAGE,gold village,12,YES
+REF-0802,TA2101,Maze Team,maze team,9,YES
+REF-0802,TA2101,Storm-0216,storm-0216,10,YES
+REF-0802,TA2101,TA2101,ta2101,6,YES
+REF-0802,TA2101,TUNNEL SPIDER,tunnel spider,13,YES
+REF-0802,TA2101,TWISTED SPIDER,twisted spider,14,YES
+REF-0802,TA2101,UNC2198,unc2198,7,YES
+REF-0803,TA2536,TA2536,ta2536,6,YES
+REF-0804,TA2552,TA2552,ta2552,6,YES
+REF-0805,TA2719,TA2719,ta2719,6,YES
+REF-0806,TA2722,Balikbayan Foxes,balikbayan foxes,16,YES
+REF-0806,TA2722,TA2722,ta2722,6,YES
+REF-0807,TA2723,TA2723,ta2723,6,YES
+REF-0808,TA2725,TA2725,ta2725,6,YES
+REF-0809,TA402,TA402,ta402,5,YES
+REF-0810,TA406,TA406,ta406,5,YES
+REF-0811,TA410,TA410,ta410,5,YES
+REF-0812,TA428,BRONZE DUDLEY,bronze dudley,13,YES
+REF-0812,TA428,Colourful Panda,colourful panda,15,YES
+REF-0812,TA428,TA428,ta428,5,YES
+REF-0813,TA444,TA444,ta444,5,YES
+REF-0814,TA455,TA455,ta455,5,YES
+REF-0815,TA482,TA482,ta482,5,YES
+REF-0816,TA4903,TA4903,ta4903,6,YES
+REF-0817,TA4922,TA4922,ta4922,6,YES
+REF-0818,TA499,Lexus,lexus,5,YES
+REF-0818,TA499,TA499,ta499,5,YES
+REF-0818,TA499,Vovan,vovan,5,YES
+REF-0819,TA516,TA516,ta516,5,YES
+REF-0820,TA530,TA530,ta530,5,YES
+REF-0821,TA547,TA547,ta547,5,YES
+REF-0822,TA554,TA554,ta554,5,YES
+REF-0822,TA554,TH-163,th-163,6,YES
+REF-0823,TA555,TA555,ta555,5,YES
+REF-0824,TA558,TA558,ta558,5,YES
+REF-0825,TA570,DEV-0450,dev-0450,8,YES
+REF-0825,TA570,TA570,ta570,5,YES
+REF-0826,TA571,TA571,ta571,5,YES
+REF-0827,TA575,TA575,ta575,5,YES
+REF-0828,TA579,TA579,ta579,5,YES
+REF-0829,TA584,Storm-0900,storm-0900,10,YES
+REF-0829,TA584,TA584,ta584,5,YES
+REF-0830,TA800,TA800,ta800,5,YES
+REF-0831,TA829,TA829,ta829,5,YES
+REF-0832,TA866,TA866,ta866,5,YES
+REF-0833,TAG-112,TAG-112,tag-112,7,YES
+REF-0834,TAG-124,LandUpdate808,landupdate808,13,YES
+REF-0834,TAG-124,TAG-124,tag-124,7,YES
+REF-0835,TAG-140,TAG-140,tag-140,7,YES
+REF-0836,TAG-28,TAG-28,tag-28,6,YES
+REF-0837,TAG-56,TAG-56,tag-56,6,YES
+REF-0838,TEMP.Hermit,HERMIT NEPTUNE,hermit neptune,14,YES
+REF-0838,TEMP.Hermit,TEMP.Hermit,temp.hermit,11,YES
+REF-0839,TEMP_Heretic,TEMP_Heretic,temp_heretic,12,YES
+REF-0840,TERBIUM,TERBIUM,terbium,7,YES
+REF-0841,TEST PANDA,TEST PANDA,test panda,10,YES
+REF-0842,TIDRONE,Earth Ammit,earth ammit,11,YES
+REF-0842,TIDRONE,TIDRONE,tidrone,7,YES
+REF-0842,TIDRONE,VENOM,venom,5,YES
+REF-0843,TINY SPIDER,TINY SPIDER,tiny spider,11,YES
+REF-0844,TOXCAR CYBER TEAM,TOXCAR CYBER TEAM,toxcar cyber team,17,YES
+REF-0845,TOXIC PANDA,TOXIC PANDA,toxic panda,11,YES
+REF-0846,TRACER KITTEN,TRACER KITTEN,tracer kitten,13,YES
+REF-0847,TRAVELING SPIDER,TRAVELING SPIDER,traveling spider,16,YES
+REF-0848,TRIPLESTRENGTH,TRIPLESTRENGTH,triplestrength,14,YES
+REF-0849,Taidoor,Earth Aughisky,earth aughisky,14,YES
+REF-0849,Taidoor,Taidoor,taidoor,7,YES
+REF-0850,TaskMasters,BlueTraveller,bluetraveller,13,YES
+REF-0850,TaskMasters,TaskMasters,taskmasters,11,YES
+REF-0851,Team-Xecuter,Team-Xecuter,team-xecuter,12,YES
+REF-0852,Team46,TaxOff,taxoff,6,YES
+REF-0852,Team46,Team46,team46,6,YES
+REF-0853,TeamPCP,Altered Spider,altered spider,14,YES
+REF-0853,TeamPCP,CanisterWorm,canisterworm,12,YES
+REF-0853,TeamPCP,DeadCatx3,deadcatx3,9,YES
+REF-0853,TeamPCP,PCPcat,pcpcat,6,YES
+REF-0853,TeamPCP,ShellForce,shellforce,10,YES
+REF-0853,TeamPCP,TeamPCP,teampcp,7,YES
+REF-0854,TeamSpy Crew,Anger Bear,anger bear,10,YES
+REF-0854,TeamSpy Crew,IRON LYRIC,iron lyric,10,YES
+REF-0854,TeamSpy Crew,Team Bear,team bear,9,YES
+REF-0854,TeamSpy Crew,TeamSpy,teamspy,7,YES
+REF-0854,TeamSpy Crew,TeamSpy Crew,teamspy crew,12,YES
+REF-0855,TeamXRat,CorporacaoXRat,corporacaoxrat,14,YES
+REF-0855,TeamXRat,CorporationXRat,corporationxrat,15,YES
+REF-0855,TeamXRat,TeamXRat,teamxrat,8,YES
+REF-0856,Teleboyi,Teleboyi,teleboyi,8,YES
+REF-0857,TempTick,TempTick,temptick,8,YES
+REF-0858,TetrisPhantom,TetrisPhantom,tetrisphantom,13,YES
+REF-0859,The Big Bang,The Big Bang,the big bang,12,YES
+REF-0860,The Gentlemen,The Gentlemen,the gentlemen,13,YES
+REF-0861,The Shadow Brokers,Shadow Brokers,shadow brokers,14,YES
+REF-0861,The Shadow Brokers,ShadowBrokers,shadowbrokers,13,YES
+REF-0861,The Shadow Brokers,The Shadow Brokers,the shadow brokers,18,YES
+REF-0861,The Shadow Brokers,The ShadowBrokers,the shadowbrokers,17,YES
+REF-0861,The Shadow Brokers,TSB,tsb,3,YES
+REF-0862,TheDarkOverlord,TheDarkOverlord,thedarkoverlord,15,YES
+REF-0863,TheWizards,TheWizards,thewizards,10,YES
+REF-0864,Threat Actor 888,Threat Actor 888,threat actor 888,16,YES
+REF-0865,Threatsec,Threatsec,threatsec,9,YES
+REF-0866,Thrip,ATK78,atk78,5,YES
+REF-0866,Thrip,Thrip,thrip,5,NO
+REF-0867,TianWu,TianWu,tianwu,6,YES
+REF-0868,TiltedTemple,Circle Typhoon,circle typhoon,14,NO
+REF-0868,TiltedTemple,DEV-0322,dev-0322,8,YES
+REF-0868,TiltedTemple,TiltedTemple,tiltedtemple,12,YES
+REF-0869,TraderTraitor,Jade Sleet,jade sleet,10,YES
+REF-0869,TraderTraitor,Pukchong,pukchong,8,YES
+REF-0869,TraderTraitor,TraderTraitor,tradertraitor,13,YES
+REF-0869,TraderTraitor,UNC4899,unc4899,7,YES
+REF-0870,TridentLocker,TridentLocker,tridentlocker,13,YES
+REF-0871,Tstark,Tstark,tstark,6,YES
+REF-0872,TunnelSnake,TunnelSnake,tunnelsnake,11,YES
+REF-0873,TurkHackTeam,Turk Hack Team,turk hack team,14,YES
+REF-0873,TurkHackTeam,TurkHackTeam,turkhackteam,12,YES
+REF-0874,TwoSail Junk,Operation Poisoned News,operation poisoned news,23,YES
+REF-0874,TwoSail Junk,TwoSail Junk,twosail junk,12,YES
+REF-0875,UAC-0006,UAC-0006,uac-0006,8,YES
+REF-0876,UAC-0020,SickSync,sicksync,8,YES
+REF-0876,UAC-0020,TEMP.Vermin,temp.vermin,11,YES
+REF-0876,UAC-0020,UAC-0020,uac-0020,8,YES
+REF-0876,UAC-0020,Vermin,vermin,6,YES
+REF-0876,UAC-0020,VERMIN RELIC,vermin relic,12,YES
+REF-0877,UAC-0050,UAC-0050,uac-0050,8,YES
+REF-0878,UAC-0063,UAC-0063,uac-0063,8,YES
+REF-0879,UAC-0094,UAC-0094,uac-0094,8,YES
+REF-0880,UAC-0099,UAC-0099,uac-0099,8,YES
+REF-0881,UAC-0102,UAC-0102,uac-0102,8,YES
+REF-0882,UAC-0118,FromRussiaWithLove,fromrussiawithlove,18,YES
+REF-0882,UAC-0118,FRwL,frwl,4,YES
+REF-0882,UAC-0118,UAC-0118,uac-0118,8,YES
+REF-0883,UAC-0149,UAC-0149,uac-0149,8,YES
+REF-0884,UAC-0154,UAC-0154,uac-0154,8,YES
+REF-0885,UAC-0184,UAC-0184,uac-0184,8,YES
+REF-0886,UAC-0185,UAC-0185,uac-0185,8,YES
+REF-0886,UAC-0185,UNC4221,unc4221,7,YES
+REF-0887,UAC-0194,UAC-0194,uac-0194,8,YES
+REF-0888,UAC-0215,UAC-0215,uac-0215,8,YES
+REF-0889,UAC-0219,UAC-0219,uac-0219,8,YES
+REF-0890,UAC-0226,UAC-0226,uac-0226,8,YES
+REF-0891,UAC-0227,UAC-0227,uac-0227,8,YES
+REF-0892,UAC-0239,UAC-0239,uac-0239,8,YES
+REF-0893,UAC-0241,UAC-0241,uac-0241,8,YES
+REF-0894,UAC-0245,UAC-0245,uac-0245,8,YES
+REF-0895,UAT-10362,UAT-10362,uat-10362,9,YES
+REF-0896,UAT-10608,UAT-10608,uat-10608,9,YES
+REF-0897,UAT-11795,UAT-11795,uat-11795,9,YES
+REF-0898,UAT-5394,UAT-5394,uat-5394,8,YES
+REF-0899,UAT-5918,UAT-5918,uat-5918,8,YES
+REF-0900,UAT-6382,UAT-6382,uat-6382,8,YES
+REF-0901,UAT-7237,CL-STA-1062,cl-sta-1062,11,YES
+REF-0901,UAT-7237,UAT-7237,uat-7237,8,YES
+REF-0902,UAT-7810,UAT-7810,uat-7810,8,YES
+REF-0903,UAT-8099,UAT-8099,uat-8099,8,YES
+REF-0904,UAT-8302,UAT-8302,uat-8302,8,YES
+REF-0905,UAT-8616,UAT-8616,uat-8616,8,YES
+REF-0906,UAT-8837,UAT-8837,uat-8837,8,YES
+REF-0907,UAT-9244,UAT-9244,uat-9244,8,YES
+REF-0908,UAT-9686,UAT-9686,uat-9686,8,YES
+REF-0909,UAT-9921,UAT-9921,uat-9921,8,YES
+REF-0909,UAT-9921,VoidLink Operator,voidlink operator,17,YES
+REF-0910,UNC1069,CryptoCore,cryptocore,10,NO
+REF-0910,UNC1069,MASAN,masan,5,YES
+REF-0910,UNC1069,MIDNIGHT NEPTUNE,midnight neptune,16,YES
+REF-0910,UNC1069,UNC1069,unc1069,7,NO
+REF-0911,UNC1088,RAVINE CASTLE,ravine castle,13,YES
+REF-0911,UNC1088,UNC1088,unc1088,7,YES
+REF-0912,UNC1549,Nimbus Manticore,nimbus manticore,16,YES
+REF-0912,UNC1549,UNC1549,unc1549,7,YES
+REF-0913,UNC1860,UNC1860,unc1860,7,YES
+REF-0914,UNC215,UNC215,unc215,6,YES
+REF-0915,UNC2447,UNC2447,unc2447,7,YES
+REF-0916,UNC2452,APT29,apt29,5,NO
+REF-0916,UNC2452,Cozy Bear,cozy bear,9,NO
+REF-0916,UNC2452,DarkHalo,darkhalo,8,YES
+REF-0916,UNC2452,Midnight Blizzard,midnight blizzard,17,NO
+REF-0916,UNC2452,NOBELIUM,nobelium,8,NO
+REF-0916,UNC2452,Solar Phoenix,solar phoenix,13,YES
+REF-0916,UNC2452,StellarParticle,stellarparticle,15,YES
+REF-0916,UNC2452,UNC2452,unc2452,7,NO
+REF-0917,UNC2465,UNC2465,unc2465,7,YES
+REF-0918,UNC2529,UNC2529,unc2529,7,YES
+REF-0919,UNC2565,Hive0127,hive0127,8,YES
+REF-0919,UNC2565,UNC2565,unc2565,7,YES
+REF-0920,UNC2659,UNC2659,unc2659,7,YES
+REF-0921,UNC2717,UNC2717,unc2717,7,YES
+REF-0922,UNC2814,DARK CASTLE,dark castle,11,YES
+REF-0922,UNC2814,UNC2814,unc2814,7,YES
+REF-0923,UNC2970,UNC2970,unc2970,7,YES
+REF-0924,UNC3569,UNC3569,unc3569,7,YES
+REF-0925,UNC3890,UNC3890,unc3890,7,YES
+REF-0926,UNC3973,UNC3973,unc3973,7,YES
+REF-0927,UNC4191,UNC4191,unc4191,7,YES
+REF-0928,UNC4487,UNC4487,unc4487,7,YES
+REF-0929,UNC4536,UNC4536,unc4536,7,YES
+REF-0930,UNC4540,UNC4540,unc4540,7,YES
+REF-0931,UNC4841,SLIME57,slime57,7,YES
+REF-0931,UNC4841,UNC4841,unc4841,7,YES
+REF-0932,UNC4990,UNC4990,unc4990,7,YES
+REF-0933,UNC5174,UNC5174,unc5174,7,YES
+REF-0933,UNC5174,Uteus,uteus,5,YES
+REF-0934,UNC5266,UNC5266,unc5266,7,YES
+REF-0935,UNC5291,UNC5291,unc5291,7,YES
+REF-0936,UNC5325,UNC5325,unc5325,7,YES
+REF-0937,UNC5330,UNC5330,unc5330,7,YES
+REF-0938,UNC5337,UNC5337,unc5337,7,YES
+REF-0939,UNC5342,UNC5342,unc5342,7,YES
+REF-0940,UNC5537,UNC5537,unc5537,7,YES
+REF-0941,UNC5820,UNC5820,unc5820,7,YES
+REF-0942,UNC6032,UNC6032,unc6032,7,YES
+REF-0943,UNC6040,UNC6040,unc6040,7,YES
+REF-0944,UNC6148,UNC6148,unc6148,7,YES
+REF-0945,UNC6201,UNC6201,unc6201,7,YES
+REF-0946,UNC6293,UNC6293,unc6293,7,YES
+REF-0947,UNC6353,UNC6353,unc6353,7,YES
+REF-0948,UNC6395,UNC6395,unc6395,7,YES
+REF-0949,UNC6426,UNC6426,unc6426,7,YES
+REF-0950,UNC6485,UNC6485,unc6485,7,YES
+REF-0951,UNC6508,UNC6508,unc6508,7,YES
+REF-0952,UNC6619,Shadow Campaigns,shadow campaigns,16,YES
+REF-0952,UNC6619,TGR-STA-1030,tgr-sta-1030,12,YES
+REF-0952,UNC6619,UNC6619,unc6619,7,YES
+REF-0953,UNC6671,UNC6671,unc6671,7,YES
+REF-0954,UNC6691,UNC6691,unc6691,7,YES
+REF-0955,UNC6692,UNC6692,unc6692,7,YES
+REF-0956,UNC6748,UNC6748,unc6748,7,YES
+REF-0957,UNG0002,UNG0002,ung0002,7,YES
+REF-0958,UNG0901,Operation CargoTalon,operation cargotalon,20,YES
+REF-0958,UNG0901,UNG0901,ung0901,7,YES
+REF-0958,UNG0901,Unknown-Group-901,unknown-group-901,17,YES
+REF-0959,UNION PANDA,UNION PANDA,union panda,11,YES
+REF-0960,UNION SPIDER,UNION SPIDER,union spider,12,YES
+REF-0961,UNK_AcademicFlare,UNK_AcademicFlare,unk_academicflare,17,YES
+REF-0962,UNK_DropPitch,UNK_DropPitch,unk_droppitch,13,YES
+REF-0963,UNK_FistBump,UNK_FistBump,unk_fistbump,12,YES
+REF-0964,UNK_RemoteRogue,UNK_RemoteRogue,unk_remoterogue,15,YES
+REF-0965,UNK_SparkyCarp,UNK_SparkyCarp,unk_sparkycarp,14,YES
+REF-0966,USDoD,USDoD,usdod,5,YES
+REF-0967,UTA0178,Red Dev 61,red dev 61,10,YES
+REF-0967,UTA0178,UNC5221,unc5221,7,YES
+REF-0967,UTA0178,UTA0178,uta0178,7,YES
+REF-0968,UTA0218,UTA0218,uta0218,7,YES
+REF-0969,UTA0352,UTA0352,uta0352,7,YES
+REF-0970,UTA0355,UTA0355,uta0355,7,YES
+REF-0971,UTA0388,UTA0388,uta0388,7,YES
+REF-0972,UTA0533,UTA0533,uta0533,7,YES
+REF-0973,UTG-Q-008,UTG-Q-008,utg-q-008,9,YES
+REF-0974,UTG-Q-010,UTG-Q-010,utg-q-010,9,YES
+REF-0975,Ukrainian Cyber Alliance,UCA,uca,3,YES
+REF-0975,Ukrainian Cyber Alliance,Ukrainian Cyber Alliance,ukrainian cyber alliance,24,YES
+REF-0976,Unfading Sea Haze,Unfading Sea Haze,unfading sea haze,17,YES
+REF-0977,Unit 8200,Duqu Group,duqu group,10,YES
+REF-0977,Unit 8200,Unit 8200,unit 8200,9,YES
+REF-0978,Unnamed Actor,Unnamed Actor,unnamed actor,13,YES
+REF-0979,UnsolicitedBooker,UnsolicitedBooker,unsolicitedbooker,17,YES
+REF-0980,Urpage,Urpage,urpage,6,YES
+REF-0981,UserSec,UserSec,usersec,7,YES
+REF-0982,VENOM SPIDER,badbullz,badbullz,8,YES
+REF-0982,VENOM SPIDER,badbullzvenom,badbullzvenom,13,YES
+REF-0982,VENOM SPIDER,VENOM SPIDER,venom spider,12,YES
+REF-0983,VICE SPIDER,VICE SPIDER,vice spider,11,NO
+REF-0984,VIKING SPIDER,VIKING SPIDER,viking spider,13,YES
+REF-0985,Vanilla Tempest,DEV-0832,dev-0832,8,YES
+REF-0985,Vanilla Tempest,Vanilla Tempest,vanilla tempest,15,YES
+REF-0985,Vanilla Tempest,Vice Society,vice society,12,YES
+REF-0985,Vanilla Tempest,VICE SPIDER,vice spider,11,NO
+REF-0986,Velvet Tempest,ALPHA SPIDER,alpha spider,12,NO
+REF-0986,Velvet Tempest,DEV-0504,dev-0504,8,YES
+REF-0986,Velvet Tempest,Velvet Tempest,velvet tempest,14,YES
+REF-0987,ViceLeaker,ViceLeaker,viceleaker,10,YES
+REF-0988,Vicious Panda,SixLittleMonkeys,sixlittlemonkeys,16,YES
+REF-0988,Vicious Panda,Vicious Panda,vicious panda,13,YES
+REF-0989,ViciousTrap,ViciousTrap,vicioustrap,11,YES
+REF-0990,Viking Jackal,Viking Jackal,viking jackal,13,YES
+REF-0990,Viking Jackal,Vikingdom,vikingdom,9,YES
+REF-0991,Void Arachne,Silver Fox,silver fox,10,YES
+REF-0991,Void Arachne,Void Arachne,void arachne,12,YES
+REF-0992,Void Balaur,Void Balaur,void balaur,11,YES
+REF-0993,Void Banshee,Void Banshee,void banshee,12,YES
+REF-0994,Void Blizzard,LAUNDRY BEAR,laundry bear,12,YES
+REF-0994,Void Blizzard,TA488,ta488,5,YES
+REF-0994,Void Blizzard,UAC-0190,uac-0190,8,YES
+REF-0994,Void Blizzard,Void Blizzard,void blizzard,13,YES
+REF-0995,Void Rabisu,Tropical Scorpius,tropical scorpius,17,YES
+REF-0995,Void Rabisu,Void Rabisu,void rabisu,11,YES
+REF-0996,VulzSecTeam,VulzSec,vulzsec,7,YES
+REF-0996,VulzSecTeam,VulzSecTeam,vulzsecteam,11,YES
+REF-0997,WARP PANDA,WARP PANDA,warp panda,10,YES
+REF-0998,WET PANDA,Red Chimera,red chimera,11,YES
+REF-0998,WET PANDA,WET PANDA,wet panda,9,YES
+REF-0999,WIP19,WIP19,wip19,5,YES
+REF-1000,Wassonite,Wassonite,wassonite,9,YES
+REF-1001,Watchdog,Thief Libra,thief libra,11,YES
+REF-1001,Watchdog,Watchdog,watchdog,8,YES
+REF-1002,Water Bakunawa,Water Bakunawa,water bakunawa,14,YES
+REF-1003,Water Barghest,Water Barghest,water barghest,14,YES
+REF-1004,Water Curupira,Water Curupira,water curupira,14,YES
+REF-1005,Water Gamayun,Water Gamayun,water gamayun,13,YES
+REF-1006,Water Kurita,Water Kurita,water kurita,12,YES
+REF-1007,Water Labbu,Water Labbu,water labbu,11,YES
+REF-1008,Water Makara,Water Makara,water makara,12,YES
+REF-1009,Water Orthrus,Water Orthrus,water orthrus,13,YES
+REF-1010,Water Saci,Water Saci,water saci,10,YES
+REF-1011,Water Sigbin,8220 Gang,8220 gang,9,YES
+REF-1011,Water Sigbin,Water Sigbin,water sigbin,12,YES
+REF-1012,WeRedEvils,WeRedEvils,weredevils,10,YES
+REF-1013,Webworm,Space Pirates,space pirates,13,YES
+REF-1013,Webworm,Webworm,webworm,7,YES
+REF-1014,WeedSec,WeedSec,weedsec,7,YES
+REF-1015,White Bear,Skipper Turla,skipper turla,13,YES
+REF-1015,White Bear,White Bear,white bear,10,YES
+REF-1016,WhiteCobra,WhiteCobra,whitecobra,10,YES
+REF-1017,WildCard,WildCard,wildcard,8,YES
+REF-1018,WildNeutron,Butterfly,butterfly,9,YES
+REF-1018,WildNeutron,Morpho,morpho,6,YES
+REF-1018,WildNeutron,Sphinx Moth,sphinx moth,11,YES
+REF-1018,WildNeutron,WildNeutron,wildneutron,11,YES
+REF-1019,WildPressure,WildPressure,wildpressure,12,YES
+REF-1020,Wisteria Tsunami,CyberRoot,cyberroot,9,YES
+REF-1020,Wisteria Tsunami,DEV-0605,dev-0605,8,YES
+REF-1020,Wisteria Tsunami,MintedSoil,mintedsoil,10,YES
+REF-1020,Wisteria Tsunami,Wisteria Tsunami,wisteria tsunami,16,YES
+REF-1021,Witchetty,LookingFrog,lookingfrog,11,YES
+REF-1021,Witchetty,Witchetty,witchetty,9,YES
+REF-1022,Worok,Worok,worok,5,YES
+REF-1023,XDSpy,XDSpy,xdspy,5,YES
+REF-1024,XakNet,UAC-0100,uac-0100,8,YES
+REF-1024,XakNet,UAC-0106,uac-0106,8,YES
+REF-1024,XakNet,XakNet,xaknet,6,YES
+REF-1025,Xcatze,Xcatze,xcatze,6,YES
+REF-1026,Xiaoqiying,Genesis Day,genesis day,11,YES
+REF-1026,Xiaoqiying,Teng Snake,teng snake,10,YES
+REF-1026,Xiaoqiying,Xiaoqiying,xiaoqiying,10,YES
+REF-1027,XinXin,Black Technology,black technology,16,YES
+REF-1027,XinXin,changqixinyun,changqixinyun,13,YES
+REF-1027,XinXin,XinXin,xinxin,6,YES
+REF-1028,Yanbian Gang,Yanbian Gang,yanbian gang,12,YES
+REF-1029,YoroTrooper,Cavalry Werewolf,cavalry werewolf,16,YES
+REF-1029,YoroTrooper,Comrade Saiga,comrade saiga,13,YES
+REF-1029,YoroTrooper,Salted Earth,salted earth,12,YES
+REF-1029,YoroTrooper,ShadowSilk,shadowsilk,10,YES
+REF-1029,YoroTrooper,Silent Lynx,silent lynx,11,YES
+REF-1029,YoroTrooper,Sturgeon Fisher,sturgeon fisher,15,YES
+REF-1029,YoroTrooper,SturgeonPhisher,sturgeonphisher,15,YES
+REF-1029,YoroTrooper,YoroTrooper,yorotrooper,11,YES
+REF-1030,Z-Pentest Alliance,Z-Pentest,z-pentest,9,YES
+REF-1030,Z-Pentest Alliance,Z-Pentest Alliance,z-pentest alliance,18,YES
+REF-1031,ZOMBIE SPIDER,ZOMBIE SPIDER,zombie spider,13,YES
+REF-1032,Zarya,UAC-0109,uac-0109,8,YES
+REF-1032,Zarya,Zarya,zarya,5,YES
+REF-1033,ZeffSec,Zeff Security,zeff security,13,YES
+REF-1033,ZeffSec,ZeffSec,zeffsec,7,YES
+REF-1034,ZeroBytes,ZeroBytes,zerobytes,9,YES
+REF-1035,ZeroSevenGroup,ZeroSevenGroup,zerosevengroup,14,YES
+REF-1036,ZooPark,ZooPark,zoopark,7,YES
+REF-1037,[Unnamed group],[Unnamed group],[unnamed group],15,YES
+REF-1038,[Vault 7/8],[Vault 7/8],[vault 7/8],11,YES
+REF-1039,luoxk,luoxk,luoxk,5,YES
+REF-1040,puNK-003,puNK-003,punk-003,8,YES

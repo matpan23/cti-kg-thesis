@@ -1,0 +1,33 @@
+{
+  "experiment_id": "week1-aptnotes-download-smoke-v1",
+  "config": "configs\\week1_aptnotes_download_smoke.yaml",
+  "requested_reports": 5,
+  "successful_verified_reports": 5,
+  "failed_reports": 0,
+  "status_counts": {
+    "DOWNLOADED_VERIFIED": 5
+  },
+  "manual_review_summary": {
+    "source_ok": {
+      "YES": 20,
+      "NO": 0,
+      "UNCERTAIN": 0
+    },
+    "date_ok": {
+      "YES": 20,
+      "NO": 0,
+      "UNCERTAIN": 0
+    },
+    "title_ok": {
+      "YES": 20,
+      "NO": 0,
+      "UNCERTAIN": 0
+    }
+  },
+  "content_type_counts": {
+    "application/pdf": 5
+  },
+  "raw_dir": "corpus/source/aptnotes/raw",
+  "sha1_verification_required": true,
+  "important_note": "A file counts as successfully acquired only when its downloaded bytes match the SHA-1 published in the official APTnotes index."
+}

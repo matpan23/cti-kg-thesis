@@ -1,0 +1,1 @@
+﻿pair_id,report_id_a,collection_a,publisher_a,date_a,title_a,text_path_a,characters_a,report_id_b,collection_b,publisher_b,date_b,title_b,text_path_b,characters_b,minhash_similarity,exact_jaccard,containment_a_in_b,containment_b_in_a,classification

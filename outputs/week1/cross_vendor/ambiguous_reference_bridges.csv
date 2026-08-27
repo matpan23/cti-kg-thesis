@@ -1,0 +1,39 @@
+﻿alias_casefold,mitre_nodes,malpedia_nodes,decision,reason
+andariel,MITRE_ATT&CK::G0138,Malpedia::Lazarus Group;Malpedia::Silent Chollima,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+apt29,MITRE_ATT&CK::G0016,Malpedia::APT29;Malpedia::UNC2452,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+apt34,MITRE_ATT&CK::G0049,Malpedia::CHRYSENE;Malpedia::Cleaver;Malpedia::OilRig,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+apt35,MITRE_ATT&CK::G0059,Malpedia::APT35;Malpedia::Charming Kitten,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+apt43,MITRE_ATT&CK::G0094,Malpedia::APT43;Malpedia::Kimsuky,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+apt44,MITRE_ATT&CK::G0034,Malpedia::IRIDIUM;Malpedia::Sandworm,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+arid viper,MITRE_ATT&CK::G1028,Malpedia::AridViper;Malpedia::Pinstripe Lightning,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+bronze highland,MITRE_ATT&CK::G1034,Malpedia::BRONZE HIGHLAND;Malpedia::Evasive Panda,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+cadet blizzard,MITRE_ATT&CK::G1003,Malpedia::DEV-0586;Malpedia::SaintBear,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+charming kitten,MITRE_ATT&CK::G0059,Malpedia::APT35;Malpedia::Charming Kitten,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+cobalt gypsy,MITRE_ATT&CK::G0049,Malpedia::CHRYSENE;Malpedia::Cleaver;Malpedia::OilRig,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+cozy bear,MITRE_ATT&CK::G0016,Malpedia::APT29;Malpedia::UNC2452,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+crambus,MITRE_ATT&CK::G0049,Malpedia::CHRYSENE;Malpedia::Cleaver;Malpedia::OilRig,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+ember bear,MITRE_ATT&CK::G1003,Malpedia::DEV-0586;Malpedia::SaintBear,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+europium,MITRE_ATT&CK::G0049,Malpedia::CHRYSENE;Malpedia::Cleaver;Malpedia::OilRig,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+evasive panda,MITRE_ATT&CK::G1034,Malpedia::BRONZE HIGHLAND;Malpedia::Evasive Panda,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+gallium,MITRE_ATT&CK::G0093,Malpedia::GALLIUM;Malpedia::Operation Soft Cell,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+hazel sandstorm,MITRE_ATT&CK::G0049,Malpedia::CHRYSENE;Malpedia::Cleaver;Malpedia::OilRig,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+helix kitten,MITRE_ATT&CK::G0049,Malpedia::CHRYSENE;Malpedia::Cleaver;Malpedia::OilRig,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+iridium,MITRE_ATT&CK::G0034,Malpedia::IRIDIUM;Malpedia::Sandworm,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+midnight blizzard,MITRE_ATT&CK::G0016,Malpedia::APT29;Malpedia::UNC2452,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+mint sandstorm,MITRE_ATT&CK::G0059,Malpedia::APT35;Malpedia::Charming Kitten,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+newscaster,MITRE_ATT&CK::G0059,Malpedia::APT35;Malpedia::Charming Kitten,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+nobelium,MITRE_ATT&CK::G0016,Malpedia::APT29;Malpedia::UNC2452,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+oilrig,MITRE_ATT&CK::G0049,Malpedia::CHRYSENE;Malpedia::Cleaver;Malpedia::OilRig,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+phosphorus,MITRE_ATT&CK::G0059,Malpedia::APT35;Malpedia::Charming Kitten,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+radium,MITRE_ATT&CK::G0030,Malpedia::APT30;Malpedia::Raspberry Typhoon,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+raspberry typhoon,MITRE_ATT&CK::G0030,Malpedia::APT30;Malpedia::Raspberry Typhoon,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+sapphire sleet,MITRE_ATT&CK::G0082,Malpedia::Lazarus Group;Malpedia::STARDUST CHOLLIMA,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+seashell blizzard,MITRE_ATT&CK::G0034,Malpedia::IRIDIUM;Malpedia::Sandworm,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+spandex tempest,MITRE_ATT&CK::G0092,Malpedia::MONTY SPIDER;Malpedia::TA505,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+stardust chollima,MITRE_ATT&CK::G0082,Malpedia::Lazarus Group;Malpedia::STARDUST CHOLLIMA,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+ta505,MITRE_ATT&CK::G0092,Malpedia::FIN11;Malpedia::TA505,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+thrip,MITRE_ATT&CK::G0030;MITRE_ATT&CK::G0076,Malpedia::Thrip,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+uac-0056,MITRE_ATT&CK::G1003;MITRE_ATT&CK::G1031,Malpedia::SaintBear,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+unc2452,MITRE_ATT&CK::G0016,Malpedia::APT29;Malpedia::UNC2452,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+volatile cedar,MITRE_ATT&CK::G0123,Malpedia::Amethyst Rain;Malpedia::Volatile Cedar,DO_NOT_UNION,alias maps to multiple clusters within at least one source
+voodoo bear,MITRE_ATT&CK::G0034,Malpedia::IRIDIUM;Malpedia::Sandworm,DO_NOT_UNION,alias maps to multiple clusters within at least one source

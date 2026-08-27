@@ -1,0 +1,39 @@
+{
+  "experiment_id": "week1-cross-vendor-exact-match-expanded-v2",
+  "seed": 42,
+  "final_corpus_reports": 988,
+  "reference_construction": {
+    "reference_clusters_total": 1040,
+    "eligible_name_aliases_for_matching": 2396,
+    "cross_source_union_bridges": 459,
+    "ambiguous_cross_source_bridges_not_unioned": 38,
+    "ambiguous_final_aliases_excluded_from_gate_matching": 63,
+    "minimum_alias_characters": 3
+  },
+  "matching": {
+    "exact_case_insensitive_occurrences": 27697,
+    "attested_reference_clusters": 384,
+    "multi_alias_attested_clusters": 156,
+    "coverage_multi_alias_over_all_reference_clusters": 0.15,
+    "coverage_multi_alias_over_attested_clusters": 0.40625,
+    "clusters_with_at_least_2_canonical_vendors": 244,
+    "median_raw_publishers_per_attested_cluster": 2.0,
+    "median_canonical_vendors_per_attested_cluster": 2.0,
+    "median_canonical_vendors_per_multi_alias_cluster": 6.0
+  },
+  "trap_cases": {
+    "similarity_threshold": 85.0,
+    "cases_written": 100
+  },
+  "gate1": {
+    "report_count_requirement": 300,
+    "report_count_actual": 988,
+    "report_count_pass": true,
+    "median_vendor_requirement": 2,
+    "median_canonical_vendors_actual": 2.0,
+    "median_vendor_pass_provisional": true,
+    "overall_status": "PROVISIONAL_PASS_PENDING_PUBLISHER_AUDIT"
+  },
+  "non_contamination_rule": "OPTION_A: reference aliases are used only for this verification/evaluation and must not become resolver input features.",
+  "important_note": "The expanded Gate-1 vendor result is provisional until publisher_normalization_audit.csv has been inspected for accidental splitting/merging of the same publisher."
+}

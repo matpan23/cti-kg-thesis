@@ -1,0 +1,432 @@
+﻿collection,publisher_raw,canonical_vendor,vendor_normalization_rule,reports_in_final_corpus,alias_matches,matched_reference_clusters
+aptnotes,401TRG,401trg,casefold_identity,1,59,8
+aptnotes,Ahnlab,AhnLab,global_alias_map,2,39,2
+aptnotes,Airbus,airbus,casefold_identity,3,69,7
+aptnotes,Anomali,anomali,casefold_identity,1,53,1
+aptnotes,Antiy CERT,antiy cert,casefold_identity,1,31,2
+aptnotes,Arbor,arbor,casefold_identity,1,7,5
+aptnotes,Arbor Networks,arbor networks,casefold_identity,2,7,5
+aptnotes,Avast,avast,casefold_identity,1,5,3
+aptnotes,BAE Systems,bae systems,casefold_identity,2,26,3
+aptnotes,BfV,bfv,casefold_identity,1,6,1
+aptnotes,Bitdefender,bitdefender,casefold_identity,2,12,2
+aptnotes,Blackberry,BlackBerry,global_alias_map,2,22,2
+aptnotes,Blog,blog,casefold_identity,1,21,2
+aptnotes,Bluecoat,bluecoat,casefold_identity,2,17,5
+aptnotes,Booz Allen,booz allen,casefold_identity,1,54,5
+aptnotes,Brian Krebs,brian krebs,casefold_identity,1,5,2
+aptnotes,CA,ca,casefold_identity,1,6,3
+aptnotes,CERIAS,cerias,casefold_identity,1,118,10
+aptnotes,CERT-UA,CERT-UA,global_alias_map,2,3,2
+aptnotes,CERT_UA,CERT-UA,global_alias_map,1,1,1
+aptnotes,Checkpoint,Check Point,global_alias_map,2,32,8
+aptnotes,CIRCL,circl,casefold_identity,2,85,1
+aptnotes,CISA,cisa,casefold_identity,1,1,1
+aptnotes,Cisco,cisco,casefold_identity,3,58,4
+aptnotes,CiscoTalos,ciscotalos,casefold_identity,1,11,1
+aptnotes,Citizen Lab,citizen lab,casefold_identity,3,26,10
+aptnotes,"Citizen Lab, Cyber Arabs","citizen lab, cyber arabs",casefold_identity,1,1,1
+aptnotes,Clearsky,clearsky,casefold_identity,2,42,5
+aptnotes,Command Five Pty Ltd,command five pty ltd,casefold_identity,3,24,7
+aptnotes,Context,context,casefold_identity,1,1,1
+aptnotes,Contextis,contextis,casefold_identity,2,25,6
+aptnotes,CoreSec360,coresec360,casefold_identity,2,30,5
+aptnotes,crowdstrike,CrowdStrike,global_alias_map,1,23,2
+aptnotes,Crowdstrike,CrowdStrike,global_alias_map,1,24,5
+aptnotes,CrySyS,crysys,casefold_identity,1,3,3
+aptnotes,CrySyS Lab,crysys lab,casefold_identity,1,17,2
+aptnotes,"CrySyS, BME","crysys, bme",casefold_identity,2,25,1
+aptnotes,Cyber Geeks,cyber geeks,casefold_identity,1,4,2
+aptnotes,Cybereason,cybereason,casefold_identity,2,37,11
+aptnotes,Cyberkov Security,cyberkov security,casefold_identity,1,51,2
+aptnotes,CyberX,cyberx,casefold_identity,1,16,2
+aptnotes,cyble,Cyble,global_alias_map,1,1,1
+aptnotes,Cyble,Cyble,global_alias_map,1,1,1
+aptnotes,Cylance,cylance,casefold_identity,3,69,8
+aptnotes,Cymmetria,cymmetria,casefold_identity,1,16,5
+aptnotes,Deepinstinct,Deep Instinct,global_alias_map,1,13,1
+aptnotes,deepinstinct,Deep Instinct,global_alias_map,1,17,1
+aptnotes,Dell Secureworks,dell secureworks,casefold_identity,2,81,4
+aptnotes,Dongseo University,dongseo university,casefold_identity,1,11,2
+aptnotes,Dragos,dragos,casefold_identity,3,92,11
+aptnotes,DrWeb,drweb,casefold_identity,1,1,1
+aptnotes,Eclecticiq,eclecticiq,casefold_identity,1,16,1
+aptnotes,EFF,eff,casefold_identity,1,7,2
+aptnotes,ESET,eset,casefold_identity,2,173,30
+aptnotes,ESTSecurity,estsecurity,casefold_identity,2,8,4
+aptnotes,F-Secure,f-secure,casefold_identity,2,315,6
+aptnotes,Fidelis,fidelis,casefold_identity,2,9,4
+aptnotes,Fireeye,FireEye,global_alias_map,1,44,3
+aptnotes,FireEye,FireEye,global_alias_map,1,13,1
+aptnotes,"FireEye, Singtel","fireeye, singtel",casefold_identity,1,26,4
+aptnotes,Forcepoint,forcepoint,casefold_identity,3,119,5
+aptnotes,Fortinet,fortinet,casefold_identity,2,18,3
+aptnotes,Fox-IT,fox-it,casefold_identity,1,121,4
+aptnotes,Gdata,gdata,casefold_identity,3,29,3
+aptnotes,Georgia Gov,georgia gov,casefold_identity,1,6,5
+aptnotes,GovCERT.ch,govcert.ch,casefold_identity,1,33,2
+aptnotes,Group-ib,group-ib,casefold_identity,1,6,4
+aptnotes,"Group-IB, FOX-IT","group-ib, fox-it",casefold_identity,1,16,1
+aptnotes,HBGary,hbgary,casefold_identity,2,9,2
+aptnotes,HP,hp,casefold_identity,1,42,6
+aptnotes,HVS Consulting,hvs consulting,casefold_identity,1,98,9
+aptnotes,IBM,ibm,casefold_identity,2,24,1
+aptnotes,ICIT,icit,casefold_identity,1,510,34
+aptnotes,iDefense,idefense,casefold_identity,1,2,2
+aptnotes,Information Warfare Monitor,information warfare monitor,casefold_identity,1,109,5
+aptnotes,Infosec Consortium,infosec consortium,casefold_identity,1,6,3
+aptnotes,Inquest,inquest,casefold_identity,2,6,2
+aptnotes,Intezer,intezer,casefold_identity,3,27,3
+aptnotes,Intrusiontruth,intrusiontruth,casefold_identity,1,23,2
+aptnotes,Invincea,invincea,casefold_identity,1,1,1
+aptnotes,iSight Partners,isight partners,casefold_identity,1,11,4
+aptnotes,Jason Fritz,jason fritz,casefold_identity,1,20,8
+aptnotes,Joshua Pitts,joshua pitts,casefold_identity,1,1,1
+aptnotes,JPCERT,jpcert,casefold_identity,2,4,1
+aptnotes,Kaspersky,Kaspersky,global_alias_map,2,12,2
+aptnotes,KPMG,kpmg,casefold_identity,1,9,2
+aptnotes,Lab52,lab52,casefold_identity,1,10,2
+aptnotes,Lookout,lookout,casefold_identity,2,77,6
+aptnotes,"Malware.lu, itrust","malware.lu, itrust",casefold_identity,1,98,2
+aptnotes,MalwareBytes,Malwarebytes,global_alias_map,1,13,1
+aptnotes,malwarebytes,Malwarebytes,global_alias_map,1,6,5
+aptnotes,Mandiant,Mandiant,global_alias_map,1,17,3
+aptnotes,mandiant,Mandiant,global_alias_map,1,8,1
+aptnotes,Marion Marschalek,marion marschalek,casefold_identity,1,1,1
+aptnotes,Matasano,matasano,casefold_identity,1,1,1
+aptnotes,McAfee,McAfee,global_alias_map,3,34,5
+aptnotes,microsoft,microsoft,casefold_identity,2,79,7
+aptnotes,NAO UK,nao uk,casefold_identity,1,8,1
+aptnotes,NATO,nato,casefold_identity,1,156,16
+aptnotes,NCC Group,ncc group,casefold_identity,1,24,1
+aptnotes,nccgroup,nccgroup,casefold_identity,1,38,1
+aptnotes,NCSC,ncsc,casefold_identity,2,29,2
+aptnotes,NERC,nerc,casefold_identity,1,17,1
+aptnotes,Netresec,netresec,casefold_identity,2,31,2
+aptnotes,Netzpolitik,netzpolitik,casefold_identity,1,1,1
+aptnotes,Norman,norman,casefold_identity,3,90,6
+aptnotes,"Norman, Shadowserver","norman, shadowserver",casefold_identity,1,46,4
+aptnotes,Novetta,novetta,casefold_identity,2,434,11
+aptnotes,nsfocus,nsfocus,casefold_identity,1,46,2
+aptnotes,Palo Alto,Palo Alto Networks,global_alias_map,3,164,5
+aptnotes,Palo Alto Networks,Palo Alto Networks,global_alias_map,2,22,4
+aptnotes,PaloAlto,Palo Alto Networks,global_alias_map,1,8,3
+aptnotes,Pandalabs,pandalabs,casefold_identity,1,1,1
+aptnotes,Positive Technologies,positive technologies,casefold_identity,1,13,2
+aptnotes,Proofpoint,proofpoint,casefold_identity,2,48,2
+aptnotes,PWC,PwC,global_alias_map,3,185,13
+aptnotes,QAX,qax,casefold_identity,1,3,2
+aptnotes,Qianxin,qianxin,casefold_identity,1,10,2
+aptnotes,Qihoo 360,qihoo 360,casefold_identity,1,3,2
+aptnotes,Rapid7,rapid7,casefold_identity,2,9,3
+aptnotes,Recorded Future,recorded future,casefold_identity,3,79,9
+aptnotes,recordedfuture,recordedfuture,casefold_identity,1,22,7
+aptnotes,Reuters,reuters,casefold_identity,1,21,1
+aptnotes,RiskIQ,riskiq,casefold_identity,1,1,1
+aptnotes,root9b,root9b,casefold_identity,1,23,2
+aptnotes,RSA,rsa,casefold_identity,2,117,2
+aptnotes,"Seculert, Zscaler","seculert, zscaler",casefold_identity,1,10,1
+aptnotes,SecureSoft,securesoft,casefold_identity,1,9,1
+aptnotes,Secureworks,secureworks,casefold_identity,2,23,2
+aptnotes,SentinalOne,sentinalone,casefold_identity,1,58,4
+aptnotes,Sentinelone,sentinelone,casefold_identity,3,87,11
+aptnotes,Sentryo,sentryo,casefold_identity,1,2,1
+aptnotes,"Shadowserver, Information warfare monitor","shadowserver, information warfare monitor",casefold_identity,1,69,8
+aptnotes,SkyEye,skyeye,casefold_identity,1,64,1
+aptnotes,Sophos,sophos,casefold_identity,3,24,1
+aptnotes,stairwell,stairwell,casefold_identity,1,7,2
+aptnotes,Symantec,symantec,casefold_identity,3,58,4
+aptnotes,Talos,talos,casefold_identity,1,69,5
+aptnotes,talosintelligence,talosintelligence,casefold_identity,1,41,1
+aptnotes,telsy,telsy,casefold_identity,1,1,1
+aptnotes,ThaiCERT,thaicert,casefold_identity,1,2251,190
+aptnotes,TheDFIRreport,thedfirreport,casefold_identity,1,6,3
+aptnotes,ThreatConnect,threatconnect,casefold_identity,3,41,5
+aptnotes,tr1adx,tr1adx,casefold_identity,3,25,2
+aptnotes,Trellix,trellix,casefold_identity,1,4,1
+aptnotes,Trend Micro,trend micro,casefold_identity,3,165,9
+aptnotes,Truesec,truesec,casefold_identity,1,49,6
+aptnotes,Trustwave,trustwave,casefold_identity,1,20,1
+aptnotes,Uptycs,uptycs,casefold_identity,1,1,1
+aptnotes,US-CERT,us-cert,casefold_identity,3,86,10
+aptnotes,Usenix Conference,usenix conference,casefold_identity,2,49,11
+aptnotes,Vanity Fair,vanity fair,casefold_identity,1,1,1
+aptnotes,Vectra Networks,vectra networks,casefold_identity,1,21,3
+aptnotes,Vincss,vincss,casefold_identity,1,1,1
+aptnotes,Vinsula,vinsula,casefold_identity,1,46,1
+aptnotes,Virus Bulletin,virus bulletin,casefold_identity,1,15,8
+aptnotes,Visa,visa,casefold_identity,1,8,1
+aptnotes,Volexity,volexity,casefold_identity,3,87,7
+aptnotes,Washington Post,washington post,casefold_identity,2,4,2
+aptnotes,William C. Ashmore,william c. ashmore,casefold_identity,1,9,4
+aptnotes,zscaler,zscaler,casefold_identity,2,25,2
+aptnotes,"Zscaler, ThreatLabz","zscaler, threatlabz",casefold_identity,1,8,5
+cybermonitor,360,360,casefold_identity,10,239,24
+cybermonitor,Accenture,accenture,casefold_identity,3,46,6
+cybermonitor,AGARI,agari,casefold_identity,1,129,3
+cybermonitor,Agari,agari,casefold_identity,1,127,4
+cybermonitor,Ahnlab,AhnLab,global_alias_map,7,76,3
+cybermonitor,AhnLab,AhnLab,global_alias_map,2,23,5
+cybermonitor,AirBus,airbus,casefold_identity,3,15,3
+cybermonitor,Alyac,alyac,casefold_identity,1,1,1
+cybermonitor,Amnesty,amnesty,casefold_identity,3,45,7
+cybermonitor,Anomali,anomali,casefold_identity,4,241,14
+cybermonitor,Antiy,antiy,casefold_identity,1,2,2
+cybermonitor,Arbor,arbor,casefold_identity,8,94,11
+cybermonitor,AT&T,at&t,casefold_identity,2,95,2
+cybermonitor,Avast,avast,casefold_identity,2,8,4
+cybermonitor,Avest,avest,casefold_identity,1,2,1
+cybermonitor,BadCyber,badcyber,casefold_identity,2,4,1
+cybermonitor,BAE,bae,casefold_identity,1,114,3
+cybermonitor,BAE Systems,bae systems,casefold_identity,1,9,1
+cybermonitor,Bellingcat,bellingcat,casefold_identity,1,54,4
+cybermonitor,Bitdefender,bitdefender,casefold_identity,10,144,15
+cybermonitor,BlackBerry,BlackBerry,global_alias_map,9,818,32
+cybermonitor,BlueCoat,bluecoat,casefold_identity,1,28,3
+cybermonitor,C4ADS,c4ads,casefold_identity,1,42,6
+cybermonitor,Cado Security,cado security,casefold_identity,1,9,3
+cybermonitor,CarbonBlack,carbonblack,casefold_identity,1,54,2
+cybermonitor,Carnegie,carnegie,casefold_identity,1,103,19
+cybermonitor,CERT-FR,cert-fr,casefold_identity,2,72,12
+cybermonitor,Certfa,certfa,casefold_identity,2,1,1
+cybermonitor,CertFR,certfr,casefold_identity,1,38,9
+cybermonitor,Check Point,Check Point,global_alias_map,3,73,4
+cybermonitor,CheckPoint,Check Point,global_alias_map,9,327,20
+cybermonitor,Chronicle,chronicle,casefold_identity,1,48,5
+cybermonitor,CISA,cisa,casefold_identity,2,88,2
+cybermonitor,CISCO,cisco,casefold_identity,10,275,13
+cybermonitor,Citizen Lab,citizen lab,casefold_identity,7,267,13
+cybermonitor,CitizenLab,citizenlab,casefold_identity,2,8,2
+cybermonitor,Clearsky,clearsky,casefold_identity,2,5,2
+cybermonitor,ClearSky,clearsky,casefold_identity,7,373,16
+cybermonitor,"Clearsky, Trend Micro","clearsky, trend micro",casefold_identity,1,146,6
+cybermonitor,Cluster25,cluster25,casefold_identity,1,14,2
+cybermonitor,CrowdStrike,CrowdStrike,global_alias_map,9,349,55
+cybermonitor,CRS,crs,casefold_identity,1,2,1
+cybermonitor,Crysys,crysys,casefold_identity,1,90,11
+cybermonitor,CSE,cse,casefold_identity,1,4,2
+cybermonitor,Cyberason,cyberason,casefold_identity,2,14,3
+cybermonitor,Cybereason,cybereason,casefold_identity,10,189,19
+cybermonitor,cybergeeks,cybergeeks,casefold_identity,1,81,1
+cybermonitor,CyberGeeks,cybergeeks,casefold_identity,1,54,1
+cybermonitor,Cyberkov,cyberkov,casefold_identity,2,7,2
+cybermonitor,CyberPeace,cyberpeace,casefold_identity,1,1,1
+cybermonitor,Cyberstanc,cyberstanc,casefold_identity,1,12,2
+cybermonitor,CyberStruggle,cyberstruggle,casefold_identity,1,2,1
+cybermonitor,CyberX,cyberx,casefold_identity,1,1,1
+cybermonitor,Cybie,cybie,casefold_identity,1,52,3
+cybermonitor,Cybleinc,cybleinc,casefold_identity,1,9,1
+cybermonitor,Cycraft,cycraft,casefold_identity,1,21,3
+cybermonitor,Cylance,cylance,casefold_identity,9,438,17
+cybermonitor,Dark Matter,dark matter,casefold_identity,1,100,11
+cybermonitor,Darktrace,darktrace,casefold_identity,1,4,3
+cybermonitor,Dell,dell,casefold_identity,7,448,20
+cybermonitor,Dr.Web,dr.web,casefold_identity,1,22,4
+cybermonitor,Dragos,dragos,casefold_identity,3,88,16
+cybermonitor,DrWeb,drweb,casefold_identity,1,6,2
+cybermonitor,DTIC,dtic,casefold_identity,1,2,2
+cybermonitor,Elastic,elastic,casefold_identity,1,27,2
+cybermonitor,ENSILO,ensilo,casefold_identity,1,33,1
+cybermonitor,ESET,eset,casefold_identity,10,216,20
+cybermonitor,Exatrack,exatrack,casefold_identity,1,1,1
+cybermonitor,F-SECURE,f-secure,casefold_identity,4,251,9
+cybermonitor,F-Secure,f-secure,casefold_identity,6,135,7
+cybermonitor,F5,f5,casefold_identity,2,1,1
+cybermonitor,Fidelis,fidelis,casefold_identity,9,7,7
+cybermonitor,Financial Times,financial times,casefold_identity,1,14,3
+cybermonitor,FireEye,FireEye,global_alias_map,5,151,8
+cybermonitor,Fireeye,FireEye,global_alias_map,4,285,6
+cybermonitor,Forcepoint,forcepoint,casefold_identity,1,17,4
+cybermonitor,Fortinet,fortinet,casefold_identity,3,78,1
+cybermonitor,FOX-IT,fox-it,casefold_identity,1,4,4
+cybermonitor,FoxIT,foxit,casefold_identity,2,44,3
+cybermonitor,G DATA,g data,casefold_identity,1,10,2
+cybermonitor,GBHackers,gbhackers,casefold_identity,1,2,2
+cybermonitor,GData,gdata,casefold_identity,2,58,2
+cybermonitor,GDATA,gdata,casefold_identity,1,27,2
+cybermonitor,Google,google,casefold_identity,6,81,11
+cybermonitor,Group-IB,group-ib,casefold_identity,8,758,46
+cybermonitor,GROUP-IB,group-ib,casefold_identity,1,60,4
+cybermonitor,Hackmageddon,hackmageddon,casefold_identity,2,387,77
+cybermonitor,HKUK,hkuk,casefold_identity,1,5,2
+cybermonitor,hvs consulting,hvs consulting,casefold_identity,1,49,5
+cybermonitor,IBM,ibm,casefold_identity,6,80,7
+cybermonitor,ICEBRG,icebrg,casefold_identity,1,3,2
+cybermonitor,ICIT,icit,casefold_identity,1,217,23
+cybermonitor,imp0rtp3,imp0rtp3,casefold_identity,1,3,1
+cybermonitor,Intel471,intel471,casefold_identity,1,27,5
+cybermonitor,intezer,intezer,casefold_identity,2,34,3
+cybermonitor,Intezer,intezer,casefold_identity,6,118,7
+cybermonitor,Intrinsec,intrinsec,casefold_identity,1,3,3
+cybermonitor,IRAN THREATS,iran threats,casefold_identity,2,122,7
+cybermonitor,IronNet,ironnet,casefold_identity,1,53,12
+cybermonitor,iSightPartners,isightpartners,casefold_identity,3,2,2
+cybermonitor,itochuci,itochuci,casefold_identity,1,24,2
+cybermonitor,JP-CERT,jp-cert,casefold_identity,1,17,1
+cybermonitor,JPCERT,jpcert,casefold_identity,8,127,8
+cybermonitor,Kapsersky,kapsersky,casefold_identity,1,24,1
+cybermonitor,Kaspersky,Kaspersky,global_alias_map,9,327,38
+cybermonitor,KELA,kela,casefold_identity,1,1,1
+cybermonitor,KrCERT/CC,krcert/cc,casefold_identity,1,2,1
+cybermonitor,Lab52,lab52,casefold_identity,1,12,1
+cybermonitor,LAC JP,lac jp,casefold_identity,1,3,2
+cybermonitor,Lastline,lastline,casefold_identity,1,126,3
+cybermonitor,lexfo,lexfo,casefold_identity,1,404,9
+cybermonitor,Lifars,lifars,casefold_identity,1,5,2
+cybermonitor,Lookout,lookout,casefold_identity,4,153,9
+cybermonitor,"Macnia Networks, TeamT5","macnia networks, teamt5",casefold_identity,2,144,6
+cybermonitor,MalwareByte,malwarebyte,casefold_identity,1,12,2
+cybermonitor,Malwarebyte,malwarebyte,casefold_identity,1,25,1
+cybermonitor,MalwareBytes,Malwarebytes,global_alias_map,6,166,25
+cybermonitor,Malwarebytes,Malwarebytes,global_alias_map,3,53,5
+cybermonitor,Mandiant,Mandiant,global_alias_map,6,395,16
+cybermonitor,Marco Ramilli,marco ramilli,casefold_identity,7,44,6
+cybermonitor,Marcoramilli,marcoramilli,casefold_identity,1,42,1
+cybermonitor,McAfee,McAfee,global_alias_map,9,139,14
+cybermonitor,Medium,medium,casefold_identity,8,99,11
+cybermonitor,MeltX0R Security,meltx0r security,casefold_identity,2,49,3
+cybermonitor,Microsoft,microsoft,casefold_identity,11,335,16
+cybermonitor,"Minerva Labs, ClearSky","minerva labs, clearsky",casefold_identity,1,14,3
+cybermonitor,MITRE,mitre,casefold_identity,1,115,2
+cybermonitor,Morphick,morphick,casefold_identity,1,58,1
+cybermonitor,Morphisec,morphisec,casefold_identity,3,2,2
+cybermonitor,Nao-Sec,nao-sec,casefold_identity,1,59,16
+cybermonitor,NATO CCD COE,nato ccd coe,casefold_identity,1,18,6
+cybermonitor,NCA,nca,casefold_identity,1,4,1
+cybermonitor,NCC,ncc,casefold_identity,1,9,1
+cybermonitor,NCCGroup,nccgroup,casefold_identity,3,62,8
+cybermonitor,NCCgroup,nccgroup,casefold_identity,1,43,3
+cybermonitor,NCSC,ncsc,casefold_identity,2,5,3
+cybermonitor,Netscout,netscout,casefold_identity,1,5,1
+cybermonitor,Netskope,netskope,casefold_identity,2,1,1
+cybermonitor,Norman,norman,casefold_identity,2,5,2
+cybermonitor,Northrop Grumman,northrop grumman,casefold_identity,1,19,6
+cybermonitor,Novetta,novetta,casefold_identity,3,3,2
+cybermonitor,NSHC,nshc,casefold_identity,3,162,1
+cybermonitor,NSOGroup,nsogroup,casefold_identity,1,10,6
+cybermonitor,NTT,ntt,casefold_identity,2,86,4
+cybermonitor,Objective-See,objective-see,casefold_identity,2,44,4
+cybermonitor,Pala Alto Network,pala alto network,casefold_identity,1,5,3
+cybermonitor,Palo Alto,Palo Alto Networks,global_alias_map,2,43,4
+cybermonitor,Palo Alto Networks,Palo Alto Networks,global_alias_map,10,200,7
+cybermonitor,PaloAlto,Palo Alto Networks,global_alias_map,1,35,1
+cybermonitor,PaloAlto Networks,paloalto networks,casefold_identity,1,4,1
+cybermonitor,Pangulab,pangulab,casefold_identity,1,61,3
+cybermonitor,Positive,positive,casefold_identity,4,327,10
+cybermonitor,Positive Research,positive research,casefold_identity,1,64,1
+cybermonitor,Prodaft,prodaft,casefold_identity,2,184,5
+cybermonitor,Proofpoint,proofpoint,casefold_identity,4,95,8
+cybermonitor,proofpoint,proofpoint,casefold_identity,5,284,8
+cybermonitor,ProtectWise,protectwise,casefold_identity,1,24,2
+cybermonitor,PTsecurity,ptsecurity,casefold_identity,1,54,14
+cybermonitor,PTSecurity,ptsecurity,casefold_identity,3,119,15
+cybermonitor,PwC,PwC,global_alias_map,2,10,2
+cybermonitor,PWC,PwC,global_alias_map,3,35,7
+cybermonitor,Pwc,PwC,global_alias_map,1,29,4
+cybermonitor,QianXin,qianxin,casefold_identity,3,54,6
+cybermonitor,Qianxin,qianxin,casefold_identity,2,14,2
+cybermonitor,QuoIntelligence,quointelligence,casefold_identity,2,113,8
+cybermonitor,Quointelligence,quointelligence,casefold_identity,1,34,3
+cybermonitor,Rapid7,rapid7,casefold_identity,1,1,1
+cybermonitor,REAQTA,reaqta,casefold_identity,1,24,2
+cybermonitor,Record Future,record future,casefold_identity,1,23,3
+cybermonitor,Recorded Future,recorded future,casefold_identity,8,368,20
+cybermonitor,RedCanary,redcanary,casefold_identity,1,26,2
+cybermonitor,Resecurity,resecurity,casefold_identity,1,1,1
+cybermonitor,RISKIQ,riskiq,casefold_identity,1,1,1
+cybermonitor,RSA,rsa,casefold_identity,9,280,18
+cybermonitor,S2W Lab,s2w lab,casefold_identity,1,1,1
+cybermonitor,SANS,sans,casefold_identity,2,37,29
+cybermonitor,Sansec,sansec,casefold_identity,1,23,2
+cybermonitor,Sebdraven,sebdraven,casefold_identity,1,2,2
+cybermonitor,SecPulse,secpulse,casefold_identity,1,1,1
+cybermonitor,SecureSoft,securesoft,casefold_identity,2,36,2
+cybermonitor,Secureworks,secureworks,casefold_identity,1,27,2
+cybermonitor,Securifera,securifera,casefold_identity,1,1,1
+cybermonitor,Security 0wnage,security 0wnage,casefold_identity,1,6,1
+cybermonitor,Sedbraven,sedbraven,casefold_identity,1,27,1
+cybermonitor,SEKOIA.IO,sekoia.io,casefold_identity,1,44,1
+cybermonitor,Sentinel,sentinel,casefold_identity,2,51,10
+cybermonitor,SentinelOne,sentinelone,casefold_identity,7,85,7
+cybermonitor,Seqrite,seqrite,casefold_identity,3,60,6
+cybermonitor,ShadowServer,shadowserver,casefold_identity,1,90,7
+cybermonitor,ShellsSystems,shellssystems,casefold_identity,1,54,1
+cybermonitor,Sophos,sophos,casefold_identity,5,18,5
+cybermonitor,SSU,ssu,casefold_identity,1,38,7
+cybermonitor,StrangerealIntel,strangerealintel,casefold_identity,3,38,3
+cybermonitor,Sucuri,sucuri,casefold_identity,1,1,1
+cybermonitor,SWIFT & BAE,swift & bae,casefold_identity,1,20,4
+cybermonitor,SWISSCOM,swisscom,casefold_identity,1,11,6
+cybermonitor,Sygnia,sygnia,casefold_identity,3,66,10
+cybermonitor,Symantec,symantec,casefold_identity,9,223,11
+cybermonitor,Talent-Jump,talent-jump,casefold_identity,1,1,1
+cybermonitor,Team Cymru,team cymru,casefold_identity,1,23,1
+cybermonitor,TeamT5,teamt5,casefold_identity,1,20,3
+cybermonitor,Telekom,telekom,casefold_identity,3,2,1
+cybermonitor,Telsy,telsy,casefold_identity,3,21,2
+cybermonitor,Tencent,tencent,casefold_identity,2,4,3
+cybermonitor,Tesly,tesly,casefold_identity,1,40,2
+cybermonitor,ThreatConnect,threatconnect,casefold_identity,7,354,12
+cybermonitor,threatinte,threatinte,casefold_identity,1,14,7
+cybermonitor,ThreatRecon,threatrecon,casefold_identity,2,2,1
+cybermonitor,tr1adx,tr1adx,casefold_identity,1,3,1
+cybermonitor,Treadstone 71,treadstone 71,casefold_identity,2,63,4
+cybermonitor,Trend Micro,trend micro,casefold_identity,10,380,20
+cybermonitor,"Trend Micro, Clearsky","trend micro, clearsky",casefold_identity,1,85,3
+cybermonitor,TrendMicro,trendmicro,casefold_identity,1,48,6
+cybermonitor,Trustwave,trustwave,casefold_identity,1,65,2
+cybermonitor,US-CERT,us-cert,casefold_identity,3,51,6
+cybermonitor,USENIX,usenix,casefold_identity,1,13,5
+cybermonitor,VinCSS,vincss,casefold_identity,1,3,1
+cybermonitor,Volexity,volexity,casefold_identity,8,144,12
+cybermonitor,Volon,volon,casefold_identity,1,3,1
+cybermonitor,WeiXin,weixin,casefold_identity,5,103,4
+cybermonitor,White Ops,white ops,casefold_identity,1,1,1
+cybermonitor,Yoroi,yoroi,casefold_identity,8,109,11
+cybermonitor,Zscaler,zscaler,casefold_identity,8,77,14
+panza,censys.com,censys,panza_domain_map+casefold_identity,2,49,3
+panza,cert.pl,cert.pl,panza_domain_map+casefold_identity,1,9,1
+panza,cloud.google.com,google,panza_domain_map+casefold_identity,1,19,1
+panza,cyble.com,Cyble,global_alias_map,2,61,3
+panza,opensourcemalware.com,opensourcemalware,panza_domain_map+casefold_identity,1,10,4
+panza,phoenix.security,phoenix security,panza_domain_map+casefold_identity,1,12,2
+panza,research.jfrog.com,jfrog,panza_domain_map+casefold_identity,2,1,1
+panza,safedep.io,safedep,panza_domain_map+casefold_identity,5,5,3
+panza,securitywall.co,securitywall,panza_domain_map+casefold_identity,1,4,1
+panza,socket.dev,socket,panza_domain_map+casefold_identity,4,3,3
+panza,socradar.io,socradar,panza_domain_map+casefold_identity,6,58,7
+panza,spycloud.com,spycloud,panza_domain_map+casefold_identity,2,3,3
+panza,the-hunters-ledger.com,the hunters ledger,panza_domain_map+casefold_identity,1,4,3
+panza,thehackernews.com,the hacker news,panza_domain_map+casefold_identity,1,1,1
+panza,trustedsec.com,trustedsec,panza_domain_map+casefold_identity,1,1,1
+panza,unit42.paloaltonetworks.com,Palo Alto Networks,global_alias_map,3,2,1
+panza,webflow.sysdig.com,sysdig,panza_domain_map+casefold_identity,2,3,2
+panza,www.acronis.com,acronis,panza_domain_map+casefold_identity,2,20,10
+panza,www.anomali.com,anomali,panza_domain_map+casefold_identity,1,48,14
+panza,www.bitsight.com,bitsight,panza_domain_map+casefold_identity,1,2,1
+panza,www.derp.ca,derp,panza_domain_map+casefold_identity,1,32,4
+panza,www.gendigital.com,gen digital,panza_domain_map+casefold_identity,2,3,2
+panza,www.genians.co.kr,genians,panza_domain_map+casefold_identity,2,13,1
+panza,www.group-ib.com,group-ib,panza_domain_map+casefold_identity,1,1,1
+panza,www.hudsonrock.com,hudson rock,panza_domain_map+casefold_identity,1,1,1
+panza,www.huntress.com,huntress,panza_domain_map+casefold_identity,2,12,1
+panza,www.ibm.com,ibm,panza_domain_map+casefold_identity,1,43,10
+panza,www.infoblox.com,infoblox,panza_domain_map+casefold_identity,1,21,4
+panza,www.microsoft.com,microsoft,panza_domain_map+casefold_identity,3,1,1
+panza,www.netskope.com,netskope,panza_domain_map+casefold_identity,1,5,2
+panza,www.picussecurity.com,picus security,panza_domain_map+casefold_identity,9,135,9
+panza,www.pointwild.com,point wild,panza_domain_map+casefold_identity,1,11,1
+panza,www.proofpoint.com,proofpoint,panza_domain_map+casefold_identity,1,17,7
+panza,www.rapid7.com,rapid7,panza_domain_map+casefold_identity,2,16,2
+panza,www.recordedfuture.com,recorded future,panza_domain_map+casefold_identity,2,9,2
+panza,www.reversinglabs.com,reversinglabs,panza_domain_map+casefold_identity,2,8,2
+panza,www.silentpush.com,silent push,panza_domain_map+casefold_identity,1,20,2
+panza,www.sophos.com,sophos,panza_domain_map+casefold_identity,1,8,3
+panza,www.stepsecurity.io,stepsecurity,panza_domain_map+casefold_identity,1,2,1
+panza,www.sygnia.co,sygnia,panza_domain_map+casefold_identity,1,19,1
+panza,www.techtimes.com,tech times,panza_domain_map+casefold_identity,1,4,1
+panza,www.threatlocker.com,threatlocker,panza_domain_map+casefold_identity,1,3,3
+panza,www.trendmicro.com,trend micro,panza_domain_map+casefold_identity,1,27,7
+panza,www.welivesecurity.com,eset,panza_domain_map+casefold_identity,2,84,8
+panza,www.zscaler.com,zscaler,panza_domain_map+casefold_identity,1,8,1
+panza,zimperium.com,zimperium,panza_domain_map+casefold_identity,1,1,1

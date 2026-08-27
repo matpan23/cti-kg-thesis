@@ -1,0 +1,20 @@
+[
+  {
+    "group_id": "exact-001",
+    "sha256": "22a877c583e16db54e40d8d0befc82de60f115354865ad5b8fff6d3bcf7608c8",
+    "count": 2,
+    "paths": [
+      "reports-Panza/www.anomali.com/2026-06-14/6ba4ab65-d1c9-4282-8e53-82f0e078fe65/6ba4ab65-d1c9-4282-8e53-82f0e078fe65.txt",
+      "reports-Panza/www.anomali.com/2026-06-14/9b7944fd-48e8-4528-b683-7f5d4d98b113/9b7944fd-48e8-4528-b683-7f5d4d98b113.txt"
+    ]
+  },
+  {
+    "group_id": "exact-002",
+    "sha256": "2cde5bc0a65ab6e15bb98e12bd583c8939b4cef1dd1c4eda50541d4a69b0f788",
+    "count": 2,
+    "paths": [
+      "reports-Panza/www.recordedfuture.com/2026-06-13/b7cb2b4b-af35-4f35-a7cc-a9b81d6ce6a6/b7cb2b4b-af35-4f35-a7cc-a9b81d6ce6a6.txt",
+      "reports-Panza/www.recordedfuture.com/2026-06-15/f14b4d49-af59-4971-8879-cfdf26b92456/f14b4d49-af59-4971-8879-cfdf26b92456.txt"
+    ]
+  }
+]

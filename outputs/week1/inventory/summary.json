@@ -1,0 +1,30 @@
+{
+  "experiment_id": "week1-inventory-v1",
+  "seed": 42,
+  "source_zip": "corpus\\source\\reports-Panza.zip",
+  "report_directories": 99,
+  "primary_raw_reports": 98,
+  "missing_primary_reports": 1,
+  "distinct_vendors": 56,
+  "exact_duplicate_groups": 2,
+  "exact_duplicate_extra_files": 2,
+  "unique_reports_after_exact_dedup": 96,
+  "characters": {
+    "min": 1522,
+    "median": 19310.5,
+    "mean": 21785.591836734693,
+    "max": 100406
+  },
+  "words": {
+    "min": 223,
+    "median": 2448.0,
+    "mean": 2768.5204081632655,
+    "max": 10534
+  },
+  "date_range": {
+    "min": "2026-06-12",
+    "max": "2026-06-22"
+  },
+  "gate1_report_count_target": 300,
+  "gate1_count_pass_exact_stage": false
+}

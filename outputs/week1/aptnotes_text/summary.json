@@ -1,0 +1,22 @@
+{
+  "experiment_id": "week1-aptnotes-text-extraction-v1",
+  "seed": 42,
+  "input_successful_aptnotes_entries": 260,
+  "unique_sha1_documents": 259,
+  "exact_duplicate_sha1_groups": 1,
+  "exact_duplicate_extra_entries": 1,
+  "unique_documents_text_extracted": 257,
+  "status_counts": {
+    "EXTRACTED_OK": 256,
+    "UNSUPPORTED_FORMAT": 2,
+    "REVIEW_REQUIRED_LOW_TEXT": 1
+  },
+  "quality_thresholds": {
+    "minimum_text_characters": 500,
+    "minimum_non_whitespace_characters": 300
+  },
+  "pymupdf_version": "1.28.2",
+  "ocr_used": false,
+  "text_representation": "PyMuPDF page.get_text('text') joined with page separator \\n\\f\\n",
+  "important_note": "This step extracts embedded PDF text only. Low-text documents are flagged for manual review; OCR is not run automatically. IoC/entity offsets later refer to the saved extracted-text snapshot, whose SHA-256 is recorded."
+}

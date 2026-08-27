@@ -1,0 +1,25 @@
+{
+  "experiment_id": "week1-cybermonitor-download-full-v1",
+  "seed": 42,
+  "source": {
+    "repository": "CyberMonitor/APT_CyberCriminal_Campagin_Collections",
+    "commit": "cbf136e24f5d2a4d89619580455aae8b9b0aeadb"
+  },
+  "manual_metadata_review_preflight": {
+    "reviewed_rows": 20,
+    "no_judgments": 0,
+    "rows_with_any_uncertain": 1
+  },
+  "selected_csv_rows": 700,
+  "requested_this_run": 700,
+  "download_status_counts": {
+    "DOWNLOADED_VERIFIED": 695,
+    "EXISTING_VERIFIED": 5,
+    "FAILED": 0
+  },
+  "successful_verified": 700,
+  "failed": 0,
+  "all_requested_verified": true,
+  "raw_pdf_dir": "corpus\\source\\cybermonitor\\raw",
+  "important_note": "Every retained PDF is accepted only if SHA-1(downloaded bytes) equals the SHA-1 published in the pinned CyberMonitor index. Existing files are reused only after the same verification."
+}

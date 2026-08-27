@@ -1,0 +1,4 @@
+﻿report_id_a,vendor_a,date_a,title_a,archive_path_a,report_id_b,vendor_b,date_b,title_b,archive_path_b,minhash_similarity,exact_jaccard,classification,human_decision,notes
+aa4bd359-9cc8-4798-b5d3-a4062a444f35,www.microsoft.com,2026-06-20,From package to postinstall payload: Inside the Mastra npm supply chain compromise by Sapphire Sleet,reports-Panza/www.microsoft.com/2026-06-20/aa4bd359-9cc8-4798-b5d3-a4062a444f35/aa4bd359-9cc8-4798-b5d3-a4062a444f35.txt,e79829ca-f26a-4df5-9a1f-614a42498147,www.microsoft.com,2026-06-18,From package to postinstall payload: Inside the Mastra npm supply chain compromise,reports-Panza/www.microsoft.com/2026-06-18/e79829ca-f26a-4df5-9a1f-614a42498147/e79829ca-f26a-4df5-9a1f-614a42498147.txt,0.664062,0.681965,CANDIDATE,DUPLICATE,
+
+

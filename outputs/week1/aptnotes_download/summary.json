@@ -1,0 +1,34 @@
+{
+  "experiment_id": "week1-aptnotes-download-full-v1",
+  "config": "configs\\week1_aptnotes_download_full.yaml",
+  "requested_reports": 260,
+  "successful_verified_reports": 260,
+  "failed_reports": 0,
+  "status_counts": {
+    "EXISTING_VERIFIED": 6,
+    "DOWNLOADED_VERIFIED": 254
+  },
+  "manual_review_summary": {
+    "source_ok": {
+      "YES": 20,
+      "NO": 0,
+      "UNCERTAIN": 0
+    },
+    "date_ok": {
+      "YES": 20,
+      "NO": 0,
+      "UNCERTAIN": 0
+    },
+    "title_ok": {
+      "YES": 20,
+      "NO": 0,
+      "UNCERTAIN": 0
+    }
+  },
+  "content_type_counts": {
+    "application/pdf": 254
+  },
+  "raw_dir": "corpus/source/aptnotes/raw",
+  "sha1_verification_required": true,
+  "important_note": "A file counts as successfully acquired only when its downloaded bytes match the SHA-1 published in the official APTnotes index."
+}

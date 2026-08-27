@@ -1,0 +1,460 @@
+﻿alias_casefold,mitre_node,malpedia_node,decision,reason
+actinium,MITRE_ATT&CK::G0047,Malpedia::Gamaredon Group,UNION,exact alias unique within each source
+admin@338,MITRE_ATT&CK::G0018,Malpedia::TEMPER PANDA,UNION,exact alias unique within each source
+agonizing serpens,MITRE_ATT&CK::G1030,Malpedia::Pink Sandstorm,UNION,exact alias unique within each source
+agrius,MITRE_ATT&CK::G1030,Malpedia::Pink Sandstorm,UNION,exact alias unique within each source
+ajax security team,MITRE_ATT&CK::G0130,Malpedia::Flying Kitten,UNION,exact alias unique within each source
+akira,MITRE_ATT&CK::G1024,Malpedia::Storm-1567,UNION,exact alias unique within each source
+americium,MITRE_ATT&CK::G1030,Malpedia::Pink Sandstorm,UNION,exact alias unique within each source
+aoqin dragon,MITRE_ATT&CK::G1007,Malpedia::Aoqin Dragon,UNION,exact alias unique within each source
+apt-c-00,MITRE_ATT&CK::G0050,Malpedia::APT32,UNION,exact alias unique within each source
+apt-c-23,MITRE_ATT&CK::G1028,Malpedia::AridViper,UNION,exact alias unique within each source
+apt-c-36,MITRE_ATT&CK::G0099,Malpedia::APT-C-36,UNION,exact alias unique within each source
+apt-c-43,MITRE_ATT&CK::G0095,Malpedia::El Machete,UNION,exact alias unique within each source
+apt1,MITRE_ATT&CK::G0006,Malpedia::APT1,UNION,exact alias unique within each source
+apt10,MITRE_ATT&CK::G0045,Malpedia::APT10,UNION,exact alias unique within each source
+apt12,MITRE_ATT&CK::G0005,Malpedia::APT12,UNION,exact alias unique within each source
+apt15,MITRE_ATT&CK::G0004,Malpedia::APT15,UNION,exact alias unique within each source
+apt16,MITRE_ATT&CK::G0023,Malpedia::APT16,UNION,exact alias unique within each source
+apt17,MITRE_ATT&CK::G0025,Malpedia::APT17,UNION,exact alias unique within each source
+apt18,MITRE_ATT&CK::G0026,Malpedia::APT18,UNION,exact alias unique within each source
+apt19,MITRE_ATT&CK::G0073,Malpedia::APT19,UNION,exact alias unique within each source
+apt2,MITRE_ATT&CK::G0024,Malpedia::APT2,UNION,exact alias unique within each source
+apt27,MITRE_ATT&CK::G0027,Malpedia::APT27,UNION,exact alias unique within each source
+apt28,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+apt3,MITRE_ATT&CK::G0022,Malpedia::APT3,UNION,exact alias unique within each source
+apt30,MITRE_ATT&CK::G0013,Malpedia::APT30,UNION,exact alias unique within each source
+apt31,MITRE_ATT&CK::G0128,Malpedia::APT31,UNION,exact alias unique within each source
+apt32,MITRE_ATT&CK::G0050,Malpedia::APT32,UNION,exact alias unique within each source
+apt33,MITRE_ATT&CK::G0064,Malpedia::APT33,UNION,exact alias unique within each source
+apt36,MITRE_ATT&CK::G0134,Malpedia::Operation C-Major,UNION,exact alias unique within each source
+apt37,MITRE_ATT&CK::G0067,Malpedia::APT37,UNION,exact alias unique within each source
+apt38,MITRE_ATT&CK::G0082,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+apt39,MITRE_ATT&CK::G0087,Malpedia::APT39,UNION,exact alias unique within each source
+apt40,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+apt41,MITRE_ATT&CK::G0096,Malpedia::APT41,UNION,exact alias unique within each source
+apt42,MITRE_ATT&CK::G1044,Malpedia::APT42,UNION,exact alias unique within each source
+apt5,MITRE_ATT&CK::G1023,Malpedia::APT5,UNION,exact alias unique within each source
+aqua blizzard,MITRE_ATT&CK::G0047,Malpedia::Gamaredon Group,UNION,exact alias unique within each source
+aquatic panda,MITRE_ATT&CK::G0143,Malpedia::Earth Lusca,UNION,exact alias unique within each source
+armageddon,MITRE_ATT&CK::G0047,Malpedia::Gamaredon Group,UNION,exact alias unique within each source
+ashen lepus,MITRE_ATT&CK::G0090,Malpedia::WIRTE,UNION,exact alias unique within each source
+axiom,MITRE_ATT&CK::G0001,Malpedia::APT17,UNION,exact alias unique within each source
+backdoordiplomacy,MITRE_ATT&CK::G0135,Malpedia::BackdoorDiplomacy,UNION,exact alias unique within each source
+bahamut,MITRE_ATT&CK::G0112,Malpedia::Bahamut,UNION,exact alias unique within each source
+banished kitten,MITRE_ATT&CK::G1055,Malpedia::BANISHED KITTEN,UNION,exact alias unique within each source
+barium,MITRE_ATT&CK::G0096,Malpedia::APT41,UNION,exact alias unique within each source
+beagleboyz,MITRE_ATT&CK::G0082,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+beijing group,MITRE_ATT&CK::G0066,Malpedia::Beijing Group,UNION,exact alias unique within each source
+berserk bear,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+bismuth,MITRE_ATT&CK::G0050,Malpedia::APT32,UNION,exact alias unique within each source
+bitter,MITRE_ATT&CK::G1002,Malpedia::HAZY TIGER,UNION,exact alias unique within each source
+black banshee,MITRE_ATT&CK::G0094,Malpedia::Kimsuky,UNION,exact alias unique within each source
+black vine,MITRE_ATT&CK::G0009,Malpedia::APT19,UNION,exact alias unique within each source
+blackfly,MITRE_ATT&CK::G0044,Malpedia::APT41,UNION,exact alias unique within each source
+blackoasis,MITRE_ATT&CK::G0063,Malpedia::BlackOasis,UNION,exact alias unique within each source
+blackshadow,MITRE_ATT&CK::G1030,Malpedia::Pink Sandstorm,UNION,exact alias unique within each source
+blacktech,MITRE_ATT&CK::G0098,Malpedia::BlackTech,UNION,exact alias unique within each source
+bleeding bear,MITRE_ATT&CK::G1003,Malpedia::SaintBear,UNION,exact alias unique within each source
+blind eagle,MITRE_ATT&CK::G0099,Malpedia::APT-C-36,UNION,exact alias unique within each source
+blue kitsune,MITRE_ATT&CK::G0016,Malpedia::APT29,UNION,exact alias unique within each source
+bluenoroff,MITRE_ATT&CK::G0082,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+brass typhoon,MITRE_ATT&CK::G0096,Malpedia::APT41,UNION,exact alias unique within each source
+bromine,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+bronze butler,MITRE_ATT&CK::G0060,Malpedia::Tick,UNION,exact alias unique within each source
+bronze fleetwood,MITRE_ATT&CK::G1023,Malpedia::APT5,UNION,exact alias unique within each source
+bronze huntley,MITRE_ATT&CK::G0131,Malpedia::Tonto Team,UNION,exact alias unique within each source
+bronze mohawk,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+bronze president,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+bronze riverside,MITRE_ATT&CK::G0045,Malpedia::APT10,UNION,exact alias unique within each source
+bronze silhouette,MITRE_ATT&CK::G1017,Malpedia::Volt Typhoon,UNION,exact alias unique within each source
+bronze starlight,MITRE_ATT&CK::G1021,Malpedia::BRONZE STARLIGHT,UNION,exact alias unique within each source
+bronze union,MITRE_ATT&CK::G0027,Malpedia::APT27,UNION,exact alias unique within each source
+buckeye,MITRE_ATT&CK::G0022,Malpedia::APT3,UNION,exact alias unique within each source
+cactuspete,MITRE_ATT&CK::G0131,Malpedia::Tonto Team,UNION,exact alias unique within each source
+callisto group,MITRE_ATT&CK::G1033,Malpedia::Callisto,UNION,exact alias unique within each source
+camaro dragon,MITRE_ATT&CK::G0129,Malpedia::Camaro Dragon,UNION,exact alias unique within each source
+camouflage tempest,MITRE_ATT&CK::G0037,Malpedia::FIN6,UNION,exact alias unique within each source
+canvas cyclone,MITRE_ATT&CK::G0050,Malpedia::APT32,UNION,exact alias unique within each source
+carbanak,MITRE_ATT&CK::G0008,Malpedia::FIN7,UNION,exact alias unique within each source
+carbon spider,MITRE_ATT&CK::G0046,Malpedia::FIN7,UNION,exact alias unique within each source
+chafer,MITRE_ATT&CK::G0087,Malpedia::APT39,UNION,exact alias unique within each source
+charcoal typhoon,MITRE_ATT&CK::G1006,Malpedia::Earth Lusca,UNION,exact alias unique within each source
+chimborazo,MITRE_ATT&CK::G0092,Malpedia::TA505,UNION,exact alias unique within each source
+chinastrats,MITRE_ATT&CK::G0040,Malpedia::QUILTED TIGER,UNION,exact alias unique within each source
+chromium,MITRE_ATT&CK::G1006,Malpedia::Earth Lusca,UNION,exact alias unique within each source
+cicada,MITRE_ATT&CK::G0045,Malpedia::APT10,UNION,exact alias unique within each source
+cinnamon tempest,MITRE_ATT&CK::G1021,Malpedia::BRONZE STARLIGHT,UNION,exact alias unique within each source
+citrine sleet,MITRE_ATT&CK::G1049,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+cleaver,MITRE_ATT&CK::G0003,Malpedia::Cleaver,UNION,exact alias unique within each source
+cloud atlas,MITRE_ATT&CK::G0100,Malpedia::Inception Framework,UNION,exact alias unique within each source
+cobalt dickens,MITRE_ATT&CK::G0122,Malpedia::Silent Librarian,UNION,exact alias unique within each source
+cobalt gang,MITRE_ATT&CK::G0080,Malpedia::Cobalt,UNION,exact alias unique within each source
+cobalt group,MITRE_ATT&CK::G0080,Malpedia::Cobalt,UNION,exact alias unique within each source
+cobalt spider,MITRE_ATT&CK::G0080,Malpedia::Cobalt,UNION,exact alias unique within each source
+codoso,MITRE_ATT&CK::G0073,Malpedia::APT19,UNION,exact alias unique within each source
+coldriver,MITRE_ATT&CK::G1033,Malpedia::Callisto,UNION,exact alias unique within each source
+comment crew,MITRE_ATT&CK::G0006,Malpedia::APT1,UNION,exact alias unique within each source
+comment group,MITRE_ATT&CK::G0006,Malpedia::APT1,UNION,exact alias unique within each source
+comment panda,MITRE_ATT&CK::G0006,Malpedia::APT1,UNION,exact alias unique within each source
+contagious interview,MITRE_ATT&CK::G1052,Malpedia::Contagious Interview,UNION,exact alias unique within each source
+controlx,MITRE_ATT&CK::G1006,Malpedia::Earth Lusca,UNION,exact alias unique within each source
+copernicium,MITRE_ATT&CK::G0082,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+copper fieldstone,MITRE_ATT&CK::G0134,Malpedia::Operation C-Major,UNION,exact alias unique within each source
+copykittens,MITRE_ATT&CK::G0052,Malpedia::CopyKittens,UNION,exact alias unique within each source
+cosmic wolf,MITRE_ATT&CK::G1041,Malpedia::Sea Turtle,UNION,exact alias unique within each source
+crimson sandstorm,MITRE_ATT&CK::G1012,Malpedia::Tortoiseshell,UNION,exact alias unique within each source
+crouching yeti,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+curium,MITRE_ATT&CK::G1012,Malpedia::Tortoiseshell,UNION,exact alias unique within each source
+cvnx,MITRE_ATT&CK::G0045,Malpedia::APT10,UNION,exact alias unique within each source
+daggerfly,MITRE_ATT&CK::G1034,Malpedia::BRONZE HIGHLAND,UNION,exact alias unique within each source
+dark caracal,MITRE_ATT&CK::G0070,Malpedia::Dark Caracal,UNION,exact alias unique within each source
+darkhotel,MITRE_ATT&CK::G0012,Malpedia::DarkHotel,UNION,exact alias unique within each source
+darkhydrus,MITRE_ATT&CK::G0079,Malpedia::DarkHydrus,UNION,exact alias unique within each source
+darkvishnya,MITRE_ATT&CK::G0105,Malpedia::DarkVishnya,UNION,exact alias unique within each source
+deep panda,MITRE_ATT&CK::G0009,Malpedia::APT19,UNION,exact alias unique within each source
+desert falcon,MITRE_ATT&CK::G1028,Malpedia::AridViper,UNION,exact alias unique within each source
+dev-0157,MITRE_ATT&CK::G0047,Malpedia::Gamaredon Group,UNION,exact alias unique within each source
+dev-0193,MITRE_ATT&CK::G0102,Malpedia::WIZARD SPIDER,UNION,exact alias unique within each source
+dev-0206,MITRE_ATT&CK::G1020,Malpedia::Mustard Tempest,UNION,exact alias unique within each source
+dev-0237,MITRE_ATT&CK::G0102,Malpedia::WIZARD SPIDER,UNION,exact alias unique within each source
+dev-0243,MITRE_ATT&CK::G0119,Malpedia::INDRIK SPIDER,UNION,exact alias unique within each source
+dev-0391,MITRE_ATT&CK::G1017,Malpedia::Volt Typhoon,UNION,exact alias unique within each source
+dev-0401,MITRE_ATT&CK::G1021,Malpedia::BRONZE STARLIGHT,UNION,exact alias unique within each source
+dev-0500,MITRE_ATT&CK::G1009,Malpedia::MosesStaff,UNION,exact alias unique within each source
+dev-0537,MITRE_ATT&CK::G1004,Malpedia::LAPSUS,UNION,exact alias unique within each source
+dev-0586,MITRE_ATT&CK::G1003,Malpedia::DEV-0586,UNION,exact alias unique within each source
+diamond sleet,MITRE_ATT&CK::G0032,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+dnscalc,MITRE_ATT&CK::G0005,Malpedia::APT12,UNION,exact alias unique within each source
+dragonfish,MITRE_ATT&CK::G0030,Malpedia::LOTUS PANDA,UNION,exact alias unique within each source
+dragonfly,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+dragonok,MITRE_ATT&CK::G0017,Malpedia::DragonOK,UNION,exact alias unique within each source
+dropping elephant,MITRE_ATT&CK::G0040,Malpedia::QUILTED TIGER,UNION,exact alias unique within each source
+dubnium,MITRE_ATT&CK::G0012,Malpedia::DarkHotel,UNION,exact alias unique within each source
+dustsquad,MITRE_ATT&CK::G0133,Malpedia::DustSquad,UNION,exact alias unique within each source
+dymalloy,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+dynamite panda,MITRE_ATT&CK::G0026,Malpedia::APT18,UNION,exact alias unique within each source
+dyncalc,MITRE_ATT&CK::G0005,Malpedia::APT12,UNION,exact alias unique within each source
+earth akhlut,MITRE_ATT&CK::G0131,Malpedia::Tonto Team,UNION,exact alias unique within each source
+earth kasha,MITRE_ATT&CK::G1054,Malpedia::MirrorFace,UNION,exact alias unique within each source
+earth lusca,MITRE_ATT&CK::G1006,Malpedia::Earth Lusca,UNION,exact alias unique within each source
+earth preta,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+earth simnavaz,MITRE_ATT&CK::G0049,Malpedia::OilRig,UNION,exact alias unique within each source
+earth smilodon,MITRE_ATT&CK::G0027,Malpedia::APT27,UNION,exact alias unique within each source
+earth vetala,MITRE_ATT&CK::G0069,Malpedia::MuddyWater,UNION,exact alias unique within each source
+el machete,MITRE_ATT&CK::G0095,Malpedia::El Machete,UNION,exact alias unique within each source
+elbrus,MITRE_ATT&CK::G0046,Malpedia::FIN7,UNION,exact alias unique within each source
+elderwood,MITRE_ATT&CK::G0066,Malpedia::Beijing Group,UNION,exact alias unique within each source
+elderwood gang,MITRE_ATT&CK::G0066,Malpedia::Beijing Group,UNION,exact alias unique within each source
+electrum,MITRE_ATT&CK::G0034,Malpedia::Sandworm,UNION,exact alias unique within each source
+elephant beetle,MITRE_ATT&CK::G1016,Malpedia::FIN13,UNION,exact alias unique within each source
+elfin,MITRE_ATT&CK::G0064,Malpedia::APT33,UNION,exact alias unique within each source
+emerald sleet,MITRE_ATT&CK::G0094,Malpedia::Kimsuky,UNION,exact alias unique within each source
+emissary panda,MITRE_ATT&CK::G0027,Malpedia::APT27,UNION,exact alias unique within each source
+emperor dragonfly,MITRE_ATT&CK::G1021,Malpedia::BRONZE STARLIGHT,UNION,exact alias unique within each source
+energetic bear,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+evasive serpens,MITRE_ATT&CK::G0049,Malpedia::OilRig,UNION,exact alias unique within each source
+evil corp,MITRE_ATT&CK::G0119,Malpedia::Evil Corp,UNION,exact alias unique within each source
+evilnum,MITRE_ATT&CK::G0120,Malpedia::Evilnum,UNION,exact alias unique within each source
+exotic lily,MITRE_ATT&CK::G1011,Malpedia::EXOTIC LILY,UNION,exact alias unique within each source
+fancy bear,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+ferocious kitten,MITRE_ATT&CK::G0137,Malpedia::Ferocious Kitten,UNION,exact alias unique within each source
+fin10,MITRE_ATT&CK::G0051,Malpedia::FIN10,UNION,exact alias unique within each source
+fin12,MITRE_ATT&CK::G0102,Malpedia::WIZARD SPIDER,UNION,exact alias unique within each source
+fin13,MITRE_ATT&CK::G1016,Malpedia::FIN13,UNION,exact alias unique within each source
+fin4,MITRE_ATT&CK::G0085,Malpedia::WOLF SPIDER,UNION,exact alias unique within each source
+fin5,MITRE_ATT&CK::G0053,Malpedia::FIN5,UNION,exact alias unique within each source
+fin6,MITRE_ATT&CK::G0037,Malpedia::FIN6,UNION,exact alias unique within each source
+fin7,MITRE_ATT&CK::G0046,Malpedia::FIN7,UNION,exact alias unique within each source
+fin8,MITRE_ATT&CK::G0061,Malpedia::FIN8,UNION,exact alias unique within each source
+flying kitten,MITRE_ATT&CK::G0130,Malpedia::Flying Kitten,UNION,exact alias unique within each source
+forest blizzard,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+fox kitten,MITRE_ATT&CK::G0117,Malpedia::Fox Kitten,UNION,exact alias unique within each source
+frozenbarents,MITRE_ATT&CK::G0034,Malpedia::Sandworm,UNION,exact alias unique within each source
+frozenlake,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+frozenvista,MITRE_ATT&CK::G1003,Malpedia::SaintBear,UNION,exact alias unique within each source
+gadolinium,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+gallmaker,MITRE_ATT&CK::G0084,Malpedia::Gallmaker,UNION,exact alias unique within each source
+gamaredon group,MITRE_ATT&CK::G0047,Malpedia::Gamaredon Group,UNION,exact alias unique within each source
+gaza cybergang,MITRE_ATT&CK::G0021,Malpedia::Molerats,UNION,exact alias unique within each source
+gcman,MITRE_ATT&CK::G0036,Malpedia::GCMAN,UNION,exact alias unique within each source
+ghost blizzard,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+gingham typhoon,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+gold blackburn,MITRE_ATT&CK::G0102,Malpedia::WIZARD SPIDER,UNION,exact alias unique within each source
+gold cabin,MITRE_ATT&CK::G0127,Malpedia::GOLD CABIN,UNION,exact alias unique within each source
+gold kingswood,MITRE_ATT&CK::G0080,Malpedia::Cobalt,UNION,exact alias unique within each source
+gold niagara,MITRE_ATT&CK::G0046,Malpedia::FIN7,UNION,exact alias unique within each source
+gold prelude,MITRE_ATT&CK::G1020,Malpedia::GOLD PRELUDE,UNION,exact alias unique within each source
+gold sahara,MITRE_ATT&CK::G1024,Malpedia::Storm-1567,UNION,exact alias unique within each source
+gold southfield,MITRE_ATT&CK::G0115,Malpedia::GOLD SOUTHFIELD,UNION,exact alias unique within each source
+gorgon group,MITRE_ATT&CK::G0078,Malpedia::The Gorgon Group,UNION,exact alias unique within each source
+gothic panda,MITRE_ATT&CK::G0022,Malpedia::APT3,UNION,exact alias unique within each source
+granite typhoon,MITRE_ATT&CK::G0093,Malpedia::GALLIUM,UNION,exact alias unique within each source
+gref,MITRE_ATT&CK::G0004,Malpedia::GREF,UNION,exact alias unique within each source
+grim spider,MITRE_ATT&CK::G0102,Malpedia::GRIM SPIDER,UNION,exact alias unique within each source
+group 72,MITRE_ATT&CK::G0001,Malpedia::APT17,UNION,exact alias unique within each source
+group 74,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+group 88,MITRE_ATT&CK::G0010,Malpedia::Turla,UNION,exact alias unique within each source
+group123,MITRE_ATT&CK::G0067,Malpedia::APT37,UNION,exact alias unique within each source
+group5,MITRE_ATT&CK::G0043,Malpedia::Group5,UNION,exact alias unique within each source
+gruesomelarch,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+hafnium,MITRE_ATT&CK::G0125,Malpedia::HAFNIUM,UNION,exact alias unique within each source
+hexane,MITRE_ATT&CK::G1001,Malpedia::LYCEUM,UNION,exact alias unique within each source
+hidden cobra,MITRE_ATT&CK::G0032,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+higaisa,MITRE_ATT&CK::G0126,Malpedia::Higaisa,UNION,exact alias unique within each source
+hive0065,MITRE_ATT&CK::G0092,Malpedia::TA505,UNION,exact alias unique within each source
+hogfish,MITRE_ATT&CK::G0045,Malpedia::APT10,UNION,exact alias unique within each source
+holmium,MITRE_ATT&CK::G0064,Malpedia::APT33,UNION,exact alias unique within each source
+homeland justice,MITRE_ATT&CK::G1055,Malpedia::HomeLand Justice,UNION,exact alias unique within each source
+inception framework,MITRE_ATT&CK::G0100,Malpedia::Inception Framework,UNION,exact alias unique within each source
+indigozebra,MITRE_ATT&CK::G0136,Malpedia::IndigoZebra,UNION,exact alias unique within each source
+indrik spider,MITRE_ATT&CK::G0119,Malpedia::INDRIK SPIDER,UNION,exact alias unique within each source
+inkysquid,MITRE_ATT&CK::G0067,Malpedia::APT37,UNION,exact alias unique within each source
+insidious taurus,MITRE_ATT&CK::G1017,Malpedia::Volt Typhoon,UNION,exact alias unique within each source
+irn2,MITRE_ATT&CK::G0049,Malpedia::OilRig,UNION,exact alias unique within each source
+iron hemlock,MITRE_ATT&CK::G0016,Malpedia::APT29,UNION,exact alias unique within each source
+iron hunter,MITRE_ATT&CK::G0010,Malpedia::Turla,UNION,exact alias unique within each source
+iron liberty,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+iron tiger,MITRE_ATT&CK::G0027,Malpedia::APT27,UNION,exact alias unique within each source
+iron tilden,MITRE_ATT&CK::G0047,Malpedia::Gamaredon Group,UNION,exact alias unique within each source
+iron twilight,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+iron viking,MITRE_ATT&CK::G0034,Malpedia::Sandworm,UNION,exact alias unique within each source
+itg07,MITRE_ATT&CK::G0087,Malpedia::APT39,UNION,exact alias unique within each source
+itg08,MITRE_ATT&CK::G0037,Malpedia::FIN6,UNION,exact alias unique within each source
+ixeshe,MITRE_ATT&CK::G0005,Malpedia::APT12,UNION,exact alias unique within each source
+karma panda,MITRE_ATT&CK::G0131,Malpedia::Tonto Team,UNION,exact alias unique within each source
+ke3chang,MITRE_ATT&CK::G0004,Malpedia::APT15,UNION,exact alias unique within each source
+keyboy,MITRE_ATT&CK::G0081,Malpedia::APT23,UNION,exact alias unique within each source
+keyhole panda,MITRE_ATT&CK::G1023,Malpedia::APT5,UNION,exact alias unique within each source
+kimsuky,MITRE_ATT&CK::G0094,Malpedia::Kimsuky,UNION,exact alias unique within each source
+krypton,MITRE_ATT&CK::G0010,Malpedia::Turla,UNION,exact alias unique within each source
+kryptonite panda,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+kungfu kittens,MITRE_ATT&CK::G0009,Malpedia::APT19,UNION,exact alias unique within each source
+labyrinth chollima,MITRE_ATT&CK::G0032,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+lapsus$,MITRE_ATT&CK::G1004,Malpedia::LAPSUS,UNION,exact alias unique within each source
+lazarus group,MITRE_ATT&CK::G0032,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+leafminer,MITRE_ATT&CK::G0077,Malpedia::RASPITE,UNION,exact alias unique within each source
+lebanese cedar,MITRE_ATT&CK::G0123,Malpedia::Volatile Cedar,UNION,exact alias unique within each source
+lemon sandstorm,MITRE_ATT&CK::G0117,Malpedia::Fox Kitten,UNION,exact alias unique within each source
+leviathan,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+linen typhoon,MITRE_ATT&CK::G0027,Malpedia::APT27,UNION,exact alias unique within each source
+lorec53,MITRE_ATT&CK::G1031,Malpedia::SaintBear,UNION,exact alias unique within each source
+lotus blossom,MITRE_ATT&CK::G0030,Malpedia::LOTUS PANDA,UNION,exact alias unique within each source
+luminousmoth,MITRE_ATT&CK::G1014,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+lyceum,MITRE_ATT&CK::G1001,Malpedia::LYCEUM,UNION,exact alias unique within each source
+machete,MITRE_ATT&CK::G0095,Malpedia::El Machete,UNION,exact alias unique within each source
+magecart group 6,MITRE_ATT&CK::G0037,Malpedia::FIN6,UNION,exact alias unique within each source
+magic hound,MITRE_ATT&CK::G0059,Malpedia::APT35,UNION,exact alias unique within each source
+malteiro,MITRE_ATT&CK::G1026,Malpedia::Malteiro,UNION,exact alias unique within each source
+manatee tempest,MITRE_ATT&CK::G0119,Malpedia::INDRIK SPIDER,UNION,exact alias unique within each source
+manganese,MITRE_ATT&CK::G1023,Malpedia::APT5,UNION,exact alias unique within each source
+mango sandstorm,MITRE_ATT&CK::G0069,Malpedia::MuddyWater,UNION,exact alias unique within each source
+marbled dust,MITRE_ATT&CK::G1041,Malpedia::Sea Turtle,UNION,exact alias unique within each source
+marigold sandstorm,MITRE_ATT&CK::G1009,Malpedia::MosesStaff,UNION,exact alias unique within each source
+mercury,MITRE_ATT&CK::G0069,Malpedia::MuddyWater,UNION,exact alias unique within each source
+metador,MITRE_ATT&CK::G1013,Malpedia::Metador,UNION,exact alias unique within each source
+mirage,MITRE_ATT&CK::G0004,Malpedia::APT15,UNION,exact alias unique within each source
+mirrorface,MITRE_ATT&CK::G1054,Malpedia::MirrorFace,UNION,exact alias unique within each source
+moafee,MITRE_ATT&CK::G0002,Malpedia::DragonOK,UNION,exact alias unique within each source
+mofang,MITRE_ATT&CK::G0103,Malpedia::Mofang,UNION,exact alias unique within each source
+molerats,MITRE_ATT&CK::G0021,Malpedia::Molerats,UNION,exact alias unique within each source
+monsoon,MITRE_ATT&CK::G0040,Malpedia::QUILTED TIGER,UNION,exact alias unique within each source
+moonstone sleet,MITRE_ATT&CK::G1036,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+moses staff,MITRE_ATT&CK::G1009,Malpedia::MosesStaff,UNION,exact alias unique within each source
+moustachedbouncer,MITRE_ATT&CK::G1019,Malpedia::MoustachedBouncer,UNION,exact alias unique within each source
+msupdater,MITRE_ATT&CK::G0024,Malpedia::APT2,UNION,exact alias unique within each source
+mudcarp,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+muddywater,MITRE_ATT&CK::G0069,Malpedia::MuddyWater,UNION,exact alias unique within each source
+mulberry typhoon,MITRE_ATT&CK::G1023,Malpedia::APT5,UNION,exact alias unique within each source
+mustang panda,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+mustard tempest,MITRE_ATT&CK::G1020,Malpedia::Mustard Tempest,UNION,exact alias unique within each source
+mythic leopard,MITRE_ATT&CK::G0134,Malpedia::Operation C-Major,UNION,exact alias unique within each source
+naikon,MITRE_ATT&CK::G0019,Malpedia::Naikon,UNION,exact alias unique within each source
+neodymium,MITRE_ATT&CK::G0055,Malpedia::NEODYMIUM,UNION,exact alias unique within each source
+nickel,MITRE_ATT&CK::G0004,Malpedia::APT15,UNION,exact alias unique within each source
+nickel academy,MITRE_ATT&CK::G0032,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+nickel gladstone,MITRE_ATT&CK::G0082,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+nomadic octopus,MITRE_ATT&CK::G0133,Malpedia::DustSquad,UNION,exact alias unique within each source
+numbered panda,MITRE_ATT&CK::G0005,Malpedia::APT12,UNION,exact alias unique within each source
+nylon typhoon,MITRE_ATT&CK::G0004,Malpedia::APT15,UNION,exact alias unique within each source
+oceanlotus,MITRE_ATT&CK::G0050,Malpedia::APT32,UNION,exact alias unique within each source
+octo tempest,MITRE_ATT&CK::G1015,Malpedia::Scattered Spider,UNION,exact alias unique within each source
+onyx sleet,MITRE_ATT&CK::G0138,Malpedia::Silent Chollima,UNION,exact alias unique within each source
+operation exchange marauder,MITRE_ATT&CK::G0125,Malpedia::HAFNIUM,UNION,exact alias unique within each source
+operation hangover,MITRE_ATT&CK::G0040,Malpedia::VICEROY TIGER,UNION,exact alias unique within each source
+operation molerats,MITRE_ATT&CK::G0021,Malpedia::Molerats,UNION,exact alias unique within each source
+operation woolen-goldfish,MITRE_ATT&CK::G0130,Malpedia::Rocket Kitten,UNION,exact alias unique within each source
+orangeworm,MITRE_ATT&CK::G0071,Malpedia::Orangeworm,UNION,exact alias unique within each source
+palmerworm,MITRE_ATT&CK::G0098,Malpedia::BlackTech,UNION,exact alias unique within each source
+parisite,MITRE_ATT&CK::G0117,Malpedia::Fox Kitten,UNION,exact alias unique within each source
+patchwork,MITRE_ATT&CK::G0040,Malpedia::QUILTED TIGER,UNION,exact alias unique within each source
+pawn storm,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+peach sandstorm,MITRE_ATT&CK::G0064,Malpedia::APT33,UNION,exact alias unique within each source
+periwinkle tempest,MITRE_ATT&CK::G0102,Malpedia::WIZARD SPIDER,UNION,exact alias unique within each source
+pinchy spider,MITRE_ATT&CK::G0115,Malpedia::PINCHY SPIDER,UNION,exact alias unique within each source
+pink sandstorm,MITRE_ATT&CK::G1030,Malpedia::Pink Sandstorm,UNION,exact alias unique within each source
+pinkpanther,MITRE_ATT&CK::G0009,Malpedia::APT19,UNION,exact alias unique within each source
+pioneer kitten,MITRE_ATT&CK::G0117,Malpedia::Fox Kitten,UNION,exact alias unique within each source
+pirate panda,MITRE_ATT&CK::G0081,Malpedia::APT23,UNION,exact alias unique within each source
+pistachio tempest,MITRE_ATT&CK::G0102,Malpedia::WIZARD SPIDER,UNION,exact alias unique within each source
+plaid rain,MITRE_ATT&CK::G1005,Malpedia::POLONIUM,UNION,exact alias unique within each source
+platinum,MITRE_ATT&CK::G0068,Malpedia::PLATINUM,UNION,exact alias unique within each source
+playful dragon,MITRE_ATT&CK::G0004,Malpedia::APT15,UNION,exact alias unique within each source
+plutonium,MITRE_ATT&CK::G0138,Malpedia::Silent Chollima,UNION,exact alias unique within each source
+polonium,MITRE_ATT&CK::G1005,Malpedia::POLONIUM,UNION,exact alias unique within each source
+poseidon group,MITRE_ATT&CK::G0033,Malpedia::Poseidon Group,UNION,exact alias unique within each source
+potassium,MITRE_ATT&CK::G0045,Malpedia::APT10,UNION,exact alias unique within each source
+primitive bear,MITRE_ATT&CK::G0047,Malpedia::Gamaredon Group,UNION,exact alias unique within each source
+projectm,MITRE_ATT&CK::G0134,Malpedia::Operation C-Major,UNION,exact alias unique within each source
+projectsauron,MITRE_ATT&CK::G0041,Malpedia::ProjectSauron,UNION,exact alias unique within each source
+promethium,MITRE_ATT&CK::G0056,Malpedia::PROMETHIUM,UNION,exact alias unique within each source
+punk spider,MITRE_ATT&CK::G1024,Malpedia::Storm-1567,UNION,exact alias unique within each source
+purplebravo,MITRE_ATT&CK::G1052,Malpedia::WageMole,UNION,exact alias unique within each source
+putter panda,MITRE_ATT&CK::G0024,Malpedia::APT2,UNION,exact alias unique within each source
+quedagh,MITRE_ATT&CK::G0034,Malpedia::Sandworm,UNION,exact alias unique within each source
+rancor,MITRE_ATT&CK::G0075,Malpedia::RANCOR,UNION,exact alias unique within each source
+raspite,MITRE_ATT&CK::G0077,Malpedia::RASPITE,UNION,exact alias unique within each source
+rattlesnake,MITRE_ATT&CK::G0121,Malpedia::RAZOR TIGER,UNION,exact alias unique within each source
+reaper,MITRE_ATT&CK::G0067,Malpedia::APT37,UNION,exact alias unique within each source
+red apollo,MITRE_ATT&CK::G0045,Malpedia::APT10,UNION,exact alias unique within each source
+red lich,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+red sandstorm,MITRE_ATT&CK::G1055,Malpedia::BANISHED KITTEN,UNION,exact alias unique within each source
+redbaldknight,MITRE_ATT&CK::G0060,Malpedia::Tick,UNION,exact alias unique within each source
+redcurl,MITRE_ATT&CK::G1039,Malpedia::Earth Kapre,UNION,exact alias unique within each source
+reddelta,MITRE_ATT&CK::G0129,Malpedia::RedDelta,UNION,exact alias unique within each source
+redecho,MITRE_ATT&CK::G1042,Malpedia::RedEcho,UNION,exact alias unique within each source
+remix kitten,MITRE_ATT&CK::G0087,Malpedia::APT39,UNION,exact alias unique within each source
+ricochet chollima,MITRE_ATT&CK::G0067,Malpedia::APT37,UNION,exact alias unique within each source
+rocke,MITRE_ATT&CK::G0106,Malpedia::Rocke,UNION,exact alias unique within each source
+rocket kitten,MITRE_ATT&CK::G0130,Malpedia::Rocket Kitten,UNION,exact alias unique within each source
+rtm,MITRE_ATT&CK::G0048,Malpedia::RTM,UNION,exact alias unique within each source
+rubidium,MITRE_ATT&CK::G0117,Malpedia::Fox Kitten,UNION,exact alias unique within each source
+saint bear,MITRE_ATT&CK::G1031,Malpedia::SaintBear,UNION,exact alias unique within each source
+salt typhoon,MITRE_ATT&CK::G1045,Malpedia::GhostEmperor,UNION,exact alias unique within each source
+sangria tempest,MITRE_ATT&CK::G0046,Malpedia::FIN7,UNION,exact alias unique within each source
+scarcruft,MITRE_ATT&CK::G0067,Malpedia::APT37,UNION,exact alias unique within each source
+scarlet mimic,MITRE_ATT&CK::G0029,Malpedia::Scarlet Mimic,UNION,exact alias unique within each source
+scattered spider,MITRE_ATT&CK::G1015,Malpedia::Scattered Spider,UNION,exact alias unique within each source
+sea turtle,MITRE_ATT&CK::G1041,Malpedia::Sea Turtle,UNION,exact alias unique within each source
+seaborgium,MITRE_ATT&CK::G1033,Malpedia::Callisto,UNION,exact alias unique within each source
+sealotus,MITRE_ATT&CK::G0050,Malpedia::APT32,UNION,exact alias unique within each source
+secret blizzard,MITRE_ATT&CK::G0010,Malpedia::Turla,UNION,exact alias unique within each source
+sednit,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+seedworm,MITRE_ATT&CK::G0069,Malpedia::MuddyWater,UNION,exact alias unique within each source
+shell crew,MITRE_ATT&CK::G0009,Malpedia::APT19,UNION,exact alias unique within each source
+shuckworm,MITRE_ATT&CK::G0047,Malpedia::Gamaredon Group,UNION,exact alias unique within each source
+siamesekitten,MITRE_ATT&CK::G1001,Malpedia::LYCEUM,UNION,exact alias unique within each source
+sidecopy,MITRE_ATT&CK::G1008,Malpedia::SideCopy,UNION,exact alias unique within each source
+sidewinder,MITRE_ATT&CK::G0121,Malpedia::RAZOR TIGER,UNION,exact alias unique within each source
+silence,MITRE_ATT&CK::G0091,Malpedia::Silence group,UNION,exact alias unique within each source
+silent chollima,MITRE_ATT&CK::G0138,Malpedia::Silent Chollima,UNION,exact alias unique within each source
+silent librarian,MITRE_ATT&CK::G0122,Malpedia::Silent Librarian,UNION,exact alias unique within each source
+silicon,MITRE_ATT&CK::G1041,Malpedia::Sea Turtle,UNION,exact alias unique within each source
+silk typhoon,MITRE_ATT&CK::G0125,Malpedia::HAFNIUM,UNION,exact alias unique within each source
+silverterrier,MITRE_ATT&CK::G0083,Malpedia::SilverTerrier,UNION,exact alias unique within each source
+skeleton spider,MITRE_ATT&CK::G0037,Malpedia::FIN6,UNION,exact alias unique within each source
+snake,MITRE_ATT&CK::G0010,Malpedia::Turla,UNION,exact alias unique within each source
+snakemackerel,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+sneaky panda,MITRE_ATT&CK::G0066,Malpedia::Beijing Group,UNION,exact alias unique within each source
+sofacy,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+sowbug,MITRE_ATT&CK::G0054,Malpedia::Sowbug,UNION,exact alias unique within each source
+spirlin,MITRE_ATT&CK::G1001,Malpedia::LYCEUM,UNION,exact alias unique within each source
+spring dragon,MITRE_ATT&CK::G0030,Malpedia::LOTUS PANDA,UNION,exact alias unique within each source
+springtail,MITRE_ATT&CK::G0094,Malpedia::Kimsuky,UNION,exact alias unique within each source
+star blizzard,MITRE_ATT&CK::G1033,Malpedia::Callisto,UNION,exact alias unique within each source
+stately taurus,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+static kitten,MITRE_ATT&CK::G0069,Malpedia::MuddyWater,UNION,exact alias unique within each source
+stealth falcon,MITRE_ATT&CK::G0038,Malpedia::Stealth Falcon,UNION,exact alias unique within each source
+stone panda,MITRE_ATT&CK::G0045,Malpedia::APT10,UNION,exact alias unique within each source
+storm-0501,MITRE_ATT&CK::G1053,Malpedia::Storm-0501,UNION,exact alias unique within each source
+storm-0587,MITRE_ATT&CK::G1031,Malpedia::SaintBear,UNION,exact alias unique within each source
+storm-1811,MITRE_ATT&CK::G1046,Malpedia::UNC4393,UNION,exact alias unique within each source
+strawberry tempest,MITRE_ATT&CK::G1004,Malpedia::LAPSUS,UNION,exact alias unique within each source
+strider,MITRE_ATT&CK::G0041,Malpedia::ProjectSauron,UNION,exact alias unique within each source
+strongpity,MITRE_ATT&CK::G0056,Malpedia::PROMETHIUM,UNION,exact alias unique within each source
+strontium,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+suckfly,MITRE_ATT&CK::G0039,Malpedia::APT22,UNION,exact alias unique within each source
+sunshop group,MITRE_ATT&CK::G0073,Malpedia::APT19,UNION,exact alias unique within each source
+swallowtail,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+t-apt-04,MITRE_ATT&CK::G0121,Malpedia::RAZOR TIGER,UNION,exact alias unique within each source
+t-apt-17,MITRE_ATT&CK::G1002,Malpedia::HAZY TIGER,UNION,exact alias unique within each source
+ta2541,MITRE_ATT&CK::G1018,Malpedia::TA2541,UNION,exact alias unique within each source
+ta407,MITRE_ATT&CK::G0122,Malpedia::Silent Librarian,UNION,exact alias unique within each source
+ta416,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+ta446,MITRE_ATT&CK::G1033,Malpedia::Callisto,UNION,exact alias unique within each source
+ta450,MITRE_ATT&CK::G0069,Malpedia::MuddyWater,UNION,exact alias unique within each source
+ta452,MITRE_ATT&CK::G0049,Malpedia::OilRig,UNION,exact alias unique within each source
+ta453,MITRE_ATT&CK::G0059,Malpedia::TA453,UNION,exact alias unique within each source
+ta456,MITRE_ATT&CK::G1012,Malpedia::Tortoiseshell,UNION,exact alias unique within each source
+ta459,MITRE_ATT&CK::G0062,Malpedia::TA459,UNION,exact alias unique within each source
+ta471,MITRE_ATT&CK::G1031,Malpedia::SaintBear,UNION,exact alias unique within each source
+ta473,MITRE_ATT&CK::G1035,Malpedia::Winter Vivern,UNION,exact alias unique within each source
+ta551,MITRE_ATT&CK::G0127,Malpedia::GOLD CABIN,UNION,exact alias unique within each source
+ta569,MITRE_ATT&CK::G1020,Malpedia::GOLD PRELUDE,UNION,exact alias unique within each source
+ta577,MITRE_ATT&CK::G1037,Malpedia::TA577,UNION,exact alias unique within each source
+ta578,MITRE_ATT&CK::G1038,Malpedia::TA578,UNION,exact alias unique within each source
+taal,MITRE_ATT&CK::G0037,Malpedia::FIN6,UNION,exact alias unique within each source
+tag-22,MITRE_ATT&CK::G1006,Malpedia::Earth Lusca,UNION,exact alias unique within each source
+tantalum,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+teal kurma,MITRE_ATT&CK::G1041,Malpedia::Sea Turtle,UNION,exact alias unique within each source
+teamtnt,MITRE_ATT&CK::G0139,Malpedia::TeamTNT,UNION,exact alias unique within each source
+telebots,MITRE_ATT&CK::G0034,Malpedia::Sandworm,UNION,exact alias unique within each source
+temp.hex,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+temp.jumper,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+temp.mixmaster,MITRE_ATT&CK::G0102,Malpedia::WIZARD SPIDER,UNION,exact alias unique within each source
+temp.periscope,MITRE_ATT&CK::G0065,Malpedia::APT40,UNION,exact alias unique within each source
+temp.veles,MITRE_ATT&CK::G0088,Malpedia::TEMP.Veles,UNION,exact alias unique within each source
+temp.zagros,MITRE_ATT&CK::G0069,Malpedia::MuddyWater,UNION,exact alias unique within each source
+tg-0110,MITRE_ATT&CK::G0022,Malpedia::APT3,UNION,exact alias unique within each source
+tg-0416,MITRE_ATT&CK::G0026,Malpedia::APT18,UNION,exact alias unique within each source
+tg-2889,MITRE_ATT&CK::G0003,Malpedia::Cleaver,UNION,exact alias unique within each source
+tg-3390,MITRE_ATT&CK::G0027,Malpedia::APT27,UNION,exact alias unique within each source
+tg-4127,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+tg-4192,MITRE_ATT&CK::G0035,Malpedia::ENERGETIC BEAR,UNION,exact alias unique within each source
+thallium,MITRE_ATT&CK::G0094,Malpedia::Kimsuky,UNION,exact alias unique within each source
+the dukes,MITRE_ATT&CK::G0016,Malpedia::APT29,UNION,exact alias unique within each source
+tick,MITRE_ATT&CK::G0060,Malpedia::Tick,UNION,exact alias unique within each source
+toddycat,MITRE_ATT&CK::G1022,Malpedia::ToddyCat,UNION,exact alias unique within each source
+tonto team,MITRE_ATT&CK::G0131,Malpedia::Tonto Team,UNION,exact alias unique within each source
+transparent tribe,MITRE_ATT&CK::G0134,Malpedia::Operation C-Major,UNION,exact alias unique within each source
+tropic trooper,MITRE_ATT&CK::G0081,Malpedia::APT23,UNION,exact alias unique within each source
+tsar team,MITRE_ATT&CK::G0007,Malpedia::APT28,UNION,exact alias unique within each source
+turla,MITRE_ATT&CK::G0010,Malpedia::Turla,UNION,exact alias unique within each source
+twill typhoon,MITRE_ATT&CK::G0129,Malpedia::MUSTANG PANDA,UNION,exact alias unique within each source
+two-tailed scorpion,MITRE_ATT&CK::G1028,Malpedia::AridViper,UNION,exact alias unique within each source
+uac-0114,MITRE_ATT&CK::G1035,Malpedia::Winter Vivern,UNION,exact alias unique within each source
+unc1543,MITRE_ATT&CK::G1020,Malpedia::GOLD PRELUDE,UNION,exact alias unique within each source
+unc1878,MITRE_ATT&CK::G0102,Malpedia::UNC1878,UNION,exact alias unique within each source
+unc2165,MITRE_ATT&CK::G0119,Malpedia::INDRIK SPIDER,UNION,exact alias unique within each source
+unc2589,MITRE_ATT&CK::G1003,Malpedia::SaintBear,UNION,exact alias unique within each source
+unc2630,MITRE_ATT&CK::G1023,Malpedia::UNC2630,UNION,exact alias unique within each source
+unc3236,MITRE_ATT&CK::G1017,Malpedia::Volt Typhoon,UNION,exact alias unique within each source
+unc3524,MITRE_ATT&CK::G0016,Malpedia::UNC3524,UNION,exact alias unique within each source
+unc3886,MITRE_ATT&CK::G1048,Malpedia::UNC3886,UNION,exact alias unique within each source
+unc3944,MITRE_ATT&CK::G1015,Malpedia::Scattered Spider,UNION,exact alias unique within each source
+unc4736,MITRE_ATT&CK::G1049,Malpedia::UNC4736,UNION,exact alias unique within each source
+unc6384,MITRE_ATT&CK::G0129,Malpedia::UNC6384,UNION,exact alias unique within each source
+unc757,MITRE_ATT&CK::G0117,Malpedia::Fox Kitten,UNION,exact alias unique within each source
+vanguard panda,MITRE_ATT&CK::G1017,Malpedia::Volt Typhoon,UNION,exact alias unique within each source
+velvet chollima,MITRE_ATT&CK::G0094,Malpedia::Kimsuky,UNION,exact alias unique within each source
+venomous bear,MITRE_ATT&CK::G0010,Malpedia::Turla,UNION,exact alias unique within each source
+violet typhoon,MITRE_ATT&CK::G0128,Malpedia::APT31,UNION,exact alias unique within each source
+vixen panda,MITRE_ATT&CK::G0004,Malpedia::APT15,UNION,exact alias unique within each source
+void manticore,MITRE_ATT&CK::G1055,Malpedia::Void Manticore,UNION,exact alias unique within each source
+volt typhoon,MITRE_ATT&CK::G1017,Malpedia::Volt Typhoon,UNION,exact alias unique within each source
+voltzite,MITRE_ATT&CK::G1017,Malpedia::Volt Typhoon,UNION,exact alias unique within each source
+waterbug,MITRE_ATT&CK::G0010,Malpedia::Turla,UNION,exact alias unique within each source
+webmasters,MITRE_ATT&CK::G0009,Malpedia::APT19,UNION,exact alias unique within each source
+whisper spider,MITRE_ATT&CK::G0091,Malpedia::Silence group,UNION,exact alias unique within each source
+whitefly,MITRE_ATT&CK::G0107,Malpedia::Whitefly,UNION,exact alias unique within each source
+wicked panda,MITRE_ATT&CK::G0096,Malpedia::APT41,UNION,exact alias unique within each source
+windshift,MITRE_ATT&CK::G0112,Malpedia::WindShift,UNION,exact alias unique within each source
+winter vivern,MITRE_ATT&CK::G1035,Malpedia::Winter Vivern,UNION,exact alias unique within each source
+wirte,MITRE_ATT&CK::G0090,Malpedia::WIRTE,UNION,exact alias unique within each source
+wizard spider,MITRE_ATT&CK::G0102,Malpedia::WIZARD SPIDER,UNION,exact alias unique within each source
+xenotime,MITRE_ATT&CK::G0088,Malpedia::TEMP.Veles,UNION,exact alias unique within each source
+yellow liderc,MITRE_ATT&CK::G1012,Malpedia::Tortoiseshell,UNION,exact alias unique within each source
+yttrium,MITRE_ATT&CK::G0016,Malpedia::APT29,UNION,exact alias unique within each source
+zigzag hail,MITRE_ATT&CK::G0012,Malpedia::DarkHotel,UNION,exact alias unique within each source
+zinc,MITRE_ATT&CK::G0032,Malpedia::Lazarus Group,UNION,exact alias unique within each source
+zirconium,MITRE_ATT&CK::G0128,Malpedia::APT31,UNION,exact alias unique within each source

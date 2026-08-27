@@ -1,0 +1,147 @@
+{
+  "experiment_id": "week1-aptnotes-prepare-v2",
+  "seed": 42,
+  "source": "APTnotes official data repository",
+  "metadata_urls": {
+    "csv": "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv",
+    "json": "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.json"
+  },
+  "metadata_hashes": {
+    "APTnotes.csv_sha256": "dac4579a78ad0ad644d6f57670f31ac54f0424b3ab2619c8119d8f65e48adf0b",
+    "APTnotes.json_sha256": "32aa7601da3fbddac7cace421f7dfa8203e7b464641fa317965c2b5aeb0ece5c"
+  },
+  "index_entries_total": 689,
+  "eligible_entries": 688,
+  "excluded_entries": 1,
+  "selection_strategy": "round_robin_by_source_recent",
+  "target_reports": 260,
+  "selected_reports": 260,
+  "source_normalization": "strip + whitespace collapse + casefold only",
+  "distinct_sources_raw_eligible": 185,
+  "distinct_sources_normalized_eligible": 168,
+  "case_variant_groups_detected": 15,
+  "distinct_sources_selected_normalized": 168,
+  "selected_year_counts": {
+    "2006": 1,
+    "2008": 2,
+    "2009": 2,
+    "2010": 8,
+    "2011": 6,
+    "2012": 3,
+    "2013": 17,
+    "2014": 24,
+    "2015": 18,
+    "2016": 29,
+    "2017": 41,
+    "2018": 12,
+    "2019": 12,
+    "2020": 4,
+    "2021": 10,
+    "2022": 39,
+    "2023": 31,
+    "2024": 1
+  },
+  "top_selected_sources": [
+    {
+      "Source_key": "airbus",
+      "Source_canonical": "Airbus",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "cisco",
+      "Source_canonical": "Cisco",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "citizen lab",
+      "Source_canonical": "Citizen Lab",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "command five pty ltd",
+      "Source_canonical": "Command Five Pty Ltd",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "cyble",
+      "Source_canonical": "Cyble",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "cylance",
+      "Source_canonical": "Cylance",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "dragos",
+      "Source_canonical": "Dragos",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "forcepoint",
+      "Source_canonical": "Forcepoint",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "gdata",
+      "Source_canonical": "Gdata",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "intezer",
+      "Source_canonical": "Intezer",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "mcafee",
+      "Source_canonical": "McAfee",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "norman",
+      "Source_canonical": "Norman",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "palo alto",
+      "Source_canonical": "Palo Alto",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "pwc",
+      "Source_canonical": "PWC",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "recorded future",
+      "Source_canonical": "Recorded Future",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "sentinelone",
+      "Source_canonical": "Sentinelone",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "sophos",
+      "Source_canonical": "Sophos",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "symantec",
+      "Source_canonical": "Symantec",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "threatconnect",
+      "Source_canonical": "ThreatConnect",
+      "selected_reports": 3
+    },
+    {
+      "Source_key": "tr1adx",
+      "Source_canonical": "tr1adx",
+      "selected_reports": 3
+    }
+  ],
+  "important_note": "No threat report was downloaded. V2 fixes the V1 source-count inflation caused by case-only variants such as 'CISA'/'cisa' and uses normalized source keys for round-robin selection."
+}

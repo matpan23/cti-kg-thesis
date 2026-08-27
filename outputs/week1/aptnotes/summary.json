@@ -1,0 +1,123 @@
+{
+  "experiment_id": "week1-aptnotes-prepare-v1",
+  "seed": 42,
+  "source": "APTnotes official data repository",
+  "metadata_urls": {
+    "csv": "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv",
+    "json": "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.json"
+  },
+  "metadata_hashes": {
+    "APTnotes.csv_sha256": "dac4579a78ad0ad644d6f57670f31ac54f0424b3ab2619c8119d8f65e48adf0b",
+    "APTnotes.json_sha256": "32aa7601da3fbddac7cace421f7dfa8203e7b464641fa317965c2b5aeb0ece5c"
+  },
+  "index_entries_total": 689,
+  "eligible_entries": 688,
+  "excluded_entries": 1,
+  "selection_strategy": "round_robin_by_source_recent",
+  "target_reports": 260,
+  "selected_reports": 260,
+  "distinct_sources_selected": 185,
+  "selected_year_counts": {
+    "2006": 1,
+    "2008": 2,
+    "2009": 2,
+    "2010": 8,
+    "2011": 5,
+    "2012": 3,
+    "2013": 16,
+    "2014": 23,
+    "2015": 16,
+    "2016": 25,
+    "2017": 37,
+    "2018": 12,
+    "2019": 13,
+    "2020": 5,
+    "2021": 9,
+    "2022": 49,
+    "2023": 33,
+    "2024": 1
+  },
+  "top_selected_sources": [
+    {
+      "source": "Ahnlab",
+      "selected_reports": 2
+    },
+    {
+      "source": "AhnLab",
+      "selected_reports": 2
+    },
+    {
+      "source": "Airbus",
+      "selected_reports": 2
+    },
+    {
+      "source": "Arbor Networks",
+      "selected_reports": 2
+    },
+    {
+      "source": "BAE Systems",
+      "selected_reports": 2
+    },
+    {
+      "source": "Bitdefender",
+      "selected_reports": 2
+    },
+    {
+      "source": "Blackberry",
+      "selected_reports": 2
+    },
+    {
+      "source": "Bluecoat",
+      "selected_reports": 2
+    },
+    {
+      "source": "CERT-UA",
+      "selected_reports": 2
+    },
+    {
+      "source": "checkpoint",
+      "selected_reports": 2
+    },
+    {
+      "source": "Checkpoint",
+      "selected_reports": 2
+    },
+    {
+      "source": "CIRCL",
+      "selected_reports": 2
+    },
+    {
+      "source": "CISA",
+      "selected_reports": 2
+    },
+    {
+      "source": "cisa",
+      "selected_reports": 2
+    },
+    {
+      "source": "Citizen Lab",
+      "selected_reports": 2
+    },
+    {
+      "source": "Clearsky",
+      "selected_reports": 2
+    },
+    {
+      "source": "Command Five Pty Ltd",
+      "selected_reports": 2
+    },
+    {
+      "source": "Contextis",
+      "selected_reports": 2
+    },
+    {
+      "source": "CoreSec360",
+      "selected_reports": 2
+    },
+    {
+      "source": "Crowdstrike",
+      "selected_reports": 2
+    }
+  ],
+  "important_note": "No threat report was downloaded in this step. This step freezes the official metadata snapshot and creates a deterministic, source-diverse candidate list."
+}

@@ -1,0 +1,29 @@
+{
+  "experiment_id": "week1-cybermonitor-text-extract-v1",
+  "seed": 42,
+  "input_verified_reports": 700,
+  "status_counts": {
+    "EXTRACTED_OK": 692,
+    "REVIEW_REQUIRED_SPARSE_TEXT": 2,
+    "REVIEW_REQUIRED_LOW_TEXT": 6
+  },
+  "extracted_ok": 692,
+  "review_required_total": 8,
+  "raw_sha1_failures": 0,
+  "offset_validation_failures": 0,
+  "extraction_failures": 0,
+  "quality_thresholds": {
+    "min_total_non_whitespace_chars": 200,
+    "sparse_pages_min": 3,
+    "min_non_whitespace_chars_per_page": 100
+  },
+  "descriptive_stats_successfully_extracted": {
+    "page_count_median": 15.0,
+    "page_count_min": 1,
+    "page_count_max": 370,
+    "text_chars_median": 19488.0,
+    "non_whitespace_chars_median": 16841.0,
+    "word_count_median": 2537.5
+  },
+  "important_note": "No OCR is performed automatically. Flagged low/sparse-text or extraction-error documents are written to manual_text_quality_review.csv. Raw PDFs are reverified by SHA-1 and text snapshots receive SHA-256 provenance."
+}

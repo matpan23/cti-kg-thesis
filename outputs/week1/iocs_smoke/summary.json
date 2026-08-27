@@ -1,0 +1,70 @@
+{
+  "experiment_id": "week1-combined-ioc-smoke-v1",
+  "seed": 42,
+  "config": "configs\\week1_combined_ioc_smoke.yaml",
+  "final_manifest_reports": 353,
+  "reports_processed": 6,
+  "run_mode": "SMOKE",
+  "iocsearcher_version": "3.1.0",
+  "iocsearcher_api_modes": {
+    "search_matches": 6
+  },
+  "pymupdf_version": "1.28.2",
+  "selected_ioc_types": [
+    "arn",
+    "cve",
+    "email",
+    "fqdn",
+    "ip4",
+    "ip4Net",
+    "ip6",
+    "md5",
+    "onionAddress",
+    "packageName",
+    "registry",
+    "sha1",
+    "sha256",
+    "ttp",
+    "url"
+  ],
+  "total_iocsearcher_matches_all_types": 424,
+  "selected_cti_observable_occurrences": 421,
+  "unique_selected_type_value_pairs": 299,
+  "reports_with_at_least_one_selected_match": 5,
+  "offset_validation_failures": 0,
+  "selected_type_counts": {
+    "ip4": 43,
+    "fqdn": 225,
+    "url": 100,
+    "md5": 15,
+    "sha1": 4,
+    "cve": 2,
+    "registry": 13,
+    "sha256": 7,
+    "email": 12
+  },
+  "all_iocsearcher_type_counts": {
+    "ip4": 43,
+    "fqdn": 225,
+    "url": 100,
+    "md5": 15,
+    "sha1": 4,
+    "cve": 2,
+    "phoneNumber": 2,
+    "registry": 13,
+    "trademark": 1,
+    "sha256": 7,
+    "email": 12
+  },
+  "reconstruction_counts": {
+    "aptnotes_raw_pdf_pymupdf": 3,
+    "panza_zip_utf-8": 3
+  },
+  "manual_review_sample_size": 30,
+  "important_notes": [
+    "This is deterministic pre-extraction before any LLM.",
+    "Offsets refer to the same text representation frozen by combined-dedup V6.",
+    "iocsearcher extracts syntactic indicators/cyber observables and does not by itself prove maliciousness.",
+    "Overlapping matches of different types are retained (e.g. FQDN inside a URL)."
+  ]
+}

@@ -1,0 +1,1041 @@
+﻿reference_cluster_id,canonical_name,reference_alias_count,attested,distinct_aliases_attested,distinct_reports,distinct_publishers_raw,distinct_vendors_canonical,attested_aliases,canonical_vendors,report_ids,multi_alias_case
+REF-0001,APT17,12,YES,10,9,7,7,apt17 || aurora panda || axiom || deputy dog || dogfish || group 72 || group 8 || helium || hidden lynx || tailgater team,401TRG || ICIT || Intezer || Jason Fritz || Novetta || PWC || ThaiCERT,AN:0b53ce14766ad66118edce7cbe62ff2926fbd281;AN:29d015e736a3012277f84f1b1bedc9bcac060648;AN:31bdd3f34c5583dc156b99986f5695368d103daa;AN:3e6399a4b608bbd99dd81bd2be4cd49731362b5e;AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:65dbdb2c06922707a0979295c9645c71cf0d2963;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:70ee75103d9fc301b7638712ba13c86014b8a0ad;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0002,DragonOK,4,YES,2,3,3,3,dragonok || moafee,Avast || Cybereason || ThaiCERT,AN:31cb2f45b6a0cf0234088a2c05a9e69bfe444d4b;AN:57578072d22b95901e875f19cfb7ead3002d07f1;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0003,Cleaver,14,YES,6,5,5,5,alibaba || cleaver || operation cleaver || tarh andishan || tg-2889 || threat group 2889,DERP || Group-ib || ICIT || Novetta || ThaiCERT,AN:29d015e736a3012277f84f1b1bedc9bcac060648;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e5c9ee752a09cc290bd5bd6c40b9c14241586ff7;PZ:dfaa461e-9c04-485d-ada5-1336b2a46402,YES
+REF-0004,Ke3chang,19,YES,10,11,11,11,apt15 || gref || ke3chang || lurid || metushy || mirage || nickel || playful dragon || royal apt || vixen panda,"401TRG || Airbus || Anomali || CERIAS || ESET || FireEye, Singtel || ICIT || NCC Group || Norman || ThaiCERT || Usenix Conference",AN:31d750b3565b65c43533a87bf7aa72c41258f9a0;AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c;AN:65dbdb2c06922707a0979295c9645c71cf0d2963;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:7c69db91f21ee20f7abcb4d95f21c4a17bfa6d17;AN:902c5b2eb9cb486171b24ca60681aea5eecdb270;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d5a6d2366c4973f06e95bb1201747d0175321952;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,YES
+REF-0005,APT12,12,YES,9,4,4,4,apt12 || beebus || calc team || crimson iron || dnscalc || dyncalc || group 22 || ixeshe || numbered panda,Novetta || ThaiCERT || Usenix Conference || Virus Bulletin,AN:29d015e736a3012277f84f1b1bedc9bcac060648;AN:5801fcf1d7fd14cdf2267fd5abac67a448812677;AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0006,APT1,11,YES,10,18,17,17,apt1 || byzantine candor || comment crew || comment group || comment panda || gif89a || group 3 || pla unit 61398 || shadyrat || tg-8223,"401TRG || Airbus || CERIAS || CrySyS Lab || Cybereason || ICIT || Intezer || Intrusiontruth || Malware.lu, itrust || McAfee || NATO || PWC || Sentinelone || ThaiCERT || Usenix Conference || Virus Bulletin || Zscaler, ThreatLabz",AN:1bf64f3fe87c916e250e3c9058d7de553e1cbbd2;AN:26353a7703ce0b186450134a5321ac37d1405380;AN:2cfbb7b89a5e220b21bbf64161dc880c1b644017;AN:31bdd3f34c5583dc156b99986f5695368d103daa;AN:31cb2f45b6a0cf0234088a2c05a9e69bfe444d4b;AN:31d750b3565b65c43533a87bf7aa72c41258f9a0;AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:5801fcf1d7fd14cdf2267fd5abac67a448812677;AN:65dbdb2c06922707a0979295c9645c71cf0d2963;AN:6c4fcf640dfbedbdddb724e69d0ed84319b0cf6e;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:6fa8f171b0c54e32f84947822529ec3577304030;AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:ae90917c7abe0c38ae289be9589f04c6fa7184c0;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:e8a83611d700dbc67bff004984b05714471b00c4;AN:fd81d98729029a483e0c5c69d908ab96014edbe5,YES
+REF-0007,APT28,38,YES,19,29,26,26,apt 28 || apt28 || fancy bear || forest blizzard || group 74 || group-4127 || iron twilight || itg05 || operation pawn storm || pawn storm || sednit || sig40 || snakemackerel || sofacy || strontium || swallowtail || tg-4127 || threat group-4127 || tsar team,Anomali || Bitdefender || CERT-UA || Citizen Lab || Clearsky || Cylance || ESET || F-Secure || Fidelis || HVS Consulting || IBM || ICIT || iSight Partners || Lookout || NATO || Palo Alto Networks || root9b || Secureworks || Sentinelone || ThaiCERT || ThreatConnect || tr1adx || Trellix || Trend Micro || US-CERT || Virus Bulletin,AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42;AN:0d7df9ae534779b6ee238c2d882e75e7b80797e0;AN:1721fa3665b069612d0f360fd1dcff628c0a26b1;AN:3593410f781e8eb7a90bf4416630e3d34f6eec0f;AN:3bda90269f9a49360befe7f9a00f832c57af89c2;AN:3e9f3cd1c4cf394a7bdaa9f918b6bc0407de7346;AN:4b340fd7ca63937db459345ebbf915a9dd5cfe01;AN:5801fcf1d7fd14cdf2267fd5abac67a448812677;AN:655acdbba1095c8339c40f02d2af3d3da50d22c4;AN:6c167fbcf1f24da37ded712e81f46cb82acdc3c0;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:798348eb3a5019929eab49cafd36e67617970b78;AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661;AN:802cfc799eb72c9b5e40ca56e724c75b1fa10be8;AN:80f2bd5c1796cf0980515170da333662ff58a992;AN:957289a738576160892bcaca22df777d63d586ed;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02195e501548fc9b8e2e13673a7e12e1af9e207;AN:c4e23fff156bef106fb15a96734b9fcf44d37061;AN:cccc6053fa78cef9f8a28efdaa07c8cfa6a73cc2;AN:d093215af4ce896149f0fc7a42eacad89f58ac3c;AN:d206b485a42c611ed9fe6a0b1a3ed086e954bd30;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:d5c605fd42adb5312d17a54d246d8178a6a9094c;AN:ed60cfb74a60a22fba34b7d85fec2e4b5ca72024;AN:fb15f1de386ed3102956ff732b50c35ef56548b5;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65;PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad,YES
+REF-0008,Carbanak,13,YES,6,12,11,11,anunak || calcium || carbanak || carbon spider || fin7 || gold niagara,"Anomali || Brian Krebs || Group-IB, FOX-IT || ICIT || malwarebytes || RSA || ThaiCERT || tr1adx || Truesec || Trustwave || Visa",AN:06c63b54de2848bff9557bc9c49bf75906273fb2;AN:2d4ba0588b082e5b07f41bc5245dc57bd61c9921;AN:35f1522128ae21490cc812f5929b961fe0cbdf5c;AN:532cc87c0ed43a88186014fba9fe3152bb785c3a;AN:54fb362a0c807a40c4d0a0bc35bde59ed84f0f98;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:8dcd6158f82898310af73d9fbeae8e626dbfdb7b;AN:af70e2e4750a95aa3748fc15e3c1fb92f1b47e29;AN:b7dc94c416b4e9c080448f76a9cfbdfd211c1a8c;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c1b7c2bec86e8edf8bba650c6fa506319198e3c3;AN:e4ea89258b2eae980abd091e9b813783422fb4e4,YES
+REF-0009,APT19,16,YES,13,6,6,6,apt19 || black vine || c0d0so0 || codoso || deep panda || group 13 || kungfu kittens || pinkpanther || pupa || shell crew || sunshop group || temp.avengers || webmasters,Fidelis || Fortinet || ICIT || Norman || PWC || ThaiCERT,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8;AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:5ba6ec70bf70a31f8d61d408be83d3a999d9beee;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:902c5b2eb9cb486171b24ca60681aea5eecdb270;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0010,Turla,29,YES,15,32,29,28,group 88 || iron hunter || krypton || pacifier apt || pfinet || popeye || sig23 || snake || summit || turla || uroburos || venomous bear || waterbug || whitebear || wraith,"Airbus || Arbor || CIRCL || Cyble || Cylance || ESET || Forcepoint || Gdata || GovCERT.ch || ICIT || iSight Partners || Jason Fritz || NATO || NCSC || Novetta || Proofpoint || Reuters || RiskIQ || SafeDep || ThaiCERT || ThreatLocker || Trend Micro || US-CERT || Vanity Fair || Virus Bulletin || Volexity || William C. Ashmore || Zscaler, ThreatLabz",AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42;AN:254132938c6ff6eeaa5e3b1e8d8d506472c028b7;AN:29d015e736a3012277f84f1b1bedc9bcac060648;AN:316cd38c3939a4f862b611888a489672c014b651;AN:3e6399a4b608bbd99dd81bd2be4cd49731362b5e;AN:43b8a4716abedd6f8b2c9e2cda5b038407a0cfb4;AN:5801fcf1d7fd14cdf2267fd5abac67a448812677;AN:6c167fbcf1f24da37ded712e81f46cb82acdc3c0;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:6df16b7ff93a44fcbec3b656645631b864175bcf;AN:6fa14891cb1ded25243eedebcf706769b9db24d1;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:7f3e46c42095721ba79b1a47e26e662eb7492057;AN:83bc7df01a0a0a638d5bae228c1fcc0c34884ca4;AN:94d04c5da4ed33cd78d033ad371aa8472e53d701;AN:a91289e835991b389e01254492d0fe84aeb21752;AN:b0f5f77865f24c5064f78ed7cd30bbdf2c111945;AN:b910f06ecd66d0a297e2043369b82a29cf770eee;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c478f5c474609cc5401648c0a55213f3a7137344;AN:cccc6053fa78cef9f8a28efdaa07c8cfa6a73cc2;AN:cde02057689886c29438815cbeed8ebe860a0ab2;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:d5a6d2366c4973f06e95bb1201747d0175321952;AN:dbee63b0f8cd29139b4d12b867e3a80de139c0df;AN:e7c914466713e7e74fcc1338398a1340464e63bc;AN:f5ba5f8240569e08da4796deb95b89ee1340d03d;AN:fd81d98729029a483e0c5c69d908ab96014edbe5;PZ:22991c35-e638-4a28-a52c-d3d0fc581553;PZ:44000748-fd99-430c-ba65-adb1e948d8bc;PZ:abdba2de-3fe9-44a4-ab44-bc9f2880350e;PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad,YES
+REF-0011,PittyTiger,1,YES,1,2,2,2,pittytiger,Airbus || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d5a6d2366c4973f06e95bb1201747d0175321952,NO
+REF-0012,Darkhotel,23,YES,13,7,7,7,apt-c-06 || dark hotel || darkhotel || dubnium || fallout team || karba || luder || nemim || paladin || pioneer || shadow crane || sig25 || tapaoux,"Airbus || Anomali || ICIT || JPCERT || Norman, Shadowserver || SOCRadar || ThaiCERT",AN:0ddd9b23aaa773615e7d6392969d40b332e0c85f;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:aae01ca44ca11f33692bcfd9a20e36105ddfa2b9;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d5a6d2366c4973f06e95bb1201747d0175321952;PZ:03472f7e-6076-434d-8ae7-7b4bd79442bd;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,YES
+REF-0013,APT30,6,YES,2,2,2,2,apt30 || lotusblossom,Check Point || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d1a6a9b7fbd5a94cdd7b325883da3e413d4f8ffc,YES
+REF-0014,APT29,27,YES,7,11,9,9,cozyduke || group 100 || iron hemlock || minidionis || seaduke || the dukes || yttrium,CISA || CrowdStrike || F-Secure || Fidelis || ICIT || NATO || ThaiCERT || US-CERT || Volexity,AN:443181071d70821ccd4f78533f8b6b9947dc4b46;AN:6c167fbcf1f24da37ded712e81f46cb82acdc3c0;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661;AN:8ee4f88f4734adc592190027018a461471e8204a;AN:a16e7cba15ff41a224278d6cb7037e65d8cf6e8b;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02195e501548fc9b8e2e13673a7e12e1af9e207;AN:d093215af4ce896149f0fc7a42eacad89f58ac3c;AN:d1e4a9dc8b5bd3aaa06b40d5fe8fcefb5328e157;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b,YES
+REF-0015,admin@338,5,YES,4,1,1,1,admin@338 || magnesium || team338 || temper panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0016,Naikon,7,YES,4,2,2,2,camerashy || naikon || override panda || pla unit 78020,ICIT || ThaiCERT,AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0017,Equation,1,YES,1,7,7,7,equation,"Acronis || Cybereason || ESET || ICIT || Jason Fritz || Shadowserver, Information warfare monitor || ThaiCERT",AN:3e6399a4b608bbd99dd81bd2be4cd49731362b5e;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:8a982bc5c8303440faa4d5672a38bb7a613c382b;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02efad2fd7ed95d44749a8f72d57ecb46f9b9af;PZ:242cfff6-c690-4e2e-9490-9891e6288dc2,NO
+REF-0018,Molerats,8,YES,5,6,6,6,extreme jackal || gaza cybergang || gaza hackers team || molerats || moonlight,Command Five Pty Ltd || Sentinelone || ThaiCERT || Vectra Networks || William C. Ashmore || zscaler,AN:2ad4ca5919036c23d608723cebd6eca8cd6d7240;AN:725568c41fa9f1d7e8a2226e71e5b2a39fd08121;AN:b0f5f77865f24c5064f78ed7cd30bbdf2c111945;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:ccd8bb80544272f65b22974f8769c60a60e09ee6;AN:e8a83611d700dbc67bff004984b05714471b00c4,YES
+REF-0019,APT3,14,YES,9,20,19,19,apt3 || boyusec || buckeye || gothic panda || group 6 || pirpi || tg-0110 || ups || ups team,Bluecoat || Booz Allen || CA || Censys || Citizen Lab || CrowdStrike || Cybereason || HBGary || Information Warfare Monitor || Inquest || Intrusiontruth || Lookout || NATO || Novetta || PWC || Recorded Future || ThaiCERT || Truesec || Virus Bulletin,AN:02a369792c2bb0ac187236215efcf16f8c033c53;AN:28dd92f598e7d8987d8236767856c70be4f7e85f;AN:31cb2f45b6a0cf0234088a2c05a9e69bfe444d4b;AN:3494bd514034f0658ec66b2f515cd9a60c51a8e7;AN:4d9c8ecae38f217729cf8a9df934e7cc5de2ae1a;AN:532cc87c0ed43a88186014fba9fe3152bb785c3a;AN:5801fcf1d7fd14cdf2267fd5abac67a448812677;AN:5ec7109b992643aabb83ba6187230e3033699875;AN:609414f31b49c22b7d212df8686ab2a5d1daa9d6;AN:6a6ad533b71fd64fc9dd4948e920a0992f637302;AN:6eb3094ecab54a8b80932f4bec263696f849ca77;AN:6fa8f171b0c54e32f84947822529ec3577304030;AN:70ee75103d9fc301b7638712ba13c86014b8a0ad;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d30068cc3f5856ba52df3b019e5eaa8653e22d77;AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:d5c605fd42adb5312d17a54d246d8178a6a9094c;AN:e7a8a3e11bb427a1ca3e9c7f63decbc3e9310e47;PZ:23d55b85-86bb-4a7f-814d-c5e532630b84,YES
+REF-0020,APT16,2,YES,1,1,1,1,svcmondr,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0021,Putter Panda,8,YES,7,3,3,3,apt2 || msupdater || pla unit 61486 || putter panda || searchfire || sulphur || tg-6952,"ICIT || Seculert, Zscaler || ThaiCERT",AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c7d0387067ba747e3a3d9b43b7349d7888bf574e,YES
+REF-0022,APT18,8,YES,5,3,3,3,apt18 || dynamite panda || scandium || tg-0416 || wekby,Norman || PWC || ThaiCERT,AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:902c5b2eb9cb486171b24ca60681aea5eecdb270;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0023,Threat Group-3390,19,YES,11,9,9,9,apt27 || bronze union || emissary panda || group 35 || iron tiger || lucky mouse || luckymouse || temp.hippo || tg-3390 || threat group-3390 || ziptoken,BfV || CrowdStrike || Cybereason || Dell Secureworks || HVS Consulting || PaloAlto || PWC || ThaiCERT || Trend Micro,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1;AN:31cb2f45b6a0cf0234088a2c05a9e69bfe444d4b;AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:5879f7a783531da3de5dc49323b224193d33a9bc;AN:5af93af18d82bd2525635dc8a5d29126e05207ee;AN:957289a738576160892bcaca22df777d63d586ed;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c17307c0c37e409e7fc8a7b163b82670f3fce9b2;AN:d30068cc3f5856ba52df3b019e5eaa8653e22d77,YES
+REF-0024,Threat Group-1314,2,NO,0,0,0,0,,,,NO
+REF-0025,Scarlet Mimic,2,YES,1,1,1,1,scarlet mimic,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0026,Lotus Blossom,13,YES,3,1,1,1,dragonfish || lotus blossom || spring dragon,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0027,APT38,50,YES,24,24,22,22,applejeus || appleworm || apt 38 || apt-c-26 || apt38 || bluenoroff || bureau 121 || citrine sleet || covellite || dark seoul || group 77 || guardians of peace || hastati group || hidden cobra || labyrinth chollima || lazarus || lazarus group || newromanic cyber army team || nickel academy || operation troy || subgroup: bluenoroff || unit 121 || whois hacking team || zinc,AhnLab || BAE Systems || Bluecoat || Cyber Geeks || Dongseo University || Dragos || ESET || HP || ICIT || Intezer || MalwareBytes || Mandiant || McAfee || Novetta || OpenSourceMalware || Proofpoint || Qianxin || Recorded Future || SafeDep || SecureSoft || ThaiCERT || zscaler,AN:0d9aab08a0ef223d0fba363b8c2ed4d0093ee291;AN:194656e774aaacb86ae2c48f0c894e82ec68a833;AN:197a1f8aaefbf84a993a8f02372ddcf6e9ac5a01;AN:29d015e736a3012277f84f1b1bedc9bcac060648;AN:4068d909a958924e1d908f6adc21ea998d1eb891;AN:4e6876f16b77dbb33aad5384dbf0549d717edb31;AN:5ec7109b992643aabb83ba6187230e3033699875;AN:604ce904b72ea33febb00802b7b26f4d782f6f67;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:97c1a7625602d1dc66a153016ac63631f9b65d82;AN:99973488f071190f68c62602b55da4c1e6f5c339;AN:9f0ac45dbfeeded1ad46f09e104640566c8f7eda;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c6ac7b0a3ee46801869cb818527c42054be86652;AN:c7ab93fca304e61cca180f7e2e43f2071a85c749;AN:d110dd857cf8a4cc6d9d0f529e799e96fcf6121f;AN:d2c884f5d1d49194f6688d640bb71dbb50ad332e;AN:e2b266f4afeaf7b3f608df75ab62abdc23f7941f;AN:f6ebca71a6ed6d77b662d8f855d6db90194102d1;AN:f9c7b343afa46a5051d17fbf8299f46e28319ee6;PZ:02136b14-7d54-4055-b10f-a9d1b2d4f17a;PZ:1e049dcf-3b83-4cf8-8670-5dcf18ca4b7f;PZ:f9fe93e1-013a-4d88-bbd4-950c4ac45dbf,YES
+REF-0028,Poseidon Group,1,YES,1,1,1,1,poseidon group,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0029,Sandworm Team,21,YES,6,12,10,10,electrum || iron viking || quedagh || sandworm team || telebots || temp.noble,Booz Allen || Dragos || ICIT || iSight Partners || NATO || Netskope || Palo Alto Networks || Proofpoint || ThaiCERT || US-CERT,AN:60dcb5754259d9b9ef82db3a226b8f9409a6e7fb;AN:6a6ad533b71fd64fc9dd4948e920a0992f637302;AN:6c167fbcf1f24da37ded712e81f46cb82acdc3c0;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c7ab93fca304e61cca180f7e2e43f2071a85c749;AN:cccc6053fa78cef9f8a28efdaa07c8cfa6a73cc2;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:f86cc703b475135372a6639e12d4651121e23fff;PZ:02136b14-7d54-4055-b10f-a9d1b2d4f17a;PZ:530e5068-1a75-4313-bb7e-541665069144,YES
+REF-0030,Dragonfly,18,YES,10,11,9,9,berserk bear || castle || crouching yeti || dragonfly || dymalloy || energetic bear || group 24 || havex || iron liberty || koala team,"Booz Allen || Command Five Pty Ltd || Dragos || ICIT || NATO || Netresec || Shadowserver, Information warfare monitor || ThaiCERT || US-CERT",AN:2b98220caf158d1c4f6d72abbc379899e35edc4d;AN:50b165c213697facb2410591c3ddf772b95fc805;AN:6a6ad533b71fd64fc9dd4948e920a0992f637302;AN:6c167fbcf1f24da37ded712e81f46cb82acdc3c0;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:8a982bc5c8303440faa4d5672a38bb7a613c382b;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c7ab93fca304e61cca180f7e2e43f2071a85c749;AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:f86cc703b475135372a6639e12d4651121e23fff,YES
+REF-0031,GCMAN,1,YES,1,1,1,1,gcman,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0032,FIN6,12,YES,2,2,2,2,fin6 || skeleton spider,ThaiCERT || Truesec,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0033,Stealth Falcon,2,YES,2,1,1,1,fruityarmor || stealth falcon,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0034,Suckfly,4,YES,1,1,1,1,suckfly,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0035,Patchwork,18,YES,11,12,11,11,apt-c-09 || apt-c-35 || chinastrats || donot team || dropping elephant || hangover group || monsoon || operation hangover || patchwork || quilted tiger || sarit,"Acronis || Cymmetria || EFF || ESET || Forcepoint || Infosec Consortium || Norman || Norman, Shadowserver || Rapid7 || SentinalOne || ThaiCERT",AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:886b0ab831a5084de7d80355b7578a9a9999fc88;AN:892e3677718b44d08c8b95f63867c55215931363;AN:955ddb4453827e2c1664f2924e75b21fb0c0496d;AN:aae01ca44ca11f33692bcfd9a20e36105ddfa2b9;AN:b910f06ecd66d0a297e2043369b82a29cf770eee;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:cf6fad700146b469d54f47c1541a84bb0dc08bc6;AN:e2631efe178d16691329f27a853a41a48387bfc4;AN:ffdfed40c5b1e08a6469c2f38e6a51347a37dd1b;PZ:2bfcd940-48e2-4bd8-8081-d2b893a92b8c;PZ:9b3b1cde-55ab-49a0-80fd-ffb7968dd382,YES
+REF-0036,Strider,4,YES,4,2,2,2,project sauron || projectsauron || sauron || strider,DERP || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;PZ:dfaa461e-9c04-485d-ada5-1336b2a46402,YES
+REF-0037,Group5,1,YES,1,1,1,1,group5,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0038,APT41,21,YES,12,77,69,69,apt41 || barium || blackfly || bronze atlas || double dragon || earth baku || grayfly || lead || wicked panda || wicked spider || winnti || winnti group,"401TRG || Antiy CERT || Arbor Networks || Bitdefender || Booz Allen || CA || CERIAS || Check Point || Citizen Lab || Clearsky || Context || Contextis || CoreSec360 || CrowdStrike || cyble || Cylance || Cymmetria || DERP || Dragos || F-Secure || Fidelis || FireEye || Fireeye || Fortinet || Fox-IT || Georgia Gov || Group-ib || HBGary || HVS Consulting || IBM || ICIT || iDefense || Infoblox || Information Warfare Monitor || Infosec Consortium || Invincea || Jason Fritz || KPMG || Lab52 || Lookout || McAfee || microsoft || NAO UK || NATO || Netresec || Novetta || Palo Alto Networks || Proofpoint || PWC || Qihoo 360 || Recorded Future || recordedfuture || root9b || Sentryo || Shadowserver, Information warfare monitor || Symantec || Sysdig || ThaiCERT || The Hunters Ledger || ThreatConnect || Trend Micro || Truesec || Uptycs || US-CERT || Vectra Networks || Volexity || Washington Post || William C. Ashmore || Zscaler, ThreatLabz",AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8;AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f;AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42;AN:0b7549d2bf3b39256c32f3b4924113d0fec9c817;AN:0d80c5b363a71f4f69736cddf9b9bc2e1a632697;AN:1721fa3665b069612d0f360fd1dcff628c0a26b1;AN:197a1f8aaefbf84a993a8f02372ddcf6e9ac5a01;AN:1bf64f3fe87c916e250e3c9058d7de553e1cbbd2;AN:20fa586304cbbfaf23453c1bbe7033de398bd9fb;AN:28dd92f598e7d8987d8236767856c70be4f7e85f;AN:2ad4ca5919036c23d608723cebd6eca8cd6d7240;AN:2b7257511cc403a0a5f9d306663fbbe6c7c1c797;AN:2fbd7813367fad45e7fd1922381a05e27b0e9673;AN:31d750b3565b65c43533a87bf7aa72c41258f9a0;AN:37584381a0a0c2d566b8ce13965ffa7226cdaa71;AN:39ab8916e64fe878e3198b82bc0bfd0b78c8e8cd;AN:3bda90269f9a49360befe7f9a00f832c57af89c2;AN:3e6399a4b608bbd99dd81bd2be4cd49731362b5e;AN:4267c0947c6c196ac1f13f4ae440231f1828a67e;AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf;AN:43b8a4716abedd6f8b2c9e2cda5b038407a0cfb4;AN:4d9c8ecae38f217729cf8a9df934e7cc5de2ae1a;AN:532cc87c0ed43a88186014fba9fe3152bb785c3a;AN:5c1475cda2594e45e4f09bfc0c8b351fa70117b9;AN:65dbdb2c06922707a0979295c9645c71cf0d2963;AN:6a6ad533b71fd64fc9dd4948e920a0992f637302;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:6eb3094ecab54a8b80932f4bec263696f849ca77;AN:70ee75103d9fc301b7638712ba13c86014b8a0ad;AN:75c240fb4334b2307b56c336284acad112e40063;AN:7f124e29c43dfa42c4e4d87b26bd3e18d15d21d4;AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661;AN:802cfc799eb72c9b5e40ca56e724c75b1fa10be8;AN:8093d518676b9c7a41b83927198e16c08b187dbb;AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6;AN:850ce69b276f4726de382eabcffa8cb8d68cecfc;AN:886b0ab831a5084de7d80355b7578a9a9999fc88;AN:8a982bc5c8303440faa4d5672a38bb7a613c382b;AN:8ee4f88f4734adc592190027018a461471e8204a;AN:8fcaa75fb993d568f7dda7f9f237a27811839420;AN:955ddb4453827e2c1664f2924e75b21fb0c0496d;AN:957289a738576160892bcaca22df777d63d586ed;AN:9b22d8de05493cd184246d30a4691005e9a30b94;AN:9b66a35bea35d963d1ff07cab2a3914b38e24257;AN:9dc10a08df2833941a79f04ee5dd9d48e354cb8f;AN:a79482c2974edab7268fe843e75b834fb073dbaa;AN:b0f5f77865f24c5064f78ed7cd30bbdf2c111945;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02195e501548fc9b8e2e13673a7e12e1af9e207;AN:c807a583c68a2ca537c680e17ed6a20c9d3f0491;AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181;AN:d093215af4ce896149f0fc7a42eacad89f58ac3c;AN:d1a6a9b7fbd5a94cdd7b325883da3e413d4f8ffc;AN:d1e4a9dc8b5bd3aaa06b40d5fe8fcefb5328e157;AN:d206b485a42c611ed9fe6a0b1a3ed086e954bd30;AN:d30068cc3f5856ba52df3b019e5eaa8653e22d77;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:d5c605fd42adb5312d17a54d246d8178a6a9094c;AN:db1db6be0d6564d5bff88843845c53d3540017aa;AN:e5c9ee752a09cc290bd5bd6c40b9c14241586ff7;AN:e62338f92ff8ca0d7d6ac031e9a87c46d1a47a66;AN:e7a8a3e11bb427a1ca3e9c7f63decbc3e9310e47;AN:e802d6f06085f22242a66b06c785315e1c63c070;AN:ed60cfb74a60a22fba34b7d85fec2e4b5ca72024;AN:eefffff049213f895e81e03bcd27d0d7be2c8b1e;AN:f03931c7214e71f4bfcc6a5008acb3f4bb1cb0e3;AN:f5ba5f8240569e08da4796deb95b89ee1340d03d;AN:f86cc703b475135372a6639e12d4651121e23fff;AN:fd81d98729029a483e0c5c69d908ab96014edbe5;AN:ffa66796bd7c7f077c31285e6563ccb522b7e9b1;PZ:02136b14-7d54-4055-b10f-a9d1b2d4f17a;PZ:0eaed704-5079-468b-88b1-8ee71e061136;PZ:7621e067-4772-469b-970e-84cead94860d;PZ:bc086447-641a-41a6-9fac-c3a29bc5ce73;PZ:c06f8e09-8e27-4c57-81bf-5e80ce67cb94;PZ:dfaa461e-9c04-485d-ada5-1336b2a46402;PZ:fed0b418-8a8d-4c1d-ac0e-8cfedfa9498b,YES
+REF-0039,menuPass,16,YES,10,5,5,5,apt10 || cloud hopper || cvnx || happyyongzi || hogfish || menupass || menupass team || potassium || red apollo || stone panda,Contextis || Cybereason || Cylance || PWC || ThaiCERT,AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42;AN:31cb2f45b6a0cf0234088a2c05a9e69bfe444d4b;AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:f0fbe7cbd9b7a3d77550a48e6ac853593ca182bb,YES
+REF-0040,Gamaredon Group,17,YES,11,7,7,7,actinium || aqua blizzard || armageddon || bluealpha || dev-0157 || gamaredon || gamaredon group || primitive bear || shuckworm || trident ursa || uac-0010,CiscoTalos || ESET || microsoft || NATO || Palo Alto Networks || ThaiCERT || Trend Micro,AN:58a7dc800d633da1fad1756815d0e71ad120b60f;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:7ffa8cc48d900c15e6ac08b104610f82011496c5;AN:abee4fba459156eb4b681f95337c5fade2e24385;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad,YES
+REF-0041,RTM,1,YES,1,3,3,3,rtm,Novetta || Sophos || ThaiCERT,AN:70ee75103d9fc301b7638712ba13c86014b8a0ad;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;PZ:b4ad6b63-7eac-4884-9f3e-a7848d816574,NO
+REF-0042,OilRig,16,YES,3,2,2,2,apt 34 || irn2 || twisted kitten,Recorded Future || ThaiCERT,AN:a79482c2974edab7268fe843e75b834fb073dbaa;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0043,APT32,16,YES,16,7,7,7,apt 32 || apt-32 || apt-c-00 || apt32 || atk17 || bismuth || canvas cyclone || cobalt kitty || ocean buffalo || ocean lotus || oceanlotus || oceanlotus group || pond loach || sea lotus || sealotus || tin woodlawn,Blog || Cylance || ESET || Picus Security || SkyEye || ThaiCERT || Volexity,AN:35428b46bb9785b339a3459fb35e184d711dbb99;AN:43b8a4716abedd6f8b2c9e2cda5b038407a0cfb4;AN:6645296c925133446d4e213a547235692761d5c2;AN:98e849a6be7fb956f5b17a183a2e00048f3bab25;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;PZ:a326b09d-0089-48cc-a4e2-8db08b5ecb54;PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,YES
+REF-0044,FIN10,1,YES,1,1,1,1,fin10,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0045,CopyKittens,2,YES,2,1,1,1,copykittens || slayer kitten,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0046,FIN5,1,YES,1,1,1,1,fin5,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0047,Sowbug,1,YES,1,1,1,1,sowbug,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0048,NEODYMIUM,1,YES,1,1,1,1,neodymium,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0049,PROMETHIUM,3,YES,2,1,1,1,promethium || strongpity,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0050,Magic Hound,15,YES,4,4,4,4,cobalt illusion || itg18 || magic hound || ta453,Arbor Networks || Clearsky || ThaiCERT || TheDFIRreport,AN:8b002310687d229d011cb32a6c888ffc2469c491;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:bba8af0fe4254863c86aafeedb7d86f7af7b0e99;AN:e62338f92ff8ca0d7d6ac031e9a87c46d1a47a66,YES
+REF-0051,BRONZE BUTLER,10,YES,4,13,12,12,bronze butler || redbaldknight || stalker panda || tick,"Avast || Check Point || Command Five Pty Ltd || Cybereason || Dell Secureworks || Forcepoint || HVS Consulting || Malware.lu, itrust || Picus Security || Socket || Talos || ThaiCERT",AN:18c0a89c955b06ef112a48590e14879c919c72b4;AN:26353a7703ce0b186450134a5321ac37d1405380;AN:2f44839afed1c12fd6e2e7f0fa8dd38dd632b065;AN:57578072d22b95901e875f19cfb7ead3002d07f1;AN:957289a738576160892bcaca22df777d63d586ed;AN:b910f06ecd66d0a297e2043369b82a29cf770eee;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02efad2fd7ed95d44749a8f72d57ecb46f9b9af;AN:d1a6a9b7fbd5a94cdd7b325883da3e413d4f8ffc;AN:e8e651ded2d19cb62556e14a2e79eec1e897c55d;AN:f8b1d371008a2108bb7ded054b7b0b7cdc4d5295;PZ:d9fcf5f2-0ac1-4f96-beef-dba1cf996824;PZ:e4376045-ce4c-4e3f-a06e-e68e5ff82cd9,YES
+REF-0052,FIN8,4,YES,1,1,1,1,fin8,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0053,TA459,1,YES,1,1,1,1,ta459,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0054,BlackOasis,1,YES,1,1,1,1,blackoasis,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0055,APT33,11,YES,4,4,4,4,apt 33 || apt33 || elfin || magnallium,Anomali || Dragos || Recorded Future || ThaiCERT,AN:a79482c2974edab7268fe843e75b834fb073dbaa;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c7ab93fca304e61cca180f7e2e43f2071a85c749;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,YES
+REF-0056,Leviathan,17,YES,7,5,5,5,apt40 || bronze mohawk || kryptonite panda || leviathan || mudcarp || temp.jumper || temp.periscope,"F-Secure || FireEye, Singtel || ICIT || Joshua Pitts || ThaiCERT",AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7c69db91f21ee20f7abcb4d95f21c4a17bfa6d17;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02195e501548fc9b8e2e13673a7e12e1af9e207;AN:c0708a3efcf32d02cfb5348f87fe140ae6f470e8,YES
+REF-0057,Elderwood,5,YES,5,4,4,4,beijing group || elderwood || elderwood gang || sig22 || sneaky panda,401TRG || CERIAS || ICIT || ThaiCERT,AN:31d750b3565b65c43533a87bf7aa72c41258f9a0;AN:65dbdb2c06922707a0979295c9645c71cf0d2963;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0058,APT37,18,YES,12,7,6,6,apt 37 || apt37 || group 123 || inkysquid || operation daybreak || operation erebus || reaper || reaper group || red eyes || ricochet chollima || scarcruft || venus 121,ESET || ESTSecurity || Genians || stairwell || ThaiCERT || Volexity,AN:095c763cb66c58a7f61e97b0dcd7328ae0a51d59;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:bc542b523ca87d2dad6195cb0f41885ff08e4507;AN:c807a583c68a2ca537c680e17ed6a20c9d3f0491;PZ:02f5f913-ea51-4894-aeb5-8051c2d51bdb;PZ:2c659848-dde7-4e4a-9d22-9ebbe479145f,YES
+REF-0059,PLATINUM,3,YES,2,1,1,1,platinum || twoforone,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0060,MuddyWater,14,YES,5,6,6,6,mercury || muddywater || seedworm || static kitten || temp.zagros,Anomali || deepinstinct || ESET || Symantec || talosintelligence || ThaiCERT,AN:247bc49a579b858eb7c50a9a6cb23ab022c8e1d2;AN:367ba69c8a0502752e921709a50e98b72a8903da;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d3bf493f5cb37521928b92e9eee3af89d0f3bf82;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,YES
+REF-0061,Dark Caracal,1,YES,1,2,2,2,dark caracal,Lookout || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d5c605fd42adb5312d17a54d246d8178a6a9094c,NO
+REF-0062,Orangeworm,1,YES,1,1,1,1,orangeworm,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0063,Rancor,3,YES,2,2,2,2,rancor || rancor group,Cybereason || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02efad2fd7ed95d44749a8f72d57ecb46f9b9af,YES
+REF-0064,Thrip,1,NO,0,0,0,0,,,,NO
+REF-0065,Leafminer,2,YES,2,1,1,1,leafminer || raspite,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0066,Gorgon Group,5,YES,2,1,1,1,gorgon group || subaat,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0067,DarkHydrus,3,YES,2,1,1,1,darkhydrus || lazymeerkat,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0068,Cobalt Group,6,YES,5,24,23,23,cobalt || cobalt gang || cobalt group || cobalt spider || gold kingswood,401TRG || Acronis || Anomali || Antiy CERT || Censys || Fireeye || Fortinet || malwarebytes || PaloAlto || Picus Security || RSA || Secureworks || Sentinelone || Silent Push || Sophos || SpyCloud || Symantec || ThaiCERT || The Hunters Ledger || TheDFIRreport || Trend Micro || Truesec || Volexity,AN:000215f424ffd26d7d1b06832490fec8a501e8eb;AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf;AN:43b8a4716abedd6f8b2c9e2cda5b038407a0cfb4;AN:532cc87c0ed43a88186014fba9fe3152bb785c3a;AN:54fb362a0c807a40c4d0a0bc35bde59ed84f0f98;AN:5669fa6adf6841e8d550e03636e13e39cc8e4560;AN:5879f7a783531da3de5dc49323b224193d33a9bc;AN:5c1475cda2594e45e4f09bfc0c8b351fa70117b9;AN:65dbdb2c06922707a0979295c9645c71cf0d2963;AN:8b002310687d229d011cb32a6c888ffc2469c491;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c807a583c68a2ca537c680e17ed6a20c9d3f0491;AN:dd9bef5bda6d31741d435529fc2193c89bdf4a19;AN:e4ea89258b2eae980abd091e9b813783422fb4e4;AN:f5ba5f8240569e08da4796deb95b89ee1340d03d;AN:fd572a383bb94164cb8acb74a4aa8d5beb3b6afb;PZ:242cfff6-c690-4e2e-9490-9891e6288dc2;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65;PZ:ab507f23-3ee4-4140-b378-09dadee2206b;PZ:b4ad6b63-7eac-4884-9f3e-a7848d816574;PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97;PZ:db39dc71-521e-4310-b5ff-241eafeeddd5;PZ:e05baaab-17b0-47eb-9c42-c92587b00edd;PZ:fed0b418-8a8d-4c1d-ac0e-8cfedfa9498b,YES
+REF-0069,Tropic Trooper,7,YES,3,3,3,3,keyboy || pirate panda || tropic trooper,PWC || Rapid7 || ThaiCERT,AN:02a369792c2bb0ac187236215efcf16f8c033c53;AN:9a2de0730e62aa24cdff1d1920b9535d1795be7e;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0070,SilverTerrier,1,NO,0,0,0,0,,,,NO
+REF-0071,Gallmaker,1,YES,1,1,1,1,gallmaker,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0072,FIN4,2,YES,2,1,1,1,fin4 || wolf spider,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0073,APT39,9,YES,2,1,1,1,apt39 || chafer,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0074,TEMP.Veles,3,YES,2,1,1,1,temp.veles || xenotime,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0075,The White Company,1,NO,0,0,0,0,,,,NO
+REF-0076,WIRTE,2,YES,1,1,1,1,wirte,Sentinelone,AN:e8a83611d700dbc67bff004984b05714471b00c4,NO
+REF-0077,Silence,3,YES,1,10,10,10,silence,Anomali || Brian Krebs || Check Point || Dragos || Gdata || iDefense || NATO || Rapid7 || SentinalOne || ThaiCERT,AN:892e3677718b44d08c8b95f63867c55215931363;AN:9a2de0730e62aa24cdff1d1920b9535d1795be7e;AN:af70e2e4750a95aa3748fc15e3c1fb92f1b47e29;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:cde02057689886c29438815cbeed8ebe860a0ab2;AN:d1a6a9b7fbd5a94cdd7b325883da3e413d4f8ffc;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:e802d6f06085f22242a66b06c785315e1c63c070;AN:f86cc703b475135372a6639e12d4651121e23fff;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,NO
+REF-0078,TA505,14,NO,0,0,0,0,,,,NO
+REF-0079,GALLIUM,6,NO,0,0,0,0,,,,NO
+REF-0080,Kimsuky,14,YES,3,8,8,8,kimsuky || thallium || velvet chollima,AhnLab || Bluecoat || CrySyS || ESET || ESTSecurity || HP || Inquest || ThaiCERT,AN:100df21fed6fcf08b0982cfdf55463608613a2e2;AN:194656e774aaacb86ae2c48f0c894e82ec68a833;AN:5ec7109b992643aabb83ba6187230e3033699875;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:9327fb3746782368434192779e9c71bf63d20361;AN:a224702fbdf785b482d562117dddf5d4fd848208;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:fdf53fac0af9cced76179fb1b9df0ce009952e36,YES
+REF-0081,Machete,4,YES,2,1,1,1,el machete || machete,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0082,BlackTech,12,YES,1,1,1,1,blacktech,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0083,APT-C-36,5,YES,2,4,4,4,apt-c-36 || blind eagle,BlackBerry || CoreSec360 || Qianxin || ThaiCERT,AN:5e1d8f90ff100844c70bc6c663ffe26771881cd7;AN:669282e93ad3ee2f09ca00538a9e9f9d474dcb9b;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d2c884f5d1d49194f6688d640bb71dbb50ad332e,YES
+REF-0084,Inception,7,YES,4,8,8,8,cloud atlas || inception || inception framework || oxygen,Acronis || Bluecoat || ICIT || Jason Fritz || NCSC || Pandalabs || stairwell || ThaiCERT,AN:095c763cb66c58a7f61e97b0dcd7328ae0a51d59;AN:316cd38c3939a4f862b611888a489672c014b651;AN:3e6399a4b608bbd99dd81bd2be4cd49731362b5e;AN:486a65ba17141147d3d9fff2a0c26109edf78fab;AN:538701feeead706e34d24cf2b831071ac2f600cb;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;PZ:242cfff6-c690-4e2e-9490-9891e6288dc2,YES
+REF-0085,Wizard Spider,16,YES,4,3,3,3,grim spider || itg23 || temp.mixmaster || wizard spider,IBM || ThaiCERT || Truesec,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;PZ:7621e067-4772-469b-970e-84cead94860d,YES
+REF-0086,Mofang,3,YES,2,3,3,3,mofang || superman,Fox-IT || ThaiCERT || US-CERT,AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:ffa66796bd7c7f077c31285e6563ccb522b7e9b1,YES
+REF-0087,DarkVishnya,1,NO,0,0,0,0,,,,NO
+REF-0088,Rocke,2,YES,1,1,1,1,rocke,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0089,Whitefly,1,YES,1,1,1,1,whitefly,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0090,Blue Mockingbird,1,NO,0,0,0,0,,,,NO
+REF-0091,Windshift,3,YES,2,1,1,1,bahamut || windshift,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0092,Chimera,1,YES,1,1,1,1,chimera,Trend Micro,AN:f5ba5f8240569e08da4796deb95b89ee1340d03d,NO
+REF-0093,GOLD SOUTHFIELD,2,YES,1,1,1,1,pinchy spider,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0094,Fox Kitten,7,YES,6,2,2,2,fox kitten || lemon sandstorm || parisite || pioneer kitten || rubidium || unc757,Anomali || SOCRadar,PZ:03472f7e-6076-434d-8ae7-7b4bd79442bd;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,YES
+REF-0095,Indrik Spider,7,YES,3,2,2,2,evilcorp || indrik spider || unc2165,Infoblox || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;PZ:c06f8e09-8e27-4c57-81bf-5e80ce67cb94,YES
+REF-0096,Evilnum,5,NO,0,0,0,0,,,,NO
+REF-0097,Sidewinder,5,YES,1,4,4,4,sidewinder,CoreSec360 || QAX || SentinalOne || Talos,AN:2f44839afed1c12fd6e2e7f0fa8dd38dd632b065;AN:39ab8916e64fe878e3198b82bc0bfd0b78c8e8cd;AN:892e3677718b44d08c8b95f63867c55215931363;AN:a1c958967e9f8aa2caf1633099e2223b83b6ebd0,NO
+REF-0098,Silent Librarian,7,YES,3,2,2,2,cobalt dickens || mabna institute || silent librarian,Recorded Future || ThaiCERT,AN:a79482c2974edab7268fe843e75b834fb073dbaa;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0099,Volatile Cedar,3,NO,0,0,0,0,,,,NO
+REF-0100,Windigo,1,NO,0,0,0,0,,,,NO
+REF-0101,HAFNIUM,7,YES,2,2,2,2,hafnium || operation exchange marauder,HVS Consulting || microsoft,AN:0d80c5b363a71f4f69736cddf9b9bc2e1a632697;AN:957289a738576160892bcaca22df777d63d586ed,YES
+REF-0102,Higaisa,1,YES,1,1,1,1,higaisa,Trend Micro,AN:f5ba5f8240569e08da4796deb95b89ee1340d03d,NO
+REF-0103,TA551,6,NO,0,0,0,0,,,,NO
+REF-0104,ZIRCONIUM,10,YES,2,3,3,3,apt31 || zirconium,PWC || recordedfuture || ThaiCERT,AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f;AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0105,LuminousMoth,22,YES,4,9,9,8,basin || fireant || mustang panda || reddelta,Acronis || CERIAS || Eclecticiq || ESET || malwarebytes || Picus Security || recordedfuture || ThaiCERT,AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f;AN:31d750b3565b65c43533a87bf7aa72c41258f9a0;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e4ea89258b2eae980abd091e9b813783422fb4e4;AN:f9dc47847698fb913f004b17525a16d37a7c711c;PZ:9b3b1cde-55ab-49a0-80fd-ffb7968dd382;PZ:a326b09d-0089-48cc-a4e2-8db08b5ecb54;PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,YES
+REF-0106,Ajax Security Team,15,YES,12,7,6,6,ajax security team || ajaxtm || flying kitten || group 26 || operation saffron rose || operation woolen-goldfish || rocket kitten || saffron rose || sayad || temp.beanie || thamar reservoir || timberworm,Arbor Networks || Clearsky || ICIT || recordedfuture || ThaiCERT || Vinsula,AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f;AN:591cef00735f510079e0fe4bd0067ca0150fd004;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:bba8af0fe4254863c86aafeedb7d86f7af7b0e99;AN:e62338f92ff8ca0d7d6ac031e9a87c46d1a47a66;AN:ed60cfb74a60a22fba34b7d85fec2e4b5ca72024,YES
+REF-0107,Tonto Team,10,YES,3,3,3,3,copper || karma panda || tonto team,Cybereason || OpenSourceMalware || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02efad2fd7ed95d44749a8f72d57ecb46f9b9af;PZ:f9fe93e1-013a-4d88-bbd4-950c4ac45dbf,YES
+REF-0108,Nomadic Octopus,2,YES,1,1,1,1,dustsquad,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0109,Transparent Tribe,12,YES,7,6,5,5,apt 36 || apt36 || c-major || mythic leopard || operation c-major || projectm || transparent tribe,Cisco || CoreSec360 || Cyble || Talos || ThaiCERT,AN:0c0ff45c3ade035d3827a8850ac0cc6c3b067446;AN:2dd9a2380a1145b88d521cc1cd413d7716958810;AN:2f44839afed1c12fd6e2e7f0fa8dd38dd632b065;AN:39ab8916e64fe878e3198b82bc0bfd0b78c8e8cd;AN:56fb96e4d2cd53c6683763d1f81cc69c71e8f9c6;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0110,BackdoorDiplomacy,4,YES,2,2,2,2,backdoordiplomacy || quarian,ESET || Usenix Conference,AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56,YES
+REF-0111,IndigoZebra,1,NO,0,0,0,0,,,,NO
+REF-0112,Ferocious Kitten,1,NO,0,0,0,0,,,,NO
+REF-0113,Andariel,9,YES,4,5,5,5,gop || silent chollima || subgroup: andariel || whois team,Bluecoat || HP || ICIT || Novetta || ThaiCERT,AN:194656e774aaacb86ae2c48f0c894e82ec68a833;AN:29d015e736a3012277f84f1b1bedc9bcac060648;AN:5ec7109b992643aabb83ba6187230e3033699875;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0114,TeamTNT,2,NO,0,0,0,0,,,,NO
+REF-0115,LazyScripter,1,YES,1,1,1,1,lazyscripter,Lab52,AN:7f124e29c43dfa42c4e4d87b26bd3e18d15d21d4,NO
+REF-0116,Confucius,2,YES,1,1,1,1,confucius,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0117,Aquatic Panda,12,YES,2,14,14,13,chromium || fishmonger,ESET || Gen Digital || Group-ib || Group-IB || Microsoft || Netskope || Point Wild || Proofpoint || Sysdig || Talos || Trend Micro || TrustedSec || US-CERT,AN:2f44839afed1c12fd6e2e7f0fa8dd38dd632b065;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661;AN:e5c9ee752a09cc290bd5bd6c40b9c14241586ff7;PZ:02136b14-7d54-4055-b10f-a9d1b2d4f17a;PZ:0eaed704-5079-468b-88b1-8ee71e061136;PZ:1111045b-b3b1-40d9-9220-a9cec635a7d7;PZ:173f8365-909f-4d2c-9601-9c9c2f689626;PZ:1c8f1eac-78fe-42ab-ba9c-b8fc512228df;PZ:4224666e-68dc-490c-97c5-b422360b126e;PZ:530e5068-1a75-4313-bb7e-541665069144;PZ:63f014e9-8e16-4485-b454-50292a765b0f;PZ:aee48d6b-20d2-49b0-80dc-a89ac2f7526b;PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad,YES
+REF-0118,HEXANE,9,YES,2,1,1,1,lyceum || siamesekitten,ESET,AN:1c9fb3d84f4702a0ae479b9e8f5c61ed27547d74,YES
+REF-0119,BITTER,6,YES,1,2,2,2,bitter,Forcepoint || QAX,AN:385ba37be4d0617780a137a81d6593554f0ecc98;AN:a1c958967e9f8aa2caf1633099e2223b83b6ebd0,NO
+REF-0120,Ember Bear,17,YES,6,6,6,6,dev-0586 || lorec53 || saintbear || ta471 || uac-0056 || unc2589,CERT_UA || microsoft || nsfocus || Palo Alto Networks || Sentinelone || telsy,AN:000215f424ffd26d7d1b06832490fec8a501e8eb;AN:4622da4f28cb5b28c61aaebc8eaa43ed4bfd45e2;AN:58a7dc800d633da1fad1756815d0e71ad120b60f;AN:60dcb5754259d9b9ef82db3a226b8f9409a6e7fb;AN:d883d94dd0cc7257751177e42a32bd5a85796b03;AN:e557448d4f67e12c6427dd89258b166a91b04ba7,YES
+REF-0121,LAPSUS$,6,YES,2,1,1,1,lapsus || lapsus$,nccgroup,AN:e8c33cefaf9dc42acf2d668cf78d781fdf17c240,YES
+REF-0122,POLONIUM,5,YES,1,1,1,1,polonium,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-0123,Aoqin Dragon,2,NO,0,0,0,0,,,,NO
+REF-0124,SideCopy,1,YES,1,4,3,3,sidecopy,Cisco || CoreSec360 || Talos,AN:0c0ff45c3ade035d3827a8850ac0cc6c3b067446;AN:2dd9a2380a1145b88d521cc1cd413d7716958810;AN:2f44839afed1c12fd6e2e7f0fa8dd38dd632b065;AN:39ab8916e64fe878e3198b82bc0bfd0b78c8e8cd,NO
+REF-0125,Moses Staff,6,NO,0,0,0,0,,,,NO
+REF-0126,EXOTIC LILY,2,NO,0,0,0,0,,,,NO
+REF-0127,CURIUM,10,YES,1,1,1,1,tortoiseshell,Anomali,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,NO
+REF-0128,Metador,1,NO,0,0,0,0,,,,NO
+REF-0129,Scattered Spider,13,YES,2,2,2,2,scattered spider || unc3944,Mandiant || SOCRadar,AN:604ce904b72ea33febb00802b7b26f4d782f6f67;PZ:9606d729-51d4-4ac8-91de-92c265f1b45d,YES
+REF-0130,FIN13,3,NO,0,0,0,0,,,,NO
+REF-0131,Volt Typhoon,9,YES,1,1,1,1,volt typhoon,BitSight,PZ:2b1747a2-3782-4046-9e6b-46704bd31dc3,NO
+REF-0132,TA2541,1,NO,0,0,0,0,,,,NO
+REF-0133,MoustachedBouncer,1,NO,0,0,0,0,,,,NO
+REF-0134,Mustard Tempest,6,YES,4,1,1,1,gold prelude || mustard tempest || ta569 || unc1543,Infoblox,PZ:c06f8e09-8e27-4c57-81bf-5e80ce67cb94,YES
+REF-0135,Cinnamon Tempest,6,NO,0,0,0,0,,,,NO
+REF-0136,ToddyCat,2,YES,1,1,1,1,websiic,HVS Consulting,AN:957289a738576160892bcaca22df777d63d586ed,NO
+REF-0137,APT5,19,YES,6,7,7,7,apt5 || auriga || covenant || cyservice || keyhole panda || manganese,"Command Five Pty Ltd || FireEye, Singtel || ReversingLabs || ThaiCERT || The Hunters Ledger || TheDFIRreport || Usenix Conference",AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:7c69db91f21ee20f7abcb4d95f21c4a17bfa6d17;AN:8b002310687d229d011cb32a6c888ffc2469c491;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:f8b1d371008a2108bb7ded054b7b0b7cdc4d5295;PZ:d3101f46-171f-4a94-b0b1-3211974e125d;PZ:fed0b418-8a8d-4c1d-ac0e-8cfedfa9498b,YES
+REF-0138,Akira,5,YES,1,4,3,3,akira,ESET || Huntress || Picus Security,PZ:173f8365-909f-4d2c-9601-9c9c2f689626;PZ:2aa40723-baa0-4235-bc72-6c3f8236c95e;PZ:5d325c5d-c1c8-4906-ac65-f02e51e5aedd;PZ:99d5cd36-f751-4826-8a08-f8b71f655b10,NO
+REF-0139,Malteiro,1,NO,0,0,0,0,,,,NO
+REF-0140,APT-C-23,10,YES,3,2,2,2,apt-c-23 || bearded barbie || two-tailed scorpion,Sentinelone || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e8a83611d700dbc67bff004984b05714471b00c4,YES
+REF-0141,Agrius,9,NO,0,0,0,0,,,,NO
+REF-0142,INC Ransom,2,YES,1,1,1,1,inc ransom,Acronis,PZ:242cfff6-c690-4e2e-9490-9891e6288dc2,NO
+REF-0143,Star Blizzard,14,YES,2,1,1,1,callisto || callisto group,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0144,Daggerfly,3,NO,0,0,0,0,,,,NO
+REF-0145,Winter Vivern,5,YES,1,1,1,1,winter vivern,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-0146,TA577,2,NO,0,0,0,0,,,,NO
+REF-0147,TA578,1,NO,0,0,0,0,,,,NO
+REF-0148,RedCurl,4,NO,0,0,0,0,,,,NO
+REF-0149,Play,1,YES,1,35,34,34,play,401TRG || Arbor || Arbor Networks || BAE Systems || CERIAS || Citizen Lab || Contextis || Cyberkov Security || Cyble || Cymmetria || Dragos || ESET || Fox-IT || Gdata || Georgia Gov || HP || IBM || Jason Fritz || Lookout || Marion Marschalek || microsoft || NATO || Norman || Palo Alto Networks || Rapid7 || Recorded Future || Sophos || SpyCloud || ThaiCERT || US-CERT || Usenix Conference || Vectra Networks || Virus Bulletin || William C. Ashmore,AN:0e575c64a7603a1709b1ae37e286f420128d2096;AN:194656e774aaacb86ae2c48f0c894e82ec68a833;AN:2ad4ca5919036c23d608723cebd6eca8cd6d7240;AN:2cfbb7b89a5e220b21bbf64161dc880c1b644017;AN:2fbd7813367fad45e7fd1922381a05e27b0e9673;AN:31d750b3565b65c43533a87bf7aa72c41258f9a0;AN:37584381a0a0c2d566b8ce13965ffa7226cdaa71;AN:3e6399a4b608bbd99dd81bd2be4cd49731362b5e;AN:4068d909a958924e1d908f6adc21ea998d1eb891;AN:4b6cc1420b5d641564c9895882a5ba97d18137be;AN:5801fcf1d7fd14cdf2267fd5abac67a448812677;AN:58a7dc800d633da1fad1756815d0e71ad120b60f;AN:60dcb5754259d9b9ef82db3a226b8f9409a6e7fb;AN:65dbdb2c06922707a0979295c9645c71cf0d2963;AN:75c240fb4334b2307b56c336284acad112e40063;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:7a53a9ae6b4445a626e1c2d642703aaa3f01af97;AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661;AN:814556f1a03e93364f4dc54555cb27549288e061;AN:9030bce0306febd7e94fd047d480512583889389;AN:955ddb4453827e2c1664f2924e75b21fb0c0496d;AN:a79482c2974edab7268fe843e75b834fb073dbaa;AN:b0f5f77865f24c5064f78ed7cd30bbdf2c111945;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c478f5c474609cc5401648c0a55213f3a7137344;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:d5c605fd42adb5312d17a54d246d8178a6a9094c;AN:e7c914466713e7e74fcc1338398a1340464e63bc;AN:f86cc703b475135372a6639e12d4651121e23fff;AN:ffa66796bd7c7f077c31285e6563ccb522b7e9b1;AN:ffdfed40c5b1e08a6469c2f38e6a51347a37dd1b;PZ:44000748-fd99-430c-ba65-adb1e948d8bc;PZ:7621e067-4772-469b-970e-84cead94860d;PZ:b4ad6b63-7eac-4884-9f3e-a7848d816574;PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97,NO
+REF-0150,Sea Turtle,6,YES,2,8,8,8,sea turtle || silicon,"Cisco || HP || Norman || Norman, Shadowserver || Proofpoint || SOCRadar || ThaiCERT || Washington Post",AN:194656e774aaacb86ae2c48f0c894e82ec68a833;AN:8fcaa75fb993d568f7dda7f9f237a27811839420;AN:aae01ca44ca11f33692bcfd9a20e36105ddfa2b9;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:bb8c51c9f8f64d656a65c3f7c3b34f2135f8264c;AN:ffdfed40c5b1e08a6469c2f38e6a51347a37dd1b;PZ:02136b14-7d54-4055-b10f-a9d1b2d4f17a;PZ:9606d729-51d4-4ac8-91de-92c265f1b45d,YES
+REF-0151,RedEcho,1,YES,1,1,1,1,redecho,recordedfuture,AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f,NO
+REF-0152,BlackByte,2,NO,0,0,0,0,,,,NO
+REF-0153,APT42,4,YES,1,1,1,1,apt42,Anomali,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,NO
+REF-0154,Salt Typhoon,6,NO,0,0,0,0,,,,NO
+REF-0155,Storm-1811,5,NO,0,0,0,0,,,,NO
+REF-0156,Velvet Ant,1,YES,1,1,1,1,velvet ant,Sygnia,PZ:07e5ceba-fa07-4d7c-adfb-b0926f8e994d,NO
+REF-0157,UNC3886,1,YES,1,1,1,1,unc3886,mandiant,AN:d4d5053d7057f5fd24a4e431de95c2efc33b3a59,NO
+REF-0158,Water Galura,2,NO,0,0,0,0,,,,NO
+REF-0159,Medusa Group,1,NO,0,0,0,0,,,,NO
+REF-0160,Contagious Interview,14,YES,1,1,1,1,contagious interview,Proofpoint,PZ:02136b14-7d54-4055-b10f-a9d1b2d4f17a,NO
+REF-0161,Storm-0501,1,NO,0,0,0,0,,,,NO
+REF-0162,MirrorFace,2,YES,1,1,1,1,mirrorface,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-0163,VOID MANTICORE,10,YES,2,7,7,7,dune || karma,Acronis || ICIT || iSight Partners || NATO || Phoenix Security || ThaiCERT || ThreatLocker,AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:cccc6053fa78cef9f8a28efdaa07c8cfa6a73cc2;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;PZ:15e4576a-f1e0-49b4-92ce-de8f5112fd41;PZ:242cfff6-c690-4e2e-9490-9891e6288dc2;PZ:abdba2de-3fe9-44a4-ab44-bc9f2880350e,YES
+REF-0164,Stealth Mango and Tangelo,1,NO,0,0,0,0,,,,NO
+REF-0165,1937CN,1,NO,0,0,0,0,,,,NO
+REF-0166,313 Team,1,NO,0,0,0,0,,,,NO
+REF-0167,ALLANITE,2,YES,1,1,1,1,palmetto fusion,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0168,ALTDOS,1,NO,0,0,0,0,,,,NO
+REF-0169,ANDROMEDA SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0170,ANTHROPOID SPIDER,3,NO,0,0,0,0,,,,NO
+REF-0171,APT-C-12,4,NO,0,0,0,0,,,,NO
+REF-0172,APT-C-27,4,YES,3,2,2,2,apt-c-27 || golden rat || goldmouse,Qihoo 360 || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:eefffff049213f895e81e03bcd27d0d7be2c8b1e,YES
+REF-0173,APT-C-34,2,NO,0,0,0,0,,,,NO
+REF-0174,APT-C-60,2,NO,0,0,0,0,,,,NO
+REF-0175,APT.3102,1,NO,0,0,0,0,,,,NO
+REF-0176,APT14,4,YES,3,2,2,2,aluminum || anchor panda || qazteam,Contextis || ThaiCERT,AN:75c240fb4334b2307b56c336284acad112e40063;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0177,APT20,5,YES,2,1,1,1,th3bug || violin panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0178,APT21,4,YES,2,5,5,5,hammer panda || nettraveler,CrySyS || Infosec Consortium || NATO || ThaiCERT || Usenix Conference,AN:100df21fed6fcf08b0982cfdf55463608613a2e2;AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:886b0ab831a5084de7d80355b7578a9a9999fc88;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b,YES
+REF-0179,APT24,3,YES,1,1,1,1,pitty panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0180,APT26,6,YES,2,2,2,2,jerseymikes || turbine panda,CrowdStrike || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d30068cc3f5856ba52df3b019e5eaa8653e22d77,YES
+REF-0181,APT4,6,YES,1,1,1,1,maverick panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0182,APT43,1,NO,0,0,0,0,,,,NO
+REF-0183,APT45,2,NO,0,0,0,0,,,,NO
+REF-0184,APT6,2,YES,2,2,2,2,1.php group || apt6,Dragos || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c7ab93fca304e61cca180f7e2e43f2071a85c749,YES
+REF-0185,APT73,2,NO,0,0,0,0,,,,NO
+REF-0186,APT9,4,YES,2,2,2,2,group 27 || nightshade panda,Arbor Networks || ThaiCERT,AN:37584381a0a0c2d566b8ce13965ffa7226cdaa71;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0187,APTIran,1,NO,0,0,0,0,,,,NO
+REF-0188,Ababil of Minab,1,NO,0,0,0,0,,,,NO
+REF-0189,Actor240524,1,NO,0,0,0,0,,,,NO
+REF-0190,Adrastea,1,NO,0,0,0,0,,,,NO
+REF-0191,AeroBlade,1,YES,1,1,1,1,aeroblade,BlackBerry,AN:ef854d3ab06b7acc16e2ab04a760468966d07805,NO
+REF-0192,Aggressive Inventory Zombies,2,NO,0,0,0,0,,,,NO
+REF-0193,Alpha Spider,2,NO,0,0,0,0,,,,NO
+REF-0194,Altahrea Team,1,NO,0,0,0,0,,,,NO
+REF-0195,Altoufan Team,1,NO,0,0,0,0,,,,NO
+REF-0196,Amaranth-Dragon,1,NO,0,0,0,0,,,,NO
+REF-0197,Amethyst Rain,3,NO,0,0,0,0,,,,NO
+REF-0198,Angry Likho,2,NO,0,0,0,0,,,,NO
+REF-0199,Anonymous KSA,1,NO,0,0,0,0,,,,NO
+REF-0200,Anonymous Sudan,1,NO,0,0,0,0,,,,NO
+REF-0201,Anonymous64,2,NO,0,0,0,0,,,,NO
+REF-0202,Antlion,1,NO,0,0,0,0,,,,NO
+REF-0203,AppMilad,1,NO,0,0,0,0,,,,NO
+REF-0204,ArcaneDoor,1,NO,0,0,0,0,,,,NO
+REF-0205,Armored Likho,2,NO,0,0,0,0,,,,NO
+REF-0206,Aslan Neferler Tim,3,NO,0,0,0,0,,,,NO
+REF-0207,Asnarök,2,NO,0,0,0,0,,,,NO
+REF-0208,AtlasCross,1,NO,0,0,0,0,,,,NO
+REF-0209,Attor,1,NO,0,0,0,0,,,,NO
+REF-0210,Avivore,1,YES,1,1,1,1,avivore,Contextis,AN:f0fbe7cbd9b7a3d77550a48e6ac853593ca182bb,NO
+REF-0211,Awaken Likho,2,NO,0,0,0,0,,,,NO
+REF-0212,Ayyıldız Tim,2,NO,0,0,0,0,,,,NO
+REF-0213,AzzaSec,1,NO,0,0,0,0,,,,NO
+REF-0214,BAMBOO SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0215,BIG PANDA,1,YES,1,1,1,1,big panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0216,BITWISE SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0217,BOSON SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0218,BOSS SPIDER,2,YES,2,1,1,1,boss spider || gold lowell,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0219,BRONZE EDGEWOOD,2,NO,0,0,0,0,,,,NO
+REF-0220,BRONZE SPIRAL,1,NO,0,0,0,0,,,,NO
+REF-0221,BRONZE SPRING,2,NO,0,0,0,0,,,,NO
+REF-0222,BRONZE VAPOR,1,NO,0,0,0,0,,,,NO
+REF-0223,BadRory,1,NO,0,0,0,0,,,,NO
+REF-0224,BatShadow,1,NO,0,0,0,0,,,,NO
+REF-0225,BazarCall,3,NO,0,0,0,0,,,,NO
+REF-0226,Bearlyfy,2,NO,0,0,0,0,,,,NO
+REF-0227,BelialDemon,2,NO,0,0,0,0,,,,NO
+REF-0228,Belsen Group,1,YES,1,3,3,3,belsen group,Hudson Rock || SecurityWall || Tech Times,PZ:3868cba5-3262-4dbb-a828-d865f9a63aa2;PZ:6888d19a-61ac-47c8-9a06-f3bff97287b6;PZ:b0901d69-70fa-46b2-8029-833369f05c8b,NO
+REF-0229,BiBiGun,1,NO,0,0,0,0,,,,NO
+REF-0230,Bignosa,1,NO,0,0,0,0,,,,NO
+REF-0231,BlackJack,1,NO,0,0,0,0,,,,NO
+REF-0232,BlackMaskers,2,NO,0,0,0,0,,,,NO
+REF-0233,Blackatom,1,NO,0,0,0,0,,,,NO
+REF-0234,Blackgear,3,YES,3,1,1,1,blackgear || comnie || topgear,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0235,Blackmeta,2,NO,0,0,0,0,,,,NO
+REF-0236,Blacktail,1,NO,0,0,0,0,,,,NO
+REF-0237,Blackwood,1,NO,0,0,0,0,,,,NO
+REF-0238,BladeHawk,1,NO,0,0,0,0,,,,NO
+REF-0239,BladedFeline,1,NO,0,0,0,0,,,,NO
+REF-0240,Blue Termite,3,YES,3,3,3,3,blue termite || cloudy omega || emdivi,Dell Secureworks || ICIT || ThaiCERT,AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e8e651ded2d19cb62556e14a2e79eec1e897c55d,YES
+REF-0241,Blue Tsunami,2,NO,0,0,0,0,,,,NO
+REF-0242,BlueBottle,1,NO,0,0,0,0,,,,NO
+REF-0243,BlueHornet,3,NO,0,0,0,0,,,,NO
+REF-0244,Bohrium,3,NO,0,0,0,0,,,,NO
+REF-0245,Bondnet,1,NO,0,0,0,0,,,,NO
+REF-0246,Booba Project,1,NO,0,0,0,0,,,,NO
+REF-0247,Boolka,1,NO,0,0,0,0,,,,NO
+REF-0248,Boulder Bear,1,NO,0,0,0,0,,,,NO
+REF-0249,BrazenBamboo,1,NO,0,0,0,0,,,,NO
+REF-0250,BreachLaboratory,1,NO,0,0,0,0,,,,NO
+REF-0251,Budminer,2,NO,0,0,0,0,,,,NO
+REF-0252,BuhTrap,1,YES,1,1,1,1,buhtrap,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0253,ByteToBreach,1,NO,0,0,0,0,,,,NO
+REF-0254,CHRYSENE,9,YES,1,2,2,2,chrysene,Dragos || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c7ab93fca304e61cca180f7e2e43f2071a85c749,NO
+REF-0255,CIRCUS SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0256,CL-STA-0043,3,YES,1,1,1,1,cl-sta-0043,Palo Alto Networks,AN:e16339ec8a52ad200eae8d0fb6be95550d8f9c07,NO
+REF-0257,CL-STA-0048,2,NO,0,0,0,0,,,,NO
+REF-0258,CL-STA-1009,1,NO,0,0,0,0,,,,NO
+REF-0259,CL-STA-1020,1,NO,0,0,0,0,,,,NO
+REF-0260,CL-STA-1087,1,NO,0,0,0,0,,,,NO
+REF-0261,CL-UNK-1068,1,NO,0,0,0,0,,,,NO
+REF-0262,CLOCKWORK SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0263,COBALT JUNO,4,NO,0,0,0,0,,,,NO
+REF-0264,COBALT KATANA,5,NO,0,0,0,0,,,,NO
+REF-0265,CRYSTALRAY,1,NO,0,0,0,0,,,,NO
+REF-0266,Cadelle,1,YES,1,1,1,1,cadelle,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0267,Caliente Bandits,2,NO,0,0,0,0,,,,NO
+REF-0268,Calypso,3,YES,1,3,3,3,calypso,DrWeb || HVS Consulting || Positive Technologies,AN:957289a738576160892bcaca22df777d63d586ed;AN:c848df52070b8baac8ccb65d4a223c2370e75469;AN:fa36f2632e6b9ff400f8b3ad9539f3bf4a586dec,NO
+REF-0269,Caracal Kitten,2,NO,0,0,0,0,,,,NO
+REF-0270,Caramel Tsunami,3,NO,0,0,0,0,,,,NO
+REF-0271,Carderbee,1,NO,0,0,0,0,,,,NO
+REF-0272,CardinalLizard,1,NO,0,0,0,0,,,,NO
+REF-0273,Careto,4,YES,4,27,26,26,careto || mask || the mask || ugly face,"Acronis || Airbus || Anomali || BAE Systems || Booz Allen || Command Five Pty Ltd || Dongseo University || Dragos || ESET || ESTSecurity || ICIT || Information Warfare Monitor || Jason Fritz || Kaspersky || McAfee || microsoft || Novetta || nsfocus || ReversingLabs || Shadowserver, Information warfare monitor || ThaiCERT || ThreatConnect || Trend Micro || Usenix Conference || Vincss || Virus Bulletin",AN:0d80c5b363a71f4f69736cddf9b9bc2e1a632697;AN:0d9aab08a0ef223d0fba363b8c2ed4d0093ee291;AN:1c9fb3d84f4702a0ae479b9e8f5c61ed27547d74;AN:28dd92f598e7d8987d8236767856c70be4f7e85f;AN:29d015e736a3012277f84f1b1bedc9bcac060648;AN:3e6399a4b608bbd99dd81bd2be4cd49731362b5e;AN:4e6876f16b77dbb33aad5384dbf0549d717edb31;AN:5801fcf1d7fd14cdf2267fd5abac67a448812677;AN:6a6ad533b71fd64fc9dd4948e920a0992f637302;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:802cfc799eb72c9b5e40ca56e724c75b1fa10be8;AN:837998879b95838c33584012305e7d1fd23827ff;AN:8a982bc5c8303440faa4d5672a38bb7a613c382b;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:bc542b523ca87d2dad6195cb0f41885ff08e4507;AN:d5a6d2366c4973f06e95bb1201747d0175321952;AN:d883d94dd0cc7257751177e42a32bd5a85796b03;AN:e22b4351d5cdae2ce8ec011d65b1b2753fa32b65;AN:f5ba5f8240569e08da4796deb95b89ee1340d03d;AN:f6ebca71a6ed6d77b662d8f855d6db90194102d1;AN:f86cc703b475135372a6639e12d4651121e23fff;AN:f8b1d371008a2108bb7ded054b7b0b7cdc4d5295;PZ:242cfff6-c690-4e2e-9490-9891e6288dc2;PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65;PZ:9b3b1cde-55ab-49a0-80fd-ffb7968dd382;PZ:a4f9a2ea-4587-4bec-ab9a-26831430f9f4,YES
+REF-0274,Carmine Tsunami,3,NO,0,0,0,0,,,,NO
+REF-0275,CashRewindo,1,NO,0,0,0,0,,,,NO
+REF-0276,Cavern Manticore,1,NO,0,0,0,0,,,,NO
+REF-0277,CeranaKeeper,1,NO,0,0,0,0,,,,NO
+REF-0278,ChainedShark,2,NO,0,0,0,0,,,,NO
+REF-0279,Chamelgang,2,NO,0,0,0,0,,,,NO
+REF-0280,Charming Kitten,10,YES,3,3,3,3,group 83 || ikittens || newsbeef,Clearsky || Recorded Future || ThaiCERT,AN:a79482c2974edab7268fe843e75b834fb073dbaa;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:bba8af0fe4254863c86aafeedb7d86f7af7b0e99,YES
+REF-0281,Chaya_004,1,NO,0,0,0,0,,,,NO
+REF-0282,Chernovite,1,NO,0,0,0,0,,,,NO
+REF-0283,Chronus Group,1,NO,0,0,0,0,,,,NO
+REF-0284,CiberInteligenciaSV,1,NO,0,0,0,0,,,,NO
+REF-0285,Clever Kitten,2,YES,2,1,1,1,clever kitten || group 41,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0286,CloudSorcerer,1,NO,0,0,0,0,,,,NO
+REF-0287,Codefinger,1,NO,0,0,0,0,,,,NO
+REF-0288,Coinbase Cartel,1,NO,0,0,0,0,,,,NO
+REF-0289,Cold River,3,YES,3,1,1,1,cold river || nahr el bared || nahr elbard,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0290,ComicForm,1,NO,0,0,0,0,,,,NO
+REF-0291,Common Raven,4,NO,0,0,0,0,,,,NO
+REF-0292,Conference Crew,2,NO,0,0,0,0,,,,NO
+REF-0293,Confucious,1,NO,0,0,0,0,,,,NO
+REF-0294,Conquerors Electronic Army,1,NO,0,0,0,0,,,,NO
+REF-0295,Copy-Paste,1,YES,1,1,1,1,copy-paste,Cymmetria,AN:955ddb4453827e2c1664f2924e75b21fb0c0496d,NO
+REF-0296,CoralRaider,1,NO,0,0,0,0,,,,NO
+REF-0297,Corsair Jackal,2,YES,1,1,1,1,corsair jackal,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0298,Cosmic Lynx,1,NO,0,0,0,0,,,,NO
+REF-0299,CosmicBeetle,1,NO,0,0,0,0,,,,NO
+REF-0300,CostaRicto,1,NO,0,0,0,0,,,,NO
+REF-0301,Cotton Sandstorm,6,NO,0,0,0,0,,,,NO
+REF-0302,CoughingDown,1,NO,0,0,0,0,,,,NO
+REF-0303,Crimson Collective,1,NO,0,0,0,0,,,,NO
+REF-0304,CryptoChameleon,2,NO,0,0,0,0,,,,NO
+REF-0305,Cuboid Sandstorm,2,NO,0,0,0,0,,,,NO
+REF-0306,Curious Gorge,2,NO,0,0,0,0,,,,NO
+REF-0307,Curly COMrades,1,NO,0,0,0,0,,,,NO
+REF-0308,Cutting Kitten,2,YES,2,2,2,2,cutting kitten || itsecteam,Recorded Future || ThaiCERT,AN:a79482c2974edab7268fe843e75b834fb073dbaa;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0309,Cyber Alliance,1,YES,1,1,1,1,cyber alliance,Georgia Gov,AN:2fbd7813367fad45e7fd1922381a05e27b0e9673,NO
+REF-0310,Cyber Army of Russia Reborn,1,NO,0,0,0,0,,,,NO
+REF-0311,Cyber Av3ngers,3,YES,2,1,1,1,cyber av3ngers || cyberav3ngers,Anomali,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,YES
+REF-0312,Cyber Berkut,1,YES,1,2,2,2,cyber berkut,Citizen Lab || NATO,AN:1721fa3665b069612d0f360fd1dcff628c0a26b1;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b,NO
+REF-0313,Cyber Caliphate Army,6,YES,1,1,1,1,cybercaliphate,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0314,Cyber Islamic Resistance,1,NO,0,0,0,0,,,,NO
+REF-0315,Cyber Partisans,1,NO,0,0,0,0,,,,NO
+REF-0316,Cyber Serp,2,NO,0,0,0,0,,,,NO
+REF-0317,Cyber Toufan,1,NO,0,0,0,0,,,,NO
+REF-0318,Cyber fighters of Izz Ad-Din Al Qassam,2,NO,0,0,0,0,,,,NO
+REF-0319,Cyber.Anarchy.Squad,2,NO,0,0,0,0,,,,NO
+REF-0320,CyberNiggers,1,NO,0,0,0,0,,,,NO
+REF-0321,DAGGER PANDA,8,YES,4,28,27,27,dagger panda || icefog || redfoxtrot || trident,"Airbus || Avast || Check Point || CrySyS || CrySyS Lab || CrySyS, BME || Cyber Geeks || Cylance || Dell Secureworks || ESET || Fireeye || GovCERT.ch || ICIT || JFrog || Lookout || Matasano || Norman, Shadowserver || OpenSourceMalware || Palo Alto Networks || Recorded Future || recordedfuture || SafeDep || Socket || ThaiCERT || Trend Micro || US-CERT || Volexity",AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f;AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42;AN:100df21fed6fcf08b0982cfdf55463608613a2e2;AN:203258819d7fbffdfae2c5df96d71254a2816ca6;AN:2d3fb67fd870f192c38bd8e51344d45645794623;AN:57578072d22b95901e875f19cfb7ead3002d07f1;AN:5c1475cda2594e45e4f09bfc0c8b351fa70117b9;AN:6c4fcf640dfbedbdddb724e69d0ed84319b0cf6e;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661;AN:7ffa8cc48d900c15e6ac08b104610f82011496c5;AN:8c629cb675335784dd319ac0f47822274b5d7858;AN:aae01ca44ca11f33692bcfd9a20e36105ddfa2b9;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c6ac7b0a3ee46801869cb818527c42054be86652;AN:c807a583c68a2ca537c680e17ed6a20c9d3f0491;AN:d1a6a9b7fbd5a94cdd7b325883da3e413d4f8ffc;AN:d5a6d2366c4973f06e95bb1201747d0175321952;AN:d5c605fd42adb5312d17a54d246d8178a6a9094c;AN:dbee63b0f8cd29139b4d12b867e3a80de139c0df;AN:e8e651ded2d19cb62556e14a2e79eec1e897c55d;AN:f5ba5f8240569e08da4796deb95b89ee1340d03d;PZ:1e049dcf-3b83-4cf8-8670-5dcf18ca4b7f;PZ:4d8d1a19-1370-4ec2-b9ad-69d03c715dbd;PZ:6336c6e0-bac0-4f72-930c-ed7e8a14832f;PZ:b7cb2b4b-af35-4f35-a7cc-a9b81d6ce6a6;PZ:f9fe93e1-013a-4d88-bbd4-950c4ac45dbf,YES
+REF-0322,DEV-0147,1,NO,0,0,0,0,,,,NO
+REF-0323,DEV-0270,3,NO,0,0,0,0,,,,NO
+REF-0324,DEV-0569,2,NO,0,0,0,0,,,,NO
+REF-0325,DEV-0928,1,NO,0,0,0,0,,,,NO
+REF-0326,DEV-0950,2,NO,0,0,0,0,,,,NO
+REF-0327,DEV-1028,1,NO,0,0,0,0,,,,NO
+REF-0328,DEXTOROUS SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0329,DIZZY PANDA,2,NO,0,0,0,0,,,,NO
+REF-0330,DNSpionage,2,YES,1,2,2,2,dnspionage,ESET || ThaiCERT,AN:1c9fb3d84f4702a0ae479b9e8f5c61ed27547d74;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0331,DOPPEL SPIDER,2,NO,0,0,0,0,,,,NO
+REF-0332,DUNGEON SPIDER,1,YES,1,1,1,1,dungeon spider,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0333,Daixin Team,1,NO,0,0,0,0,,,,NO
+REF-0334,Dalbit,1,NO,0,0,0,0,,,,NO
+REF-0335,Dancing Salome,1,YES,1,1,1,1,dancing salome,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0336,DangerousSavanna,1,NO,0,0,0,0,,,,NO
+REF-0337,Danti,1,NO,0,0,0,0,,,,NO
+REF-0338,Dark Basin,1,NO,0,0,0,0,,,,NO
+REF-0339,DarkCasino,1,NO,0,0,0,0,,,,NO
+REF-0340,DarkGaboon,3,NO,0,0,0,0,,,,NO
+REF-0341,DarkPink,2,YES,1,1,1,1,saaiwc,Group-ib,AN:e5c9ee752a09cc290bd5bd6c40b9c14241586ff7,NO
+REF-0342,DarkRaaS,1,NO,0,0,0,0,,,,NO
+REF-0343,DarkSpectre,1,NO,0,0,0,0,,,,NO
+REF-0344,Deadeye Jackal,3,YES,1,23,23,23,sea,"Arbor || Blog || CERIAS || Cisco || Cymmetria || ESET || F-Secure || FireEye, Singtel || Forcepoint || Fox-IT || Georgia Gov || HP || ICIT || Information Warfare Monitor || Jason Fritz || microsoft || NATO || Picus Security || Recorded Future || Shadowserver, Information warfare monitor || ThaiCERT || ThreatConnect || Zscaler, ThreatLabz",AN:194656e774aaacb86ae2c48f0c894e82ec68a833;AN:1c9fb3d84f4702a0ae479b9e8f5c61ed27547d74;AN:28dd92f598e7d8987d8236767856c70be4f7e85f;AN:2fbd7813367fad45e7fd1922381a05e27b0e9673;AN:31d750b3565b65c43533a87bf7aa72c41258f9a0;AN:35428b46bb9785b339a3459fb35e184d711dbb99;AN:3e6399a4b608bbd99dd81bd2be4cd49731362b5e;AN:4aa116bc762a0e2ac8ad635799c2a1acc49de6c4;AN:58a7dc800d633da1fad1756815d0e71ad120b60f;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7c69db91f21ee20f7abcb4d95f21c4a17bfa6d17;AN:8a982bc5c8303440faa4d5672a38bb7a613c382b;AN:955ddb4453827e2c1664f2924e75b21fb0c0496d;AN:b910f06ecd66d0a297e2043369b82a29cf770eee;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:bb8c51c9f8f64d656a65c3f7c3b34f2135f8264c;AN:c02195e501548fc9b8e2e13673a7e12e1af9e207;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b;AN:e7c914466713e7e74fcc1338398a1340464e63bc;AN:fd81d98729029a483e0c5c69d908ab96014edbe5;AN:ffa66796bd7c7f077c31285e6563ccb522b7e9b1;PZ:b7cb2b4b-af35-4f35-a7cc-a9b81d6ce6a6;PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,NO
+REF-0345,DefrayX,2,NO,0,0,0,0,,,,NO
+REF-0346,Denim Tsunami,3,NO,0,0,0,0,,,,NO
+REF-0347,Desorden Group,1,NO,0,0,0,0,,,,NO
+REF-0348,DiceyF,1,NO,0,0,0,0,,,,NO
+REF-0349,DieNet,2,NO,0,0,0,0,,,,NO
+REF-0350,Domestic Kitten,3,YES,1,1,1,1,domestic kitten,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0351,DragonBreath,3,NO,0,0,0,0,,,,NO
+REF-0352,DragonForce,1,YES,1,1,1,1,dragonforce,ESET,PZ:173f8365-909f-4d2c-9601-9c9c2f689626,NO
+REF-0353,DragonRank,1,NO,0,0,0,0,,,,NO
+REF-0354,DragonSpark,1,NO,0,0,0,0,,,,NO
+REF-0355,Dragonbridge,2,NO,0,0,0,0,,,,NO
+REF-0356,DriftingCloud,1,NO,0,0,0,0,,,,NO
+REF-0357,DriveSurge,1,NO,0,0,0,0,,,,NO
+REF-0358,Dust Storm,1,YES,1,1,1,1,dust storm,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0359,EC2 Grouper,1,NO,0,0,0,0,,,,NO
+REF-0360,ELECTRIC PANDA,1,NO,0,0,0,0,,,,NO
+REF-0361,ELOQUENT PANDA,1,NO,0,0,0,0,,,,NO
+REF-0362,ELUSIVE COMET,1,NO,0,0,0,0,,,,NO
+REF-0363,Earth Alux,1,NO,0,0,0,0,,,,NO
+REF-0364,Earth Baxia,1,NO,0,0,0,0,,,,NO
+REF-0365,Earth Berberoka,2,NO,0,0,0,0,,,,NO
+REF-0366,Earth Estries,1,NO,0,0,0,0,,,,NO
+REF-0367,Earth Freybug,1,NO,0,0,0,0,,,,NO
+REF-0368,Earth Kitsune,1,NO,0,0,0,0,,,,NO
+REF-0369,Earth Krahang,1,NO,0,0,0,0,,,,NO
+REF-0370,Earth Kurma,1,NO,0,0,0,0,,,,NO
+REF-0371,Earth Lamia,2,NO,0,0,0,0,,,,NO
+REF-0372,Earth Longzhi,2,NO,0,0,0,0,,,,NO
+REF-0373,Earth Naga,1,NO,0,0,0,0,,,,NO
+REF-0374,Earth Wendigo,1,NO,0,0,0,0,,,,NO
+REF-0375,Earth Yako,3,NO,0,0,0,0,,,,NO
+REF-0376,Edalat-e Ali,1,NO,0,0,0,0,,,,NO
+REF-0377,Educated Manticore,1,NO,0,0,0,0,,,,NO
+REF-0378,Equation Group,3,YES,2,2,2,2,equation group || tilded team,ICIT || ThaiCERT,AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0379,Evasive Panda,2,NO,0,0,0,0,,,,NO
+REF-0380,EvilPost,1,NO,0,0,0,0,,,,NO
+REF-0381,EvilTraffic,2,NO,0,0,0,0,,,,NO
+REF-0382,EvilWeb,1,NO,0,0,0,0,,,,NO
+REF-0383,Evilbyte,1,NO,0,0,0,0,,,,NO
+REF-0384,ExCobalt,1,NO,0,0,0,0,,,,NO
+REF-0385,ExfilSquad,1,NO,0,0,0,0,,,,NO
+REF-0386,FASTCash,1,YES,1,1,1,1,fastcash,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0387,FIN1,1,NO,0,0,0,0,,,,NO
+REF-0388,FIN11,7,NO,0,0,0,0,,,,NO
+REF-0389,FOXY PANDA,1,YES,1,1,1,1,foxy panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0390,Fail0verflow,2,NO,0,0,0,0,,,,NO
+REF-0391,Femwar02,1,NO,0,0,0,0,,,,NO
+REF-0392,FishMedley,1,NO,0,0,0,0,,,,NO
+REF-0393,Fishing Elephant,2,YES,2,1,1,1,fishing elephant || outrider tiger,Picus Security,PZ:a38891fc-d799-4f34-a647-40b0978ee880,YES
+REF-0394,Flash Kitten,1,NO,0,0,0,0,,,,NO
+REF-0395,Flax Typhoon,3,NO,0,0,0,0,,,,NO
+REF-0396,FlowerStorm,1,NO,0,0,0,0,,,,NO
+REF-0397,FlyingYeti,3,NO,0,0,0,0,,,,NO
+REF-0398,Fox Tempest,1,YES,1,1,1,1,fox tempest,IBM,PZ:7621e067-4772-469b-970e-84cead94860d,NO
+REF-0399,FrostyNeighbor,1,NO,0,0,0,0,,,,NO
+REF-0400,FulcrumSec,1,NO,0,0,0,0,,,,NO
+REF-0401,FunkSec,1,NO,0,0,0,0,,,,NO
+REF-0402,FusionCore,1,NO,0,0,0,0,,,,NO
+REF-0403,Fxmsp,1,YES,1,1,1,1,fxmsp,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0404,GC01,4,NO,0,0,0,0,,,,NO
+REF-0405,GC02,4,NO,0,0,0,0,,,,NO
+REF-0406,GHOST STADIUM,1,YES,1,1,1,1,ghost stadium,Zimperium,PZ:891ae801-1872-42f6-95b6-3197ea220896,NO
+REF-0407,GIBBERISH PANDA,1,NO,0,0,0,0,,,,NO
+REF-0408,GOBLIN PANDA,3,YES,2,3,3,3,cycldek || goblin panda,Cybereason || ESET || ThaiCERT,AN:7873f4b161d89a40f97a4b4104f212f4d556459a;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c02efad2fd7ed95d44749a8f72d57ecb46f9b9af,YES
+REF-0409,GOFFEE,1,NO,0,0,0,0,,,,NO
+REF-0410,GOLD BURLAP,2,NO,0,0,0,0,,,,NO
+REF-0411,GOLD DUPONT,2,NO,0,0,0,0,,,,NO
+REF-0412,GOLD EVERGREEN,1,NO,0,0,0,0,,,,NO
+REF-0413,GOLD FAIRFAX,1,NO,0,0,0,0,,,,NO
+REF-0414,GOLD FLANDERS,1,NO,0,0,0,0,,,,NO
+REF-0415,GOLD GALLEON,1,NO,0,0,0,0,,,,NO
+REF-0416,GOLD GARDEN,1,NO,0,0,0,0,,,,NO
+REF-0417,GOLD MANSARD,1,NO,0,0,0,0,,,,NO
+REF-0418,GOLD NORTHFIELD,1,NO,0,0,0,0,,,,NO
+REF-0419,GOLD REBELLION,4,NO,0,0,0,0,,,,NO
+REF-0420,GOLD RIVERVIEW,1,NO,0,0,0,0,,,,NO
+REF-0421,GOLD SKYLINE,1,NO,0,0,0,0,,,,NO
+REF-0422,GOLD SYMPHONY,1,NO,0,0,0,0,,,,NO
+REF-0423,GOLD WATERFALL,1,NO,0,0,0,0,,,,NO
+REF-0424,GOLD WINTER,1,NO,0,0,0,0,,,,NO
+REF-0425,GTFire,1,NO,0,0,0,0,,,,NO
+REF-0426,GTG-1002,1,NO,0,0,0,0,,,,NO
+REF-0427,GURU SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0428,GamaCopy,1,NO,0,0,0,0,,,,NO
+REF-0429,GambleForce,1,NO,0,0,0,0,,,,NO
+REF-0430,Gammax,1,NO,0,0,0,0,,,,NO
+REF-0431,Gelsemium,2,NO,0,0,0,0,,,,NO
+REF-0432,Ghost Jackal,1,YES,1,1,1,1,ghost jackal,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0433,GhostNet,2,YES,2,10,9,9,ghostnet || snooping dragon,"CA || Citizen Lab || Command Five Pty Ltd || Contextis || Information Warfare Monitor || PWC || Shadowserver, Information warfare monitor || ThaiCERT || Usenix Conference",AN:28dd92f598e7d8987d8236767856c70be4f7e85f;AN:2cfbb7b89a5e220b21bbf64161dc880c1b644017;AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:6eb3094ecab54a8b80932f4bec263696f849ca77;AN:725568c41fa9f1d7e8a2226e71e5b2a39fd08121;AN:75c240fb4334b2307b56c336284acad112e40063;AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:8a982bc5c8303440faa4d5672a38bb7a613c382b;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e7a8a3e11bb427a1ca3e9c7f63decbc3e9310e47,YES
+REF-0434,GhostR,1,NO,0,0,0,0,,,,NO
+REF-0435,GhostRedirector,1,NO,0,0,0,0,,,,NO
+REF-0436,GhostSec,2,NO,0,0,0,0,,,,NO
+REF-0437,Ghostwriter,7,YES,2,2,2,2,ghostwriter || unc1151,CERT.PL || malwarebytes,AN:e4ea89258b2eae980abd091e9b813783422fb4e4;PZ:f9862b70-0b28-4ba5-8e52-fcb047a5e81d,YES
+REF-0438,Gitloker,1,NO,0,0,0,0,,,,NO
+REF-0439,GlobalSecretGroup,1,NO,0,0,0,0,,,,NO
+REF-0440,Gnosticplayers,1,YES,1,1,1,1,gnosticplayers,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0441,GoldFactory,1,NO,0,0,0,0,,,,NO
+REF-0442,GoldenJackal,1,NO,0,0,0,0,,,,NO
+REF-0443,GopherWhisper,1,NO,0,0,0,0,,,,NO
+REF-0444,Gorilla,1,YES,1,1,1,1,gorilla,CERIAS,AN:31d750b3565b65c43533a87bf7aa72c41258f9a0,NO
+REF-0445,GozNym,1,YES,1,1,1,1,goznym,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0446,Gray Sandstorm,2,NO,0,0,0,0,,,,NO
+REF-0447,GrayBravo,2,NO,0,0,0,0,,,,NO
+REF-0448,GrayCharlie,1,NO,0,0,0,0,,,,NO
+REF-0449,Grayling,1,NO,0,0,0,0,,,,NO
+REF-0450,GreedyBear,1,NO,0,0,0,0,,,,NO
+REF-0451,GreenSpot,3,NO,0,0,0,0,,,,NO
+REF-0452,Greenbug,1,NO,0,0,0,0,,,,NO
+REF-0453,GreyEnergy,1,YES,1,1,1,1,greyenergy,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0454,GreyVibe,1,NO,0,0,0,0,,,,NO
+REF-0455,Groundbait,1,YES,1,2,2,2,groundbait,CyberX || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e5395ae3b48658a35c56df32d378ee4afab3ced6,NO
+REF-0456,Guacamaya,1,NO,0,0,0,0,,,,NO
+REF-0457,HIVE-0145,2,NO,0,0,0,0,,,,NO
+REF-0458,HOUND SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0459,HURRICANE PANDA,1,YES,1,2,2,2,hurricane panda,ThaiCERT || Virus Bulletin,AN:5801fcf1d7fd14cdf2267fd5abac67a448812677;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0460,Hacking Team,1,YES,1,12,11,11,hacking team,"Citizen Lab || Citizen Lab, Cyber Arabs || Cylance || EFF || ESTSecurity || ICIT || NATO || Novetta || ThaiCERT || ThreatConnect || Usenix Conference",AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42;AN:29d015e736a3012277f84f1b1bedc9bcac060648;AN:2cfbb7b89a5e220b21bbf64161dc880c1b644017;AN:4aa116bc762a0e2ac8ad635799c2a1acc49de6c4;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:7a53a9ae6b4445a626e1c2d642703aaa3f01af97;AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:bc542b523ca87d2dad6195cb0f41885ff08e4507;AN:cf6fad700146b469d54f47c1541a84bb0dc08bc6;AN:d0f24df94063d28e13c08fd2aeb9522034da3dea;AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b,NO
+REF-0461,Hagga,3,YES,1,1,1,1,aggah,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0462,Handala,1,YES,1,1,1,1,handala,Anomali,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,NO
+REF-0463,Head Mare,1,NO,0,0,0,0,,,,NO
+REF-0464,HellHounds,1,NO,0,0,0,0,,,,NO
+REF-0465,Hellsing,1,YES,1,2,2,2,hellsing,ICIT || ThaiCERT,AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0466,HenBox,1,NO,0,0,0,0,,,,NO
+REF-0467,HexagonalRodent,1,NO,0,0,0,0,,,,NO
+REF-0468,Hezb,2,NO,0,0,0,0,,,,NO
+REF-0469,HiddenArt,1,NO,0,0,0,0,,,,NO
+REF-0470,HikkI-Chan,1,NO,0,0,0,0,,,,NO
+REF-0471,Hive0117,1,NO,0,0,0,0,,,,NO
+REF-0472,Hive0137,1,NO,0,0,0,0,,,,NO
+REF-0473,Hive0163,1,YES,1,1,1,1,hive0163,IBM,PZ:7621e067-4772-469b-970e-84cead94860d,NO
+REF-0474,HollowQuill,1,NO,0,0,0,0,,,,NO
+REF-0475,Honeybee,1,YES,1,1,1,1,honeybee,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0476,HookAds,1,NO,0,0,0,0,,,,NO
+REF-0477,Houken,1,NO,0,0,0,0,,,,NO
+REF-0478,Houndstooth Typhoon,5,NO,0,0,0,0,,,,NO
+REF-0479,HummingBad,1,NO,0,0,0,0,,,,NO
+REF-0480,Hunt3r Kill3rs,1,NO,0,0,0,0,,,,NO
+REF-0481,Hyadina,1,NO,0,0,0,0,,,,NO
+REF-0482,IMPERSONATING PANDA,1,YES,1,1,1,1,impersonating panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0483,INDOHAXSEC TEAM,1,NO,0,0,0,0,,,,NO
+REF-0484,INJ3CTOR3,1,NO,0,0,0,0,,,,NO
+REF-0485,IRIDIUM,10,NO,0,0,0,0,,,,NO
+REF-0486,IRLeaks,1,NO,0,0,0,0,,,,NO
+REF-0487,IcePeony,1,NO,0,0,0,0,,,,NO
+REF-0488,Infrastructure Destruction Squad,2,NO,0,0,0,0,,,,NO
+REF-0489,Infy,4,YES,4,2,2,2,foudre || infy || operation mermaid || prince of persia,Palo Alto Networks || ThaiCERT,AN:3f92bfbfdb0fee7eda8613fc3a6ff515ffceb972;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0490,Inteid,1,NO,0,0,0,0,,,,NO
+REF-0491,IntelBroker,1,NO,0,0,0,0,,,,NO
+REF-0492,InvisiMole,1,NO,0,0,0,0,,,,NO
+REF-0493,Iron Group,2,NO,0,0,0,0,,,,NO
+REF-0494,IronErn440,1,NO,0,0,0,0,,,,NO
+REF-0495,IronHusky,1,NO,0,0,0,0,,,,NO
+REF-0496,ItaDuke,3,YES,1,1,1,1,itaduke,F-Secure,AN:c02195e501548fc9b8e2e13673a7e12e1af9e207,NO
+REF-0497,JACKPOT PANDA,1,NO,0,0,0,0,,,,NO
+REF-0498,JINX-0126,1,NO,0,0,0,0,,,,NO
+REF-0499,JINX-0164,1,NO,0,0,0,0,,,,NO
+REF-0500,Jabaroot,2,NO,0,0,0,0,,,,NO
+REF-0501,JadePuffer,1,NO,0,0,0,0,,,,NO
+REF-0502,JavaGhost,1,NO,0,0,0,0,,,,NO
+REF-0503,JuiceLedger,1,NO,0,0,0,0,,,,NO
+REF-0504,KAX17,1,NO,0,0,0,0,,,,NO
+REF-0505,Kairos,1,NO,0,0,0,0,,,,NO
+REF-0506,Karakurt,2,NO,0,0,0,0,,,,NO
+REF-0507,Karkadann,2,NO,0,0,0,0,,,,NO
+REF-0508,Kasablanka,1,NO,0,0,0,0,,,,NO
+REF-0509,Kazu,1,NO,0,0,0,0,,,,NO
+REF-0510,Keksec,1,NO,0,0,0,0,,,,NO
+REF-0511,KelvinSecurity,1,NO,0,0,0,0,,,,NO
+REF-0512,Keymous+,3,NO,0,0,0,0,,,,NO
+REF-0513,Killnet,1,NO,0,0,0,0,,,,NO
+REF-0514,Kinsing,2,NO,0,0,0,0,,,,NO
+REF-0515,Kiss-a-Dog,1,NO,0,0,0,0,,,,NO
+REF-0516,KromSec,1,NO,0,0,0,0,,,,NO
+REF-0517,Krybit,1,NO,0,0,0,0,,,,NO
+REF-0518,LIMINAL PANDA,1,NO,0,0,0,0,,,,NO
+REF-0519,LUNAR SPIDER,2,YES,1,1,1,1,lunar spider,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0520,LabHost,1,NO,0,0,0,0,,,,NO
+REF-0521,Lamashtu,1,NO,0,0,0,0,,,,NO
+REF-0522,Lancefly,1,NO,0,0,0,0,,,,NO
+REF-0523,Larva-208,2,NO,0,0,0,0,,,,NO
+REF-0524,Larva-24005,1,NO,0,0,0,0,,,,NO
+REF-0525,Larva-24009,1,NO,0,0,0,0,,,,NO
+REF-0526,Larva-24010,1,NO,0,0,0,0,,,,NO
+REF-0527,Larva-26002,1,NO,0,0,0,0,,,,NO
+REF-0528,Larva-26005,1,NO,0,0,0,0,,,,NO
+REF-0529,Larva-26009,1,NO,0,0,0,0,,,,NO
+REF-0530,Larva-26010,1,NO,0,0,0,0,,,,NO
+REF-0531,Larva‑25012,1,NO,0,0,0,0,,,,NO
+REF-0532,Libyan Scorpions,1,YES,1,1,1,1,libyan scorpions,Cyberkov Security,AN:9030bce0306febd7e94fd047d480512583889389,NO
+REF-0533,Lifting Zmiy,1,NO,0,0,0,0,,,,NO
+REF-0534,LightBasin,3,NO,0,0,0,0,,,,NO
+REF-0535,Lilac Typhoon,2,NO,0,0,0,0,,,,NO
+REF-0536,LilacSquid,1,NO,0,0,0,0,,,,NO
+REF-0537,LinkC Pub,2,NO,0,0,0,0,,,,NO
+REF-0538,LofyGang,1,NO,0,0,0,0,,,,NO
+REF-0539,LongNosedGoblin,1,NO,0,0,0,0,,,,NO
+REF-0540,Longhorn,5,YES,3,1,1,1,lamberts || longhorn || the lamberts,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0541,Lucky Cat,3,YES,1,1,1,1,lucky cat,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0542,LulzIntel,1,NO,0,0,0,0,,,,NO
+REF-0543,LulzSec Black,1,NO,0,0,0,0,,,,NO
+REF-0544,Luna Moth,3,YES,1,1,1,1,silent ransom,SOCRadar,PZ:9606d729-51d4-4ac8-91de-92c265f1b45d,NO
+REF-0545,MAGNETIC SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0546,MALLARD SPIDER,2,NO,0,0,0,0,,,,NO
+REF-0547,MIMIC SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0548,MONTY SPIDER,2,NO,0,0,0,0,,,,NO
+REF-0549,MORH4x,1,NO,0,0,0,0,,,,NO
+REF-0550,MUMMY SPIDER,3,YES,2,1,1,1,mummy spider || ta542,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0551,Madi,1,YES,1,1,1,1,madi,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0552,MageCart,1,NO,0,0,0,0,,,,NO
+REF-0553,Magic Kitten,3,NO,0,0,0,0,,,,NO
+REF-0554,MalKamak,1,NO,0,0,0,0,,,,NO
+REF-0555,Malsmoke,1,NO,0,0,0,0,,,,NO
+REF-0556,Mana Team,1,NO,0,0,0,0,,,,NO
+REF-0557,Markopolo,1,NO,0,0,0,0,,,,NO
+REF-0558,Massgrave,1,NO,0,0,0,0,,,,NO
+REF-0559,Mirage Tiger,1,NO,0,0,0,0,,,,NO
+REF-0560,Mocha Manakin,1,NO,0,0,0,0,,,,NO
+REF-0561,ModernStealer,1,NO,0,0,0,0,,,,NO
+REF-0562,ModifiedElephant,1,YES,1,1,1,1,modifiedelephant,SentinalOne,AN:892e3677718b44d08c8b95f63867c55215931363,NO
+REF-0563,Mogilevich,1,NO,0,0,0,0,,,,NO
+REF-0564,Molatori,1,NO,0,0,0,0,,,,NO
+REF-0565,MoneyTaker,1,YES,1,1,1,1,moneytaker,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0566,Mora_001,1,NO,0,0,0,0,,,,NO
+REF-0567,Moshen Dragon,1,NO,0,0,0,0,,,,NO
+REF-0568,Moskalvzapoe,3,NO,0,0,0,0,,,,NO
+REF-0569,Mr_Rot13,1,NO,0,0,0,0,,,,NO
+REF-0570,MurenShark,2,NO,0,0,0,0,,,,NO
+REF-0571,Mysterious Elephant,1,NO,0,0,0,0,,,,NO
+REF-0572,Mythic Likho,2,NO,0,0,0,0,,,,NO
+REF-0573,N4ughtysecTU,1,NO,0,0,0,0,,,,NO
+REF-0574,NARWHAL SPIDER,4,NO,0,0,0,0,,,,NO
+REF-0575,NB65,2,NO,0,0,0,0,,,,NO
+REF-0576,NOCTURNAL SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0577,NOMAD PANDA,1,YES,1,1,1,1,nomad panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0578,NOTROBIN,1,NO,0,0,0,0,,,,NO
+REF-0579,Nam3L3ss,1,NO,0,0,0,0,,,,NO
+REF-0580,Narketing163,1,NO,0,0,0,0,,,,NO
+REF-0581,Natohub,1,NO,0,0,0,0,,,,NO
+REF-0582,Nazar,2,NO,0,0,0,0,,,,NO
+REF-0583,NetRunnerPR,1,NO,0,0,0,0,,,,NO
+REF-0584,NewsPenguin,1,NO,0,0,0,0,,,,NO
+REF-0585,Nexus Zeta,1,NO,0,0,0,0,,,,NO
+REF-0586,Nickel Alley,1,NO,0,0,0,0,,,,NO
+REF-0587,Night Dragon,1,YES,1,8,7,7,night dragon,"CERIAS || Command Five Pty Ltd || KPMG || NERC || PWC || ThaiCERT || Zscaler, ThreatLabz",AN:1fe534fe68fe1a93ef2b536f1365219653b560ee;AN:31d750b3565b65c43533a87bf7aa72c41258f9a0;AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:725568c41fa9f1d7e8a2226e71e5b2a39fd08121;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:f03931c7214e71f4bfcc6a5008acb3f4bb1cb0e3;AN:f8b1d371008a2108bb7ded054b7b0b7cdc4d5295;AN:fd81d98729029a483e0c5c69d908ab96014edbe5,NO
+REF-0588,NightEagle,2,NO,0,0,0,0,,,,NO
+REF-0589,Nitro,2,YES,2,2,2,2,covert grove || nitro,ThaiCERT || Usenix Conference,AN:7aa450d7e2b43175590a1ee2c94f5342152cfc56;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0590,NoName057(16),5,NO,0,0,0,0,,,,NO
+REF-0591,Nullbulge,1,NO,0,0,0,0,,,,NO
+REF-0592,NyxarGroup,1,NO,0,0,0,0,,,,NO
+REF-0593,OUTLAW SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0594,OVERLORD SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0595,OilAlpha,1,NO,0,0,0,0,,,,NO
+REF-0596,OldGremlin,1,NO,0,0,0,0,,,,NO
+REF-0597,OnionDog,1,NO,0,0,0,0,,,,NO
+REF-0598,Opal Sleet,4,YES,1,1,1,1,konni,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-0599,Operation BugDrop,1,YES,1,2,2,2,operation bugdrop,CyberX || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e5395ae3b48658a35c56df32d378ee4afab3ced6,NO
+REF-0600,Operation Cobalt Whisper,1,NO,0,0,0,0,,,,NO
+REF-0601,Operation Comando,1,YES,1,1,1,1,operation comando,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0602,Operation DRBControl,1,YES,1,1,1,1,operation drbcontrol,Trend Micro,AN:5af93af18d82bd2525635dc8a5d29126e05207ee,NO
+REF-0603,Operation Emmental,3,NO,0,0,0,0,,,,NO
+REF-0604,Operation ForumTroll,1,NO,0,0,0,0,,,,NO
+REF-0605,Operation Ghoul,1,YES,1,1,1,1,operation ghoul,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0606,Operation Kabar Cobra,1,NO,0,0,0,0,,,,NO
+REF-0607,Operation Parliament,1,YES,1,2,2,2,operation parliament,Sentinelone || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e8a83611d700dbc67bff004984b05714471b00c4,NO
+REF-0608,Operation Poison Needles,1,NO,0,0,0,0,,,,NO
+REF-0609,Operation Red Signature,1,NO,0,0,0,0,,,,NO
+REF-0610,Operation Shadow Force,3,NO,0,0,0,0,,,,NO
+REF-0611,Operation ShadowHammer,1,YES,1,2,2,2,operation shadowhammer,Check Point || ThaiCERT,AN:18c0a89c955b06ef112a48590e14879c919c72b4;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0612,Operation Sharpshooter,1,YES,1,1,1,1,operation sharpshooter,McAfee,AN:f9c7b343afa46a5051d17fbf8299f46e28319ee6,NO
+REF-0613,Operation Soft Cell,2,NO,0,0,0,0,,,,NO
+REF-0614,Operation Triangulation,1,YES,1,1,1,1,operation triangulation,Kaspersky,AN:837998879b95838c33584012305e7d1fd23827ff,NO
+REF-0615,Operation WizardOpium,1,NO,0,0,0,0,,,,NO
+REF-0616,Operation Wocao,1,NO,0,0,0,0,,,,NO
+REF-0617,Orova,1,NO,0,0,0,0,,,,NO
+REF-0618,OurMine,1,YES,1,1,1,1,ourmine,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0619,OverFlame,1,NO,0,0,0,0,,,,NO
+REF-0620,PALE PANDA,1,NO,0,0,0,0,,,,NO
+REF-0621,PARINACOTA,3,NO,0,0,0,0,,,,NO
+REF-0622,PIZZO SPIDER,3,NO,0,0,0,0,,,,NO
+REF-0623,POISON CARP,4,NO,0,0,0,0,,,,NO
+REF-0624,POISONUS PANDA,1,NO,0,0,0,0,,,,NO
+REF-0625,PREDATOR PANDA,1,YES,1,1,1,1,predator panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0626,Pacha Group,1,YES,1,1,1,1,pacha group,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0627,Packrat,1,YES,1,1,1,1,packrat,Citizen Lab,AN:7a53a9ae6b4445a626e1c2d642703aaa3f01af97,NO
+REF-0628,PassCV,1,YES,1,3,3,3,passcv,401TRG || Citizen Lab || ThaiCERT,AN:65dbdb2c06922707a0979295c9645c71cf0d2963;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e7a8a3e11bb427a1ca3e9c7f63decbc3e9310e47,NO
+REF-0629,Patched Lightning,2,NO,0,0,0,0,,,,NO
+REF-0630,PayTool,1,NO,0,0,0,0,,,,NO
+REF-0631,Pearl Sleet,3,NO,0,0,0,0,,,,NO
+REF-0632,People's Cyber Army of Russia,1,NO,0,0,0,0,,,,NO
+REF-0633,PerSwaysion,1,NO,0,0,0,0,,,,NO
+REF-0634,PhantomControl,1,NO,0,0,0,0,,,,NO
+REF-0635,Phlox Tempest,2,NO,0,0,0,0,,,,NO
+REF-0636,Pickaxe,2,NO,0,0,0,0,,,,NO
+REF-0637,Pinstripe Lightning,6,YES,2,3,3,3,desert falcons || niobium,Palo Alto Networks || Sentinelone || ThaiCERT,AN:7ffa8cc48d900c15e6ac08b104610f82011496c5;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e8a83611d700dbc67bff004984b05714471b00c4,YES
+REF-0638,PlushDaemon,1,NO,0,0,0,0,,,,NO
+REF-0639,PoisonSeed,1,NO,0,0,0,0,,,,NO
+REF-0640,PowerPool,2,NO,0,0,0,0,,,,NO
+REF-0641,Predatory Sparrow,3,NO,0,0,0,0,,,,NO
+REF-0642,ProCC,1,NO,0,0,0,0,,,,NO
+REF-0643,Prolific Puma,1,NO,0,0,0,0,,,,NO
+REF-0644,Prophet Spider,3,NO,0,0,0,0,,,,NO
+REF-0645,PurpleHaze,1,NO,0,0,0,0,,,,NO
+REF-0646,R00tK1T,1,NO,0,0,0,0,,,,NO
+REF-0647,RADIO PANDA,2,YES,1,3,3,3,shrouded crossbow,Arbor || ICIT || ThaiCERT,AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:e7c914466713e7e74fcc1338398a1340464e63bc,NO
+REF-0648,RATPAK SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0649,REF2924,1,NO,0,0,0,0,,,,NO
+REF-0650,REF5961,1,NO,0,0,0,0,,,,NO
+REF-0651,REF7707,3,NO,0,0,0,0,,,,NO
+REF-0652,RGB-TEAM,1,NO,0,0,0,0,,,,NO
+REF-0653,RIDDLE SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0654,RUBYCARP,1,NO,0,0,0,0,,,,NO
+REF-0655,RaHDit,2,NO,0,0,0,0,,,,NO
+REF-0656,RansomHouse,1,YES,1,1,1,1,ransomhouse,SOCRadar,PZ:03472f7e-6076-434d-8ae7-7b4bd79442bd,NO
+REF-0657,RansomHub,1,YES,1,2,2,2,ransomhub,ESET || Infoblox,PZ:173f8365-909f-4d2c-9601-9c9c2f689626;PZ:c06f8e09-8e27-4c57-81bf-5e80ce67cb94,NO
+REF-0658,RansomVC,2,NO,0,0,0,0,,,,NO
+REF-0659,Raspberry Typhoon,2,NO,0,0,0,0,,,,NO
+REF-0660,Rebel Jackal,2,NO,0,0,0,0,,,,NO
+REF-0661,Reckless Rabbit,1,NO,0,0,0,0,,,,NO
+REF-0662,Red Charon,1,NO,0,0,0,0,,,,NO
+REF-0663,Red Dev 17,1,NO,0,0,0,0,,,,NO
+REF-0664,Red Menshen,3,NO,0,0,0,0,,,,NO
+REF-0665,Red Nue,2,NO,0,0,0,0,,,,NO
+REF-0666,Red-Lili,1,NO,0,0,0,0,,,,NO
+REF-0667,RedAlpha,3,NO,0,0,0,0,,,,NO
+REF-0668,RedGolf,1,NO,0,0,0,0,,,,NO
+REF-0669,RedJuliett,1,NO,0,0,0,0,,,,NO
+REF-0670,RedKitten,1,NO,0,0,0,0,,,,NO
+REF-0671,RedStinger,2,NO,0,0,0,0,,,,NO
+REF-0672,Redfly,1,NO,0,0,0,0,,,,NO
+REF-0673,ResumeLooters,1,NO,0,0,0,0,,,,NO
+REF-0674,Returned Libra,2,NO,0,0,0,0,,,,NO
+REF-0675,RevengeHotels,1,NO,0,0,0,0,,,,NO
+REF-0676,RipperSec,1,NO,0,0,0,0,,,,NO
+REF-0677,Roaming Mantis,2,NO,0,0,0,0,,,,NO
+REF-0678,Roaming Tiger,3,YES,2,3,2,2,roaming tiger || rotten tomato,Sophos || ThaiCERT,AN:23f0de5e628eccdfc670412485653f3662ab5594;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:fc1d350810c19c94b1f3642fa08f50bf914ab821,YES
+REF-0679,RomCom,3,YES,1,1,1,1,romcom,Trend Micro,PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad,NO
+REF-0680,Ruby Sleet,2,NO,0,0,0,0,,,,NO
+REF-0681,RuskiNet,1,NO,0,0,0,0,,,,NO
+REF-0682,Ruthless Rabbit,1,NO,0,0,0,0,,,,NO
+REF-0683,SABRE PANDA,1,NO,0,0,0,0,,,,NO
+REF-0684,SALTY SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0685,SAMBASPIDER,1,NO,0,0,0,0,,,,NO
+REF-0686,SAMURAI PANDA,3,YES,2,2,2,2,samurai panda || wisp team,CrowdStrike || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:d30068cc3f5856ba52df3b019e5eaa8653e22d77,YES
+REF-0687,SCARLETEEL,1,NO,0,0,0,0,,,,NO
+REF-0688,SCULLY SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0689,SEXi,1,NO,0,0,0,0,,,,NO
+REF-0690,SHADOW-AETHER-015,1,NO,0,0,0,0,,,,NO
+REF-0691,SHADOW-VOID-042,1,NO,0,0,0,0,,,,NO
+REF-0692,SHADOW-WATER-063,1,NO,0,0,0,0,,,,NO
+REF-0693,SHARK SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0694,SILKFIN AGENCY,1,NO,0,0,0,0,,,,NO
+REF-0695,SINGING SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0696,SLIME29,1,NO,0,0,0,0,,,,NO
+REF-0697,SLIME88,1,NO,0,0,0,0,,,,NO
+REF-0698,SMOKY SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0699,SNOWGLOBE,3,YES,2,3,3,3,animal farm || snowglobe,ICIT || Netzpolitik || ThaiCERT,AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c8f384ae75119626032d4b42f34e883269dbf2a4,YES
+REF-0700,SOLAR SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0701,SPICY PANDA,1,NO,0,0,0,0,,,,NO
+REF-0702,SPIKEDWINE,1,NO,0,0,0,0,,,,NO
+REF-0703,STAC5143,1,NO,0,0,0,0,,,,NO
+REF-0704,STARDUST CHOLLIMA,2,NO,0,0,0,0,,,,NO
+REF-0705,SWEED,1,NO,0,0,0,0,,,,NO
+REF-0706,SYLHET GANG-SG,1,NO,0,0,0,0,,,,NO
+REF-0707,Saad Tycoon,1,NO,0,0,0,0,,,,NO
+REF-0708,SandCat,1,NO,0,0,0,0,,,,NO
+REF-0709,Sandman APT,1,NO,0,0,0,0,,,,NO
+REF-0710,Sands Casino,1,NO,0,0,0,0,,,,NO
+REF-0711,Sath-ı Müdafaa,1,NO,0,0,0,0,,,,NO
+REF-0712,ScamClub,1,NO,0,0,0,0,,,,NO
+REF-0713,Scarab,1,YES,1,1,1,1,scarab,malwarebytes,AN:e4ea89258b2eae980abd091e9b813783422fb4e4,NO
+REF-0714,Scarred Manticore,1,YES,1,1,1,1,scarred manticore,Check Point,AN:18c0a89c955b06ef112a48590e14879c919c72b4,NO
+REF-0715,Scattered Canary,1,NO,0,0,0,0,,,,NO
+REF-0716,Scattered Lapsus Hunters,2,NO,0,0,0,0,,,,NO
+REF-0717,ScreamedJungle,1,NO,0,0,0,0,,,,NO
+REF-0718,Scripted Sparrow,1,NO,0,0,0,0,,,,NO
+REF-0719,Shadow Network,1,YES,1,2,2,2,shadow network,"Shadowserver, Information warfare monitor || ThaiCERT",AN:8a982bc5c8303440faa4d5672a38bb7a613c382b;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0720,Shadow-Earth-053,1,NO,0,0,0,0,,,,NO
+REF-0721,ShadowSyndicate,1,NO,0,0,0,0,,,,NO
+REF-0722,ShadyPanda,1,NO,0,0,0,0,,,,NO
+REF-0723,ShaggyPanther,1,NO,0,0,0,0,,,,NO
+REF-0724,Shahid Hemmat,1,NO,0,0,0,0,,,,NO
+REF-0725,Shamoon Group,2,YES,1,1,1,1,cutting sword of justice,CERIAS,AN:31d750b3565b65c43533a87bf7aa72c41258f9a0,NO
+REF-0726,SharpPanda,2,NO,0,0,0,0,,,,NO
+REF-0727,ShinyHunters,1,YES,1,2,2,2,shinyhunters,Rapid7 || SOCRadar,PZ:9606d729-51d4-4ac8-91de-92c265f1b45d;PZ:d6ef8278-198a-47db-9771-571280ca4c76,NO
+REF-0728,ShroudedSnooper,1,NO,0,0,0,0,,,,NO
+REF-0729,SiegedSec,1,NO,0,0,0,0,,,,NO
+REF-0730,Siesta,1,YES,1,2,2,2,siesta,PWC || ThaiCERT,AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0731,SilitNetwork,1,NO,0,0,0,0,,,,NO
+REF-0732,SilkParasite,1,NO,0,0,0,0,,,,NO
+REF-0733,SilkSpecter,1,NO,0,0,0,0,,,,NO
+REF-0734,SilverFish,1,NO,0,0,0,0,,,,NO
+REF-0735,Sima,1,YES,1,1,1,1,sima,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0736,SingularityMD,1,NO,0,0,0,0,,,,NO
+REF-0737,Sinobi,1,YES,1,2,2,2,sinobi,Acronis || Picus Security,PZ:242cfff6-c690-4e2e-9490-9891e6288dc2;PZ:2aa40723-baa0-4235-bc72-6c3f8236c95e,NO
+REF-0738,SkidSec,2,NO,0,0,0,0,,,,NO
+REF-0739,Slingshot,1,YES,1,1,1,1,slingshot,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0740,SlopAds,1,NO,0,0,0,0,,,,NO
+REF-0741,SloppyLemming,1,YES,1,1,1,1,sloppylemming,Picus Security,PZ:a38891fc-d799-4f34-a647-40b0978ee880,NO
+REF-0742,Smishing Triad,1,YES,1,1,1,1,smishing triad,Censys,PZ:23d55b85-86bb-4a7f-814d-c5e532630b84,NO
+REF-0743,SmugX,1,NO,0,0,0,0,,,,NO
+REF-0744,Snake Wine,1,YES,1,2,2,2,snake wine,Cylance || ThaiCERT,AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0745,SneakyChef,1,NO,0,0,0,0,,,,NO
+REF-0746,SnowSoul,1,NO,0,0,0,0,,,,NO
+REF-0747,Solntsepek,1,NO,0,0,0,0,,,,NO
+REF-0748,SongXY,1,YES,1,1,1,1,songxy,Positive Technologies,AN:fa36f2632e6b9ff400f8b3ad9539f3bf4a586dec,NO
+REF-0749,Sp1d3r,1,NO,0,0,0,0,,,,NO
+REF-0750,SpaceBears,1,NO,0,0,0,0,,,,NO
+REF-0751,SparklingGoblin,1,NO,0,0,0,0,,,,NO
+REF-0752,Stargazer Goblin,1,NO,0,0,0,0,,,,NO
+REF-0753,Starry Addax,1,NO,0,0,0,0,,,,NO
+REF-0754,Storm Cloud,1,NO,0,0,0,0,,,,NO
+REF-0755,Storm-0062,3,NO,0,0,0,0,,,,NO
+REF-0756,Storm-0249,2,YES,1,1,1,1,storm-0249,IBM,PZ:7621e067-4772-469b-970e-84cead94860d,NO
+REF-0757,Storm-0252,2,NO,0,0,0,0,,,,NO
+REF-0758,Storm-0324,4,NO,0,0,0,0,,,,NO
+REF-0759,Storm-0381,2,NO,0,0,0,0,,,,NO
+REF-0760,Storm-0473,2,NO,0,0,0,0,,,,NO
+REF-0761,Storm-0494,1,YES,1,1,1,1,storm-0494,IBM,PZ:7621e067-4772-469b-970e-84cead94860d,NO
+REF-0762,Storm-0506,1,NO,0,0,0,0,,,,NO
+REF-0763,Storm-0530,3,NO,0,0,0,0,,,,NO
+REF-0764,Storm-0539,1,NO,0,0,0,0,,,,NO
+REF-0765,Storm-0558,1,NO,0,0,0,0,,,,NO
+REF-0766,Storm-0826,1,NO,0,0,0,0,,,,NO
+REF-0767,Storm-0829,3,NO,0,0,0,0,,,,NO
+REF-0768,Storm-0835,1,NO,0,0,0,0,,,,NO
+REF-0769,Storm-0867,2,NO,0,0,0,0,,,,NO
+REF-0770,Storm-0940,3,NO,0,0,0,0,,,,NO
+REF-0771,Storm-1044,2,NO,0,0,0,0,,,,NO
+REF-0772,Storm-1084,2,NO,0,0,0,0,,,,NO
+REF-0773,Storm-1099,1,NO,0,0,0,0,,,,NO
+REF-0774,Storm-1101,2,NO,0,0,0,0,,,,NO
+REF-0775,Storm-1113,2,NO,0,0,0,0,,,,NO
+REF-0776,Storm-1133,1,NO,0,0,0,0,,,,NO
+REF-0777,Storm-1152,1,NO,0,0,0,0,,,,NO
+REF-0778,Storm-1167,2,NO,0,0,0,0,,,,NO
+REF-0779,Storm-1175,1,NO,0,0,0,0,,,,NO
+REF-0780,Storm-1283,1,NO,0,0,0,0,,,,NO
+REF-0781,Storm-1286,1,NO,0,0,0,0,,,,NO
+REF-0782,Storm-1295,2,NO,0,0,0,0,,,,NO
+REF-0783,Storm-1516,2,NO,0,0,0,0,,,,NO
+REF-0784,Storm-1575,1,NO,0,0,0,0,,,,NO
+REF-0785,Storm-1674,1,NO,0,0,0,0,,,,NO
+REF-0786,Storm-1679,1,NO,0,0,0,0,,,,NO
+REF-0787,Storm-1747,1,NO,0,0,0,0,,,,NO
+REF-0788,Storm-1849,2,NO,0,0,0,0,,,,NO
+REF-0789,Storm-1977,1,NO,0,0,0,0,,,,NO
+REF-0790,Storm-2077,3,NO,0,0,0,0,,,,NO
+REF-0791,Storm-2139,1,NO,0,0,0,0,,,,NO
+REF-0792,Storm-2372,1,YES,1,1,1,1,storm-2372,SpyCloud,PZ:d512e9a2-341d-4e4f-ba42-8ab84748cd81,NO
+REF-0793,Storm-2460,1,NO,0,0,0,0,,,,NO
+REF-0794,Storm-2561,1,NO,0,0,0,0,,,,NO
+REF-0795,Storm-2603,1,NO,0,0,0,0,,,,NO
+REF-0796,Storm-2657,1,NO,0,0,0,0,,,,NO
+REF-0797,Storm-2945,1,NO,0,0,0,0,,,,NO
+REF-0798,Storm-2949,1,NO,0,0,0,0,,,,NO
+REF-0799,StucxTeam,1,NO,0,0,0,0,,,,NO
+REF-0800,Sunglow Blizzard,2,NO,0,0,0,0,,,,NO
+REF-0801,Swan Vector,1,NO,0,0,0,0,,,,NO
+REF-0802,TA2101,8,NO,0,0,0,0,,,,NO
+REF-0803,TA2536,1,NO,0,0,0,0,,,,NO
+REF-0804,TA2552,1,NO,0,0,0,0,,,,NO
+REF-0805,TA2719,1,NO,0,0,0,0,,,,NO
+REF-0806,TA2722,2,NO,0,0,0,0,,,,NO
+REF-0807,TA2723,1,NO,0,0,0,0,,,,NO
+REF-0808,TA2725,1,NO,0,0,0,0,,,,NO
+REF-0809,TA402,1,YES,1,1,1,1,ta402,Sentinelone,AN:e8a83611d700dbc67bff004984b05714471b00c4,NO
+REF-0810,TA406,1,NO,0,0,0,0,,,,NO
+REF-0811,TA410,1,YES,1,1,1,1,ta410,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-0812,TA428,3,YES,1,2,2,2,ta428,Cybereason || HVS Consulting,AN:957289a738576160892bcaca22df777d63d586ed;AN:c02efad2fd7ed95d44749a8f72d57ecb46f9b9af,NO
+REF-0813,TA444,1,NO,0,0,0,0,,,,NO
+REF-0814,TA455,1,NO,0,0,0,0,,,,NO
+REF-0815,TA482,1,NO,0,0,0,0,,,,NO
+REF-0816,TA4903,1,NO,0,0,0,0,,,,NO
+REF-0817,TA4922,1,NO,0,0,0,0,,,,NO
+REF-0818,TA499,3,YES,3,1,1,1,lexus || ta499 || vovan,Proofpoint,AN:12f3a174311f611263f75c3b1d62f69b11c53560,YES
+REF-0819,TA516,1,NO,0,0,0,0,,,,NO
+REF-0820,TA530,1,NO,0,0,0,0,,,,NO
+REF-0821,TA547,1,NO,0,0,0,0,,,,NO
+REF-0822,TA554,2,NO,0,0,0,0,,,,NO
+REF-0823,TA555,1,NO,0,0,0,0,,,,NO
+REF-0824,TA558,1,NO,0,0,0,0,,,,NO
+REF-0825,TA570,2,NO,0,0,0,0,,,,NO
+REF-0826,TA571,1,NO,0,0,0,0,,,,NO
+REF-0827,TA575,1,NO,0,0,0,0,,,,NO
+REF-0828,TA579,1,NO,0,0,0,0,,,,NO
+REF-0829,TA584,2,NO,0,0,0,0,,,,NO
+REF-0830,TA800,1,NO,0,0,0,0,,,,NO
+REF-0831,TA829,1,NO,0,0,0,0,,,,NO
+REF-0832,TA866,1,NO,0,0,0,0,,,,NO
+REF-0833,TAG-112,1,NO,0,0,0,0,,,,NO
+REF-0834,TAG-124,2,YES,2,1,1,1,landupdate808 || tag-124,IBM,PZ:7621e067-4772-469b-970e-84cead94860d,YES
+REF-0835,TAG-140,1,NO,0,0,0,0,,,,NO
+REF-0836,TAG-28,1,YES,1,1,1,1,tag-28,recordedfuture,AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f,NO
+REF-0837,TAG-56,1,NO,0,0,0,0,,,,NO
+REF-0838,TEMP.Hermit,2,NO,0,0,0,0,,,,NO
+REF-0839,TEMP_Heretic,1,NO,0,0,0,0,,,,NO
+REF-0840,TERBIUM,1,YES,1,1,1,1,terbium,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0841,TEST PANDA,1,NO,0,0,0,0,,,,NO
+REF-0842,TIDRONE,3,YES,1,3,3,3,venom,Arbor || OpenSourceMalware || Symantec,AN:247bc49a579b858eb7c50a9a6cb23ab022c8e1d2;AN:e7c914466713e7e74fcc1338398a1340464e63bc;PZ:f9fe93e1-013a-4d88-bbd4-950c4ac45dbf,NO
+REF-0843,TINY SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0844,TOXCAR CYBER TEAM,1,NO,0,0,0,0,,,,NO
+REF-0845,TOXIC PANDA,1,YES,1,1,1,1,toxic panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0846,TRACER KITTEN,1,NO,0,0,0,0,,,,NO
+REF-0847,TRAVELING SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0848,TRIPLESTRENGTH,1,NO,0,0,0,0,,,,NO
+REF-0849,Taidoor,2,YES,1,1,1,1,taidoor,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0850,TaskMasters,2,NO,0,0,0,0,,,,NO
+REF-0851,Team-Xecuter,1,NO,0,0,0,0,,,,NO
+REF-0852,Team46,2,NO,0,0,0,0,,,,NO
+REF-0853,TeamPCP,6,YES,1,4,4,4,teampcp,Phoenix Security || StepSecurity || ThreatLocker || Zscaler,PZ:15e4576a-f1e0-49b4-92ce-de8f5112fd41;PZ:5747129f-5394-4baa-a938-4724d46df03f;PZ:abdba2de-3fe9-44a4-ab44-bc9f2880350e;PZ:c82c9864-ff4a-44e8-9ec5-df6362f6a692,NO
+REF-0854,TeamSpy Crew,5,YES,2,1,1,1,teamspy || teamspy crew,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-0855,TeamXRat,3,NO,0,0,0,0,,,,NO
+REF-0856,Teleboyi,1,NO,0,0,0,0,,,,NO
+REF-0857,TempTick,1,NO,0,0,0,0,,,,NO
+REF-0858,TetrisPhantom,1,NO,0,0,0,0,,,,NO
+REF-0859,The Big Bang,1,YES,1,1,1,1,the big bang,Sentinelone,AN:e8a83611d700dbc67bff004984b05714471b00c4,NO
+REF-0860,The Gentlemen,1,YES,1,2,2,2,the gentlemen,ESET || Silent Push,PZ:173f8365-909f-4d2c-9601-9c9c2f689626;PZ:db39dc71-521e-4310-b5ff-241eafeeddd5,NO
+REF-0861,The Shadow Brokers,5,YES,4,2,2,2,shadow brokers || shadowbrokers || the shadow brokers || the shadowbrokers,Dragos || ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f;AN:c7ab93fca304e61cca180f7e2e43f2071a85c749,YES
+REF-0862,TheDarkOverlord,1,NO,0,0,0,0,,,,NO
+REF-0863,TheWizards,1,YES,1,1,1,1,thewizards,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-0864,Threat Actor 888,1,NO,0,0,0,0,,,,NO
+REF-0865,Threatsec,1,NO,0,0,0,0,,,,NO
+REF-0866,Thrip,2,NO,0,0,0,0,,,,NO
+REF-0867,TianWu,1,NO,0,0,0,0,,,,NO
+REF-0868,TiltedTemple,3,YES,1,1,1,1,tiltedtemple,PaloAlto,AN:5879f7a783531da3de5dc49323b224193d33a9bc,NO
+REF-0869,TraderTraitor,4,YES,2,1,1,1,jade sleet || tradertraitor,Proofpoint,PZ:02136b14-7d54-4055-b10f-a9d1b2d4f17a,YES
+REF-0870,TridentLocker,1,NO,0,0,0,0,,,,NO
+REF-0871,Tstark,1,NO,0,0,0,0,,,,NO
+REF-0872,TunnelSnake,1,NO,0,0,0,0,,,,NO
+REF-0873,TurkHackTeam,2,NO,0,0,0,0,,,,NO
+REF-0874,TwoSail Junk,2,NO,0,0,0,0,,,,NO
+REF-0875,UAC-0006,1,NO,0,0,0,0,,,,NO
+REF-0876,UAC-0020,5,NO,0,0,0,0,,,,NO
+REF-0877,UAC-0050,1,YES,1,1,1,1,uac-0050,CERT-UA,AN:0d7df9ae534779b6ee238c2d882e75e7b80797e0,NO
+REF-0878,UAC-0063,1,NO,0,0,0,0,,,,NO
+REF-0879,UAC-0094,1,NO,0,0,0,0,,,,NO
+REF-0880,UAC-0099,1,YES,1,1,1,1,uac-0099,Deepinstinct,AN:b0cce40bbc4e54a2742d25794bc5311cd958c2b2,NO
+REF-0881,UAC-0102,1,NO,0,0,0,0,,,,NO
+REF-0882,UAC-0118,3,NO,0,0,0,0,,,,NO
+REF-0883,UAC-0149,1,NO,0,0,0,0,,,,NO
+REF-0884,UAC-0154,1,NO,0,0,0,0,,,,NO
+REF-0885,UAC-0184,1,NO,0,0,0,0,,,,NO
+REF-0886,UAC-0185,2,NO,0,0,0,0,,,,NO
+REF-0887,UAC-0194,1,NO,0,0,0,0,,,,NO
+REF-0888,UAC-0215,1,NO,0,0,0,0,,,,NO
+REF-0889,UAC-0219,1,NO,0,0,0,0,,,,NO
+REF-0890,UAC-0226,1,YES,1,1,1,1,uac-0226,Trend Micro,PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad,NO
+REF-0891,UAC-0227,1,NO,0,0,0,0,,,,NO
+REF-0892,UAC-0239,1,NO,0,0,0,0,,,,NO
+REF-0893,UAC-0241,1,NO,0,0,0,0,,,,NO
+REF-0894,UAC-0245,1,NO,0,0,0,0,,,,NO
+REF-0895,UAT-10362,1,NO,0,0,0,0,,,,NO
+REF-0896,UAT-10608,1,NO,0,0,0,0,,,,NO
+REF-0897,UAT-11795,1,NO,0,0,0,0,,,,NO
+REF-0898,UAT-5394,1,NO,0,0,0,0,,,,NO
+REF-0899,UAT-5918,1,NO,0,0,0,0,,,,NO
+REF-0900,UAT-6382,1,NO,0,0,0,0,,,,NO
+REF-0901,UAT-7237,2,NO,0,0,0,0,,,,NO
+REF-0902,UAT-7810,1,NO,0,0,0,0,,,,NO
+REF-0903,UAT-8099,1,NO,0,0,0,0,,,,NO
+REF-0904,UAT-8302,1,NO,0,0,0,0,,,,NO
+REF-0905,UAT-8616,1,YES,1,1,1,1,uat-8616,The Hacker News,PZ:9628d55c-6409-4f1c-a8a6-9529d4e85f21,NO
+REF-0906,UAT-8837,1,NO,0,0,0,0,,,,NO
+REF-0907,UAT-9244,1,NO,0,0,0,0,,,,NO
+REF-0908,UAT-9686,1,NO,0,0,0,0,,,,NO
+REF-0909,UAT-9921,2,NO,0,0,0,0,,,,NO
+REF-0910,UNC1069,4,NO,0,0,0,0,,,,NO
+REF-0911,UNC1088,2,NO,0,0,0,0,,,,NO
+REF-0912,UNC1549,2,YES,1,1,1,1,unc1549,Anomali,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,NO
+REF-0913,UNC1860,1,NO,0,0,0,0,,,,NO
+REF-0914,UNC215,1,YES,1,1,1,1,unc215,HVS Consulting,AN:957289a738576160892bcaca22df777d63d586ed,NO
+REF-0915,UNC2447,1,NO,0,0,0,0,,,,NO
+REF-0916,UNC2452,8,YES,1,1,1,1,stellarparticle,CrowdStrike,AN:a16e7cba15ff41a224278d6cb7037e65d8cf6e8b,NO
+REF-0917,UNC2465,1,NO,0,0,0,0,,,,NO
+REF-0918,UNC2529,1,NO,0,0,0,0,,,,NO
+REF-0919,UNC2565,2,YES,1,1,1,1,hive0127,IBM,PZ:7621e067-4772-469b-970e-84cead94860d,NO
+REF-0920,UNC2659,1,NO,0,0,0,0,,,,NO
+REF-0921,UNC2717,1,NO,0,0,0,0,,,,NO
+REF-0922,UNC2814,2,NO,0,0,0,0,,,,NO
+REF-0923,UNC2970,1,YES,1,1,1,1,unc2970,Mandiant,AN:604ce904b72ea33febb00802b7b26f4d782f6f67,NO
+REF-0924,UNC3569,1,NO,0,0,0,0,,,,NO
+REF-0925,UNC3890,1,NO,0,0,0,0,,,,NO
+REF-0926,UNC3973,1,NO,0,0,0,0,,,,NO
+REF-0927,UNC4191,1,NO,0,0,0,0,,,,NO
+REF-0928,UNC4487,1,NO,0,0,0,0,,,,NO
+REF-0929,UNC4536,1,NO,0,0,0,0,,,,NO
+REF-0930,UNC4540,1,NO,0,0,0,0,,,,NO
+REF-0931,UNC4841,2,NO,0,0,0,0,,,,NO
+REF-0932,UNC4990,1,NO,0,0,0,0,,,,NO
+REF-0933,UNC5174,2,NO,0,0,0,0,,,,NO
+REF-0934,UNC5266,1,NO,0,0,0,0,,,,NO
+REF-0935,UNC5291,1,NO,0,0,0,0,,,,NO
+REF-0936,UNC5325,1,NO,0,0,0,0,,,,NO
+REF-0937,UNC5330,1,NO,0,0,0,0,,,,NO
+REF-0938,UNC5337,1,NO,0,0,0,0,,,,NO
+REF-0939,UNC5342,1,NO,0,0,0,0,,,,NO
+REF-0940,UNC5537,1,NO,0,0,0,0,,,,NO
+REF-0941,UNC5820,1,NO,0,0,0,0,,,,NO
+REF-0942,UNC6032,1,NO,0,0,0,0,,,,NO
+REF-0943,UNC6040,1,NO,0,0,0,0,,,,NO
+REF-0944,UNC6148,1,NO,0,0,0,0,,,,NO
+REF-0945,UNC6201,1,NO,0,0,0,0,,,,NO
+REF-0946,UNC6293,1,NO,0,0,0,0,,,,NO
+REF-0947,UNC6353,1,NO,0,0,0,0,,,,NO
+REF-0948,UNC6395,1,NO,0,0,0,0,,,,NO
+REF-0949,UNC6426,1,NO,0,0,0,0,,,,NO
+REF-0950,UNC6485,1,NO,0,0,0,0,,,,NO
+REF-0951,UNC6508,1,YES,1,1,1,1,unc6508,Google,PZ:4224f713-a448-466f-bbba-d3be797d0e7a,NO
+REF-0952,UNC6619,3,NO,0,0,0,0,,,,NO
+REF-0953,UNC6671,1,NO,0,0,0,0,,,,NO
+REF-0954,UNC6691,1,NO,0,0,0,0,,,,NO
+REF-0955,UNC6692,1,NO,0,0,0,0,,,,NO
+REF-0956,UNC6748,1,NO,0,0,0,0,,,,NO
+REF-0957,UNG0002,1,NO,0,0,0,0,,,,NO
+REF-0958,UNG0901,3,NO,0,0,0,0,,,,NO
+REF-0959,UNION PANDA,1,YES,1,1,1,1,union panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0960,UNION SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0961,UNK_AcademicFlare,1,NO,0,0,0,0,,,,NO
+REF-0962,UNK_DropPitch,1,NO,0,0,0,0,,,,NO
+REF-0963,UNK_FistBump,1,NO,0,0,0,0,,,,NO
+REF-0964,UNK_RemoteRogue,1,NO,0,0,0,0,,,,NO
+REF-0965,UNK_SparkyCarp,1,NO,0,0,0,0,,,,NO
+REF-0966,USDoD,1,NO,0,0,0,0,,,,NO
+REF-0967,UTA0178,3,NO,0,0,0,0,,,,NO
+REF-0968,UTA0218,1,NO,0,0,0,0,,,,NO
+REF-0969,UTA0352,1,NO,0,0,0,0,,,,NO
+REF-0970,UTA0355,1,NO,0,0,0,0,,,,NO
+REF-0971,UTA0388,1,NO,0,0,0,0,,,,NO
+REF-0972,UTA0533,1,NO,0,0,0,0,,,,NO
+REF-0973,UTG-Q-008,1,NO,0,0,0,0,,,,NO
+REF-0974,UTG-Q-010,1,NO,0,0,0,0,,,,NO
+REF-0975,Ukrainian Cyber Alliance,2,NO,0,0,0,0,,,,NO
+REF-0976,Unfading Sea Haze,1,NO,0,0,0,0,,,,NO
+REF-0977,Unit 8200,2,YES,1,1,1,1,unit 8200,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0978,Unnamed Actor,1,NO,0,0,0,0,,,,NO
+REF-0979,UnsolicitedBooker,1,NO,0,0,0,0,,,,NO
+REF-0980,Urpage,1,YES,1,1,1,1,urpage,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0981,UserSec,1,NO,0,0,0,0,,,,NO
+REF-0982,VENOM SPIDER,3,NO,0,0,0,0,,,,NO
+REF-0983,VICE SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0984,VIKING SPIDER,1,NO,0,0,0,0,,,,NO
+REF-0985,Vanilla Tempest,4,YES,2,2,2,2,vanilla tempest || vice society,Acronis || IBM,PZ:242cfff6-c690-4e2e-9490-9891e6288dc2;PZ:7621e067-4772-469b-970e-84cead94860d,YES
+REF-0986,Velvet Tempest,3,NO,0,0,0,0,,,,NO
+REF-0987,ViceLeaker,1,NO,0,0,0,0,,,,NO
+REF-0988,Vicious Panda,2,NO,0,0,0,0,,,,NO
+REF-0989,ViciousTrap,1,NO,0,0,0,0,,,,NO
+REF-0990,Viking Jackal,2,NO,0,0,0,0,,,,NO
+REF-0991,Void Arachne,2,YES,1,1,1,1,silver fox,DERP,PZ:dfaa461e-9c04-485d-ada5-1336b2a46402,NO
+REF-0992,Void Balaur,1,NO,0,0,0,0,,,,NO
+REF-0993,Void Banshee,1,NO,0,0,0,0,,,,NO
+REF-0994,Void Blizzard,4,NO,0,0,0,0,,,,NO
+REF-0995,Void Rabisu,2,YES,1,1,1,1,void rabisu,Trend Micro,PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad,NO
+REF-0996,VulzSecTeam,2,NO,0,0,0,0,,,,NO
+REF-0997,WARP PANDA,1,NO,0,0,0,0,,,,NO
+REF-0998,WET PANDA,2,YES,1,1,1,1,wet panda,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-0999,WIP19,1,NO,0,0,0,0,,,,NO
+REF-1000,Wassonite,1,NO,0,0,0,0,,,,NO
+REF-1001,Watchdog,2,YES,1,5,5,5,watchdog,"ESET || Georgia Gov || ICIT || Shadowserver, Information warfare monitor || Socket",AN:2fbd7813367fad45e7fd1922381a05e27b0e9673;AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:8a982bc5c8303440faa4d5672a38bb7a613c382b;PZ:173f8365-909f-4d2c-9601-9c9c2f689626;PZ:d9fcf5f2-0ac1-4f96-beef-dba1cf996824,NO
+REF-1002,Water Bakunawa,1,NO,0,0,0,0,,,,NO
+REF-1003,Water Barghest,1,NO,0,0,0,0,,,,NO
+REF-1004,Water Curupira,1,NO,0,0,0,0,,,,NO
+REF-1005,Water Gamayun,1,NO,0,0,0,0,,,,NO
+REF-1006,Water Kurita,1,NO,0,0,0,0,,,,NO
+REF-1007,Water Labbu,1,NO,0,0,0,0,,,,NO
+REF-1008,Water Makara,1,NO,0,0,0,0,,,,NO
+REF-1009,Water Orthrus,1,NO,0,0,0,0,,,,NO
+REF-1010,Water Saci,1,NO,0,0,0,0,,,,NO
+REF-1011,Water Sigbin,2,NO,0,0,0,0,,,,NO
+REF-1012,WeRedEvils,1,NO,0,0,0,0,,,,NO
+REF-1013,Webworm,2,YES,1,1,1,1,webworm,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-1014,WeedSec,1,NO,0,0,0,0,,,,NO
+REF-1015,White Bear,2,YES,1,1,1,1,skipper turla,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-1016,WhiteCobra,1,NO,0,0,0,0,,,,NO
+REF-1017,WildCard,1,YES,1,3,3,3,wildcard,Check Point || Cyble || Gen Digital,AN:18c0a89c955b06ef112a48590e14879c919c72b4;PZ:aee48d6b-20d2-49b0-80dc-a89ac2f7526b;PZ:d92dd2d4-ea63-4d5f-ad29-490a3965f6b8,NO
+REF-1018,WildNeutron,4,YES,4,2,2,2,butterfly || morpho || sphinx moth || wildneutron,ICIT || ThaiCERT,AN:6cc38d03649b53205ea47fad7672a39480be93ab;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,YES
+REF-1019,WildPressure,1,NO,0,0,0,0,,,,NO
+REF-1020,Wisteria Tsunami,4,NO,0,0,0,0,,,,NO
+REF-1021,Witchetty,2,YES,1,1,1,1,lookingfrog,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-1022,Worok,1,YES,1,1,1,1,worok,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-1023,XDSpy,1,NO,0,0,0,0,,,,NO
+REF-1024,XakNet,3,NO,0,0,0,0,,,,NO
+REF-1025,Xcatze,1,NO,0,0,0,0,,,,NO
+REF-1026,Xiaoqiying,3,NO,0,0,0,0,,,,NO
+REF-1027,XinXin,3,NO,0,0,0,0,,,,NO
+REF-1028,Yanbian Gang,1,NO,0,0,0,0,,,,NO
+REF-1029,YoroTrooper,8,YES,1,1,1,1,sturgeonphisher,ESET,AN:7873f4b161d89a40f97a4b4104f212f4d556459a,NO
+REF-1030,Z-Pentest Alliance,2,NO,0,0,0,0,,,,NO
+REF-1031,ZOMBIE SPIDER,1,YES,1,1,1,1,zombie spider,ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-1032,Zarya,2,NO,0,0,0,0,,,,NO
+REF-1033,ZeffSec,2,NO,0,0,0,0,,,,NO
+REF-1034,ZeroBytes,1,NO,0,0,0,0,,,,NO
+REF-1035,ZeroSevenGroup,1,NO,0,0,0,0,,,,NO
+REF-1036,ZooPark,1,NO,0,0,0,0,,,,NO
+REF-1037,[Unnamed group],1,YES,1,2,2,2,[unnamed group],Citizen Lab || ThaiCERT,AN:7a53a9ae6b4445a626e1c2d642703aaa3f01af97;AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-1038,[Vault 7/8],1,YES,1,1,1,1,[vault 7/8],ThaiCERT,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f,NO
+REF-1039,luoxk,1,NO,0,0,0,0,,,,NO
+REF-1040,puNK-003,1,NO,0,0,0,0,,,,NO

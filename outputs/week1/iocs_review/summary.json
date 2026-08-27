@@ -1,0 +1,40 @@
+{
+  "experiment_id": "week1-ioc-manual-review-summary-v1",
+  "seed": 42,
+  "review_file": "outputs\\week1\\iocs\\manual_ioc_review_30.csv",
+  "reviewed_rows": 30,
+  "field_counts": {
+    "is_correct_type": {
+      "YES": 30,
+      "NO": 0,
+      "UNCERTAIN": 0
+    },
+    "is_correct_value": {
+      "YES": 28,
+      "NO": 2,
+      "UNCERTAIN": 0
+    },
+    "is_relevant_cti_observable": {
+      "YES": 26,
+      "NO": 3,
+      "UNCERTAIN": 1
+    }
+  },
+  "quality_rates": {
+    "type_precision_resolved_only": 1.0,
+    "type_precision_conservative_uncertain_as_not_correct": 1.0,
+    "value_precision_resolved_only": 0.9333333333333333,
+    "value_precision_conservative_uncertain_as_not_correct": 0.9333333333333333,
+    "joint_type_and_value_correct_rate": 0.9333333333333333,
+    "relevant_cti_rate_resolved_only": 0.896551724137931,
+    "relevant_cti_rate_overall": 0.8666666666666667,
+    "joint_type_value_and_relevance_yes_rate": 0.8333333333333334
+  },
+  "row_level_counts": {
+    "joint_type_and_value_yes": 28,
+    "joint_all_three_yes": 25,
+    "rows_with_any_uncertain": 1,
+    "rows_with_clear_type_or_value_error": 2
+  },
+  "interpretation_note": "This 30-row audit estimates the quality of deterministic syntactic extraction on sampled predicted matches. It is not a recall estimate, and CTI relevance is distinct from syntactic extraction correctness."
+}
