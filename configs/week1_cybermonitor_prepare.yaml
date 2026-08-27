@@ -1,0 +1,29 @@
+experiment:
+  id: week1-cybermonitor-prepare-v1
+  seed: 42
+
+paths:
+  final_manifest: outputs/week1/combined_dedup/final_cleaned_corpus_manifest.csv
+  raw_metadata_dir: corpus/source/cybermonitor/metadata
+  output_dir: outputs/week1/cybermonitor_prepare
+
+source:
+  repository: CyberMonitor/APT_CyberCriminal_Campagin_Collections
+  # Pinned master commit inspected on 2026-08-26.
+  commit: cbf136e24f5d2a4d89619580455aae8b9b0aeadb
+
+selection:
+  # We prepare a sizable multi-vendor expansion, but do not download PDFs yet.
+  target_reports: 700
+  minimum_year: 2000
+  unknown_vendor_values:
+    - "---"
+    - "unknown"
+    - "n/a"
+    - "na"
+
+manual_review:
+  sample_size: 20
+
+network:
+  timeout_seconds: 120

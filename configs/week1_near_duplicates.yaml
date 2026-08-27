@@ -1,0 +1,21 @@
+experiment:
+  id: week1-near-duplicates-v1
+  seed: 42
+  purpose: Detect near-duplicate CTI reports after exact deduplication
+
+input:
+  source_zip: corpus/source/reports-Panza.zip
+  inventory_csv: outputs/week1/inventory/inventory.csv
+
+method:
+  shingle_size_words: 5
+  num_minhash_permutations: 128
+
+thresholds:
+  candidate_jaccard: 0.60
+  likely_near_duplicate_jaccard: 0.80
+  strong_near_duplicate_jaccard: 0.90
+
+output:
+  directory: outputs/week1/near_duplicates
+  manual_review_top_n: 30

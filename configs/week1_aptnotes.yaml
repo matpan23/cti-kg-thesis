@@ -1,0 +1,28 @@
+experiment:
+  id: week1-aptnotes-prepare-v1
+  seed: 42
+
+acquisition:
+  metadata_dir: corpus/source/aptnotes/metadata
+  output_dir: outputs/week1/aptnotes
+  aptnotes_csv_url: https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv
+  aptnotes_json_url: https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.json
+
+selection:
+  strategy: round_robin_by_source_recent
+  target_reports: 260
+  min_year: null
+  max_year: null
+
+  # We want threat reports, not spreadsheets / packaged data artefacts.
+  # Unknown/no-extension entries remain eligible and will be validated at download time.
+  exclude_extensions:
+    - .xlsx
+    - .xls
+    - .csv
+    - .zip
+    - .7z
+    - .rar
+    - .exe
+    - .dll
+    - .bin

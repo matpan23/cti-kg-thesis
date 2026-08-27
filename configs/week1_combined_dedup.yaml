@@ -1,0 +1,29 @@
+experiment:
+  id: week1-combined-dedup-v6
+  seed: 42
+
+paths:
+  # Panza: already reviewed in the earlier Week 1 steps.
+  panza_zip: corpus/source/reports-Panza.zip
+  panza_exact_manifest: outputs/week1/near_duplicates/exact_deduplicated_manifest.csv
+  panza_near_review: outputs/week1/near_duplicates/manual_near_duplicate_review.csv
+
+  # APTnotes: 259 unique SHA-1 docs, of which 258 are currently usable text.
+  aptnotes_unique_manifest: outputs/week1/aptnotes_text/aptnotes_unique_document_manifest.csv
+  aptnotes_entry_manifest: outputs/week1/aptnotes_text/aptnotes_entry_text_manifest.csv
+  aptnotes_quality_review: outputs/week1/aptnotes_text/manual_text_quality_review.csv
+  aptnotes_repair_manifest: outputs/week1/aptnotes_text_repair/repair_manifest.csv
+
+  output_dir: outputs/week1/combined_dedup
+
+method:
+  shingle_size_words: 5
+  num_minhash_permutations: 128
+
+thresholds:
+  candidate_jaccard: 0.60
+  likely_near_duplicate_jaccard: 0.80
+  strong_near_duplicate_jaccard: 0.90
+
+gate:
+  minimum_reports_after_dedup: 300

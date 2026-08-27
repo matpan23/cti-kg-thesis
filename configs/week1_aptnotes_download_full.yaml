@@ -1,0 +1,18 @@
+experiment:
+  id: week1-aptnotes-download-full-v1
+  seed: 42
+
+paths:
+  selected_csv: outputs/week1/aptnotes_v2/aptnotes_selected_candidates.csv
+  manual_review_csv: outputs/week1/aptnotes_v2/manual_aptnotes_metadata_review_20.csv
+  raw_dir: corpus/source/aptnotes/raw
+  output_dir: outputs/week1/aptnotes_download
+
+download:
+  limit: 260
+
+network:
+  timeout_seconds: 90
+  retries: 3
+  backoff_seconds: 2
+  pause_between_reports_seconds: 0.75

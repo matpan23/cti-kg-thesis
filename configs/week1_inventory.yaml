@@ -1,0 +1,12 @@
+experiment:
+  id: week1-inventory-v1
+  seed: 42
+  purpose: "Inventory of the initial CTI corpus and exact-duplicate detection"
+
+input:
+  source_zip: "corpus/source/reports-Panza.zip"
+  archive_root: "reports-Panza"
+
+output:
+  directory: "outputs/week1/inventory"
+  manual_review_sample_size: 20

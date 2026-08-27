@@ -1,0 +1,18 @@
+experiment:
+  id: week1-alias-sources-prepare-v1
+  seed: 42
+
+paths:
+  raw_reference_dir: corpus/source/reference_aliases
+  output_dir: outputs/week1/alias_sources
+
+sources:
+  # Pinned release for reproducibility. Enterprise ATT&CK v19.1 was released 2026-05-12.
+  mitre_enterprise_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-19.1.json
+  malpedia_api_base: https://malpedia.caad.fkie.fraunhofer.de/api
+
+network:
+  timeout_seconds: 120
+  retries: 3
+  # Used only if Malpedia's bulk endpoint is unavailable/unparseable.
+  malpedia_fallback_pause_seconds: 0.10

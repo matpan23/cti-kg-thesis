@@ -1,0 +1,12 @@
+experiment:
+  id: week1-aptnotes-text-repair-v1
+  seed: 42
+
+paths:
+  manual_review_csv: outputs/week1/aptnotes_text/manual_text_quality_review.csv
+  output_dir: outputs/week1/aptnotes_text_repair
+  text_dir: outputs/week1/aptnotes_text_repair/text
+
+quality:
+  minimum_text_characters: 500
+  minimum_non_whitespace_characters: 300

@@ -1,0 +1,26 @@
+experiment:
+  id: week1-aptnotes-prepare-v2
+  seed: 42
+
+acquisition:
+  metadata_dir: corpus/source/aptnotes/metadata
+  output_dir: outputs/week1/aptnotes_v2
+  aptnotes_csv_url: https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv
+  aptnotes_json_url: https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.json
+
+selection:
+  strategy: round_robin_by_source_recent
+  target_reports: 260
+  min_year: null
+  max_year: null
+
+  exclude_extensions:
+    - .xlsx
+    - .xls
+    - .csv
+    - .zip
+    - .7z
+    - .rar
+    - .exe
+    - .dll
+    - .bin

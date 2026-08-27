@@ -1,0 +1,31 @@
+experiment:
+  id: week1-expanded-global-dedup-v2
+  seed: 42
+
+paths:
+  baseline_final_manifest: outputs/week1/combined_dedup/final_cleaned_corpus_manifest.csv
+  panza_zip_fallback: corpus/source/reports-Panza.zip
+
+  cybermonitor_text_manifest: outputs/week1/cybermonitor_text/cybermonitor_text_manifest.csv
+  cybermonitor_quality_review: outputs/week1/cybermonitor_text/manual_text_quality_review.csv
+
+  # Fresh output tree: V1 and the old 353-report corpus remain untouched.
+  output_dir: outputs/week1/expanded_dedup_v2
+
+validation:
+  expected_baseline_reports: 353
+  expected_cybermonitor_usable_reports: 692
+  expected_pre_exact_total: 1045
+
+method:
+  shingle_size_words: 5
+  num_minhash_permutations: 128
+
+thresholds:
+  minhash_screen_similarity: 0.25
+  candidate_exact_jaccard: 0.60
+  likely_near_duplicate_jaccard: 0.80
+  strong_near_duplicate_jaccard: 0.90
+
+gate:
+  minimum_reports_after_dedup: 300

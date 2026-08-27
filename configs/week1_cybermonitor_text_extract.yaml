@@ -1,0 +1,18 @@
+experiment:
+  id: week1-cybermonitor-text-extract-v1
+  seed: 42
+
+paths:
+  successful_downloads_csv: outputs/week1/cybermonitor_download/successful_reports.csv
+  output_dir: outputs/week1/cybermonitor_text
+
+validation:
+  expected_verified_reports: 700
+
+extraction:
+  page_separator: "\n\f\n"
+
+quality:
+  min_total_non_whitespace_chars: 200
+  sparse_pages_min: 3
+  min_non_whitespace_chars_per_page: 100

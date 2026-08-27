@@ -1,0 +1,37 @@
+experiment:
+  id: week1-combined-ioc-smoke-v1
+  seed: 42
+
+paths:
+  final_manifest: outputs/week1/combined_dedup/final_cleaned_corpus_manifest.csv
+  panza_zip: corpus/source/reports-Panza.zip
+  output_dir: outputs/week1/iocs_smoke
+
+run:
+  # Deterministic stratified sample across Panza + APTnotes.
+  report_limit: 6
+
+validation:
+  expected_manifest_reports: 353
+
+ioc:
+  context_radius_chars: 120
+  selected_types:
+    - url
+    - fqdn
+    - ip4
+    - ip6
+    - ip4Net
+    - md5
+    - sha1
+    - sha256
+    - email
+    - cve
+    - onionAddress
+    - packageName
+    - ttp
+    - registry
+    - arn
+
+manual_review:
+  sample_size: 30

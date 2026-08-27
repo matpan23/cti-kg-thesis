@@ -1,0 +1,12 @@
+experiment:
+  id: week1-aptnotes-text-extraction-v1
+  seed: 42
+
+paths:
+  successful_reports_csv: outputs/week1/aptnotes_download/successful_reports.csv
+  output_dir: outputs/week1/aptnotes_text
+  text_dir: outputs/week1/aptnotes_text/text
+
+quality:
+  minimum_text_characters: 500
+  minimum_non_whitespace_characters: 300

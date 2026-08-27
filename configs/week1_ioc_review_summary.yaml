@@ -1,0 +1,10 @@
+experiment:
+  id: week1-ioc-manual-review-summary-v1
+  seed: 42
+
+paths:
+  manual_review_csv: outputs/week1/iocs/manual_ioc_review_30.csv
+  output_dir: outputs/week1/iocs_review
+
+validation:
+  expected_rows: 30

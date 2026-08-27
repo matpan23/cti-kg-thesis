@@ -1,0 +1,26 @@
+experiment:
+  id: week1-cybermonitor-download-smoke-v1
+  seed: 42
+
+paths:
+  selected_csv: outputs/week1/cybermonitor_prepare/cybermonitor_selected.csv
+  manual_review_csv: outputs/week1/cybermonitor_prepare/manual_cybermonitor_metadata_review_20.csv
+  raw_pdf_dir: corpus/source/cybermonitor/raw
+  output_dir: outputs/week1/cybermonitor_download_smoke
+
+source:
+  repository: CyberMonitor/APT_CyberCriminal_Campagin_Collections
+  commit: cbf136e24f5d2a4d89619580455aae8b9b0aeadb
+
+validation:
+  expected_selected_rows: 700
+  expected_manual_review_rows: 20
+  max_uncertain_rows: 1
+
+download:
+  run_limit: 5
+
+network:
+  timeout_seconds: 120
+  retries: 3
+  pause_seconds_between_downloads: 0.10

@@ -1,0 +1,10 @@
+experiment:
+  id: week1-cybermonitor-metadata-review-summary-v1
+  seed: 42
+
+paths:
+  manual_review_csv: outputs/week1/cybermonitor_prepare/manual_cybermonitor_metadata_review_20.csv
+  output_dir: outputs/week1/cybermonitor_metadata_review
+
+validation:
+  expected_rows: 20

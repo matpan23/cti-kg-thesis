@@ -1,0 +1,119 @@
+experiment:
+  id: week1-cross-vendor-exact-match-expanded-v2
+  seed: 42
+
+paths:
+  # Authoritative expanded corpus after exact + manually-reviewed near dedup.
+  final_manifest: outputs/week1/expanded_dedup_v2/final_expanded_cleaned_corpus_manifest.csv
+
+  # Immutable Panza archive.
+  panza_zip: corpus/source/reports-Panza.zip
+
+  # IMPORTANT: reuse the already-frozen MITRE + Malpedia alias inventory.
+  # Do not refresh those sources for this rerun, otherwise the evaluation
+  # reference would drift between the 353-report and 988-report experiments.
+  alias_inventory: outputs/week1/alias_sources/alias_inventory.csv
+
+  output_dir: outputs/week1/cross_vendor_expanded_v2
+
+validation:
+  expected_reports: 988
+
+matching:
+  minimum_alias_characters: 3
+  context_radius_chars: 100
+
+trap_cases:
+  similarity_threshold: 85
+  max_cases: 100
+
+vendor_normalization:
+  panza_domain_map:
+    arcticwolf.com: Arctic Wolf
+    blog.deception.pro: Deception
+    blog.exatrack.com: ExaTrack
+    censys.com: Censys
+    cert-agid.gov.it: CERT-AGID
+    cert.pl: CERT.PL
+    cloud.google.com: Google
+    cyble.com: Cyble
+    isc.sans.edu: SANS ISC
+    opensourcemalware.com: OpenSourceMalware
+    phoenix.security: Phoenix Security
+    research.jfrog.com: JFrog
+    safedep.io: SafeDep
+    securelist.com: Kaspersky
+    securitywall.co: SecurityWall
+    socket.dev: Socket
+    socradar.io: SOCRadar
+    spycloud.com: SpyCloud
+    the-hunters-ledger.com: The Hunters Ledger
+    thehackernews.com: The Hacker News
+    trustedsec.com: TrustedSec
+    unit42.paloaltonetworks.com: Palo Alto Networks
+    webflow.sysdig.com: Sysdig
+    www.acronis.com: Acronis
+    www.aikido.dev: Aikido
+    www.anomali.com: Anomali
+    www.bitsight.com: BitSight
+    www.cloudsek.com: CloudSEK
+    www.cyfirma.com: CYFIRMA
+    www.derp.ca: DERP
+    www.elastic.co: Elastic
+    www.gendigital.com: Gen Digital
+    www.genians.co.kr: Genians
+    www.group-ib.com: Group-IB
+    www.hudsonrock.com: Hudson Rock
+    www.huntress.com: Huntress
+    www.ibm.com: IBM
+    www.infoblox.com: Infoblox
+    www.malwarebytes.com: Malwarebytes
+    www.microsoft.com: Microsoft
+    www.netskope.com: Netskope
+    www.picussecurity.com: Picus Security
+    www.pointwild.com: Point Wild
+    www.proofpoint.com: Proofpoint
+    www.rapid7.com: Rapid7
+    www.recordedfuture.com: Recorded Future
+    www.reversinglabs.com: ReversingLabs
+    www.silentpush.com: Silent Push
+    www.sophos.com: Sophos
+    www.stepsecurity.io: StepSecurity
+    www.sygnia.co: Sygnia
+    www.techtimes.com: Tech Times
+    www.threatlocker.com: ThreatLocker
+    www.trendmicro.com: Trend Micro
+    www.welivesecurity.com: ESET
+    www.zscaler.com: Zscaler
+    zimperium.com: Zimperium
+
+  # Only clear publisher-label variants. This normalization is independent of
+  # MITRE/Malpedia actor aliases and therefore does not violate Option A.
+  global_alias_map:
+    Ahnlab: AhnLab
+    AhnLab: AhnLab
+    Blackberry: BlackBerry
+    Checkpoint: Check Point
+    Check Point: Check Point
+    Crowdstrike: CrowdStrike
+    CrowdStrike: CrowdStrike
+    Cyble: Cyble
+    Deepinstinct: Deep Instinct
+    Deep Instinct: Deep Instinct
+    Fireeye: FireEye
+    FireEye: FireEye
+    Kaspersky Lab: Kaspersky
+    Kaspersky: Kaspersky
+    MalwareBytes: Malwarebytes
+    Malwarebytes: Malwarebytes
+    Mandiant: Mandiant
+    Mcafee: McAfee
+    McAfee: McAfee
+    PaloAlto: Palo Alto Networks
+    Palo Alto: Palo Alto Networks
+    Palo Alto Networks: Palo Alto Networks
+    Unit 42: Palo Alto Networks
+    CERT_UA: CERT-UA
+    CERT-UA: CERT-UA
+    PWC: PwC
+    PwC: PwC
