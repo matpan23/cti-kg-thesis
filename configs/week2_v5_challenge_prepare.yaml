@@ -1,0 +1,13 @@
+experiment:
+  id: week2-v5-challenge-prepare
+  seed: 42
+
+paths:
+  human_qa_csv: outputs/week2/manual_semantic_qa_r1/manual_semantic_qa_60_human_confirmed.csv
+  invalid_chunks_csv: outputs/week2/manual_semantic_qa_r1/manual_invalid_chunks_3_human_confirmed.csv
+  test20_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  output_dir: outputs/week2/v5_challenge
+
+challenge:
+  positive_control_chunks: 5
+  expected_total_chunks: 30

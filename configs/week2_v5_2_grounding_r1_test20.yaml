@@ -1,0 +1,11 @@
+experiment:
+  id: week2-v5-2-grounding-r1-test20
+
+paths:
+  raw_extractions: outputs/week2/extraction_test20_v5_2/raw_chunk_extractions.jsonl
+  challenge_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  output_dir: outputs/week2/extraction_test20_v5_2_grounding_r1
+
+grounding:
+  max_adjacent_mention_expansion_units: 1
+  max_assertion_endpoint_closure_extra_units: 2

@@ -1,0 +1,35 @@
+experiment:
+  id: week2-v5-challenge-comparison
+  seed: 42
+
+paths:
+  human_qa: outputs/week2/manual_semantic_qa_r1/manual_semantic_qa_60_human_confirmed.csv
+  invalid_review: outputs/week2/manual_semantic_qa_r1/manual_invalid_chunks_3_human_confirmed.csv
+  challenge_manifest: outputs/week2/v5_challenge/challenge_manifest.csv
+
+  v4_entities: outputs/week2/extraction_test20_v4_grounding_r1/entity_mentions.csv
+  v4_events: outputs/week2/extraction_test20_v4_grounding_r1/event_mentions.csv
+  v4_relations: outputs/week2/extraction_test20_v4_grounding_r1/relation_assertions.csv
+  v4_chunk_validation: outputs/week2/extraction_test20_v4_grounding_r1/chunk_validation.csv
+
+  v5_summary: outputs/week2/extraction_v5_challenge/run_summary.json
+  v5_entities: outputs/week2/extraction_v5_challenge/entity_mentions.csv
+  v5_events: outputs/week2/extraction_v5_challenge/event_mentions.csv
+  v5_relations: outputs/week2/extraction_v5_challenge/relation_assertions.csv
+  v5_rejections: outputs/week2/extraction_v5_challenge/item_rejections.csv
+
+  output_dir: outputs/week2/v5_challenge_comparison
+
+checks:
+  predicate_fragment_surfaces:
+    - enable
+    - deny
+    - describes
+    - attribute
+    - uses
+    - delivered
+    - setting up
+
+manual_review:
+  total_mentions: 20
+  priority_mentions: 10

@@ -1,0 +1,23 @@
+experiment:
+  id: week2-schemafree-extraction-v5-2-challenge
+  seed: 42
+  scope: V5_2_CHALLENGE_30
+
+paths:
+  input_chunks: outputs/week2/v5_challenge/challenge_chunks.jsonl
+  output_dir: outputs/week2/extraction_v5_2_challenge
+
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: AZURE_OPENAI_DEPLOYMENT
+
+prompt:
+  version: week2-schemafree-cti-v5-2-multiline-mentions
+
+generation:
+  temperature: 0.0
+
+run:
+  max_workers: 4
+  sdk_max_retries: 2

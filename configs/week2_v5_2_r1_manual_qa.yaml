@@ -1,0 +1,18 @@
+experiment:
+  id: week2-v5-2-r1-manual-qa
+  seed: 42
+
+paths:
+  r1_dir: outputs/week2/extraction_v5_2_grounding_r1
+  challenge_chunks: outputs/week2/v5_challenge/challenge_chunks.jsonl
+  output_dir: outputs/week2/v5_2_r1_manual_qa
+
+sample:
+  entities_total: 20
+  entities_priority: 10
+  events_total: 15
+  events_priority: 7
+  relations_total: 25
+  relations_priority: 15
+  arguments_total: 25
+  arguments_priority: 15

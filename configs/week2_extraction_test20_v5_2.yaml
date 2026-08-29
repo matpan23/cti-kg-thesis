@@ -1,0 +1,23 @@
+experiment:
+  id: week2-schemafree-extraction-test20-v5-2
+  seed: 42
+  scope: FULL_TEST20_310
+
+paths:
+  input_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  output_dir: outputs/week2/extraction_test20_v5_2
+
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: AZURE_OPENAI_DEPLOYMENT
+
+prompt:
+  version: week2-schemafree-cti-v5-2-multiline-mentions
+
+generation:
+  temperature: 0.0
+
+run:
+  max_workers: 4
+  sdk_max_retries: 2
