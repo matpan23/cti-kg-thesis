@@ -1,0 +1,33 @@
+experiment:
+  id: week2-schemafree-extraction-test20-v4
+  seed: 42
+
+paths:
+  document_manifest: outputs/week2/chunking_v1/document_manifest.csv
+  chunks_jsonl: outputs/week2/chunking_v1/chunks.jsonl
+  output_dir: outputs/week2/extraction_test20_v4
+
+validation:
+  expected_corpus_reports: 988
+
+test20:
+  reports_per_collection:
+    aptnotes: 7
+    cybermonitor: 8
+    panza: 5
+  max_chunks_per_report: 40
+
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: AZURE_OPENAI_DEPLOYMENT
+
+prompt:
+  version: week2-schemafree-cti-v4-evidence-unit-citations
+
+generation:
+  temperature: 0.0
+
+run:
+  max_workers: 4
+  sdk_max_retries: 2

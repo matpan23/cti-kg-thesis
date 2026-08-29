@@ -1,0 +1,18 @@
+experiment:
+  id: week2-semantic-recursive-chunking-v1
+  seed: 42
+
+paths:
+  final_manifest: outputs/week1/expanded_dedup_v2/final_expanded_cleaned_corpus_manifest.csv
+  panza_zip_fallback: corpus/source/reports-Panza.zip
+  output_dir: outputs/week2/chunking_v1
+
+validation:
+  expected_reports: 988
+
+chunking:
+  target_chars: 1500
+  overlap_chars: 200
+  min_chars: 900
+  max_chars: 1800
+  overlap_boundary_adjustment_chars: 40

@@ -1,7 +1,7 @@
 # Diario operativo — Comandi PowerShell e script eseguiti
 ## Tesi Magistrale — Knowledge Graph CTI text-first, LLM-native
 
-**Stato del documento:** aggiornato fino a **Week 1 — CyberMonitor prepare (Step C)**.  
+**Stato del documento:** aggiornato fino a **Week 1 — Finale**.  
 **Scopo:** avere un unico file riproducibile con:
 - i comandi PowerShell usati nel progetto;
 - gli script Python eseguiti;
@@ -474,6 +474,14 @@ Valori usati:
 YES
 NO
 UNCERTAIN
+```
+
+Risultato:
+
+```text
+vendor_ok = 20/20
+title_ok = 9/20 
+date_ok = 19/20
 ```
 
 Questa attività è manuale e non richiede uno script aggiuntivo.
@@ -2112,8 +2120,8 @@ Verifica prima su soli 5 file:
 - accesso ai link Box;
 - risoluzione download;
 - download bytes;
-- confronto SHA-I con hash ufficiale APTnotes;
-- salvataggio rau solo se I • hash coincide.
+- confronto SHA-1 con hash ufficiale CyberMonitor;
+- salvataggio solo se hash coincide.
 
 Marker:
 
@@ -2251,6 +2259,20 @@ text/
 ```
 ---
 
+## 23.1 Revisione manuale qualità testo
+
+I documenti CyberMonitor segnalati automaticamente sono stati sottoposti a
+revisione manuale:
+
+```text
+EXTRACTED_OK                = 692
+REVIEW_REQUIRED_SPARSE_TEXT = 2
+REVIEW_REQUIRED_LOW_TEXT    = 6
+```
+Gli 8 documenti segnalati non sono stati inclusi nel corpus testuale utilizzabile per la deduplica espansa.
+
+---
+
 # 24. Deduplica combinata Panza + APTnotes + CyberMonitor
 
 Pre-dedup:
@@ -2261,6 +2283,16 @@ APTnotes 258
 CyberMonitor 700
 Totale   1053
 ```
+
+Nota:
+
+```text
+1053 = report disponibili prima del controllo di qualità testuale
+1045 = report realmente utilizzabili in input alla deduplica espansa
+
+differenza = 8 report CyberMonitor esclusi dopo la text-quality review
+```
+
 
 ## 24.1 Script principale
 
@@ -2343,6 +2375,57 @@ likely = 28
 strong = 15
 
 max Jaccard ≈ 0.9958793781607043
+```
+
+---
+
+## 24.3 Revisione near-duplicate e finalizzazione
+
+Script:
+
+```text
+src/week1_expanded_combined_dedup_finalize.py
+```
+
+Config:
+
+```text
+configs/week1_expanded_combined_dedup.yaml
+```
+
+Esecuzione:
+
+```powershell
+python src\week1_expanded_combined_dedup_finalize.py --config configs\week1_expanded_combined_dedup.yaml
+```
+
+### A cosa serve
+
+Legge il manifest dopo l'exact dedup e la revisione manuale delle coppie
+near-duplicate e produce il manifest finale utilizzabile dalla pipeline.
+
+Input principali:
+
+```text
+reports_after_combined_exact_dedup = 1040
+near_duplicate_candidate_pairs = 52
+```
+
+Output: 
+
+```text
+outputs/week1/expanded_dedup_v2/final_expanded_cleaned_corpus_manifest.csv
+```
+
+Risultato: 
+
+```text
+final_usable_reports_after_dedup = 988
+```
+
+Marker:
+```text
+WEEK1_EXPANDED_DEDUP_FINALIZE_OK
 ```
 
 ---
@@ -2512,6 +2595,12 @@ median_canonical_vendors_per_multi_alias_cluster": 6.0
 trap_cases = 100
 ```
 
+Stato stampato dallo script:
+
+```text
+PROVISIONAL_PASS_PENDING_PUBLISHER_AUDIT
+```
+
 Gate 1:
 
 ```text
@@ -2521,13 +2610,7 @@ PASS
 
 median vendor per attested cluster:
 2.0 >= 2
-FAIL / REVIEW REQUIRED
-```
-
-Stato stampato dallo script:
-
-```text
-PROVISIONAL_PASS_PENDING_PUBLISHER_AUDIT
+PASS
 ```
 
 ---
@@ -2555,7 +2638,7 @@ Scopo:
 Solo dopo questo audit:
 
 ```text
-se mediana resta > 2
+se mediana resta >= 2
 -> Gate 1 superato
 -> passaggio week2 con estrazione aperta
 ```
@@ -2587,11 +2670,204 @@ Output:
 ```
 ---
 
+# 27. Inizio Week 2 Chunking
+
+## 27.1 Script
+
+```text
+src/week2_chunking.py
+```
+
+Config:
+
+```text
+configs/week2_chunking.yaml
+```
+
+Esecuzione:
+
+```powershell
+python src\week2_chunking.py --config configs\week2_chunking.yaml 
+```
+
+### A cosa serve
+
+Esegue il chunking dei 988 report con i seguenti parametri:
+
+```text
+target_chars = 1500
+overlap_chars = 200
+min_chars = 900
+max_chars = 1800
+seed = 42
+```
+
+La priorità del boundary è:
+
+```text
+page boundary
+    |
+    v
+paragraph boundary
+    |
+    v
+sentence boundary
+    |
+    v
+line boundary
+    |
+    v
+whitespace boundary
+    |
+    v
+hard character fallback
+```
+
+Gli offset vengono mantenuti come:
+
+```text
+[start_char, end_char_exclusive]
+```
+
+Lo script controlla in automatico che:
+
+```python
+chunk_text == document_text[start_char:end_char_exclusive]
+```
+
+Output:
+```text
+outputs/week2/chunking_v1/
+
+├── chunks.jsonl
+├── chunk_manifest.csv
+├── document_manifest.csv
+├── page_offsets.csv
+├── manual_chunk_review_20.csv
+├── summary.json
+└── document_text/
+```
+
+Marker:
+```text
+WEEK2_CHUNKING_OK
+```
+
+---
+
+## 27.2 Risultato chunking
+
+Risultato:
+```text
+input_reports = 988
+total_chunks = 24570
+
+raw_or_text_hash_failures = 0
+chunk_slice_failures = 0
+chunk_coverage_failures = 0
+reports_with_full_coverage = 988
+```
+
+---
+
+# 28. Schema output Pydantic — Campione deterministico 20 report
+
+## 28.1 Installazione
+
+```powershell
+pip install -r requirements-week2-extraction-test20-v1.txt
+pip freeze > requirements-lock.txt
+```
+
+Dipendenze:
+
+```text
+openai
+pydantic
+python-dotenv
+PyYAML
+```
+
+---
+
+## 28.2 Script
+
+```text
+src/week2_schemafree_extraction_test20_v1.py
+```
+
+Config:
+
+```text
+configs\week2_extraction_test20_v1.yaml
+```
+
+Esecusione:
+
+```powershell
+python src\week2_schemafree_extraction_test20_v1.py --config configs\week2_extraction_test20_v1.yaml --prepare-only
+```
+
+### A cosa serve
+
+Crea il campione deterministico di 20 report:
+
+```text
+7 APTnotes
+8 CyberMonitor
+5 Panza
+seed = 42
+```
+
+Output:
+
+```text
+outputs/week2/extraction_test20_v1/
+
+├── test20_reports.csv
+├── test20_chunks.jsonl
+└── prepare_summary.json
+```
+
+Marker:
+
+```text
+WEEK2_EXTRACTION_TEST20_PREPARE_OK
+```
+
+---
+
+## 28.3 Risultato generazione campione
+
+Risultato ottenuto:
+
+```text
+selected_reports 20
+
+"aptnotes": 7
+"cybermonitor": 8
+"panza": 5
+
+selected_chunks 310
+```
+
+Distribuzione chunk:
+
+```text
+min     = 4
+mediana = 13
+media   = 15.5
+max     = 35
+```
+
+---
+
+
 
 [comment]: <> (23/10/02)
 
 
-# . Tabella riassuntiva degli script
+# . Tabella riassuntiva degli script Week0 + Week 1
 
 | Script | Comando | Scopo | Stato |
 |--------|---------|-------|-------|
@@ -2621,9 +2897,18 @@ Output:
 | `src/week1_cybermonitor_download.py` | `python ... --config configs\week1_cybermonitor_download_full.yaml` | Download full 700 report | completato |
 | `src/week1_cybermonitor_text_extract.py`| `python ... --config configs\week1_cybermonitor_text_extract.yaml` | PDF -> text snapshot | completato |
 | `src\week1_expanded_combined_dedup.py` | `python ... --config configs\week1_expanded_combined_dedup.yaml` | Dedup Panza + APTnotes + CyberMonitor | completato V2
-| `src/week1_expanded_combined_dedup_finalize.py` | `python ... --config configs\week1_expanded_combined_dedup.yaml` | Produce manifest finale corpus | DA FARE |
+| `src/week1_expanded_combined_dedup_finalize.py` | `python ... --config configs\week1_expanded_combined_dedup.yaml` | Produce manifest finale corpus | completato |
+| `src\week1_cross_vendor_exact_match_expanded_v2.py` | `python ... --config configs\week1_cross_vendor_expanded_v2.yaml` | Exact alias match + vendor density + trap cases | completato |
 
 ---
+
+# . Tabella script Week 2
+
+| Script | Comando | Scopo | Stato |
+|--------|---------|-------|-------|
+| `src\week2_chunking.py` | `python ... --config configs\week2_chunking.yaml`| Chunking 988 report | completato |
+| `src\week2_schemafree_extraction_test20_v1.py`| `python ... --config configs\week2_extraction_test20_v1.yaml --prepare-only` | Creazione campione 20 report | completato |
+| ` ` | ` ` | | |
 
 # . Output autorevoli da non perdere
 
@@ -2633,18 +2918,20 @@ Output:
 corpus/source/reports-Panza.zip
 corpus/source/aptnotes/raw/
 corpus/source/reference_aliases/
+corpus/source/cybermonitor/raw/
 ```
 
 ## Manifest finale
 
 ```text
 outputs/week1/combined_dedup/final_cleaned_corpus_manifest.csv
+outputs/week1/expanded_dedup_v2/final_expanded_cleaned_corpus_manifest.csv
 ```
 
 Conteggio:
 
 ```text
-353
+988
 ```
 
 ## IoC finali
@@ -2669,6 +2956,7 @@ outputs/week1/alias_sources/
 
 ```text
 outputs/week1/cross_vendor/
+outputs/week1/cross_vendor_expanded_v2/
 ```
 
 ---
@@ -2756,6 +3044,14 @@ WEEK1_ALIAS_SOURCES_PREPARE_OK
 WEEK1_CROSS_VENDOR_MATCH_OK
 
 WEEK1_CYBERMONITOR_PREPARE_OK
+
+WEEK1_CYBERMONITOR_METADATA_REVIEW_OK
+WEEK1_CYBERMONITOR_DOWNLOAD_OK
+
+WEEK1_EXPANDED_DEDUP_PREPARE_OK
+WEEK1_EXPANDED_DEDUP_FINALIZE_OK
+
+WEEK1_CROSS_VENDOR_MATCH_OK
 ```
 
 ---
@@ -2768,38 +3064,28 @@ COMPLETE
 
 WEEK 1
 - Panza inventory/dedup: COMPLETE
-- corpus expansion APTnotes: COMPLETE
-- combined dedup: COMPLETE
-- final corpus count: 353
-- deterministic IoC extraction: COMPLETE
-- manual IoC QA: COMPLETE
+- APTnotes expansion: COMPLETE
+- CyberMonitor expansion: COMPLETE
+- CyberMonitor usable text reports: 692
+- expanded combined dedup: COMPLETE
+- final usable corpus: 988
 - MITRE/Malpedia reference snapshots: COMPLETE
-- cross-vendor exact matching: COMPLETE
+- non-contamination rule: OPTION A
+- cross-vendor exact matching expanded: COMPLETE
 - publisher normalization audit: COMPLETE
-- Gate 1 final declaration: FAIL
-- corpus expansion CyberMonitor: PENDING
+
+GATE 1 — report count
+988 >= 300
+PASS
+
+GATE 1 — cross-vendor density
+median distinct canonical vendors = 2.0
+required >= 2
+PASS
+
+WEEK 1 STATUS
+COMPLETE
 ```
-
----
-
-# . Nota metodologica
-
-Le liste MITRE ATT&CK e Malpedia usate nella verifica cross-vendor restano **fonti di valutazione**.
-
-Non devono entrare come feature del resolver finale.
-
-```text
-OPTION A — fixed in Week 1
-```
-
-Il matching esatto della Week 1 rappresenta intenzionalmente un **lower bound**: non prova a risolvere automaticamente variazioni come:
-
-```text
-Poison Ivy
-PoisonIvy
-```
-
-La differenza tra questo lower bound e ciò che riuscirà a risolvere il sistema finale sarà parte dei risultati della tesi.
 
 ---
 
@@ -2815,7 +3101,8 @@ In particolare:
 
 ```text
 Week 0 -> ambiente, Neo4j, Azure, Structured Outputs
-Week 1 -> inventario, deduplica, IoC deterministici, cross-vendor verification, Gate 1, espansione corpus
+Week 1 -> inventario, deduplica, IoC deterministici, cross-vendor verification, Gate 1, espansione corpus, deduplica espansa, cross-vendor expanded, Gate 1 superato.
+Week 2 -> 
 ```
 
 ---

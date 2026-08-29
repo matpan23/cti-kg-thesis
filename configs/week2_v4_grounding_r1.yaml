@@ -1,0 +1,8 @@
+experiment:
+  id: week2-schemafree-extraction-test20-v4-grounding-r1
+  validator_version: v4-grounding-r1
+
+paths:
+  test20_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  raw_chunk_extractions: outputs/week2/extraction_test20_v4/raw_chunk_extractions.jsonl
+  output_dir: outputs/week2/extraction_test20_v4_grounding_r1

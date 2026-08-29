@@ -1,0 +1,28 @@
+experiment:
+  id: week2-manual-semantic-qa-r1
+  seed: 42
+
+paths:
+  r1_dir: outputs/week2/extraction_test20_v4_grounding_r1
+  test20_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  output_dir: outputs/week2/manual_semantic_qa_r1
+
+sample:
+  items_per_kind:
+    entity: 20
+    event: 15
+    relation: 25
+
+  entity_priority:
+    recovered: 4
+    gapped: 4
+    recovered_and_gapped: 2
+
+  event_priority:
+    recovered: 3
+    gapped: 3
+    recovered_and_gapped: 1
+
+  relation_priority:
+    gapped: 10
+    order_canonicalized: 1
