@@ -1,0 +1,13 @@
+experiment:
+  id: week2-v5-2-grounding-r1-full-corpus
+  source_run: week2-schemafree-extraction-full-v5-2
+paths:
+  raw_extractions: outputs/week2/extraction_full_v5_2/raw_chunk_extractions.jsonl
+  challenge_chunks: outputs/week2/chunking_v1/chunks.jsonl
+  output_dir: outputs/week2/extraction_full_v5_2_grounding_r1
+grounding:
+  max_adjacent_mention_expansion_units: 1
+  max_assertion_endpoint_closure_extra_units: 2
+frozen_scale_policy:
+  automatic_valid_empty_recovery: false
+  R2_indiscriminate_second_pass: false

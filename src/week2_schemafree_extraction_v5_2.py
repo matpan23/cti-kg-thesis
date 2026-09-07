@@ -617,37 +617,174 @@ def main():
     prompt_hash = sha256_text(SYSTEM_PROMPT_V52)
     workers = 1 if len(chunks) == 1 else int(cfg["run"]["max_workers"])
 
-    results = []
-    done = usable = bad = 0
+    # SAFE full-corpus execution:
+    # - create output directory BEFORE Azure calls;
+    # - append every completed chunk result to a durable JSONL checkpoint;
+    # - on restart, load/deduplicate checkpoint rows and call Azure only for missing chunks;
+    # - keep the original final output format unchanged.
+    out = Path(cfg["paths"]["output_dir"])
+    out.mkdir(parents=True, exist_ok=True)
+    checkpoint_path = out / "checkpoint_results.jsonl"
+    checkpoint_state_path = out / "checkpoint_state.json"
 
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        futures = [
-            pool.submit(call_one, c, cfg, endpoint, key, deployment, prompt_hash)
-            for c in chunks
-        ]
-        for future in as_completed(futures):
-            r = future.result()
-            results.append(r)
-            done += 1
-            if r["status"] in {"VALID", "VALID_WITH_REJECTIONS", "VALID_EMPTY"}:
-                usable += 1
-            else:
-                bad += 1
-            if done % 10 == 0 or done == len(chunks):
-                print(
-                    f"[{done:04d}/{len(chunks):04d}] chunks completed; "
-                    f"usable={usable}; invalid_or_failed={bad}"
-                )
+    def result_chunk_id(r):
+        if r.get("raw") is not None:
+            return str(r["raw"]["chunk_id"])
+        failure = r.get("failure") or {}
+        return str(failure.get("chunk_id", ""))
+
+    def checkpoint_load_dedup(path):
+        if not path.exists():
+            return []
+
+        loaded = []
+        bad_lines = 0
+        with path.open("r", encoding="utf-8-sig") as f:
+            for lineno, line in enumerate(f, start=1):
+                if not line.strip():
+                    continue
+                try:
+                    loaded.append(json.loads(line))
+                except json.JSONDecodeError:
+                    bad_lines += 1
+                    print(
+                        f"WARNING: ignoring malformed checkpoint line {lineno}; "
+                        "checkpoint will be rewritten with valid rows only."
+                    )
+
+        latest = {}
+        order = []
+        for r in loaded:
+            cid = result_chunk_id(r)
+            if not cid:
+                raise RuntimeError("Checkpoint row without chunk_id")
+            if cid not in latest:
+                order.append(cid)
+            latest[cid] = r
+
+        deduped = [latest[cid] for cid in order]
+
+        tmp = path.with_suffix(path.suffix + ".tmp")
+        with tmp.open("w", encoding="utf-8", newline="\n") as f:
+            for r in deduped:
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+            f.flush()
+            os.fsync(f.fileno())
+        tmp.replace(path)
+
+        if bad_lines:
+            print(f"CHECKPOINT_REPAIRED: malformed_lines_removed={bad_lines}")
+        return deduped
+
+    results = checkpoint_load_dedup(checkpoint_path)
+    checkpoint_ids = {result_chunk_id(r) for r in results}
+
+    input_ids = [str(c["chunk_id"]) for c in chunks]
+    if len(input_ids) != len(set(input_ids)):
+        raise RuntimeError("Duplicate chunk_id in input chunks")
+
+    unknown_checkpoint_ids = checkpoint_ids - set(input_ids)
+    if unknown_checkpoint_ids:
+        raise RuntimeError(
+            "Checkpoint contains chunk IDs outside current input/config scope: "
+            + ", ".join(sorted(unknown_checkpoint_ids)[:10])
+        )
+
+    pending_chunks = [c for c in chunks if str(c["chunk_id"]) not in checkpoint_ids]
+
+    done = len(results)
+    usable = sum(
+        1 for r in results
+        if r["status"] in {"VALID", "VALID_WITH_REJECTIONS", "VALID_EMPTY"}
+    )
+    bad = done - usable
+    api_calls_this_process = 0
+
+    print(
+        f"SAFE_RESUME_STATE: checkpoint_loaded={done}; "
+        f"pending={len(pending_chunks)}; total={len(chunks)}"
+    )
+
+    checkpoint_state_path.write_text(
+        json.dumps(
+            {
+                "status": "RUNNING",
+                "chunks_total": len(chunks),
+                "checkpoint_loaded": done,
+                "pending_at_process_start": len(pending_chunks),
+                "api_calls_this_process": 0,
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
+    with checkpoint_path.open("a", encoding="utf-8", newline="\n") as checkpoint_f:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futures = [
+                pool.submit(call_one, c, cfg, endpoint, key, deployment, prompt_hash)
+                for c in pending_chunks
+            ]
+            for future in as_completed(futures):
+                r = future.result()
+
+                checkpoint_f.write(json.dumps(r, ensure_ascii=False) + "\n")
+                checkpoint_f.flush()
+                os.fsync(checkpoint_f.fileno())
+
+                results.append(r)
+                done += 1
+                api_calls_this_process += int(r.get("api", 0))
+
+                if r["status"] in {"VALID", "VALID_WITH_REJECTIONS", "VALID_EMPTY"}:
+                    usable += 1
+                else:
+                    bad += 1
+
+                if done % 10 == 0 or done == len(chunks):
+                    print(
+                        f"[{done:04d}/{len(chunks):04d}] chunks completed; "
+                        f"usable={usable}; invalid_or_failed={bad}; "
+                        f"api_calls_this_process={api_calls_this_process}"
+                    )
 
     def keyfun(r):
         if r["raw"] is not None:
-            return (r["raw"]["report_id"], int(r["raw"]["chunk_index"] or 0))
-        return (r["failure"]["report_id"], r["failure"]["chunk_id"])
+            report_id = str(r["raw"]["report_id"])
+            chunk_id = str(r["raw"]["chunk_id"])
+            raw_index = r["raw"].get("chunk_index")
+        else:
+            report_id = str(r["failure"]["report_id"])
+            chunk_id = str(r["failure"]["chunk_id"])
+            raw_index = None
+
+        try:
+            idx = int(raw_index) if raw_index not in (None, "") else int(chunk_id.rsplit("chunk-", 1)[1])
+        except (ValueError, TypeError, IndexError):
+            idx = 10**12
+
+        return (report_id, idx, chunk_id)
 
     results.sort(key=keyfun)
 
-    out = Path(cfg["paths"]["output_dir"])
-    out.mkdir(parents=True, exist_ok=True)
+    checkpoint_state_path.write_text(
+        json.dumps(
+            {
+                "status": "ALL_CHUNKS_COMPLETED_IN_MEMORY_AND_CHECKPOINT",
+                "chunks_total": len(chunks),
+                "checkpoint_loaded_at_process_start": len(checkpoint_ids),
+                "api_calls_this_process": api_calls_this_process,
+                "results_available": len(results),
+                "usable": usable,
+                "invalid_or_failed": bad,
+                "checkpoint_path": str(checkpoint_path),
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
 
     raws = [r["raw"] for r in results if r["raw"] is not None]
     entities = [x for r in results for x in r["localized"]["entities"]]

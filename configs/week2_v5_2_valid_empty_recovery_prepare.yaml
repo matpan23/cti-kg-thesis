@@ -1,0 +1,10 @@
+experiment:
+  id: week2-v5-2-valid-empty-recovery-prepare
+
+paths:
+  human_confirmed_audit: outputs/week2/test20_v5_2_r1_problem_audit/test20_problem_chunks_47_human_confirmed.csv
+  test20_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  output_dir: outputs/week2/test20_v5_2_valid_empty_recovery
+
+targeting:
+  expected_target_count: 29

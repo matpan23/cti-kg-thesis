@@ -1,0 +1,26 @@
+experiment:
+  id: week2-schemafree-extraction-full-v5-2
+  seed: 42
+  scope: FULL_CORPUS_24570
+paths:
+  input_chunks: outputs/week2/chunking_v1/chunks.jsonl
+  output_dir: outputs/week2/extraction_full_v5_2
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: AZURE_OPENAI_DEPLOYMENT
+prompt:
+  version: week2-schemafree-cti-v5-2-multiline-mentions
+generation:
+  temperature: 0.0
+run:
+  max_workers: 4
+  sdk_max_retries: 2
+frozen_scale_policy:
+  authoritative_baseline: V5.2 extraction + Grounding R1
+  automatic_valid_empty_recovery: false
+  R2_indiscriminate_second_pass: false
+  R2_human_guided_diagnostic_only: true
+  schema_free_semantic_categories: true
+  no_fuzzy_grounding: true
+  no_spelling_repair: true

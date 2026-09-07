@@ -1,0 +1,10 @@
+experiment:
+  id: week2-v5-2-full-corpus-scale-config-freeze
+
+paths:
+  full_chunks: outputs/week2/chunking_v1/chunks.jsonl
+  chunking_summary: outputs/week2/chunking_v1/summary.json
+  authoritative_test20_summary: outputs/week2/extraction_test20_v5_2_authoritative_combined/authoritative_combined_test20_summary.json
+  negative_control_safety_summary: outputs/week2/extraction_test20_v5_2_recovery_negative_control_safety/negative_control_safety_summary.json
+  test20_v5_2_raw_summary: outputs/week2/extraction_test20_v5_2/run_summary.json
+  output_dir: outputs/week2/full_corpus_v5_2_scale_freeze

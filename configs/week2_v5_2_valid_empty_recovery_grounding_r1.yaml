@@ -1,0 +1,12 @@
+experiment:
+  id: week2-v5-2-grounding-r1-valid-empty-recovery
+  source_run: week2-schemafree-extraction-test20-v5-2-valid-empty-recovery-r1
+
+paths:
+  raw_extractions: outputs/week2/extraction_test20_v5_2_valid_empty_recovery/raw_chunk_extractions.jsonl
+  challenge_chunks: outputs/week2/test20_v5_2_valid_empty_recovery/recovery_chunks.jsonl
+  output_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_grounding_r1
+
+grounding:
+  max_adjacent_mention_expansion_units: 1
+  max_assertion_endpoint_closure_extra_units: 2

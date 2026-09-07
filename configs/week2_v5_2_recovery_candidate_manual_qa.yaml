@@ -1,0 +1,10 @@
+experiment:
+  id: week2-v5-2-recovery-candidate-manual-qa
+  seed: 42
+
+paths:
+  r2_grounding_r1: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_r2_grounding_r1
+  r3_hard_grounding_r1: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_r3_hard_smoke_grounding_r1
+  r3_1_title_grounding_r1: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_r3_1_title_verbatim_smoke_grounding_r1
+  recovery_chunks: outputs/week2/test20_v5_2_valid_empty_recovery/recovery_chunks.jsonl
+  output_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_candidate_qa

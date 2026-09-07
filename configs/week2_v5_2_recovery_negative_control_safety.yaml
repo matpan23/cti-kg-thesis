@@ -1,0 +1,9 @@
+experiment:
+  id: week2-v5-2-recovery-negative-control-safety-freeze
+
+paths:
+  raw_recovery_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_r2_negative_control_9
+  grounding_r1_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_r2_negative_control_9_grounding_r1
+  negative_control_chunks: outputs/week2/test20_v5_2_recovery_negative_control/negative_control_valid_empty_9.jsonl
+  negative_control_manifest: outputs/week2/test20_v5_2_recovery_negative_control/negative_control_valid_empty_9_manifest.csv
+  output_dir: outputs/week2/extraction_test20_v5_2_recovery_negative_control_safety

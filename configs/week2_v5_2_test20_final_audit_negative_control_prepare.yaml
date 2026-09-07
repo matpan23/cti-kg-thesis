@@ -1,0 +1,9 @@
+experiment:
+  id: week2-v5-2-test20-final-audit-negative-control-prepare
+
+paths:
+  authoritative_combined_dir: outputs/week2/extraction_test20_v5_2_authoritative_combined
+  authoritative_policy_dir: outputs/week2/extraction_test20_v5_2_authoritative_recovery_policy
+  test20_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  problem_audit_search_root: outputs/week2
+  output_dir: outputs/week2/test20_v5_2_recovery_negative_control

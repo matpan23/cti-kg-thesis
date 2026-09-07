@@ -1,0 +1,7 @@
+experiment:
+  id: week2-v5-2-test20-authoritative-recovery-policy-freeze
+
+paths:
+  candidate_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_candidate_qa
+  human_confirmed_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_human_confirmed
+  output_dir: outputs/week2/extraction_test20_v5_2_authoritative_recovery_policy

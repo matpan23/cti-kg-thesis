@@ -1,0 +1,23 @@
+﻿experiment:
+  id: week2-schemafree-extraction-test20-v5-2-valid-empty-recovery-r1
+  seed: 42
+  scope: HUMAN_CONFIRMED_VALID_EMPTY_RECOVERY_29
+
+paths:
+  input_chunks: outputs/week2/test20_v5_2_valid_empty_recovery/recovery_smoke_strong.jsonl
+  output_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_smoke_strong
+
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: AZURE_OPENAI_DEPLOYMENT
+
+prompt:
+  version: week2-schemafree-cti-v5-2-valid-empty-recovery-r1
+
+generation:
+  temperature: 0.0
+
+run:
+  max_workers: 4
+  sdk_max_retries: 2

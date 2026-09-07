@@ -69,3 +69,5 @@ outputs/week1/**/review_files/
 outputs/week1/iocs/ioc_matches.csv
 outputs/week1/cross_vendor/alias_matches.csv
 outputs/week1/cross_vendor_expanded_v2/alias_matches.csv
+# Local script backups
+*.bak

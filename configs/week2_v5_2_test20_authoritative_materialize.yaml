@@ -1,0 +1,9 @@
+experiment:
+  id: week2-v5-2-test20-authoritative-combined-materialize
+
+paths:
+  baseline_grounding_r1_dir: outputs/week2/extraction_test20_v5_2_grounding_r1
+  candidate_recovery_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_candidate_qa
+  authoritative_policy_dir: outputs/week2/extraction_test20_v5_2_authoritative_recovery_policy
+  test20_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  output_dir: outputs/week2/extraction_test20_v5_2_authoritative_combined

@@ -1,0 +1,9 @@
+experiment:
+  id: week2-v5-2-recovery-human-confirmed-freeze
+
+paths:
+  candidate_manual_qa: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_candidate_qa/manual_recovery_semantic_qa_100.csv
+  candidate_residual_review: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_candidate_qa/manual_residual_valid_empty_review_3.csv
+  human_confirmed_qa_patch: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_candidate_qa/manual_recovery_semantic_qa_100_HUMAN_CONFIRMED.csv
+  human_confirmed_residual_patch: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_candidate_qa/manual_residual_valid_empty_review_3_HUMAN_CONFIRMED.csv
+  output_dir: outputs/week2/extraction_test20_v5_2_valid_empty_recovery_human_confirmed

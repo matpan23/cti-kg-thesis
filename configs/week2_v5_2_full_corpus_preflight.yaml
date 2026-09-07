@@ -1,0 +1,15 @@
+experiment:
+  id: week2-v5-2-full-corpus-zero-azure-preflight
+
+paths:
+  full_chunks: outputs/week2/chunking_v1/chunks.jsonl
+  chunking_summary: outputs/week2/chunking_v1/summary.json
+  scale_freeze_summary: outputs/week2/full_corpus_v5_2_scale_freeze/full_corpus_v5_2_scale_freeze_summary.json
+
+  frozen_extraction_source: outputs/week2/full_corpus_v5_2_scale_freeze/week2_extraction_full_v5_2_FROZEN.yaml
+  frozen_grounding_source: outputs/week2/full_corpus_v5_2_scale_freeze/week2_v5_2_grounding_r1_full_corpus_FROZEN.yaml
+
+  frozen_extraction_config: configs/week2_extraction_full_v5_2_FROZEN.yaml
+  frozen_grounding_config: configs/week2_v5_2_grounding_r1_full_corpus_FROZEN.yaml
+
+  output_dir: outputs/week2/full_corpus_v5_2_preflight
