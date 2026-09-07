@@ -1,0 +1,266 @@
+{
+  "status": "PASS",
+  "experiment_id": "week3-evidence-graph-v1",
+  "schema_version": "week3-evidence-graph-v1",
+  "node_counts": {
+    "Report": 988,
+    "Chunk": 24570,
+    "EvidenceSpan": 368902,
+    "EntityMention": 256960,
+    "EventMention": 66856,
+    "RelationAssertion": 87850
+  },
+  "relationship_counts": {
+    "HAS_CHUNK": 24570,
+    "HAS_EVIDENCE_SPAN": 386132,
+    "HAS_ENTITY_MENTION": 256960,
+    "HAS_EVENT_MENTION": 66856,
+    "HAS_ASSERTION": 87850,
+    "SUBJECT": 87850,
+    "OBJECT": 87850,
+    "EVIDENCED_BY": 411666
+  },
+  "constraints": [
+    {
+      "name": "chunk_id_unique",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Chunk"
+      ],
+      "properties": [
+        "chunk_id"
+      ],
+      "ownedIndex": "chunk_id_unique"
+    },
+    {
+      "name": "entity_mention_id_unique",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "EntityMention"
+      ],
+      "properties": [
+        "mention_id"
+      ],
+      "ownedIndex": "entity_mention_id_unique"
+    },
+    {
+      "name": "event_mention_id_unique",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "EventMention"
+      ],
+      "properties": [
+        "mention_id"
+      ],
+      "ownedIndex": "event_mention_id_unique"
+    },
+    {
+      "name": "evidence_span_id_unique",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "EvidenceSpan"
+      ],
+      "properties": [
+        "span_id"
+      ],
+      "ownedIndex": "evidence_span_id_unique"
+    },
+    {
+      "name": "relation_assertion_id_unique",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "RelationAssertion"
+      ],
+      "properties": [
+        "assertion_id"
+      ],
+      "ownedIndex": "relation_assertion_id_unique"
+    },
+    {
+      "name": "report_id_unique",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Report"
+      ],
+      "properties": [
+        "report_id"
+      ],
+      "ownedIndex": "report_id_unique"
+    }
+  ],
+  "indexes": [
+    {
+      "name": "assertion_kind_idx",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "RelationAssertion"
+      ],
+      "properties": [
+        "assertion_kind"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "assertion_predicate_idx",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "RelationAssertion"
+      ],
+      "properties": [
+        "predicate"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "chunk_id_unique",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Chunk"
+      ],
+      "properties": [
+        "chunk_id"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "entity_mention_id_unique",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "EntityMention"
+      ],
+      "properties": [
+        "mention_id"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "entity_semantic_type_idx",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "EntityMention"
+      ],
+      "properties": [
+        "semantic_type"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "event_mention_id_unique",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "EventMention"
+      ],
+      "properties": [
+        "mention_id"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "event_type_idx",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "EventMention"
+      ],
+      "properties": [
+        "event_type"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "evidence_span_id_unique",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "EvidenceSpan"
+      ],
+      "properties": [
+        "span_id"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "index_1b9dcc97",
+      "type": "LOOKUP",
+      "entityType": "RELATIONSHIP",
+      "labelsOrTypes": null,
+      "properties": null,
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "index_460996c0",
+      "type": "LOOKUP",
+      "entityType": "NODE",
+      "labelsOrTypes": null,
+      "properties": null,
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "relation_assertion_id_unique",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "RelationAssertion"
+      ],
+      "properties": [
+        "assertion_id"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "report_collection_idx",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Report"
+      ],
+      "properties": [
+        "collection"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    },
+    {
+      "name": "report_id_unique",
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Report"
+      ],
+      "properties": [
+        "report_id"
+      ],
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    }
+  ],
+  "indexes_all_online": true,
+  "gate2_status": "PASS",
+  "gate2_assertion_evidence_coverage_percent": 100.0,
+  "azure_calls_made": 0,
+  "graph_writes_made": 0,
+  "problems": []
+}

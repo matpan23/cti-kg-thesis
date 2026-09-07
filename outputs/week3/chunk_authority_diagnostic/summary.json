@@ -1,0 +1,65 @@
+{
+  "chunks_jsonl_sha256_actual": "38a06fc4d308eccd06f6fee84bf538a6ca44cbbb53279a1f4db17c37c7944d63",
+  "chunks_jsonl_sha256_expected": "38a06fc4d308eccd06f6fee84bf538a6ca44cbbb53279a1f4db17c37c7944d63",
+  "chunks_jsonl_frozen_match": true,
+  "chunks_loaded": 24570,
+  "document_snapshot": {
+    "missing_count": 1,
+    "missing_reports": [
+      "CM:a4f055f4aa7f38e5a81e9d28e6a1d929d2f6842a"
+    ],
+    "hash_mode_counts": {
+      "LF_NORMALIZED_MATCH": 972,
+      "NO_MODE_MATCH": 15
+    },
+    "unresolved_hash_mismatch_count": 15,
+    "unresolved_hash_mismatch_reports_sample": [
+      "AN:05f1beceab73155d552a5ee919aebc4c8e92c609",
+      "AN:c7d0387067ba747e3a3d9b43b7349d7888bf574e",
+      "AN:e7c914466713e7e74fcc1338398a1340464e63bc",
+      "CM:036b1154d4cc2de08dc647eb743c6b4c9d860902",
+      "CM:1d72a50b38ee4b5f57684726cef957f61ae6d2f2",
+      "CM:2a38d54d1d345d079325d3180c5f0eb8f5d60f8a",
+      "CM:51bb16ba51be3c144ac9e09a68732cbe0bb785d5",
+      "CM:5c4415913a16a0331600816bb4cf8a1954e743dd",
+      "CM:9035c1a0e8ec5b4eb632c0feb39a86600dce7d26",
+      "CM:92f526d9a5e14080fdbec90ba2385617bbf19a10",
+      "CM:9767abff87b137695ab8481729ed7130499a0c80",
+      "CM:b1e45b08bfa1db986e1e643291d250a0cda1988c",
+      "CM:d246e3075bbd31f04b2a6efb53ad7d9e9faa0e96",
+      "CM:d24ff42b2d02ba406d46f3912f1f7bd2d38b6113",
+      "CM:e820638a0c4690636ebac596e0bbc040308aa040"
+    ]
+  },
+  "entity_mentions": {
+    "total": 256960,
+    "status_counts": {
+      "PASS": 256960
+    },
+    "failure_examples": []
+  },
+  "event_mentions": {
+    "total": 66856,
+    "status_counts": {
+      "PASS": 66856
+    },
+    "failure_examples": []
+  },
+  "entity_relations": {
+    "total": 32079,
+    "status_counts": {
+      "PASS": 32079
+    },
+    "failure_examples": []
+  },
+  "event_arguments": {
+    "total": 55771,
+    "status_counts": {
+      "PASS": 55771
+    },
+    "failure_examples": []
+  },
+  "assertions_total": 87850,
+  "assertion_chunk_evidence_failures": 0,
+  "gate2_input_evidence_ready": true
+}

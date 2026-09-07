@@ -1,0 +1,47 @@
+﻿experiment:
+  id: week3-evidence-graph-v1
+  seed: 42
+  schema_version: week3-evidence-graph-v1
+
+inputs:
+  document_manifest: outputs/week2/chunking_v1/document_manifest.csv
+  chunks_jsonl: outputs/week2/chunking_v1/chunks.jsonl
+  chunk_validation: outputs/week2/extraction_full_v5_2_grounding_r1/chunk_validation.csv
+  entity_mentions: outputs/week2/extraction_full_v5_2_grounding_r1/entity_mentions.csv
+  event_mentions: outputs/week2/extraction_full_v5_2_grounding_r1/event_mentions.csv
+  entity_relations: outputs/week2/extraction_full_v5_2_grounding_r1/entity_relations.csv
+  event_arguments: outputs/week2/extraction_full_v5_2_grounding_r1/event_arguments.csv
+  extraction_failures: outputs/week2/extraction_full_v5_2/failures.csv
+  extraction_summary: outputs/week2/extraction_full_v5_2/run_summary.json
+  grounding_summary: outputs/week2/extraction_full_v5_2_grounding_r1/summary.json
+  grounding_freeze_receipt: outputs/week2/extraction_full_v5_2_grounding_r1/freeze_receipt.json
+  grounding_artifact_manifest: outputs/week2/extraction_full_v5_2_grounding_r1/artifact_hashes_sha256.csv
+
+expected:
+  reports: 988
+  chunks: 24570
+  grounded_chunks: 24536
+  upstream_failures: 34
+  entity_mentions: 256960
+  event_mentions: 66856
+  entity_relations: 32079
+  event_arguments: 55771
+  accepted_items: 411666
+  assertions_total: 87850
+  chunks_jsonl_sha256: 38a06fc4d308eccd06f6fee84bf538a6ca44cbbb53279a1f4db17c37c7944d63
+  grounding_manifest_sha256: 29c9c884d3f1387f359a04b2095ade7c1b442c63ad29d15c7029747e07e9caa9
+
+neo4j:
+  uri_env: NEO4J_URI
+  user_env: NEO4J_USER
+  password_env: NEO4J_PASSWORD
+  database: neo4j
+  batch_size: 1000
+
+outputs:
+  directory: outputs/week3/evidence_graph_v1
+
+graph:
+  report_text_authority: RECONSTRUCTED_FROM_FROZEN_CHUNKS
+  evidence_text_authority: FROZEN_CHUNK_SLICE
+

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "experiment_id": "week3-evidence-graph-v1",
+  "schema_version": "week3-evidence-graph-v1",
+  "gate": "GATE_2_EVIDENCE_PROVENANCE",
+  "assertion_evidence_coverage": 1.0,
+  "assertion_evidence_coverage_percent": 100.0,
+  "checks": {
+    "reports": 988,
+    "chunks": 24570,
+    "entity_mentions": 256960,
+    "event_mentions": 66856,
+    "assertions": 87850,
+    "entity_relations": 32079,
+    "event_arguments": 55771,
+    "assertions_with_exactly_one_source_chunk": 87850,
+    "assertions_with_exactly_one_subject": 87850,
+    "assertions_with_exactly_one_object": 87850,
+    "assertions_with_exactly_one_evidence_span": 87850,
+    "assertions_with_complete_provenance_path": 87850,
+    "assertions_with_exact_chunk_slice_evidence": 87850,
+    "entity_relations_with_correct_endpoint_types": 32079,
+    "event_arguments_with_correct_endpoint_types": 55771,
+    "accepted_items_with_exactly_one_evidence": 411666,
+    "evidenced_by_relationships": 411666,
+    "chunks_grounded": 24536,
+    "chunks_failed_upstream": 34,
+    "failed_upstream_with_no_accepted_items": 34
+  },
+  "problems": [],
+  "azure_calls_made": 0,
+  "graph_writes_made": 0
+}

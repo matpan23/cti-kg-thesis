@@ -1,0 +1,47 @@
+{
+  "status": "WEEK3_EVIDENCE_GRAPH_LOAD_OK",
+  "experiment_id": "week3-evidence-graph-v1",
+  "schema_version": "week3-evidence-graph-v1",
+  "scope": "full",
+  "selected_reports": 988,
+  "input_counts_selected": {
+    "reports": 988,
+    "chunks": 24570,
+    "entity_mentions": 256960,
+    "event_mentions": 66856,
+    "entity_relations": 32079,
+    "event_arguments": 55771,
+    "assertions_total": 87850,
+    "evidence_spans_unique": 368902,
+    "chunk_evidence_span_pairs_unique": 386132
+  },
+  "neo4j_counts_after_load": {
+    "Report": 988,
+    "Chunk": 24570,
+    "EvidenceSpan": 368902,
+    "EntityMention": 256960,
+    "EventMention": 66856,
+    "RelationAssertion": 87850
+  },
+  "neo4j_relationship_counts_after_load": {
+    "HAS_CHUNK": 24570,
+    "HAS_EVIDENCE_SPAN": 386132,
+    "HAS_ENTITY_MENTION": 256960,
+    "HAS_EVENT_MENTION": 66856,
+    "HAS_ASSERTION": 87850,
+    "SUBJECT": 87850,
+    "OBJECT": 87850,
+    "EVIDENCED_BY": 411666
+  },
+  "week2_provenance": {
+    "chunks_jsonl_sha256": "38a06fc4d308eccd06f6fee84bf538a6ca44cbbb53279a1f4db17c37c7944d63",
+    "grounding_manifest_sha256": "29c9c884d3f1387f359a04b2095ade7c1b442c63ad29d15c7029747e07e9caa9",
+    "freeze_status": "WEEK2_FULL_CORPUS_V5_2_GROUNDING_R1_FROZEN",
+    "source_experiment": "week2-schemafree-extraction-full-v5-2",
+    "prompt_version": "week2-schemafree-cti-v5-2-multiline-mentions",
+    "prompt_sha256": "8b0425f6f14a0e9f11440052a5c257c506131b8d0dcc3719d0f0e6734c2f39f4",
+    "deployment": "cti-gpt41mini-standard",
+    "grounding_experiment": "week2-v5-2-grounding-r1-full-corpus"
+  },
+  "azure_calls_made": 0
+}

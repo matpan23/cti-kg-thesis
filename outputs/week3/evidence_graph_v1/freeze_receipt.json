@@ -1,0 +1,52 @@
+{
+  "status": "WEEK3_EVIDENCE_GRAPH_V1_FROZEN",
+  "experiment_id": "week3-evidence-graph-v1",
+  "schema_version": "week3-evidence-graph-v1",
+  "frozen_at_utc": "2026-09-06T13:01:00.902927+00:00",
+  "gate2": {
+    "status": "PASS",
+    "assertion_evidence_coverage": 1.0,
+    "assertion_evidence_coverage_percent": 100.0,
+    "assertions_with_complete_provenance_path": 87850,
+    "assertions_with_exact_chunk_slice_evidence": 87850
+  },
+  "patched_full_loader_idempotence": {
+    "status": "PASS",
+    "node_counts": {
+      "Report": 988,
+      "Chunk": 24570,
+      "EvidenceSpan": 368902,
+      "EntityMention": 256960,
+      "EventMention": 66856,
+      "RelationAssertion": 87850
+    },
+    "relationship_counts": {
+      "HAS_CHUNK": 24570,
+      "HAS_EVIDENCE_SPAN": 386132,
+      "HAS_ENTITY_MENTION": 256960,
+      "HAS_EVENT_MENTION": 66856,
+      "HAS_ASSERTION": 87850,
+      "SUBJECT": 87850,
+      "OBJECT": 87850,
+      "EVIDENCED_BY": 411666
+    },
+    "evidence_spans_unique": 368902,
+    "chunk_evidence_span_pairs_unique": 386132
+  },
+  "upstream_week2": {
+    "week2_chunks_jsonl_sha256": "38a06fc4d308eccd06f6fee84bf538a6ca44cbbb53279a1f4db17c37c7944d63",
+    "week2_grounding_manifest_sha256": "29c9c884d3f1387f359a04b2095ade7c1b442c63ad29d15c7029747e07e9caa9",
+    "week2_freeze_status": "WEEK2_FULL_CORPUS_V5_2_GROUNDING_R1_FROZEN",
+    "source_experiment": "week2-schemafree-extraction-full-v5-2",
+    "prompt_version": "week2-schemafree-cti-v5-2-multiline-mentions",
+    "prompt_sha256": "8b0425f6f14a0e9f11440052a5c257c506131b8d0dcc3719d0f0e6734c2f39f4",
+    "deployment": "cti-gpt41mini-standard",
+    "grounding_experiment": "week2-v5-2-grounding-r1-full-corpus"
+  },
+  "artifact_manifest": "outputs/week3/evidence_graph_v1/artifact_hashes_sha256.csv",
+  "artifact_manifest_sha256": "82a895db7811d8a619ab19fde60487e975dc9f0bdb54ef2d4182a1fcd88d29e8",
+  "graph_stats": "outputs/week3/evidence_graph_v1/graph_stats.json",
+  "incident_record": "outputs/week3/evidence_graph_v1/evidence_span_overlap_incident.md",
+  "azure_calls_made": 0,
+  "graph_writes_made_by_freeze": 0
+}
