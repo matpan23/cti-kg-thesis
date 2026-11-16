@@ -1,0 +1,28 @@
+{
+  "protocol_version": "week4b-v2-step2",
+  "patch_version": "week4b-v2-step2-v1-20261116",
+  "scope": "ENTITY_RELATION_ONLY",
+  "seed": 42,
+  "input": "outputs\\week4\\week4b\\week4b-v2-step0-1\\predicate_normalized.csv",
+  "diagnostics": {
+    "total_assertions": 32079,
+    "n_input_raw_predicates": 12690,
+    "n_norm_keys_after_fallback": 5916,
+    "empty_norm_key_raw_predicates": 1,
+    "empty_norm_key_assertions": 1
+  },
+  "selection": {
+    "target_coverage": 0.85,
+    "max_keys": 400,
+    "keys_needed_for_target_without_cap": 1824,
+    "selected_keys": 400,
+    "selected_coverage": 0.6347454721157143,
+    "target_reached_with_cap": false,
+    "cap_binding": true
+  },
+  "tail": {
+    "n_keys": 5516,
+    "n_assertions": 11717,
+    "coverage": 0.3652545278842857
+  }
+}

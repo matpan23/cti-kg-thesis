@@ -1,0 +1,15 @@
+{
+  "protocol_version": "week4b-v2-step2",
+  "patch_version": "week4b-v2-step2-v1-20261116",
+  "seed": 42,
+  "target_coverage": 0.85,
+  "max_keys": 400,
+  "input": "outputs\\week4\\week4b\\week4b-v2-step0-1\\predicate_normalized.csv",
+  "outputs": [
+    "coverage_by_norm_key.csv",
+    "head_norm_keys.csv",
+    "coverage_curve.svg",
+    "metrics_step2.json",
+    "run_config.json"
+  ]
+}
