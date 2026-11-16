@@ -1,11 +1,11 @@
-# Diario operativo — Week 3
-## Tesi Magistrale — Knowledge Graph CTI text-first, LLM-native
+﻿# Diario operativo â€” Week 3
+## Tesi Magistrale â€” Knowledge Graph CTI text-first, LLM-native
 
-**Settimana:** Week 3 — Evidence Graph in Neo4j  
-**Stato finale:** **COMPLETATA E CONGELATA**  
-**Cancello:** **GATE 2 PASS — 100% provenance delle assertion**  
-**Experiment ID:** `week3-evidence-graph-v1`  
-**Schema version:** `week3-evidence-graph-v1`  
+**Settimana:** Week 3 â€” Evidence Graph in Neo4j
+**Stato finale:** **COMPLETATA E CONGELATA**
+**Cancello:** **GATE 2 PASS â€” 100% provenance delle assertion**
+**Experiment ID:** `week3-evidence-graph-v1`
+**Schema version:** `week3-evidence-graph-v1`
 **Freeze finale:** `WEEK3_EVIDENCE_GRAPH_V1_FROZEN`
 
 ---
@@ -30,11 +30,11 @@ Questo file documenta in modo riproducibile tutto il lavoro effettivamente svolt
 - superamento del Gate 2;
 - freeze finale degli artefatti.
 
-L'obiettivo metodologico della Week 3 è costruire il **Layer 1 — Evidence Graph**, cioè un grafo che registra in modo immutabile e verificabile ciò che è stato effettivamente estratto dai report.
+L'obiettivo metodologico della Week 3 Ã¨ costruire il **Layer 1 â€” Evidence Graph**, cioÃ¨ un grafo che registra in modo immutabile e verificabile ciÃ² che Ã¨ stato effettivamente estratto dai report.
 
-Questo layer **non esegue entity resolution**, **non fonde entità**, **non crea `SAME_AS`**, **non canonicalizza tipi o relazioni** e **non aggiunge inferenze cross-report**.
+Questo layer **non esegue entity resolution**, **non fonde entitÃ **, **non crea `SAME_AS`**, **non canonicalizza tipi o relazioni** e **non aggiunge inferenze cross-report**.
 
-Il suo unico compito è conservare:
+Il suo unico compito Ã¨ conservare:
 
 ```text
 report
@@ -87,7 +87,7 @@ Evidence graph in Neo4j
 Layer 1 immutabile e verificabile
 ```
 
-Le attività previste sono:
+Le attivitÃ  previste sono:
 
 1. costruire il modello dati Neo4j;
 2. realizzare un loader idempotente;
@@ -96,18 +96,18 @@ Le attività previste sono:
 5. produrre statistiche descrittive;
 6. superare il Cancello 2.
 
-Il requisito del Gate 2 è:
+Il requisito del Gate 2 Ã¨:
 
 ```text
 100% delle assertion osservate deve poter risalire
 alla propria evidenza testuale sorgente.
 ```
 
-Se il Gate 2 non passa, non si può procedere con i layer successivi.
+Se il Gate 2 non passa, non si puÃ² procedere con i layer successivi.
 
 ---
 
-# 3. Baseline autorevole in ingresso — Week 2
+# 3. Baseline autorevole in ingresso â€” Week 2
 
 La Week 3 usa come input congelato:
 
@@ -175,7 +175,7 @@ I 34 chunk falliti upstream devono essere rappresentati nel grafo come chunk esi
 
 # 4. Modello dati dell'Evidence Graph
 
-Durante l'implementazione il modello è stato reso più esplicito rispetto allo schema concettuale iniziale.
+Durante l'implementazione il modello Ã¨ stato reso piÃ¹ esplicito rispetto allo schema concettuale iniziale.
 
 ## 4.1 Nodi
 
@@ -278,7 +278,7 @@ chunk_id
 
 ## EvidenceSpan
 
-Lo span fisico è identificato tramite:
+Lo span fisico Ã¨ identificato tramite:
 
 ```text
 <report_id>::SPAN::<absolute_start>:<absolute_end_exclusive>
@@ -286,19 +286,19 @@ Lo span fisico è identificato tramite:
 
 Questo significa che lo stesso intervallo assoluto del report corrisponde allo stesso `EvidenceSpan`.
 
-In seguito è stato necessario distinguere:
+In seguito Ã¨ stato necessario distinguere:
 
 ```text
-unicità del nodo EvidenceSpan
+unicitÃ  del nodo EvidenceSpan
 ```
 
 da:
 
 ```text
-appartenenza dello stesso EvidenceSpan a uno o più Chunk sovrapposti
+appartenenza dello stesso EvidenceSpan a uno o piÃ¹ Chunk sovrapposti
 ```
 
-Questa distinzione è diventata importante nel bug di provenance descritto più avanti.
+Questa distinzione Ã¨ diventata importante nel bug di provenance descritto piÃ¹ avanti.
 
 ---
 
@@ -360,7 +360,7 @@ Il loader inizialmente cercava erroneamente:
 outputs/week2/extraction_full_v5_2/summary.json
 ```
 
-ma il file corretto è:
+ma il file corretto Ã¨:
 
 ```text
 outputs/week2/extraction_full_v5_2/run_summary.json
@@ -406,7 +406,7 @@ schema_version: week3-evidence-graph-v1
 
 ---
 
-# 8. Primo controllo integrità input — preflight V1
+# 8. Primo controllo integritÃ  input â€” preflight V1
 
 Script:
 
@@ -429,13 +429,13 @@ La prima versione del preflight cercava di verificare:
 
 ### Problema rilevato
 
-Il preflight V1 produsse falsi problemi perché trattava gli snapshot:
+Il preflight V1 produsse falsi problemi perchÃ© trattava gli snapshot:
 
 ```text
 outputs/week2/chunking_v1/document_text/
 ```
 
-come autorità primaria.
+come autoritÃ  primaria.
 
 Risultati rilevati:
 
@@ -474,9 +474,9 @@ Fu inoltre trovato uno snapshot mancante:
 CM:a4f055f4aa7f38e5a81e9d28e6a1d929d2f6842a
 ```
 
-Il punto importante è che questi problemi non indicavano una corruzione dei chunk Grounding.
+Il punto importante Ã¨ che questi problemi non indicavano una corruzione dei chunk Grounding.
 
-La Week 2 aveva già congelato `chunks.jsonl` e verificato la consistenza delle slice.
+La Week 2 aveva giÃ  congelato `chunks.jsonl` e verificato la consistenza delle slice.
 
 Decisione:
 
@@ -487,7 +487,7 @@ chunks.jsonl frozen = evidence authority
 
 ---
 
-# 9. Diagnostico corretto — Chunk Authority
+# 9. Diagnostico corretto â€” Chunk Authority
 
 Script:
 
@@ -503,7 +503,7 @@ Verifica gli span Grounding usando direttamente:
 outputs/week2/chunking_v1/chunks.jsonl
 ```
 
-come autorità.
+come autoritÃ .
 
 Per ogni span Grounding calcola:
 
@@ -556,7 +556,7 @@ true
 Conclusione:
 
 ```text
-la baseline Grounding R1 è pronta per essere caricata nel grafo
+la baseline Grounding R1 Ã¨ pronta per essere caricata nel grafo
 ```
 
 Le anomalie degli snapshot `document_text` vengono documentate ma non usate per invalidare la provenance.
@@ -578,12 +578,12 @@ Documenta:
 - nodi;
 - relazioni;
 - ID deterministici;
-- proprietà;
+- proprietÃ ;
 - distinzione fra relation osservate ed eventuali future inferenze;
 - regole di provenance;
 - scelta di reificare le assertion.
 
-È il riferimento concettuale per il loader `week3-evidence-graph-v1`.
+Ãˆ il riferimento concettuale per il loader `week3-evidence-graph-v1`.
 
 ---
 
@@ -636,7 +636,7 @@ Il loader:
 14. crea constraint e index;
 15. usa ID deterministici;
 16. usa `MERGE`;
-17. può essere rieseguito senza duplicare il grafo;
+17. puÃ² essere rieseguito senza duplicare il grafo;
 18. non chiama Azure.
 
 Marker:
@@ -647,9 +647,9 @@ WEEK3_EVIDENCE_GRAPH_LOAD_OK
 
 ---
 
-# 12. Primo blocco loader — extraction summary errato
+# 12. Primo blocco loader â€” extraction summary errato
 
-Al primo smoke il loader si fermò con:
+Al primo smoke il loader si fermÃ² con:
 
 ```text
 FileNotFoundError:
@@ -690,7 +690,7 @@ Il fix riguarda solo il file di configurazione e non modifica la Week 2.
 
 ---
 
-# 13. Smoke load — 2 report
+# 13. Smoke load â€” 2 report
 
 Comando:
 
@@ -764,7 +764,7 @@ Lo smoke ha quindi confermato il caricamento strutturale.
 
 # 14. Test idempotenza smoke
 
-È stato rilanciato lo stesso comando senza cancellare Neo4j:
+Ãˆ stato rilanciato lo stesso comando senza cancellare Neo4j:
 
 ```powershell
 python src\week3_evidence_graph_loader.py `
@@ -785,7 +785,7 @@ Questo ha dimostrato che i `MERGE` e gli ID deterministici non generano duplicat
 
 ---
 
-# 15. Primo full load — errore page_count
+# 15. Primo full load â€” errore page_count
 
 Comando:
 
@@ -865,7 +865,7 @@ tutti collection = panza
 Conclusione:
 
 ```text
-page_count non è disponibile per i 95 report Panza
+page_count non Ã¨ disponibile per i 95 report Panza
 ```
 
 Non viene inventato un valore.
@@ -895,7 +895,7 @@ Panza                 -> page_count null
 
 # 16. Primo full load completato
 
-Dopo la patch `page_count` il full load è terminato correttamente.
+Dopo la patch `page_count` il full load Ã¨ terminato correttamente.
 
 Marker:
 
@@ -959,9 +959,9 @@ Controllo:
 
 ---
 
-# 17. Full loader idempotence — prima versione
+# 17. Full loader idempotence â€” prima versione
 
-Il full loader è stato rilanciato senza cancellare Neo4j:
+Il full loader Ã¨ stato rilanciato senza cancellare Neo4j:
 
 ```powershell
 python src\week3_evidence_graph_loader.py `
@@ -972,7 +972,7 @@ Tutti i conteggi sono rimasti invariati.
 
 Questo ha confermato l'idempotenza della prima versione del loader.
 
-Successivamente il loader è stato modificato per correggere un problema semantico di `HAS_EVIDENCE_SPAN`, quindi l'idempotenza è stata nuovamente testata dopo la patch.
+Successivamente il loader Ã¨ stato modificato per correggere un problema semantico di `HAS_EVIDENCE_SPAN`, quindi l'idempotenza Ã¨ stata nuovamente testata dopo la patch.
 
 ---
 
@@ -998,7 +998,7 @@ python src\week3_gate2_evidence_provenance_audit.py
 
 ### A cosa serve
 
-È un audit **read-only** sul grafo Neo4j.
+Ãˆ un audit **read-only** sul grafo Neo4j.
 
 Verifica:
 
@@ -1050,7 +1050,7 @@ graph_writes_made = 0
 
 ---
 
-# 19. Primo Gate 2 — FAIL
+# 19. Primo Gate 2 â€” FAIL
 
 Prima esecuzione:
 
@@ -1185,11 +1185,11 @@ Questo ha confermato definitivamente il bug.
 
 ---
 
-# 21. Causa del bug — chunk overlap
+# 21. Causa del bug â€” chunk overlap
 
 I chunk della Week 2 sono sovrapposti.
 
-Quindi lo stesso intervallo assoluto del report può essere presente in due chunk adiacenti.
+Quindi lo stesso intervallo assoluto del report puÃ² essere presente in due chunk adiacenti.
 
 Esempio concettuale:
 
@@ -1230,7 +1230,7 @@ EvidenceSpan unico = corretto
 un solo HAS_EVIDENCE_SPAN per EvidenceSpan = errato
 ```
 
-La semantica corretta è:
+La semantica corretta Ã¨:
 
 ```text
 1 EvidenceSpan unico
@@ -1241,7 +1241,7 @@ per tutte le coppie (chunk_id, span_id)
 
 ---
 
-# 22. Patch definitiva del loader — span ownership
+# 22. Patch definitiva del loader â€” span ownership
 
 Backup creato:
 
@@ -1263,9 +1263,9 @@ Il loader mantiene:
 spans = {}
 ```
 
-per l'unicità dei nodi.
+per l'unicitÃ  dei nodi.
 
-In più mantiene:
+In piÃ¹ mantiene:
 
 ```python
 span_chunk_pairs = {}
@@ -1373,13 +1373,13 @@ Nuovi archi ownership rispetto alla versione precedente:
 386.132 - 368.902 = 17.230
 ```
 
-Non sono duplicati: rappresentano casi in cui lo stesso span assoluto appartiene a più chunk sovrapposti.
+Non sono duplicati: rappresentano casi in cui lo stesso span assoluto appartiene a piÃ¹ chunk sovrapposti.
 
 ---
 
-# 24. Gate 2 finale — PASS
+# 24. Gate 2 finale â€” PASS
 
-Dopo la patch è stato rilanciato:
+Dopo la patch Ã¨ stato rilanciato:
 
 ```powershell
 python src\week3_gate2_evidence_provenance_audit.py
@@ -1449,13 +1449,13 @@ sono completamente tracciabili.
 
 # 25. Significato del Gate 2
 
-Il Gate 2 è considerato superato perché:
+Il Gate 2 Ã¨ considerato superato perchÃ©:
 
 ```text
 assertion_evidence_coverage_percent = 100.0
 ```
 
-Per ogni assertion è possibile ricostruire il percorso:
+Per ogni assertion Ã¨ possibile ricostruire il percorso:
 
 ```text
 Report
@@ -1492,7 +1492,7 @@ WEEK3_GATE2_PASS
 
 # 26. Idempotenza del loader patchato
 
-Poiché il loader era stato modificato dopo il primo test di idempotenza, è stato nuovamente rilanciato sul full corpus:
+PoichÃ© il loader era stato modificato dopo il primo test di idempotenza, Ã¨ stato nuovamente rilanciato sul full corpus:
 
 ```powershell
 python src\week3_evidence_graph_loader.py `
@@ -1560,9 +1560,9 @@ Lo script di freeze:
 
 ---
 
-# 28. Problema freeze — compatibilità SHOW INDEXES
+# 28. Problema freeze â€” compatibilitÃ  SHOW INDEXES
 
-La prima esecuzione del freeze fallì con:
+La prima esecuzione del freeze fallÃ¬ con:
 
 ```text
 neo4j.exceptions.CypherSyntaxError
@@ -1588,7 +1588,7 @@ nella `SHOW INDEXES`.
 
 ## Patch
 
-È stato rimosso il campo:
+Ãˆ stato rimosso il campo:
 
 ```text
 uniqueness
@@ -1730,7 +1730,7 @@ Documenta:
 - patch;
 - risultato finale al 100%.
 
-Questo file è importante perché conserva la storia tecnica dell'incidente anziché cancellarla.
+Questo file Ã¨ importante perchÃ© conserva la storia tecnica dell'incidente anzichÃ© cancellarla.
 
 ## `artifact_hashes_sha256.csv`
 
@@ -1796,13 +1796,13 @@ grounding_experiment:
 week2-v5-2-grounding-r1-full-corpus
 ```
 
-Quindi la Week 3 è riproducibilmente legata alla baseline congelata della Week 2.
+Quindi la Week 3 Ã¨ riproducibilmente legata alla baseline congelata della Week 2.
 
 ---
 
 # 33. Azure nella Week 3
 
-La Week 3 è stata eseguita completamente in locale per le operazioni Neo4j.
+La Week 3 Ã¨ stata eseguita completamente in locale per le operazioni Neo4j.
 
 Nel loader:
 
@@ -1848,19 +1848,19 @@ chunks_failed_upstream = 34
 failed_upstream_with_no_accepted_items = 34
 ```
 
-Quindi quei chunk sono presenti per completezza strutturale e auditabilità, ma non contengono dati inventati.
+Quindi quei chunk sono presenti per completezza strutturale e auditabilitÃ , ma non contengono dati inventati.
 
 ---
 
-# 35. Perché RelationAssertion è un nodo
+# 35. PerchÃ© RelationAssertion Ã¨ un nodo
 
-In un modello più semplice si potrebbe usare direttamente:
+In un modello piÃ¹ semplice si potrebbe usare direttamente:
 
 ```text
 (EntityMention)-[:RELATION]->(EntityMention)
 ```
 
-Nella tesi è stato scelto invece:
+Nella tesi Ã¨ stato scelto invece:
 
 ```text
 EntityMention/EventMention
@@ -1875,7 +1875,7 @@ RelationAssertion
 EntityMention
 ```
 
-perché l'assertion deve avere proprietà proprie:
+perchÃ© l'assertion deve avere proprietÃ  proprie:
 
 ```text
 local_id
@@ -1898,13 +1898,13 @@ RelationAssertion
   -> EvidenceSpan
 ```
 
-Questo rende la provenance molto più esplicita.
+Questo rende la provenance molto piÃ¹ esplicita.
 
 ---
 
-# 36. EvidenceSpan e chunk overlap — decisione finale
+# 36. EvidenceSpan e chunk overlap â€” decisione finale
 
-La decisione finale della Week 3 è:
+La decisione finale della Week 3 Ã¨:
 
 ```text
 EvidenceSpan identity:
@@ -1934,7 +1934,7 @@ La differenza:
 
 rappresenta ownership aggiuntive dovute principalmente all'overlap dei chunk.
 
-Questa è una proprietà corretta del grafo, non una duplicazione.
+Questa Ã¨ una proprietÃ  corretta del grafo, non una duplicazione.
 
 ---
 
@@ -2014,7 +2014,7 @@ WEEK3_SPAN_OWNERSHIP_DIAGNOSTIC
 WEEK3_GATE2_EVIDENCE_PROVENANCE_FAIL
 ```
 
-Il FAIL sopra è **storico** e appartiene alla prima versione del loader.
+Il FAIL sopra Ã¨ **storico** e appartiene alla prima versione del loader.
 
 Dopo la correzione:
 
@@ -2061,7 +2061,7 @@ src/week3_evidence_graph_loader.py.pre_span_ownership_patch.bak
 
 Il backup serve solo a conservare la versione precedente alla patch.
 
-Non è il loader da usare per i run futuri.
+Non Ã¨ il loader da usare per i run futuri.
 
 ---
 
@@ -2245,7 +2245,7 @@ WEEK3_EVIDENCE_GRAPH_V1_FROZEN
 
 # 46. Baseline ufficiale per la Week 4
 
-Da questo momento la baseline ufficiale del Layer 1 è:
+Da questo momento la baseline ufficiale del Layer 1 Ã¨:
 
 ```text
 experiment_id:
@@ -2276,12 +2276,12 @@ La Week 4 deve leggere questa baseline, senza modificare semanticamente il Layer
 
 # 47. Nota metodologica finale
 
-La Week 3 ha evidenziato due problemi tecnici che è utile conservare nella documentazione della tesi:
+La Week 3 ha evidenziato due problemi tecnici che Ã¨ utile conservare nella documentazione della tesi:
 
-1. uno snapshot derivato non deve essere considerato automaticamente più autorevole del dato congelato da cui deriva;
-2. in presenza di chunk overlap bisogna distinguere l'identità dell'evidenza dalla sua appartenenza ai chunk.
+1. uno snapshot derivato non deve essere considerato automaticamente piÃ¹ autorevole del dato congelato da cui deriva;
+2. in presenza di chunk overlap bisogna distinguere l'identitÃ  dell'evidenza dalla sua appartenenza ai chunk.
 
-Il secondo punto è stato verificato empiricamente dal Gate 2:
+Il secondo punto Ã¨ stato verificato empiricamente dal Gate 2:
 
 ```text
 prima della patch:
@@ -2324,7 +2324,7 @@ PROVENANCE:
 PASS
 
 GATE 2:
-PASS — 100%
+PASS â€” 100%
 
 FREEZE:
 PASS
@@ -2341,9 +2341,9 @@ Questa sezione riepiloga **tutti gli script Python effettivamente usati durante 
 
 ## 49.1 Script Python su file
 
-| # | Script | Comando / modalità di esecuzione | A cosa serve | Input principali | Output / marker | Stato finale |
+| # | Script | Comando / modalitÃ  di esecuzione | A cosa serve | Input principali | Output / marker | Stato finale |
 |---:|---|---|---|---|---|---|
-| 1 | `src/week3_input_integrity_preflight.py` | `python src\week3_input_integrity_preflight.py ...` | Primo controllo di integrità degli input Week 2 prima della costruzione del grafo. Verificava document manifest, snapshot testuali, chunk, mention e assertion. | `document_manifest.csv`, `chunks.jsonl`, output Grounding R1 | Evidenziò 15 hash documentali anomali, 1 snapshot mancante e mismatch derivati dall'uso degli snapshot `document_text` come authority | **storico / diagnostico**, non usare come authority finale |
+| 1 | `src/week3_input_integrity_preflight.py` | `python src\week3_input_integrity_preflight.py ...` | Primo controllo di integritÃ  degli input Week 2 prima della costruzione del grafo. Verificava document manifest, snapshot testuali, chunk, mention e assertion. | `document_manifest.csv`, `chunks.jsonl`, output Grounding R1 | EvidenziÃ² 15 hash documentali anomali, 1 snapshot mancante e mismatch derivati dall'uso degli snapshot `document_text` come authority | **storico / diagnostico**, non usare come authority finale |
 | 2 | `src/week3_chunk_authority_diagnostic.py` | `python src\week3_chunk_authority_diagnostic.py` | Sostituisce il criterio errato del preflight V1 e usa i `chunks.jsonl` congelati come evidence authority. Controlla ogni mention/assertion tramite offset assoluti e slice del chunk. | `outputs/week2/chunking_v1/chunks.jsonl`, CSV Grounding R1 | `WEEK3_CHUNK_AUTHORITY_DIAGNOSTIC_OK`; 256.960 entity, 66.856 event, 32.079 entity relation e 55.771 event argument tutti `PASS`; `assertion_chunk_evidence_failures=0` | **PASS / diagnostico autorevole per gli input** |
 | 3 | `src/week3_evidence_graph_loader.py` | Smoke: `python src\week3_evidence_graph_loader.py --config configs\week3_evidence_graph_v1.yaml --max-reports 2`  Full: `python src\week3_evidence_graph_loader.py --config configs\week3_evidence_graph_v1.yaml` | Loader principale dell'Evidence Graph. Crea nodi, relazioni, constraint/index, conserva provenance, usa ID deterministici e `MERGE`, gestisce i 34 chunk failed upstream senza inventare dati. | Config Week 3, `chunks.jsonl`, `document_manifest.csv`, Grounding R1, `run_summary.json`, freeze Week 2 | `WEEK3_EVIDENCE_GRAPH_LOAD_OK` | **AUTOREVOLE / versione finale da mantenere** |
 | 4 | `src/week3_gate2_evidence_provenance_audit.py` | `python src\week3_gate2_evidence_provenance_audit.py` | Audit read-only del Gate 2. Verifica conteggi, source chunk, SUBJECT, OBJECT, EvidenceSpan, path completo di provenance, exact chunk slice, endpoint type, EVIDENCED_BY e i 34 failed upstream. | Grafo Neo4j `week3-evidence-graph-v1` | Primo run: `WEEK3_GATE2_EVIDENCE_PROVENANCE_FAIL` al 98,118%; dopo patch: `WEEK3_GATE2_EVIDENCE_PROVENANCE_PASS` al 100% | **AUTOREVOLE / PASS finale** |
@@ -2357,7 +2357,7 @@ Lo script:
 src/week3_evidence_graph_loader.py
 ```
 
-è stato eseguito più volte durante la Week 3 per verificare progressivamente correttezza e idempotenza.
+Ã¨ stato eseguito piÃ¹ volte durante la Week 3 per verificare progressivamente correttezza e idempotenza.
 
 | Esecuzione | Scope | Risultato | Motivo / verifica |
 |---:|---|---|---|
@@ -2415,8 +2415,8 @@ Questi non costituiscono componenti permanenti della pipeline, ma sono stati imp
 | 1 | Diagnostico campi numerici del `document_manifest.csv` tramite `Import-Csv` | Contare i valori mancanti in `document_chars`, `page_count`, `chunk_count`, `first_chunk_start`, `last_chunk_end` | Trovati **95 `page_count` vuoti**, tutti nei 95 report Panza; gli altri campi numerici avevano 0 missing |
 | 2 | Patch nullable `page_count` | Sostituire nel loader `"page_count": int(r["page_count"])` con `"page_count": as_int(r["page_count"])` | Permesso il full load senza inventare page count per Panza |
 | 3 | Diagnostico `WEEK3_SPAN_OWNERSHIP_DIAGNOSTIC` | Cercare assertion con `EVIDENCED_BY` valido ma senza `source Chunk -> HAS_EVIDENCE_SPAN -> EvidenceSpan` | Trovate **1.653 assertion** interessate e **1.252 coppie uniche `(chunk_id, span_id)`** mancanti |
-| 4 | Patch span ownership del loader | Separare l'unicità dei nodi `EvidenceSpan` dalle ownership dei chunk, mantenendo un edge per ogni coppia unica `(chunk_id, span_id)` | `HAS_EVIDENCE_SPAN` passa da **368.902** a **386.132** senza aumentare gli EvidenceSpan |
-| 5 | Patch compatibilità Neo4j del freeze | Rimuovere `uniqueness` da `SHOW INDEXES YIELD ...` perché non disponibile nella versione Neo4j usata | Freeze finale completato con `WEEK3_EVIDENCE_GRAPH_V1_FROZEN` |
+| 4 | Patch span ownership del loader | Separare l'unicitÃ  dei nodi `EvidenceSpan` dalle ownership dei chunk, mantenendo un edge per ogni coppia unica `(chunk_id, span_id)` | `HAS_EVIDENCE_SPAN` passa da **368.902** a **386.132** senza aumentare gli EvidenceSpan |
+| 5 | Patch compatibilitÃ  Neo4j del freeze | Rimuovere `uniqueness` da `SHOW INDEXES YIELD ...` perchÃ© non disponibile nella versione Neo4j usata | Freeze finale completato con `WEEK3_EVIDENCE_GRAPH_V1_FROZEN` |
 
 ---
 
@@ -2439,7 +2439,7 @@ Per completezza, gli script sopra dipendono anche dai seguenti file di configura
 
 # 52. Script autorevoli da usare da questo momento
 
-La pipeline Week 3 da conservare e riutilizzare è composta da:
+La pipeline Week 3 da conservare e riutilizzare Ã¨ composta da:
 
 ```text
 src/week3_evidence_graph_loader.py
@@ -2455,7 +2455,7 @@ Il diagnostico:
 src/week3_chunk_authority_diagnostic.py
 ```
 
-rimane utile per ricontrollare la validità degli input Week 2.
+rimane utile per ricontrollare la validitÃ  degli input Week 2.
 
 Il preflight:
 
@@ -2463,6 +2463,6 @@ Il preflight:
 src/week3_input_integrity_preflight.py
 ```
 
-rimane invece uno script **storico/diagnostico** perché la sua prima impostazione considerava gli snapshot `document_text` come evidence authority, scelta poi sostituita dal controllo diretto dei `chunks.jsonl` congelati.
+rimane invece uno script **storico/diagnostico** perchÃ© la sua prima impostazione considerava gli snapshot `document_text` come evidence authority, scelta poi sostituita dal controllo diretto dei `chunks.jsonl` congelati.
 
 

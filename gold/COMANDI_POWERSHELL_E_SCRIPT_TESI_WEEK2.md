@@ -1,4 +1,4 @@
-**Scopo:** documentare in modo riproducibile e il più possibile completo tutto ciò che è stato effettivamente fatto nella Week 2:
+﻿**Scopo:** documentare in modo riproducibile e il piÃ¹ possibile completo tutto ciÃ² che Ã¨ stato effettivamente fatto nella Week 2:
 - obiettivi metodologici;
 - input provenienti dalla Week 1;
 - chunking e conservazione degli offset;
@@ -15,11 +15,11 @@
 - failure audit;
 - problema Azure dopo l'esaurimento del credito;
 - grounding full-corpus offline;
-- verifiche di integrità;
+- verifiche di integritÃ ;
 - hash SHA-256 e freeze receipt finale;
 - stato finale e artefatti autorevoli da usare nella Week 3.
 
-> **Regola di lettura:** le versioni intermedie sono mantenute nella cronologia perché spiegano perché la pipeline finale è costruita in questo modo.  
+> **Regola di lettura:** le versioni intermedie sono mantenute nella cronologia perchÃ© spiegano perchÃ© la pipeline finale Ã¨ costruita in questo modo.
 > **Output autorevole finale della Week 2:** `outputs/week2/extraction_full_v5_2_grounding_r1/`.
 
 ---
@@ -30,18 +30,18 @@
 Il piano della tesi definisce la Week 2 come:
 
 ```text
-Settimana 2 — Estrazione aperta, prima versione
+Settimana 2 â€” Estrazione aperta, prima versione
 Obiettivo: trasformare testo in triple con provenance.
 ```
 
-Le attività previste erano:
+Le attivitÃ  previste erano:
 
 ```text
 1. chunking semantico;
 2. conservazione degli offset assoluti;
 3. Structured Output/Pydantic come vincolo di formato;
 4. nessuna ontologia o tassonomia CTI imposta;
-5. tipi di entità liberi;
+5. tipi di entitÃ  liberi;
 6. predicati liberi;
 7. ogni asserzione deve essere supportata dal testo;
 8. nessuna inferenza non presente nel report;
@@ -98,14 +98,14 @@ Panza           95
 Totale         988
 ```
 
-Il Gate 1 era già superato:
+Il Gate 1 era giÃ  superato:
 
 ```text
 report count = 988 >= 300
 median canonical vendors per attested cluster = 2.0 >= 2
 ```
 
-## 2.2 Regola di non-contaminazione già fissata
+## 2.2 Regola di non-contaminazione giÃ  fissata
 
 Scelta:
 
@@ -127,7 +127,7 @@ La Week 2 mantiene questa decisione: l'estrazione aperta non riceve uno schema A
 
 ---
 
-# 3. Chunking semantico — versione autorevole
+# 3. Chunking semantico â€” versione autorevole
 
 ## 3.1 Scelta progettuale
 
@@ -152,7 +152,7 @@ overlap_boundary_adjustment_chars = 40
 seed = 42
 ```
 
-Priorità dei boundary:
+PrioritÃ  dei boundary:
 
 ```text
 1. page
@@ -167,7 +167,7 @@ Priorità dei boundary:
 
 Per ogni chunk vengono conservati gli offset rispetto al documento immutabile.
 
-La regola metodologica è:
+La regola metodologica Ã¨:
 
 ```text
 chunk text
@@ -179,7 +179,7 @@ offset locale nel chunk
 offset assoluto nel documento
 ```
 
-Questo è necessario perché nella Week 3 ogni EvidenceSpan deve poter essere ricondotto al testo originale.
+Questo Ã¨ necessario perchÃ© nella Week 3 ogni EvidenceSpan deve poter essere ricondotto al testo originale.
 
 ## 3.3 Output autorevole
 
@@ -285,7 +285,7 @@ outputs/week2/chunking_v1/chunks.jsonl
 
 ## 3.7 Revisione manuale chunking
 
-È stato generato:
+Ãˆ stato generato:
 
 ```text
 outputs/week2/chunking_v1/manual_chunk_review_20.csv
@@ -293,11 +293,11 @@ outputs/week2/chunking_v1/manual_chunk_review_20.csv
 
 ---
 
-# 4. Test20 — selezione controllata prima della scala
+# 4. Test20 â€” selezione controllata prima della scala
 
 Prima di scalare, il piano richiedeva una prova manualmente ispezionabile.
 
-È stato costruito un Test20 composto da:
+Ãˆ stato costruito un Test20 composto da:
 
 ```text
 20 report
@@ -371,7 +371,7 @@ encryption technique
 industrial control system component
 ```
 
-Nessuna lista chiusa è caricata nel prompt.
+Nessuna lista chiusa Ã¨ caricata nel prompt.
 
 ## 5.2 Cosa non deve fare il modello
 
@@ -391,45 +391,45 @@ La canonicalizzazione e l'Entity Resolution appartengono a layer successivi.
 
 ---
 
-# 6. Evoluzione dell'estrazione — perché sono servite più versioni
+# 6. Evoluzione dell'estrazione â€” perchÃ© sono servite piÃ¹ versioni
 
-La Week 2 non è stata una singola chiamata LLM. È stata una sequenza di iterazioni di engineering e validazione.
+La Week 2 non Ã¨ stata una singola chiamata LLM. Ãˆ stata una sequenza di iterazioni di engineering e validazione.
 
 Cronologia concettuale:
 
 ```text
 V1
-↓
+â†“
 V2
-↓
+â†“
 V3
-↓
+â†“
 V4
-↓
+â†“
 V4 + Grounding R1
-↓
+â†“
 V4 engineering QA
-↓
+â†“
 V5 semantic-strict
-↓
+â†“
 V5 challenge/manual QA
-↓
+â†“
 V5.1 structural separation
-↓
+â†“
 V5.2 multiline mentions
-↓
+â†“
 V5.2 + Grounding R1
-↓
+â†“
 recovery experiments R2/R3
-↓
+â†“
 safety gate
-↓
+â†“
 V5.2 + R1 frozen for full corpus
 ```
 
 ---
 
-# 7. V1 — offset diretti generati dal modello
+# 7. V1 â€” offset diretti generati dal modello
 
 ## Problema
 
@@ -441,7 +441,7 @@ Problema osservato:
 gli offset numerici generati dal modello non sono abbastanza affidabili
 ```
 
-Un LLM può:
+Un LLM puÃ²:
 - ricostruire la frase con whitespace diverso;
 - normalizzare caratteri;
 - modificare punteggiatura;
@@ -451,14 +451,14 @@ Un LLM può:
 ## Decisione
 
 ```text
-V1 non è stata mantenuta come baseline finale.
+V1 non Ã¨ stata mantenuta come baseline finale.
 ```
 
-Le versioni successive spostano la localizzazione dal “fidarsi dei numeri prodotti dal modello” a una procedura controllata sul chunk immutabile.
+Le versioni successive spostano la localizzazione dal â€œfidarsi dei numeri prodotti dal modelloâ€ a una procedura controllata sul chunk immutabile.
 
 ---
 
-# 8. V2 — deterministic span localization
+# 8. V2 â€” deterministic span localization
 
 Output storico noto:
 
@@ -523,21 +523,21 @@ se l'evidenza di una entity non viene validata
 
 ## 8.2 Lezione
 
-La semanticità della citazione può essere corretta, ma:
+La semanticitÃ  della citazione puÃ² essere corretta, ma:
 
 ```text
-“evidence_text generato liberamente”
+â€œevidence_text generato liberamenteâ€
 !=
-“span riproducibile”
+â€œspan riproducibileâ€
 ```
 
 Da qui nasce il passaggio a citation units / mention units.
 
 ---
 
-# 9. V3 — exact + whitespace handling
+# 9. V3 â€” exact + whitespace handling
 
-V3 introduce una gestione più realistica delle differenze di presentazione.
+V3 introduce una gestione piÃ¹ realistica delle differenze di presentazione.
 
 Principio:
 
@@ -556,38 +556,38 @@ recuperare differenze di line wrapping / whitespace
 senza aprire la porta a correzioni arbitrarie
 ```
 
-Questa versione è stata un passaggio verso un grounding più robusto, ma non è la baseline finale.
+Questa versione Ã¨ stata un passaggio verso un grounding piÃ¹ robusto, ma non Ã¨ la baseline finale.
 
 ---
 
-# 10. V4 — evidence-unit citations
+# 10. V4 â€” evidence-unit citations
 
 Cambio progettuale principale:
 
 ```text
-il modello cita unità di testo
+il modello cita unitÃ  di testo
 invece di essere responsabile della localizzazione finale arbitraria dello span
 ```
 
-L'idea è separare:
+L'idea Ã¨ separare:
 
 ```text
 LLM:
-“quale parte del testo supporta l'item?”
+â€œquale parte del testo supporta l'item?â€
 
 validator offline:
-“dove si trova esattamente quella parte nel chunk immutabile?”
+â€œdove si trova esattamente quella parte nel chunk immutabile?â€
 ```
 
-Questo rende più controllabile la provenance.
+Questo rende piÃ¹ controllabile la provenance.
 
-V4 è stata successivamente rivalidata con Grounding R1.
+V4 Ã¨ stata successivamente rivalidata con Grounding R1.
 
 ---
 
-# 11. Grounding R1 — policy
+# 11. Grounding R1 â€” policy
 
-Grounding R1 è un validatore/re-localizzatore offline.
+Grounding R1 Ã¨ un validatore/re-localizzatore offline.
 
 Principio:
 
@@ -609,24 +609,24 @@ Policy finale R1:
 Ligature PDF ammesse:
 
 ```text
-ﬀ
-ﬁ
-ﬂ
-ﬃ
-ﬄ
-ﬅ
-ﬆ
+ï¬€
+ï¬
+ï¬‚
+ï¬ƒ
+ï¬„
+ï¬…
+ï¬†
 ```
 
 ## 11.2 Expansion locale della mention
 
-È ammesso al massimo:
+Ãˆ ammesso al massimo:
 
 ```text
-1 unità adiacente
+1 unitÃ  adiacente
 ```
 
-Modalità osservate nella versione finale:
+ModalitÃ  osservate nella versione finale:
 
 ```text
 MODEL_WINDOW
@@ -636,7 +636,7 @@ LOCAL_ADJACENT_EXPANSION_L1_R0
 
 ## 11.3 Assertion endpoint closure
 
-Per relazioni/argomenti può essere necessario includere il minimo testo aggiuntivo che contiene gli endpoint.
+Per relazioni/argomenti puÃ² essere necessario includere il minimo testo aggiuntivo che contiene gli endpoint.
 
 Limite:
 
@@ -644,7 +644,7 @@ Limite:
 max_assertion_endpoint_closure_extra_units = 2
 ```
 
-Modalità:
+ModalitÃ :
 
 ```text
 MODEL_EVIDENCE
@@ -663,7 +663,7 @@ ambiguous matches             = reject
 noncontiguous mention windows = reject
 ```
 
-Questa è una scelta metodologica importante: il grounding non deve “indovinare” cosa intendeva il modello.
+Questa Ã¨ una scelta metodologica importante: il grounding non deve â€œindovinareâ€ cosa intendeva il modello.
 
 ## 11.5 Offset
 
@@ -673,7 +673,7 @@ Regola:
 all_offsets_derived_from_immutable_chunk = true
 ```
 
-Quindi l'offset finale non è un valore accettato sulla fiducia dal modello.
+Quindi l'offset finale non Ã¨ un valore accettato sulla fiducia dal modello.
 
 ---
 
@@ -687,19 +687,19 @@ vs
 errore semantico dell'estrazione
 ```
 
-Questa distinzione è fondamentale.
+Questa distinzione Ã¨ fondamentale.
 
 Esempio:
 
 ```text
-un item può essere semanticamente sensato
-ma fallire perché la mention attraversa linee/pagine/unità
+un item puÃ² essere semanticamente sensato
+ma fallire perchÃ© la mention attraversa linee/pagine/unitÃ
 ```
 
 oppure:
 
 ```text
-può essere perfettamente grounded
+puÃ² essere perfettamente grounded
 ma semanticamente troppo generico o non utile
 ```
 
@@ -707,9 +707,9 @@ Da qui nasce l'iterazione V5.
 
 ---
 
-# 13. V5 — semantic-strict
+# 13. V5 â€” semantic-strict
 
-V5 rende il prompt più severo sul significato di ciò che deve essere estratto.
+V5 rende il prompt piÃ¹ severo sul significato di ciÃ² che deve essere estratto.
 
 Obiettivo:
 
@@ -728,12 +728,12 @@ La pipeline rimane:
 schema-free
 ```
 
-ma con criteri più severi su:
+ma con criteri piÃ¹ severi su:
 
 ```text
-- semanticità;
+- semanticitÃ ;
 - supporto testuale;
-- utilità dell'entità/evento;
+- utilitÃ  dell'entitÃ /evento;
 - relazione esplicita;
 - non-inferenza.
 ```
@@ -742,7 +742,7 @@ ma con criteri più severi su:
 
 # 14. Challenge set e problem audit
 
-È stato costruito un audit di chunk problematici, incluso il file storico:
+Ãˆ stato costruito un audit di chunk problematici, incluso il file storico:
 
 ```text
 test20_problem_audit.txt
@@ -766,13 +766,13 @@ Questo ha portato alla separazione strutturale V5.1 e poi al supporto multilinea
 
 ---
 
-# 15. V5.1 — separazione strutturale EntityRelation / EventArgument
+# 15. V5.1 â€” separazione strutturale EntityRelation / EventArgument
 
 Problema:
 
 ```text
 una relazione entity-to-entity
-non è la stessa cosa di
+non Ã¨ la stessa cosa di
 un argomento/ruolo collegato a un evento
 ```
 
@@ -799,7 +799,7 @@ La distinzione viene mantenuta nella V5.2 e nei CSV finali.
 
 ---
 
-# 16. V5.2 — multiline mentions
+# 16. V5.2 â€” multiline mentions
 
 Script finale/autorevole:
 
@@ -819,7 +819,7 @@ Prompt SHA-256:
 8b0425f6f14a0e9f11440052a5c257c506131b8d0dcc3719d0f0e6734c2f39f4
 ```
 
-## 16.1 Perché serviva
+## 16.1 PerchÃ© serviva
 
 Nei PDF CTI molti elementi sono spezzati graficamente:
 
@@ -832,7 +832,7 @@ titoli
 tabelle
 ```
 
-Una mention reale può attraversare più righe pur essendo un solo span semanticamente continuo.
+Una mention reale puÃ² attraversare piÃ¹ righe pur essendo un solo span semanticamente continuo.
 
 V5.2 stabilisce:
 
@@ -846,7 +846,7 @@ line_fragments_discouraged = true
 Quindi:
 
 ```text
-multilinea sì
+multilinea sÃ¬
 non-contigua no
 ```
 
@@ -899,7 +899,7 @@ Questa combinazione diventa la base tecnica per decidere la policy full-corpus.
 
 ---
 
-# 18. Recovery experiments — perché sono stati provati
+# 18. Recovery experiments â€” perchÃ© sono stati provati
 
 Dopo la V5.2 + R1 sono rimasti casi in cui:
 
@@ -908,9 +908,9 @@ il chunk contiene CTI estraibile
 ma baseline produce omissione/empty/rejection
 ```
 
-Non si è deciso di “rilassare tutto”.
+Non si Ã¨ deciso di â€œrilassare tuttoâ€.
 
-È stata adottata una strategia sperimentale:
+Ãˆ stata adottata una strategia sperimentale:
 
 ```text
 baseline conservativa
@@ -955,9 +955,9 @@ I 9 `INVALID` baseline sono stati preservati e non mascherati.
 
 ---
 
-# 19. Manual recovery QA — 100 item
+# 19. Manual recovery QA â€” 100 item
 
-È stato costruito un campione manuale da:
+Ãˆ stato costruito un campione manuale da:
 
 ```text
 100 item
@@ -1007,13 +1007,13 @@ NON devono essere chiamati automaticamente:
 accuracy globale del sistema
 ```
 
-Il campione era costruito per valutare recovery/problem cases, non è una stima casuale dell'intero corpus.
+Il campione era costruito per valutare recovery/problem cases, non Ã¨ una stima casuale dell'intero corpus.
 
 ---
 
 # 20. Negative control R2 e safety gate
 
-Per capire se R2 potesse essere automatizzato sull'intero corpus è stato fatto un controllo negativo su chunk umanamente considerati ragionevolmente empty.
+Per capire se R2 potesse essere automatizzato sull'intero corpus Ã¨ stato fatto un controllo negativo su chunk umanamente considerati ragionevolmente empty.
 
 Campione:
 
@@ -1043,7 +1043,7 @@ Questo valore:
 22.2%
 ```
 
-NON è:
+NON Ã¨:
 
 ```text
 FPR globale
@@ -1051,7 +1051,7 @@ precision globale
 accuracy globale
 ```
 
-È esclusivamente il tasso di over-extraction osservato in quel piccolo negative-control selezionato.
+Ãˆ esclusivamente il tasso di over-extraction osservato in quel piccolo negative-control selezionato.
 
 ## 20.1 Decisione
 
@@ -1068,7 +1068,7 @@ automatic R2 full-corpus = FALSE
 R2 diagnostic/human-guided only = TRUE
 ```
 
-Questa è una scelta progettuale importante: meglio conservare alcune omissioni che introdurre sistematicamente false estrazioni nel Layer 1.
+Questa Ã¨ una scelta progettuale importante: meglio conservare alcune omissioni che introdurre sistematicamente false estrazioni nel Layer 1.
 
 ---
 
@@ -1078,7 +1078,7 @@ Full corpus:
 
 ```text
 V5.2
-↓
+â†“
 Grounding R1 offline
 ```
 
@@ -1086,14 +1086,14 @@ NON:
 
 ```text
 V5.2
-↓
+â†“
 automatic R2
 ```
 
 Motivo:
 
 ```text
-il safety gate di recovery automatica non è passato
+il safety gate di recovery automatica non Ã¨ passato
 ```
 
 Quindi la baseline full-corpus rimane conservativa.
@@ -1245,9 +1245,9 @@ python src\week2_schemafree_extraction_v5_2.py `
 
 ---
 
-# 24. Primo full-corpus run — incidente del sort finale
+# 24. Primo full-corpus run â€” incidente del sort finale
 
-Il primo run arrivò fino a:
+Il primo run arrivÃ² fino a:
 
 ```text
 [24570/24570] chunks completed
@@ -1255,7 +1255,7 @@ usable = 24398
 invalid_or_failed = 172
 ```
 
-poi il processo terminò con:
+poi il processo terminÃ² con:
 
 ```text
 TypeError: '<' not supported between instances of 'str' and 'int'
@@ -1281,9 +1281,9 @@ success -> int
 failure -> str
 ```
 
-Python non può ordinare in modo coerente quei valori.
+Python non puÃ² ordinare in modo coerente quei valori.
 
-## 24.2 Perché il danno fu grave
+## 24.2 PerchÃ© il danno fu grave
 
 La prima versione scriveva gli output solo dopo il sort.
 
@@ -1312,7 +1312,7 @@ Conclusione:
 le risposte del primo full run non erano recuperabili
 ```
 
-È stato un errore di engineering del runner, NON:
+Ãˆ stato un errore di engineering del runner, NON:
 - un errore del prompt;
 - un errore del corpus;
 - un errore di Azure;
@@ -1320,9 +1320,9 @@ le risposte del primo full run non erano recuperabili
 
 ---
 
-# 25. Patch SAFE runner — checkpoint/resume
+# 25. Patch SAFE runner â€” checkpoint/resume
 
-Per evitare che un crash futuro potesse nuovamente distruggere un run costoso, il runner è stato patchato.
+Per evitare che un crash futuro potesse nuovamente distruggere un run costoso, il runner Ã¨ stato patchato.
 
 Backup:
 
@@ -1346,7 +1346,7 @@ WEEK2_V5_2_SAFE_RUNNER_PATCH_OK
 5. flush;
 6. os.fsync;
 7. resume automatico;
-8. dedup dei chunk già presenti;
+8. dedup dei chunk giÃ  presenti;
 9. skip dei chunk completati;
 10. repair di eventuale ultima riga checkpoint troncata;
 11. checkpoint_state.json;
@@ -1361,7 +1361,7 @@ La patch usa una chiave semanticamente omogenea del tipo:
 (str, int, str)
 ```
 
-così success/failure non producono più comparazioni `str` vs `int`.
+cosÃ¬ success/failure non producono piÃ¹ comparazioni `str` vs `int`.
 
 ---
 
@@ -1416,7 +1416,7 @@ checkpoint/resume realmente verificato
 
 ---
 
-# 27. Full corpus SAFE run — V5.2
+# 27. Full corpus SAFE run â€” V5.2
 
 Comando:
 
@@ -1520,11 +1520,11 @@ completion_tokens = 24,200,305
 total_tokens      = 87,353,828
 ```
 
-Questo è un dato operativo importante da conservare per la futura sezione costi.
+Questo Ã¨ un dato operativo importante da conservare per la futura sezione costi.
 
 ---
 
-# 28. Integrità del full run SAFE
+# 28. IntegritÃ  del full run SAFE
 
 Checkpoint state iniziale:
 
@@ -1559,7 +1559,7 @@ Quindi tutti i chunk sono contabilizzati.
 
 ---
 
-# 29. Failure audit — 34 chunk
+# 29. Failure audit â€” 34 chunk
 
 Breakdown del primo full SAFE run:
 
@@ -1617,7 +1617,7 @@ Questi casi vengono mantenuti come failure espliciti.
 
 # 30. Selective retry dei soli RateLimitError
 
-È stato preparato un retry che doveva rimuovere dal checkpoint SOLO i 18 failure transitori.
+Ãˆ stato preparato un retry che doveva rimuovere dal checkpoint SOLO i 18 failure transitori.
 
 Script:
 
@@ -1699,7 +1699,7 @@ Access denied due to invalid subscription key or wrong API endpoint
 
 ## 31.1 Diagnosi
 
-È stato verificato che:
+Ãˆ stato verificato che:
 
 ```text
 .env viene caricato correttamente
@@ -1708,7 +1708,7 @@ deployment presente
 API key presente
 ```
 
-La key è stata anche sostituita, ma il problema reale emerso successivamente era:
+La key Ã¨ stata anche sostituita, ma il problema reale emerso successivamente era:
 
 ```text
 credito Azure for Students esaurito
@@ -1727,7 +1727,7 @@ Quindi non era disponibile un rinnovo annuale immediato.
 
 ## 31.2 Decisione metodologica
 
-Non si è cambiato modello/provider per gli ultimi 18 chunk.
+Non si Ã¨ cambiato modello/provider per gli ultimi 18 chunk.
 
 Motivo:
 
@@ -1736,7 +1736,7 @@ mischiare un modello diverso dentro la stessa extraction V5.2
 renderebbe meno pulita la baseline sperimentale
 ```
 
-Si è quindi deciso di:
+Si Ã¨ quindi deciso di:
 
 ```text
 - preservare i 34 failure upstream;
@@ -1791,7 +1791,7 @@ Azure:
 azure_calls_made = 0
 ```
 
-Quindi il grounding finale è interamente offline.
+Quindi il grounding finale Ã¨ interamente offline.
 
 ---
 
@@ -1818,7 +1818,7 @@ Nota:
 
 ```text
 i 34 FAILED upstream non sono presenti qui
-perché non esiste una raw response da groundare
+perchÃ© non esiste una raw response da groundare
 ```
 
 ## 33.1 Accepted grounded finali
@@ -1891,7 +1891,7 @@ dopo:
 411666 + 111314 = 522980
 ```
 
-Questa è una verifica di integrità molto importante.
+Questa Ã¨ una verifica di integritÃ  molto importante.
 
 ---
 
@@ -1966,7 +1966,7 @@ LOCAL_ADJACENT_EXPANSION_L0_R1    =  23156
 LOCAL_ADJACENT_EXPANSION_L1_R0    =   5367
 ```
 
-La local expansion rimane limitata a una sola unità adiacente.
+La local expansion rimane limitata a una sola unitÃ  adiacente.
 
 ---
 
@@ -1996,14 +1996,14 @@ Raw V5.2 items with proposed=0 remain VALID_EMPTY;
 offline grounding cannot recover semantic omissions.
 ```
 
-Questa è una scelta corretta:
+Questa Ã¨ una scelta corretta:
 
 ```text
 Grounding R1
-non è un secondo extractor
+non Ã¨ un secondo extractor
 ```
 
-R1 può validare/localizzare ciò che è stato proposto; non deve inventare item mancanti.
+R1 puÃ² validare/localizzare ciÃ² che Ã¨ stato proposto; non deve inventare item mancanti.
 
 ---
 
@@ -2043,7 +2043,7 @@ summary.json               1,794 bytes
 
 ---
 
-# 41. Controllo CSV — errore da evitare
+# 41. Controllo CSV â€” errore da evitare
 
 Primo tentativo di conteggio:
 
@@ -2168,7 +2168,7 @@ a611351081017e6c734378c589ab117c924f6aa3f9074c29d32c7c44718eaf40
 
 # 43. Freeze receipt finale
 
-È stato creato:
+Ãˆ stato creato:
 
 ```text
 outputs/week2/extraction_full_v5_2_grounding_r1/freeze_receipt.json
@@ -2230,7 +2230,7 @@ Failure upstream:
 Copertura:
 
 ```text
-24536 / 24570 ≈ 99.86%
+24536 / 24570 â‰ˆ 99.86%
 ```
 
 I 34 failure NON devono essere nascosti.
@@ -2248,24 +2248,24 @@ Nota storica:
 ```text
 i 18 AuthenticationError corrispondono ai 18 chunk
 originariamente RateLimitError selezionati per retry;
-il retry è avvenuto dopo l'esaurimento del credito Azure.
+il retry Ã¨ avvenuto dopo l'esaurimento del credito Azure.
 ```
 
 ---
 
-# 45. Perché la Week 2 può essere considerata COMPLETE nonostante i 34 failure
+# 45. PerchÃ© la Week 2 puÃ² essere considerata COMPLETE nonostante i 34 failure
 
-Il risultato è difendibile perché:
+Il risultato Ã¨ difendibile perchÃ©:
 
 ```text
 1. tutti i 24570 chunk sono contabilizzati;
 2. non sono stati inventati dati per i 34 mancanti;
 3. i failure sono persistiti come failure espliciti;
-4. la copertura raw è ≈99.86%;
+4. la copertura raw Ã¨ â‰ˆ99.86%;
 5. Grounding R1 ha lavorato solo sui raw realmente disponibili;
 6. gli output grounded sono internamente consistenti;
-7. l'intera baseline è hashata e congelata;
-8. il Layer 1 della Week 3 potrà caricare soltanto assertion realmente supportate.
+7. l'intera baseline Ã¨ hashata e congelata;
+8. il Layer 1 della Week 3 potrÃ  caricare soltanto assertion realmente supportate.
 ```
 
 Il Cancello 2 della Week 3 riguarda:
@@ -2282,7 +2282,7 @@ Non significa:
 
 ---
 
-# 46. Stato delle attività manuali da non sovrastimare
+# 46. Stato delle attivitÃ  manuali da non sovrastimare
 
 ## Completato/registrato
 
@@ -2302,7 +2302,7 @@ manual_chunk_review_20.csv
 
 Il file esiste, ma il diario finale non contiene una conferma formale della review manuale del chunking.
 
-Questa distinzione è importante per non trasformare un artefatto “generato” in una QA “effettivamente completata”.
+Questa distinzione Ã¨ importante per non trasformare un artefatto â€œgeneratoâ€ in una QA â€œeffettivamente completataâ€.
 
 ---
 
@@ -2319,7 +2319,7 @@ Questa distinzione è importante per non trasformare un artefatto “generato”
 
 ### Nota sui runner storici
 
-Durante la Week 2 sono state eseguite versioni V1/V2/V3/V4/V5/V5.1/V5.2.  
+Durante la Week 2 sono state eseguite versioni V1/V2/V3/V4/V5/V5.1/V5.2.
 I nomi concettuali e gli output sono documentati qui; per ricostruire **tutti i nomi file locali esatti** presenti oggi nel repository usare:
 
 ```powershell
@@ -2332,7 +2332,7 @@ Sort-Object FullName |
 Format-Table -AutoSize
 ```
 
-Questo comando è preferibile a inventare retroattivamente un filename per una versione storica.
+Questo comando Ã¨ preferibile a inventare retroattivamente un filename per una versione storica.
 
 ---
 
@@ -2436,11 +2436,11 @@ Safety marker importante:
 RECOVERY_AUTOMATION_SAFETY_GATE_FAIL
 ```
 
-Questo non è un fallimento della Week 2: è il risultato di un test che ha impedito di automatizzare una recovery troppo aggressiva.
+Questo non Ã¨ un fallimento della Week 2: Ã¨ il risultato di un test che ha impedito di automatizzare una recovery troppo aggressiva.
 
 ---
 
-# 51. Comandi operativi principali — riepilogo
+# 51. Comandi operativi principali â€” riepilogo
 
 ## Attivazione
 
@@ -2591,12 +2591,12 @@ reject ambiguo
 che:
 
 ```text
-fuzzy match che può collegare evidenza sbagliata
+fuzzy match che puÃ² collegare evidenza sbagliata
 ```
 
 ## 52.5 No recovery automatica senza safety gate
 
-R2 è rimasto:
+R2 Ã¨ rimasto:
 
 ```text
 human-guided / diagnostic
@@ -2604,7 +2604,7 @@ human-guided / diagnostic
 
 ## 52.6 No cambio modello per tappare 18 failure
 
-Mantenere consistenza sperimentale è più importante di avere un conteggio cosmeticamente perfetto.
+Mantenere consistenza sperimentale Ã¨ piÃ¹ importante di avere un conteggio cosmeticamente perfetto.
 
 ## 52.7 Checkpoint obbligatorio per run costosi
 
@@ -2612,7 +2612,7 @@ Dopo l'incidente del primo full run:
 
 ```text
 un processo che fa decine di migliaia di chiamate
-NON può dipendere da una singola write finale
+NON puÃ² dipendere da una singola write finale
 ```
 
 ## 52.8 Hash degli artefatti
@@ -2633,7 +2633,7 @@ Localizzare offline.
 
 ## 53.2 Evidence text libero + exact substring troppo rigido
 
-Può generare false rejection da presentazione/whitespace.
+PuÃ² generare false rejection da presentazione/whitespace.
 
 ## 53.3 Fuzzy grounding
 
@@ -2701,7 +2701,7 @@ Vanno riportati.
 
 ---
 
-# 54. Dati numerici finali — snapshot sintetico
+# 54. Dati numerici finali â€” snapshot sintetico
 
 ```text
 REPORT
@@ -2717,7 +2717,7 @@ UPSTREAM FAILURES
 34
 
 RAW COVERAGE
-≈ 99.86%
+â‰ˆ 99.86%
 
 GROUNDING AZURE CALLS
 0
@@ -2798,7 +2798,7 @@ COMPLETE
 outputs/week2/extraction_full_v5_2/
 ```
 
-perché contiene la raw extraction pre-grounding.
+perchÃ© contiene la raw extraction pre-grounding.
 
 **Usare come baseline autorevole per l'Evidence Graph:**
 
@@ -2836,7 +2836,7 @@ item_rejections.csv
 La Week 2 risponde alla domanda:
 
 ```text
-“Che cosa è stato estratto dal testo e quale evidenza lo supporta?”
+â€œChe cosa Ã¨ stato estratto dal testo e quale evidenza lo supporta?â€
 ```
 
 La Week 3 deve trasformare questo risultato in un Evidence Graph immutabile:
@@ -2869,9 +2869,9 @@ Il loader Neo4j deve:
 
 # 58. Nota sul Gate della Week 3
 
-L'obiettivo successivo non è “avere zero failure di extraction”.
+L'obiettivo successivo non Ã¨ â€œavere zero failure di extractionâ€.
 
-L'obiettivo è:
+L'obiettivo Ã¨:
 
 ```text
 ogni arco osservato CARICATO
@@ -2893,19 +2893,19 @@ dato inventato
 # 59. Checklist prima di iniziare Week 3
 
 ```text
-[✓] 988 report congelati dalla Week 1
-[✓] 24570 chunk congelati
-[✓] chunk hash disponibile
-[✓] prompt V5.2 hashato
-[✓] config full V5.2 frozen
-[✓] Grounding R1 frozen
-[✓] 24536 chunk grounded
-[✓] 34 failure contabilizzati
-[✓] CSV count verificati con parser CSV
-[✓] SHA-256 artefatti
-[✓] freeze receipt
-[✓] recovery automatica disabilitata
-[✓] baseline autorevole identificata
+[âœ“] 988 report congelati dalla Week 1
+[âœ“] 24570 chunk congelati
+[âœ“] chunk hash disponibile
+[âœ“] prompt V5.2 hashato
+[âœ“] config full V5.2 frozen
+[âœ“] Grounding R1 frozen
+[âœ“] 24536 chunk grounded
+[âœ“] 34 failure contabilizzati
+[âœ“] CSV count verificati con parser CSV
+[âœ“] SHA-256 artefatti
+[âœ“] freeze receipt
+[âœ“] recovery automatica disabilitata
+[âœ“] baseline autorevole identificata
 ```
 
 ---
@@ -2921,50 +2921,50 @@ tesi-cti-kg-piano-esecutivo(1).md
 Sezione rilevante:
 
 ```text
-Settimana 2 — Estrazione aperta, prima versione
+Settimana 2 â€” Estrazione aperta, prima versione
 ```
 
 Principio architetturale che motiva tutta la Week 2:
 
 ```text
-Layer 1 — Evidence Graph
+Layer 1 â€” Evidence Graph
 immutabile
 provenance-aware
 ```
 
-La Week 2 prepara i dati che la Week 3 caricherà in Neo4j.
+La Week 2 prepara i dati che la Week 3 caricherÃ  in Neo4j.
 
 ---
 
-# 61. Nota finale di riproducibilità
+# 61. Nota finale di riproducibilitÃ
 
-La combinazione autorevole della Week 2 è:
+La combinazione autorevole della Week 2 Ã¨:
 
 ```text
 CORPUS WEEK1 FINALE
 988 report
-        ↓
+        â†“
 SEMANTIC RECURSIVE CHUNKING V1
 24570 chunk
-        ↓
+        â†“
 OPEN EXTRACTION V5.2
 prompt frozen
-        ↓
+        â†“
 24536 raw responses + 34 explicit failures
-        ↓
+        â†“
 GROUNDING R1 OFFLINE
-        ↓
+        â†“
 411666 accepted grounded items
 111314 rejected items
-        ↓
+        â†“
 INTEGRITY CHECK
-        ↓
+        â†“
 SHA-256 MANIFEST
-        ↓
+        â†“
 FREEZE RECEIPT
 ```
 
-Identità finale:
+IdentitÃ  finale:
 
 ```text
 experiment:
@@ -2981,9 +2981,9 @@ WEEK2_FULL_CORPUS_V5_2_GROUNDING_R1_FROZEN
 
 # 62. Chiusura
 
-La Week 2 non va interpretata soltanto come “abbiamo fatto chiamate a un LLM”.
+La Week 2 non va interpretata soltanto come â€œabbiamo fatto chiamate a un LLMâ€.
 
-Il risultato progettuale reale è:
+Il risultato progettuale reale Ã¨:
 
 ```text
 una baseline schema-free,
@@ -2997,5 +2997,5 @@ riproducibile
 e congelata per il caricamento nel Layer 1.
 ```
 
-Questo è l'input ufficiale per la Week 3.
+Questo Ã¨ l'input ufficiale per la Week 3.
 

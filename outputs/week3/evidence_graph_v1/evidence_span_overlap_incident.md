@@ -1,4 +1,4 @@
-# Week 3 — EvidenceSpan overlap provenance incident
+﻿# Week 3 â€” EvidenceSpan overlap provenance incident
 
 During the first Gate 2 audit, 1,653 of 87,850 assertions did not have a complete
 `source Chunk -> HAS_EVIDENCE_SPAN -> EvidenceSpan` path, although every assertion
