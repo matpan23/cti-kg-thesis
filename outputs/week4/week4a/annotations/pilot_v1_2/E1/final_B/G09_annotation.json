@@ -1,0 +1,1273 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "annotator_id": "B",
+  "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+  "document_sha256": "c6a54f5528150d75444a3a99813ca82b8387d61f61af7e0018a72559e2fddc9b",
+  "entity_candidate_universe_sha256": "15d762b3feb489b511cf5588efd40ad12035c2071fbf1fa006689b059ccd1c9f",
+  "relation_candidate_universe_sha256": null,
+  "mentions": [
+    {
+      "candidate_id": "G09-MC0001",
+      "start_char": 10,
+      "end_char_exclusive": 15,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0002",
+      "start_char": 69,
+      "end_char_exclusive": 72,
+      "surface": "RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0003",
+      "start_char": 75,
+      "end_char_exclusive": 92,
+      "surface": "Malwarebytes Labs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0004",
+      "start_char": 214,
+      "end_char_exclusive": 238,
+      "surface": "Threat Intelligence Team",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0005",
+      "start_char": 240,
+      "end_char_exclusive": 264,
+      "surface": "Threat Intelligence Team",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0006",
+      "start_char": 280,
+      "end_char_exclusive": 285,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0007",
+      "start_char": 339,
+      "end_char_exclusive": 342,
+      "surface": "RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0008",
+      "start_char": 760,
+      "end_char_exclusive": 767,
+      "surface": "victims",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0009",
+      "start_char": 782,
+      "end_char_exclusive": 799,
+      "surface": "malware campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0010",
+      "start_char": 1173,
+      "end_char_exclusive": 1186,
+      "surface": "Vicious Panda",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0011",
+      "start_char": 1188,
+      "end_char_exclusive": 1201,
+      "surface": "Mustang Panda",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0012",
+      "start_char": 1221,
+      "end_char_exclusive": 1228,
+      "surface": "Kimsuky",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0013",
+      "start_char": 1243,
+      "end_char_exclusive": 1254,
+      "surface": "Hades group",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0014",
+      "start_char": 1283,
+      "end_char_exclusive": 1288,
+      "surface": "APT28",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0015",
+      "start_char": 1291,
+      "end_char_exclusive": 1296,
+      "surface": "TA542",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0016",
+      "start_char": 1298,
+      "end_char_exclusive": 1304,
+      "surface": "Emotet",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0017",
+      "start_char": 1318,
+      "end_char_exclusive": 1323,
+      "surface": "Sweed",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0018",
+      "start_char": 1325,
+      "end_char_exclusive": 1332,
+      "surface": "Lokibot",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0019",
+      "start_char": 1348,
+      "end_char_exclusive": 1361,
+      "surface": "Red Drip team",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0020",
+      "start_char": 1376,
+      "end_char_exclusive": 1381,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0021",
+      "start_char": 1437,
+      "end_char_exclusive": 1463,
+      "surface": "Remote Administration Tool",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0022",
+      "start_char": 1471,
+      "end_char_exclusive": 1476,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0023",
+      "start_char": 1566,
+      "end_char_exclusive": 1575,
+      "surface": "embassies",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0024",
+      "start_char": 1599,
+      "end_char_exclusive": 1604,
+      "surface": "India",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0025",
+      "start_char": 1606,
+      "end_char_exclusive": 1611,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0026",
+      "start_char": 1705,
+      "end_char_exclusive": 1710,
+      "surface": "India",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0027",
+      "start_char": 1818,
+      "end_char_exclusive": 1835,
+      "surface": "Transparent Tribe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0028",
+      "start_char": 1837,
+      "end_char_exclusive": 1845,
+      "surface": "ProjectM",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0029",
+      "start_char": 1847,
+      "end_char_exclusive": 1861,
+      "surface": "Mythic\nLeopard",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0030",
+      "start_char": 1867,
+      "end_char_exclusive": 1877,
+      "surface": "TEMP.Lapis",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0031",
+      "start_char": 1879,
+      "end_char_exclusive": 1884,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0032",
+      "start_char": 1939,
+      "end_char_exclusive": 1944,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0033",
+      "start_char": 1990,
+      "end_char_exclusive": 2001,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0034",
+      "start_char": 2004,
+      "end_char_exclusive": 2021,
+      "surface": "Malwarebytes Labs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0035",
+      "start_char": 2143,
+      "end_char_exclusive": 2148,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0036",
+      "start_char": 2171,
+      "end_char_exclusive": 2185,
+      "surface": "spear phishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0037",
+      "start_char": 2236,
+      "end_char_exclusive": 2243,
+      "surface": "victims",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0038",
+      "start_char": 2276,
+      "end_char_exclusive": 2300,
+      "surface": "malicious macro document",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0039",
+      "start_char": 2307,
+      "end_char_exclusive": 2310,
+      "surface": "rtf",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0040",
+      "start_char": 2351,
+      "end_char_exclusive": 2364,
+      "surface": "CVE-2017-0199",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0041",
+      "start_char": 2400,
+      "end_char_exclusive": 2405,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0042",
+      "start_char": 2451,
+      "end_char_exclusive": 2469,
+      "surface": "malicious\ndocument",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0043",
+      "start_char": 2471,
+      "end_char_exclusive": 2479,
+      "surface": "Figure 1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0044",
+      "start_char": 2515,
+      "end_char_exclusive": 2520,
+      "surface": "India",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0045",
+      "start_char": 2522,
+      "end_char_exclusive": 2527,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0046",
+      "start_char": 2547,
+      "end_char_exclusive": 2552,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0047",
+      "start_char": 2555,
+      "end_char_exclusive": 2569,
+      "surface": "att=1579160420",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0048",
+      "start_char": 2572,
+      "end_char_exclusive": 2580,
+      "surface": "Figure 1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0049",
+      "start_char": 2582,
+      "end_char_exclusive": 2599,
+      "surface": "Phishing document",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0050",
+      "start_char": 2832,
+      "end_char_exclusive": 2850,
+      "surface": "malicious document",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0051",
+      "start_char": 2904,
+      "end_char_exclusive": 2915,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0052",
+      "start_char": 2938,
+      "end_char_exclusive": 2946,
+      "surface": "Figure 2",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0053",
+      "start_char": 2993,
+      "end_char_exclusive": 3000,
+      "surface": "Edlacar",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0054",
+      "start_char": 3007,
+      "end_char_exclusive": 3014,
+      "surface": "Uahaiws",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0055",
+      "start_char": 3058,
+      "end_char_exclusive": 3063,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0056",
+      "start_char": 3077,
+      "end_char_exclusive": 3098,
+      "surface": "coronavirus bandwagon",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0057",
+      "start_char": 3109,
+      "end_char_exclusive": 3120,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0058",
+      "start_char": 3123,
+      "end_char_exclusive": 3140,
+      "surface": "Malwarebytes Labs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0059",
+      "start_char": 3149,
+      "end_char_exclusive": 3170,
+      "surface": "blog.malwarebytes.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0060",
+      "start_char": 3262,
+      "end_char_exclusive": 3270,
+      "surface": "Figure 2",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0061",
+      "start_char": 3380,
+      "end_char_exclusive": 3390,
+      "surface": "zip\nformat",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0062",
+      "start_char": 3472,
+      "end_char_exclusive": 3477,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0063",
+      "start_char": 3491,
+      "end_char_exclusive": 3512,
+      "surface": "coronavirus bandwagon",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0064",
+      "start_char": 3523,
+      "end_char_exclusive": 3534,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0065",
+      "start_char": 3537,
+      "end_char_exclusive": 3554,
+      "surface": "Malwarebytes Labs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0066",
+      "start_char": 3563,
+      "end_char_exclusive": 3584,
+      "surface": "blog.malwarebytes.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0067",
+      "start_char": 3736,
+      "end_char_exclusive": 3747,
+      "surface": "zip payload",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0068",
+      "start_char": 3847,
+      "end_char_exclusive": 3854,
+      "surface": "payload",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0069",
+      "start_char": 3905,
+      "end_char_exclusive": 3919,
+      "surface": "Shell\nfunction",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0070",
+      "start_char": 3944,
+      "end_char_exclusive": 3955,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0071",
+      "start_char": 3960,
+      "end_char_exclusive": 3971,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0072",
+      "start_char": 3992,
+      "end_char_exclusive": 3996,
+      "surface": ".Net",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0073",
+      "start_char": 4047,
+      "end_char_exclusive": 4058,
+      "surface": "credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0074",
+      "start_char": 4068,
+      "end_char_exclusive": 4074,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0075",
+      "start_char": 4143,
+      "end_char_exclusive": 4149,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0076",
+      "start_char": 4209,
+      "end_char_exclusive": 4221,
+      "surface": "TCP protocol",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0077",
+      "start_char": 4278,
+      "end_char_exclusive": 4296,
+      "surface": "antivirus software",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0078",
+      "start_char": 4332,
+      "end_char_exclusive": 4337,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0079",
+      "start_char": 4351,
+      "end_char_exclusive": 4372,
+      "surface": "coronavirus bandwagon",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0080",
+      "start_char": 4383,
+      "end_char_exclusive": 4394,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0081",
+      "start_char": 4397,
+      "end_char_exclusive": 4414,
+      "surface": "Malwarebytes Labs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0082",
+      "start_char": 4423,
+      "end_char_exclusive": 4444,
+      "surface": "blog.malwarebytes.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0083",
+      "start_char": 4546,
+      "end_char_exclusive": 4557,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0084",
+      "start_char": 4584,
+      "end_char_exclusive": 4595,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0085",
+      "start_char": 4681,
+      "end_char_exclusive": 4687,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0086",
+      "start_char": 4720,
+      "end_char_exclusive": 4745,
+      "surface": "list of running processes",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0087",
+      "start_char": 4736,
+      "end_char_exclusive": 4745,
+      "surface": "processes",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0088",
+      "start_char": 4765,
+      "end_char_exclusive": 4781,
+      "surface": "machine hostname",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0089",
+      "start_char": 4791,
+      "end_char_exclusive": 4799,
+      "surface": "username",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0090",
+      "start_char": 4822,
+      "end_char_exclusive": 4840,
+      "surface": "TCP communications",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0091",
+      "start_char": 4861,
+      "end_char_exclusive": 4866,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0092",
+      "start_char": 4959,
+      "end_char_exclusive": 4968,
+      "surface": "BreachRAT",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0093",
+      "start_char": 4970,
+      "end_char_exclusive": 4979,
+      "surface": "DarkComet",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0094",
+      "start_char": 4981,
+      "end_char_exclusive": 4995,
+      "surface": "Luminosity RAT",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0095",
+      "start_char": 5001,
+      "end_char_exclusive": 5006,
+      "surface": "njRAT",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0096",
+      "start_char": 5011,
+      "end_char_exclusive": 5025,
+      "surface": "past campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0097",
+      "start_char": 5056,
+      "end_char_exclusive": 5071,
+      "surface": "Indian military",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0098",
+      "start_char": 5132,
+      "end_char_exclusive": 5168,
+      "surface": "army strategy and training documents",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0099",
+      "start_char": 5170,
+      "end_char_exclusive": 5188,
+      "surface": "tactical documents",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0100",
+      "start_char": 5269,
+      "end_char_exclusive": 5283,
+      "surface": "passport scans",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0101",
+      "start_char": 5322,
+      "end_char_exclusive": 5335,
+      "surface": "text messages",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0102",
+      "start_char": 5341,
+      "end_char_exclusive": 5356,
+      "surface": "contact details",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0103",
+      "start_char": 5557,
+      "end_char_exclusive": 5588,
+      "surface": "endpoint\ndetection and response",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0104",
+      "start_char": 5657,
+      "end_char_exclusive": 5662,
+      "surface": "APT36",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0105",
+      "start_char": 5676,
+      "end_char_exclusive": 5697,
+      "surface": "coronavirus bandwagon",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0106",
+      "start_char": 5708,
+      "end_char_exclusive": 5719,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0107",
+      "start_char": 5722,
+      "end_char_exclusive": 5739,
+      "surface": "Malwarebytes Labs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0108",
+      "start_char": 5794,
+      "end_char_exclusive": 5855,
+      "surface": "apt36-jumps-on-the-coronavirus-bandwagon-delivers-crimson-rat",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0109",
+      "start_char": 5872,
+      "end_char_exclusive": 5887,
+      "surface": "vulnerabilities",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0110",
+      "start_char": 6131,
+      "end_char_exclusive": 6157,
+      "surface": "social\nengineering attacks",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0111",
+      "start_char": 6163,
+      "end_char_exclusive": 6176,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0112",
+      "start_char": 6178,
+      "end_char_exclusive": 6190,
+      "surface": "Malwarebytes",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0113",
+      "start_char": 6410,
+      "end_char_exclusive": 6415,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0114",
+      "start_char": 6423,
+      "end_char_exclusive": 6432,
+      "surface": "maildrive",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0115",
+      "start_char": 6435,
+      "end_char_exclusive": 6440,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0116",
+      "start_char": 6442,
+      "end_char_exclusive": 6445,
+      "surface": "att",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0117",
+      "start_char": 6457,
+      "end_char_exclusive": 6462,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0118",
+      "start_char": 6470,
+      "end_char_exclusive": 6479,
+      "surface": "maildrive",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0119",
+      "start_char": 6482,
+      "end_char_exclusive": 6487,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0120",
+      "start_char": 6489,
+      "end_char_exclusive": 6492,
+      "surface": "att",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0121",
+      "start_char": 6493,
+      "end_char_exclusive": 6503,
+      "surface": "1581914657",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0122",
+      "start_char": 6650,
+      "end_char_exclusive": 6661,
+      "surface": "Crimson RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0123",
+      "start_char": 6662,
+      "end_char_exclusive": 6726,
+      "surface": "0ee399769a6e6e6d444a819ff0ca564ae584760baba93eff766926b1effe0010",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0124",
+      "start_char": 6793,
+      "end_char_exclusive": 6796,
+      "surface": "C2s",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0125",
+      "start_char": 6797,
+      "end_char_exclusive": 6807,
+      "surface": "107.175.64",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G09-MC0126",
+      "start_char": 6831,
+      "end_char_exclusive": 6836,
+      "surface": "MITRE",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    }
+  ],
+  "new_mention_proposals": [
+    {
+      "proposal_local_id": "N001",
+      "start_char": 1557,
+      "end_char_exclusive": 1564,
+      "surface": "defense",
+      "notes": "Delimited target sector missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N002",
+      "start_char": 1585,
+      "end_char_exclusive": 1604,
+      "surface": "government of India",
+      "notes": "Specific target organization missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N003",
+      "start_char": 2501,
+      "end_char_exclusive": 2520,
+      "surface": "government of India",
+      "notes": "Specific organization in the threat claim missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N004",
+      "start_char": 2522,
+      "end_char_exclusive": 2569,
+      "surface": "email.gov.in.maildrive[.]email/?\natt=1579160420",
+      "notes": "Complete malicious URL; frozen candidates cover only fragments"
+    },
+    {
+      "proposal_local_id": "N005",
+      "start_char": 3437,
+      "end_char_exclusive": 3446,
+      "surface": "UserForm1",
+      "notes": "Named technical identifier missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N006",
+      "start_char": 3757,
+      "end_char_exclusive": 3764,
+      "surface": "Uahaiws",
+      "notes": "Named directory missed at this occurrence"
+    },
+    {
+      "proposal_local_id": "N007",
+      "start_char": 3809,
+      "end_char_exclusive": 3818,
+      "surface": "UnAldizip",
+      "notes": "Named function missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N008",
+      "start_char": 3864,
+      "end_char_exclusive": 3871,
+      "surface": "Edlacar",
+      "notes": "Named directory missed at this occurrence"
+    },
+    {
+      "proposal_local_id": "N009",
+      "start_char": 3905,
+      "end_char_exclusive": 3910,
+      "surface": "Shell",
+      "notes": "Named function; frozen candidate includes a generic descriptor"
+    },
+    {
+      "proposal_local_id": "N010",
+      "start_char": 5056,
+      "end_char_exclusive": 5096,
+      "surface": "Indian military and government databases",
+      "notes": "Complete delimited target phrase; frozen candidate is only a fragment"
+    },
+    {
+      "proposal_local_id": "N011",
+      "start_char": 6410,
+      "end_char_exclusive": 6456,
+      "surface": "email.gov.in.maildrive[.]email/?att=1579160420",
+      "notes": "Complete IOC URL missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N012",
+      "start_char": 6457,
+      "end_char_exclusive": 6503,
+      "surface": "email.gov.in.maildrive[.]email/?att=1581914657",
+      "notes": "Complete IOC URL missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N013",
+      "start_char": 6520,
+      "end_char_exclusive": 6584,
+      "surface": "876939aa0aa157aa2581b74ddfc4cf03893cede542ade22a2d9ac70e2fef1656",
+      "notes": "Complete hash missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N014",
+      "start_char": 6585,
+      "end_char_exclusive": 6649,
+      "surface": "20da161f0174d2867d2a296d4e2a8ebd2f0c513165de6f2a6f455abcecf78f2a",
+      "notes": "Complete hash missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N015",
+      "start_char": 6728,
+      "end_char_exclusive": 6792,
+      "surface": "b67d764c981a298fa2bb14ca7faffc68ec30ad34380ad8a92911b2350104e748",
+      "notes": "Complete hash missed by the candidate set"
+    },
+    {
+      "proposal_local_id": "N016",
+      "start_char": 6797,
+      "end_char_exclusive": 6813,
+      "surface": "107.175.64[.]209",
+      "notes": "Complete IP; frozen candidate is only a fragment"
+    },
+    {
+      "proposal_local_id": "N017",
+      "start_char": 6815,
+      "end_char_exclusive": 6830,
+      "surface": "64.188.25[.]205",
+      "notes": "Complete IP missed by the candidate set"
+    }
+  ],
+  "relations": [],
+  "entity_review_complete": true,
+  "relation_review_complete": false,
+  "report_complete": false,
+  "annotator_notes": ""
+}

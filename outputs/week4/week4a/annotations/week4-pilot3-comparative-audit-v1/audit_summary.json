@@ -1,0 +1,57 @@
+{
+  "status": "WEEK4_PILOT3_COMPARATIVE_AUDIT_COMPLETE",
+  "pilot_id": "week4-pilot3-v1",
+  "annotators": [
+    "A",
+    "B"
+  ],
+  "structural_integrity": {
+    "hash_offsets_evidence_and_endpoint_references": "PASS",
+    "strict_json_schema": "FAIL_FORMAT_ONLY",
+    "schema_issue_explanation": [
+      "Guidelines require/mention per-item 'annotator', while JSON schema forbids it via additionalProperties=false.",
+      "Human-added mentions use proposal_source='Annotator_A'/'Annotator_B', while schema allows only GLINER/HUMAN_ADDED/NONE.",
+      "Original annotations were not modified; audit normalization treats Annotator_A/B as HUMAN_ADDED and ignores the redundant per-item annotator field."
+    ]
+  },
+  "mentions": {
+    "A_total": 453,
+    "B_total": 354,
+    "exact_matches": 315,
+    "exact_dice": 0.7806691449814126,
+    "exact_jaccard": 0.6402439024390244,
+    "aligned_matches_exact_plus_trivial_boundary": 325,
+    "aligned_dice": 0.80545229244114,
+    "aligned_jaccard": 0.6742738589211619,
+    "provisional_candidate_universe_confusion": {
+      "n11": 325,
+      "n10": 128,
+      "n01": 29,
+      "n00": 95
+    },
+    "provisional_kappa_entity": 0.3748818272780595,
+    "gate3_threshold": 0.7
+  },
+  "relations": {
+    "A_total": 253,
+    "B_total": 151,
+    "matched": 107,
+    "A_only": 146,
+    "B_only": 44,
+    "presence_dice": 0.5297029702970297,
+    "presence_jaccard": 0.3602693602693603,
+    "predicate_surface_exact_rate_on_matched": 0.6542056074766355,
+    "assertion_status_agreement_rate_on_matched": 0.9906542056074766,
+    "kappa_relation": "NOT_GATE_VALID_UNDER_CURRENT_V1_CANDIDATE_DEFINITION",
+    "reason": "The v1 guideline defines the relation candidate universe as the union of relations identified by A/B. That construction has no both-absent cells (n00=0), making Cohen's kappa prevalence-sensitive/unstable and unsuitable as a defensible Gate 3 statistic without a pre-defined negative candidate universe."
+  },
+  "gate3": {
+    "status": "NOT_PASSED",
+    "reason": [
+      "Provisional entity kappa=0.375 < 0.70.",
+      "Relation kappa cannot be defensibly finalized under the current v1 candidate-universe definition.",
+      "Relation presence overlap is also modest (Dice≈0.530), so the disagreement is substantive rather than only a kappa-prevalence artifact."
+    ],
+    "recommended_action": "Freeze these pilot annotations as diagnostic; revise/version the annotation+IAA protocol; re-run the 3-report pilot before annotating all 25 reports."
+  }
+}

@@ -1,0 +1,184 @@
+﻿gold_id,report_id,candidate_id,proposal_source,start_char,end_char_exclusive,surface,decision_A,notes_A,decision_B,notes_B,context,arbitrator_decision,arbitrator_rationale
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-HM0012,HUMAN_ADDED,5923,5938,Microsoft Excel,PRESENT,"Named software, but it appears only in generic mitigation advice rather than in a threat claim.",ABSENT,"Software nominato soltanto come esempio in una raccomandazione generale di aggiornamento, senza ruolo esplicito nell’attacco descritto.","vers Crimson RAT | Malwarebytes Labs
+https://blog.malwarebytes.com/threat-analysis/2020/03/apt36-jumps-on-the-coronavirus-bandwagon-delivers-crimson-rat/
+6/6
+Shoring up vulnerabilities by keeping all software (including Microsoft Excel and Word) up-to-date
+shields against exploit attacks. In addition, training employees and users to avoid opening
+coronavirus resources from unvetted sources can protect against this and other social
+engineering attacks ",UNREVIEWED,
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-HM0013,HUMAN_ADDED,5943,5947,Word,PRESENT,Named software (short form) appearing only in generic mitigation advice rather than in a threat claim.,ABSENT,"Software nominato soltanto come esempio in una raccomandazione generale di aggiornamento, senza ruolo esplicito nell’attacco descritto.","alwarebytes Labs
+https://blog.malwarebytes.com/threat-analysis/2020/03/apt36-jumps-on-the-coronavirus-bandwagon-delivers-crimson-rat/
+6/6
+Shoring up vulnerabilities by keeping all software (including Microsoft Excel and Word) up-to-date
+shields against exploit attacks. In addition, training employees and users to avoid opening
+coronavirus resources from unvetted sources can protect against this and other social
+engineering attacks from thre",UNREVIEWED,
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-MC0097,GLINER,5056,5071,Indian military,PRESENT,Coordination ambiguity: 'Indian military' may modify 'databases' ('Indian military and government databases'); kept as a delimited victim category.,ABSENT,,"ions
+Ongoing use of RATs
+APT36 has used many different malware families in the past, but has mostly deployed RATs, such
+as BreachRAT, DarkComet, Luminosity RAT, and njRAT.
+In past campaigns, they were able to compromise Indian military and government databases to
+steal sensitive data, including army strategy and training documents, tactical documents, and
+other ofﬁcial letters. They also were able to steal personal data, such as passport scans and
+per",UNREVIEWED,
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-HM0008,HUMAN_ADDED,1992,1999,Windows,ABSENT,"Windows is a named OS, but here it only qualifies the generic persistence technique 'run key' with no concrete registry path.",PRESENT,"Piattaforma nominata nel meccanismo di persistenza descritto, non identità specifica di una registry key.","rence for using the ASN AS63949.
+All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts
+in order to install its persistence mechanism. This was achieved through the use of a simple
+Windows run key. We believe that APT15 could have employed this technique in order to
+evade behavioural detection, rather than due to a lack of sophistication or development
+capability.
+Additional tools were recovered during th",UNREVIEWED,
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-HM0010,HUMAN_ADDED,2432,2446,Microsoft .NET,ABSENT,"Microsoft .NET is a proper name, but here it only describes the implementation framework of the tool, comparable to a generic technology such as 'TCP protocol'.",PRESENT,,"ring the incident, including a network scanning/enumeration
+tool, the archiving tool WinRAR and a bespoke Microsoft SharePoint enumeration and data
+dumping tool, known as 'spwebmember'.
+1/3
+
+
+spwebmember was written in Microsoft .NET and includes hardcoded values for client project
+names for data extraction. The tool would connect to the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'sp",UNREVIEWED,
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-HM0011,HUMAN_ADDED,2718,2722,.NET,ABSENT,"'.NET' only qualifies an unnamed generic tool ('their own .NET tool'); it is treated as an implementation descriptor, consistently with G11-HM0010.",PRESENT,,"mes for data extraction. The tool would connect to the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'spdata'. The group
+also used keyloggers and their own .NET tool to enumerate folders and dump data from
+Microsoft Exchange mailboxes.
+APT15 was also observed using Mimikatz to dump credentials and generate Kerberos golden
+tickets. This allowed the group to persist in the victim",UNREVIEWED,
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-HM0013,HUMAN_ADDED,4242,4249,Windows,ABSENT,"Windows only qualifies the generic class 'commands'; the concrete commands are listed separately (tasklist.exe, net.exe, etc.).",PRESENT,Piattaforma nominata per i comandi impiegati nella ricognizione.,"tacker's TTPs. Our
+decode scripts can be found on our Github page: https://github.com/nccgroup/Royal_APT
+Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+the land'. They utilised Windows commands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe, ping.exe, netstat.exe, net.exe, systeminfo.exe,
+ipconfig.exe and bcp.exe.
+Lateral movement was conducted through by a combinatio",UNREVIEWED,
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-MC0049,GLINER,2768,2796,Microsoft Exchange mailboxes,ABSENT,The span names a product (Microsoft Exchange) but the head 'mailboxes' denotes a generic class of data sources rather than a specific target.,PRESENT,," the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'spdata'. The group
+also used keyloggers and their own .NET tool to enumerate folders and dump data from
+Microsoft Exchange mailboxes.
+APT15 was also observed using Mimikatz to dump credentials and generate Kerberos golden
+tickets. This allowed the group to persist in the victim's network in the event of remediation
+actions being undertaken, such as a",UNREVIEWED,
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-MC0079,GLINER,4474,4485,net command,PRESENT,"Refers to a specific Windows command (net) used for lateral movement, but the span includes the generic head noun 'command'.",ABSENT,,"ands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe, ping.exe, netstat.exe, net.exe, systeminfo.exe,
+ipconfig.exe and bcp.exe.
+Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries",UNREVIEWED,
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-MC0106,GLINER,6030,6035,APT15,PRESENT,"Line introduces the list of possibly linked domains and could be read as an IOC list header (Q1); treated as a hedged prose claim, consistent with the other list-introducing sentences.",ABSENT,,"a[.]org
+The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org
+RoyalDNS backdoor was seen communicating to the domain:
+andspurs[.]com
+Possible linked APT15 domains include:
+Micakiz.wikaba[.]org
+cavanic9[.]net
+ridingduck[.]com
+zipcodeterm[.]com
+dnsapp[.]info
+Published date:&nbsp 10 March 2018
+Written by:&nbsp Rob Smallridge
+3/3
+",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0003,GLINER,353,379,Ministry of State Security,ABSENT,"Occurs in the standfirst/dek under the byline, before the first section heading; treated as headline scaffolding, but it could be read as body text.",PRESENT,,"3/
+The Recorded Future Blog
+Posted in
+Cyber Threat Intelligence
+by Insikt Group on May 17, 2017
+This is the first time researchers have been able to attribute a
+threat actor group with a high degree of confidence to the
+Ministry of State Security.
+Key Takeaways
+APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the
+Chinese Ministry of State Security (MSS).
+On May 9, a mysterious group called “intrusiontruth",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0061,GLINER,3354,3374,"Chinese
+intelligence",PRESENT,"Unnamed but delimited state actor that benefits from the backdoor; analogous to 'government of India', though it could be read as a generic referring expression.",ABSENT,," exposed
+a product that Boyusec and Huawei were jointly producing. According to the Pentagon’s report, the two companies
+were working together to produce security products, likely containing a backdoor, that would allow Chinese
+intelligence “to capture data and control computer and telecommunications equipment.” The article quotes
+government officials and analysts stating that Boyusec and the MSS are “closely connected,” and that Boyusec
+appears to be a co",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0066,GLINER,3669,3676,Boyusec,ABSENT,The sentence directly follows the map imagery credit after page marker 5/9 and is treated as the map caption; it could be body text.,PRESENT,,"he article quotes
+government officials and analysts stating that Boyusec and the MSS are “closely connected,” and that Boyusec
+appears to be a cover company for the MSS.
+5/9
+
+
+Imagery ©2017 DigitalGlobe, Map data ©2017
+Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.
+Boyusec’s work with its other “cooperative partner,” Guangdong ITSEC, has been less well-documented. As will be
+laid out below, Recorded Future",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0067,GLINER,3691,3700,Room 1103,ABSENT,"Only occurrence; inside the probable map caption (same ambiguity as G24-MC0066). If body text, it would be PRESENT as a specific location.",PRESENT,,"rnment officials and analysts stating that Boyusec and the MSS are “closely connected,” and that Boyusec
+appears to be a cover company for the MSS.
+5/9
+
+
+Imagery ©2017 DigitalGlobe, Map data ©2017
+Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.
+Boyusec’s work with its other “cooperative partner,” Guangdong ITSEC, has been less well-documented. As will be
+laid out below, Recorded Future’s research has conclude",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0068,GLINER,3708,3731,Huapu Square West Tower,ABSENT,"Only occurrence; inside the probable map caption (same ambiguity as G24-MC0066). If body text, it would be PRESENT as a specific location.",PRESENT,,"and analysts stating that Boyusec and the MSS are “closely connected,” and that Boyusec
+appears to be a cover company for the MSS.
+5/9
+
+
+Imagery ©2017 DigitalGlobe, Map data ©2017
+Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.
+Boyusec’s work with its other “cooperative partner,” Guangdong ITSEC, has been less well-documented. As will be
+laid out below, Recorded Future’s research has concluded that Guangdong ITSEC is subor",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0069,GLINER,3735,3744,Guangzhou,ABSENT,Same caption-vs-body ambiguity as G24-MC0066.,PRESENT,,"oyusec and the MSS are “closely connected,” and that Boyusec
+appears to be a cover company for the MSS.
+5/9
+
+
+Imagery ©2017 DigitalGlobe, Map data ©2017
+Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.
+Boyusec’s work with its other “cooperative partner,” Guangdong ITSEC, has been less well-documented. As will be
+laid out below, Recorded Future’s research has concluded that Guangdong ITSEC is subordinate to an ",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0070,GLINER,3746,3751,China,ABSENT,Same caption-vs-body ambiguity as G24-MC0066.,PRESENT,,"the MSS are “closely connected,” and that Boyusec
+appears to be a cover company for the MSS.
+5/9
+
+
+Imagery ©2017 DigitalGlobe, Map data ©2017
+Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.
+Boyusec’s work with its other “cooperative partner,” Guangdong ITSEC, has been less well-documented. As will be
+laid out below, Recorded Future’s research has concluded that Guangdong ITSEC is subordinate to an MSS-run",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0098,GLINER,5049,5054,China,ABSENT,"Possessive modifier inside 'China's National Information Security Standards Committee'; treated as non-autonomous within the committee name, though it could be read as a standalone country mention.",PRESENT,,"e, it is believed China may also use vulnerabilities derived from CNITSEC’s
+activities in intelligence operations. CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+work as a deputy head of China’s National Information Security Standards Committee as recently as January 2016.
+Recorded Future research identified several job advertisements on Chinese-language job sites such as
+jobs.zhaopin.com, jobui.com, and kanz",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0103,GLINER,5341,5365,"joint
+active defense lab",ABSENT,"Descriptive common-noun phrase for a specific lab whose explicit name is 'ADUL'; treated as a generic description, though it refers to a concrete lab.",PRESENT,," January 2016.
+Recorded Future research identified several job advertisements on Chinese-language job sites such as
+jobs.zhaopin.com, jobui.com, and kanzhun.com since 2015, Boyusec revealed a collaboratively established joint
+active defense lab (referred to as an ADUL) with Guangdong ITSEC in 2014. Boyusec stated that the mission of the
+joint lab was to develop risk-based security technology and to provide users with innovative network defense
+capabilities.
+6/",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0124,GLINER,6784,6813,Chinese intelligence services,PRESENT,"Unnamed but delimited state actor on whose behalf Boyusec operates; kept consistent with G24-MC0061, though it could be read as a generic referring expression.",ABSENT,,"rmation security services” mission, it
+cites only two partners, Huawei and Guangdong ITSEC.
+Intrusiontruth and the Washington Free Beacon have linked Boyusec to supporting and engaging in cyber
+activity on behalf of the Chinese intelligence services.
+Recorded Future’s open source research has revealed that Boyusec’s other partner is a field office for a
+branch of the MSS. Boyusec and Guangdong ITSEC have been documented working collaboratively together
+since at lea",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0134,GLINER,7392,7421,Chinese intelligence services,PRESENT,Unnamed but delimited state actor supported by Boyusec and Huawei; kept consistent with G24-MC0061.,ABSENT,,"ce mission, at all levels of the state to serve as cover for MSS intelligence
+operations.
+According to its website, Boyusec has only two collaborative partners, one of which (Huawei) it is working
+7/9
+
+
+with to support Chinese intelligence services, the other, Guangdong ITSEC, which is actually a field site for a
+branch of the MSS.
+Graphic displaying the relationship between the MSS and APT3.
+Impact
+The implications are clear and expansive. Recorded Future’s resea",UNREVIEWED,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-MC0144,GLINER,7848,7877,Chinese intelligence services,PRESENT,Unnamed but delimited state actor Boyusec works with; kept consistent with G24-MC0061.,ABSENT,,"uture’s research leads us to attribute APT3 to the Chinese
+Ministry of State Security and Boyusec with a high degree of confidence. Boyusec has a documented history of
+producing malicious technology and working with the Chinese intelligence services.
+APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the MSS.
+Companies in sectors that have been victimized by APT3 now must adjust their strategies to defend agai",UNREVIEWED,

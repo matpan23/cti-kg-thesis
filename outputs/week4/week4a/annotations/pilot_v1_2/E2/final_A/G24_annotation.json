@@ -1,0 +1,1549 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "annotator_id": "A",
+  "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+  "document_sha256": "be225a6a69a36856dc1b36a7ec0e50f2a354e8add5cb382ebfbedafe6545e6f4",
+  "entity_candidate_universe_sha256": "5ed7dcd66b9777b7ca57905543c63495de0c32c32d6315c6f88efeebe9d311f4",
+  "relation_candidate_universe_sha256": null,
+  "mentions": [
+    {
+      "candidate_id": "G24-MC0001",
+      "start_char": 45,
+      "end_char_exclusive": 79,
+      "surface": "Chinese Ministry of\nState Security",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0002",
+      "start_char": 87,
+      "end_char_exclusive": 91,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0003",
+      "start_char": 353,
+      "end_char_exclusive": 379,
+      "surface": "Ministry of State Security",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Occurs in the standfirst/dek under the byline, before the first section heading; treated as headline scaffolding, but it could be read as body text."
+    },
+    {
+      "candidate_id": "G24-MC0004",
+      "start_char": 395,
+      "end_char_exclusive": 399,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0005",
+      "start_char": 506,
+      "end_char_exclusive": 540,
+      "surface": "Chinese Ministry of State Security",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0006",
+      "start_char": 585,
+      "end_char_exclusive": 599,
+      "surface": "intrusiontruth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "intrusiontruth is the party that made the attribution claim; treated as a reporting source, though it is a named actor central to the narrative."
+    },
+    {
+      "candidate_id": "G24-MC0007",
+      "start_char": 612,
+      "end_char_exclusive": 616,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0008",
+      "start_char": 631,
+      "end_char_exclusive": 676,
+      "surface": "Guangzhou Boyu\nInformation Technology Company",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0009",
+      "start_char": 687,
+      "end_char_exclusive": 696,
+      "surface": "Guangzhou",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0010",
+      "start_char": 698,
+      "end_char_exclusive": 703,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0011",
+      "start_char": 801,
+      "end_char_exclusive": 808,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0012",
+      "start_char": 838,
+      "end_char_exclusive": 872,
+      "surface": "Chinese Ministry of State Security",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0013",
+      "start_char": 950,
+      "end_char_exclusive": 954,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0014",
+      "start_char": 1119,
+      "end_char_exclusive": 1133,
+      "surface": "intrusiontruth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "intrusiontruth is the party that identified the contractor; treated as a reporting source for consistency with G24-MC0006."
+    },
+    {
+      "candidate_id": "G24-MC0015",
+      "start_char": 1167,
+      "end_char_exclusive": 1201,
+      "surface": "Chinese Ministry of State\nSecurity",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0016",
+      "start_char": 1232,
+      "end_char_exclusive": 1236,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0017",
+      "start_char": 1290,
+      "end_char_exclusive": 1294,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0018",
+      "start_char": 1336,
+      "end_char_exclusive": 1350,
+      "surface": "intrusiontruth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0019",
+      "start_char": 1354,
+      "end_char_exclusive": 1358,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0020",
+      "start_char": 1362,
+      "end_char_exclusive": 1376,
+      "surface": "Intrusiontruth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Line 29 appears to be body text after the screenshot caption; intrusiontruth acts as the source of the documented connections, consistent with G24-MC0006."
+    },
+    {
+      "candidate_id": "G24-MC0021",
+      "start_char": 1437,
+      "end_char_exclusive": 1441,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0022",
+      "start_char": 1454,
+      "end_char_exclusive": 1459,
+      "surface": "Pirpi",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0023",
+      "start_char": 1529,
+      "end_char_exclusive": 1579,
+      "surface": "Guangzhou Boyu Information Technology\nCompany, Ltd",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0024",
+      "start_char": 1595,
+      "end_char_exclusive": 1602,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0025",
+      "start_char": 1643,
+      "end_char_exclusive": 1649,
+      "surface": "domain",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0026",
+      "start_char": 1672,
+      "end_char_exclusive": 1677,
+      "surface": "Pirpi",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "The two sentences after page marker 2/9 describe an image (registration details) and are treated as a caption; they could alternatively be body text."
+    },
+    {
+      "candidate_id": "G24-MC0027",
+      "start_char": 1725,
+      "end_char_exclusive": 1733,
+      "surface": "Dong Hao",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Only occurrence of Dong Hao in the report, inside what appears to be an image caption; if the lines are body text this would be PRESENT."
+    },
+    {
+      "candidate_id": "G24-MC0028",
+      "start_char": 1738,
+      "end_char_exclusive": 1745,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Same caption-vs-body ambiguity as G24-MC0026 and G24-MC0027."
+    },
+    {
+      "candidate_id": "G24-MC0029",
+      "start_char": 1747,
+      "end_char_exclusive": 1751,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0030",
+      "start_char": 1895,
+      "end_char_exclusive": 1898,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0031",
+      "start_char": 1964,
+      "end_char_exclusive": 1968,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0032",
+      "start_char": 2034,
+      "end_char_exclusive": 2037,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0033",
+      "start_char": 2142,
+      "end_char_exclusive": 2146,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0034",
+      "start_char": 2159,
+      "end_char_exclusive": 2163,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0035",
+      "start_char": 2184,
+      "end_char_exclusive": 2196,
+      "surface": "Gothic Panda",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0036",
+      "start_char": 2202,
+      "end_char_exclusive": 2208,
+      "surface": "TG-011",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0037",
+      "start_char": 2284,
+      "end_char_exclusive": 2288,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0038",
+      "start_char": 2346,
+      "end_char_exclusive": 2367,
+      "surface": "spearphishing attacks",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0039",
+      "start_char": 2369,
+      "end_char_exclusive": 2386,
+      "surface": "zero-day exploits",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0040",
+      "start_char": 2431,
+      "end_char_exclusive": 2450,
+      "surface": "remote access tools",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0041",
+      "start_char": 2452,
+      "end_char_exclusive": 2455,
+      "surface": "RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0042",
+      "start_char": 2469,
+      "end_char_exclusive": 2473,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0043",
+      "start_char": 2510,
+      "end_char_exclusive": 2517,
+      "surface": "defense",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0044",
+      "start_char": 2519,
+      "end_char_exclusive": 2537,
+      "surface": "telecommunications",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0045",
+      "start_char": 2539,
+      "end_char_exclusive": 2553,
+      "surface": "transportation",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0046",
+      "start_char": 2559,
+      "end_char_exclusive": 2586,
+      "surface": "advanced technology sectors",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Valid victim sector, but the span includes the shared head noun 'sectors'; the minimal span parallel to 'defense' would be 'advanced technology'."
+    },
+    {
+      "candidate_id": "G24-MC0047",
+      "start_char": 2638,
+      "end_char_exclusive": 2647,
+      "surface": "Hong Kong",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0048",
+      "start_char": 2653,
+      "end_char_exclusive": 2657,
+      "surface": "U.S.",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0049",
+      "start_char": 2700,
+      "end_char_exclusive": 2707,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0050",
+      "start_char": 2808,
+      "end_char_exclusive": 2827,
+      "surface": "Huawei Technologies",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0051",
+      "start_char": 2836,
+      "end_char_exclusive": 2895,
+      "surface": "Guangdong Information Technology Security Evaluation Center",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0052",
+      "start_char": 2900,
+      "end_char_exclusive": 2915,
+      "surface": "Guangdong\nITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0053",
+      "start_char": 2939,
+      "end_char_exclusive": 2946,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0054",
+      "start_char": 2974,
+      "end_char_exclusive": 2989,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0055",
+      "start_char": 3054,
+      "end_char_exclusive": 3076,
+      "surface": "Washington Free Beacon",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0056",
+      "start_char": 3093,
+      "end_char_exclusive": 3101,
+      "surface": "Pentagon",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0057",
+      "start_char": 3158,
+      "end_char_exclusive": 3165,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0058",
+      "start_char": 3170,
+      "end_char_exclusive": 3176,
+      "surface": "Huawei",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0059",
+      "start_char": 3218,
+      "end_char_exclusive": 3226,
+      "surface": "Pentagon",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0060",
+      "start_char": 3327,
+      "end_char_exclusive": 3335,
+      "surface": "backdoor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0061",
+      "start_char": 3354,
+      "end_char_exclusive": 3374,
+      "surface": "Chinese\nintelligence",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Unnamed but delimited state actor that benefits from the backdoor; analogous to 'government of India', though it could be read as a generic referring expression."
+    },
+    {
+      "candidate_id": "G24-MC0062",
+      "start_char": 3514,
+      "end_char_exclusive": 3521,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0063",
+      "start_char": 3530,
+      "end_char_exclusive": 3533,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0064",
+      "start_char": 3568,
+      "end_char_exclusive": 3575,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0065",
+      "start_char": 3614,
+      "end_char_exclusive": 3617,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0066",
+      "start_char": 3669,
+      "end_char_exclusive": 3676,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "The sentence directly follows the map imagery credit after page marker 5/9 and is treated as the map caption; it could be body text."
+    },
+    {
+      "candidate_id": "G24-MC0067",
+      "start_char": 3691,
+      "end_char_exclusive": 3700,
+      "surface": "Room 1103",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Only occurrence; inside the probable map caption (same ambiguity as G24-MC0066). If body text, it would be PRESENT as a specific location."
+    },
+    {
+      "candidate_id": "G24-MC0068",
+      "start_char": 3708,
+      "end_char_exclusive": 3731,
+      "surface": "Huapu Square West Tower",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Only occurrence; inside the probable map caption (same ambiguity as G24-MC0066). If body text, it would be PRESENT as a specific location."
+    },
+    {
+      "candidate_id": "G24-MC0069",
+      "start_char": 3735,
+      "end_char_exclusive": 3744,
+      "surface": "Guangzhou",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Same caption-vs-body ambiguity as G24-MC0066."
+    },
+    {
+      "candidate_id": "G24-MC0070",
+      "start_char": 3746,
+      "end_char_exclusive": 3751,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Same caption-vs-body ambiguity as G24-MC0066."
+    },
+    {
+      "candidate_id": "G24-MC0071",
+      "start_char": 3753,
+      "end_char_exclusive": 3760,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0072",
+      "start_char": 3806,
+      "end_char_exclusive": 3821,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0073",
+      "start_char": 3881,
+      "end_char_exclusive": 3896,
+      "surface": "Recorded Future",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0074",
+      "start_char": 3927,
+      "end_char_exclusive": 3942,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0075",
+      "start_char": 3964,
+      "end_char_exclusive": 3971,
+      "surface": "MSS-run",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "'MSS-run' is an adjectival compound; the referent is 'MSS', which is a valid mention but is not the candidate span."
+    },
+    {
+      "candidate_id": "G24-MC0076",
+      "start_char": 3992,
+      "end_char_exclusive": 4038,
+      "surface": "China Information Technology Evaluation Center",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0077",
+      "start_char": 4040,
+      "end_char_exclusive": 4047,
+      "surface": "CNITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0078",
+      "start_char": 4058,
+      "end_char_exclusive": 4065,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0079",
+      "start_char": 4088,
+      "end_char_exclusive": 4103,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0080",
+      "start_char": 4146,
+      "end_char_exclusive": 4161,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0081",
+      "start_char": 4255,
+      "end_char_exclusive": 4262,
+      "surface": "CNITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0082",
+      "start_char": 4302,
+      "end_char_exclusive": 4317,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0083",
+      "start_char": 4360,
+      "end_char_exclusive": 4367,
+      "surface": "CNITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0084",
+      "start_char": 4381,
+      "end_char_exclusive": 4396,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0085",
+      "start_char": 4425,
+      "end_char_exclusive": 4432,
+      "surface": "CNITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0086",
+      "start_char": 4511,
+      "end_char_exclusive": 4516,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0087",
+      "start_char": 4577,
+      "end_char_exclusive": 4591,
+      "surface": "Digital Domain",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0088",
+      "start_char": 4593,
+      "end_char_exclusive": 4600,
+      "surface": "CNITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0089",
+      "start_char": 4615,
+      "end_char_exclusive": 4618,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0090",
+      "start_char": 4692,
+      "end_char_exclusive": 4699,
+      "surface": "CNITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0091",
+      "start_char": 4715,
+      "end_char_exclusive": 4718,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0092",
+      "start_char": 4803,
+      "end_char_exclusive": 4807,
+      "surface": "U.S.",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0093",
+      "start_char": 4847,
+      "end_char_exclusive": 4852,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0094",
+      "start_char": 4866,
+      "end_char_exclusive": 4881,
+      "surface": "vulnerabilities",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0095",
+      "start_char": 4895,
+      "end_char_exclusive": 4902,
+      "surface": "CNITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0096",
+      "start_char": 4944,
+      "end_char_exclusive": 4951,
+      "surface": "CNITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0097",
+      "start_char": 5001,
+      "end_char_exclusive": 5004,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0098",
+      "start_char": 5049,
+      "end_char_exclusive": 5054,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Possessive modifier inside 'China's National Information Security Standards Committee'; treated as non-autonomous within the committee name, though it could be read as a standalone country mention."
+    },
+    {
+      "candidate_id": "G24-MC0099",
+      "start_char": 5057,
+      "end_char_exclusive": 5106,
+      "surface": "National Information Security Standards Committee",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0100",
+      "start_char": 5237,
+      "end_char_exclusive": 5253,
+      "surface": "jobs.zhaopin.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0101",
+      "start_char": 5255,
+      "end_char_exclusive": 5264,
+      "surface": "jobui.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0102",
+      "start_char": 5270,
+      "end_char_exclusive": 5281,
+      "surface": "kanzhun.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0103",
+      "start_char": 5341,
+      "end_char_exclusive": 5365,
+      "surface": "joint\nactive defense lab",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "Descriptive common-noun phrase for a specific lab whose explicit name is 'ADUL'; treated as a generic description, though it refers to a concrete lab."
+    },
+    {
+      "candidate_id": "G24-MC0104",
+      "start_char": 5385,
+      "end_char_exclusive": 5389,
+      "surface": "ADUL",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0105",
+      "start_char": 5396,
+      "end_char_exclusive": 5411,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0106",
+      "start_char": 5646,
+      "end_char_exclusive": 5661,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0107",
+      "start_char": 5697,
+      "end_char_exclusive": 5742,
+      "surface": "Guangzhou Boyu Information Technology Company",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0108",
+      "start_char": 5747,
+      "end_char_exclusive": 5762,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0109",
+      "start_char": 5823,
+      "end_char_exclusive": 5827,
+      "surface": "ADUL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0110",
+      "start_char": 5859,
+      "end_char_exclusive": 5863,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0111",
+      "start_char": 5889,
+      "end_char_exclusive": 5892,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0112",
+      "start_char": 6001,
+      "end_char_exclusive": 6004,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0113",
+      "start_char": 6204,
+      "end_char_exclusive": 6207,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0114",
+      "start_char": 6289,
+      "end_char_exclusive": 6294,
+      "surface": "CICIR",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0115",
+      "start_char": 6380,
+      "end_char_exclusive": 6384,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0116",
+      "start_char": 6389,
+      "end_char_exclusive": 6396,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0117",
+      "start_char": 6403,
+      "end_char_exclusive": 6406,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0118",
+      "start_char": 6503,
+      "end_char_exclusive": 6510,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0119",
+      "start_char": 6628,
+      "end_char_exclusive": 6634,
+      "surface": "Huawei",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0120",
+      "start_char": 6639,
+      "end_char_exclusive": 6654,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0121",
+      "start_char": 6656,
+      "end_char_exclusive": 6670,
+      "surface": "Intrusiontruth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "intrusiontruth is cited as one of the parties that linked Boyusec to cyber activity; treated as a reporting source, consistent with G24-MC0006."
+    },
+    {
+      "candidate_id": "G24-MC0122",
+      "start_char": 6679,
+      "end_char_exclusive": 6701,
+      "surface": "Washington Free Beacon",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0123",
+      "start_char": 6714,
+      "end_char_exclusive": 6721,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0124",
+      "start_char": 6784,
+      "end_char_exclusive": 6813,
+      "surface": "Chinese intelligence services",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Unnamed but delimited state actor on whose behalf Boyusec operates; kept consistent with G24-MC0061, though it could be read as a generic referring expression."
+    },
+    {
+      "candidate_id": "G24-MC0125",
+      "start_char": 6815,
+      "end_char_exclusive": 6830,
+      "surface": "Recorded Future",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0126",
+      "start_char": 6872,
+      "end_char_exclusive": 6879,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0127",
+      "start_char": 6934,
+      "end_char_exclusive": 6937,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0128",
+      "start_char": 6939,
+      "end_char_exclusive": 6946,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0129",
+      "start_char": 6951,
+      "end_char_exclusive": 6966,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0130",
+      "start_char": 7090,
+      "end_char_exclusive": 7093,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0131",
+      "start_char": 7233,
+      "end_char_exclusive": 7236,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0132",
+      "start_char": 7288,
+      "end_char_exclusive": 7295,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0133",
+      "start_char": 7347,
+      "end_char_exclusive": 7353,
+      "surface": "Huawei",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0134",
+      "start_char": 7392,
+      "end_char_exclusive": 7421,
+      "surface": "Chinese intelligence services",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Unnamed but delimited state actor supported by Boyusec and Huawei; kept consistent with G24-MC0061."
+    },
+    {
+      "candidate_id": "G24-MC0135",
+      "start_char": 7434,
+      "end_char_exclusive": 7449,
+      "surface": "Guangdong ITSEC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0136",
+      "start_char": 7502,
+      "end_char_exclusive": 7505,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0137",
+      "start_char": 7555,
+      "end_char_exclusive": 7558,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0138",
+      "start_char": 7563,
+      "end_char_exclusive": 7567,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0139",
+      "start_char": 7618,
+      "end_char_exclusive": 7633,
+      "surface": "Recorded Future",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0140",
+      "start_char": 7667,
+      "end_char_exclusive": 7671,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0141",
+      "start_char": 7679,
+      "end_char_exclusive": 7713,
+      "surface": "Chinese\nMinistry of State Security",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0142",
+      "start_char": 7718,
+      "end_char_exclusive": 7725,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0143",
+      "start_char": 7760,
+      "end_char_exclusive": 7767,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0144",
+      "start_char": 7848,
+      "end_char_exclusive": 7877,
+      "surface": "Chinese intelligence services",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Unnamed but delimited state actor Boyusec works with; kept consistent with G24-MC0061."
+    },
+    {
+      "candidate_id": "G24-MC0145",
+      "start_char": 7879,
+      "end_char_exclusive": 7883,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0146",
+      "start_char": 7990,
+      "end_char_exclusive": 7993,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0147",
+      "start_char": 8045,
+      "end_char_exclusive": 8049,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0148",
+      "start_char": 8137,
+      "end_char_exclusive": 8155,
+      "surface": "Chinese government",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0149",
+      "start_char": 8320,
+      "end_char_exclusive": 8324,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0150",
+      "start_char": 8426,
+      "end_char_exclusive": 8433,
+      "surface": "Boyusec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0151",
+      "start_char": 8453,
+      "end_char_exclusive": 8456,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0152",
+      "start_char": 8486,
+      "end_char_exclusive": 8491,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0153",
+      "start_char": 8551,
+      "end_char_exclusive": 8554,
+      "surface": "MSS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0154",
+      "start_char": 8747,
+      "end_char_exclusive": 8751,
+      "surface": "APT3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0155",
+      "start_char": 8777,
+      "end_char_exclusive": 8791,
+      "surface": "8/9\n\n\f\nsectors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0156",
+      "start_char": 8849,
+      "end_char_exclusive": 8873,
+      "surface": "green/alternative energy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0157",
+      "start_char": 8875,
+      "end_char_exclusive": 8913,
+      "surface": "defense-related science\nand technology",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0158",
+      "start_char": 8915,
+      "end_char_exclusive": 8925,
+      "surface": "biomedical",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-MC0159",
+      "start_char": 8931,
+      "end_char_exclusive": 8940,
+      "surface": "aerospace",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0001",
+      "start_char": 542,
+      "end_char_exclusive": 545,
+      "surface": "MSS",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0002",
+      "start_char": 1203,
+      "end_char_exclusive": 1206,
+      "surface": "MSS",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0003",
+      "start_char": 2179,
+      "end_char_exclusive": 2182,
+      "surface": "UPS",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0004",
+      "start_char": 2600,
+      "end_char_exclusive": 2634,
+      "surface": "government departments and bureaus",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": "The span omits the geographic qualifier ('in Hong Kong, the U.S., ...') that delimits the category, so it may be judged too generic or wrongly bounded."
+    },
+    {
+      "candidate_id": "G24-HM0005",
+      "start_char": 3964,
+      "end_char_exclusive": 3967,
+      "surface": "MSS",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0006",
+      "start_char": 4425,
+      "end_char_exclusive": 4451,
+      "surface": "CNITSEC’s Guangdong Office",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": "It is unclear whether this possessive designation is a proper alternative name of Guangdong ITSEC or just a descriptive phrase."
+    },
+    {
+      "candidate_id": "G24-HM0007",
+      "start_char": 4964,
+      "end_char_exclusive": 4975,
+      "surface": "Wu Shizhong",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0008",
+      "start_char": 5294,
+      "end_char_exclusive": 5301,
+      "surface": "Boyusec",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0009",
+      "start_char": 5421,
+      "end_char_exclusive": 5428,
+      "surface": "Boyusec",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0010",
+      "start_char": 8725,
+      "end_char_exclusive": 8740,
+      "surface": "Five Year Plans",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G24-HM0011",
+      "start_char": 8823,
+      "end_char_exclusive": 8837,
+      "surface": "Five Year Plan",
+      "proposal_source": "HUMAN_ADDED",
+      "decision": "PRESENT",
+      "notes": ""
+    }
+  ],
+  "new_mention_proposals": [],
+  "relations": [],
+  "entity_review_complete": true,
+  "relation_review_complete": false,
+  "report_complete": false,
+  "annotator_notes": ""
+}

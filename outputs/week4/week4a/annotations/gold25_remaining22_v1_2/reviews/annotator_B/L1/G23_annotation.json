@@ -1,0 +1,100 @@
+{
+"protocol_id": "week4-schemafree-annotation-v1.2",
+"gold_set_id": "week4-gold25-v1",
+"guideline_version": "week4-schemafree-annotation-v1.2",
+"candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+"annotator_id": "B",
+"report_id": "AN:39e53915de468512258066c3ae2875770bd68c45",
+"document_sha256": "745c72336bdbedb8e1d173937844a2e9ac44487f9c160fab67901d7e8966f4c7",
+"entity_candidate_universe_sha256": "fd7a9100030a86de05b433baf43744cd9bfa5177540e5540c9a86de4b87660fa",
+"relation_candidate_universe_sha256": null,
+"mentions": [
+{
+"candidate_id": "G23-MC0001",
+"start_char": 99,
+"end_char_exclusive": 110,
+"surface": "Bitdefender",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+},
+{
+"candidate_id": "G23-MC0002",
+"start_char": 254,
+"end_char_exclusive": 265,
+"surface": "bitdefender",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+},
+{
+"candidate_id": "G23-MC0003",
+"start_char": 270,
+"end_char_exclusive": 281,
+"surface": "Bitdefender",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+},
+{
+"candidate_id": "G23-MC0004",
+"start_char": 287,
+"end_char_exclusive": 321,
+"surface": "global security technology company",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+},
+{
+"candidate_id": "G23-MC0005",
+"start_char": 394,
+"end_char_exclusive": 415,
+"surface": "value-added alliances",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+},
+{
+"candidate_id": "G23-MC0006",
+"start_char": 466,
+"end_char_exclusive": 477,
+"surface": "Bitdefender",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+},
+{
+"candidate_id": "G23-MC0007",
+"start_char": 600,
+"end_char_exclusive": 637,
+"surface": "virtualization and cloud technologies",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+},
+{
+"candidate_id": "G23-MC0008",
+"start_char": 685,
+"end_char_exclusive": 696,
+"surface": "Bitdefender",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+},
+{
+"candidate_id": "G23-MC0009",
+"start_char": 943,
+"end_char_exclusive": 954,
+"surface": "bitdefender",
+"proposal_source": "GLINER",
+"decision": "ABSENT",
+"notes": ""
+}
+],
+"new_mention_proposals": [],
+"relations": [],
+"entity_review_complete": true,
+"relation_review_complete": false,
+"report_complete": false,
+"annotator_notes": ""
+}

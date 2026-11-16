@@ -1,0 +1,7 @@
+gold_id,annotator,document_sha256_ok,report_complete,mention_count,relation_count,bad_mention_slices,bad_evidence_slices,bad_endpoint_refs,duplicate_mention_ids,duplicate_relation_ids
+G09,A,True,True,107,63,0,0,0,0,0
+G09,B,True,True,88,41,0,0,0,0,0
+G11,A,True,True,151,84,0,0,0,0,0
+G11,B,True,True,114,50,0,0,0,0,0
+G24,A,True,True,195,106,0,0,0,0,0
+G24,B,True,True,152,60,0,0,0,0,0

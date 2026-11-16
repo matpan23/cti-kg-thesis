@@ -1,0 +1,1155 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "stage": "RELATION_PRESENCE_ARBITRATION",
+  "basis": "Final R1 relation-presence disagreements only",
+  "kappa_already_frozen": true,
+  "kappa_relation_pooled": 0.8160395961508125,
+  "disagreement_count": 38,
+  "allowed_arbitrator_decisions": [
+    "PRESENT",
+    "ABSENT"
+  ],
+  "items": [
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0036",
+      "endpoint_1_candidate_id": "G09-MC0015",
+      "endpoint_1_surface": "TA542",
+      "endpoint_2_candidate_id": "G09-MC0016",
+      "endpoint_2_surface": "Emotet",
+      "evidence_unit_id": "G09-EU0005",
+      "evidence_unit_text": " According to reports from ZDnet, many state-sponsored\nthreat actors have already started to distribute coronavirus lures, including:\nChinese APTs: Vicious Panda, Mustang Panda\nNorth Korean APTs: Kimsuky\nRussian APTs: Hades group (believed to have ties with APT28), TA542 (Emotet)\nOther APTs: Sweed (Lokibot)\nRecently, the Red Drip team reported that APT36 was using a decoy health advisory document to\nspread a Remote Administration Tool (RAT).",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "The parenthetical 'TA542 (Emotet)' juxtaposes the endpoints without stating the nature of the link (alias vs. malware used); choosing a predicate would require external knowledge, so it is treated as co-occurrence.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-MC0015",
+          "predicate": "is associated with",
+          "object_candidate_id": "G09-MC0016",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1291,
+          "evidence_end_char_exclusive": 1304,
+          "evidence_text": "TA542 (Emotet",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0043",
+      "endpoint_1_candidate_id": "G09-MC0017",
+      "endpoint_1_surface": "Sweed",
+      "endpoint_2_candidate_id": "G09-MC0018",
+      "endpoint_2_surface": "Lokibot",
+      "evidence_unit_id": "G09-EU0005",
+      "evidence_unit_text": " According to reports from ZDnet, many state-sponsored\nthreat actors have already started to distribute coronavirus lures, including:\nChinese APTs: Vicious Panda, Mustang Panda\nNorth Korean APTs: Kimsuky\nRussian APTs: Hades group (believed to have ties with APT28), TA542 (Emotet)\nOther APTs: Sweed (Lokibot)\nRecently, the Red Drip team reported that APT36 was using a decoy health advisory document to\nspread a Remote Administration Tool (RAT).",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "The parenthetical 'Sweed (Lokibot)' juxtaposes the endpoints without stating the nature of the link (alias vs. malware used); choosing a predicate would require external knowledge, so it is treated as co-occurrence.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-MC0017",
+          "predicate": "is associated with",
+          "object_candidate_id": "G09-MC0018",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1318,
+          "evidence_end_char_exclusive": 1332,
+          "evidence_text": "Sweed (Lokibot",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0057",
+      "endpoint_1_candidate_id": "G09-MC0027",
+      "endpoint_1_surface": "Transparent Tribe",
+      "endpoint_2_candidate_id": "G09-MC0028",
+      "endpoint_2_surface": "ProjectM",
+      "evidence_unit_id": "G09-EU0008",
+      "evidence_unit_text": " This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-MC0027",
+          "predicate": "is another name for",
+          "object_candidate_id": "G09-MC0028",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1770,
+          "evidence_end_char_exclusive": 1845,
+          "evidence_text": "This group, active since 2016, is also known as Transparent Tribe, ProjectM",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0058",
+      "endpoint_1_candidate_id": "G09-MC0027",
+      "endpoint_1_surface": "Transparent Tribe",
+      "endpoint_2_candidate_id": "G09-MC0029",
+      "endpoint_2_surface": "Mythic\nLeopard",
+      "evidence_unit_id": "G09-EU0008",
+      "evidence_unit_text": " This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-MC0027",
+          "predicate": "is another name for",
+          "object_candidate_id": "G09-MC0029",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1770,
+          "evidence_end_char_exclusive": 1861,
+          "evidence_text": "This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0059",
+      "endpoint_1_candidate_id": "G09-MC0027",
+      "endpoint_1_surface": "Transparent Tribe",
+      "endpoint_2_candidate_id": "G09-MC0030",
+      "endpoint_2_surface": "TEMP.Lapis",
+      "evidence_unit_id": "G09-EU0008",
+      "evidence_unit_text": " This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-MC0027",
+          "predicate": "is another name for",
+          "object_candidate_id": "G09-MC0030",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1770,
+          "evidence_end_char_exclusive": 1877,
+          "evidence_text": "This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0060",
+      "endpoint_1_candidate_id": "G09-MC0028",
+      "endpoint_1_surface": "ProjectM",
+      "endpoint_2_candidate_id": "G09-MC0029",
+      "endpoint_2_surface": "Mythic\nLeopard",
+      "evidence_unit_id": "G09-EU0008",
+      "evidence_unit_text": " This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-MC0028",
+          "predicate": "is another name for",
+          "object_candidate_id": "G09-MC0029",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1770,
+          "evidence_end_char_exclusive": 1861,
+          "evidence_text": "This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0061",
+      "endpoint_1_candidate_id": "G09-MC0028",
+      "endpoint_1_surface": "ProjectM",
+      "endpoint_2_candidate_id": "G09-MC0030",
+      "endpoint_2_surface": "TEMP.Lapis",
+      "evidence_unit_id": "G09-EU0008",
+      "evidence_unit_text": " This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-MC0028",
+          "predicate": "is another name for",
+          "object_candidate_id": "G09-MC0030",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1770,
+          "evidence_end_char_exclusive": 1877,
+          "evidence_text": "This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0062",
+      "endpoint_1_candidate_id": "G09-MC0029",
+      "endpoint_1_surface": "Mythic\nLeopard",
+      "endpoint_2_candidate_id": "G09-MC0030",
+      "endpoint_2_surface": "TEMP.Lapis",
+      "evidence_unit_id": "G09-EU0008",
+      "evidence_unit_text": " This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-MC0029",
+          "predicate": "is another name for",
+          "object_candidate_id": "G09-MC0030",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1770,
+          "evidence_end_char_exclusive": 1877,
+          "evidence_text": "This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic\nLeopard, and TEMP.Lapis",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0064",
+      "endpoint_1_candidate_id": "G09-HM0004",
+      "endpoint_1_surface": "government of India",
+      "endpoint_2_candidate_id": "G09-MC0041",
+      "endpoint_2_surface": "APT36",
+      "evidence_unit_id": "G09-EU0012",
+      "evidence_unit_text": "\nIn the coronavirus-themed attack, APT36 used a spear phishing email with a link to a malicious\ndocument (Figure 1) masquerading as the government of India (email.gov.in.maildrive[.]email/?\natt=1579160420).",
+      "decision_A": "PRESENT",
+      "assertions_A": [
+        {
+          "subject_candidate_id": "G09-MC0041",
+          "predicate": "impersonates",
+          "object_candidate_id": "G09-HM0004",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 2400,
+          "evidence_end_char_exclusive": 2520,
+          "evidence_text": "APT36 used a spear phishing email with a link to a malicious\ndocument (Figure 1) masquerading as the government of India",
+          "notes": ""
+        }
+      ],
+      "notes_A": "Grammatically the masquerading is predicated of the malicious document used by APT36, not of APT36 itself; the relation is mediated by the document.",
+      "decision_B": "ABSENT",
+      "assertions_B": [],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "relation_candidate_id": "G09-RC0067",
+      "endpoint_1_candidate_id": "G09-HM0007",
+      "endpoint_1_surface": "Uahaiws",
+      "endpoint_2_candidate_id": "G09-HM0008",
+      "endpoint_2_surface": "UnAldizip",
+      "evidence_unit_id": "G09-EU0018",
+      "evidence_unit_text": "\f\n3/17/2020\nAPT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs\nhttps://blog.malwarebytes.com/threat-analysis/2020/03/apt36-jumps-on-the-coronavirus-bandwagon-delivers-crimson-rat/\n4/6\nFigure 3: embedded payloads in ZIP format\nThen it drops the zip payload into the Uahaiws directory and unzips its content using the\n“UnAldizip” function, dropping the RAT payload into the Edlacar directory.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G09-HM0008",
+          "predicate": "unzips a payload placed in",
+          "object_candidate_id": "G09-HM0007",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 3718,
+          "evidence_end_char_exclusive": 3818,
+          "evidence_text": "Then it drops the zip payload into the Uahaiws directory and unzips its content using the\n“UnAldizip",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0005",
+      "endpoint_1_candidate_id": "G11-MC0011",
+      "endpoint_1_surface": "Ke3chang",
+      "endpoint_2_candidate_id": "G11-MC0012",
+      "endpoint_2_surface": "Mirage",
+      "evidence_unit_id": "G11-EU0002",
+      "evidence_unit_text": "\nAPT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0011",
+          "predicate": "is another name for",
+          "object_candidate_id": "G11-MC0012",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 445,
+          "evidence_end_char_exclusive": 485,
+          "evidence_text": "APT15 is also known as, Ke3chang, Mirage",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0006",
+      "endpoint_1_candidate_id": "G11-MC0011",
+      "endpoint_1_surface": "Ke3chang",
+      "endpoint_2_candidate_id": "G11-MC0013",
+      "endpoint_2_surface": "Vixen Panda GREF",
+      "evidence_unit_id": "G11-EU0002",
+      "evidence_unit_text": "\nAPT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0011",
+          "predicate": "is another name for",
+          "object_candidate_id": "G11-MC0013",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 445,
+          "evidence_end_char_exclusive": 503,
+          "evidence_text": "APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0007",
+      "endpoint_1_candidate_id": "G11-MC0011",
+      "endpoint_1_surface": "Ke3chang",
+      "endpoint_2_candidate_id": "G11-MC0014",
+      "endpoint_2_surface": "Playful Dragon",
+      "evidence_unit_id": "G11-EU0002",
+      "evidence_unit_text": "\nAPT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0011",
+          "predicate": "is another name for",
+          "object_candidate_id": "G11-MC0014",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 445,
+          "evidence_end_char_exclusive": 522,
+          "evidence_text": "APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0008",
+      "endpoint_1_candidate_id": "G11-MC0012",
+      "endpoint_1_surface": "Mirage",
+      "endpoint_2_candidate_id": "G11-MC0013",
+      "endpoint_2_surface": "Vixen Panda GREF",
+      "evidence_unit_id": "G11-EU0002",
+      "evidence_unit_text": "\nAPT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0012",
+          "predicate": "is another name for",
+          "object_candidate_id": "G11-MC0013",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 445,
+          "evidence_end_char_exclusive": 503,
+          "evidence_text": "APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0009",
+      "endpoint_1_candidate_id": "G11-MC0012",
+      "endpoint_1_surface": "Mirage",
+      "endpoint_2_candidate_id": "G11-MC0014",
+      "endpoint_2_surface": "Playful Dragon",
+      "evidence_unit_id": "G11-EU0002",
+      "evidence_unit_text": "\nAPT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0012",
+          "predicate": "is another name for",
+          "object_candidate_id": "G11-MC0014",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 445,
+          "evidence_end_char_exclusive": 522,
+          "evidence_text": "APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0010",
+      "endpoint_1_candidate_id": "G11-MC0013",
+      "endpoint_1_surface": "Vixen Panda GREF",
+      "endpoint_2_candidate_id": "G11-MC0014",
+      "endpoint_2_surface": "Playful Dragon",
+      "evidence_unit_id": "G11-EU0002",
+      "evidence_unit_text": "\nAPT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0013",
+          "predicate": "is another name for",
+          "object_candidate_id": "G11-MC0014",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 445,
+          "evidence_end_char_exclusive": 522,
+          "evidence_text": "APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0025",
+      "endpoint_1_candidate_id": "G11-HM0004",
+      "endpoint_1_surface": "Internet Explorer",
+      "endpoint_2_candidate_id": "G11-MC0024",
+      "endpoint_2_surface": "RoyalCli",
+      "evidence_unit_id": "G11-EU0007",
+      "evidence_unit_text": " The name RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer (IE) by using the COM interface IWebBrowser2.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0024",
+          "predicate": "communicates through",
+          "object_candidate_id": "G11-HM0004",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1115,
+          "evidence_end_char_exclusive": 1376,
+          "evidence_text": "RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0029",
+      "endpoint_1_candidate_id": "G11-HM0005",
+      "endpoint_1_surface": "IE",
+      "endpoint_2_candidate_id": "G11-MC0024",
+      "endpoint_2_surface": "RoyalCli",
+      "evidence_unit_id": "G11-EU0007",
+      "evidence_unit_text": " The name RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer (IE) by using the COM interface IWebBrowser2.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0024",
+          "predicate": "communicates through",
+          "object_candidate_id": "G11-HM0005",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1115,
+          "evidence_end_char_exclusive": 1380,
+          "evidence_text": "RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer (IE",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0034",
+      "endpoint_1_candidate_id": "G11-MC0024",
+      "endpoint_1_surface": "RoyalCli",
+      "endpoint_2_candidate_id": "G11-MC0028",
+      "endpoint_2_surface": "BS2005",
+      "evidence_unit_id": "G11-EU0007",
+      "evidence_unit_text": " The name RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer (IE) by using the COM interface IWebBrowser2.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0024",
+          "predicate": "uses the same C2 communication mechanism as",
+          "object_candidate_id": "G11-MC0028",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1115,
+          "evidence_end_char_exclusive": 1288,
+          "evidence_text": "RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0035",
+      "endpoint_1_candidate_id": "G11-MC0024",
+      "endpoint_1_surface": "RoyalCli",
+      "endpoint_2_candidate_id": "G11-MC0031",
+      "endpoint_2_surface": "IWebBrowser2",
+      "evidence_unit_id": "G11-EU0007",
+      "evidence_unit_text": " The name RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer (IE) by using the COM interface IWebBrowser2.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0024",
+          "predicate": "uses the COM interface",
+          "object_candidate_id": "G11-MC0031",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1115,
+          "evidence_end_char_exclusive": 1421,
+          "evidence_text": "RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer (IE) by using the COM interface IWebBrowser2",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0036",
+      "endpoint_1_candidate_id": "G11-MC0027",
+      "endpoint_1_surface": "RoyalCli",
+      "endpoint_2_candidate_id": "G11-MC0028",
+      "endpoint_2_surface": "BS2005",
+      "evidence_unit_id": "G11-EU0007",
+      "evidence_unit_text": " The name RoyalCli was chosen by us due to a debugging path left in the\nbinary:\nc:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb\nRoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer (IE) by using the COM interface IWebBrowser2.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0027",
+          "predicate": "uses the same C2 communication mechanism as",
+          "object_candidate_id": "G11-MC0028",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1269,
+          "evidence_end_char_exclusive": 1288,
+          "evidence_text": "RoyalCli and BS2005",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0070",
+      "endpoint_1_candidate_id": "G11-HM0014",
+      "endpoint_1_surface": "net",
+      "endpoint_2_candidate_id": "G11-HM0015",
+      "endpoint_2_surface": "C$",
+      "evidence_unit_id": "G11-EU0031",
+      "evidence_unit_text": "\nLateral movement was conducted through by a combination of net command, mounting the C$\nshare of hosts and manually copying files to or from compromised hosts.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-HM0014",
+          "predicate": "is used in combination with",
+          "object_candidate_id": "G11-HM0015",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 4415,
+          "evidence_end_char_exclusive": 4502,
+          "evidence_text": "Lateral movement was conducted through by a combination of net command, mounting the C$",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0124",
+      "endpoint_1_candidate_id": "G11-MC0088",
+      "endpoint_1_surface": "Royal DNS",
+      "endpoint_2_candidate_id": "G11-MC0096",
+      "endpoint_2_surface": "APT15",
+      "evidence_unit_id": "G11-EU0036",
+      "evidence_unit_text": "\f\nIOCs\nBelow are a number of hashes relating to the backdoors identified in use by APT15\nRoyal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>\nBS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b\nBS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f\nRoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to Royal DNS requires resolving the anaphor 'these backdoors'.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0096",
+          "predicate": "operates through",
+          "object_candidate_id": "G11-MC0088",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 5068,
+          "evidence_end_char_exclusive": 5571,
+          "evidence_text": "Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>\nBS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b\nBS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f\nRoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0133",
+      "endpoint_1_candidate_id": "G11-MC0090",
+      "endpoint_1_surface": "BS2005",
+      "endpoint_2_candidate_id": "G11-MC0096",
+      "endpoint_2_surface": "APT15",
+      "evidence_unit_id": "G11-EU0036",
+      "evidence_unit_text": "\f\nIOCs\nBelow are a number of hashes relating to the backdoors identified in use by APT15\nRoyal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>\nBS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b\nBS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f\nRoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to BS2005 requires resolving the anaphor 'these backdoors'.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0096",
+          "predicate": "operates through",
+          "object_candidate_id": "G11-MC0090",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 5145,
+          "evidence_end_char_exclusive": 5571,
+          "evidence_text": "BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b\nBS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f\nRoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0136",
+      "endpoint_1_candidate_id": "G11-MC0091",
+      "endpoint_1_surface": "BS2005",
+      "endpoint_2_candidate_id": "G11-MC0096",
+      "endpoint_2_surface": "APT15",
+      "evidence_unit_id": "G11-EU0036",
+      "evidence_unit_text": "\f\nIOCs\nBelow are a number of hashes relating to the backdoors identified in use by APT15\nRoyal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>\nBS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b\nBS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f\nRoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to BS2005 requires resolving the anaphor 'these backdoors'.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0096",
+          "predicate": "operates through",
+          "object_candidate_id": "G11-MC0091",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 5218,
+          "evidence_end_char_exclusive": 5571,
+          "evidence_text": "BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f\nRoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0138",
+      "endpoint_1_candidate_id": "G11-MC0092",
+      "endpoint_1_surface": "RoyalCli",
+      "endpoint_2_candidate_id": "G11-MC0096",
+      "endpoint_2_surface": "APT15",
+      "evidence_unit_id": "G11-EU0036",
+      "evidence_unit_text": "\f\nIOCs\nBelow are a number of hashes relating to the backdoors identified in use by APT15\nRoyal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>\nBS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b\nBS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f\nRoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to RoyalCli requires resolving the anaphor 'these backdoors'.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0096",
+          "predicate": "operates through",
+          "object_candidate_id": "G11-MC0092",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 5291,
+          "evidence_end_char_exclusive": 5571,
+          "evidence_text": "RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "relation_candidate_id": "G11-RC0139",
+      "endpoint_1_candidate_id": "G11-MC0093",
+      "endpoint_1_surface": "MS Exchange Tool",
+      "endpoint_2_candidate_id": "G11-MC0096",
+      "endpoint_2_surface": "APT15",
+      "evidence_unit_id": "G11-EU0036",
+      "evidence_unit_text": "\f\nIOCs\nBelow are a number of hashes relating to the backdoors identified in use by APT15\nRoyal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>\nBS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b\nBS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f\nRoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785\nMS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to MS Exchange Tool requires resolving the anaphor, and the item is named a tool rather than a backdoor.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G11-MC0096",
+          "predicate": "operates through",
+          "object_candidate_id": "G11-MC0093",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 5366,
+          "evidence_end_char_exclusive": 5571,
+          "evidence_text": "MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce\nNCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity\nthrough the use of these backdoors",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0012",
+      "endpoint_1_candidate_id": "G24-HM0002",
+      "endpoint_1_surface": "MSS",
+      "endpoint_2_candidate_id": "G24-MC0016",
+      "endpoint_2_surface": "APT3",
+      "evidence_unit_id": "G24-EU0006",
+      "evidence_unit_text": "\nIntroduction\nOn May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State\nSecurity (MSS) as the group behind the APT3 cyber intrusions.",
+      "decision_A": "PRESENT",
+      "assertions_A": [
+        {
+          "subject_candidate_id": "G24-MC0016",
+          "predicate": "is attributed to a contractor for",
+          "object_candidate_id": "G24-HM0002",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1146,
+          "evidence_end_char_exclusive": 1236,
+          "evidence_text": "a contractor for the Chinese Ministry of State\nSecurity (MSS) as the group behind the APT3",
+          "notes": ""
+        }
+      ],
+      "notes_A": "The link is mediated by an unnamed contractor ('a contractor for the MSS ... behind the APT3 cyber intrusions'); it could be judged indirect.",
+      "decision_B": "ABSENT",
+      "assertions_B": [],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0013",
+      "endpoint_1_candidate_id": "G24-MC0015",
+      "endpoint_1_surface": "Chinese Ministry of State\nSecurity",
+      "endpoint_2_candidate_id": "G24-MC0016",
+      "endpoint_2_surface": "APT3",
+      "evidence_unit_id": "G24-EU0006",
+      "evidence_unit_text": "\nIntroduction\nOn May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State\nSecurity (MSS) as the group behind the APT3 cyber intrusions.",
+      "decision_A": "PRESENT",
+      "assertions_A": [
+        {
+          "subject_candidate_id": "G24-MC0016",
+          "predicate": "is attributed to a contractor for",
+          "object_candidate_id": "G24-MC0015",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1146,
+          "evidence_end_char_exclusive": 1236,
+          "evidence_text": "a contractor for the Chinese Ministry of State\nSecurity (MSS) as the group behind the APT3",
+          "notes": ""
+        }
+      ],
+      "notes_A": "The link is mediated by an unnamed contractor ('a contractor for the MSS ... behind the APT3 cyber intrusions'); it could be judged indirect.",
+      "decision_B": "ABSENT",
+      "assertions_B": [],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0023",
+      "endpoint_1_candidate_id": "G24-HM0003",
+      "endpoint_1_surface": "UPS",
+      "endpoint_2_candidate_id": "G24-MC0035",
+      "endpoint_2_surface": "Gothic Panda",
+      "evidence_unit_id": "G24-EU0018",
+      "evidence_unit_text": "\nBackground\nAPT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at\nleast 2010.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT3; their mutual equivalence follows only by transitivity, not from a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G24-HM0003",
+          "predicate": "is another name for",
+          "object_candidate_id": "G24-MC0035",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 2159,
+          "evidence_end_char_exclusive": 2196,
+          "evidence_text": "APT3 (also known as UPS, Gothic Panda",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0024",
+      "endpoint_1_candidate_id": "G24-HM0003",
+      "endpoint_1_surface": "UPS",
+      "endpoint_2_candidate_id": "G24-MC0036",
+      "endpoint_2_surface": "TG-011",
+      "evidence_unit_id": "G24-EU0018",
+      "evidence_unit_text": "\nBackground\nAPT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at\nleast 2010.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT3; their mutual equivalence follows only by transitivity, not from a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G24-HM0003",
+          "predicate": "is another name for",
+          "object_candidate_id": "G24-MC0036",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 2159,
+          "evidence_end_char_exclusive": 2208,
+          "evidence_text": "APT3 (also known as UPS, Gothic Panda, and TG-011",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0027",
+      "endpoint_1_candidate_id": "G24-MC0035",
+      "endpoint_1_surface": "Gothic Panda",
+      "endpoint_2_candidate_id": "G24-MC0036",
+      "endpoint_2_surface": "TG-011",
+      "evidence_unit_id": "G24-EU0018",
+      "evidence_unit_text": "\nBackground\nAPT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at\nleast 2010.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "Both are listed as aliases of APT3; their mutual equivalence follows only by transitivity, not from a direct statement.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G24-MC0035",
+          "predicate": "is another name for",
+          "object_candidate_id": "G24-MC0036",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 2159,
+          "evidence_end_char_exclusive": 2208,
+          "evidence_text": "APT3 (also known as UPS, Gothic Panda, and TG-011",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0070",
+      "endpoint_1_candidate_id": "G24-MC0067",
+      "endpoint_1_surface": "Room 1103",
+      "endpoint_2_candidate_id": "G24-MC0069",
+      "endpoint_2_surface": "Guangzhou",
+      "evidence_unit_id": "G24-EU0028",
+      "evidence_unit_text": "\f\nImagery ©2017 DigitalGlobe, Map data ©2017\nBoyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "'in Guangzhou' most naturally attaches to the tower; locating the room in Guangzhou requires transitive inference.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G24-MC0067",
+          "predicate": "is located in",
+          "object_candidate_id": "G24-MC0069",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 3691,
+          "evidence_end_char_exclusive": 3744,
+          "evidence_text": "Room 1103 of the Huapu Square West Tower in Guangzhou",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0071",
+      "endpoint_1_candidate_id": "G24-MC0067",
+      "endpoint_1_surface": "Room 1103",
+      "endpoint_2_candidate_id": "G24-MC0070",
+      "endpoint_2_surface": "China",
+      "evidence_unit_id": "G24-EU0028",
+      "evidence_unit_text": "\f\nImagery ©2017 DigitalGlobe, Map data ©2017\nBoyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.",
+      "decision_A": "ABSENT",
+      "assertions_A": [],
+      "notes_A": "'in Guangzhou, China' most naturally attaches to the tower; locating the room in China requires transitive inference.",
+      "decision_B": "PRESENT",
+      "assertions_B": [
+        {
+          "subject_candidate_id": "G24-MC0067",
+          "predicate": "is located in",
+          "object_candidate_id": "G24-MC0070",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 3691,
+          "evidence_end_char_exclusive": 3751,
+          "evidence_text": "Room 1103 of the Huapu Square West Tower in Guangzhou, China",
+          "notes": ""
+        }
+      ],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0109",
+      "endpoint_1_candidate_id": "G24-MC0115",
+      "endpoint_1_surface": "APT3",
+      "endpoint_2_candidate_id": "G24-MC0117",
+      "endpoint_2_surface": "MSS",
+      "evidence_unit_id": "G24-EU0047",
+      "evidence_unit_text": "\nIn the case of APT3 and Boyusec, this MSS operational concept serves as a model for understanding the cyber\nactivity and lifecycle:\nWhile Boyusec has a website, an online presence, and a stated “information security services” mission, it\ncites only two partners, Huawei and Guangdong ITSEC.",
+      "decision_A": "PRESENT",
+      "assertions_A": [
+        {
+          "subject_candidate_id": "G24-MC0115",
+          "predicate": "follows the operational concept of",
+          "object_candidate_id": "G24-MC0117",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 6365,
+          "evidence_end_char_exclusive": 6495,
+          "evidence_text": "In the case of APT3 and Boyusec, this MSS operational concept serves as a model for understanding the cyber\nactivity and lifecycle",
+          "notes": ""
+        }
+      ],
+      "notes_A": "The relation is an analytical framing (the MSS operational concept models the case of APT3), mediated by abstract nouns.",
+      "decision_B": "ABSENT",
+      "assertions_B": [],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0113",
+      "endpoint_1_candidate_id": "G24-MC0116",
+      "endpoint_1_surface": "Boyusec",
+      "endpoint_2_candidate_id": "G24-MC0117",
+      "endpoint_2_surface": "MSS",
+      "evidence_unit_id": "G24-EU0047",
+      "evidence_unit_text": "\nIn the case of APT3 and Boyusec, this MSS operational concept serves as a model for understanding the cyber\nactivity and lifecycle:\nWhile Boyusec has a website, an online presence, and a stated “information security services” mission, it\ncites only two partners, Huawei and Guangdong ITSEC.",
+      "decision_A": "PRESENT",
+      "assertions_A": [
+        {
+          "subject_candidate_id": "G24-MC0116",
+          "predicate": "follows the operational concept of",
+          "object_candidate_id": "G24-MC0117",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 6389,
+          "evidence_end_char_exclusive": 6495,
+          "evidence_text": "Boyusec, this MSS operational concept serves as a model for understanding the cyber\nactivity and lifecycle",
+          "notes": ""
+        }
+      ],
+      "notes_A": "The relation is an analytical framing (the MSS operational concept models the case of Boyusec), mediated by abstract nouns.",
+      "decision_B": "ABSENT",
+      "assertions_B": [],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0141",
+      "endpoint_1_candidate_id": "G24-MC0150",
+      "endpoint_1_surface": "Boyusec",
+      "endpoint_2_candidate_id": "G24-MC0152",
+      "endpoint_2_surface": "China",
+      "evidence_unit_id": "G24-EU0061",
+      "evidence_unit_text": "\nAPT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is\nan asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.",
+      "decision_A": "PRESENT",
+      "assertions_A": [
+        {
+          "subject_candidate_id": "G24-MC0150",
+          "predicate": "supports the goals of",
+          "object_candidate_id": "G24-MC0152",
+          "assertion_status": "HEDGED",
+          "evidence_start_char": 8426,
+          "evidence_end_char_exclusive": 8545,
+          "evidence_text": "Boyusec is\nan asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals",
+          "notes": ""
+        }
+      ],
+      "notes_A": "Relies on resolving 'their' (within the same unit) to Boyusec and the MSS; the plural antecedent is slightly ambiguous.",
+      "decision_B": "ABSENT",
+      "assertions_B": [],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    },
+    {
+      "gold_id": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "relation_candidate_id": "G24-RC0142",
+      "endpoint_1_candidate_id": "G24-MC0151",
+      "endpoint_1_surface": "MSS",
+      "endpoint_2_candidate_id": "G24-MC0152",
+      "endpoint_2_surface": "China",
+      "evidence_unit_id": "G24-EU0061",
+      "evidence_unit_text": "\nAPT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is\nan asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.",
+      "decision_A": "PRESENT",
+      "assertions_A": [
+        {
+          "subject_candidate_id": "G24-MC0151",
+          "predicate": "supports the goals of",
+          "object_candidate_id": "G24-MC0152",
+          "assertion_status": "HEDGED",
+          "evidence_start_char": 8453,
+          "evidence_end_char_exclusive": 8545,
+          "evidence_text": "MSS and their activities support China’s political, economic, diplomatic, and military goals",
+          "notes": ""
+        }
+      ],
+      "notes_A": "Relies on resolving 'their' (within the same unit) to Boyusec and the MSS; the plural antecedent is slightly ambiguous.",
+      "decision_B": "ABSENT",
+      "assertions_B": [],
+      "notes_B": "",
+      "arbitrator_decision": "PRESENT",
+      "arbitrator_rationale": ""
+    }
+  ],
+  "complete": true
+}

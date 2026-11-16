@@ -1,0 +1,4 @@
+gold_id,A_relations,B_relations,matched_relations,A_only_relations,B_only_relations,dice_relation_presence,jaccard_relation_presence,literal_union_kappa_no_both_absent_not_gate_valid,predicate_surface_exact_matches,predicate_surface_exact_rate,assertion_status_matches,assertion_status_agreement_rate
+G09,63,41,27,36,14,0.5192307692307693,0.35064935064935066,-0.3546798029556648,24,0.8888888888888888,27,1.0
+G11,84,50,35,49,15,0.5223880597014925,0.35353535353535354,-0.30209617755856977,18,0.5142857142857142,35,1.0
+G24,106,60,45,61,15,0.5421686746987951,0.371900826446281,-0.24843877273961437,28,0.6222222222222222,44,0.9777777777777777

@@ -1,0 +1,177 @@
+﻿gold_id,relation_candidate_id,endpoint_1_surface,endpoint_2_surface,evidence_unit_id,evidence_unit_text,decision_A,decision_B,notes_A,notes_B,arbitrator_decision,arbitrator_rationale
+G09,G09-RC0036,TA542,Emotet,G09-EU0005," According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda, Mustang Panda
+North Korean APTs: Kimsuky
+Russian APTs: Hades group (believed to have ties with APT28), TA542 (Emotet)
+Other APTs: Sweed (Lokibot)
+Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+spread a Remote Administration Tool (RAT).",ABSENT,PRESENT,"The parenthetical 'TA542 (Emotet)' juxtaposes the endpoints without stating the nature of the link (alias vs. malware used); choosing a predicate would require external knowledge, so it is treated as co-occurrence.",,UNREVIEWED,
+G09,G09-RC0043,Sweed,Lokibot,G09-EU0005," According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda, Mustang Panda
+North Korean APTs: Kimsuky
+Russian APTs: Hades group (believed to have ties with APT28), TA542 (Emotet)
+Other APTs: Sweed (Lokibot)
+Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+spread a Remote Administration Tool (RAT).",ABSENT,PRESENT,"The parenthetical 'Sweed (Lokibot)' juxtaposes the endpoints without stating the nature of the link (alias vs. malware used); choosing a predicate would require external knowledge, so it is treated as co-occurrence.",,UNREVIEWED,
+G09,G09-RC0057,Transparent Tribe,ProjectM,G09-EU0008," This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis.",ABSENT,PRESENT,"Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",,UNREVIEWED,
+G09,G09-RC0058,Transparent Tribe,"Mythic
+Leopard",G09-EU0008," This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis.",ABSENT,PRESENT,"Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",,UNREVIEWED,
+G09,G09-RC0059,Transparent Tribe,TEMP.Lapis,G09-EU0008," This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis.",ABSENT,PRESENT,"Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",,UNREVIEWED,
+G09,G09-RC0060,ProjectM,"Mythic
+Leopard",G09-EU0008," This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis.",ABSENT,PRESENT,"Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",,UNREVIEWED,
+G09,G09-RC0061,ProjectM,TEMP.Lapis,G09-EU0008," This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis.",ABSENT,PRESENT,"Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",,UNREVIEWED,
+G09,G09-RC0062,"Mythic
+Leopard",TEMP.Lapis,G09-EU0008," This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis.",ABSENT,PRESENT,"Both names are listed as aliases of 'This group', whose antecedent lies in another unit and is not marked here; their mutual alias relation follows only by transitivity and is not stated directly between the two endpoints.",,UNREVIEWED,
+G09,G09-RC0064,government of India,APT36,G09-EU0012,"
+In the coronavirus-themed attack, APT36 used a spear phishing email with a link to a malicious
+document (Figure 1) masquerading as the government of India (email.gov.in.maildrive[.]email/?
+att=1579160420).",PRESENT,ABSENT,"Grammatically the masquerading is predicated of the malicious document used by APT36, not of APT36 itself; the relation is mediated by the document.",,UNREVIEWED,
+G09,G09-RC0067,Uahaiws,UnAldizip,G09-EU0018,"
+3/17/2020
+APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+https://blog.malwarebytes.com/threat-analysis/2020/03/apt36-jumps-on-the-coronavirus-bandwagon-delivers-crimson-rat/
+4/6
+Figure 3: embedded payloads in ZIP format
+Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar directory.",ABSENT,PRESENT,,,UNREVIEWED,
+G11,G11-RC0005,Ke3chang,Mirage,G11-EU0002,"
+APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",ABSENT,PRESENT,"Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",,UNREVIEWED,
+G11,G11-RC0006,Ke3chang,Vixen Panda GREF,G11-EU0002,"
+APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",ABSENT,PRESENT,"Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",,UNREVIEWED,
+G11,G11-RC0007,Ke3chang,Playful Dragon,G11-EU0002,"
+APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",ABSENT,PRESENT,"Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",,UNREVIEWED,
+G11,G11-RC0008,Mirage,Vixen Panda GREF,G11-EU0002,"
+APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",ABSENT,PRESENT,"Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",,UNREVIEWED,
+G11,G11-RC0009,Mirage,Playful Dragon,G11-EU0002,"
+APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",ABSENT,PRESENT,"Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",,UNREVIEWED,
+G11,G11-RC0010,Vixen Panda GREF,Playful Dragon,G11-EU0002,"
+APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.",ABSENT,PRESENT,"Both are listed as aliases of APT15; an alias link between them follows only by transitivity, not by a direct statement.",,UNREVIEWED,
+G11,G11-RC0025,Internet Explorer,RoyalCli,G11-EU0007," The name RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2.",ABSENT,PRESENT,,,UNREVIEWED,
+G11,G11-RC0029,IE,RoyalCli,G11-EU0007," The name RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2.",ABSENT,PRESENT,,,UNREVIEWED,
+G11,G11-RC0034,RoyalCli,BS2005,G11-EU0007," The name RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2.",ABSENT,PRESENT,,,UNREVIEWED,
+G11,G11-RC0035,RoyalCli,IWebBrowser2,G11-EU0007," The name RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2.",ABSENT,PRESENT,,,UNREVIEWED,
+G11,G11-RC0036,RoyalCli,BS2005,G11-EU0007," The name RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2.",ABSENT,PRESENT,,,UNREVIEWED,
+G11,G11-RC0070,net,C$,G11-EU0031,"
+Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts.",ABSENT,PRESENT,,,UNREVIEWED,
+G11,G11-RC0124,Royal DNS,APT15,G11-EU0036,"
+IOCs
+Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors.",ABSENT,PRESENT,The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to Royal DNS requires resolving the anaphor 'these backdoors'.,,UNREVIEWED,
+G11,G11-RC0133,BS2005,APT15,G11-EU0036,"
+IOCs
+Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors.",ABSENT,PRESENT,The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to BS2005 requires resolving the anaphor 'these backdoors'.,,UNREVIEWED,
+G11,G11-RC0136,BS2005,APT15,G11-EU0036,"
+IOCs
+Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors.",ABSENT,PRESENT,The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to BS2005 requires resolving the anaphor 'these backdoors'.,,UNREVIEWED,
+G11,G11-RC0138,RoyalCli,APT15,G11-EU0036,"
+IOCs
+Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors.",ABSENT,PRESENT,The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to RoyalCli requires resolving the anaphor 'these backdoors'.,,UNREVIEWED,
+G11,G11-RC0139,MS Exchange Tool,APT15,G11-EU0036,"
+IOCs
+Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors.",ABSENT,PRESENT,"The final sentence mentions APT15 activity 'through the use of these backdoors'; linking it to MS Exchange Tool requires resolving the anaphor, and the item is named a tool rather than a backdoor.",,UNREVIEWED,
+G24,G24-RC0012,MSS,APT3,G24-EU0006,"
+Introduction
+On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions.",PRESENT,ABSENT,The link is mediated by an unnamed contractor ('a contractor for the MSS ... behind the APT3 cyber intrusions'); it could be judged indirect.,,UNREVIEWED,
+G24,G24-RC0013,"Chinese Ministry of State
+Security",APT3,G24-EU0006,"
+Introduction
+On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions.",PRESENT,ABSENT,The link is mediated by an unnamed contractor ('a contractor for the MSS ... behind the APT3 cyber intrusions'); it could be judged indirect.,,UNREVIEWED,
+G24,G24-RC0023,UPS,Gothic Panda,G24-EU0018,"
+Background
+APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+least 2010.",ABSENT,PRESENT,"Both are listed as aliases of APT3; their mutual equivalence follows only by transitivity, not from a direct statement.",,UNREVIEWED,
+G24,G24-RC0024,UPS,TG-011,G24-EU0018,"
+Background
+APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+least 2010.",ABSENT,PRESENT,"Both are listed as aliases of APT3; their mutual equivalence follows only by transitivity, not from a direct statement.",,UNREVIEWED,
+G24,G24-RC0027,Gothic Panda,TG-011,G24-EU0018,"
+Background
+APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+least 2010.",ABSENT,PRESENT,"Both are listed as aliases of APT3; their mutual equivalence follows only by transitivity, not from a direct statement.",,UNREVIEWED,
+G24,G24-RC0070,Room 1103,Guangzhou,G24-EU0028,"
+Imagery ©2017 DigitalGlobe, Map data ©2017
+Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.",ABSENT,PRESENT,'in Guangzhou' most naturally attaches to the tower; locating the room in Guangzhou requires transitive inference.,,UNREVIEWED,
+G24,G24-RC0071,Room 1103,China,G24-EU0028,"
+Imagery ©2017 DigitalGlobe, Map data ©2017
+Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China.",ABSENT,PRESENT,"'in Guangzhou, China' most naturally attaches to the tower; locating the room in China requires transitive inference.",,UNREVIEWED,
+G24,G24-RC0109,APT3,MSS,G24-EU0047,"
+In the case of APT3 and Boyusec, this MSS operational concept serves as a model for understanding the cyber
+activity and lifecycle:
+While Boyusec has a website, an online presence, and a stated “information security services” mission, it
+cites only two partners, Huawei and Guangdong ITSEC.",PRESENT,ABSENT,"The relation is an analytical framing (the MSS operational concept models the case of APT3), mediated by abstract nouns.",,UNREVIEWED,
+G24,G24-RC0113,Boyusec,MSS,G24-EU0047,"
+In the case of APT3 and Boyusec, this MSS operational concept serves as a model for understanding the cyber
+activity and lifecycle:
+While Boyusec has a website, an online presence, and a stated “information security services” mission, it
+cites only two partners, Huawei and Guangdong ITSEC.",PRESENT,ABSENT,"The relation is an analytical framing (the MSS operational concept models the case of Boyusec), mediated by abstract nouns.",,UNREVIEWED,
+G24,G24-RC0141,Boyusec,China,G24-EU0061,"
+APT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is
+an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.",PRESENT,ABSENT,Relies on resolving 'their' (within the same unit) to Boyusec and the MSS; the plural antecedent is slightly ambiguous.,,UNREVIEWED,
+G24,G24-RC0142,MSS,China,G24-EU0061,"
+APT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is
+an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.",PRESENT,ABSENT,Relies on resolving 'their' (within the same unit) to Boyusec and the MSS; the plural antecedent is slightly ambiguous.,,UNREVIEWED,

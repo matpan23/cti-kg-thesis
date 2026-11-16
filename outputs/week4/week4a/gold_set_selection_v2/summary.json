@@ -1,0 +1,72 @@
+{
+  "status": "WEEK4_GOLD25_V2_CANDIDATES_OK",
+  "experiment_id": "week4-gold-selection-v2",
+  "seed": 42,
+  "supersedes": "week4-gold-selection-v1 (diagnostic only; not frozen)",
+  "preferred_pool": {
+    "definition": "<=50 chunks, <=80000 chars, grounded_chunks>0, failed_chunk_ratio<=0.10",
+    "reports": 891
+  },
+  "selection_design": {
+    "multi_alias_cross_vendor": 10,
+    "relation_dense": 12,
+    "sparse_controls": 3,
+    "sparse_control_subtypes": {
+      "HARD_NEGATIVE": 1,
+      "SPARSE_POSITIVE": 2
+    },
+    "note": "10/12/3 is an operational design for this run. All selected reports are restricted to the preferred annotation pool. The thesis plan prescribes 25 vendor-balanced reports with oversampling of multi-alias clusters, but not exact quotas."
+  },
+  "selected_reports": 25,
+  "selected_by_stratum": {
+    "A_MULTI_ALIAS_CROSS_VENDOR": 10,
+    "B_RELATION_DENSE": 12,
+    "C_SPARSE_CONTROL": 3
+  },
+  "selected_by_collection": {
+    "aptnotes": 5,
+    "cybermonitor": 12,
+    "panza": 8
+  },
+  "selected_by_vendor": {
+    "truesec": 1,
+    "arbor networks": 1,
+    "CrowdStrike": 2,
+    "nao-sec": 1,
+    "ironnet": 1,
+    "medium": 1,
+    "sans": 1,
+    "Malwarebytes": 1,
+    "anomali": 1,
+    "ncc group": 1,
+    "microsoft": 1,
+    "SentinelOne": 1,
+    "eset": 1,
+    "cybergeeks": 1,
+    "www.cloudsek.com": 1,
+    "genians": 1,
+    "picus security": 2,
+    "spycloud": 1,
+    "www.microsoft.com": 1,
+    "www.cyfirma.com": 1,
+    "Bitdefender": 1,
+    "recorded future": 1,
+    "threatinte": 1
+  },
+  "unique_vendors_selected": 23,
+  "annotation_burden": {
+    "LOW": 21,
+    "MEDIUM": 4
+  },
+  "high_burden_reports": 0,
+  "max_chunks_selected": 42,
+  "max_document_chars_selected": 54061,
+  "multi_alias_clusters_covered_by_A": 53,
+  "files": {
+    "candidates": "outputs/week4/gold_set_selection_v2/gold25_candidates_v2.csv",
+    "manual_review": "outputs/week4/gold_set_selection_v2/manual_review_25_v2.csv",
+    "replacement_pool": "outputs/week4/gold_set_selection_v2/replacement_pool_v2.csv"
+  },
+  "azure_calls_made": 0,
+  "graph_writes_made": 0
+}

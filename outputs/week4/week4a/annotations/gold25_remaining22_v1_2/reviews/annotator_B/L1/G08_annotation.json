@@ -1,0 +1,1493 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "annotator_id": "B",
+  "report_id": "CM:b9edbab15b408d13e9e0847827122b76a311b016",
+  "document_sha256": "51b26de6343a296bdf86cef97e2d749acf3193bfb408c8a4ee6bdf68b2416abc",
+  "entity_candidate_universe_sha256": "2a43ec159a4bae4b5ac501d3340d7add28b09e4bd00c10358ed8ec1131f881fe",
+  "relation_candidate_universe_sha256": null,
+  "mentions": [
+    {
+      "candidate_id": "G08-MC0001",
+      "start_char": 80,
+      "end_char_exclusive": 105,
+      "surface": "CrowdStrike ServicesWendi",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0002",
+      "start_char": 132,
+      "end_char_exclusive": 153,
+      "surface": "IBM Security Services",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0003",
+      "start_char": 159,
+      "end_char_exclusive": 176,
+      "surface": "CROWDSTRIKE, INC.",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0004",
+      "start_char": 234,
+      "end_char_exclusive": 254,
+      "surface": "CrowdStrike Services",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0005",
+      "start_char": 298,
+      "end_char_exclusive": 340,
+      "surface": "Air Force Office of Special Investigations",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0006",
+      "start_char": 341,
+      "end_char_exclusive": 349,
+      "surface": "LINKEDIN",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0007",
+      "start_char": 375,
+      "end_char_exclusive": 385,
+      "surface": "@WendiLou2",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0008",
+      "start_char": 395,
+      "end_char_exclusive": 405,
+      "surface": "us.ibm.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0009",
+      "start_char": 495,
+      "end_char_exclusive": 516,
+      "surface": "IBM SECURITY SERVICES",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0010",
+      "start_char": 843,
+      "end_char_exclusive": 854,
+      "surface": "CROWDSTRIKE",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0011",
+      "start_char": 914,
+      "end_char_exclusive": 924,
+      "surface": "Commercial",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0012",
+      "start_char": 961,
+      "end_char_exclusive": 970,
+      "surface": "Financial",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0013",
+      "start_char": 972,
+      "end_char_exclusive": 982,
+      "surface": "Technology",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0014",
+      "start_char": 995,
+      "end_char_exclusive": 1005,
+      "surface": "Foxy Panda",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0015",
+      "start_char": 1097,
+      "end_char_exclusive": 1119,
+      "surface": "Industrial Engineering",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0016",
+      "start_char": 1121,
+      "end_char_exclusive": 1125,
+      "surface": "NGOs",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0017",
+      "start_char": 1140,
+      "end_char_exclusive": 1145,
+      "surface": "Panda",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0018",
+      "start_char": 1147,
+      "end_char_exclusive": 1163,
+      "surface": "Financial Sector",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0019",
+      "start_char": 1164,
+      "end_char_exclusive": 1175,
+      "surface": "Karma Panda",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0020",
+      "start_char": 1194,
+      "end_char_exclusive": 1201,
+      "surface": "Keyhole",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0021",
+      "start_char": 1209,
+      "end_char_exclusive": 1237,
+      "surface": "Electronics & Communications",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0022",
+      "start_char": 1248,
+      "end_char_exclusive": 1253,
+      "surface": "Panda",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0023",
+      "start_char": 1262,
+      "end_char_exclusive": 1272,
+      "surface": "Technology",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0024",
+      "start_char": 1280,
+      "end_char_exclusive": 1284,
+      "surface": "NGOs",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0025",
+      "start_char": 1303,
+      "end_char_exclusive": 1315,
+      "surface": "Putter Panda",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0026",
+      "start_char": 1405,
+      "end_char_exclusive": 1416,
+      "surface": "Vixen Panda",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0027",
+      "start_char": 1429,
+      "end_char_exclusive": 1434,
+      "surface": "CHINA",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0028",
+      "start_char": 1435,
+      "end_char_exclusive": 1439,
+      "surface": "IRAN",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0029",
+      "start_char": 1440,
+      "end_char_exclusive": 1445,
+      "surface": "INDIA",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0030",
+      "start_char": 1481,
+      "end_char_exclusive": 1490,
+      "surface": "Financial",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0031",
+      "start_char": 1507,
+      "end_char_exclusive": 1513,
+      "surface": "RUSSIA",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0032",
+      "start_char": 1553,
+      "end_char_exclusive": 1564,
+      "surface": "NORTH KOREA",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0033",
+      "start_char": 1565,
+      "end_char_exclusive": 1580,
+      "surface": "Silent Chollima",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0034",
+      "start_char": 1584,
+      "end_char_exclusive": 1594,
+      "surface": "Government",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0035",
+      "start_char": 1617,
+      "end_char_exclusive": 1629,
+      "surface": "Magic Kitten",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0036",
+      "start_char": 1660,
+      "end_char_exclusive": 1676,
+      "surface": "Energy Companies",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0037",
+      "start_char": 1677,
+      "end_char_exclusive": 1691,
+      "surface": "Singing Spider",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0038",
+      "start_char": 1743,
+      "end_char_exclusive": 1759,
+      "surface": "Andromeda Spider",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0039",
+      "start_char": 1761,
+      "end_char_exclusive": 1778,
+      "surface": "Numerous\nCRIMINAL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0040",
+      "start_char": 1779,
+      "end_char_exclusive": 1786,
+      "surface": "Deadeye",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0041",
+      "start_char": 1787,
+      "end_char_exclusive": 1793,
+      "surface": "Jackal",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0042",
+      "start_char": 1850,
+      "end_char_exclusive": 1856,
+      "surface": "Jackal",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0043",
+      "start_char": 1889,
+      "end_char_exclusive": 1896,
+      "surface": "Corsair",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0044",
+      "start_char": 1897,
+      "end_char_exclusive": 1903,
+      "surface": "Jackal",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0045",
+      "start_char": 1948,
+      "end_char_exclusive": 1955,
+      "surface": "Extreme",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0046",
+      "start_char": 1956,
+      "end_char_exclusive": 1962,
+      "surface": "Jackal",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0047",
+      "start_char": 1985,
+      "end_char_exclusive": 2005,
+      "surface": "HACTIVIST\n/TERRORIST",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0048",
+      "start_char": 2348,
+      "end_char_exclusive": 2357,
+      "surface": "adversary",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0049",
+      "start_char": 2386,
+      "end_char_exclusive": 2395,
+      "surface": "attackers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0050",
+      "start_char": 2515,
+      "end_char_exclusive": 2517,
+      "surface": "IR",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0051",
+      "start_char": 2530,
+      "end_char_exclusive": 2539,
+      "surface": "adversary",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0052",
+      "start_char": 3090,
+      "end_char_exclusive": 3102,
+      "surface": "IP ADDRESSES",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0053",
+      "start_char": 3103,
+      "end_char_exclusive": 3123,
+      "surface": "INDICATORS OF ATTACK",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0054",
+      "start_char": 3132,
+      "end_char_exclusive": 3137,
+      "surface": "PANDA",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0055",
+      "start_char": 3159,
+      "end_char_exclusive": 3168,
+      "surface": "attackers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0056",
+      "start_char": 3270,
+      "end_char_exclusive": 3274,
+      "surface": "TTPs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0057",
+      "start_char": 3383,
+      "end_char_exclusive": 3394,
+      "surface": "adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0058",
+      "start_char": 3502,
+      "end_char_exclusive": 3507,
+      "surface": "PANDA",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0059",
+      "start_char": 3531,
+      "end_char_exclusive": 3536,
+      "surface": "PANDA",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0060",
+      "start_char": 3609,
+      "end_char_exclusive": 3620,
+      "surface": "adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0061",
+      "start_char": 3720,
+      "end_char_exclusive": 3731,
+      "surface": "adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0062",
+      "start_char": 3768,
+      "end_char_exclusive": 3777,
+      "surface": "ADVERSARY",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0063",
+      "start_char": 3873,
+      "end_char_exclusive": 3883,
+      "surface": "Think Tank",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0064",
+      "start_char": 3898,
+      "end_char_exclusive": 3904,
+      "surface": "Russia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0065",
+      "start_char": 3959,
+      "end_char_exclusive": 3964,
+      "surface": "tools",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0066",
+      "start_char": 3969,
+      "end_char_exclusive": 3986,
+      "surface": "lateral \nmovement",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0067",
+      "start_char": 3997,
+      "end_char_exclusive": 4004,
+      "surface": "network",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0068",
+      "start_char": 4019,
+      "end_char_exclusive": 4026,
+      "surface": "Toolset",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0069",
+      "start_char": 4041,
+      "end_char_exclusive": 4046,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0070",
+      "start_char": 4101,
+      "end_char_exclusive": 4110,
+      "surface": "Attackers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0071",
+      "start_char": 4166,
+      "end_char_exclusive": 4171,
+      "surface": "tools",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0072",
+      "start_char": 4216,
+      "end_char_exclusive": 4227,
+      "surface": "spear-phish",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0073",
+      "start_char": 4300,
+      "end_char_exclusive": 4316,
+      "surface": "lateral movement",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0074",
+      "start_char": 4321,
+      "end_char_exclusive": 4328,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0075",
+      "start_char": 4345,
+      "end_char_exclusive": 4356,
+      "surface": "spear-phish",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0076",
+      "start_char": 4357,
+      "end_char_exclusive": 4364,
+      "surface": "Toolset",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0077",
+      "start_char": 4496,
+      "end_char_exclusive": 4503,
+      "surface": "Toolset",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0078",
+      "start_char": 4633,
+      "end_char_exclusive": 4642,
+      "surface": "Cozy Bear",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0079",
+      "start_char": 4665,
+      "end_char_exclusive": 4669,
+      "surface": "TTPs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0080",
+      "start_char": 4679,
+      "end_char_exclusive": 4685,
+      "surface": "Russia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0081",
+      "start_char": 4740,
+      "end_char_exclusive": 4745,
+      "surface": "tools",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0082",
+      "start_char": 4750,
+      "end_char_exclusive": 4767,
+      "surface": "lateral \nmovement",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0083",
+      "start_char": 4778,
+      "end_char_exclusive": 4785,
+      "surface": "network",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0084",
+      "start_char": 4800,
+      "end_char_exclusive": 4807,
+      "surface": "Toolset",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0085",
+      "start_char": 4822,
+      "end_char_exclusive": 4827,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0086",
+      "start_char": 4882,
+      "end_char_exclusive": 4891,
+      "surface": "Attackers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0087",
+      "start_char": 4943,
+      "end_char_exclusive": 4948,
+      "surface": "tools",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0088",
+      "start_char": 4982,
+      "end_char_exclusive": 4992,
+      "surface": "Toolset #1",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0089",
+      "start_char": 5121,
+      "end_char_exclusive": 5128,
+      "surface": "Toolset",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0090",
+      "start_char": 5258,
+      "end_char_exclusive": 5267,
+      "surface": "Cozy Bear",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0091",
+      "start_char": 5300,
+      "end_char_exclusive": 5320,
+      "surface": "Multiple Adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0092",
+      "start_char": 5455,
+      "end_char_exclusive": 5477,
+      "surface": "Hunting and Responding",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0093",
+      "start_char": 5693,
+      "end_char_exclusive": 5713,
+      "surface": "Multiple Adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0094",
+      "start_char": 5738,
+      "end_char_exclusive": 5749,
+      "surface": "adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0095",
+      "start_char": 5872,
+      "end_char_exclusive": 5880,
+      "surface": "Law firm",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0096",
+      "start_char": 5882,
+      "end_char_exclusive": 5895,
+      "surface": "Other company",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0097",
+      "start_char": 5935,
+      "end_char_exclusive": 5940,
+      "surface": "M & A",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0098",
+      "start_char": 6005,
+      "end_char_exclusive": 6025,
+      "surface": "MULTIPLE ADVERSARIES",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0099",
+      "start_char": 6249,
+      "end_char_exclusive": 6258,
+      "surface": "adversary",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0100",
+      "start_char": 6402,
+      "end_char_exclusive": 6415,
+      "surface": "Malware tools",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0101",
+      "start_char": 6613,
+      "end_char_exclusive": 6624,
+      "surface": "Containment",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0102",
+      "start_char": 6633,
+      "end_char_exclusive": 6644,
+      "surface": "Remediation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0103",
+      "start_char": 7163,
+      "end_char_exclusive": 7174,
+      "surface": "adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0104",
+      "start_char": 7203,
+      "end_char_exclusive": 7214,
+      "surface": "remediation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0105",
+      "start_char": 7371,
+      "end_char_exclusive": 7390,
+      "surface": "REMEDIATION ACTIONS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0106",
+      "start_char": 7397,
+      "end_char_exclusive": 7408,
+      "surface": "Adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0107",
+      "start_char": 7549,
+      "end_char_exclusive": 7565,
+      "surface": "Service Accounts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0108",
+      "start_char": 7640,
+      "end_char_exclusive": 7659,
+      "surface": "REMEDIATION ACTIONS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0109",
+      "start_char": 7675,
+      "end_char_exclusive": 7684,
+      "surface": "adversary",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0110",
+      "start_char": 7692,
+      "end_char_exclusive": 7702,
+      "surface": "kill chain",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0111",
+      "start_char": 7725,
+      "end_char_exclusive": 7735,
+      "surface": "kill chain",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0112",
+      "start_char": 7835,
+      "end_char_exclusive": 7847,
+      "surface": "exploitation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0113",
+      "start_char": 7849,
+      "end_char_exclusive": 7861,
+      "surface": "installation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0114",
+      "start_char": 7863,
+      "end_char_exclusive": 7870,
+      "surface": "command",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0115",
+      "start_char": 7863,
+      "end_char_exclusive": 7882,
+      "surface": "command and control",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0116",
+      "start_char": 7875,
+      "end_char_exclusive": 7882,
+      "surface": "control",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G08-MC0117",
+      "start_char": 8099,
+      "end_char_exclusive": 8110,
+      "surface": "ADVERSARIES",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    }
+  ],
+  "new_mention_proposals": [
+    {
+      "start_char": 899,
+      "end_char_exclusive": 912,
+      "surface": "Comment Panda",
+      "notes": "",
+      "proposal_local_id": "N001"
+    },
+    {
+      "start_char": 926,
+      "end_char_exclusive": 936,
+      "surface": "Government",
+      "notes": "",
+      "proposal_local_id": "N002"
+    },
+    {
+      "start_char": 938,
+      "end_char_exclusive": 948,
+      "surface": "Non-profit",
+      "notes": "",
+      "proposal_local_id": "N003"
+    },
+    {
+      "start_char": 949,
+      "end_char_exclusive": 959,
+      "surface": "Deep Panda",
+      "notes": "",
+      "proposal_local_id": "N004"
+    },
+    {
+      "start_char": 984,
+      "end_char_exclusive": 994,
+      "surface": "Non-profit",
+      "notes": "",
+      "proposal_local_id": "N005"
+    },
+    {
+      "start_char": 1007,
+      "end_char_exclusive": 1034,
+      "surface": "Technology & Communications",
+      "notes": "",
+      "proposal_local_id": "N006"
+    },
+    {
+      "start_char": 1035,
+      "end_char_exclusive": 1047,
+      "surface": "Anchor Panda",
+      "notes": "",
+      "proposal_local_id": "N007"
+    },
+    {
+      "start_char": 1049,
+      "end_char_exclusive": 1073,
+      "surface": "Government organizations",
+      "notes": "",
+      "proposal_local_id": "N008"
+    },
+    {
+      "start_char": 1075,
+      "end_char_exclusive": 1095,
+      "surface": "Defense & \nAerospace",
+      "notes": "",
+      "proposal_local_id": "N009"
+    },
+    {
+      "start_char": 1126,
+      "end_char_exclusive": 1145,
+      "surface": "Impersonating Panda",
+      "notes": "",
+      "proposal_local_id": "N010"
+    },
+    {
+      "start_char": 1177,
+      "end_char_exclusive": 1193,
+      "surface": "Dissident groups",
+      "notes": "",
+      "proposal_local_id": "N011"
+    },
+    {
+      "start_char": 1194,
+      "end_char_exclusive": 1207,
+      "surface": "Keyhole Panda",
+      "notes": "",
+      "proposal_local_id": "N012"
+    },
+    {
+      "start_char": 1238,
+      "end_char_exclusive": 1253,
+      "surface": "Poisonous Panda",
+      "notes": "",
+      "proposal_local_id": "N013"
+    },
+    {
+      "start_char": 1255,
+      "end_char_exclusive": 1272,
+      "surface": "Energy Technology",
+      "notes": "",
+      "proposal_local_id": "N014"
+    },
+    {
+      "start_char": 1274,
+      "end_char_exclusive": 1277,
+      "surface": "G20",
+      "notes": "",
+      "proposal_local_id": "N015"
+    },
+    {
+      "start_char": 1286,
+      "end_char_exclusive": 1302,
+      "surface": "Dissident Groups",
+      "notes": "",
+      "proposal_local_id": "N016"
+    },
+    {
+      "start_char": 1317,
+      "end_char_exclusive": 1340,
+      "surface": "Governmental & Military",
+      "notes": "",
+      "proposal_local_id": "N017"
+    },
+    {
+      "start_char": 1341,
+      "end_char_exclusive": 1352,
+      "surface": "Toxic Panda",
+      "notes": "",
+      "proposal_local_id": "N018"
+    },
+    {
+      "start_char": 1354,
+      "end_char_exclusive": 1370,
+      "surface": "Dissident Groups",
+      "notes": "",
+      "proposal_local_id": "N019"
+    },
+    {
+      "start_char": 1371,
+      "end_char_exclusive": 1382,
+      "surface": "Union Panda",
+      "notes": "",
+      "proposal_local_id": "N020"
+    },
+    {
+      "start_char": 1384,
+      "end_char_exclusive": 1404,
+      "surface": "Industrial companies",
+      "notes": "",
+      "proposal_local_id": "N021"
+    },
+    {
+      "start_char": 1418,
+      "end_char_exclusive": 1428,
+      "surface": "Government",
+      "notes": "",
+      "proposal_local_id": "N022"
+    },
+    {
+      "start_char": 1446,
+      "end_char_exclusive": 1459,
+      "surface": "Viceroy Tiger",
+      "notes": "",
+      "proposal_local_id": "N023"
+    },
+    {
+      "start_char": 1461,
+      "end_char_exclusive": 1471,
+      "surface": "Government",
+      "notes": "",
+      "proposal_local_id": "N024"
+    },
+    {
+      "start_char": 1473,
+      "end_char_exclusive": 1478,
+      "surface": "Legal",
+      "notes": "",
+      "proposal_local_id": "N025"
+    },
+    {
+      "start_char": 1492,
+      "end_char_exclusive": 1497,
+      "surface": "Media",
+      "notes": "",
+      "proposal_local_id": "N026"
+    },
+    {
+      "start_char": 1499,
+      "end_char_exclusive": 1506,
+      "surface": "Telecom",
+      "notes": "",
+      "proposal_local_id": "N027"
+    },
+    {
+      "start_char": 1514,
+      "end_char_exclusive": 1528,
+      "surface": "Energetic Bear",
+      "notes": "",
+      "proposal_local_id": "N028"
+    },
+    {
+      "start_char": 1530,
+      "end_char_exclusive": 1552,
+      "surface": "Oil and Gas \nCompanies",
+      "notes": "",
+      "proposal_local_id": "N029"
+    },
+    {
+      "start_char": 1596,
+      "end_char_exclusive": 1604,
+      "surface": "Military",
+      "notes": "",
+      "proposal_local_id": "N030"
+    },
+    {
+      "start_char": 1607,
+      "end_char_exclusive": 1616,
+      "surface": "Financial",
+      "notes": "",
+      "proposal_local_id": "N031"
+    },
+    {
+      "start_char": 1632,
+      "end_char_exclusive": 1642,
+      "surface": "Dissidents",
+      "notes": "",
+      "proposal_local_id": "N032"
+    },
+    {
+      "start_char": 1643,
+      "end_char_exclusive": 1657,
+      "surface": "Cutting Kitten",
+      "notes": "",
+      "proposal_local_id": "N033"
+    },
+    {
+      "start_char": 1693,
+      "end_char_exclusive": 1703,
+      "surface": "Commercial",
+      "notes": "",
+      "proposal_local_id": "N034"
+    },
+    {
+      "start_char": 1705,
+      "end_char_exclusive": 1714,
+      "surface": "Financial",
+      "notes": "",
+      "proposal_local_id": "N035"
+    },
+    {
+      "start_char": 1715,
+      "end_char_exclusive": 1727,
+      "surface": "Union Spider",
+      "notes": "",
+      "proposal_local_id": "N036"
+    },
+    {
+      "start_char": 1729,
+      "end_char_exclusive": 1742,
+      "surface": "Manufacturing",
+      "notes": "",
+      "proposal_local_id": "N037"
+    },
+    {
+      "start_char": 1779,
+      "end_char_exclusive": 1793,
+      "surface": "Deadeye Jackal",
+      "notes": "",
+      "proposal_local_id": "N038"
+    },
+    {
+      "start_char": 1795,
+      "end_char_exclusive": 1805,
+      "surface": "Commercial",
+      "notes": "",
+      "proposal_local_id": "N039"
+    },
+    {
+      "start_char": 1807,
+      "end_char_exclusive": 1816,
+      "surface": "Financial",
+      "notes": "",
+      "proposal_local_id": "N040"
+    },
+    {
+      "start_char": 1819,
+      "end_char_exclusive": 1824,
+      "surface": "Media",
+      "notes": "",
+      "proposal_local_id": "N041"
+    },
+    {
+      "start_char": 1826,
+      "end_char_exclusive": 1843,
+      "surface": "Social Networking",
+      "notes": "",
+      "proposal_local_id": "N042"
+    },
+    {
+      "start_char": 1844,
+      "end_char_exclusive": 1856,
+      "surface": "Ghost Jackal",
+      "notes": "",
+      "proposal_local_id": "N043"
+    },
+    {
+      "start_char": 1858,
+      "end_char_exclusive": 1868,
+      "surface": "Commercial",
+      "notes": "",
+      "proposal_local_id": "N044"
+    },
+    {
+      "start_char": 1870,
+      "end_char_exclusive": 1876,
+      "surface": "Energy",
+      "notes": "",
+      "proposal_local_id": "N045"
+    },
+    {
+      "start_char": 1879,
+      "end_char_exclusive": 1888,
+      "surface": "Financial",
+      "notes": "",
+      "proposal_local_id": "N046"
+    },
+    {
+      "start_char": 1889,
+      "end_char_exclusive": 1903,
+      "surface": "Corsair Jackal",
+      "notes": "",
+      "proposal_local_id": "N047"
+    },
+    {
+      "start_char": 1905,
+      "end_char_exclusive": 1915,
+      "surface": "Commercial",
+      "notes": "",
+      "proposal_local_id": "N048"
+    },
+    {
+      "start_char": 1917,
+      "end_char_exclusive": 1927,
+      "surface": "Technology",
+      "notes": "",
+      "proposal_local_id": "N049"
+    },
+    {
+      "start_char": 1930,
+      "end_char_exclusive": 1939,
+      "surface": "Financial",
+      "notes": "",
+      "proposal_local_id": "N050"
+    },
+    {
+      "start_char": 1941,
+      "end_char_exclusive": 1947,
+      "surface": "Energy",
+      "notes": "",
+      "proposal_local_id": "N051"
+    },
+    {
+      "start_char": 1948,
+      "end_char_exclusive": 1962,
+      "surface": "Extreme Jackal",
+      "notes": "",
+      "proposal_local_id": "N052"
+    },
+    {
+      "start_char": 1964,
+      "end_char_exclusive": 1972,
+      "surface": "Military",
+      "notes": "",
+      "proposal_local_id": "N053"
+    },
+    {
+      "start_char": 1974,
+      "end_char_exclusive": 1984,
+      "surface": "Government",
+      "notes": "",
+      "proposal_local_id": "N054"
+    },
+    {
+      "start_char": 3841,
+      "end_char_exclusive": 3863,
+      "surface": "CrowdStrike \nOverWatch",
+      "notes": "",
+      "proposal_local_id": "N055"
+    },
+    {
+      "start_char": 4357,
+      "end_char_exclusive": 4367,
+      "surface": "Toolset #1",
+      "notes": "",
+      "proposal_local_id": "N056"
+    },
+    {
+      "start_char": 4480,
+      "end_char_exclusive": 4494,
+      "surface": "Eloquent Panda",
+      "notes": "",
+      "proposal_local_id": "N057"
+    },
+    {
+      "start_char": 4496,
+      "end_char_exclusive": 4506,
+      "surface": "Toolset #2",
+      "notes": "",
+      "proposal_local_id": "N058"
+    },
+    {
+      "start_char": 5105,
+      "end_char_exclusive": 5119,
+      "surface": "Eloquent Panda",
+      "notes": "",
+      "proposal_local_id": "N059"
+    },
+    {
+      "start_char": 5121,
+      "end_char_exclusive": 5131,
+      "surface": "Toolset #2",
+      "notes": "",
+      "proposal_local_id": "N060"
+    }
+  ],
+  "relations": [],
+  "entity_review_complete": true,
+  "relation_review_complete": false,
+  "report_complete": false,
+  "annotator_notes": ""
+}

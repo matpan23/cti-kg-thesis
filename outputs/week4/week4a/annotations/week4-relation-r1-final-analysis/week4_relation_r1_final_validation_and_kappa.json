@@ -1,0 +1,69 @@
+{
+  "status": "WEEK4_RELATION_R1_FINAL_VALIDATION_PASS",
+  "validation_issues": [],
+  "gate_threshold": 0.7,
+  "gate_metric": "pooled Cohen's kappa on relation presence",
+  "per_report": {
+    "G09": {
+      "N": 108,
+      "n00": 84,
+      "n11": 14,
+      "n01": 9,
+      "n10": 1,
+      "observed_agreement": 0.9074074074074074,
+      "expected_agreement": 0.7073045267489713,
+      "A_present_rate": 0.1388888888888889,
+      "B_present_rate": 0.21296296296296297,
+      "kappa_relation": 0.6836555360281196,
+      "positive_dice": 0.7368421052631579,
+      "jaccard": 0.5833333333333334,
+      "disagreements": 10
+    },
+    "G11": {
+      "N": 230,
+      "n11": 40,
+      "n01": 17,
+      "n00": 173,
+      "observed_agreement": 0.9260869565217391,
+      "expected_agreement": 0.6644612476370511,
+      "A_present_rate": 0.17391304347826086,
+      "B_present_rate": 0.24782608695652175,
+      "kappa_relation": 0.7797183098591549,
+      "positive_dice": 0.8247422680412371,
+      "jaccard": 0.7017543859649122,
+      "disagreements": 17
+    },
+    "G24": {
+      "N": 153,
+      "n11": 74,
+      "n00": 68,
+      "n10": 6,
+      "n01": 5,
+      "observed_agreement": 0.9281045751633987,
+      "expected_agreement": 0.5007475757187406,
+      "A_present_rate": 0.5228758169934641,
+      "B_present_rate": 0.5163398692810458,
+      "kappa_relation": 0.8559938393086336,
+      "positive_dice": 0.9308176100628931,
+      "jaccard": 0.8705882352941177,
+      "disagreements": 11
+    }
+  },
+  "pooled": {
+    "N": 491,
+    "n00": 325,
+    "n11": 128,
+    "n01": 31,
+    "n10": 7,
+    "observed_agreement": 0.9226069246435845,
+    "expected_agreement": 0.5792949257718361,
+    "A_present_rate": 0.27494908350305497,
+    "B_present_rate": 0.32382892057026474,
+    "kappa_relation": 0.8160395961508125,
+    "positive_dice": 0.8707482993197279,
+    "jaccard": 0.7710843373493976,
+    "disagreements": 38,
+    "gate_status": "PASS"
+  },
+  "important": "Per-report kappa values are diagnostic. The predefined gate uses pooled relation-presence kappa."
+}

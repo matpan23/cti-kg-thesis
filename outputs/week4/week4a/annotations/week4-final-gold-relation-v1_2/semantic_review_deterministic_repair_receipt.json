@@ -1,0 +1,31 @@
+{
+  "repair_count": 1,
+  "repairs": [
+    {
+      "relation_candidate_id": "G11-RC0027",
+      "reason": "selected_source=A but final_assertions did not equal assertions_A; copied assertions_A exactly",
+      "before": [
+        {
+          "subject_candidate_id": "G11-MC0027",
+          "predicate": "communicates with C2 through",
+          "object_candidate_id": "G11-HM0004",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1269,
+          "evidence_end_char_exclusive": 1376,
+          "evidence_text": "RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer"
+        }
+      ],
+      "after": [
+        {
+          "subject_candidate_id": "G11-MC0028",
+          "predicate": "communicates with C2 through",
+          "object_candidate_id": "G11-HM0004",
+          "assertion_status": "ASSERTED",
+          "evidence_start_char": 1282,
+          "evidence_end_char_exclusive": 1376,
+          "evidence_text": "BS2005 both communicate with the attacker's command and control (C2) through\nInternet Explorer"
+        }
+      ]
+    }
+  ]
+}

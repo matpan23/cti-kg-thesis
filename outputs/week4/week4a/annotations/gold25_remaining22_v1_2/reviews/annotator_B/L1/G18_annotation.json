@@ -1,0 +1,2356 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "annotator_id": "B",
+  "report_id": "PZ:a38891fc-d799-4f34-a647-40b0978ee880",
+  "document_sha256": "b80d906748ef3eb081cbcff4cf25b7a1a955f58c1c941d382a9c78c33ffe7022",
+  "entity_candidate_universe_sha256": "4be84867fbc943328060ef46db409265b1de65a5ed8a3a8899387b386732e4e8",
+  "relation_candidate_universe_sha256": null,
+  "mentions": [
+    {
+      "candidate_id": "G18-MC0001",
+      "start_char": 0,
+      "end_char_exclusive": 13,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0002",
+      "start_char": 34,
+      "end_char_exclusive": 45,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0003",
+      "start_char": 162,
+      "end_char_exclusive": 175,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0004",
+      "start_char": 233,
+      "end_char_exclusive": 243,
+      "surface": "government",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0005",
+      "start_char": 245,
+      "end_char_exclusive": 251,
+      "surface": "energy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0006",
+      "start_char": 253,
+      "end_char_exclusive": 260,
+      "surface": "telecom",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0007",
+      "start_char": 266,
+      "end_char_exclusive": 284,
+      "surface": "technology sectors",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0008",
+      "start_char": 288,
+      "end_char_exclusive": 296,
+      "surface": "Pakistan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0009",
+      "start_char": 298,
+      "end_char_exclusive": 308,
+      "surface": "Bangladesh",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0010",
+      "start_char": 314,
+      "end_char_exclusive": 323,
+      "surface": "Sri Lanka",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0011",
+      "start_char": 340,
+      "end_char_exclusive": 354,
+      "surface": "custom malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0012",
+      "start_char": 363,
+      "end_char_exclusive": 381,
+      "surface": "Cloudflare Workers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0013",
+      "start_char": 415,
+      "end_char_exclusive": 428,
+      "surface": "spearphishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0014",
+      "start_char": 519,
+      "end_char_exclusive": 530,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0015",
+      "start_char": 532,
+      "end_char_exclusive": 550,
+      "surface": "shellcode backdoor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0016",
+      "start_char": 556,
+      "end_char_exclusive": 576,
+      "surface": "Rust-based keylogger",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0017",
+      "start_char": 581,
+      "end_char_exclusive": 591,
+      "surface": "CloudPhish",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0018",
+      "start_char": 622,
+      "end_char_exclusive": 640,
+      "surface": "Cloudflare Workers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0019",
+      "start_char": 646,
+      "end_char_exclusive": 670,
+      "surface": "Python-based web drivers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0020",
+      "start_char": 754,
+      "end_char_exclusive": 761,
+      "surface": "Domains",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0021",
+      "start_char": 820,
+      "end_char_exclusive": 828,
+      "surface": "Phishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0022",
+      "start_char": 830,
+      "end_char_exclusive": 843,
+      "surface": "Spearphishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0023",
+      "start_char": 869,
+      "end_char_exclusive": 877,
+      "surface": "Phishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0024",
+      "start_char": 879,
+      "end_char_exclusive": 892,
+      "surface": "Spearphishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0025",
+      "start_char": 1058,
+      "end_char_exclusive": 1089,
+      "surface": "Obfuscated Files or Information",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0026",
+      "start_char": 1128,
+      "end_char_exclusive": 1159,
+      "surface": "Obfuscated Files or Information",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0027",
+      "start_char": 1161,
+      "end_char_exclusive": 1183,
+      "surface": "Encrypted/Encoded File",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0028",
+      "start_char": 1420,
+      "end_char_exclusive": 1446,
+      "surface": "Application Layer Protocol",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0029",
+      "start_char": 1448,
+      "end_char_exclusive": 1461,
+      "surface": "Web Protocols",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0030",
+      "start_char": 1502,
+      "end_char_exclusive": 1515,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0031",
+      "start_char": 1582,
+      "end_char_exclusive": 1600,
+      "surface": "telecommunications",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0032",
+      "start_char": 1602,
+      "end_char_exclusive": 1608,
+      "surface": "energy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0033",
+      "start_char": 1610,
+      "end_char_exclusive": 1617,
+      "surface": "defense",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0034",
+      "start_char": 1623,
+      "end_char_exclusive": 1633,
+      "surface": "government",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0035",
+      "start_char": 1649,
+      "end_char_exclusive": 1668,
+      "surface": "South and East Asia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0036",
+      "start_char": 1699,
+      "end_char_exclusive": 1707,
+      "surface": "Pakistan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0037",
+      "start_char": 1709,
+      "end_char_exclusive": 1719,
+      "surface": "Bangladesh",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0038",
+      "start_char": 1725,
+      "end_char_exclusive": 1734,
+      "surface": "Sri Lanka",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0039",
+      "start_char": 1764,
+      "end_char_exclusive": 1792,
+      "surface": "multi-stage attack campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0040",
+      "start_char": 1835,
+      "end_char_exclusive": 1855,
+      "surface": "BurrowShell backdoor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0041",
+      "start_char": 1862,
+      "end_char_exclusive": 1882,
+      "surface": "Rust-based keylogger",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0042",
+      "start_char": 1915,
+      "end_char_exclusive": 1933,
+      "surface": "Cloudflare Workers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0043",
+      "start_char": 1942,
+      "end_char_exclusive": 1950,
+      "surface": "payloads",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0044",
+      "start_char": 1958,
+      "end_char_exclusive": 1969,
+      "surface": "credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0045",
+      "start_char": 1982,
+      "end_char_exclusive": 2016,
+      "surface": "command-and-control communications",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0046",
+      "start_char": 2031,
+      "end_char_exclusive": 2038,
+      "surface": "domains",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0047",
+      "start_char": 2061,
+      "end_char_exclusive": 2080,
+      "surface": "government agencies",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0048",
+      "start_char": 2102,
+      "end_char_exclusive": 2115,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0049",
+      "start_char": 2145,
+      "end_char_exclusive": 2158,
+      "surface": "spearphishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0050",
+      "start_char": 2179,
+      "end_char_exclusive": 2190,
+      "surface": "Excel files",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0051",
+      "start_char": 2241,
+      "end_char_exclusive": 2258,
+      "surface": "blurred PDF lures",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0052",
+      "start_char": 2316,
+      "end_char_exclusive": 2327,
+      "surface": "credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0053",
+      "start_char": 2651,
+      "end_char_exclusive": 2664,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0054",
+      "start_char": 2749,
+      "end_char_exclusive": 2768,
+      "surface": "South and East Asia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0055",
+      "start_char": 2811,
+      "end_char_exclusive": 2829,
+      "surface": "telecommunications",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0056",
+      "start_char": 2831,
+      "end_char_exclusive": 2837,
+      "surface": "energy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0057",
+      "start_char": 2839,
+      "end_char_exclusive": 2846,
+      "surface": "defense",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0058",
+      "start_char": 2852,
+      "end_char_exclusive": 2862,
+      "surface": "government",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0059",
+      "start_char": 2874,
+      "end_char_exclusive": 2882,
+      "surface": "Pakistan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0060",
+      "start_char": 2884,
+      "end_char_exclusive": 2894,
+      "surface": "Bangladesh",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0061",
+      "start_char": 2900,
+      "end_char_exclusive": 2909,
+      "surface": "Sri Lanka",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0062",
+      "start_char": 2928,
+      "end_char_exclusive": 2941,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0063",
+      "start_char": 2964,
+      "end_char_exclusive": 2982,
+      "surface": "Cloudflare Workers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0064",
+      "start_char": 3032,
+      "end_char_exclusive": 3039,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0065",
+      "start_char": 3050,
+      "end_char_exclusive": 3089,
+      "surface": "command-and-control (C2) communications",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0066",
+      "start_char": 3095,
+      "end_char_exclusive": 3111,
+      "surface": "credential theft",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0067",
+      "start_char": 3238,
+      "end_char_exclusive": 3248,
+      "surface": "CloudPhish",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0068",
+      "start_char": 3403,
+      "end_char_exclusive": 3436,
+      "surface": "extended cyber-espionage campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0069",
+      "start_char": 3508,
+      "end_char_exclusive": 3518,
+      "surface": "Bangladesh",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0070",
+      "start_char": 3523,
+      "end_char_exclusive": 3531,
+      "surface": "Pakistan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0071",
+      "start_char": 3543,
+      "end_char_exclusive": 3562,
+      "surface": "malicious documents",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0072",
+      "start_char": 3577,
+      "end_char_exclusive": 3588,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0073",
+      "start_char": 3604,
+      "end_char_exclusive": 3620,
+      "surface": "custom keylogger",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0074",
+      "start_char": 3668,
+      "end_char_exclusive": 3681,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0075",
+      "start_char": 3755,
+      "end_char_exclusive": 3768,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0076",
+      "start_char": 3802,
+      "end_char_exclusive": 3820,
+      "surface": "Cloudflare Workers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0077",
+      "start_char": 3970,
+      "end_char_exclusive": 3978,
+      "surface": "Pakistan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0078",
+      "start_char": 3983,
+      "end_char_exclusive": 3993,
+      "surface": "Bangladesh",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0079",
+      "start_char": 4027,
+      "end_char_exclusive": 4034,
+      "surface": "Malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0080",
+      "start_char": 4036,
+      "end_char_exclusive": 4049,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0081",
+      "start_char": 4070,
+      "end_char_exclusive": 4077,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0082",
+      "start_char": 4134,
+      "end_char_exclusive": 4165,
+      "surface": "x64 in-memory shellcode implant",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0083",
+      "start_char": 4174,
+      "end_char_exclusive": 4185,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0084",
+      "start_char": 4208,
+      "end_char_exclusive": 4228,
+      "surface": "Rust-based keylogger",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0085",
+      "start_char": 4249,
+      "end_char_exclusive": 4258,
+      "surface": "operators",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0086",
+      "start_char": 4299,
+      "end_char_exclusive": 4309,
+      "surface": "CloudPhish",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0087",
+      "start_char": 4370,
+      "end_char_exclusive": 4380,
+      "surface": "Cloudflare",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0088",
+      "start_char": 4409,
+      "end_char_exclusive": 4425,
+      "surface": "credential theft",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0089",
+      "start_char": 4464,
+      "end_char_exclusive": 4472,
+      "surface": "Phishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0090",
+      "start_char": 4474,
+      "end_char_exclusive": 4498,
+      "surface": "Spearphishing Attachment",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0091",
+      "start_char": 4500,
+      "end_char_exclusive": 4509,
+      "surface": "Operators",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0092",
+      "start_char": 4546,
+      "end_char_exclusive": 4566,
+      "surface": "spearphishing emails",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0093",
+      "start_char": 4576,
+      "end_char_exclusive": 4604,
+      "surface": "Microsoft Excel spreadsheets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0094",
+      "start_char": 4639,
+      "end_char_exclusive": 4646,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0095",
+      "start_char": 4658,
+      "end_char_exclusive": 4666,
+      "surface": "Phishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0096",
+      "start_char": 5002,
+      "end_char_exclusive": 5023,
+      "surface": "police IT departments",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0097",
+      "start_char": 5054,
+      "end_char_exclusive": 5072,
+      "surface": "access credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0098",
+      "start_char": 5264,
+      "end_char_exclusive": 5272,
+      "surface": "sppc.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0099",
+      "start_char": 5277,
+      "end_char_exclusive": 5288,
+      "surface": "audiodg.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0100",
+      "start_char": 5323,
+      "end_char_exclusive": 5334,
+      "surface": "audiodg.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0101",
+      "start_char": 5391,
+      "end_char_exclusive": 5399,
+      "surface": "sppc.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0102",
+      "start_char": 5401,
+      "end_char_exclusive": 5411,
+      "surface": "payloadURL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0103",
+      "start_char": 5460,
+      "end_char_exclusive": 5468,
+      "surface": "savePath",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0104",
+      "start_char": 5498,
+      "end_char_exclusive": 5506,
+      "surface": "sppc.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0105",
+      "start_char": 5518,
+      "end_char_exclusive": 5528,
+      "surface": "payloadURL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0106",
+      "start_char": 5530,
+      "end_char_exclusive": 5538,
+      "surface": "savePath",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0107",
+      "start_char": 5540,
+      "end_char_exclusive": 5549,
+      "surface": "userAgent",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0108",
+      "start_char": 5563,
+      "end_char_exclusive": 5574,
+      "surface": "audiodg.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0109",
+      "start_char": 5576,
+      "end_char_exclusive": 5586,
+      "surface": "payloadURL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0110",
+      "start_char": 5621,
+      "end_char_exclusive": 5632,
+      "surface": "audiodg.pdf",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0111",
+      "start_char": 5635,
+      "end_char_exclusive": 5643,
+      "surface": "savePath",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0112",
+      "start_char": 5655,
+      "end_char_exclusive": 5666,
+      "surface": "ProgramData",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0113",
+      "start_char": 5673,
+      "end_char_exclusive": 5684,
+      "surface": "audiodg.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0114",
+      "start_char": 5696,
+      "end_char_exclusive": 5706,
+      "surface": "payloadURL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0115",
+      "start_char": 5708,
+      "end_char_exclusive": 5716,
+      "surface": "savePath",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0116",
+      "start_char": 5740,
+      "end_char_exclusive": 5751,
+      "surface": "audiodg.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0117",
+      "start_char": 5789,
+      "end_char_exclusive": 5800,
+      "surface": "audiodg.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0118",
+      "start_char": 5819,
+      "end_char_exclusive": 5825,
+      "surface": "strCmd",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0119",
+      "start_char": 5942,
+      "end_char_exclusive": 5958,
+      "surface": "malicious loader",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0120",
+      "start_char": 5967,
+      "end_char_exclusive": 5980,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0121",
+      "start_char": 6019,
+      "end_char_exclusive": 6028,
+      "surface": "Microsoft",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0122",
+      "start_char": 6077,
+      "end_char_exclusive": 6085,
+      "surface": "OneDrive",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0123",
+      "start_char": 6122,
+      "end_char_exclusive": 6130,
+      "surface": "OneDrive",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0124",
+      "start_char": 6274,
+      "end_char_exclusive": 6285,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0125",
+      "start_char": 6485,
+      "end_char_exclusive": 6498,
+      "surface": "ResolveByHash",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0126",
+      "start_char": 6557,
+      "end_char_exclusive": 6570,
+      "surface": "ResolveByHash",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0127",
+      "start_char": 6629,
+      "end_char_exclusive": 6642,
+      "surface": "ResolveByHash",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0128",
+      "start_char": 6812,
+      "end_char_exclusive": 6824,
+      "surface": "system32.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0129",
+      "start_char": 6899,
+      "end_char_exclusive": 6931,
+      "surface": "boikztaigkuneapfvpesuabfmpxgwnad",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0130",
+      "start_char": 7031,
+      "end_char_exclusive": 7036,
+      "surface": "actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0131",
+      "start_char": 7116,
+      "end_char_exclusive": 7128,
+      "surface": "mscorsvc.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0132",
+      "start_char": 7130,
+      "end_char_exclusive": 7138,
+      "surface": "sppc.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0133",
+      "start_char": 7144,
+      "end_char_exclusive": 7156,
+      "surface": "system32.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0134",
+      "start_char": 7176,
+      "end_char_exclusive": 7187,
+      "surface": "Outlook.eml",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0135",
+      "start_char": 7357,
+      "end_char_exclusive": 7362,
+      "surface": "actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0136",
+      "start_char": 7397,
+      "end_char_exclusive": 7406,
+      "surface": "Microsoft",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0137",
+      "start_char": 7463,
+      "end_char_exclusive": 7475,
+      "surface": "NGenTask.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0138",
+      "start_char": 7483,
+      "end_char_exclusive": 7495,
+      "surface": "mscorsvc.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0139",
+      "start_char": 7551,
+      "end_char_exclusive": 7562,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0140",
+      "start_char": 7574,
+      "end_char_exclusive": 7591,
+      "surface": "phoneactivate.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0141",
+      "start_char": 7599,
+      "end_char_exclusive": 7607,
+      "surface": "sppc.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0142",
+      "start_char": 7731,
+      "end_char_exclusive": 7742,
+      "surface": "CRYPTSP.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0143",
+      "start_char": 7776,
+      "end_char_exclusive": 7790,
+      "surface": "CVE-2023-38831",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0144",
+      "start_char": 7822,
+      "end_char_exclusive": 7827,
+      "surface": "T1056",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0145",
+      "start_char": 7843,
+      "end_char_exclusive": 7856,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0146",
+      "start_char": 7956,
+      "end_char_exclusive": 7960,
+      "surface": "PGUP",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0147",
+      "start_char": 7964,
+      "end_char_exclusive": 7968,
+      "surface": "HOME",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0148",
+      "start_char": 8006,
+      "end_char_exclusive": 8011,
+      "surface": "OAuth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0149",
+      "start_char": 8075,
+      "end_char_exclusive": 8082,
+      "surface": "Discord",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0150",
+      "start_char": 8126,
+      "end_char_exclusive": 8135,
+      "surface": "tokenData",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0151",
+      "start_char": 8185,
+      "end_char_exclusive": 8190,
+      "surface": "OAuth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0152",
+      "start_char": 8269,
+      "end_char_exclusive": 8274,
+      "surface": "OAuth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0153",
+      "start_char": 8432,
+      "end_char_exclusive": 8438,
+      "surface": "pdfUrl",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0154",
+      "start_char": 8488,
+      "end_char_exclusive": 8494,
+      "surface": "pdfUrl",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0155",
+      "start_char": 8521,
+      "end_char_exclusive": 8526,
+      "surface": "T1082",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0156",
+      "start_char": 8561,
+      "end_char_exclusive": 8572,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0157",
+      "start_char": 8587,
+      "end_char_exclusive": 8600,
+      "surface": "computer name",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0158",
+      "start_char": 8602,
+      "end_char_exclusive": 8620,
+      "surface": "logged-in username",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0159",
+      "start_char": 8622,
+      "end_char_exclusive": 8641,
+      "surface": "system architecture",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0160",
+      "start_char": 8647,
+      "end_char_exclusive": 8666,
+      "surface": "admin rights status",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0161",
+      "start_char": 8900,
+      "end_char_exclusive": 8905,
+      "surface": "T1560",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0162",
+      "start_char": 8930,
+      "end_char_exclusive": 8943,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0163",
+      "start_char": 9017,
+      "end_char_exclusive": 9043,
+      "surface": "compromised email accounts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0164",
+      "start_char": 9123,
+      "end_char_exclusive": 9128,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0165",
+      "start_char": 9214,
+      "end_char_exclusive": 9219,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0166",
+      "start_char": 9261,
+      "end_char_exclusive": 9266,
+      "surface": "email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0167",
+      "start_char": 9293,
+      "end_char_exclusive": 9304,
+      "surface": "attachments",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0168",
+      "start_char": 9337,
+      "end_char_exclusive": 9348,
+      "surface": "attachments",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0169",
+      "start_char": 9452,
+      "end_char_exclusive": 9462,
+      "surface": "attachment",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0170",
+      "start_char": 9466,
+      "end_char_exclusive": 9477,
+      "surface": "attachments",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0171",
+      "start_char": 9624,
+      "end_char_exclusive": 9650,
+      "surface": "Application Layer Protocol",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0172",
+      "start_char": 9652,
+      "end_char_exclusive": 9665,
+      "surface": "Web Protocols",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0173",
+      "start_char": 9697,
+      "end_char_exclusive": 9708,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0174",
+      "start_char": 9727,
+      "end_char_exclusive": 9732,
+      "surface": "HTTPS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0175",
+      "start_char": 9735,
+      "end_char_exclusive": 9746,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0176",
+      "start_char": 9784,
+      "end_char_exclusive": 9788,
+      "surface": "HTTP",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0177",
+      "start_char": 9873,
+      "end_char_exclusive": 9882,
+      "surface": "device_id",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0178",
+      "start_char": 9885,
+      "end_char_exclusive": 9894,
+      "surface": "256947464",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0179",
+      "start_char": 9918,
+      "end_char_exclusive": 9934,
+      "surface": "Example Computer",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0180",
+      "start_char": 9970,
+      "end_char_exclusive": 9980,
+      "surface": "process_id",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0181",
+      "start_char": 9983,
+      "end_char_exclusive": 9987,
+      "surface": "1234",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0182",
+      "start_char": 10002,
+      "end_char_exclusive": 10005,
+      "surface": "x64",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0183",
+      "start_char": 10098,
+      "end_char_exclusive": 10125,
+      "surface": "device registration process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0184",
+      "start_char": 10200,
+      "end_char_exclusive": 10209,
+      "surface": "device_id",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0185",
+      "start_char": 10265,
+      "end_char_exclusive": 10272,
+      "surface": "command",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0186",
+      "start_char": 10354,
+      "end_char_exclusive": 10365,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0187",
+      "start_char": 10415,
+      "end_char_exclusive": 10423,
+      "surface": "commands",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0188",
+      "start_char": 10503,
+      "end_char_exclusive": 10517,
+      "surface": "Rust keylogger",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0189",
+      "start_char": 10656,
+      "end_char_exclusive": 10665,
+      "surface": "HTTP POST",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0190",
+      "start_char": 10713,
+      "end_char_exclusive": 10726,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0191",
+      "start_char": 10773,
+      "end_char_exclusive": 10786,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0192",
+      "start_char": 11044,
+      "end_char_exclusive": 11049,
+      "surface": "Picus",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0193",
+      "start_char": 11061,
+      "end_char_exclusive": 11066,
+      "surface": "Picus",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0194",
+      "start_char": 11117,
+      "end_char_exclusive": 11130,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0195",
+      "start_char": 11133,
+      "end_char_exclusive": 11142,
+      "surface": "Threat ID",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0196",
+      "start_char": 11185,
+      "end_char_exclusive": 11198,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0197",
+      "start_char": 11408,
+      "end_char_exclusive": 11421,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0198",
+      "start_char": 11487,
+      "end_char_exclusive": 11505,
+      "surface": "telecommunications",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0199",
+      "start_char": 11507,
+      "end_char_exclusive": 11513,
+      "surface": "energy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0200",
+      "start_char": 11515,
+      "end_char_exclusive": 11522,
+      "surface": "defense",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0201",
+      "start_char": 11528,
+      "end_char_exclusive": 11538,
+      "surface": "government",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0202",
+      "start_char": 11554,
+      "end_char_exclusive": 11573,
+      "surface": "South and East Asia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0203",
+      "start_char": 11599,
+      "end_char_exclusive": 11607,
+      "surface": "Pakistan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0204",
+      "start_char": 11609,
+      "end_char_exclusive": 11619,
+      "surface": "Bangladesh",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0205",
+      "start_char": 11625,
+      "end_char_exclusive": 11634,
+      "surface": "Sri Lanka",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0206",
+      "start_char": 11657,
+      "end_char_exclusive": 11675,
+      "surface": "Cloudflare Workers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0207",
+      "start_char": 11782,
+      "end_char_exclusive": 11796,
+      "surface": "112 subdomains",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0208",
+      "start_char": 11826,
+      "end_char_exclusive": 11845,
+      "surface": "government agencies",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0209",
+      "start_char": 11851,
+      "end_char_exclusive": 11864,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0210",
+      "start_char": 11903,
+      "end_char_exclusive": 11914,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0211",
+      "start_char": 11903,
+      "end_char_exclusive": 11923,
+      "surface": "BurrowShell backdoor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0212",
+      "start_char": 11928,
+      "end_char_exclusive": 11959,
+      "surface": "x64 in-memory shellcode implant",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0213",
+      "start_char": 11967,
+      "end_char_exclusive": 11987,
+      "surface": "Rust-based keylogger",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0214",
+      "start_char": 12028,
+      "end_char_exclusive": 12047,
+      "surface": "Google OAuth tokens",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0215",
+      "start_char": 12078,
+      "end_char_exclusive": 12091,
+      "surface": "spearphishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0216",
+      "start_char": 12093,
+      "end_char_exclusive": 12114,
+      "surface": "malicious Excel files",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0217",
+      "start_char": 12120,
+      "end_char_exclusive": 12130,
+      "surface": "VBA macros",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0218",
+      "start_char": 12165,
+      "end_char_exclusive": 12182,
+      "surface": "blurred PDF lures",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0219",
+      "start_char": 12194,
+      "end_char_exclusive": 12201,
+      "surface": "targets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0220",
+      "start_char": 12278,
+      "end_char_exclusive": 12300,
+      "surface": "dynamic API resolution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0221",
+      "start_char": 12302,
+      "end_char_exclusive": 12324,
+      "surface": "RC4-encrypted payloads",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0222",
+      "start_char": 12330,
+      "end_char_exclusive": 12347,
+      "surface": "file masquerading",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0223",
+      "start_char": 12365,
+      "end_char_exclusive": 12377,
+      "surface": "mscorsvc.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0224",
+      "start_char": 12382,
+      "end_char_exclusive": 12394,
+      "surface": "system32.dll",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0225",
+      "start_char": 12472,
+      "end_char_exclusive": 12485,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0226",
+      "start_char": 12582,
+      "end_char_exclusive": 12590,
+      "surface": "OneDrive",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0227",
+      "start_char": 12728,
+      "end_char_exclusive": 12741,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0228",
+      "start_char": 12743,
+      "end_char_exclusive": 12758,
+      "surface": "Threat ID 71299",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0229",
+      "start_char": 12918,
+      "end_char_exclusive": 12931,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0230",
+      "start_char": 12940,
+      "end_char_exclusive": 12951,
+      "surface": "BurrowShell",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0231",
+      "start_char": 12956,
+      "end_char_exclusive": 12970,
+      "surface": "Rust-Based RAT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0232",
+      "start_char": 12981,
+      "end_char_exclusive": 13004,
+      "surface": "Pakistan and Bangladesh",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0233",
+      "start_char": 13007,
+      "end_char_exclusive": 13018,
+      "surface": "Arctic Wolf",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0234",
+      "start_char": 13104,
+      "end_char_exclusive": 13190,
+      "surface": "sloppylemming-deploys-burrowshell-and-rust-based-rat-to-target-pakistan-and-bangladesh",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0235",
+      "start_char": 13209,
+      "end_char_exclusive": 13222,
+      "surface": "SloppyLemming",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0236",
+      "start_char": 13314,
+      "end_char_exclusive": 13324,
+      "surface": "cloudflare",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G18-MC0237",
+      "start_char": 13329,
+      "end_char_exclusive": 13343,
+      "surface": "cloudforce-one",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    }
+  ],
+  "new_mention_proposals": [
+    {
+      "start_char": 449,
+      "end_char_exclusive": 463,
+      "surface": "Outrider Tiger",
+      "notes": "",
+      "proposal_local_id": "N001"
+    },
+    {
+      "start_char": 468,
+      "end_char_exclusive": 484,
+      "surface": "Fishing Elephant",
+      "notes": "",
+      "proposal_local_id": "N002"
+    },
+    {
+      "start_char": 1835,
+      "end_char_exclusive": 1846,
+      "surface": "BurrowShell",
+      "notes": "",
+      "proposal_local_id": "N003"
+    },
+    {
+      "start_char": 2179,
+      "end_char_exclusive": 2184,
+      "surface": "Excel",
+      "notes": "",
+      "proposal_local_id": "N004"
+    },
+    {
+      "start_char": 3331,
+      "end_char_exclusive": 3338,
+      "surface": "defense",
+      "notes": "",
+      "proposal_local_id": "N005"
+    },
+    {
+      "start_char": 3343,
+      "end_char_exclusive": 3363,
+      "surface": "government personnel",
+      "notes": "",
+      "proposal_local_id": "N006"
+    },
+    {
+      "start_char": 3458,
+      "end_char_exclusive": 3481,
+      "surface": "critical infrastructure",
+      "notes": "",
+      "proposal_local_id": "N007"
+    },
+    {
+      "start_char": 3486,
+      "end_char_exclusive": 3504,
+      "surface": "government targets",
+      "notes": "",
+      "proposal_local_id": "N008"
+    },
+    {
+      "start_char": 4370,
+      "end_char_exclusive": 4387,
+      "surface": "Cloudflare Worker",
+      "notes": "",
+      "proposal_local_id": "N009"
+    },
+    {
+      "start_char": 4576,
+      "end_char_exclusive": 4591,
+      "surface": "Microsoft Excel",
+      "notes": "",
+      "proposal_local_id": "N010"
+    },
+    {
+      "start_char": 4900,
+      "end_char_exclusive": 4909,
+      "surface": "ClickOnce",
+      "notes": "",
+      "proposal_local_id": "N011"
+    },
+    {
+      "start_char": 5204,
+      "end_char_exclusive": 5209,
+      "surface": "Excel",
+      "notes": "",
+      "proposal_local_id": "N012"
+    },
+    {
+      "start_char": 5803,
+      "end_char_exclusive": 5818,
+      "surface": "ExecuteCmdAsync",
+      "notes": "",
+      "proposal_local_id": "N013"
+    },
+    {
+      "start_char": 6010,
+      "end_char_exclusive": 6055,
+      "surface": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "notes": "",
+      "proposal_local_id": "N014"
+    },
+    {
+      "start_char": 6122,
+      "end_char_exclusive": 6134,
+      "surface": "OneDrive.exe",
+      "notes": "",
+      "proposal_local_id": "N015"
+    },
+    {
+      "start_char": 6507,
+      "end_char_exclusive": 6517,
+      "surface": "0xBDC96028",
+      "notes": "",
+      "proposal_local_id": "N016"
+    },
+    {
+      "start_char": 6579,
+      "end_char_exclusive": 6589,
+      "surface": "0x83E94598",
+      "notes": "",
+      "proposal_local_id": "N017"
+    },
+    {
+      "start_char": 6651,
+      "end_char_exclusive": 6660,
+      "surface": "0x830E924",
+      "notes": "",
+      "proposal_local_id": "N018"
+    },
+    {
+      "start_char": 7245,
+      "end_char_exclusive": 7259,
+      "surface": "Windows Update",
+      "notes": "",
+      "proposal_local_id": "N019"
+    },
+    {
+      "start_char": 7688,
+      "end_char_exclusive": 7723,
+      "surface": "CamScanner 06-12-2024 15.29.pdf.exe",
+      "notes": "",
+      "proposal_local_id": "N020"
+    },
+    {
+      "start_char": 7750,
+      "end_char_exclusive": 7756,
+      "surface": "WinRAR",
+      "notes": "",
+      "proposal_local_id": "N021"
+    },
+    {
+      "start_char": 8041,
+      "end_char_exclusive": 8047,
+      "surface": "Google",
+      "notes": "",
+      "proposal_local_id": "N022"
+    },
+    {
+      "start_char": 8112,
+      "end_char_exclusive": 8125,
+      "surface": "sendToDiscord",
+      "notes": "",
+      "proposal_local_id": "N023"
+    },
+    {
+      "start_char": 8334,
+      "end_char_exclusive": 8347,
+      "surface": "sendToDiscord",
+      "notes": "",
+      "proposal_local_id": "N024"
+    },
+    {
+      "start_char": 8802,
+      "end_char_exclusive": 8839,
+      "surface": "/beta/deviceManagement/managedDevices",
+      "notes": "",
+      "proposal_local_id": "N025"
+    },
+    {
+      "start_char": 9797,
+      "end_char_exclusive": 9834,
+      "surface": "/beta/deviceManagement/managedDevices",
+      "notes": "",
+      "proposal_local_id": "N026"
+    },
+    {
+      "start_char": 12028,
+      "end_char_exclusive": 12034,
+      "surface": "Google",
+      "notes": "",
+      "proposal_local_id": "N027"
+    },
+    {
+      "start_char": 12103,
+      "end_char_exclusive": 12108,
+      "surface": "Excel",
+      "notes": "",
+      "proposal_local_id": "N028"
+    },
+    {
+      "start_char": 12516,
+      "end_char_exclusive": 12561,
+      "surface": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "notes": "",
+      "proposal_local_id": "N029"
+    }
+  ],
+  "relations": [],
+  "entity_review_complete": true,
+  "relation_review_complete": false,
+  "report_complete": false,
+  "annotator_notes": ""
+}

@@ -1,0 +1,98 @@
+{
+  "status": "WEEK4_GOLD25_V1_FROZEN",
+  "gold_set_id": "week4-gold25-v1",
+  "experiment_id": "week4-gold25-freeze-v1",
+  "frozen_at_utc": "2026-09-08T15:37:04.728071+00:00",
+  "source_selection": "week4-gold-selection-v2",
+  "week3_baseline": {
+    "status": "WEEK3_EVIDENCE_GRAPH_V1_FROZEN",
+    "gate2_status": "PASS",
+    "assertion_evidence_coverage_percent": 100.0
+  },
+  "manual_decisions": {
+    "G06": {
+      "report_id": "CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87",
+      "decision": "KEEP",
+      "note": "Content is English and technically suitable. publisher_raw=Medium is retained as corpus metadata; Sebdraven is visible in the report text as author."
+    },
+    "G17": {
+      "gold_id": "G17",
+      "old_report_id": "PZ:2c659848-dde7-4e4a-9d22-9ebbe479145f",
+      "new_report_id": "AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46",
+      "stratum": "B_RELATION_DENSE",
+      "reason": "Replace predominantly Korean-language report with an English relation-dense candidate after manual language audit."
+    }
+  },
+  "audit_status": "PASS",
+  "problems": [],
+  "summary": {
+    "reports": 25,
+    "unique_vendors": 23,
+    "selected_by_vendor": {
+      "truesec": 1,
+      "arbor networks": 1,
+      "CrowdStrike": 2,
+      "nao-sec": 1,
+      "ironnet": 1,
+      "medium": 1,
+      "sans": 1,
+      "Malwarebytes": 1,
+      "anomali": 1,
+      "ncc group": 1,
+      "microsoft": 1,
+      "SentinelOne": 1,
+      "eset": 1,
+      "cybergeeks": 1,
+      "www.cloudsek.com": 1,
+      "Trend Micro": 1,
+      "picus security": 2,
+      "spycloud": 1,
+      "www.microsoft.com": 1,
+      "www.cyfirma.com": 1,
+      "Bitdefender": 1,
+      "recorded future": 1,
+      "threatinte": 1
+    },
+    "selected_by_collection": {
+      "aptnotes": 6,
+      "cybermonitor": 12,
+      "panza": 7
+    },
+    "selected_by_stratum": {
+      "A_MULTI_ALIAS_CROSS_VENDOR": 10,
+      "B_RELATION_DENSE": 12,
+      "C_SPARSE_CONTROL": 3
+    },
+    "control_subtypes": {
+      "HARD_NEGATIVE": 1,
+      "SPARSE_POSITIVE": 2
+    },
+    "annotation_burden": {
+      "LOW": 22,
+      "MEDIUM": 3
+    },
+    "high_burden_reports": 0,
+    "max_chunks": 42,
+    "max_document_chars": 54061,
+    "g17_replacement": {
+      "old_report_id": "PZ:2c659848-dde7-4e4a-9d22-9ebbe479145f",
+      "new_report_id": "AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46",
+      "new_vendor": "Trend Micro",
+      "new_title": "New APT34 Malware Targets The Middle East",
+      "new_chunks": 12,
+      "new_assertions": 96,
+      "new_distinct_predicates": 77,
+      "new_annotation_burden": "LOW"
+    }
+  },
+  "sha256": {
+    "config": "7fe94d3c4fbd5e4222180d3120a52ff1cfaf568115b9555efb454b1d457c4c6d",
+    "input_candidates_v2": "0c8842f1c8f95ec2f815865719501ccf94c0aba17a1ca7d1d959353ec06b74f5",
+    "input_report_features": "bae464c272a33c3a371157c1aa48765d5ead3c3f9707b7c444bb4204eabc05d6",
+    "week3_freeze_receipt": "a1b6eba14209f80b76ffe4738a2cbb35c6ffc31ddd87f8918065ddd2806b828b",
+    "gold25_frozen_csv": "53119b844be459e7cfb8bf85b4a9f4100d61325267e887ad7f07a041ef4de685",
+    "selection_decisions_md": "284b563cc85de38d6c0b8a79732643c0546137d8dbd6806eb2263e249d7a5d72"
+  },
+  "azure_calls_made": 0,
+  "graph_writes_made": 0
+}

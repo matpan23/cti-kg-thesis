@@ -1,0 +1,500 @@
+gold_id,side,reason,relation_id,subject,predicate,object,assertion_status,evidence_text
+G09,A_ONLY,endpoint_mention_not_shared,R001,Vicious Panda,distributes,coronavirus lures,ASSERTED,"According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda"
+G09,A_ONLY,endpoint_mention_not_shared,R002,Mustang Panda,distributes,coronavirus lures,ASSERTED,"According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda, Mustang Panda"
+G09,A_ONLY,endpoint_mention_not_shared,R003,Kimsuky,distributes,coronavirus lures,ASSERTED,"According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda, Mustang Panda
+North Korean APTs: Kimsuky"
+G09,A_ONLY,endpoint_mention_not_shared,R004,Hades group,distributes,coronavirus lures,ASSERTED,"According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda, Mustang Panda
+North Korean APTs: Kimsuky
+Russian APTs: Hades group"
+G09,A_ONLY,endpoint_mention_not_shared,R005,TA542,distributes,coronavirus lures,ASSERTED,"According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda, Mustang Panda
+North Korean APTs: Kimsuky
+Russian APTs: Hades group (believed to have ties with APT28), TA542"
+G09,A_ONLY,endpoint_mention_not_shared,R006,Sweed,distributes,coronavirus lures,ASSERTED,"According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda, Mustang Panda
+North Korean APTs: Kimsuky
+Russian APTs: Hades group (believed to have ties with APT28), TA542 (Emotet)
+Other APTs: Sweed"
+G09,A_ONLY,endpoint_mention_not_shared,R008,Remote Administration Tool,is also known as,RAT,ASSERTED,"Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+spread a Remote Administration Tool (RAT)."
+G09,A_ONLY,endpoint_mention_not_shared,R009,APT36,used,decoy health advisory document,ASSERTED,"Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+spread a Remote Administration Tool (RAT)."
+G09,A_ONLY,endpoint_mention_not_shared,R010,APT36,spreads,Remote Administration Tool,ASSERTED,"Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+spread a Remote Administration Tool (RAT)."
+G09,A_ONLY,endpoint_mention_not_shared,R011,APT36,is state-sponsored by,Pakistani,HEDGED,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India"
+G09,A_ONLY,endpoint_mention_not_shared,R012,APT36,targets,defense,HEDGED,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India"
+G09,A_ONLY,endpoint_mention_not_shared,R013,APT36,targets,embassies,HEDGED,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India"
+G09,A_ONLY,endpoint_mention_not_shared,R014,APT36,targets,government of India,HEDGED,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India"
+G09,A_ONLY,endpoint_mention_not_shared,R020,group,is active since,2016,ASSERTED,"This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis."
+G09,A_ONLY,endpoint_mention_not_shared,R026,"malicious
+document",masquerades as,government of India,ASSERTED,"In the coronavirus-themed attack, APT36 used a spear phishing email with a link to a malicious
+document (Figure 1) masquerading as the government of India (email.gov.in.maildrive[.]email/?
+att=1579160420)."
+G09,A_ONLY,endpoint_mention_not_shared,R027,names used for directories and functions,are,"Urdu
+names",HEDGED,"The names used for directories and functions are likely Urdu
+names."
+G09,A_ONLY,endpoint_mention_not_shared,R028,malicious document,contains,hidden macros,ASSERTED,The malicious document has two hidden macros that drop a RAT variant called Crimson RAT.
+G09,A_ONLY,endpoint_mention_not_shared,R029,hidden macros,drop,Crimson RAT,ASSERTED,The malicious document has two hidden macros that drop a RAT variant called Crimson RAT.
+G09,A_ONLY,relation_presence_only_A,R038,Crimson RAT,steals credentials from,victim’s browser,ASSERTED,"The Crimson RAT has been written in .Net (Figure 4) and its capabilities include:
+Stealing credentials from the victim’s browser"
+G09,A_ONLY,endpoint_mention_not_shared,R039,Crimson RAT,lists,running processes,ASSERTED,"The Crimson RAT has been written in .Net (Figure 4) and its capabilities include:
+Stealing credentials from the victim’s browser
+Listing running processes, drives, and directories on the victim’s machine"
+G09,A_ONLY,endpoint_mention_not_shared,R040,Crimson RAT,lists,drives,ASSERTED,"The Crimson RAT has been written in .Net (Figure 4) and its capabilities include:
+Stealing credentials from the victim’s browser
+Listing running processes, drives, and directories on the victim’s machine"
+G09,A_ONLY,endpoint_mention_not_shared,R041,Crimson RAT,lists,directories,ASSERTED,"The Crimson RAT has been written in .Net (Figure 4) and its capabilities include:
+Stealing credentials from the victim’s browser
+Listing running processes, drives, and directories on the victim’s machine"
+G09,A_ONLY,relation_presence_only_A,R042,Crimson RAT,lists processes and directories on,victim’s machine,ASSERTED,"The Crimson RAT has been written in .Net (Figure 4) and its capabilities include:
+Stealing credentials from the victim’s browser
+Listing running processes, drives, and directories on the victim’s machine"
+G09,A_ONLY,relation_presence_only_A,R045,Crimson RAT,uses custom TCP protocol for,C&C communications,ASSERTED,"The Crimson RAT has been written in .Net (Figure 4) and its capabilities include:
+Stealing credentials from the victim’s browser
+Listing running processes, drives, and directories on the victim’s machine
+Retrieving ﬁles from its C&C server
+Using custom TCP protocol for its C&C communications"
+G09,A_ONLY,endpoint_mention_not_shared,R047,Crimson RAT,connects to,C&C IP addresses,ASSERTED,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5)."
+G09,A_ONLY,relation_presence_only_A,R048,Crimson RAT,sends collected information to,server,ASSERTED,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5)."
+G09,A_ONLY,endpoint_mention_not_shared,R050,Crimson RAT,sends,running processes,ASSERTED,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5)."
+G09,A_ONLY,relation_presence_only_A,R051,Crimson RAT,sends,machine hostname,ASSERTED,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5)."
+G09,A_ONLY,relation_presence_only_A,R052,Crimson RAT,sends,username,ASSERTED,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5)."
+G09,A_ONLY,endpoint_mention_not_shared,R057,sensitive data,includes,army strategy and training documents,ASSERTED,"In past campaigns, they were able to compromise Indian military and government databases to
+steal sensitive data, including army strategy and training documents, tactical documents, and
+other ofﬁcial letters."
+G09,A_ONLY,endpoint_mention_not_shared,R058,sensitive data,includes,tactical documents,ASSERTED,"In past campaigns, they were able to compromise Indian military and government databases to
+steal sensitive data, including army strategy and training documents, tactical documents, and
+other ofﬁcial letters."
+G09,A_ONLY,endpoint_mention_not_shared,R059,sensitive data,includes,other ofﬁcial letters,ASSERTED,"In past campaigns, they were able to compromise Indian military and government databases to
+steal sensitive data, including army strategy and training documents, tactical documents, and
+other ofﬁcial letters."
+G09,A_ONLY,endpoint_mention_not_shared,R060,personal data,includes,passport scans,ASSERTED,"They also were able to steal personal data, such as passport scans and
+personal identiﬁcation documents, text messages, and contact details."
+G09,A_ONLY,endpoint_mention_not_shared,R061,personal data,includes,personal identiﬁcation documents,ASSERTED,"They also were able to steal personal data, such as passport scans and
+personal identiﬁcation documents, text messages, and contact details."
+G09,A_ONLY,endpoint_mention_not_shared,R062,personal data,includes,text messages,ASSERTED,"They also were able to steal personal data, such as passport scans and
+personal identiﬁcation documents, text messages, and contact details."
+G09,A_ONLY,endpoint_mention_not_shared,R063,personal data,includes,contact details,ASSERTED,"They also were able to steal personal data, such as passport scans and
+personal identiﬁcation documents, text messages, and contact details."
+G09,B_ONLY,endpoint_mention_not_shared,R001,APT36,delivers,Crimson RAT,ASSERTED,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+"
+G09,B_ONLY,relation_presence_only_B,R003,TA542,is associated with,Emotet,ASSERTED,"Russian APTs: Hades group (believed to have ties with APT28), TA542 (Emotet)
+"
+G09,B_ONLY,relation_presence_only_B,R004,Sweed,is associated with,Lokibot,ASSERTED,"Other APTs: Sweed (Lokibot)
+"
+G09,B_ONLY,relation_presence_only_B,R005,APT36,spreads,RAT,ASSERTED,"Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+spread a Remote Administration Tool (RAT).
+"
+G09,B_ONLY,endpoint_mention_not_shared,R006,APT36,targets,India,HEDGED,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India. APT36 performs cyber-espionage operations with the
+"
+G09,B_ONLY,endpoint_mention_not_shared,R007,APT36,performs,cyber-espionage,ASSERTED,"APT36 performs cyber-espionage operations with the
+intent of collecting sensitive information from India that supports Pakistani military and diplomatic
+"
+G09,B_ONLY,endpoint_mention_not_shared,R018,"malicious
+document",masquerades as the government of,India,ASSERTED,"In the coronavirus-themed attack, APT36 used a spear phishing email with a link to a malicious
+document (Figure 1) masquerading as the government of India (email.gov.in.maildrive[.]email/?
+att=1579160420).
+"
+G09,B_ONLY,relation_presence_only_B,R019,"malicious
+document",links to,"email.gov.in.maildrive[.]email/?
+att=1579160420",ASSERTED,"In the coronavirus-themed attack, APT36 used a spear phishing email with a link to a malicious
+document (Figure 1) masquerading as the government of India (email.gov.in.maildrive[.]email/?
+att=1579160420).
+"
+G09,B_ONLY,relation_presence_only_B,R020,malicious document,drops,Crimson RAT,ASSERTED,"The malicious document has two hidden macros that drop a RAT variant called Crimson RAT. The
+"
+G09,B_ONLY,relation_presence_only_B,R029,Crimson RAT,steals,credentials,ASSERTED,"Stealing credentials from the victim’s browser
+"
+G09,B_ONLY,endpoint_mention_not_shared,R030,Crimson RAT,lists,"running processes, drives, and directories",ASSERTED,"Listing running processes, drives, and directories on the victim’s machine
+"
+G09,B_ONLY,endpoint_mention_not_shared,R034,Crimson RAT,captures,screenshots,ASSERTED,"Capturing screenshots
+"
+G09,B_ONLY,endpoint_mention_not_shared,R035,Crimson RAT,connects to,hardcoded C&C IP addresses,ASSERTED,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5).
+"
+G09,B_ONLY,endpoint_mention_not_shared,R041,Malwarebytes,blocks,malicious macro execution,ASSERTED,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+well as its payload with our application behavior protection layer and real-time malware detection.
+"
+G11,A_ONLY,endpoint_mention_not_shared,R001,client,provides services to,UK Government,ASSERTED,"In May 2017, NCC Group's Incident Response team reacted to an ongoing incident where our
+client, which provides a range of services to UK Government, suffered a network compromise
+involving the advanced persistent threat group APT15."
+G11,A_ONLY,endpoint_mention_not_shared,R002,client,suffered,network compromise,ASSERTED,"In May 2017, NCC Group's Incident Response team reacted to an ongoing incident where our
+client, which provides a range of services to UK Government, suffered a network compromise
+involving the advanced persistent threat group APT15."
+G11,A_ONLY,endpoint_mention_not_shared,R003,network compromise,involved,APT15,ASSERTED,"In May 2017, NCC Group's Incident Response team reacted to an ongoing incident where our
+client, which provides a range of services to UK Government, suffered a network compromise
+involving the advanced persistent threat group APT15."
+G11,A_ONLY,endpoint_mention_not_shared,R008,attackers,stole,sensitive documents,ASSERTED,"A number of sensitive documents were stolen by the attackers during the incident and we
+believe APT15 was targeting information related to UK government departments and military
+technology."
+G11,A_ONLY,endpoint_mention_not_shared,R011,new backdoors,are part of the toolset of,APT15,HEDGED,"During our analysis of the compromise, we identified new backdoors that now appear to be
+part of APT15's toolset."
+G11,A_ONLY,relation_presence_only_A,R016,RoyalCli,was named after,c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb,ASSERTED,"The name RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb"
+G11,A_ONLY,endpoint_mention_not_shared,R017,attacker,operates,command and control,ASSERTED,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2."
+G11,A_ONLY,endpoint_mention_not_shared,R018,command and control,is also known as,C2,ASSERTED,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2."
+G11,A_ONLY,endpoint_mention_not_shared,R019,Internet Explorer,is also known as,IE,ASSERTED,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2."
+G11,A_ONLY,relation_presence_only_A,R022,RoyalCli,communicates through,Internet Explorer,ASSERTED,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2."
+G11,A_ONLY,relation_presence_only_A,R023,BS2005,communicates through,Internet Explorer,ASSERTED,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2."
+G11,A_ONLY,endpoint_mention_not_shared,R024,RoyalCli,uses,IWebBrowser2,ASSERTED,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2."
+G11,A_ONLY,endpoint_mention_not_shared,R025,BS2005,uses,IWebBrowser2,ASSERTED,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2."
+G11,A_ONLY,relation_presence_only_A,R026,IE process,caches,C2 data,ASSERTED,"Due to the nature of the
+technique, this results in C2 data being cached to disk by the IE process;"
+G11,A_ONLY,endpoint_mention_not_shared,R027,IE process,caches C2 data to,disk,ASSERTED,"Due to the nature of the
+technique, this results in C2 data being cached to disk by the IE process;"
+G11,A_ONLY,endpoint_mention_not_shared,R029,batch scripts,install,persistence mechanism,ASSERTED,"All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts
+in order to install its persistence mechanism."
+G11,A_ONLY,relation_presence_only_A,R033,temporary file,is affixed with,spdata,ASSERTED,"The tool would connect to the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'spdata'."
+G11,A_ONLY,endpoint_mention_not_shared,R036,.NET tool,enumerates,folders,ASSERTED,"The group
+also used keyloggers and their own .NET tool to enumerate folders and dump data from
+Microsoft Exchange mailboxes."
+G11,A_ONLY,endpoint_mention_not_shared,R039,Mimikatz,dumps,credentials,ASSERTED,"APT15 was also observed using Mimikatz to dump credentials and generate Kerberos golden
+tickets."
+G11,A_ONLY,relation_presence_only_A,R041,group,persists in,victim's network,ASSERTED,"This allowed the group to persist in the victim's network in the event of remediation
+actions being undertaken, such as a password reset."
+G11,A_ONLY,relation_presence_only_A,R042,APT15,regained access via,corporate VPN solution,ASSERTED,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+compromised host."
+G11,A_ONLY,endpoint_mention_not_shared,R043,APT15,used,VPN certificate,ASSERTED,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+compromised host."
+G11,A_ONLY,endpoint_mention_not_shared,R044,APT15,extracted,VPN certificate,ASSERTED,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+compromised host."
+G11,A_ONLY,endpoint_mention_not_shared,R045,APT15,extracted certificate from,compromised host,ASSERTED,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+compromised host."
+G11,A_ONLY,endpoint_mention_not_shared,R047,RoyalDNS,uses for persistence,Nwsapagent,ASSERTED,"The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'."
+G11,A_ONLY,endpoint_mention_not_shared,R048,backdoor,uses for C2,TXT record,ASSERTED,C2 of this backdoor was performed using the TXT record of the DNS protocol.
+G11,A_ONLY,endpoint_mention_not_shared,R049,backdoor,uses for C2,DNS protocol,ASSERTED,C2 of this backdoor was performed using the TXT record of the DNS protocol.
+G11,A_ONLY,endpoint_mention_not_shared,R050,C2,communicates with,andspurs[.]com,ASSERTED,"C2 was
+communicating with the domain 'andspurs[.]com'."
+G11,A_ONLY,endpoint_mention_not_shared,R051,"HTTP-
+based backdoors",use,IE injection technique,ASSERTED,"We mentioned earlier that due to the nature of the IE injection technique used by the HTTP-
+based backdoors, a number of C2 commands were cached to disk."
+G11,A_ONLY,endpoint_mention_not_shared,R052,C2 commands,are cached to,disk,ASSERTED,"We mentioned earlier that due to the nature of the IE injection technique used by the HTTP-
+based backdoors, a number of C2 commands were cached to disk."
+G11,A_ONLY,endpoint_mention_not_shared,R053,backdoors,use,encoding routine,ASSERTED,"We were able to recover
+these files and reverse engineer the encoding routine used by the backdoors in order to
+uncover the exact commands executed by the attacker."
+G11,A_ONLY,endpoint_mention_not_shared,R054,attacker,executed,commands,ASSERTED,"In total, we were able to recover more than 200 commands executed by the attacker against
+the compromised hosts and were able to gain a clear insight into the attacker's TTPs."
+G11,A_ONLY,endpoint_mention_not_shared,R055,attacker,executed commands against,compromised hosts,ASSERTED,"In total, we were able to recover more than 200 commands executed by the attacker against
+the compromised hosts and were able to gain a clear insight into the attacker's TTPs."
+G11,A_ONLY,endpoint_mention_not_shared,R056,Windows commands,include,tasklist.exe,ASSERTED,"They utilised Windows commands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe"
+G11,A_ONLY,endpoint_mention_not_shared,R057,Windows commands,include,ping.exe,ASSERTED,"They utilised Windows commands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe, ping.exe"
+G11,A_ONLY,endpoint_mention_not_shared,R058,Windows commands,include,netstat.exe,ASSERTED,"They utilised Windows commands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe, ping.exe, netstat.exe"
+G11,A_ONLY,endpoint_mention_not_shared,R059,Windows commands,include,net.exe,ASSERTED,"They utilised Windows commands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe, ping.exe, netstat.exe, net.exe"
+G11,A_ONLY,endpoint_mention_not_shared,R060,Windows commands,include,systeminfo.exe,ASSERTED,"They utilised Windows commands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe, ping.exe, netstat.exe, net.exe, systeminfo.exe"
+G11,A_ONLY,endpoint_mention_not_shared,R061,Windows commands,include,ipconfig.exe,ASSERTED,"They utilised Windows commands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe, ping.exe, netstat.exe, net.exe, systeminfo.exe,
+ipconfig.exe"
+G11,A_ONLY,endpoint_mention_not_shared,R062,Windows commands,include,bcp.exe,ASSERTED,"They utilised Windows commands in order to enumerate and conduct
+reconnaissance activities such as tasklist.exe, ping.exe, netstat.exe, net.exe, systeminfo.exe,
+ipconfig.exe and bcp.exe"
+G11,A_ONLY,endpoint_mention_not_shared,R063,Lateral movement,was conducted through,net command,ASSERTED,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts."
+G11,A_ONLY,endpoint_mention_not_shared,R064,Lateral movement,involved mounting,"C$
+share",ASSERTED,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts."
+G11,A_ONLY,same_endpoints_different_evidence_or_duplicate,R065,APT15,used,RemoteExec,ASSERTED,"APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries."
+G11,A_ONLY,endpoint_mention_not_shared,R066,RemoteExec,is similar to,Psexec,ASSERTED,"APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries."
+G11,A_ONLY,endpoint_mention_not_shared,R067,RemoteExec,remotely executes,"batch
+scripts",ASSERTED,"APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries."
+G11,A_ONLY,endpoint_mention_not_shared,R068,RemoteExec,remotely executes,binaries,ASSERTED,"APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries."
+G11,A_ONLY,endpoint_mention_not_shared,R069,human operative,executed commands on,command line style interface,HEDGED,"This indicates that a human operative was executing
+commands on a command line style interface, rather than an automated or GUI process."
+G11,A_ONLY,endpoint_mention_not_shared,R070,APT15,uses,backdoors,ASSERTED,Below are a number of hashes relating to the backdoors identified in use by APT15
+G11,A_ONLY,relation_presence_only_A,R073,Suricata IDS rules,detect activity of,APT15,ASSERTED,NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+G11,B_ONLY,relation_presence_only_B,R007,RoyalCli,belongs to the toolset of,APT15,ASSERTED,"During our analysis of the compromise, we identified new backdoors that now appear to be
+"
+G11,B_ONLY,relation_presence_only_B,R008,RoyalDNS,belongs to the toolset of,APT15,ASSERTED,"During our analysis of the compromise, we identified new backdoors that now appear to be
+"
+G11,B_ONLY,relation_presence_only_B,R013,c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb,reveals the name,RoyalCli,ASSERTED,"encoding routines. The name RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+"
+G11,B_ONLY,relation_presence_only_B,R016,command and control,is conducted through,Internet Explorer,ASSERTED,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2. Due to the nature of the
+"
+G11,B_ONLY,endpoint_mention_not_shared,R017,Internet Explorer,uses the COM interface,COM interface IWebBrowser2,ASSERTED,"Internet Explorer (IE) by using the COM interface IWebBrowser2. Due to the nature of the
+"
+G11,B_ONLY,relation_presence_only_B,R028,RoyalDNS,achieves persistence through,Nwsapagent,ASSERTED,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+"
+G11,B_ONLY,relation_presence_only_B,R029,DNS protocol,communicated with the domain,andspurs[.]com,ASSERTED,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+communicating with the domain 'andspurs[.]com'.
+"
+G11,B_ONLY,relation_presence_only_B,R030,APT15,reaffirmed preference to,C2 commands,ASSERTED,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+"
+G11,B_ONLY,same_endpoints_different_evidence_or_duplicate,R031,APT15,used,RemoteExec,ASSERTED,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+"
+G11,B_ONLY,endpoint_mention_not_shared,R032,RemoteExec,is similar to,Microsoft's Psexec,ASSERTED,"tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+"
+G11,B_ONLY,relation_presence_only_B,R033,Royal DNS,has hash,bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d,ASSERTED,Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d
+G11,B_ONLY,relation_presence_only_B,R034,BS2005,has hash,750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b,ASSERTED,BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+G11,B_ONLY,relation_presence_only_B,R035,BS2005,has hash,6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f,ASSERTED,BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+G11,B_ONLY,relation_presence_only_B,R036,RoyalCli,has hash,6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785,ASSERTED,RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+G11,B_ONLY,relation_presence_only_B,R037,MS Exchange Tool,has hash,16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce,ASSERTED,MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+G24,A_ONLY,endpoint_mention_not_shared,R002,Chinese Ministry of State Security,is also known as,MSS,ASSERTED,"APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the
+Chinese Ministry of State Security (MSS)."
+G24,A_ONLY,relation_presence_only_A,R005,"Guangzhou Boyu
+Information Technology Company",is based in,Guangzhou,ASSERTED,"On May 9, a mysterious group called “intrusiontruth” attributed APT3 to a company, Guangzhou Boyu
+Information Technology Company, based in Guangzhou, China."
+G24,A_ONLY,relation_presence_only_A,R006,"Guangzhou Boyu
+Information Technology Company",is based in,China,ASSERTED,"On May 9, a mysterious group called “intrusiontruth” attributed APT3 to a company, Guangzhou Boyu
+Information Technology Company, based in Guangzhou, China."
+G24,A_ONLY,endpoint_mention_not_shared,R007,company,is also known as,Boyusec,ASSERTED,"Recorded Future’s open source research and analysis has corroborated the company, also known as
+Boyusec, is working on behalf of the Chinese Ministry of State Security."
+G24,A_ONLY,endpoint_mention_not_shared,R009,"Chinese Ministry of State
+Security",is also known as,MSS,ASSERTED,"On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions."
+G24,A_ONLY,endpoint_mention_not_shared,R010,contractor,is a contractor for,"Chinese Ministry of State
+Security",ASSERTED,"On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions."
+G24,A_ONLY,endpoint_mention_not_shared,R011,contractor,is behind,APT3 cyber intrusions,ASSERTED,"On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions."
+G24,A_ONLY,relation_presence_only_A,R012,APT3,uses,Pirpi,ASSERTED,"“Intrusiontruth” documented historic connections between domains used by an APT3 tool called Pirpi and two
+shareholders in a Chinese information security company named Guangzhou Boyu Information Technology
+Company, Ltd (also known as Boyusec)."
+G24,A_ONLY,endpoint_mention_not_shared,R013,Pirpi,uses,domains,ASSERTED,"“Intrusiontruth” documented historic connections between domains used by an APT3 tool called Pirpi and two
+shareholders in a Chinese information security company named Guangzhou Boyu Information Technology
+Company, Ltd (also known as Boyusec)."
+G24,A_ONLY,endpoint_mention_not_shared,R014,domains,have historic connections with,shareholders,ASSERTED,"“Intrusiontruth” documented historic connections between domains used by an APT3 tool called Pirpi and two
+shareholders in a Chinese information security company named Guangzhou Boyu Information Technology
+Company, Ltd (also known as Boyusec)."
+G24,A_ONLY,endpoint_mention_not_shared,R015,shareholders,are shareholders in,"Guangzhou Boyu Information Technology
+Company, Ltd",ASSERTED,"“Intrusiontruth” documented historic connections between domains used by an APT3 tool called Pirpi and two
+shareholders in a Chinese information security company named Guangzhou Boyu Information Technology
+Company, Ltd (also known as Boyusec)."
+G24,A_ONLY,relation_presence_only_A,R016,"Guangzhou Boyu Information Technology
+Company, Ltd",is also known as,Boyusec,ASSERTED,"“Intrusiontruth” documented historic connections between domains used by an APT3 tool called Pirpi and two
+shareholders in a Chinese information security company named Guangzhou Boyu Information Technology
+Company, Ltd (also known as Boyusec)."
+G24,A_ONLY,endpoint_mention_not_shared,R017,domain,is linked to,Pirpi,ASSERTED,Registration information for a domain linked to the malware Pirpi.
+G24,A_ONLY,endpoint_mention_not_shared,R018,domain,was registered to,Dong Hao,ASSERTED,"The details show the domain was registered to
+Dong Hao and Boyusec."
+G24,A_ONLY,endpoint_mention_not_shared,R019,domain,was registered to,Boyusec,ASSERTED,"The details show the domain was registered to
+Dong Hao and Boyusec."
+G24,A_ONLY,endpoint_mention_not_shared,R020,APT3,targets,companies,ASSERTED,"APT3 has traditionally targeted a wide-range of companies and technologies, likely to fulfill intelligence collection
+requirements on behalf of the MSS (see research below)."
+G24,A_ONLY,endpoint_mention_not_shared,R021,APT3,targets,technologies,ASSERTED,"APT3 has traditionally targeted a wide-range of companies and technologies, likely to fulfill intelligence collection
+requirements on behalf of the MSS (see research below)."
+G24,A_ONLY,relation_presence_only_A,R022,APT3,acts on behalf of,MSS,HEDGED,"APT3 has traditionally targeted a wide-range of companies and technologies, likely to fulfill intelligence collection
+requirements on behalf of the MSS (see research below)."
+G24,A_ONLY,endpoint_mention_not_shared,R023,MSS,is responsible for,intrusion activity,ASSERTED,"Recorded Future has been closely following APT3 and
+has discovered additional information corroborating that the MSS is responsible for the intrusion activity conducted
+by the group."
+G24,A_ONLY,endpoint_mention_not_shared,R024,group,conducts,intrusion activity,ASSERTED,"Recorded Future has been closely following APT3 and
+has discovered additional information corroborating that the MSS is responsible for the intrusion activity conducted
+by the group."
+G24,A_ONLY,endpoint_mention_not_shared,R028,APT3,is active since,2010,ASSERTED,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+least 2010."
+G24,A_ONLY,endpoint_mention_not_shared,R032,remote access tools,is also known as,RAT,ASSERTED,"APT3 utilizes a broad range of tools and techniques including spearphishing attacks, zero-day exploits,
+and numerous unique and publicly available remote access tools (RAT)."
+G24,A_ONLY,endpoint_mention_not_shared,R036,APT3,has victims in,advanced technology,ASSERTED,"Victims of APT3 intrusions include
+companies in the defense, telecommunications, transportation, and advanced technology sectors — as well as
+government departments and bureaus in Hong Kong, the U.S., and several other countries."
+G24,A_ONLY,endpoint_mention_not_shared,R037,APT3,has victims in,government departments and bureaus,ASSERTED,"Victims of APT3 intrusions include
+companies in the defense, telecommunications, transportation, and advanced technology sectors — as well as
+government departments and bureaus in Hong Kong, the U.S., and several other countries."
+G24,A_ONLY,endpoint_mention_not_shared,R043,Boyusec,has collaborative partner,Huawei,ASSERTED,"Screenshot of Boyusec’s website where Huawei and Guangdong ITSEC are
+identified as collaborative partners."
+G24,A_ONLY,relation_presence_only_A,R044,Boyusec,has collaborative partner,Guangdong ITSEC,ASSERTED,"Screenshot of Boyusec’s website where Huawei and Guangdong ITSEC are
+identified as collaborative partners."
+G24,A_ONLY,endpoint_mention_not_shared,R045,Boyusec,jointly produces,product,ASSERTED,"In November 2016, the Washington Free Beacon reported that a Pentagon internal intelligence report had exposed
+a product that Boyusec and Huawei were jointly producing."
+G24,A_ONLY,endpoint_mention_not_shared,R046,Huawei,jointly produces,product,ASSERTED,"In November 2016, the Washington Free Beacon reported that a Pentagon internal intelligence report had exposed
+a product that Boyusec and Huawei were jointly producing."
+G24,A_ONLY,endpoint_mention_not_shared,R047,Pentagon internal intelligence report,exposed,product,ASSERTED,"In November 2016, the Washington Free Beacon reported that a Pentagon internal intelligence report had exposed
+a product that Boyusec and Huawei were jointly producing."
+G24,A_ONLY,endpoint_mention_not_shared,R048,two companies,produce,security products,ASSERTED,"According to the Pentagon’s report, the two companies
+were working together to produce security products, likely containing a backdoor, that would allow Chinese
+intelligence “to capture data and control computer and telecommunications equipment.”"
+G24,A_ONLY,endpoint_mention_not_shared,R049,security products,contain,backdoor,HEDGED,"According to the Pentagon’s report, the two companies
+were working together to produce security products, likely containing a backdoor, that would allow Chinese
+intelligence “to capture data and control computer and telecommunications equipment.”"
+G24,A_ONLY,endpoint_mention_not_shared,R050,backdoor,would allow data capture by,"Chinese
+intelligence",HEDGED,"According to the Pentagon’s report, the two companies
+were working together to produce security products, likely containing a backdoor, that would allow Chinese
+intelligence “to capture data and control computer and telecommunications equipment.”"
+G24,A_ONLY,relation_presence_only_A,R051,Boyusec,is closely connected to,MSS,ASSERTED,"The article quotes
+government officials and analysts stating that Boyusec and the MSS are “closely connected,” and that Boyusec
+appears to be a cover company for the MSS."
+G24,A_ONLY,relation_presence_only_A,R053,Boyusec,is located in,Room 1103,ASSERTED,"Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China."
+G24,A_ONLY,relation_presence_only_A,R056,Boyusec,is located in,China,ASSERTED,"Boyusec is located in Room 1103 of the Huapu Square West Tower in Guangzhou, China."
+G24,A_ONLY,relation_presence_only_A,R057,Boyusec,cooperates with,Guangdong ITSEC,ASSERTED,"Boyusec’s work with its other “cooperative partner,” Guangdong ITSEC, has been less well-documented."
+G24,A_ONLY,endpoint_mention_not_shared,R059,China Information Technology Evaluation Center,is run by,MSS,ASSERTED,"As will be
+laid out below, Recorded Future’s research has concluded that Guangdong ITSEC is subordinate to an MSS-run
+organization called China Information Technology Evaluation Center (CNITSEC) and that Boyusec has been working
+with Guangdong ITSEC on a joint active defense lab since 2014."
+G24,A_ONLY,endpoint_mention_not_shared,R062,Boyusec,works on,joint active defense lab,ASSERTED,"As will be
+laid out below, Recorded Future’s research has concluded that Guangdong ITSEC is subordinate to an MSS-run
+organization called China Information Technology Evaluation Center (CNITSEC) and that Boyusec has been working
+with Guangdong ITSEC on a joint active defense lab since 2014."
+G24,A_ONLY,relation_presence_only_A,R063,CNITSEC,administers,Guangdong ITSEC,ASSERTED,"Guangdong ITSEC is one in a nation-wide network of security evaluation centers certified and administered by
+CNITSEC."
+G24,A_ONLY,relation_presence_only_A,R067,MSS,uses,CNITSEC,ASSERTED,CNITSEC is used by the MSS to “conduct vulnerability testing and software reliability assessments.”
+G24,A_ONLY,endpoint_mention_not_shared,R068,China,uses,vulnerabilities,HEDGED,"Per
+a 2009 U.S. State Department cable, it is believed China may also use vulnerabilities derived from CNITSEC’s
+activities in intelligence operations."
+G24,A_ONLY,endpoint_mention_not_shared,R069,vulnerabilities,are derived from,CNITSEC,HEDGED,"Per
+a 2009 U.S. State Department cable, it is believed China may also use vulnerabilities derived from CNITSEC’s
+activities in intelligence operations."
+G24,A_ONLY,relation_presence_only_A,R070,Wu Shizhong,is Director of,CNITSEC,ASSERTED,"CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+work as a deputy head of China’s National Information Security Standards Committee as recently as January 2016."
+G24,A_ONLY,relation_presence_only_A,R072,Wu Shizhong,is deputy head of,National Information Security Standards Committee,ASSERTED,"CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+work as a deputy head of China’s National Information Security Standards Committee as recently as January 2016."
+G24,A_ONLY,relation_presence_only_A,R075,Boyusec,established joint lab with,Guangdong ITSEC,ASSERTED,"Recorded Future research identified several job advertisements on Chinese-language job sites such as
+jobs.zhaopin.com, jobui.com, and kanzhun.com since 2015, Boyusec revealed a collaboratively established joint
+active defense lab (referred to as an ADUL) with Guangdong ITSEC in 2014."
+G24,A_ONLY,endpoint_mention_not_shared,R076,Boyusec,has mission to develop,risk-based security technology,ASSERTED,"Boyusec stated that the mission of the
+joint lab was to develop risk-based security technology and to provide users with innovative network defense
+capabilities."
+G24,A_ONLY,endpoint_mention_not_shared,R077,Boyusec,highlights,joint lab,ASSERTED,Job posting where Boyusec highlights the joint lab with Guangdong ITSEC.
+G24,A_ONLY,endpoint_mention_not_shared,R078,Boyusec,has joint lab with,Guangdong ITSEC,ASSERTED,Job posting where Boyusec highlights the joint lab with Guangdong ITSEC.
+G24,A_ONLY,relation_presence_only_A,R079,Guangzhou Boyu Information Technology Company,cooperated with,Guangdong ITSEC,ASSERTED,"The translated text is, “In 2014,
+Guangzhou Boyu Information Technology Company and Guangdong ITSEC cooperated closely to establish a joint
+active defense lab (ADUL).”"
+G24,A_ONLY,endpoint_mention_not_shared,R080,Guangzhou Boyu Information Technology Company,established,"joint
+active defense lab",ASSERTED,"The translated text is, “In 2014,
+Guangzhou Boyu Information Technology Company and Guangdong ITSEC cooperated closely to establish a joint
+active defense lab (ADUL).”"
+G24,A_ONLY,endpoint_mention_not_shared,R081,"joint
+active defense lab",is also known as,ADUL,ASSERTED,"The translated text is, “In 2014,
+Guangzhou Boyu Information Technology Company and Guangdong ITSEC cooperated closely to establish a joint
+active defense lab (ADUL).”"
+G24,A_ONLY,endpoint_mention_not_shared,R082,Guangdong ITSEC,established,"joint
+active defense lab",ASSERTED,"The translated text is, “In 2014,
+Guangzhou Boyu Information Technology Company and Guangdong ITSEC cooperated closely to establish a joint
+active defense lab (ADUL).”"
+G24,A_ONLY,endpoint_mention_not_shared,R086,Boyusec’s other partner,is a field office of,MSS,ASSERTED,"Recorded Future’s open source research has revealed that Boyusec’s other partner is a field office for a
+branch of the MSS."
+G24,A_ONLY,endpoint_mention_not_shared,R093,Boyusec,produces,malicious technology,ASSERTED,"Boyusec has a documented history of
+producing malicious technology and working with the Chinese intelligence services."
+G24,A_ONLY,relation_presence_only_A,R095,APT3,is attributed to,MSS,HEDGED,APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the MSS.
+G24,A_ONLY,endpoint_mention_not_shared,R097,MSS,derives requirements from,state and party leadership,ASSERTED,"The MSS derives intelligence collection requirements from state and party leadership, many of which are defined
+broadly every five years in official government directives called Five Year Plans."
+G24,A_ONLY,endpoint_mention_not_shared,R098,intelligence collection requirements,are defined in,Five Year Plans,ASSERTED,"The MSS derives intelligence collection requirements from state and party leadership, many of which are defined
+broadly every five years in official government directives called Five Year Plans."
+G24,A_ONLY,relation_presence_only_A,R099,Five Year Plan,highlights,green/alternative energy,ASSERTED,"Many APT3 victims have fallen into
+8/9
+
+
+sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+and technology, biomedical, and aerospace."
+G24,A_ONLY,relation_presence_only_A,R100,Five Year Plan,highlights,"defense-related science
+and technology",ASSERTED,"Many APT3 victims have fallen into
+8/9
+
+
+sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+and technology, biomedical, and aerospace."
+G24,A_ONLY,relation_presence_only_A,R101,Five Year Plan,highlights,biomedical,ASSERTED,"Many APT3 victims have fallen into
+8/9
+
+
+sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+and technology, biomedical, and aerospace."
+G24,A_ONLY,relation_presence_only_A,R102,Five Year Plan,highlights,aerospace,ASSERTED,"Many APT3 victims have fallen into
+8/9
+
+
+sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+and technology, biomedical, and aerospace."
+G24,B_ONLY,relation_presence_only_B,R004,"Guangzhou Boyu
+Information Technology Company",is also known as,Boyusec,ASSERTED,"Recorded Future’s open source research and analysis has corroborated the company, also known as
+Boyusec, is working on behalf of the Chinese Ministry of State Security."
+G24,B_ONLY,endpoint_mention_not_shared,R015,APT3,targets companies in,advanced technology sectors,ASSERTED," (RAT). Victims of APT3 intrusions include
+companies in the defense, telecommunications, transportation, and advanced technology sectors — as well as
+"
+G24,B_ONLY,relation_presence_only_B,R021,Boyusec,jointly produced a product with,Huawei,HEDGED,"In November 2016, the Washington Free Beacon reported that a Pentagon internal intelligence report had exposed
+a product that Boyusec and Huawei were jointly producing. According to the Pentagon’s report, the two companies
+"
+G24,B_ONLY,relation_presence_only_B,R028,Guangdong ITSEC,is administered by,CNITSEC,ASSERTED,"Guangdong ITSEC is one in a nation-wide network of security evaluation centers certified and administered by
+"
+G24,B_ONLY,relation_presence_only_B,R032,CNITSEC,is used by,MSS,ASSERTED,"expertise. CNITSEC is used by the MSS to “conduct vulnerability testing and software reliability assessments.” Per
+"
+G24,B_ONLY,relation_presence_only_B,R033,CNITSEC,is Director of,Wu Shizhong,ASSERTED,"activities in intelligence operations. CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+"
+G24,B_ONLY,relation_presence_only_B,R037,Guangdong ITSEC,participates in,"joint
+active defense lab",ASSERTED,"jobs.zhaopin.com, jobui.com, and kanzhun.com since 2015, Boyusec revealed a collaboratively established joint
+active defense lab (referred to as an ADUL) with Guangdong ITSEC in 2014. Boyusec stated that the mission of the
+"
+G24,B_ONLY,relation_presence_only_B,R038,Guangzhou Boyu Information Technology Company,cooperated closely to establish,ADUL,ASSERTED,"Job posting where Boyusec highlights the joint lab with Guangdong ITSEC. The translated text is, “In 2014,
+Guangzhou Boyu Information Technology Company and Guangdong ITSEC cooperated closely to establish a joint
+active defense lab (ADUL).”
+"
+G24,B_ONLY,relation_presence_only_B,R039,Guangdong ITSEC,cooperated closely to establish,ADUL,ASSERTED,"Job posting where Boyusec highlights the joint lab with Guangdong ITSEC. The translated text is, “In 2014,
+Guangzhou Boyu Information Technology Company and Guangdong ITSEC cooperated closely to establish a joint
+active defense lab (ADUL).”
+"
+G24,B_ONLY,relation_presence_only_B,R040,APT3,is emblematic of operations conducted by,MSS,ASSERTED,"The lifecycle of APT3 is emblematic of how the MSS conducts operations in both the human and cyber domains.
+"
+G24,B_ONLY,relation_presence_only_B,R043,Intrusiontruth,linked,Boyusec,ASSERTED,"Intrusiontruth and the Washington Free Beacon have linked Boyusec to supporting and engaging in cyber
+activity on behalf of the Chinese intelligence services.
+"
+G24,B_ONLY,relation_presence_only_B,R044,Washington Free Beacon,linked,Boyusec,ASSERTED,"Intrusiontruth and the Washington Free Beacon have linked Boyusec to supporting and engaging in cyber
+activity on behalf of the Chinese intelligence services.
+"
+G24,B_ONLY,relation_presence_only_B,R046,Guangdong ITSEC,is a field office for a branch of,MSS,ASSERTED,"Recorded Future’s open source research has revealed that Boyusec’s other partner is a field office for a
+branch of the MSS. Boyusec and Guangdong ITSEC have been documented working collaboratively together
+"
+G24,B_ONLY,relation_presence_only_B,R055,MSS,derives intelligence collection requirements from,Five Year Plans,ASSERTED,"The MSS derives intelligence collection requirements from state and party leadership, many of which are defined
+broadly every five years in official government directives called Five Year Plans. Many "
+G24,B_ONLY,relation_presence_only_B,R060,APT3,victims fall into sectors highlighted by,Five Year Plan,ASSERTED,"APT3 victims have fallen into
+8/9
+
+
+sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+and technology, biomedical, and aerospace"

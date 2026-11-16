@@ -1,0 +1,130 @@
+gold_id,A_relation_id,B_relation_id,subject_A,subject_B,predicate_A,predicate_B,object_A,object_B,evidence_overlap_coefficient,evidence_iou,predicate_surface_exact,status_A,status_B,assertion_status_same
+G09,R007,R002,Hades group,Hades group,has ties with,has ties with,APT28,APT28,0.9841269841269841,0.8051948051948052,True,HEDGED,HEDGED,True
+G09,R015,R008,APT36,APT36,intends to collect information from,collects sensitive information from,India,India,1.0,0.9386503067484663,False,ASSERTED,ASSERTED,True
+G09,R016,R009,group,This group,is also known as,is also known as,Transparent Tribe,Transparent Tribe,1.0,1.0,True,ASSERTED,ASSERTED,True
+G09,R017,R010,group,This group,is also known as,is also known as,ProjectM,ProjectM,1.0,1.0,True,ASSERTED,ASSERTED,True
+G09,R018,R011,group,This group,is also known as,is also known as,"Mythic
+Leopard","Mythic
+Leopard",1.0,1.0,True,ASSERTED,ASSERTED,True
+G09,R019,R012,group,This group,is also known as,is also known as,TEMP.Lapis,TEMP.Lapis,1.0,1.0,True,ASSERTED,ASSERTED,True
+G09,R021,R013,APT36,APT36,relies on,relies on,spear phishing,spear phishing,1.0,0.9207920792079208,True,ASSERTED,ASSERTED,True
+G09,R022,R014,APT36,APT36,relies on,relies on,watering hole attacks,watering hole attacks,1.0,0.9207920792079208,True,ASSERTED,ASSERTED,True
+G09,R023,R015,rtf ﬁle,rtf ﬁle,exploits,exploits,CVE-2017-0199,CVE-2017-0199,1.0,0.9230769230769231,True,ASSERTED,ASSERTED,True
+G09,R024,R016,APT36,APT36,used,used,spear phishing email,spear phishing email,1.0,0.9951456310679612,True,ASSERTED,ASSERTED,True
+G09,R025,R017,spear phishing email,spear phishing email,links to,contains link to,"malicious
+document","malicious
+document",1.0,0.9951456310679612,False,ASSERTED,ASSERTED,True
+G09,R030,R021,malicious macro,malicious macro,creates,creates,Edlacar,Edlacar,0.9919354838709677,0.9609375,True,ASSERTED,ASSERTED,True
+G09,R031,R022,malicious macro,malicious macro,creates,creates,Uahaiws,Uahaiws,0.9919354838709677,0.9609375,True,ASSERTED,ASSERTED,True
+G09,R032,R023,macro,the macro,picks,picks,RAT payload,RAT payload,1.0,0.9883040935672515,True,ASSERTED,ASSERTED,True
+G09,R033,R024,RAT payload,RAT payload,is stored in,is stored in,UserForm1,UserForm1,1.0,0.9883040935672515,True,ASSERTED,ASSERTED,True
+G09,R034,R025,zip payload,zip payload,is dropped into,is dropped into,Uahaiws,Uahaiws,1.0,0.5487804878048781,True,ASSERTED,ASSERTED,True
+G09,R035,R026,RAT payload,RAT payload,is dropped into,is dropped into,Edlacar,Edlacar,0.7184466019417476,0.38341968911917096,True,ASSERTED,ASSERTED,True
+G09,R036,R027,"Shell
+function","Shell
+function",executes,executes,payload,payload,0.9696969696969697,0.5245901639344263,True,ASSERTED,ASSERTED,True
+G09,R037,R028,Crimson RAT,Crimson RAT,is written in,is written in,.Net,.Net,1.0,0.975609756097561,True,ASSERTED,ASSERTED,True
+G09,R043,R031,Crimson RAT,Crimson RAT,retrieves files from,retrieves files from,C&C server,C&C server,0.9722222222222222,0.14583333333333334,True,ASSERTED,ASSERTED,True
+G09,R044,R032,Crimson RAT,Crimson RAT,uses,uses,custom TCP protocol,custom TCP protocol,0.9811320754716981,0.17747440273037543,True,ASSERTED,ASSERTED,True
+G09,R046,R033,Crimson RAT,Crimson RAT,collects information about,collects information about,antivirus software,antivirus software,0.9791666666666666,0.1378299120234604,True,ASSERTED,ASSERTED,True
+G09,R049,R036,Crimson RAT,Crimson RAT,collects information about,sends collected information about,victim,the victim,1.0,0.9960629921259843,False,ASSERTED,ASSERTED,True
+G09,R053,R037,APT36,APT36,deployed,deployed,BreachRAT,BreachRAT,1.0,0.9931972789115646,True,ASSERTED,ASSERTED,True
+G09,R054,R038,APT36,APT36,deployed,deployed,DarkComet,DarkComet,1.0,0.9931972789115646,True,ASSERTED,ASSERTED,True
+G09,R055,R039,APT36,APT36,deployed,deployed,Luminosity RAT,Luminosity RAT,1.0,0.9931972789115646,True,ASSERTED,ASSERTED,True
+G09,R056,R040,APT36,APT36,deployed,deployed,njRAT,njRAT,1.0,0.9931972789115646,True,ASSERTED,ASSERTED,True
+G11,R004,R001,APT15,APT15,is also known as,is also known as,Ke3chang,Ke3chang,1.0,0.9871794871794872,True,ASSERTED,ASSERTED,True
+G11,R005,R002,APT15,APT15,is also known as,is also known as,Mirage,Mirage,1.0,0.9871794871794872,True,ASSERTED,ASSERTED,True
+G11,R006,R003,APT15,APT15,is also known as,is also known as,Vixen Panda GREF,Vixen Panda GREF,1.0,0.9871794871794872,True,ASSERTED,ASSERTED,True
+G11,R007,R004,APT15,APT15,is also known as,is also known as,Playful Dragon,Playful Dragon,1.0,0.9871794871794872,True,ASSERTED,ASSERTED,True
+G11,R009,R005,APT15,APT15,targeted information related to,was targeting,UK government departments,UK government departments,1.0,0.9470899470899471,False,HEDGED,HEDGED,True
+G11,R010,R006,APT15,APT15,targeted information related to,was targeting,"military
+technology","military
+technology",1.0,0.9470899470899471,False,HEDGED,HEDGED,True
+G11,R012,R009,group,the group,has traditionally used,has traditionally used,BS2005,BS2005,0.7340425531914894,0.41818181818181815,True,ASSERTED,ASSERTED,True
+G11,R013,R010,BS2005,BS2005,appears alongside,appears alongside,RoyalCli,RoyalCli,0.9861111111111112,0.5035460992907801,True,ASSERTED,ASSERTED,True
+G11,R014,R011,BS2005,BS2005,appears alongside,appears alongside,RoyalDNS,RoyalDNS,0.9861111111111112,0.5035460992907801,True,ASSERTED,ASSERTED,True
+G11,R015,R012,RoyalCli,RoyalCli,is an evolution of,appears to be an evolution of,BS2005,BS2005,1.0,0.8363636363636363,False,HEDGED,HEDGED,True
+G11,R020,R014,RoyalCli,RoyalCli,communicates with,communicates with attacker's,command and control,command and control,1.0,0.5882352941176471,False,ASSERTED,ASSERTED,True
+G11,R021,R015,BS2005,BS2005,communicates with,communicates with attacker's,command and control,command and control,1.0,0.5882352941176471,False,ASSERTED,ASSERTED,True
+G11,R028,R018,APT15,APT15,creates,create,batch scripts,batch scripts,1.0,0.6714285714285714,False,ASSERTED,ASSERTED,True
+G11,R030,R019,spwebmember,spwebmember,is written in,is written in,Microsoft .NET,Microsoft .NET,1.0,0.7777777777777778,True,ASSERTED,ASSERTED,True
+G11,R031,R020,tool,The tool,connects to,connects to,SQL SharePoint database,SQL SharePoint database,0.8057553956834532,0.6363636363636364,True,ASSERTED,ASSERTED,True
+G11,R032,R021,tool,The tool,dumps data to,dumps data to,temporary file,temporary file,0.8854166666666666,0.53125,True,ASSERTED,ASSERTED,True
+G11,R034,R022,group,The group,used,used,keyloggers,keyloggers,1.0,0.7661290322580645,True,ASSERTED,ASSERTED,True
+G11,R035,R023,group,The group,used,used,.NET tool,.NET tool,1.0,0.7661290322580645,True,ASSERTED,ASSERTED,True
+G11,R037,R024,.NET tool,.NET tool,dumps data from,dumps data from,Microsoft Exchange mailboxes,Microsoft Exchange mailboxes,0.991304347826087,0.912,True,ASSERTED,ASSERTED,True
+G11,R038,R025,APT15,APT15,used,used,Mimikatz,Mimikatz,1.0,0.9166666666666666,True,ASSERTED,ASSERTED,True
+G11,R040,R026,Mimikatz,Mimikatz,generates,generates,"Kerberos golden
+tickets","Kerberos golden
+tickets",1.0,0.9166666666666666,True,ASSERTED,ASSERTED,True
+G11,R046,R027,APT15,APT15,opted for,opted for,RoyalDNS,RoyalDNS,1.0,0.6823529411764706,True,ASSERTED,ASSERTED,True
+G11,R071,R038,NCC Group,NCC Group,created,created,Suricata IDS rules,Suricata IDS rules,1.0,0.9886363636363636,True,ASSERTED,ASSERTED,True
+G11,R072,R039,Fox-IT,Fox-IT,created,created,Suricata IDS rules,Suricata IDS rules,1.0,0.9886363636363636,True,ASSERTED,ASSERTED,True
+G11,R074,R040,RoyalCli,RoyalCli,attempted to communicate to,was attempting to communicate to,News.memozilla[.]org,News.memozilla[.]org,1.0,0.8099173553719008,False,ASSERTED,ASSERTED,True
+G11,R075,R041,RoyalCli,RoyalCli,attempted to communicate to,was attempting to communicate to,video.memozilla[.]org,video.memozilla[.]org,1.0,0.9917355371900827,False,ASSERTED,ASSERTED,True
+G11,R076,R042,BS2005,BS2005,uses for C2,utilised for C2,Run.linodepower[.]com,Run.linodepower[.]com,1.0,0.64,False,ASSERTED,ASSERTED,True
+G11,R077,R043,BS2005,BS2005,uses for C2,utilised for C2,Singa.linodepower[.]com,Singa.linodepower[.]com,1.0,0.832,False,ASSERTED,ASSERTED,True
+G11,R078,R044,BS2005,BS2005,uses for C2,utilised for C2,log.autocount[.]org,log.autocount[.]org,1.0,0.992,False,ASSERTED,ASSERTED,True
+G11,R079,R045,RoyalDNS,RoyalDNS,communicates with,was seen communicating to the domain,andspurs[.]com,andspurs[.]com,1.0,0.9859154929577465,False,ASSERTED,ASSERTED,True
+G11,R080,R046,APT15,APT15,is linked to,is possibly linked to,Micakiz.wikaba[.]org,Micakiz.wikaba[.]org,1.0,0.47580645161290325,False,HEDGED,HEDGED,True
+G11,R081,R047,APT15,APT15,is linked to,is possibly linked to,cavanic9[.]net,cavanic9[.]net,1.0,0.5967741935483871,False,HEDGED,HEDGED,True
+G11,R082,R048,APT15,APT15,is linked to,is possibly linked to,ridingduck[.]com,ridingduck[.]com,1.0,0.7338709677419355,False,HEDGED,HEDGED,True
+G11,R083,R049,APT15,APT15,is linked to,is possibly linked to,zipcodeterm[.]com,zipcodeterm[.]com,1.0,0.8790322580645161,False,HEDGED,HEDGED,True
+G11,R084,R050,APT15,APT15,is linked to,is possibly linked to,dnsapp[.]info,dnsapp[.]info,1.0,0.9919354838709677,False,HEDGED,HEDGED,True
+G24,R001,R001,APT3,APT3,is attributed to,is attributed to,Chinese Ministry of State Security,Chinese Ministry of State Security,1.0,0.9934640522875817,True,HEDGED,HEDGED,True
+G24,R003,R002,intrusiontruth,intrusiontruth,attributed,attributed,APT3,APT3,1.0,1.0,True,ASSERTED,ASSERTED,True
+G24,R004,R003,APT3,APT3,is attributed to,is linked to,"Guangzhou Boyu
+Information Technology Company","Guangzhou Boyu
+Information Technology Company",1.0,1.0,False,ASSERTED,ASSERTED,True
+G24,R008,R005,Boyusec,Boyusec,works on behalf of,works on behalf of,Chinese Ministry of State Security,Chinese Ministry of State Security,1.0,1.0,True,ASSERTED,ASSERTED,True
+G24,R025,R006,APT3,APT3,is also known as,is also known as,UPS,UPS,1.0,0.9112903225806451,True,ASSERTED,ASSERTED,True
+G24,R026,R007,APT3,APT3,is also known as,is also known as,Gothic Panda,Gothic Panda,1.0,0.9112903225806451,True,ASSERTED,ASSERTED,True
+G24,R027,R008,APT3,APT3,is also known as,is also known as,TG-011,TG-011,1.0,0.9112903225806451,True,ASSERTED,ASSERTED,True
+G24,R029,R009,APT3,APT3,utilizes,utilizes,spearphishing attacks,spearphishing attacks,0.896551724137931,0.5621621621621622,True,ASSERTED,ASSERTED,True
+G24,R030,R010,APT3,APT3,utilizes,utilizes,zero-day exploits,zero-day exploits,0.896551724137931,0.5621621621621622,True,ASSERTED,ASSERTED,True
+G24,R031,R011,APT3,APT3,utilizes,utilizes,remote access tools,remote access tools,1.0,0.3583815028901734,True,ASSERTED,ASSERTED,True
+G24,R033,R012,APT3,APT3,has victims in,targets companies in,defense,defense,0.9466666666666667,0.5991561181434599,False,ASSERTED,ASSERTED,True
+G24,R034,R013,APT3,APT3,has victims in,targets companies in,telecommunications,telecommunications,0.9466666666666667,0.5991561181434599,False,ASSERTED,ASSERTED,True
+G24,R035,R014,APT3,APT3,has victims in,targets companies in,transportation,transportation,0.9466666666666667,0.5991561181434599,False,ASSERTED,ASSERTED,True
+G24,R038,R016,APT3,APT3,has victims in,targets government departments in,Hong Kong,Hong Kong,0.9901960784313726,0.4391304347826087,False,ASSERTED,ASSERTED,True
+G24,R039,R017,APT3,APT3,has victims in,targets government departments in,U.S.,U.S.,0.9901960784313726,0.4391304347826087,False,ASSERTED,ASSERTED,True
+G24,R040,R018,Boyusec,Boyusec,partners with,partners with,Huawei Technologies,Huawei Technologies,1.0,0.995475113122172,True,ASSERTED,ASSERTED,True
+G24,R041,R019,Boyusec,Boyusec,partners with,partners with,Guangdong Information Technology Security Evaluation Center,Guangdong Information Technology Security Evaluation Center,1.0,0.995475113122172,True,ASSERTED,ASSERTED,True
+G24,R042,R020,Guangdong Information Technology Security Evaluation Center,Guangdong Information Technology Security Evaluation Center,is also known as,is also known as,"Guangdong
+ITSEC","Guangdong
+ITSEC",1.0,0.995475113122172,True,ASSERTED,ASSERTED,True
+G24,R052,R022,Boyusec,Boyusec,is a cover company for,is closely connected to,MSS,MSS,0.993421052631579,0.8830409356725146,False,HEDGED,HEDGED,True
+G24,R054,R023,Boyusec,Boyusec,is located in,is located in,Huapu Square West Tower,Huapu Square West Tower,1.0,0.6535433070866141,True,ASSERTED,ASSERTED,True
+G24,R055,R024,Boyusec,Boyusec,is located in,is located in,Guangzhou,Guangzhou,1.0,0.6535433070866141,True,ASSERTED,ASSERTED,True
+G24,R058,R025,Guangdong ITSEC,Guangdong ITSEC,is subordinate to,is subordinate to,China Information Technology Evaluation Center,China Information Technology Evaluation Center,1.0,0.7491408934707904,True,ASSERTED,ASSERTED,True
+G24,R060,R026,China Information Technology Evaluation Center,China Information Technology Evaluation Center,is also known as,is also known as,CNITSEC,CNITSEC,1.0,0.7491408934707904,True,ASSERTED,ASSERTED,True
+G24,R061,R027,Boyusec,Boyusec,works with,works with,Guangdong ITSEC,Guangdong ITSEC,0.9841269841269841,0.21232876712328766,True,ASSERTED,ASSERTED,True
+G24,R064,R029,Guangdong ITSEC,Guangdong ITSEC,became a branch of,is a branch of,CNITSEC,CNITSEC,0.9142857142857143,0.768,False,ASSERTED,ASSERTED,True
+G24,R065,R030,Guangdong ITSEC,Guangdong ITSEC,lists itself as,is also known as,Guangdong Office,Guangdong Office,1.0,0.794392523364486,False,ASSERTED,ASSERTED,True
+G24,R066,R031,CNITSEC,CNITSEC,is run by,is run by,MSS,MSS,1.0,0.4642857142857143,True,ASSERTED,ASSERTED,True
+G24,R071,R034,Wu Shizhong,Wu Shizhong,self-identifies as,self-identifies as,MSS,MSS,0.6722689075630253,0.34782608695652173,True,ASSERTED,ASSERTED,True
+G24,R073,R035,Boyusec,Boyusec,established,established,"joint
+active defense lab","joint
+active defense lab",1.0,0.3873239436619718,True,ASSERTED,ASSERTED,True
+G24,R074,R036,"joint
+active defense lab","joint
+active defense lab",is referred to as,is also known as,ADUL,ADUL,0.820627802690583,0.5648148148148148,False,ASSERTED,ASSERTED,True
+G24,R083,R041,Boyusec,Boyusec,cites as partner,cites as partner,Huawei,Huawei,1.0,0.9937106918238994,True,ASSERTED,ASSERTED,True
+G24,R084,R042,Boyusec,Boyusec,cites as partner,cites as partner,Guangdong ITSEC,Guangdong ITSEC,1.0,0.9937106918238994,True,ASSERTED,ASSERTED,True
+G24,R085,R045,Boyusec,Boyusec,is linked to,supports,Chinese intelligence services,Chinese intelligence services,1.0,0.9937106918238994,False,ASSERTED,ASSERTED,True
+G24,R087,R047,Boyusec,Boyusec,works collaboratively with,works collaboratively with,Guangdong ITSEC,Guangdong ITSEC,0.8118811881188119,0.6776859504132231,True,ASSERTED,ASSERTED,True
+G24,R088,R048,Boyusec,Boyusec,works with,works with,Huawei,Huawei,1.0,0.9959183673469387,True,ASSERTED,ASSERTED,True
+G24,R089,R049,Boyusec,Boyusec,supports,works with,Chinese intelligence services,Chinese intelligence services,1.0,0.9959183673469387,False,ASSERTED,ASSERTED,True
+G24,R090,R050,Guangdong ITSEC,Guangdong ITSEC,is a field site of,is a field site for a branch of,MSS,MSS,1.0,0.9959183673469387,False,ASSERTED,ASSERTED,True
+G24,R091,R051,APT3,APT3,is attributed to,is attributed to,"Chinese
+Ministry of State Security","Chinese
+Ministry of State Security",1.0,0.7663043478260869,True,HEDGED,HEDGED,True
+G24,R092,R052,APT3,APT3,is attributed to,is attributed to,Boyusec,Boyusec,1.0,0.7663043478260869,True,HEDGED,HEDGED,True
+G24,R094,R053,Boyusec,Boyusec,works with,works with,Chinese intelligence services,Chinese intelligence services,1.0,0.6145833333333334,True,ASSERTED,ASSERTED,True
+G24,R096,R054,Boyusec,Boyusec,is an asset of,is an asset of,MSS,MSS,1.0,0.6343612334801763,True,HEDGED,ASSERTED,False
+G24,R103,R056,APT3,APT3,has victims in,victims fall into sector,green/alternative energy,green/alternative energy,1.0,0.9698492462311558,False,ASSERTED,ASSERTED,True
+G24,R104,R057,APT3,APT3,has victims in,victims fall into sector,"defense-related science
+and technology","defense-related science
+and technology",1.0,0.9698492462311558,False,ASSERTED,ASSERTED,True
+G24,R105,R058,APT3,APT3,has victims in,victims fall into sector,biomedical,biomedical,1.0,0.9698492462311558,False,ASSERTED,ASSERTED,True
+G24,R106,R059,APT3,APT3,has victims in,victims fall into sector,aerospace,aerospace,1.0,0.9698492462311558,False,ASSERTED,ASSERTED,True

@@ -1,0 +1,54 @@
+{
+  "status": "WEEK4_FINAL_GOLD_ENTITY_V1_2_FROZEN",
+  "artifact_id": "week4-final-gold-entity-v1.2",
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gate3_entity_status": "PASS",
+  "kappa_entity_final_frozen": 0.8992,
+  "kappa_gate_threshold": 0.7,
+  "candidate_total": 448,
+  "agreement_total": 426,
+  "arbitrated_total": 22,
+  "present_total": 259,
+  "absent_total": 189,
+  "per_report": {
+    "G09": {
+      "candidate_count": 146,
+      "present_count": 52,
+      "absent_count": 94,
+      "agreement_count": 143,
+      "arbitrated_count": 3,
+      "entity_candidate_universe_sha256": "7e73ee9935eda5812f48e0b41095aa77b1c0a20a7973877c92517cc4b455532e"
+    },
+    "G11": {
+      "candidate_count": 132,
+      "present_count": 84,
+      "absent_count": 48,
+      "agreement_count": 125,
+      "arbitrated_count": 7,
+      "entity_candidate_universe_sha256": "23e939cc68ae93f59939c755c8338b62b1dbd9b22d7b1ec6e0653095d458b4a9"
+    },
+    "G24": {
+      "candidate_count": 170,
+      "present_count": 123,
+      "absent_count": 47,
+      "agreement_count": 158,
+      "arbitrated_count": 12,
+      "entity_candidate_universe_sha256": "5ed7dcd66b9777b7ca57905543c63495de0c32c32d6315c6f88efeebe9d311f4"
+    }
+  },
+  "hashes": {
+    "final_gold_entity_inventory_canonical_sha256": "bf6a62ec5b441dfa4039d84fc378e325fd2ca4d5290fa089a6c39f3c60698056",
+    "final_gold_json_file_sha256": "f2a7a6038ff2f81da5e2f222acabb2f7457c01b7be9df55a74867b688bbb9370",
+    "final_gold_csv_file_sha256": "304b9ef12dadeadc75918c269ad0f45ae9a9fa40ce38a1f47f0d5bba171381d7",
+    "final_arbitration_file_sha256": "885ca72bb1e3a16007b358e096d18ecb0b59ba7353eae4775cd9cd610a729963",
+    "annotator_A_zip_sha256": "a70ff6afbc790725fa5510a425834cfa81f6d09e9e01d3d7fb9ed6de5edb6f6d",
+    "annotator_B_zip_sha256": "78fe81e8d8bca8d69111cf6143e932b3db72c9edf9bf281a21df742ddd8bf23d"
+  },
+  "validation": {
+    "same_final_candidate_universe_A_B": true,
+    "all_final_E2_decisions_binary": true,
+    "all_22_disagreements_arbitrated": true,
+    "all_arbitrator_rationales_nonempty": true,
+    "kappa_not_recomputed_after_arbitration": true
+  }
+}

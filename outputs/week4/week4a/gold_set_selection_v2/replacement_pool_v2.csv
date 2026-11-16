@@ -1,0 +1,53 @@
+﻿alternate_for,report_id,collection,vendor,title,chunk_count,document_chars,assertions,distinct_predicates,eligible_multi_alias_cluster_count,assertions_per_chunk_v2,predicate_diversity_per_chunk_v2,multi_alias_clusters_per_10_chunks,annotation_burden_v2
+A_MULTI_ALIAS_CROSS_VENDOR,CM:c38fc4d7de7c5546e9395c0399ea02441da355b2,cybermonitor,rsa,Lotus Blossom Continues ASEAN Targeting,3,3853,18,17,2,6.0,5.666666666666667,6.666666666666667,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:3d4b6ef9ea3d3d64c174b6eaf85434ffa4af8d61,cybermonitor,recorded future,Operation Gamework: Infrastructure Overlaps Found Between BlueAlpha and Iranian APTs,6,8014,29,20,4,4.833333333333333,3.3333333333333335,6.666666666666667,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:1b7639b4f1cff257684654926bd2a9b3c5a6d8e1,cybermonitor,f-secure,Is Babar a Bunny?,3,3371,14,8,2,4.666666666666667,2.6666666666666665,6.666666666666667,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:3a8b95623bfbca0404372fe5d4a9fa89dbfa3aa8,cybermonitor,dark matter,COMMSEC: The Trails of WINDSHIFT APT,15,19995,35,28,10,2.3333333333333335,1.8666666666666667,6.666666666666667,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:62d22fd778d5bf335028f9386e92f8b9aa9811a3,cybermonitor,chronicle,Winnti: More than just Windows and Gates,8,8793,35,26,5,4.375,3.25,6.25,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5,cybermonitor,rsa,Hide and Seek: How Threat Actors Respond in the Face of Public Exposure,16,20520,25,11,10,1.5625,0.6875,6.25,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,AN:d093215af4ce896149f0fc7a42eacad89f58ac3c,aptnotes,fidelis,Findings from Analysis of DNC Intrusion Malware,5,5854,39,35,3,7.8,7.0,6.0,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,AN:39ab8916e64fe878e3198b82bc0bfd0b78c8e8cd,aptnotes,coresec360,Analysis of APT-C-56 (Transparent Tribe) camouflage resume attack campaign,5,6959,22,15,3,4.4,3.0,6.0,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:969ec8174de828cf9016983138f6b929d2e2b9bd,cybermonitor,Malwarebytes,APTs and COVID-19: How advanced persistent threats use the coronavirus as a lure,25,29526,128,107,13,5.12,4.28,5.2,MEDIUM
+A_MULTI_ALIAS_CROSS_VENDOR,AN:798348eb3a5019929eab49cafd36e67617970b78,aptnotes,tr1adx,A Pretty Dope Story About Bears: Early Indicators of Continued World Anti-Doping Agency (WADA) Targeting,2,2968,19,16,1,9.5,8.0,5.0,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,AN:31bdd3f34c5583dc156b99986f5695368d103daa,aptnotes,intezer,Evidence Aurora Operation Still Active: Supply Chain Attack Through CCleaner,4,5415,25,21,2,6.25,5.25,5.0,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:20a6ee8d1830d059c2f8fa994e8be25860dac337,cybermonitor,krcert/cc,Lazarus Group’s Large-scale Threats via Watering Hole and Financial Software,2,2716,12,2,1,6.0,1.0,5.0,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:34ca92f2cf9d17f44a084b1dfd89861416010109,cybermonitor,record future,New APT32 Malware Campaign Targets Cambodian Government,6,7975,34,26,3,5.666666666666667,4.333333333333333,5.0,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,CM:a98b3a495b906d5e966dd4afa536b736030aaa35,cybermonitor,rsa,APT32 Continues ASEAN Targeting,4,5106,20,20,2,5.0,5.0,5.0,LOW
+A_MULTI_ALIAS_CROSS_VENDOR,AN:6fa8f171b0c54e32f84947822529ec3577304030,aptnotes,intrusiontruth,The destruction of APT3,4,4717,17,10,2,4.25,2.5,5.0,LOW
+B_RELATION_DENSE,PZ:07e5ceba-fa07-4d7c-adfb-b0926f8e994d,panza,sygnia,Velvet Ant’s Operation Highland: How a China-Nexus Actor Infiltrated an Internal Network Undetected,40,49469,334,120,0,8.35,3.0,0.0,MEDIUM
+B_RELATION_DENSE,CM:340b8d20ea5489bf3cfbe390dacc01237f11034b,cybermonitor,DEA,CYBER ESPIONAGE Against Georgian Government (Georbot Botnet),11,13765,91,73,0,8.272727272727273,6.636363636363637,0.0,LOW
+B_RELATION_DENSE,AN:94d04c5da4ed33cd78d033ad371aa8472e53d701,aptnotes,reuters,"Suspected Russian Spyware Turla Targets Europe, United States",8,10502,66,48,1,8.25,6.0,1.25,LOW
+B_RELATION_DENSE,PZ:173f8365-909f-4d2c-9601-9c9c2f689626,panza,eset,Killing me gently: Inside Gentlemen’s EDR killer framework,28,35980,229,75,1,8.178571428571429,2.6785714285714284,0.35714285714285715,MEDIUM
+B_RELATION_DENSE,CM:e00bdad5093bbd5ef5d5b949edfbb5e7d2a0d668,cybermonitor,Malwarebytes,Release the Kraken: Fileless APT attack abuses Windows Error Reporting service,12,14588,98,73,1,8.166666666666666,6.083333333333333,0.8333333333333334,LOW
+B_RELATION_DENSE,PZ:9606d729-51d4-4ac8-91de-92c265f1b45d,panza,socradar,New Data Extortion Group “Pink” Goes Big Game Hunting With Evasive Phishing Kits,19,23112,153,85,2,8.052631578947368,4.473684210526316,1.0526315789473684,LOW
+B_RELATION_DENSE,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,aptnotes,Trend Micro,New APT34 Malware Targets The Middle East,12,15238,96,77,0,8.0,6.416666666666667,0.0,LOW
+B_RELATION_DENSE,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,aptnotes,trustwave,New Carbanak / Anunak Attack Methodology,25,31326,200,156,1,8.0,6.24,0.4,MEDIUM
+B_RELATION_DENSE,CM:109638002e0eabb128fc553f32cd7300ddf32148,cybermonitor,sophos,ConnectWise ScreenConnect attacks deliver malware,20,25235,157,133,1,7.85,6.65,0.5,LOW
+B_RELATION_DENSE,PZ:abdba2de-3fe9-44a4-ab44-bc9f2880350e,panza,threatlocker,"Miasma worm targets Microsoft, compromises 73 GitHub repositories",6,7966,47,36,2,7.833333333333333,6.0,3.3333333333333335,LOW
+B_RELATION_DENSE,AN:d093215af4ce896149f0fc7a42eacad89f58ac3c,aptnotes,fidelis,Findings from Analysis of DNC Intrusion Malware,5,5854,39,35,3,7.8,7.0,6.0,LOW
+B_RELATION_DENSE,CM:6d5fedda30e086a09d6be72c89e2721e84f7a07c,cybermonitor,360,Vendetta-new threat actor from Europe,5,6559,39,27,0,7.8,5.4,0.0,LOW
+B_RELATION_DENSE,PZ:b0901d69-70fa-46b2-8029-833369f05c8b,panza,tech times,"Fortinet FortiGate Credential Leak Hits 73,932 Firewalls: Half the Internet-Facing Fleet",14,17240,108,82,0,7.714285714285714,5.857142857142857,0.0,LOW
+B_RELATION_DENSE,CM:1d2a2587e69517b4af1af2aca67f3048e624583c,cybermonitor,bitdefender,An APT Blueprint: Gaining New Visibility into Financial Threats,28,35302,216,137,2,7.714285714285714,4.892857142857143,0.7142857142857143,MEDIUM
+B_RELATION_DENSE,CM:cf011cca773f812145c8e81d8f1bade04e716732,cybermonitor,meltx0r security,BITTER APT: Not So Sweet,7,8776,54,31,1,7.714285714285714,4.428571428571429,1.4285714285714286,LOW
+C_SPARSE_CONTROL_HARD_NEGATIVE,CM:4b91d90ea50514d038257a729599bddfa7a16bbb,cybermonitor,cybleinc,Confucius APT Android Spyware Targets Pakistani and Other South Asian Regions,1,1544,0,0,1,0.0,0.0,10.0,LOW
+C_SPARSE_CONTROL_HARD_NEGATIVE,CM:78015d4cfa050ab7bb0c91c85832826ad622c699,cybermonitor,dragos,Webinar Summary: Uncovering ICS Threat Activity Groups,4,5324,0,0,2,0.0,0.0,5.0,LOW
+C_SPARSE_CONTROL_HARD_NEGATIVE,CM:31e6f8ce651cb77a2cf4250c7150e35aee99e76f,cybermonitor,PwC,Exploring CVE-2015-2545 and its users,4,4947,0,0,1,0.0,0.0,2.5,LOW
+C_SPARSE_CONTROL_HARD_NEGATIVE,CM:ec57814179f082e30a8f4aa2a76ae9a5b393eb92,cybermonitor,Telekom,LOLSnif – Tracking Another Ursnif-Based Targeted Campaign,2,2465,0,0,0,0.0,0.0,0.0,LOW
+C_SPARSE_CONTROL_HARD_NEGATIVE,AN:bd1794d152f04add2aef937826a9cf949c4b25ab,aptnotes,Trapx,Anatomy Of The Attack: Zombie Zero,4,4968,0,0,0,0.0,0.0,0.0,LOW
+C_SPARSE_CONTROL_HARD_NEGATIVE,CM:f68c243dde7778085472543de3e7b5eac5141e6a,cybermonitor,Kaspersky,"Modern Asian APT groups’ tactics, techniques and procedures (TTPs)",6,7819,0,0,1,0.0,0.0,1.6666666666666667,LOW
+C_SPARSE_CONTROL_HARD_NEGATIVE,CM:6d3e9e4aedd2b19d03cec69e62ea1a21dfc109c2,cybermonitor,dragos,Webinar Summary: Uncovering ICS Threat Activity Groups,6,8375,0,0,0,0.0,0.0,0.0,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:c7afca26feabcb0374cbbe2cee010696212d4f85,cybermonitor,CrowdStrike,Mo' Shells Mo' Problems - Deep Panda Web Shells,8,9243,7,7,1,0.875,0.875,1.25,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:4b2a0cb6ff2c622a8b31608757008a9a225cf796,cybermonitor,CrowdStrike,Mo' Shells Mo' Problems - Deep Panda Web Shells,12,14555,4,4,2,0.3333333333333333,0.3333333333333333,1.6666666666666667,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:2ce1536757accf7b76da6cc2900300e702ac7f3a,cybermonitor,ncc,APT15 is alive and strong: An analysis of RoyalCli and RoyalDNS,6,6820,3,3,1,0.5,0.5,1.6666666666666667,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:bb99d7c51232dc5abfdad6c5771ce784405d95d7,cybermonitor,rsa,The Shadows of Ghosts: Inside the Response of a Unique Carbanak Intrusion,9,12223,6,5,1,0.6666666666666666,0.5555555555555556,1.1111111111111112,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:ba3b8e6a764ce36c0826bbc39a5012caf7048ecb,cybermonitor,arbor,Musical Chairs Playing Tetris,11,13467,10,10,1,0.9090909090909091,0.9090909090909091,0.9090909090909091,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:3e8197de6b5d3ee28900addba58d37693ab48c35,cybermonitor,riskiq,New Insights into Energetic Bear’s Watering Hole Attacks on Turkish Critical Infrastructure,8,9101,7,7,1,0.875,0.875,1.25,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:29e1e27c9564c0a7b52481295a83b1b8482393dc,cybermonitor,treadstone 71,Intelligence Games in the Power Grid,3,3369,5,5,1,1.6666666666666667,1.6666666666666667,3.3333333333333335,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:4bfa7e0065fdcedaee712fcf08200bc0233aea09,cybermonitor,jpcert,Decrypting Strings in Emdivi,7,8386,8,7,2,1.1428571428571428,1.0,2.857142857142857,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,PZ:64f60645-155a-4301-96ed-e6c5c759c718,panza,socradar.io,ServiceNow Breach: Customer Data Exposed Through Unauthenticated API Access,8,9981,10,9,0,1.25,1.125,0.0,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,AN:eeba6bed9a01db3c222e37438c5ea519eee7d617,aptnotes,JPCERT,ChChes - Malware that Communicates with C&C Servers Using Cookie Headers,8,9310,8,6,0,1.0,0.75,0.0,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:d95f10b2f4711a2f0b410ad5218a49f0a80e8c13,cybermonitor,Damballa,Damballa discovers new toolset linked to Destover Attacker’s arsenal helps them to broaden attack surface,7,8945,4,4,0,0.5714285714285714,0.5714285714285714,0.0,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:441f48b969b4448c18c6382282db8ac548f8a3e5,cybermonitor,lab52,APT27 ZxShell RootKit module updates,4,4344,9,9,1,2.25,2.25,2.5,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,AN:a91289e835991b389e01254492d0fe84aeb21752,aptnotes,ncsc,Turla group update Neuron malware,8,10134,9,7,1,1.125,0.875,1.25,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:c3540b25293ee33d44c189ce1946a445c6b5964a,cybermonitor,360,APT-C-23 middle East,2,2455,3,3,1,1.5,1.5,5.0,LOW
+C_SPARSE_CONTROL_SPARSE_POSITIVE,CM:1f89e8ba75a9e4d5d957fadc71074bfe1d53b2a9,cybermonitor,U.S. Senate Committee,Chinese intrusions into key defense contractors,5,6050,8,5,0,1.6,1.0,0.0,LOW

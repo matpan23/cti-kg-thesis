@@ -1,0 +1,1102 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "annotator_id": "A",
+  "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+  "document_sha256": "efc1fdc0258bd7461e968e68749a4e313f7014f8dd84422b03786490de00e0c5",
+  "entity_candidate_universe_sha256": "082f550a59b7836df23ccb1229e26531e9196dba13ef63fb2a4d1134a4c06d1f",
+  "relation_candidate_universe_sha256": null,
+  "mentions": [
+    {
+      "candidate_id": "G11-MC0001",
+      "start_char": 18,
+      "end_char_exclusive": 23,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0002",
+      "start_char": 60,
+      "end_char_exclusive": 68,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0003",
+      "start_char": 73,
+      "end_char_exclusive": 81,
+      "surface": "RoyalDNS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0004",
+      "start_char": 97,
+      "end_char_exclusive": 99,
+      "surface": "uk",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0005",
+      "start_char": 146,
+      "end_char_exclusive": 199,
+      "surface": "apt15-is-alive-and-strong-an-analysis-of-royalcli-and",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0006",
+      "start_char": 201,
+      "end_char_exclusive": 209,
+      "surface": "royaldns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0007",
+      "start_char": 224,
+      "end_char_exclusive": 233,
+      "surface": "NCC Group",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0008",
+      "start_char": 346,
+      "end_char_exclusive": 348,
+      "surface": "UK",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "UK is only a modifier inside 'UK Government', which here is the client's customer rather than a stated target, so neither span clearly qualifies."
+    },
+    {
+      "candidate_id": "G11-MC0009",
+      "start_char": 438,
+      "end_char_exclusive": 443,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0010",
+      "start_char": 445,
+      "end_char_exclusive": 450,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0011",
+      "start_char": 469,
+      "end_char_exclusive": 477,
+      "surface": "Ke3chang",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0012",
+      "start_char": 479,
+      "end_char_exclusive": 485,
+      "surface": "Mirage",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0013",
+      "start_char": 487,
+      "end_char_exclusive": 503,
+      "surface": "Vixen Panda GREF",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "The list lacks a comma, so the text does not make clear whether this is one alias or two (e.g. 'Vixen Panda' and 'GREF'); kept as written."
+    },
+    {
+      "candidate_id": "G11-MC0014",
+      "start_char": 508,
+      "end_char_exclusive": 522,
+      "surface": "Playful Dragon",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0015",
+      "start_char": 620,
+      "end_char_exclusive": 625,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0016",
+      "start_char": 663,
+      "end_char_exclusive": 665,
+      "surface": "UK",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0017",
+      "start_char": 714,
+      "end_char_exclusive": 719,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0018",
+      "start_char": 837,
+      "end_char_exclusive": 842,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0019",
+      "start_char": 867,
+      "end_char_exclusive": 873,
+      "surface": "BS2005",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0020",
+      "start_char": 972,
+      "end_char_exclusive": 980,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0021",
+      "start_char": 985,
+      "end_char_exclusive": 993,
+      "surface": "RoyalDNS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0022",
+      "start_char": 999,
+      "end_char_exclusive": 1007,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0023",
+      "start_char": 1047,
+      "end_char_exclusive": 1053,
+      "surface": "BS2005",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0024",
+      "start_char": 1115,
+      "end_char_exclusive": 1123,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0025",
+      "start_char": 1239,
+      "end_char_exclusive": 1247,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0026",
+      "start_char": 1256,
+      "end_char_exclusive": 1264,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0027",
+      "start_char": 1269,
+      "end_char_exclusive": 1277,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0028",
+      "start_char": 1282,
+      "end_char_exclusive": 1288,
+      "surface": "BS2005",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0029",
+      "start_char": 1326,
+      "end_char_exclusive": 1345,
+      "surface": "command and control",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0030",
+      "start_char": 1347,
+      "end_char_exclusive": 1349,
+      "surface": "C2",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0031",
+      "start_char": 1409,
+      "end_char_exclusive": 1421,
+      "surface": "IWebBrowser2",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0032",
+      "start_char": 1511,
+      "end_char_exclusive": 1521,
+      "surface": "IE process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "'the IE process' is a descriptive reference to the browser process, not a formal process name; borderline between generic expression and concrete process."
+    },
+    {
+      "candidate_id": "G11-MC0033",
+      "start_char": 1576,
+      "end_char_exclusive": 1586,
+      "surface": "IP address",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0034",
+      "start_char": 1610,
+      "end_char_exclusive": 1615,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0035",
+      "start_char": 1736,
+      "end_char_exclusive": 1742,
+      "surface": "Linode",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0036",
+      "start_char": 1746,
+      "end_char_exclusive": 1758,
+      "surface": "Google Cloud",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0037",
+      "start_char": 1849,
+      "end_char_exclusive": 1857,
+      "surface": "RoyalDNS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0038",
+      "start_char": 1869,
+      "end_char_exclusive": 1874,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0039",
+      "start_char": 1885,
+      "end_char_exclusive": 1898,
+      "surface": "batch scripts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0040",
+      "start_char": 1992,
+      "end_char_exclusive": 2007,
+      "surface": "Windows run key",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0041",
+      "start_char": 2025,
+      "end_char_exclusive": 2030,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0042",
+      "start_char": 2243,
+      "end_char_exclusive": 2276,
+      "surface": "network scanning/enumeration\ntool",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0043",
+      "start_char": 2297,
+      "end_char_exclusive": 2303,
+      "surface": "WinRAR",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0044",
+      "start_char": 2384,
+      "end_char_exclusive": 2395,
+      "surface": "spwebmember",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0045",
+      "start_char": 2405,
+      "end_char_exclusive": 2416,
+      "surface": "spwebmember",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0046",
+      "start_char": 2589,
+      "end_char_exclusive": 2594,
+      "surface": "query",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0047",
+      "start_char": 2635,
+      "end_char_exclusive": 2649,
+      "surface": "temporary file",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0048",
+      "start_char": 2693,
+      "end_char_exclusive": 2703,
+      "surface": "keyloggers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0049",
+      "start_char": 2768,
+      "end_char_exclusive": 2796,
+      "surface": "Microsoft Exchange mailboxes",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": "The span names a product (Microsoft Exchange) but the head 'mailboxes' denotes a generic class of data sources rather than a specific target."
+    },
+    {
+      "candidate_id": "G11-MC0050",
+      "start_char": 2798,
+      "end_char_exclusive": 2803,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0051",
+      "start_char": 2828,
+      "end_char_exclusive": 2836,
+      "surface": "Mimikatz",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0052",
+      "start_char": 2870,
+      "end_char_exclusive": 2893,
+      "surface": "Kerberos golden\ntickets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0053",
+      "start_char": 2936,
+      "end_char_exclusive": 2942,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0054",
+      "start_char": 3033,
+      "end_char_exclusive": 3038,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0055",
+      "start_char": 3090,
+      "end_char_exclusive": 3095,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0056",
+      "start_char": 3153,
+      "end_char_exclusive": 3175,
+      "surface": "corporate VPN solution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0057",
+      "start_char": 3268,
+      "end_char_exclusive": 3273,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0058",
+      "start_char": 3286,
+      "end_char_exclusive": 3289,
+      "surface": "DNS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0059",
+      "start_char": 3306,
+      "end_char_exclusive": 3314,
+      "surface": "RoyalDNS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0060",
+      "start_char": 3350,
+      "end_char_exclusive": 3358,
+      "surface": "RoyalDNS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0061",
+      "start_char": 3398,
+      "end_char_exclusive": 3408,
+      "surface": "Nwsapagent",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0062",
+      "start_char": 3455,
+      "end_char_exclusive": 3465,
+      "surface": "TXT record",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0063",
+      "start_char": 3473,
+      "end_char_exclusive": 3485,
+      "surface": "DNS protocol",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0064",
+      "start_char": 3525,
+      "end_char_exclusive": 3539,
+      "surface": "andspurs[.]com",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0065",
+      "start_char": 3593,
+      "end_char_exclusive": 3615,
+      "surface": "IE injection technique",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0066",
+      "start_char": 3851,
+      "end_char_exclusive": 3859,
+      "surface": "attacker",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0067",
+      "start_char": 3909,
+      "end_char_exclusive": 3917,
+      "surface": "commands",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0068",
+      "start_char": 3934,
+      "end_char_exclusive": 3942,
+      "surface": "attacker",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0069",
+      "start_char": 4020,
+      "end_char_exclusive": 4028,
+      "surface": "attacker",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0070",
+      "start_char": 4089,
+      "end_char_exclusive": 4107,
+      "surface": "https://github.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0071",
+      "start_char": 4164,
+      "end_char_exclusive": 4169,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0072",
+      "start_char": 4327,
+      "end_char_exclusive": 4339,
+      "surface": "tasklist.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0073",
+      "start_char": 4341,
+      "end_char_exclusive": 4349,
+      "surface": "ping.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0074",
+      "start_char": 4351,
+      "end_char_exclusive": 4362,
+      "surface": "netstat.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0075",
+      "start_char": 4364,
+      "end_char_exclusive": 4371,
+      "surface": "net.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0076",
+      "start_char": 4373,
+      "end_char_exclusive": 4387,
+      "surface": "systeminfo.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0077",
+      "start_char": 4389,
+      "end_char_exclusive": 4401,
+      "surface": "ipconfig.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0078",
+      "start_char": 4406,
+      "end_char_exclusive": 4413,
+      "surface": "bcp.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0079",
+      "start_char": 4474,
+      "end_char_exclusive": 4485,
+      "surface": "net command",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Refers to a specific Windows command (net) used for lateral movement, but the span includes the generic head noun 'command'."
+    },
+    {
+      "candidate_id": "G11-MC0080",
+      "start_char": 4575,
+      "end_char_exclusive": 4580,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0081",
+      "start_char": 4607,
+      "end_char_exclusive": 4617,
+      "surface": "RemoteExec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0082",
+      "start_char": 4630,
+      "end_char_exclusive": 4639,
+      "surface": "Microsoft",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0083",
+      "start_char": 4642,
+      "end_char_exclusive": 4648,
+      "surface": "Psexec",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Named tool, but mentioned only as a point of comparison for RemoteExec, not as used by the attacker."
+    },
+    {
+      "candidate_id": "G11-MC0084",
+      "start_char": 4742,
+      "end_char_exclusive": 4750,
+      "surface": "attacker",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0085",
+      "start_char": 4903,
+      "end_char_exclusive": 4931,
+      "surface": "command line style interface",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0086",
+      "start_char": 4961,
+      "end_char_exclusive": 4972,
+      "surface": "GUI process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0087",
+      "start_char": 5062,
+      "end_char_exclusive": 5067,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Occurs in the sentence introducing the IOC hash list, which could be read as an IOC list header (Q1), but it is a full prose sentence linking the backdoors to APT15."
+    },
+    {
+      "candidate_id": "G11-MC0088",
+      "start_char": 5068,
+      "end_char_exclusive": 5077,
+      "surface": "Royal DNS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Row label in the IOC list naming the malware the hash belongs to; spelled 'Royal DNS' with a space, unlike 'RoyalDNS' elsewhere."
+    },
+    {
+      "candidate_id": "G11-MC0089",
+      "start_char": 5079,
+      "end_char_exclusive": 5143,
+      "surface": "bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0090",
+      "start_char": 5145,
+      "end_char_exclusive": 5151,
+      "surface": "BS2005",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0091",
+      "start_char": 5218,
+      "end_char_exclusive": 5224,
+      "surface": "BS2005",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0092",
+      "start_char": 5291,
+      "end_char_exclusive": 5299,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0093",
+      "start_char": 5366,
+      "end_char_exclusive": 5382,
+      "surface": "MS Exchange Tool",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Capitalized label tied to a specific hash, but it may be a descriptive designation of the unnamed .NET tool rather than a proper name."
+    },
+    {
+      "candidate_id": "G11-MC0094",
+      "start_char": 5449,
+      "end_char_exclusive": 5458,
+      "surface": "NCC Group",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0095",
+      "start_char": 5461,
+      "end_char_exclusive": 5467,
+      "surface": "Fox-IT",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0096",
+      "start_char": 5522,
+      "end_char_exclusive": 5527,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0097",
+      "start_char": 5701,
+      "end_char_exclusive": 5709,
+      "surface": "RoyalCli",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Sentence introduces a domain list under the 'Domains' heading (possible Q1 list header), but it states a specific claim that RoyalCli contacts these domains."
+    },
+    {
+      "candidate_id": "G11-MC0098",
+      "start_char": 5775,
+      "end_char_exclusive": 5795,
+      "surface": "News.memozilla[.]org",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0099",
+      "start_char": 5796,
+      "end_char_exclusive": 5817,
+      "surface": "video.memozilla[.]org",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0100",
+      "start_char": 5822,
+      "end_char_exclusive": 5828,
+      "surface": "BS2005",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Sentence introduces a domain list (possible Q1 list header), but it states a specific claim that BS2005 used these domains for C2."
+    },
+    {
+      "candidate_id": "G11-MC0101",
+      "start_char": 5877,
+      "end_char_exclusive": 5898,
+      "surface": "Run.linodepower[.]com",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0102",
+      "start_char": 5899,
+      "end_char_exclusive": 5922,
+      "surface": "Singa.linodepower[.]com",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0103",
+      "start_char": 5923,
+      "end_char_exclusive": 5942,
+      "surface": "log.autocount[.]org",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0104",
+      "start_char": 5943,
+      "end_char_exclusive": 5951,
+      "surface": "RoyalDNS",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Sentence introduces a domain list (possible Q1 list header), but it states a specific claim that RoyalDNS communicates with the domain."
+    },
+    {
+      "candidate_id": "G11-MC0105",
+      "start_char": 5999,
+      "end_char_exclusive": 6013,
+      "surface": "andspurs[.]com",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G11-MC0106",
+      "start_char": 6030,
+      "end_char_exclusive": 6035,
+      "surface": "APT15",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": "Line introduces the list of possibly linked domains and could be read as an IOC list header (Q1); treated as a hedged prose claim, consistent with the other list-introducing sentences."
+    },
+    {
+      "candidate_id": "G11-MC0107",
+      "start_char": 6124,
+      "end_char_exclusive": 6130,
+      "surface": "dnsapp",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    }
+  ],
+  "new_mention_proposals": [
+    {
+      "proposal_local_id": "N001",
+      "start_char": 663,
+      "end_char_exclusive": 688,
+      "surface": "UK government departments",
+      "notes": "Bounded target category of APT15's targeting claim (Q5); the GLiNER candidate covered only the fragment 'UK'."
+    },
+    {
+      "proposal_local_id": "N002",
+      "start_char": 693,
+      "end_char_exclusive": 712,
+      "surface": "military\ntechnology",
+      "notes": "Bounded target category of APT15's targeting claim (Q5); not proposed."
+    },
+    {
+      "proposal_local_id": "N003",
+      "start_char": 1185,
+      "end_char_exclusive": 1268,
+      "surface": "c:\\users\\wizard\\documents\\visual studio 2010\\Projects\\RoyalCli\\Release\\RoyalCli.pdb",
+      "notes": "Complete debugging (PDB) file path left in the binary; only its 'RoyalCli' fragments were proposed."
+    },
+    {
+      "proposal_local_id": "N004",
+      "start_char": 1359,
+      "end_char_exclusive": 1376,
+      "surface": "Internet Explorer",
+      "notes": "Named software through which RoyalCli and BS2005 carry out C2 communication."
+    },
+    {
+      "proposal_local_id": "N005",
+      "start_char": 1378,
+      "end_char_exclusive": 1380,
+      "surface": "IE",
+      "notes": "Explicit abbreviation of Internet Explorer introduced in the text."
+    },
+    {
+      "proposal_local_id": "N006",
+      "start_char": 1796,
+      "end_char_exclusive": 1803,
+      "surface": "AS63949",
+      "notes": "Specific ASN preferred for hosting APT15 infrastructure."
+    },
+    {
+      "proposal_local_id": "N007",
+      "start_char": 4500,
+      "end_char_exclusive": 4502,
+      "surface": "C$",
+      "notes": "Specific administrative share name mounted for lateral movement."
+    },
+    {
+      "proposal_local_id": "N008",
+      "start_char": 4828,
+      "end_char_exclusive": 4834,
+      "surface": "systme",
+      "notes": "Specific folder name created by the human operator, cited as evidence."
+    },
+    {
+      "proposal_local_id": "N009",
+      "start_char": 5153,
+      "end_char_exclusive": 5217,
+      "surface": "750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b",
+      "notes": "Complete BS2005 hash in the IOC list; not proposed."
+    },
+    {
+      "proposal_local_id": "N010",
+      "start_char": 5226,
+      "end_char_exclusive": 5290,
+      "surface": "6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f",
+      "notes": "Complete second BS2005 hash in the IOC list; not proposed."
+    },
+    {
+      "proposal_local_id": "N011",
+      "start_char": 5301,
+      "end_char_exclusive": 5365,
+      "surface": "6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785",
+      "notes": "Complete RoyalCli hash in the IOC list; not proposed."
+    },
+    {
+      "proposal_local_id": "N012",
+      "start_char": 5384,
+      "end_char_exclusive": 5448,
+      "surface": "16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce",
+      "notes": "Complete MS Exchange Tool hash in the IOC list; not proposed."
+    },
+    {
+      "proposal_local_id": "N013",
+      "start_char": 6053,
+      "end_char_exclusive": 6073,
+      "surface": "Micakiz.wikaba[.]org",
+      "notes": "Complete defanged domain listed as possibly linked to APT15."
+    },
+    {
+      "proposal_local_id": "N014",
+      "start_char": 6074,
+      "end_char_exclusive": 6088,
+      "surface": "cavanic9[.]net",
+      "notes": "Complete defanged domain listed as possibly linked to APT15."
+    },
+    {
+      "proposal_local_id": "N015",
+      "start_char": 6089,
+      "end_char_exclusive": 6105,
+      "surface": "ridingduck[.]com",
+      "notes": "Complete defanged domain listed as possibly linked to APT15."
+    },
+    {
+      "proposal_local_id": "N016",
+      "start_char": 6106,
+      "end_char_exclusive": 6123,
+      "surface": "zipcodeterm[.]com",
+      "notes": "Complete defanged domain listed as possibly linked to APT15."
+    },
+    {
+      "proposal_local_id": "N017",
+      "start_char": 6124,
+      "end_char_exclusive": 6137,
+      "surface": "dnsapp[.]info",
+      "notes": "Complete defanged domain; the candidate covered only the fragment 'dnsapp'."
+    }
+  ],
+  "relations": [],
+  "entity_review_complete": true,
+  "relation_review_complete": false,
+  "report_complete": false,
+  "annotator_notes": ""
+}

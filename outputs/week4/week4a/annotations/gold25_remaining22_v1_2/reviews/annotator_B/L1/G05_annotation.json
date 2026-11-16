@@ -1,0 +1,2492 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "annotator_id": "B",
+  "report_id": "CM:16809dc5ccb7ad44158fdfaba10439aa3fdef9f6",
+  "document_sha256": "9396d5b47ade6d4e824b1a762c2fd5a5d43524b02c1aa28f5be28403b10799c7",
+  "entity_candidate_universe_sha256": "a0b74cf24deee4e933b48c686729009b7ae13b3b358bba95befe9fe6bc61a7de",
+  "relation_candidate_universe_sha256": null,
+  "mentions": [
+    {
+      "candidate_id": "G05-MC0001",
+      "start_char": 9,
+      "end_char_exclusive": 39,
+      "surface": "Russian Cyber Attack Campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0002",
+      "start_char": 77,
+      "end_char_exclusive": 88,
+      "surface": "ironnet.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0003",
+      "start_char": 154,
+      "end_char_exclusive": 184,
+      "surface": "Russian Cyber Attack Campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0004",
+      "start_char": 196,
+      "end_char_exclusive": 207,
+      "surface": "ironnet.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0005",
+      "start_char": 213,
+      "end_char_exclusive": 254,
+      "surface": "russian-cyber-attack-campaigns-and-actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0006",
+      "start_char": 363,
+      "end_char_exclusive": 376,
+      "surface": "Russian state",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0007",
+      "start_char": 631,
+      "end_char_exclusive": 637,
+      "surface": "Russia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0008",
+      "start_char": 726,
+      "end_char_exclusive": 739,
+      "surface": "United States",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0009",
+      "start_char": 892,
+      "end_char_exclusive": 916,
+      "surface": "disinformation campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0010",
+      "start_char": 932,
+      "end_char_exclusive": 978,
+      "surface": "Attempted interference in democratic processes",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0011",
+      "start_char": 979,
+      "end_char_exclusive": 1000,
+      "surface": "Strategic positioning",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0012",
+      "start_char": 1241,
+      "end_char_exclusive": 1260,
+      "surface": "cyber threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0013",
+      "start_char": 1592,
+      "end_char_exclusive": 1596,
+      "surface": "TTPs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0014",
+      "start_char": 1721,
+      "end_char_exclusive": 1751,
+      "surface": "Russian Cyber Attack Campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0015",
+      "start_char": 1789,
+      "end_char_exclusive": 1800,
+      "surface": "ironnet.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0016",
+      "start_char": 1948,
+      "end_char_exclusive": 1978,
+      "surface": "Russian cyber attack campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0017",
+      "start_char": 2088,
+      "end_char_exclusive": 2101,
+      "surface": "Sandworm Team",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0018",
+      "start_char": 2135,
+      "end_char_exclusive": 2148,
+      "surface": "Sandworm Team",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0019",
+      "start_char": 2257,
+      "end_char_exclusive": 2276,
+      "surface": "civilian population",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0020",
+      "start_char": 2291,
+      "end_char_exclusive": 2298,
+      "surface": "Ukraine",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0021",
+      "start_char": 2350,
+      "end_char_exclusive": 2363,
+      "surface": "BlackEnergy 3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0022",
+      "start_char": 2421,
+      "end_char_exclusive": 2444,
+      "surface": "Ukrainian power company",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0023",
+      "start_char": 2661,
+      "end_char_exclusive": 2665,
+      "surface": "Kiev",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0024",
+      "start_char": 2748,
+      "end_char_exclusive": 2761,
+      "surface": "BlackEnergy 2",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0025",
+      "start_char": 2777,
+      "end_char_exclusive": 2790,
+      "surface": "BlackEnergy 3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0026",
+      "start_char": 2850,
+      "end_char_exclusive": 2863,
+      "surface": "BlackEnergy 3",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0027",
+      "start_char": 2934,
+      "end_char_exclusive": 2947,
+      "surface": "Sandworm\nTeam",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0028",
+      "start_char": 3081,
+      "end_char_exclusive": 3111,
+      "surface": "Russian cyber attack campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0029",
+      "start_char": 3127,
+      "end_char_exclusive": 3148,
+      "surface": "NATO member countries",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0030",
+      "start_char": 3150,
+      "end_char_exclusive": 3157,
+      "surface": "Ukraine",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0031",
+      "start_char": 3159,
+      "end_char_exclusive": 3177,
+      "surface": "Telecommunications",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0032",
+      "start_char": 3179,
+      "end_char_exclusive": 3185,
+      "surface": "Energy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0033",
+      "start_char": 3218,
+      "end_char_exclusive": 3222,
+      "surface": "TTPs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0034",
+      "start_char": 3223,
+      "end_char_exclusive": 3236,
+      "surface": "Spearphishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0035",
+      "start_char": 3284,
+      "end_char_exclusive": 3309,
+      "surface": "Denial of Service attacks",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0036",
+      "start_char": 3416,
+      "end_char_exclusive": 3424,
+      "surface": "KillDisk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0037",
+      "start_char": 3447,
+      "end_char_exclusive": 3458,
+      "surface": "BlackEnergy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0038",
+      "start_char": 3460,
+      "end_char_exclusive": 3471,
+      "surface": "Voodoo Bear",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0039",
+      "start_char": 3473,
+      "end_char_exclusive": 3483,
+      "surface": "TEMP.Noble",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0040",
+      "start_char": 3497,
+      "end_char_exclusive": 3505,
+      "surface": "ELECTRUM",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0041",
+      "start_char": 3540,
+      "end_char_exclusive": 3553,
+      "surface": "CRASHOVERRIDE",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0042",
+      "start_char": 3604,
+      "end_char_exclusive": 3615,
+      "surface": "Industroyer",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0043",
+      "start_char": 3728,
+      "end_char_exclusive": 3748,
+      "surface": "Russian cyber attack",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0044",
+      "start_char": 3810,
+      "end_char_exclusive": 3817,
+      "surface": "Ukraine",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0045",
+      "start_char": 3880,
+      "end_char_exclusive": 3888,
+      "surface": "ELECTRUM",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0046",
+      "start_char": 3902,
+      "end_char_exclusive": 3910,
+      "surface": "Sandworm",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0047",
+      "start_char": 4177,
+      "end_char_exclusive": 4190,
+      "surface": "energy sector",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0048",
+      "start_char": 4203,
+      "end_char_exclusive": 4244,
+      "surface": "Russian Cyber Attack Campaigns and Actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0049",
+      "start_char": 4271,
+      "end_char_exclusive": 4282,
+      "surface": "ironnet.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0050",
+      "start_char": 4396,
+      "end_char_exclusive": 4409,
+      "surface": "ICS protocols",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0051",
+      "start_char": 4710,
+      "end_char_exclusive": 4718,
+      "surface": "Sandworm",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0052",
+      "start_char": 4710,
+      "end_char_exclusive": 4723,
+      "surface": "Sandworm Team",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0053",
+      "start_char": 4724,
+      "end_char_exclusive": 4732,
+      "surface": "Telebots",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0054",
+      "start_char": 4733,
+      "end_char_exclusive": 4741,
+      "surface": "Telebots",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0055",
+      "start_char": 4773,
+      "end_char_exclusive": 4781,
+      "surface": "NotPetya",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0056",
+      "start_char": 4773,
+      "end_char_exclusive": 4801,
+      "surface": "NotPetya ransomware outbreak",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0057",
+      "start_char": 5052,
+      "end_char_exclusive": 5056,
+      "surface": "ESET",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0058",
+      "start_char": 5089,
+      "end_char_exclusive": 5097,
+      "surface": "NotPetya",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0059",
+      "start_char": 5102,
+      "end_char_exclusive": 5115,
+      "surface": "CRASHOVERRIDE",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0060",
+      "start_char": 5144,
+      "end_char_exclusive": 5162,
+      "surface": "Industroyer attack",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0061",
+      "start_char": 5169,
+      "end_char_exclusive": 5184,
+      "surface": "NotPetya attack",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0062",
+      "start_char": 5218,
+      "end_char_exclusive": 5225,
+      "surface": "Ukraine",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0063",
+      "start_char": 5297,
+      "end_char_exclusive": 5326,
+      "surface": "Ukrainian accounting software",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0064",
+      "start_char": 5353,
+      "end_char_exclusive": 5372,
+      "surface": "EternalBlue exploit",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0065",
+      "start_char": 5377,
+      "end_char_exclusive": 5380,
+      "surface": "SMB",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0066",
+      "start_char": 5405,
+      "end_char_exclusive": 5426,
+      "surface": "password dumping tool",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0067",
+      "start_char": 5427,
+      "end_char_exclusive": 5435,
+      "surface": "Mimikatz",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0068",
+      "start_char": 5444,
+      "end_char_exclusive": 5452,
+      "surface": "NotPetya",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0069",
+      "start_char": 5505,
+      "end_char_exclusive": 5514,
+      "surface": "Ukrainian",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0070",
+      "start_char": 5663,
+      "end_char_exclusive": 5682,
+      "surface": "legitimate services",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0071",
+      "start_char": 5898,
+      "end_char_exclusive": 5911,
+      "surface": "Sandworm Team",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0072",
+      "start_char": 5912,
+      "end_char_exclusive": 5926,
+      "surface": "Energetic Bear",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0073",
+      "start_char": 5972,
+      "end_char_exclusive": 5981,
+      "surface": "Havex RAT",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0074",
+      "start_char": 6040,
+      "end_char_exclusive": 6054,
+      "surface": "Energetic Bear",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0075",
+      "start_char": 6419,
+      "end_char_exclusive": 6460,
+      "surface": "Russian Cyber Attack Campaigns and Actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0076",
+      "start_char": 6487,
+      "end_char_exclusive": 6498,
+      "surface": "ironnet.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0077",
+      "start_char": 6600,
+      "end_char_exclusive": 6613,
+      "surface": "energy sector",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0078",
+      "start_char": 6769,
+      "end_char_exclusive": 6775,
+      "surface": "Energy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0079",
+      "start_char": 6777,
+      "end_char_exclusive": 6785,
+      "surface": "Aviation",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0080",
+      "start_char": 6787,
+      "end_char_exclusive": 6801,
+      "surface": "Pharmaceutical",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0081",
+      "start_char": 6803,
+      "end_char_exclusive": 6810,
+      "surface": "Defense",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0082",
+      "start_char": 6812,
+      "end_char_exclusive": 6825,
+      "surface": "Petrochemical",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0083",
+      "start_char": 6841,
+      "end_char_exclusive": 6854,
+      "surface": "United States",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0084",
+      "start_char": 6859,
+      "end_char_exclusive": 6865,
+      "surface": "Europe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0085",
+      "start_char": 6975,
+      "end_char_exclusive": 7012,
+      "surface": "ICS-related software and applications",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0086",
+      "start_char": 7028,
+      "end_char_exclusive": 7048,
+      "surface": "Spearphishing emails",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0087",
+      "start_char": 7054,
+      "end_char_exclusive": 7069,
+      "surface": "PDF attachments",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0088",
+      "start_char": 7084,
+      "end_char_exclusive": 7104,
+      "surface": "Adobe\nFlash exploits",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0089",
+      "start_char": 7119,
+      "end_char_exclusive": 7127,
+      "surface": "Dragonﬂy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0090",
+      "start_char": 7129,
+      "end_char_exclusive": 7143,
+      "surface": "Crouching Yeti",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0091",
+      "start_char": 7145,
+      "end_char_exclusive": 7150,
+      "surface": "Havex",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0092",
+      "start_char": 7152,
+      "end_char_exclusive": 7157,
+      "surface": "Koala",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0093",
+      "start_char": 7159,
+      "end_char_exclusive": 7171,
+      "surface": "Iron Liberty",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0094",
+      "start_char": 7256,
+      "end_char_exclusive": 7270,
+      "surface": "Energetic Bear",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0095",
+      "start_char": 7314,
+      "end_char_exclusive": 7322,
+      "surface": "Dragonﬂy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0096",
+      "start_char": 7345,
+      "end_char_exclusive": 7353,
+      "surface": "Dragonﬂy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0097",
+      "start_char": 7369,
+      "end_char_exclusive": 7375,
+      "surface": "Dragos",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0098",
+      "start_char": 7525,
+      "end_char_exclusive": 7551,
+      "surface": "commodity malware families",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0099",
+      "start_char": 7598,
+      "end_char_exclusive": 7609,
+      "surface": "Crowdstrike",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0100",
+      "start_char": 7653,
+      "end_char_exclusive": 7659,
+      "surface": "Moscow",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0101",
+      "start_char": 7726,
+      "end_char_exclusive": 7746,
+      "surface": "Russian intelligence",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0102",
+      "start_char": 7792,
+      "end_char_exclusive": 7798,
+      "surface": "Turkey",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0103",
+      "start_char": 7800,
+      "end_char_exclusive": 7806,
+      "surface": "Europe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0104",
+      "start_char": 7816,
+      "end_char_exclusive": 7829,
+      "surface": "United States",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0105",
+      "start_char": 7875,
+      "end_char_exclusive": 7881,
+      "surface": "Goodor",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0106",
+      "start_char": 7883,
+      "end_char_exclusive": 7890,
+      "surface": "DorShel",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0107",
+      "start_char": 7896,
+      "end_char_exclusive": 7904,
+      "surface": "Karagany",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0108",
+      "start_char": 7919,
+      "end_char_exclusive": 7931,
+      "surface": "Dragonﬂy 2.0",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0109",
+      "start_char": 7933,
+      "end_char_exclusive": 7945,
+      "surface": "Berserk Bear",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0110",
+      "start_char": 7946,
+      "end_char_exclusive": 7951,
+      "surface": "APT29",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0111",
+      "start_char": 8104,
+      "end_char_exclusive": 8149,
+      "surface": "Western governments and related\norganizations",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0112",
+      "start_char": 8281,
+      "end_char_exclusive": 8310,
+      "surface": "Democratic National Committee",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0113",
+      "start_char": 8386,
+      "end_char_exclusive": 8390,
+      "surface": "U.S.",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0114",
+      "start_char": 8431,
+      "end_char_exclusive": 8476,
+      "surface": "Western governments and related organizations",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0115",
+      "start_char": 8489,
+      "end_char_exclusive": 8503,
+      "surface": "Western Europe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0116",
+      "start_char": 8505,
+      "end_char_exclusive": 8511,
+      "surface": "Brazil",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0117",
+      "start_char": 8513,
+      "end_char_exclusive": 8518,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0118",
+      "start_char": 8520,
+      "end_char_exclusive": 8525,
+      "surface": "Japan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0119",
+      "start_char": 8527,
+      "end_char_exclusive": 8533,
+      "surface": "Mexico",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0120",
+      "start_char": 8535,
+      "end_char_exclusive": 8546,
+      "surface": "New Zealand",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0121",
+      "start_char": 8548,
+      "end_char_exclusive": 8559,
+      "surface": "South Korea",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0122",
+      "start_char": 8561,
+      "end_char_exclusive": 8567,
+      "surface": "Turkey",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0123",
+      "start_char": 8573,
+      "end_char_exclusive": 8598,
+      "surface": "Cen‐\ntral Asian countries",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0124",
+      "start_char": 8613,
+      "end_char_exclusive": 8654,
+      "surface": "Russian Cyber Attack Campaigns and Actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0125",
+      "start_char": 8774,
+      "end_char_exclusive": 8787,
+      "surface": "spearphishing",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0126",
+      "start_char": 8905,
+      "end_char_exclusive": 8914,
+      "surface": "Microsoft",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0127",
+      "start_char": 9058,
+      "end_char_exclusive": 9077,
+      "surface": "System exploitation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0128",
+      "start_char": 9399,
+      "end_char_exclusive": 9408,
+      "surface": "Cozy Bear",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0129",
+      "start_char": 9410,
+      "end_char_exclusive": 9419,
+      "surface": "The Dukes",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0130",
+      "start_char": 9421,
+      "end_char_exclusive": 9429,
+      "surface": "CozyDuke",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0131",
+      "start_char": 9431,
+      "end_char_exclusive": 9438,
+      "surface": "YTTRIUM",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0132",
+      "start_char": 9440,
+      "end_char_exclusive": 9450,
+      "surface": "Hammertoss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0133",
+      "start_char": 9463,
+      "end_char_exclusive": 9468,
+      "surface": "APT28",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0134",
+      "start_char": 9710,
+      "end_char_exclusive": 9747,
+      "surface": "Russian military intelligence service",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0135",
+      "start_char": 9812,
+      "end_char_exclusive": 9843,
+      "surface": "International Olympic Committee",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0136",
+      "start_char": 9849,
+      "end_char_exclusive": 9901,
+      "surface": "Organisation for the Prohibition of Chemical Weapons",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0137",
+      "start_char": 9911,
+      "end_char_exclusive": 9940,
+      "surface": "Democratic National Committee",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0138",
+      "start_char": 9953,
+      "end_char_exclusive": 9958,
+      "surface": "APT29",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0139",
+      "start_char": 10125,
+      "end_char_exclusive": 10134,
+      "surface": "Aerospace",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0140",
+      "start_char": 10136,
+      "end_char_exclusive": 10143,
+      "surface": "Defense",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0141",
+      "start_char": 10145,
+      "end_char_exclusive": 10151,
+      "surface": "Energy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0142",
+      "start_char": 10153,
+      "end_char_exclusive": 10163,
+      "surface": "Government",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0143",
+      "start_char": 10168,
+      "end_char_exclusive": 10173,
+      "surface": "Media",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0144",
+      "start_char": 10203,
+      "end_char_exclusive": 10216,
+      "surface": "United States",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0145",
+      "start_char": 10218,
+      "end_char_exclusive": 10232,
+      "surface": "Western Europe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0146",
+      "start_char": 10234,
+      "end_char_exclusive": 10240,
+      "surface": "Brazil",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0147",
+      "start_char": 10242,
+      "end_char_exclusive": 10248,
+      "surface": "Canada",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0148",
+      "start_char": 10250,
+      "end_char_exclusive": 10255,
+      "surface": "China",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0149",
+      "start_char": 10257,
+      "end_char_exclusive": 10264,
+      "surface": "Georgia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0150",
+      "start_char": 10266,
+      "end_char_exclusive": 10270,
+      "surface": "Iran",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0151",
+      "start_char": 10272,
+      "end_char_exclusive": 10277,
+      "surface": "Japan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0152",
+      "start_char": 10279,
+      "end_char_exclusive": 10287,
+      "surface": "Malaysia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0153",
+      "start_char": 10292,
+      "end_char_exclusive": 10303,
+      "surface": "South Korea",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0154",
+      "start_char": 10304,
+      "end_char_exclusive": 10317,
+      "surface": "Sam‐\nple\nTTPs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0155",
+      "start_char": 10330,
+      "end_char_exclusive": 10337,
+      "surface": "domains",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0156",
+      "start_char": 10452,
+      "end_char_exclusive": 10483,
+      "surface": "credential harvesting campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0157",
+      "start_char": 10493,
+      "end_char_exclusive": 10512,
+      "surface": "OAuth access tokens",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0158",
+      "start_char": 10540,
+      "end_char_exclusive": 10563,
+      "surface": "targeted email\naccounts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0159",
+      "start_char": 10831,
+      "end_char_exclusive": 10841,
+      "surface": "FANCY BEAR",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0160",
+      "start_char": 10843,
+      "end_char_exclusive": 10853,
+      "surface": "Pawn Storm",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0161",
+      "start_char": 10855,
+      "end_char_exclusive": 10861,
+      "surface": "Sednit",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0162",
+      "start_char": 10863,
+      "end_char_exclusive": 10876,
+      "surface": "SNAKEMACKEREL",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0163",
+      "start_char": 10878,
+      "end_char_exclusive": 10884,
+      "surface": "Sofacy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0164",
+      "start_char": 10886,
+      "end_char_exclusive": 10897,
+      "surface": "STRON‐\nTIUM",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0165",
+      "start_char": 10907,
+      "end_char_exclusive": 10912,
+      "surface": "Fxmsp",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0166",
+      "start_char": 10925,
+      "end_char_exclusive": 10966,
+      "surface": "Russian Cyber Attack Campaigns and Actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0167",
+      "start_char": 10993,
+      "end_char_exclusive": 11004,
+      "surface": "ironnet.com",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0168",
+      "start_char": 11093,
+      "end_char_exclusive": 11098,
+      "surface": "Fxmsp",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0169",
+      "start_char": 11141,
+      "end_char_exclusive": 11172,
+      "surface": "three major\nantivirus companies",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0170",
+      "start_char": 11434,
+      "end_char_exclusive": 11441,
+      "surface": "victims",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0171",
+      "start_char": 11457,
+      "end_char_exclusive": 11483,
+      "surface": "Large global organizations",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0172",
+      "start_char": 11707,
+      "end_char_exclusive": 11730,
+      "surface": "usernames\nand passwords",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0173",
+      "start_char": 11749,
+      "end_char_exclusive": 11762,
+      "surface": "WIZARD SPIDER",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0174",
+      "start_char": 11797,
+      "end_char_exclusive": 11816,
+      "surface": "large organizations",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0175",
+      "start_char": 11830,
+      "end_char_exclusive": 11845,
+      "surface": "Ryuk ransomware",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0176",
+      "start_char": 11850,
+      "end_char_exclusive": 11858,
+      "surface": "Trickbot",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0177",
+      "start_char": 12110,
+      "end_char_exclusive": 12123,
+      "surface": "WIZARD SPIDER",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0178",
+      "start_char": 12162,
+      "end_char_exclusive": 12166,
+      "surface": "Ryuk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0179",
+      "start_char": 12290,
+      "end_char_exclusive": 12303,
+      "surface": "United States",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0180",
+      "start_char": 12305,
+      "end_char_exclusive": 12319,
+      "surface": "United Kingdom",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0181",
+      "start_char": 12321,
+      "end_char_exclusive": 12327,
+      "surface": "Canada",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0182",
+      "start_char": 12340,
+      "end_char_exclusive": 12348,
+      "surface": "Trickbot",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0183",
+      "start_char": 12366,
+      "end_char_exclusive": 12376,
+      "surface": "spam email",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0184",
+      "start_char": 12388,
+      "end_char_exclusive": 12409,
+      "surface": "Emotet banking trojan",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0185",
+      "start_char": 12410,
+      "end_char_exclusive": 12439,
+      "surface": "Obfuscated PowerShell scripts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0186",
+      "start_char": 12463,
+      "end_char_exclusive": 12472,
+      "surface": "remote IP",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0187",
+      "start_char": 12463,
+      "end_char_exclusive": 12482,
+      "surface": "remote IP\naddresses",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0188",
+      "start_char": 12557,
+      "end_char_exclusive": 12582,
+      "surface": "Remote Desktop Pro‐\ntocol",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0189",
+      "start_char": 12584,
+      "end_char_exclusive": 12587,
+      "surface": "RDP",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0190",
+      "start_char": 12618,
+      "end_char_exclusive": 12635,
+      "surface": "Turla\nResearchers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0191",
+      "start_char": 12683,
+      "end_char_exclusive": 12697,
+      "surface": "Moonlight Maze",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0192",
+      "start_char": 12724,
+      "end_char_exclusive": 12728,
+      "surface": "U.S.",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0193",
+      "start_char": 12729,
+      "end_char_exclusive": 12739,
+      "surface": "government",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0194",
+      "start_char": 12902,
+      "end_char_exclusive": 12911,
+      "surface": "Agent.btz",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0195",
+      "start_char": 12929,
+      "end_char_exclusive": 12933,
+      "surface": "U.S.",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0196",
+      "start_char": 12934,
+      "end_char_exclusive": 12944,
+      "surface": "government",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0197",
+      "start_char": 13681,
+      "end_char_exclusive": 13691,
+      "surface": "Government",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0198",
+      "start_char": 13693,
+      "end_char_exclusive": 13702,
+      "surface": "Aerospace",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0199",
+      "start_char": 13704,
+      "end_char_exclusive": 13708,
+      "surface": "NGOs",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0200",
+      "start_char": 13710,
+      "end_char_exclusive": 13717,
+      "surface": "Defense",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0201",
+      "start_char": 13719,
+      "end_char_exclusive": 13729,
+      "surface": "Cryptology",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0202",
+      "start_char": 13735,
+      "end_char_exclusive": 13744,
+      "surface": "Education",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0203",
+      "start_char": 13954,
+      "end_char_exclusive": 13964,
+      "surface": "government",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0204",
+      "start_char": 14083,
+      "end_char_exclusive": 14091,
+      "surface": "Waterbug",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0205",
+      "start_char": 14102,
+      "end_char_exclusive": 14110,
+      "surface": "XENOTIME",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0206",
+      "start_char": 14237,
+      "end_char_exclusive": 14243,
+      "surface": "TRITON",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0207",
+      "start_char": 14564,
+      "end_char_exclusive": 14570,
+      "surface": "TRITON",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0208",
+      "start_char": 14591,
+      "end_char_exclusive": 14610,
+      "surface": "petrochemical plant",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0209",
+      "start_char": 14614,
+      "end_char_exclusive": 14626,
+      "surface": "Saudi Arabia",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0210",
+      "start_char": 14801,
+      "end_char_exclusive": 14807,
+      "surface": "TRITON",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0211",
+      "start_char": 14961,
+      "end_char_exclusive": 14991,
+      "surface": "Oil, gas, and electric sectors",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0212",
+      "start_char": 14999,
+      "end_char_exclusive": 15010,
+      "surface": "Middle East",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0213",
+      "start_char": 15039,
+      "end_char_exclusive": 15043,
+      "surface": "APAC",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0214",
+      "start_char": 15044,
+      "end_char_exclusive": 15057,
+      "surface": "Sam‐\nple\nTTPs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0215",
+      "start_char": 15162,
+      "end_char_exclusive": 15183,
+      "surface": "proprietary protocols",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0216",
+      "start_char": 15197,
+      "end_char_exclusive": 15233,
+      "surface": "pre‐\nviously unknown vulnerabilities",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0217",
+      "start_char": 15251,
+      "end_char_exclusive": 15275,
+      "surface": "Perimeter VPN compromise",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0218",
+      "start_char": 15327,
+      "end_char_exclusive": 15353,
+      "surface": "TEMP.Veles\nGamaredon Group",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0219",
+      "start_char": 15423,
+      "end_char_exclusive": 15454,
+      "surface": "Russian cyber attack\nstrategies",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0220",
+      "start_char": 15469,
+      "end_char_exclusive": 15495,
+      "surface": "Russian national interests",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0221",
+      "start_char": 15989,
+      "end_char_exclusive": 15996,
+      "surface": "Ukraine",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0222",
+      "start_char": 15998,
+      "end_char_exclusive": 16011,
+      "surface": "Known\nTargets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0223",
+      "start_char": 16012,
+      "end_char_exclusive": 16045,
+      "surface": "Ukrainian Government and Military",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0224",
+      "start_char": 16060,
+      "end_char_exclusive": 16075,
+      "surface": "Law Enforcement",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0225",
+      "start_char": 16081,
+      "end_char_exclusive": 16085,
+      "surface": "NGOs",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0226",
+      "start_char": 16113,
+      "end_char_exclusive": 16132,
+      "surface": "Dynamic DNS domains",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0227",
+      "start_char": 16137,
+      "end_char_exclusive": 16164,
+      "surface": "command and control\nservers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0228",
+      "start_char": 16225,
+      "end_char_exclusive": 16250,
+      "surface": "self-\nextracting archives",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0229",
+      "start_char": 16255,
+      "end_char_exclusive": 16274,
+      "surface": "batch command lines",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0230",
+      "start_char": 16275,
+      "end_char_exclusive": 16303,
+      "surface": "Social engineering campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0231",
+      "start_char": 16365,
+      "end_char_exclusive": 16379,
+      "surface": "Word documents",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0232",
+      "start_char": 16394,
+      "end_char_exclusive": 16413,
+      "surface": "Primitive Bear\nFIN7",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0233",
+      "start_char": 16514,
+      "end_char_exclusive": 16540,
+      "surface": "U.S. Department of Justice",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0234",
+      "start_char": 16578,
+      "end_char_exclusive": 16612,
+      "surface": "individuals with ties to the\ngroup",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0235",
+      "start_char": 16649,
+      "end_char_exclusive": 16665,
+      "surface": "Carbanak malware",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0236",
+      "start_char": 16781,
+      "end_char_exclusive": 16788,
+      "surface": "victims",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0237",
+      "start_char": 16827,
+      "end_char_exclusive": 16840,
+      "surface": "United States",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0238",
+      "start_char": 16853,
+      "end_char_exclusive": 16867,
+      "surface": "FIN7 operators",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0239",
+      "start_char": 16884,
+      "end_char_exclusive": 16927,
+      "surface": "sophisticated social engineering techniques",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0240",
+      "start_char": 16898,
+      "end_char_exclusive": 16927,
+      "surface": "social engineering techniques",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0241",
+      "start_char": 17007,
+      "end_char_exclusive": 17026,
+      "surface": "malicious documents",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0242",
+      "start_char": 17038,
+      "end_char_exclusive": 17054,
+      "surface": "malware implants",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0243",
+      "start_char": 17056,
+      "end_char_exclusive": 17069,
+      "surface": "Known\nTargets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0244",
+      "start_char": 17084,
+      "end_char_exclusive": 17088,
+      "surface": "U.S.",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0245",
+      "start_char": 17089,
+      "end_char_exclusive": 17095,
+      "surface": "Retail",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0246",
+      "start_char": 17097,
+      "end_char_exclusive": 17107,
+      "surface": "Restaurant",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0247",
+      "start_char": 17113,
+      "end_char_exclusive": 17124,
+      "surface": "Hospitality",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0248",
+      "start_char": 17125,
+      "end_char_exclusive": 17132,
+      "surface": "sectors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0249",
+      "start_char": 17162,
+      "end_char_exclusive": 17181,
+      "surface": "digital certiﬁcates",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0250",
+      "start_char": 17352,
+      "end_char_exclusive": 17358,
+      "surface": "Anunak",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0251",
+      "start_char": 17360,
+      "end_char_exclusive": 17373,
+      "surface": "Carbon Spider",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0252",
+      "start_char": 17375,
+      "end_char_exclusive": 17383,
+      "surface": "Carbanak",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0253",
+      "start_char": 17428,
+      "end_char_exclusive": 17435,
+      "surface": "IronNet",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0254",
+      "start_char": 17447,
+      "end_char_exclusive": 17477,
+      "surface": "Russian cyber attack campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0255",
+      "start_char": 17544,
+      "end_char_exclusive": 17573,
+      "surface": "AI-based behavioral analytics",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0256",
+      "start_char": 17801,
+      "end_char_exclusive": 17842,
+      "surface": "Russian Cyber Attack Campaigns and Actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0257",
+      "start_char": 17869,
+      "end_char_exclusive": 17876,
+      "surface": "ironnet",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G05-MC0258",
+      "start_char": 17950,
+      "end_char_exclusive": 17963,
+      "surface": "supply chains",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    }
+  ],
+  "new_mention_proposals": [
+    {
+      "start_char": 3201,
+      "end_char_exclusive": 3210,
+      "surface": "Education",
+      "proposal_local_id": "N001"
+    },
+    {
+      "start_char": 3258,
+      "end_char_exclusive": 3273,
+      "surface": "Microsoft Ofﬁce",
+      "proposal_local_id": "N002"
+    },
+    {
+      "start_char": 3485,
+      "end_char_exclusive": 3496,
+      "surface": "Iron Viking",
+      "proposal_local_id": "N003"
+    },
+    {
+      "start_char": 3805,
+      "end_char_exclusive": 3809,
+      "surface": "Kiev",
+      "proposal_local_id": "N004"
+    },
+    {
+      "start_char": 5505,
+      "end_char_exclusive": 5530,
+      "surface": "Ukrainian ﬁnancial sector",
+      "proposal_local_id": "N005"
+    },
+    {
+      "start_char": 5562,
+      "end_char_exclusive": 5577,
+      "surface": "Microsoft Excel",
+      "proposal_local_id": "N006"
+    },
+    {
+      "start_char": 7762,
+      "end_char_exclusive": 7788,
+      "surface": "Industrial Control Systems",
+      "proposal_local_id": "N007"
+    },
+    {
+      "start_char": 8386,
+      "end_char_exclusive": 8413,
+      "surface": "U.S. government departments",
+      "proposal_local_id": "N008"
+    },
+    {
+      "start_char": 8905,
+      "end_char_exclusive": 8920,
+      "surface": "Microsoft Ofﬁce",
+      "proposal_local_id": "N009"
+    },
+    {
+      "start_char": 9452,
+      "end_char_exclusive": 9462,
+      "surface": "MiniDionis",
+      "proposal_local_id": "N010"
+    },
+    {
+      "start_char": 10899,
+      "end_char_exclusive": 10906,
+      "surface": "TG-4127",
+      "proposal_local_id": "N011"
+    },
+    {
+      "start_char": 12603,
+      "end_char_exclusive": 12617,
+      "surface": "TEMP.MixMaster",
+      "proposal_local_id": "N012"
+    },
+    {
+      "start_char": 12724,
+      "end_char_exclusive": 12739,
+      "surface": "U.S. government",
+      "proposal_local_id": "N013"
+    },
+    {
+      "start_char": 12929,
+      "end_char_exclusive": 12944,
+      "surface": "U.S. government",
+      "proposal_local_id": "N014"
+    },
+    {
+      "start_char": 14061,
+      "end_char_exclusive": 14066,
+      "surface": "Snake",
+      "proposal_local_id": "N015"
+    },
+    {
+      "start_char": 14068,
+      "end_char_exclusive": 14081,
+      "surface": "Venomous Bear",
+      "proposal_local_id": "N016"
+    },
+    {
+      "start_char": 14093,
+      "end_char_exclusive": 14101,
+      "surface": "Uroburos",
+      "proposal_local_id": "N017"
+    },
+    {
+      "start_char": 15012,
+      "end_char_exclusive": 15025,
+      "surface": "North America",
+      "proposal_local_id": "N018"
+    },
+    {
+      "start_char": 15027,
+      "end_char_exclusive": 15033,
+      "surface": "Europe",
+      "proposal_local_id": "N019"
+    },
+    {
+      "start_char": 15327,
+      "end_char_exclusive": 15337,
+      "surface": "TEMP.Veles",
+      "proposal_local_id": "N020"
+    },
+    {
+      "start_char": 16047,
+      "end_char_exclusive": 16058,
+      "surface": "Journalists",
+      "proposal_local_id": "N021"
+    },
+    {
+      "start_char": 16355,
+      "end_char_exclusive": 16360,
+      "surface": "Excel",
+      "proposal_local_id": "N022"
+    },
+    {
+      "start_char": 16365,
+      "end_char_exclusive": 16369,
+      "surface": "Word",
+      "proposal_local_id": "N023"
+    },
+    {
+      "start_char": 16394,
+      "end_char_exclusive": 16408,
+      "surface": "Primitive Bear",
+      "proposal_local_id": "N024"
+    },
+    {
+      "start_char": 16409,
+      "end_char_exclusive": 16413,
+      "surface": "FIN7",
+      "proposal_local_id": "N025"
+    }
+  ],
+  "relations": [],
+  "entity_review_complete": true,
+  "relation_review_complete": false,
+  "report_complete": false,
+  "annotator_notes": ""
+}

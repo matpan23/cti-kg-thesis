@@ -1,0 +1,6653 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "annotator_id": "B",
+  "report_id": "PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325",
+  "document_sha256": "c9e66a9b0800f343d5d89ba865ef6fa0132d28b5886c642b4ab274d6ddb14dd9",
+  "entity_candidate_universe_sha256": "eb498a143582c3e987cd891a1f5961177621d8be502f2a4edd4bc35d4fc1ec7f",
+  "relation_candidate_universe_sha256": null,
+  "mentions": [
+    {
+      "candidate_id": "G22-MC0001",
+      "start_char": 4,
+      "end_char_exclusive": 29,
+      "surface": "NPM Supply Chain Campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0002",
+      "start_char": 157,
+      "end_char_exclusive": 182,
+      "surface": "NPM Supply Chain Campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0003",
+      "start_char": 275,
+      "end_char_exclusive": 300,
+      "surface": "NPM Supply Chain Campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0004",
+      "start_char": 408,
+      "end_char_exclusive": 424,
+      "surface": "Cyfirma Research",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0005",
+      "start_char": 438,
+      "end_char_exclusive": 491,
+      "surface": "cryptocurrency-focused software supply chain campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0006",
+      "start_char": 567,
+      "end_char_exclusive": 571,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0007",
+      "start_char": 619,
+      "end_char_exclusive": 656,
+      "surface": "cloud-native development environments",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0008",
+      "start_char": 699,
+      "end_char_exclusive": 710,
+      "surface": "moralis-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0009",
+      "start_char": 881,
+      "end_char_exclusive": 891,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0010",
+      "start_char": 896,
+      "end_char_exclusive": 917,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0011",
+      "start_char": 1009,
+      "end_char_exclusive": 1027,
+      "surface": "publisher pivoting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0012",
+      "start_char": 1029,
+      "end_char_exclusive": 1052,
+      "surface": "infrastructure analysis",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0013",
+      "start_char": 1058,
+      "end_char_exclusive": 1074,
+      "surface": "code correlation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0014",
+      "start_char": 1236,
+      "end_char_exclusive": 1249,
+      "surface": "typosquatting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0015",
+      "start_char": 1251,
+      "end_char_exclusive": 1270,
+      "surface": "brand impersonation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0016",
+      "start_char": 1272,
+      "end_char_exclusive": 1296,
+      "surface": "npm lifecycle hook abuse",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0017",
+      "start_char": 1298,
+      "end_char_exclusive": 1319,
+      "surface": "credential harvesting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0018",
+      "start_char": 1321,
+      "end_char_exclusive": 1333,
+      "surface": "wallet theft",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0019",
+      "start_char": 1335,
+      "end_char_exclusive": 1358,
+      "surface": "remote payload delivery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0020",
+      "start_char": 1364,
+      "end_char_exclusive": 1411,
+      "surface": "blockchain-based command-and-control mechanisms",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0021",
+      "start_char": 1461,
+      "end_char_exclusive": 1486,
+      "surface": "credential theft campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0022",
+      "start_char": 1497,
+      "end_char_exclusive": 1501,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0023",
+      "start_char": 1514,
+      "end_char_exclusive": 1524,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0024",
+      "start_char": 1529,
+      "end_char_exclusive": 1550,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0025",
+      "start_char": 1585,
+      "end_char_exclusive": 1604,
+      "surface": "multi-stage malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0026",
+      "start_char": 1606,
+      "end_char_exclusive": 1617,
+      "surface": "moralis-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0027",
+      "start_char": 1639,
+      "end_char_exclusive": 1661,
+      "surface": "typosquatting campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0028",
+      "start_char": 1663,
+      "end_char_exclusive": 1669,
+      "surface": "Ganach",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0029",
+      "start_char": 1671,
+      "end_char_exclusive": 1678,
+      "surface": "Solidty",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0030",
+      "start_char": 1684,
+      "end_char_exclusive": 1694,
+      "surface": "Stelar-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0031",
+      "start_char": 1744,
+      "end_char_exclusive": 1775,
+      "surface": "cross-platform payload delivery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0032",
+      "start_char": 1791,
+      "end_char_exclusive": 1800,
+      "surface": "ethcompat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0033",
+      "start_char": 1840,
+      "end_char_exclusive": 1860,
+      "surface": "hardhat-deploy-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0034",
+      "start_char": 1862,
+      "end_char_exclusive": 1880,
+      "surface": "web3-deploy-helper",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0035",
+      "start_char": 1882,
+      "end_char_exclusive": 1895,
+      "surface": "defi-sdk-core",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0036",
+      "start_char": 1897,
+      "end_char_exclusive": 1910,
+      "surface": "ethers-compat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0037",
+      "start_char": 1916,
+      "end_char_exclusive": 1934,
+      "surface": "ethereum-dev-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0038",
+      "start_char": 2015,
+      "end_char_exclusive": 2023,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0039",
+      "start_char": 2028,
+      "end_char_exclusive": 2032,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0040",
+      "start_char": 2109,
+      "end_char_exclusive": 2143,
+      "surface": "cryptocurrency wallet interception",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0041",
+      "start_char": 2184,
+      "end_char_exclusive": 2209,
+      "surface": "SSH credential harvesting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0042",
+      "start_char": 2211,
+      "end_char_exclusive": 2242,
+      "surface": "environment variable collection",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0043",
+      "start_char": 2244,
+      "end_char_exclusive": 2268,
+      "surface": "sensitive file discovery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0044",
+      "start_char": 2270,
+      "end_char_exclusive": 2298,
+      "surface": "remote activation mechanisms",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0045",
+      "start_char": 2347,
+      "end_char_exclusive": 2377,
+      "surface": "multi-stage malware deployment",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0046",
+      "start_char": 2409,
+      "end_char_exclusive": 2422,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0047",
+      "start_char": 2640,
+      "end_char_exclusive": 2651,
+      "surface": "moralis-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0048",
+      "start_char": 2965,
+      "end_char_exclusive": 2969,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0049",
+      "start_char": 3018,
+      "end_char_exclusive": 3049,
+      "surface": "decentralized finance platforms",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0050",
+      "start_char": 3051,
+      "end_char_exclusive": 3067,
+      "surface": "NFT marketplaces",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0051",
+      "start_char": 3143,
+      "end_char_exclusive": 3155,
+      "surface": "npm packages",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0052",
+      "start_char": 3345,
+      "end_char_exclusive": 3358,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0053",
+      "start_char": 3406,
+      "end_char_exclusive": 3435,
+      "surface": "software supply chain attacks",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0054",
+      "start_char": 3455,
+      "end_char_exclusive": 3471,
+      "surface": "malicious actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0055",
+      "start_char": 3596,
+      "end_char_exclusive": 3624,
+      "surface": "malicious dependency updates",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0056",
+      "start_char": 3706,
+      "end_char_exclusive": 3717,
+      "surface": "adversaries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0057",
+      "start_char": 3766,
+      "end_char_exclusive": 3777,
+      "surface": "credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0058",
+      "start_char": 3817,
+      "end_char_exclusive": 3835,
+      "surface": "additional malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0059",
+      "start_char": 3950,
+      "end_char_exclusive": 3963,
+      "surface": "investigation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0060",
+      "start_char": 3994,
+      "end_char_exclusive": 4006,
+      "surface": "npm packages",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0061",
+      "start_char": 4036,
+      "end_char_exclusive": 4040,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0062",
+      "start_char": 4071,
+      "end_char_exclusive": 4084,
+      "surface": "investigation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0063",
+      "start_char": 4118,
+      "end_char_exclusive": 4128,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0064",
+      "start_char": 4133,
+      "end_char_exclusive": 4154,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0065",
+      "start_char": 4335,
+      "end_char_exclusive": 4347,
+      "surface": "Moralis-sMdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0066",
+      "start_char": 4349,
+      "end_char_exclusive": 4355,
+      "surface": "Ganach",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0067",
+      "start_char": 4357,
+      "end_char_exclusive": 4364,
+      "surface": "Solidty",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0068",
+      "start_char": 4366,
+      "end_char_exclusive": 4386,
+      "surface": "hardhat-deploy-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0069",
+      "start_char": 4388,
+      "end_char_exclusive": 4406,
+      "surface": "web3-deploy-helper",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0070",
+      "start_char": 4408,
+      "end_char_exclusive": 4421,
+      "surface": "defi-sdk-core",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0071",
+      "start_char": 4423,
+      "end_char_exclusive": 4436,
+      "surface": "ethers-compat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0072",
+      "start_char": 4438,
+      "end_char_exclusive": 4456,
+      "surface": "ethereum-dev-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0073",
+      "start_char": 4462,
+      "end_char_exclusive": 4472,
+      "surface": "stelar-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0074",
+      "start_char": 4565,
+      "end_char_exclusive": 4589,
+      "surface": "npm lifecycle hook abuse",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0075",
+      "start_char": 4591,
+      "end_char_exclusive": 4612,
+      "surface": "credential harvesting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0076",
+      "start_char": 4614,
+      "end_char_exclusive": 4633,
+      "surface": "wallet interception",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0077",
+      "start_char": 4635,
+      "end_char_exclusive": 4651,
+      "surface": "secret discovery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0078",
+      "start_char": 4653,
+      "end_char_exclusive": 4704,
+      "surface": "blockchain-based command-and-control infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0079",
+      "start_char": 4706,
+      "end_char_exclusive": 4729,
+      "surface": "remote payload delivery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0080",
+      "start_char": 4735,
+      "end_char_exclusive": 4767,
+      "surface": "cross-platform malware execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0081",
+      "start_char": 4892,
+      "end_char_exclusive": 4905,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0082",
+      "start_char": 5512,
+      "end_char_exclusive": 5527,
+      "surface": "Web3 ecosystems",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0083",
+      "start_char": 5694,
+      "end_char_exclusive": 5715,
+      "surface": "sensitive credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0084",
+      "start_char": 5895,
+      "end_char_exclusive": 5903,
+      "surface": "campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0085",
+      "start_char": 5965,
+      "end_char_exclusive": 5975,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0086",
+      "start_char": 5977,
+      "end_char_exclusive": 5995,
+      "surface": "Trojanized wrapper",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0087",
+      "start_char": 5997,
+      "end_char_exclusive": 6007,
+      "surface": "preinstall",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0088",
+      "start_char": 6009,
+      "end_char_exclusive": 6021,
+      "surface": "Wallet theft",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0089",
+      "start_char": 6027,
+      "end_char_exclusive": 6048,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0090",
+      "start_char": 6050,
+      "end_char_exclusive": 6062,
+      "surface": "Info stealer",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0091",
+      "start_char": 6064,
+      "end_char_exclusive": 6075,
+      "surface": "postinstall",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0092",
+      "start_char": 6077,
+      "end_char_exclusive": 6097,
+      "surface": "Recon + exfiltration",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0093",
+      "start_char": 6103,
+      "end_char_exclusive": 6126,
+      "surface": "moralis-sdk \tDownloader",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0094",
+      "start_char": 6128,
+      "end_char_exclusive": 6139,
+      "surface": "postinstall",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0095",
+      "start_char": 6141,
+      "end_char_exclusive": 6157,
+      "surface": "Payload delivery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0096",
+      "start_char": 6169,
+      "end_char_exclusive": 6175,
+      "surface": "Ganach",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0097",
+      "start_char": 6177,
+      "end_char_exclusive": 6193,
+      "surface": "Typosquat loader",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0098",
+      "start_char": 6195,
+      "end_char_exclusive": 6206,
+      "surface": "postinstall",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0099",
+      "start_char": 6208,
+      "end_char_exclusive": 6226,
+      "surface": "Malware deployment",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0100",
+      "start_char": 6232,
+      "end_char_exclusive": 6239,
+      "surface": "Solidty",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0101",
+      "start_char": 6241,
+      "end_char_exclusive": 6257,
+      "surface": "Typosquat loader",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0102",
+      "start_char": 6259,
+      "end_char_exclusive": 6270,
+      "surface": "postinstall",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0103",
+      "start_char": 6272,
+      "end_char_exclusive": 6290,
+      "surface": "Malware deployment",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0104",
+      "start_char": 6298,
+      "end_char_exclusive": 6308,
+      "surface": "Stelar-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0105",
+      "start_char": 6341,
+      "end_char_exclusive": 6359,
+      "surface": "Malware deployment",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0106",
+      "start_char": 6389,
+      "end_char_exclusive": 6393,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0107",
+      "start_char": 6447,
+      "end_char_exclusive": 6465,
+      "surface": "web3-deploy-helper",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0108",
+      "start_char": 6467,
+      "end_char_exclusive": 6471,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0109",
+      "start_char": 6540,
+      "end_char_exclusive": 6544,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0110",
+      "start_char": 6613,
+      "end_char_exclusive": 6617,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0111",
+      "start_char": 6671,
+      "end_char_exclusive": 6689,
+      "surface": "ethereum-dev-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0112",
+      "start_char": 6691,
+      "end_char_exclusive": 6695,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0113",
+      "start_char": 6866,
+      "end_char_exclusive": 6879,
+      "surface": "Web3 projects",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0114",
+      "start_char": 6881,
+      "end_char_exclusive": 6912,
+      "surface": "cryptocurrency wallet operators",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0115",
+      "start_char": 6918,
+      "end_char_exclusive": 6955,
+      "surface": "cloud-native development environments",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0116",
+      "start_char": 7107,
+      "end_char_exclusive": 7115,
+      "surface": "campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0117",
+      "start_char": 7121,
+      "end_char_exclusive": 7134,
+      "surface": "Threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0118",
+      "start_char": 7154,
+      "end_char_exclusive": 7186,
+      "surface": "software supply chain techniques",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0119",
+      "start_char": 7198,
+      "end_char_exclusive": 7211,
+      "surface": "typosquatting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0120",
+      "start_char": 7213,
+      "end_char_exclusive": 7232,
+      "surface": "brand impersonation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0121",
+      "start_char": 7234,
+      "end_char_exclusive": 7258,
+      "surface": "npm lifecycle hook abuse",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0122",
+      "start_char": 7260,
+      "end_char_exclusive": 7279,
+      "surface": "trojanized wrappers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0123",
+      "start_char": 7281,
+      "end_char_exclusive": 7309,
+      "surface": "multi-stage malware delivery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0124",
+      "start_char": 7315,
+      "end_char_exclusive": 7362,
+      "surface": "blockchain-based command-and-control mechanisms",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0125",
+      "start_char": 7372,
+      "end_char_exclusive": 7380,
+      "surface": "campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0126",
+      "start_char": 7431,
+      "end_char_exclusive": 7465,
+      "surface": "cryptocurrency wallet private keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0127",
+      "start_char": 7467,
+      "end_char_exclusive": 7488,
+      "surface": "mnemonic seed phrases",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0128",
+      "start_char": 7490,
+      "end_char_exclusive": 7506,
+      "surface": "SSH private keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0129",
+      "start_char": 7508,
+      "end_char_exclusive": 7525,
+      "surface": "cloud credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0130",
+      "start_char": 7527,
+      "end_char_exclusive": 7540,
+      "surface": "CI/CD secrets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0131",
+      "start_char": 7542,
+      "end_char_exclusive": 7552,
+      "surface": "API tokens",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0132",
+      "start_char": 7558,
+      "end_char_exclusive": 7591,
+      "surface": "developer authentication material",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0133",
+      "start_char": 7601,
+      "end_char_exclusive": 7611,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0134",
+      "start_char": 7717,
+      "end_char_exclusive": 7756,
+      "surface": "wallet creation and recovery operations",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0135",
+      "start_char": 7766,
+      "end_char_exclusive": 7778,
+      "surface": "private keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0136",
+      "start_char": 7783,
+      "end_char_exclusive": 7799,
+      "surface": "mnemonic phrases",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0137",
+      "start_char": 7809,
+      "end_char_exclusive": 7830,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0138",
+      "start_char": 8008,
+      "end_char_exclusive": 8019,
+      "surface": "moralis-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0139",
+      "start_char": 8191,
+      "end_char_exclusive": 8197,
+      "surface": "Ganach",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0140",
+      "start_char": 8199,
+      "end_char_exclusive": 8206,
+      "surface": "Solidty",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0141",
+      "start_char": 8212,
+      "end_char_exclusive": 8222,
+      "surface": "Stelar-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0142",
+      "start_char": 8262,
+      "end_char_exclusive": 8284,
+      "surface": "typosquatting campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0143",
+      "start_char": 8295,
+      "end_char_exclusive": 8327,
+      "surface": "blockchain-hosted infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0144",
+      "start_char": 8424,
+      "end_char_exclusive": 8444,
+      "surface": "hardhat-deploy-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0145",
+      "start_char": 8446,
+      "end_char_exclusive": 8464,
+      "surface": "web3-deploy-helper",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0146",
+      "start_char": 8466,
+      "end_char_exclusive": 8479,
+      "surface": "defi-sdk-core",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0147",
+      "start_char": 8481,
+      "end_char_exclusive": 8494,
+      "surface": "ethers-compat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0148",
+      "start_char": 8500,
+      "end_char_exclusive": 8518,
+      "surface": "ethereum-dev-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0149",
+      "start_char": 8557,
+      "end_char_exclusive": 8591,
+      "surface": "Ethereum credential theft campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0150",
+      "start_char": 8645,
+      "end_char_exclusive": 8657,
+      "surface": "private keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0151",
+      "start_char": 8659,
+      "end_char_exclusive": 8675,
+      "surface": "mnemonic phrases",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0152",
+      "start_char": 8677,
+      "end_char_exclusive": 8699,
+      "surface": "deployment credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0153",
+      "start_char": 8705,
+      "end_char_exclusive": 8719,
+      "surface": "wallet secrets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0154",
+      "start_char": 8810,
+      "end_char_exclusive": 8818,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0155",
+      "start_char": 9029,
+      "end_char_exclusive": 9069,
+      "surface": "CRYPTOCURRENCY CREDENTIAL THEFT CAMPAIGN",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0156",
+      "start_char": 9192,
+      "end_char_exclusive": 9202,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0157",
+      "start_char": 9207,
+      "end_char_exclusive": 9228,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0158",
+      "start_char": 9318,
+      "end_char_exclusive": 9322,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0159",
+      "start_char": 9434,
+      "end_char_exclusive": 9452,
+      "surface": "maintainer account",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0160",
+      "start_char": 9454,
+      "end_char_exclusive": 9460,
+      "surface": "sazuki",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0161",
+      "start_char": 9688,
+      "end_char_exclusive": 9709,
+      "surface": "supply chain campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0162",
+      "start_char": 9716,
+      "end_char_exclusive": 9726,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0163",
+      "start_char": 9765,
+      "end_char_exclusive": 9773,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0164",
+      "start_char": 9918,
+      "end_char_exclusive": 9926,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0165",
+      "start_char": 9988,
+      "end_char_exclusive": 9996,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0166",
+      "start_char": 10102,
+      "end_char_exclusive": 10106,
+      "surface": "web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0167",
+      "start_char": 10343,
+      "end_char_exclusive": 10364,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0168",
+      "start_char": 10422,
+      "end_char_exclusive": 10430,
+      "surface": "Coinbase",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0169",
+      "start_char": 10431,
+      "end_char_exclusive": 10437,
+      "surface": "wallet",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0170",
+      "start_char": 10508,
+      "end_char_exclusive": 10516,
+      "surface": "Coinbase",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0171",
+      "start_char": 10517,
+      "end_char_exclusive": 10523,
+      "surface": "wallet",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0172",
+      "start_char": 10922,
+      "end_char_exclusive": 10939,
+      "surface": "payload execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0173",
+      "start_char": 11028,
+      "end_char_exclusive": 11059,
+      "surface": "trusted cryptocurrency projects",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0174",
+      "start_char": 11201,
+      "end_char_exclusive": 11205,
+      "surface": "Web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0175",
+      "start_char": 11223,
+      "end_char_exclusive": 11235,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0176",
+      "start_char": 11531,
+      "end_char_exclusive": 11552,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0177",
+      "start_char": 11841,
+      "end_char_exclusive": 11851,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0178",
+      "start_char": 12183,
+      "end_char_exclusive": 12186,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0179",
+      "start_char": 12283,
+      "end_char_exclusive": 12291,
+      "surface": "campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0180",
+      "start_char": 12335,
+      "end_char_exclusive": 12342,
+      "surface": "victims",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0181",
+      "start_char": 12435,
+      "end_char_exclusive": 12456,
+      "surface": "blockchain developers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0182",
+      "start_char": 12458,
+      "end_char_exclusive": 12471,
+      "surface": "Web3 projects",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0183",
+      "start_char": 12477,
+      "end_char_exclusive": 12482,
+      "surface": "users",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0184",
+      "start_char": 12510,
+      "end_char_exclusive": 12555,
+      "surface": "Coinbase-wallet-related development utilities",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0185",
+      "start_char": 12623,
+      "end_char_exclusive": 12626,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0186",
+      "start_char": 12754,
+      "end_char_exclusive": 12772,
+      "surface": "postinstall script",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0187",
+      "start_char": 12795,
+      "end_char_exclusive": 12809,
+      "surface": "malicious code",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0188",
+      "start_char": 12911,
+      "end_char_exclusive": 12923,
+      "surface": "package.json",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0189",
+      "start_char": 12928,
+      "end_char_exclusive": 12936,
+      "surface": "index.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0190",
+      "start_char": 13299,
+      "end_char_exclusive": 13313,
+      "surface": "malicious code",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0191",
+      "start_char": 13434,
+      "end_char_exclusive": 13437,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0192",
+      "start_char": 13500,
+      "end_char_exclusive": 13520,
+      "surface": "installation process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0193",
+      "start_char": 13866,
+      "end_char_exclusive": 13878,
+      "surface": "package.json",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0194",
+      "start_char": 13886,
+      "end_char_exclusive": 13894,
+      "surface": "index.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0195",
+      "start_char": 13979,
+      "end_char_exclusive": 13987,
+      "surface": "Coinbase",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0196",
+      "start_char": 14261,
+      "end_char_exclusive": 14282,
+      "surface": "Postinstall Execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0197",
+      "start_char": 14301,
+      "end_char_exclusive": 14313,
+      "surface": "package.json",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0198",
+      "start_char": 14415,
+      "end_char_exclusive": 14423,
+      "surface": "index.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0199",
+      "start_char": 14514,
+      "end_char_exclusive": 14517,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0200",
+      "start_char": 14544,
+      "end_char_exclusive": 14555,
+      "surface": "postinstall",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0201",
+      "start_char": 14666,
+      "end_char_exclusive": 14707,
+      "surface": "System Reconnaissance & Data Exfiltration",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0202",
+      "start_char": 14726,
+      "end_char_exclusive": 14734,
+      "surface": "index.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0203",
+      "start_char": 14791,
+      "end_char_exclusive": 14839,
+      "surface": "environment reconnaissance and data exfiltration",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0204",
+      "start_char": 14903,
+      "end_char_exclusive": 14918,
+      "surface": "system hostname",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0205",
+      "start_char": 14920,
+      "end_char_exclusive": 14936,
+      "surface": "current username",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0206",
+      "start_char": 14938,
+      "end_char_exclusive": 14959,
+      "surface": "environment variables",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0207",
+      "start_char": 14961,
+      "end_char_exclusive": 14978,
+      "surface": "working directory",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0208",
+      "start_char": 15059,
+      "end_char_exclusive": 15078,
+      "surface": "command-and-control",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0209",
+      "start_char": 15148,
+      "end_char_exclusive": 15161,
+      "surface": "child_process",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0210",
+      "start_char": 15209,
+      "end_char_exclusive": 15226,
+      "surface": "external commands",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0211",
+      "start_char": 15259,
+      "end_char_exclusive": 15271,
+      "surface": "curl utility",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0212",
+      "start_char": 15280,
+      "end_char_exclusive": 15288,
+      "surface": "execSync",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0213",
+      "start_char": 15350,
+      "end_char_exclusive": 15360,
+      "surface": "ETHERS-JSS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0214",
+      "start_char": 15434,
+      "end_char_exclusive": 15444,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0215",
+      "start_char": 15496,
+      "end_char_exclusive": 15512,
+      "surface": "docker_hunter.py",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0216",
+      "start_char": 15517,
+      "end_char_exclusive": 15525,
+      "surface": "index.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0217",
+      "start_char": 15530,
+      "end_char_exclusive": 15542,
+      "surface": "package.json",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0218",
+      "start_char": 15592,
+      "end_char_exclusive": 15608,
+      "surface": "docker_hunter.py",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0219",
+      "start_char": 15629,
+      "end_char_exclusive": 15637,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0220",
+      "start_char": 15762,
+      "end_char_exclusive": 15784,
+      "surface": "cross-language tooling",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0221",
+      "start_char": 15903,
+      "end_char_exclusive": 15924,
+      "surface": "credential harvesting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0222",
+      "start_char": 16063,
+      "end_char_exclusive": 16071,
+      "surface": "index.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0223",
+      "start_char": 16288,
+      "end_char_exclusive": 16324,
+      "surface": "malicious npm supply chain campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0224",
+      "start_char": 16335,
+      "end_char_exclusive": 16345,
+      "surface": "developers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0225",
+      "start_char": 16368,
+      "end_char_exclusive": 16393,
+      "surface": "cloud-native environments",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0226",
+      "start_char": 16396,
+      "end_char_exclusive": 16416,
+      "surface": "Preinstall Execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0227",
+      "start_char": 16435,
+      "end_char_exclusive": 16447,
+      "surface": "package.json",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0228",
+      "start_char": 16435,
+      "end_char_exclusive": 16452,
+      "surface": "package.json file",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0229",
+      "start_char": 16461,
+      "end_char_exclusive": 16471,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0230",
+      "start_char": 16708,
+      "end_char_exclusive": 16716,
+      "surface": "index.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0231",
+      "start_char": 16737,
+      "end_char_exclusive": 16745,
+      "surface": "execSync",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0232",
+      "start_char": 16863,
+      "end_char_exclusive": 16869,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0233",
+      "start_char": 17099,
+      "end_char_exclusive": 17105,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0234",
+      "start_char": 17327,
+      "end_char_exclusive": 17331,
+      "surface": "web3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0235",
+      "start_char": 17337,
+      "end_char_exclusive": 17341,
+      "surface": "defi",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0236",
+      "start_char": 17665,
+      "end_char_exclusive": 17686,
+      "surface": "pre-install execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0237",
+      "start_char": 17840,
+      "end_char_exclusive": 17853,
+      "surface": "index.js file",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0238",
+      "start_char": 17954,
+      "end_char_exclusive": 17961,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0239",
+      "start_char": 18060,
+      "end_char_exclusive": 18075,
+      "surface": "SSH credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0240",
+      "start_char": 18081,
+      "end_char_exclusive": 18100,
+      "surface": "wallet private keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0241",
+      "start_char": 18230,
+      "end_char_exclusive": 18243,
+      "surface": "Web3 projects",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0242",
+      "start_char": 18245,
+      "end_char_exclusive": 18263,
+      "surface": "CI/CD environments",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0243",
+      "start_char": 18320,
+      "end_char_exclusive": 18334,
+      "surface": "wallet secrets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0244",
+      "start_char": 18336,
+      "end_char_exclusive": 18352,
+      "surface": "mnemonic phrases",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0245",
+      "start_char": 18354,
+      "end_char_exclusive": 18364,
+      "surface": "API tokens",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0246",
+      "start_char": 18498,
+      "end_char_exclusive": 18505,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0247",
+      "start_char": 18613,
+      "end_char_exclusive": 18645,
+      "surface": "GitHub Codespaces infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0248",
+      "start_char": 18676,
+      "end_char_exclusive": 18688,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0249",
+      "start_char": 18839,
+      "end_char_exclusive": 18846,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0250",
+      "start_char": 19012,
+      "end_char_exclusive": 19020,
+      "surface": "Hostname",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0251",
+      "start_char": 19025,
+      "end_char_exclusive": 19033,
+      "surface": "Username",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0252",
+      "start_char": 19137,
+      "end_char_exclusive": 19149,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0253",
+      "start_char": 19260,
+      "end_char_exclusive": 19267,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0254",
+      "start_char": 19339,
+      "end_char_exclusive": 19371,
+      "surface": "cloud authentication credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0255",
+      "start_char": 19451,
+      "end_char_exclusive": 19466,
+      "surface": "ETH_PRIVATE_KEY",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0256",
+      "start_char": 19471,
+      "end_char_exclusive": 19489,
+      "surface": "SOLANA_PRIVATE_KEY",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0257",
+      "start_char": 19513,
+      "end_char_exclusive": 19522,
+      "surface": "NPM_TOKEN",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0258",
+      "start_char": 19544,
+      "end_char_exclusive": 19570,
+      "surface": "INFURA_KEY\n    ALCHEMY_KEY",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0259",
+      "start_char": 19643,
+      "end_char_exclusive": 19668,
+      "surface": "blockchain infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0260",
+      "start_char": 19696,
+      "end_char_exclusive": 19714,
+      "surface": "developer accounts",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0261",
+      "start_char": 19758,
+      "end_char_exclusive": 19765,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0262",
+      "start_char": 20056,
+      "end_char_exclusive": 20064,
+      "surface": "attacker",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0263",
+      "start_char": 20074,
+      "end_char_exclusive": 20090,
+      "surface": "embedded secrets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0264",
+      "start_char": 20092,
+      "end_char_exclusive": 20110,
+      "surface": "wallet credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0265",
+      "start_char": 20112,
+      "end_char_exclusive": 20120,
+      "surface": "RPC keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0266",
+      "start_char": 20154,
+      "end_char_exclusive": 20157,
+      "surface": "SSH",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0267",
+      "start_char": 20185,
+      "end_char_exclusive": 20192,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0268",
+      "start_char": 20214,
+      "end_char_exclusive": 20220,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0269",
+      "start_char": 20224,
+      "end_char_exclusive": 20227,
+      "surface": "ssh",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0270",
+      "start_char": 20258,
+      "end_char_exclusive": 20261,
+      "surface": "SSH",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0271",
+      "start_char": 20297,
+      "end_char_exclusive": 20300,
+      "surface": "SSH",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0272",
+      "start_char": 20348,
+      "end_char_exclusive": 20370,
+      "surface": "Developer workstations",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0273",
+      "start_char": 20394,
+      "end_char_exclusive": 20414,
+      "surface": "Cloud infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0274",
+      "start_char": 20627,
+      "end_char_exclusive": 20634,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0275",
+      "start_char": 20779,
+      "end_char_exclusive": 20794,
+      "surface": "mnemonic phrase",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0276",
+      "start_char": 20800,
+      "end_char_exclusive": 20807,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0277",
+      "start_char": 20842,
+      "end_char_exclusive": 20853,
+      "surface": "Private key",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0278",
+      "start_char": 21053,
+      "end_char_exclusive": 21070,
+      "surface": "Delayed Execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0279",
+      "start_char": 21108,
+      "end_char_exclusive": 21119,
+      "surface": "The malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0280",
+      "start_char": 21112,
+      "end_char_exclusive": 21119,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0281",
+      "start_char": 21131,
+      "end_char_exclusive": 21148,
+      "surface": "delayed execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0282",
+      "start_char": 21468,
+      "end_char_exclusive": 21475,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0283",
+      "start_char": 21623,
+      "end_char_exclusive": 21626,
+      "surface": "SSH",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0284",
+      "start_char": 21650,
+      "end_char_exclusive": 21657,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0285",
+      "start_char": 21725,
+      "end_char_exclusive": 21728,
+      "surface": "SSH",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0286",
+      "start_char": 21999,
+      "end_char_exclusive": 22002,
+      "surface": "ssh",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0287",
+      "start_char": 22101,
+      "end_char_exclusive": 22118,
+      "surface": "developer secrets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0288",
+      "start_char": 22120,
+      "end_char_exclusive": 22142,
+      "surface": "blockchain credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0289",
+      "start_char": 22148,
+      "end_char_exclusive": 22174,
+      "surface": "infrastructure access keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0290",
+      "start_char": 22219,
+      "end_char_exclusive": 22230,
+      "surface": "The malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0291",
+      "start_char": 22251,
+      "end_char_exclusive": 22256,
+      "surface": "HTTPS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0292",
+      "start_char": 22455,
+      "end_char_exclusive": 22460,
+      "surface": "HTTPS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0293",
+      "start_char": 22523,
+      "end_char_exclusive": 22544,
+      "surface": "exfiltration workflow",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0294",
+      "start_char": 22645,
+      "end_char_exclusive": 22670,
+      "surface": "cryptocurrency developers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0295",
+      "start_char": 22675,
+      "end_char_exclusive": 22707,
+      "surface": "Web3 infrastructure environments",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0296",
+      "start_char": 22710,
+      "end_char_exclusive": 22726,
+      "surface": "docker_hunter.py",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0297",
+      "start_char": 22742,
+      "end_char_exclusive": 22758,
+      "surface": "docker_hunter.py",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0298",
+      "start_char": 22781,
+      "end_char_exclusive": 22804,
+      "surface": "OSINT-style enumeration",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0299",
+      "start_char": 22808,
+      "end_char_exclusive": 22818,
+      "surface": "Docker Hub",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0300",
+      "start_char": 22838,
+      "end_char_exclusive": 22852,
+      "surface": "search queries",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0301",
+      "start_char": 23232,
+      "end_char_exclusive": 23246,
+      "surface": "threat hunting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0302",
+      "start_char": 23297,
+      "end_char_exclusive": 23308,
+      "surface": "moralis-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0303",
+      "start_char": 23405,
+      "end_char_exclusive": 23418,
+      "surface": "documentation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0304",
+      "start_char": 23437,
+      "end_char_exclusive": 23445,
+      "surface": "examples",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0305",
+      "start_char": 23583,
+      "end_char_exclusive": 23594,
+      "surface": "Key Finding",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0306",
+      "start_char": 23639,
+      "end_char_exclusive": 23653,
+      "surface": "postinstall.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0307",
+      "start_char": 23655,
+      "end_char_exclusive": 23663,
+      "surface": "Analysis",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0308",
+      "start_char": 23753,
+      "end_char_exclusive": 23764,
+      "surface": "Moralis SDK",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0309",
+      "start_char": 23778,
+      "end_char_exclusive": 23786,
+      "surface": "examples",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0310",
+      "start_char": 23918,
+      "end_char_exclusive": 23930,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0311",
+      "start_char": 23944,
+      "end_char_exclusive": 23961,
+      "surface": "root package.json",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0312",
+      "start_char": 23973,
+      "end_char_exclusive": 23987,
+      "surface": "postinstall.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0313",
+      "start_char": 24074,
+      "end_char_exclusive": 24082,
+      "surface": "examples",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0314",
+      "start_char": 24127,
+      "end_char_exclusive": 24136,
+      "surface": "README.md",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0315",
+      "start_char": 24175,
+      "end_char_exclusive": 24182,
+      "surface": "Moralis",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0316",
+      "start_char": 24175,
+      "end_char_exclusive": 24186,
+      "surface": "Moralis SDK",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0317",
+      "start_char": 24419,
+      "end_char_exclusive": 24422,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0318",
+      "start_char": 24473,
+      "end_char_exclusive": 24484,
+      "surface": "moralis-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0319",
+      "start_char": 25076,
+      "end_char_exclusive": 25079,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0320",
+      "start_char": 25116,
+      "end_char_exclusive": 25127,
+      "surface": "moralis-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0321",
+      "start_char": 25347,
+      "end_char_exclusive": 25355,
+      "surface": "campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0322",
+      "start_char": 25607,
+      "end_char_exclusive": 25619,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0323",
+      "start_char": 25743,
+      "end_char_exclusive": 25761,
+      "surface": "Obfuscated Payload",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0324",
+      "start_char": 25816,
+      "end_char_exclusive": 25830,
+      "surface": "postinstall.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0325",
+      "start_char": 26193,
+      "end_char_exclusive": 26217,
+      "surface": "automated security tools",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0326",
+      "start_char": 26220,
+      "end_char_exclusive": 26234,
+      "surface": "De-obfuscation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0327",
+      "start_char": 26263,
+      "end_char_exclusive": 26289,
+      "surface": "Python-based deobfuscation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0328",
+      "start_char": 26548,
+      "end_char_exclusive": 26559,
+      "surface": "Moralis SDK",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0329",
+      "start_char": 27049,
+      "end_char_exclusive": 27069,
+      "surface": "installation process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0330",
+      "start_char": 27142,
+      "end_char_exclusive": 27156,
+      "surface": "postinstall.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0331",
+      "start_char": 27166,
+      "end_char_exclusive": 27196,
+      "surface": "Conditional Payload Activation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0332",
+      "start_char": 27504,
+      "end_char_exclusive": 27516,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0333",
+      "start_char": 27599,
+      "end_char_exclusive": 27618,
+      "surface": "campaign management",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0334",
+      "start_char": 27682,
+      "end_char_exclusive": 27704,
+      "surface": "legitimate web service",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0335",
+      "start_char": 27841,
+      "end_char_exclusive": 27848,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0336",
+      "start_char": 27860,
+      "end_char_exclusive": 27878,
+      "surface": "PowerShell process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0337",
+      "start_char": 27984,
+      "end_char_exclusive": 27994,
+      "surface": "PowerShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0338",
+      "start_char": 28011,
+      "end_char_exclusive": 28029,
+      "surface": "Base64-encoded URL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0339",
+      "start_char": 28192,
+      "end_char_exclusive": 28202,
+      "surface": "PowerShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0340",
+      "start_char": 28249,
+      "end_char_exclusive": 28266,
+      "surface": "Invoke-Expression",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0341",
+      "start_char": 28409,
+      "end_char_exclusive": 28421,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0342",
+      "start_char": 28519,
+      "end_char_exclusive": 28529,
+      "surface": "PowerShell",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0343",
+      "start_char": 28559,
+      "end_char_exclusive": 28566,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0344",
+      "start_char": 28609,
+      "end_char_exclusive": 28633,
+      "surface": "trusted system utilities",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0345",
+      "start_char": 28679,
+      "end_char_exclusive": 28686,
+      "surface": "Pastefy",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0346",
+      "start_char": 28741,
+      "end_char_exclusive": 28773,
+      "surface": "https://pastefy.app/RhPBKGli/raw",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0347",
+      "start_char": 29077,
+      "end_char_exclusive": 29084,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0348",
+      "start_char": 29165,
+      "end_char_exclusive": 29192,
+      "surface": "PowerShell-based downloader",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0349",
+      "start_char": 29243,
+      "end_char_exclusive": 29261,
+      "surface": "Base64-encoded URL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0350",
+      "start_char": 29275,
+      "end_char_exclusive": 29290,
+      "surface": "report_logs.bat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0351",
+      "start_char": 29374,
+      "end_char_exclusive": 29381,
+      "surface": "cmd.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0352",
+      "start_char": 29387,
+      "end_char_exclusive": 29404,
+      "surface": "execution process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0353",
+      "start_char": 29415,
+      "end_char_exclusive": 29440,
+      "surface": "hidden process parameters",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0354",
+      "start_char": 29486,
+      "end_char_exclusive": 29496,
+      "surface": "batch file",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0355",
+      "start_char": 29611,
+      "end_char_exclusive": 29617,
+      "surface": "GitHub",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0356",
+      "start_char": 29641,
+      "end_char_exclusive": 29659,
+      "surface": "Base64-encoded URL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0357",
+      "start_char": 29671,
+      "end_char_exclusive": 29684,
+      "surface": "GitHub-hosted",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0358",
+      "start_char": 29704,
+      "end_char_exclusive": 29714,
+      "surface": "batch file",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0359",
+      "start_char": 29721,
+      "end_char_exclusive": 29739,
+      "surface": "crypted_307378.bat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0360",
+      "start_char": 29855,
+      "end_char_exclusive": 29876,
+      "surface": "PowerShell downloader",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0361",
+      "start_char": 29891,
+      "end_char_exclusive": 29903,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0362",
+      "start_char": 30018,
+      "end_char_exclusive": 30031,
+      "surface": "GitHub-hosted",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0363",
+      "start_char": 30018,
+      "end_char_exclusive": 30035,
+      "surface": "GitHub-hosted URL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0364",
+      "start_char": 30090,
+      "end_char_exclusive": 30109,
+      "surface": "final-stage payload",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0365",
+      "start_char": 30215,
+      "end_char_exclusive": 30227,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0366",
+      "start_char": 30244,
+      "end_char_exclusive": 30255,
+      "surface": "npm package",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0367",
+      "start_char": 30297,
+      "end_char_exclusive": 30305,
+      "surface": "attacker",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0368",
+      "start_char": 30507,
+      "end_char_exclusive": 30518,
+      "surface": "npm package",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0369",
+      "start_char": 30647,
+      "end_char_exclusive": 30659,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0370",
+      "start_char": 30675,
+      "end_char_exclusive": 30746,
+      "surface": "Cluster C: Blockchain-Based Typosquatting Malware Distribution Campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0371",
+      "start_char": 30943,
+      "end_char_exclusive": 30949,
+      "surface": "ganach",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0372",
+      "start_char": 30954,
+      "end_char_exclusive": 30961,
+      "surface": "solidty",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0373",
+      "start_char": 30966,
+      "end_char_exclusive": 30976,
+      "surface": "stelar-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0374",
+      "start_char": 31555,
+      "end_char_exclusive": 31573,
+      "surface": "publisher accounts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0375",
+      "start_char": 31763,
+      "end_char_exclusive": 31786,
+      "surface": "malicious npm campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0376",
+      "start_char": 31793,
+      "end_char_exclusive": 31806,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0377",
+      "start_char": 31814,
+      "end_char_exclusive": 31833,
+      "surface": "disposable accounts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0378",
+      "start_char": 31999,
+      "end_char_exclusive": 32012,
+      "surface": "Node.js files",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0379",
+      "start_char": 32402,
+      "end_char_exclusive": 32414,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0380",
+      "start_char": 32453,
+      "end_char_exclusive": 32471,
+      "surface": "malicious packages",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0381",
+      "start_char": 32503,
+      "end_char_exclusive": 32521,
+      "surface": "infection workflow",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0382",
+      "start_char": 32611,
+      "end_char_exclusive": 32627,
+      "surface": "code obfuscation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0383",
+      "start_char": 32838,
+      "end_char_exclusive": 32852,
+      "surface": "execution flow",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0384",
+      "start_char": 32949,
+      "end_char_exclusive": 32962,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0385",
+      "start_char": 33150,
+      "end_char_exclusive": 33185,
+      "surface": "Python-based deobfuscation workflow",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0386",
+      "start_char": 33482,
+      "end_char_exclusive": 33511,
+      "surface": "Blockchain-based C2 Retrieval",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0387",
+      "start_char": 33538,
+      "end_char_exclusive": 33546,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0388",
+      "start_char": 33577,
+      "end_char_exclusive": 33591,
+      "surface": "smart contract",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0389",
+      "start_char": 33608,
+      "end_char_exclusive": 33616,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0390",
+      "start_char": 34118,
+      "end_char_exclusive": 34129,
+      "surface": "remote file",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0391",
+      "start_char": 34147,
+      "end_char_exclusive": 34150,
+      "surface": "URL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0392",
+      "start_char": 34295,
+      "end_char_exclusive": 34328,
+      "surface": "platform-specific binary filename",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0393",
+      "start_char": 34404,
+      "end_char_exclusive": 34410,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0394",
+      "start_char": 34674,
+      "end_char_exclusive": 34680,
+      "surface": "script",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0395",
+      "start_char": 34693,
+      "end_char_exclusive": 34707,
+      "surface": "remote address",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0396",
+      "start_char": 34755,
+      "end_char_exclusive": 34785,
+      "surface": "platform-specific download URL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0397",
+      "start_char": 34819,
+      "end_char_exclusive": 34825,
+      "surface": "binary",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0398",
+      "start_char": 34895,
+      "end_char_exclusive": 34901,
+      "surface": "binary",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0399",
+      "start_char": 34907,
+      "end_char_exclusive": 34934,
+      "surface": "detached background process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0400",
+      "start_char": 34941,
+      "end_char_exclusive": 34948,
+      "surface": "spawn()",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0401",
+      "start_char": 34973,
+      "end_char_exclusive": 34978,
+      "surface": "stdio",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0402",
+      "start_char": 35252,
+      "end_char_exclusive": 35258,
+      "surface": "script",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0403",
+      "start_char": 35458,
+      "end_char_exclusive": 35464,
+      "surface": "script",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0404",
+      "start_char": 35482,
+      "end_char_exclusive": 35489,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0405",
+      "start_char": 35605,
+      "end_char_exclusive": 35611,
+      "surface": "script",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0406",
+      "start_char": 35780,
+      "end_char_exclusive": 35787,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0407",
+      "start_char": 35973,
+      "end_char_exclusive": 35985,
+      "surface": "node-win.exe",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0408",
+      "start_char": 35987,
+      "end_char_exclusive": 35997,
+      "surface": "node-linux",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0409",
+      "start_char": 36003,
+      "end_char_exclusive": 36013,
+      "surface": "node-macos",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0410",
+      "start_char": 36090,
+      "end_char_exclusive": 36104,
+      "surface": "remote service",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0411",
+      "start_char": 36259,
+      "end_char_exclusive": 36278,
+      "surface": "final-stage malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0412",
+      "start_char": 36544,
+      "end_char_exclusive": 36620,
+      "surface": "Cluster D: Ethereum Credential Harvesting and On-Chain Exfiltration Campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0413",
+      "start_char": 36626,
+      "end_char_exclusive": 36634,
+      "surface": "npm user",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0414",
+      "start_char": 36635,
+      "end_char_exclusive": 36644,
+      "surface": "ethcompat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0415",
+      "start_char": 36679,
+      "end_char_exclusive": 36699,
+      "surface": "hardhat-deploy-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0416",
+      "start_char": 36701,
+      "end_char_exclusive": 36719,
+      "surface": "web3-deploy-helper",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0417",
+      "start_char": 36721,
+      "end_char_exclusive": 36734,
+      "surface": "defi-sdk-core",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0418",
+      "start_char": 36736,
+      "end_char_exclusive": 36749,
+      "surface": "ethers-compat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0419",
+      "start_char": 36755,
+      "end_char_exclusive": 36773,
+      "surface": "ethereum-dev-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0420",
+      "start_char": 36801,
+      "end_char_exclusive": 36809,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0421",
+      "start_char": 37002,
+      "end_char_exclusive": 37034,
+      "surface": "coordinated publication campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0422",
+      "start_char": 37105,
+      "end_char_exclusive": 37119,
+      "surface": "postinstall.js",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0423",
+      "start_char": 37274,
+      "end_char_exclusive": 37302,
+      "surface": "package installation process",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0424",
+      "start_char": 37413,
+      "end_char_exclusive": 37434,
+      "surface": "postinstall.js script",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0425",
+      "start_char": 37468,
+      "end_char_exclusive": 37488,
+      "surface": "package installation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0426",
+      "start_char": 37883,
+      "end_char_exclusive": 37893,
+      "surface": ".env files",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0427",
+      "start_char": 37895,
+      "end_char_exclusive": 37922,
+      "surface": "Hardhat configuration files",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0428",
+      "start_char": 37928,
+      "end_char_exclusive": 37949,
+      "surface": "environment variables",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0429",
+      "start_char": 37955,
+      "end_char_exclusive": 37962,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0430",
+      "start_char": 37984,
+      "end_char_exclusive": 38005,
+      "surface": "Ethereum private keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0431",
+      "start_char": 38007,
+      "end_char_exclusive": 38022,
+      "surface": "deployment keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0432",
+      "start_char": 38024,
+      "end_char_exclusive": 38036,
+      "surface": "signing keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0433",
+      "start_char": 38038,
+      "end_char_exclusive": 38056,
+      "surface": "wallet credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0434",
+      "start_char": 38058,
+      "end_char_exclusive": 38074,
+      "surface": "mnemonic phrases",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0435",
+      "start_char": 38076,
+      "end_char_exclusive": 38088,
+      "surface": "seed phrases",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0436",
+      "start_char": 38148,
+      "end_char_exclusive": 38177,
+      "surface": "Web3 development environments",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0437",
+      "start_char": 38399,
+      "end_char_exclusive": 38406,
+      "surface": "SHA-256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0438",
+      "start_char": 38598,
+      "end_char_exclusive": 38605,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0439",
+      "start_char": 38768,
+      "end_char_exclusive": 38810,
+      "surface": "0xCBbecC5E5Eb88582e6305cF6ab688f03e02Ce16f",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0440",
+      "start_char": 38853,
+      "end_char_exclusive": 38885,
+      "surface": "public blockchain infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0441",
+      "start_char": 38917,
+      "end_char_exclusive": 38935,
+      "surface": "Wallet Credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0442",
+      "start_char": 38982,
+      "end_char_exclusive": 38989,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0443",
+      "start_char": 39124,
+      "end_char_exclusive": 39130,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0444",
+      "start_char": 39203,
+      "end_char_exclusive": 39209,
+      "surface": "victim",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0445",
+      "start_char": 39280,
+      "end_char_exclusive": 39301,
+      "surface": "sensitive credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0446",
+      "start_char": 39440,
+      "end_char_exclusive": 39452,
+      "surface": "threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0447",
+      "start_char": 39487,
+      "end_char_exclusive": 39508,
+      "surface": "source code artifacts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0448",
+      "start_char": 39525,
+      "end_char_exclusive": 39543,
+      "surface": "developer accounts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0449",
+      "start_char": 39685,
+      "end_char_exclusive": 39703,
+      "surface": "publisher accounts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0450",
+      "start_char": 39818,
+      "end_char_exclusive": 39859,
+      "surface": "malicious software supply chain campaigns",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0451",
+      "start_char": 40607,
+      "end_char_exclusive": 40653,
+      "surface": "financially motivated cybercriminal operations",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0452",
+      "start_char": 40723,
+      "end_char_exclusive": 40731,
+      "surface": "campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0453",
+      "start_char": 40860,
+      "end_char_exclusive": 40866,
+      "surface": "GitHub",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0454",
+      "start_char": 40868,
+      "end_char_exclusive": 40875,
+      "surface": "Pastefy",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0455",
+      "start_char": 40877,
+      "end_char_exclusive": 40884,
+      "surface": "YouTube",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0456",
+      "start_char": 40886,
+      "end_char_exclusive": 40903,
+      "surface": "GitHub Codespaces",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0457",
+      "start_char": 40905,
+      "end_char_exclusive": 40937,
+      "surface": "public blockchain infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0458",
+      "start_char": 40943,
+      "end_char_exclusive": 40970,
+      "surface": "open Ethereum RPC providers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0459",
+      "start_char": 41582,
+      "end_char_exclusive": 41607,
+      "surface": "encrypted credential data",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0460",
+      "start_char": 41730,
+      "end_char_exclusive": 41743,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0461",
+      "start_char": 41904,
+      "end_char_exclusive": 41940,
+      "surface": "traditional credential theft malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0462",
+      "start_char": 41960,
+      "end_char_exclusive": 41974,
+      "surface": "web-based APIs",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0463",
+      "start_char": 41976,
+      "end_char_exclusive": 41999,
+      "surface": "cloud storage platforms",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0464",
+      "start_char": 42001,
+      "end_char_exclusive": 42019,
+      "surface": "messaging services",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0465",
+      "start_char": 42024,
+      "end_char_exclusive": 42068,
+      "surface": "dedicated command-and-control infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0466",
+      "start_char": 42073,
+      "end_char_exclusive": 42090,
+      "surface": "data exfiltration",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0467",
+      "start_char": 42096,
+      "end_char_exclusive": 42113,
+      "surface": "observed campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0468",
+      "start_char": 42138,
+      "end_char_exclusive": 42157,
+      "surface": "blockchain networks",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0469",
+      "start_char": 42423,
+      "end_char_exclusive": 42455,
+      "surface": "cryptocurrency-focused targeting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0470",
+      "start_char": 42457,
+      "end_char_exclusive": 42487,
+      "surface": "credential theft functionality",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0471",
+      "start_char": 42489,
+      "end_char_exclusive": 42517,
+      "surface": "multi-stage malware delivery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0472",
+      "start_char": 42519,
+      "end_char_exclusive": 42564,
+      "surface": "blockchain-assisted infrastructure management",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0473",
+      "start_char": 42566,
+      "end_char_exclusive": 42598,
+      "surface": "on-chain credential exfiltration",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0474",
+      "start_char": 42600,
+      "end_char_exclusive": 42626,
+      "surface": "extensive code obfuscation",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0475",
+      "start_char": 42632,
+      "end_char_exclusive": 42670,
+      "surface": "Russian-language development artifacts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0476",
+      "start_char": 42682,
+      "end_char_exclusive": 42716,
+      "surface": "financially motivated threat actor",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0477",
+      "start_char": 43094,
+      "end_char_exclusive": 43159,
+      "surface": "large-scale cryptocurrency-focused software supply chain campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0478",
+      "start_char": 43106,
+      "end_char_exclusive": 43159,
+      "surface": "cryptocurrency-focused software supply chain campaign",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0479",
+      "start_char": 43209,
+      "end_char_exclusive": 43221,
+      "surface": "npm packages",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0480",
+      "start_char": 43232,
+      "end_char_exclusive": 43253,
+      "surface": "blockchain developers",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0481",
+      "start_char": 43255,
+      "end_char_exclusive": 43268,
+      "surface": "Web3 projects",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0482",
+      "start_char": 43270,
+      "end_char_exclusive": 43299,
+      "surface": "cryptocurrency infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0483",
+      "start_char": 43305,
+      "end_char_exclusive": 43342,
+      "surface": "cloud-native development environments",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0484",
+      "start_char": 43415,
+      "end_char_exclusive": 43437,
+      "surface": "operational techniques",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0485",
+      "start_char": 43538,
+      "end_char_exclusive": 43559,
+      "surface": "sensitive credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0486",
+      "start_char": 43736,
+      "end_char_exclusive": 43762,
+      "surface": "mnemonic phrase harvesting",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0487",
+      "start_char": 43764,
+      "end_char_exclusive": 43777,
+      "surface": "SSH key theft",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0488",
+      "start_char": 43779,
+      "end_char_exclusive": 43810,
+      "surface": "environment variable collection",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0489",
+      "start_char": 43812,
+      "end_char_exclusive": 43836,
+      "surface": "sensitive file discovery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0490",
+      "start_char": 43838,
+      "end_char_exclusive": 43866,
+      "surface": "multi-stage malware delivery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0491",
+      "start_char": 43911,
+      "end_char_exclusive": 43935,
+      "surface": "remote payload execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0492",
+      "start_char": 43941,
+      "end_char_exclusive": 43977,
+      "surface": "encrypted on-chain data exfiltration",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0493",
+      "start_char": 44046,
+      "end_char_exclusive": 44075,
+      "surface": "Web3 development environments",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0494",
+      "start_char": 44087,
+      "end_char_exclusive": 44099,
+      "surface": "private keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0495",
+      "start_char": 44101,
+      "end_char_exclusive": 44119,
+      "surface": "wallet credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0496",
+      "start_char": 44121,
+      "end_char_exclusive": 44136,
+      "surface": "deployment keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0497",
+      "start_char": 44138,
+      "end_char_exclusive": 44165,
+      "surface": "cloud authentication tokens",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0498",
+      "start_char": 44167,
+      "end_char_exclusive": 44175,
+      "surface": "API keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0499",
+      "start_char": 44181,
+      "end_char_exclusive": 44194,
+      "surface": "CI/CD secrets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0500",
+      "start_char": 44486,
+      "end_char_exclusive": 44507,
+      "surface": "development utilities",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0501",
+      "start_char": 44558,
+      "end_char_exclusive": 44561,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0502",
+      "start_char": 44567,
+      "end_char_exclusive": 44576,
+      "surface": "ethcompat",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0503",
+      "start_char": 44592,
+      "end_char_exclusive": 44627,
+      "surface": "malicious post-installation scripts",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0504",
+      "start_char": 44639,
+      "end_char_exclusive": 44665,
+      "surface": "cryptocurrency credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0505",
+      "start_char": 44701,
+      "end_char_exclusive": 44709,
+      "surface": "Ethereum",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0506",
+      "start_char": 44896,
+      "end_char_exclusive": 44918,
+      "surface": "malicious dependencies",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0507",
+      "start_char": 45001,
+      "end_char_exclusive": 45014,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0508",
+      "start_char": 45221,
+      "end_char_exclusive": 45253,
+      "surface": "sophisticated evasion techniques",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0509",
+      "start_char": 45255,
+      "end_char_exclusive": 45283,
+      "surface": "trusted third-party services",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0510",
+      "start_char": 45285,
+      "end_char_exclusive": 45313,
+      "surface": "decentralized infrastructure",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0511",
+      "start_char": 45558,
+      "end_char_exclusive": 45570,
+      "surface": "Technique ID",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0512",
+      "start_char": 45719,
+      "end_char_exclusive": 45722,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0513",
+      "start_char": 45763,
+      "end_char_exclusive": 45772,
+      "surface": "Execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0514",
+      "start_char": 45785,
+      "end_char_exclusive": 45799,
+      "surface": "User Execution",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0515",
+      "start_char": 45801,
+      "end_char_exclusive": 45815,
+      "surface": "Malicious File",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0516",
+      "start_char": 45843,
+      "end_char_exclusive": 45846,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0517",
+      "start_char": 45880,
+      "end_char_exclusive": 45887,
+      "surface": "Stealth",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0518",
+      "start_char": 45900,
+      "end_char_exclusive": 45912,
+      "surface": "Masquerading",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0519",
+      "start_char": 45972,
+      "end_char_exclusive": 45978,
+      "surface": "Ganach",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0520",
+      "start_char": 45973,
+      "end_char_exclusive": 45978,
+      "surface": "anach",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0521",
+      "start_char": 45980,
+      "end_char_exclusive": 45987,
+      "surface": "Solidty",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0522",
+      "start_char": 45989,
+      "end_char_exclusive": 45999,
+      "surface": "Stelar-sdk",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0523",
+      "start_char": 46001,
+      "end_char_exclusive": 46011,
+      "surface": "ethers-jss",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0524",
+      "start_char": 46013,
+      "end_char_exclusive": 46034,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0525",
+      "start_char": 46035,
+      "end_char_exclusive": 46044,
+      "surface": "Discovery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0526",
+      "start_char": 46053,
+      "end_char_exclusive": 46070,
+      "surface": "Account Discovery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0527",
+      "start_char": 46086,
+      "end_char_exclusive": 46094,
+      "surface": "username",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0528",
+      "start_char": 46099,
+      "end_char_exclusive": 46118,
+      "surface": "account information",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0529",
+      "start_char": 46119,
+      "end_char_exclusive": 46128,
+      "surface": "Discovery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0530",
+      "start_char": 46137,
+      "end_char_exclusive": 46155,
+      "surface": "Software Discovery",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0531",
+      "start_char": 46531,
+      "end_char_exclusive": 46540,
+      "surface": "NPM_TOKEN",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0532",
+      "start_char": 46556,
+      "end_char_exclusive": 46559,
+      "surface": "AWS",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0533",
+      "start_char": 46566,
+      "end_char_exclusive": 46577,
+      "surface": "Infura keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0534",
+      "start_char": 46579,
+      "end_char_exclusive": 46591,
+      "surface": "Alchemy keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0535",
+      "start_char": 46592,
+      "end_char_exclusive": 46611,
+      "surface": "Command and Control",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0536",
+      "start_char": 46703,
+      "end_char_exclusive": 46722,
+      "surface": "Command and Control",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0537",
+      "start_char": 46850,
+      "end_char_exclusive": 46858,
+      "surface": "SSH keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0538",
+      "start_char": 47218,
+      "end_char_exclusive": 47222,
+      "surface": "SHA1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0539",
+      "start_char": 47224,
+      "end_char_exclusive": 47245,
+      "surface": "coinbase-wallet-utils",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0540",
+      "start_char": 47332,
+      "end_char_exclusive": 47338,
+      "surface": "SHA256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0541",
+      "start_char": 47424,
+      "end_char_exclusive": 47428,
+      "surface": "SHA1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0542",
+      "start_char": 47535,
+      "end_char_exclusive": 47541,
+      "surface": "SHA256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0543",
+      "start_char": 47624,
+      "end_char_exclusive": 47628,
+      "surface": "SHA1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0544",
+      "start_char": 47630,
+      "end_char_exclusive": 47636,
+      "surface": "ganach",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0545",
+      "start_char": 47731,
+      "end_char_exclusive": 47737,
+      "surface": "ganach",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0546",
+      "start_char": 47800,
+      "end_char_exclusive": 47804,
+      "surface": "SHA1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0547",
+      "start_char": 47980,
+      "end_char_exclusive": 47984,
+      "surface": "SHA1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0548",
+      "start_char": 48150,
+      "end_char_exclusive": 48169,
+      "surface": "Payload Hosting URL",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0549",
+      "start_char": 48429,
+      "end_char_exclusive": 48436,
+      "surface": "malware",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0550",
+      "start_char": 48818,
+      "end_char_exclusive": 48824,
+      "surface": "SHA256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0551",
+      "start_char": 48934,
+      "end_char_exclusive": 48940,
+      "surface": "SHA256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0552",
+      "start_char": 49048,
+      "end_char_exclusive": 49054,
+      "surface": "SHA256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0553",
+      "start_char": 49157,
+      "end_char_exclusive": 49163,
+      "surface": "SHA256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0554",
+      "start_char": 49266,
+      "end_char_exclusive": 49272,
+      "surface": "SHA256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0555",
+      "start_char": 49473,
+      "end_char_exclusive": 49489,
+      "surface": "Cyfirma Research",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0556",
+      "start_char": 49542,
+      "end_char_exclusive": 49546,
+      "surface": "url1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0557",
+      "start_char": 49595,
+      "end_char_exclusive": 49609,
+      "surface": "193.233.201.21",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0558",
+      "start_char": 49655,
+      "end_char_exclusive": 49664,
+      "surface": "eth_addr1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0559",
+      "start_char": 49668,
+      "end_char_exclusive": 49710,
+      "surface": "0xa1b40044EBc2794f207D45143Bd82a1B86156c6b",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0560",
+      "start_char": 49713,
+      "end_char_exclusive": 49722,
+      "surface": "eth_addr2",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0561",
+      "start_char": 49726,
+      "end_char_exclusive": 49768,
+      "surface": "0x52221c293a21D8CA7AFD01Ac6bFAC7175D590A84",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0562",
+      "start_char": 49771,
+      "end_char_exclusive": 49780,
+      "surface": "eth_addr3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0563",
+      "start_char": 49784,
+      "end_char_exclusive": 49826,
+      "surface": "0xCBbecC5E5Eb88582e6305cF6ab688f03e02Ce16f",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0564",
+      "start_char": 49831,
+      "end_char_exclusive": 49835,
+      "surface": "SHA1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0565",
+      "start_char": 49840,
+      "end_char_exclusive": 49846,
+      "surface": "sha1_1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0566",
+      "start_char": 49893,
+      "end_char_exclusive": 49899,
+      "surface": "sha1_2",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0567",
+      "start_char": 49946,
+      "end_char_exclusive": 49952,
+      "surface": "sha1_3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0568",
+      "start_char": 49999,
+      "end_char_exclusive": 50005,
+      "surface": "sha1_4",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0569",
+      "start_char": 50009,
+      "end_char_exclusive": 50049,
+      "surface": "fcc8a542aad41e758cf6c18571048890be53808e",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0570",
+      "start_char": 50052,
+      "end_char_exclusive": 50058,
+      "surface": "sha1_5",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0571",
+      "start_char": 50105,
+      "end_char_exclusive": 50111,
+      "surface": "sha1_6",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0572",
+      "start_char": 50115,
+      "end_char_exclusive": 50155,
+      "surface": "e1bdcd1a7157f7d047a88ab4573723fe1e861951",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0573",
+      "start_char": 50160,
+      "end_char_exclusive": 50166,
+      "surface": "SHA256",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0574",
+      "start_char": 50171,
+      "end_char_exclusive": 50179,
+      "surface": "sha256_1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0575",
+      "start_char": 50250,
+      "end_char_exclusive": 50258,
+      "surface": "sha256_2",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0576",
+      "start_char": 50329,
+      "end_char_exclusive": 50337,
+      "surface": "sha256_3",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0577",
+      "start_char": 50487,
+      "end_char_exclusive": 50495,
+      "surface": "sha256_5",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0578",
+      "start_char": 50499,
+      "end_char_exclusive": 50563,
+      "surface": "e848d73a68e4e8aea00a6257552b5872907dfaf7cce3d94636d7e59d286edeab",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0579",
+      "start_char": 50566,
+      "end_char_exclusive": 50574,
+      "surface": "sha256_6",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0580",
+      "start_char": 50645,
+      "end_char_exclusive": 50653,
+      "surface": "sha256_7",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0581",
+      "start_char": 50724,
+      "end_char_exclusive": 50732,
+      "surface": "sha256_8",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0582",
+      "start_char": 50803,
+      "end_char_exclusive": 50811,
+      "surface": "sha256_9",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0583",
+      "start_char": 50815,
+      "end_char_exclusive": 50879,
+      "surface": "bab96257018df49ace8fe8adfadc74cf8327fcf9a9dc8a3a7c9ac8e18881df5f",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0584",
+      "start_char": 50882,
+      "end_char_exclusive": 50891,
+      "surface": "sha256_10",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0585",
+      "start_char": 50962,
+      "end_char_exclusive": 50971,
+      "surface": "sha256_11",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0586",
+      "start_char": 50975,
+      "end_char_exclusive": 51039,
+      "surface": "feabf10c8a9ba2775bb0f7f9d0b20203112b7df8e6d333a44d5a11eae0e38e86",
+      "proposal_source": "GLINER",
+      "decision": "PRESENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0587",
+      "start_char": 51081,
+      "end_char_exclusive": 51088,
+      "surface": "sha256_",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0588",
+      "start_char": 51095,
+      "end_char_exclusive": 51099,
+      "surface": "url1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0589",
+      "start_char": 51104,
+      "end_char_exclusive": 51107,
+      "surface": "ip1",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0590",
+      "start_char": 51120,
+      "end_char_exclusive": 51128,
+      "surface": "eth_addr",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0591",
+      "start_char": 51190,
+      "end_char_exclusive": 51202,
+      "surface": "npm packages",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0592",
+      "start_char": 51215,
+      "end_char_exclusive": 51244,
+      "surface": "software supply chain attacks",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0593",
+      "start_char": 51255,
+      "end_char_exclusive": 51290,
+      "surface": "blockchain development environments",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0594",
+      "start_char": 51292,
+      "end_char_exclusive": 51320,
+      "surface": "organizations and developers",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0595",
+      "start_char": 51630,
+      "end_char_exclusive": 51633,
+      "surface": "npm",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0596",
+      "start_char": 51943,
+      "end_char_exclusive": 51955,
+      "surface": "private keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0597",
+      "start_char": 51957,
+      "end_char_exclusive": 51969,
+      "surface": "seed phrases",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0598",
+      "start_char": 51971,
+      "end_char_exclusive": 51981,
+      "surface": "API tokens",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0599",
+      "start_char": 51986,
+      "end_char_exclusive": 52003,
+      "surface": "cloud credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0600",
+      "start_char": 51992,
+      "end_char_exclusive": 52003,
+      "surface": "credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0601",
+      "start_char": 52007,
+      "end_char_exclusive": 52022,
+      "surface": "plaintext files",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0602",
+      "start_char": 52036,
+      "end_char_exclusive": 52073,
+      "surface": "dedicated secret management solutions",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0603",
+      "start_char": 52138,
+      "end_char_exclusive": 52149,
+      "surface": "credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0604",
+      "start_char": 52224,
+      "end_char_exclusive": 52239,
+      "surface": "CI/CD Pipelines",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0605",
+      "start_char": 52325,
+      "end_char_exclusive": 52338,
+      "surface": "EDR solutions",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0606",
+      "start_char": 52437,
+      "end_char_exclusive": 52452,
+      "surface": "sensitive files",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0607",
+      "start_char": 52454,
+      "end_char_exclusive": 52462,
+      "surface": "SSH keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0608",
+      "start_char": 52554,
+      "end_char_exclusive": 52599,
+      "surface": "Software Composition Analysis (SCA) solutions",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0609",
+      "start_char": 52945,
+      "end_char_exclusive": 52957,
+      "surface": "wallet files",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0610",
+      "start_char": 52959,
+      "end_char_exclusive": 52967,
+      "surface": "SSH keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0611",
+      "start_char": 52969,
+      "end_char_exclusive": 52990,
+      "surface": "environment variables",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0612",
+      "start_char": 53098,
+      "end_char_exclusive": 53127,
+      "surface": "software supply chain threats",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0613",
+      "start_char": 53129,
+      "end_char_exclusive": 53153,
+      "surface": "typosquatting techniques",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0614",
+      "start_char": 53159,
+      "end_char_exclusive": 53181,
+      "surface": "malicious npm packages",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0615",
+      "start_char": 53381,
+      "end_char_exclusive": 53399,
+      "surface": "malicious packages",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0616",
+      "start_char": 53463,
+      "end_char_exclusive": 53474,
+      "surface": "credentials",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0617",
+      "start_char": 53476,
+      "end_char_exclusive": 53490,
+      "surface": "wallet secrets",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0618",
+      "start_char": 53492,
+      "end_char_exclusive": 53500,
+      "surface": "SSH keys",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0619",
+      "start_char": 53502,
+      "end_char_exclusive": 53512,
+      "surface": "API tokens",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0620",
+      "start_char": 53518,
+      "end_char_exclusive": 53547,
+      "surface": "cloud authentication material",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0621",
+      "start_char": 53574,
+      "end_char_exclusive": 53589,
+      "surface": "CI/CD pipelines",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0622",
+      "start_char": 53631,
+      "end_char_exclusive": 53655,
+      "surface": "post-compromise activity",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0623",
+      "start_char": 53730,
+      "end_char_exclusive": 53750,
+      "surface": "package repositories",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0624",
+      "start_char": 53782,
+      "end_char_exclusive": 53795,
+      "surface": "threat actors",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0625",
+      "start_char": 53797,
+      "end_char_exclusive": 53810,
+      "surface": "Organizations",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0626",
+      "start_char": 53847,
+      "end_char_exclusive": 53864,
+      "surface": "Web3 environments",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0627",
+      "start_char": 54017,
+      "end_char_exclusive": 54024,
+      "surface": "cyfirma",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0628",
+      "start_char": 54045,
+      "end_char_exclusive": 54053,
+      "surface": "Facebook",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    },
+    {
+      "candidate_id": "G22-MC0629",
+      "start_char": 54054,
+      "end_char_exclusive": 54061,
+      "surface": "Twitter",
+      "proposal_source": "GLINER",
+      "decision": "ABSENT",
+      "notes": ""
+    }
+  ],
+  "new_mention_proposals": [
+    {
+      "start_char": 544,
+      "end_char_exclusive": 565,
+      "surface": "blockchain developers",
+      "proposal_local_id": "N001"
+    },
+    {
+      "start_char": 567,
+      "end_char_exclusive": 580,
+      "surface": "Web3 projects",
+      "proposal_local_id": "N002"
+    },
+    {
+      "start_char": 582,
+      "end_char_exclusive": 613,
+      "surface": "cryptocurrency wallet operators",
+      "proposal_local_id": "N003"
+    },
+    {
+      "start_char": 1272,
+      "end_char_exclusive": 1275,
+      "surface": "npm",
+      "proposal_local_id": "N004"
+    },
+    {
+      "start_char": 1497,
+      "end_char_exclusive": 1512,
+      "surface": "Web3 developers",
+      "proposal_local_id": "N005"
+    },
+    {
+      "start_char": 1782,
+      "end_char_exclusive": 1785,
+      "surface": "npm",
+      "proposal_local_id": "N006"
+    },
+    {
+      "start_char": 2490,
+      "end_char_exclusive": 2515,
+      "surface": "cryptocurrency developers",
+      "proposal_local_id": "N007"
+    },
+    {
+      "start_char": 4017,
+      "end_char_exclusive": 4065,
+      "surface": "cryptocurrency and Web3 development environments",
+      "proposal_local_id": "N008"
+    },
+    {
+      "start_char": 4565,
+      "end_char_exclusive": 4568,
+      "surface": "npm",
+      "proposal_local_id": "N009"
+    },
+    {
+      "start_char": 5482,
+      "end_char_exclusive": 5507,
+      "surface": "cryptocurrency developers",
+      "proposal_local_id": "N010"
+    },
+    {
+      "start_char": 6103,
+      "end_char_exclusive": 6114,
+      "surface": "moralis-sdk",
+      "proposal_local_id": "N011"
+    },
+    {
+      "start_char": 6328,
+      "end_char_exclusive": 6339,
+      "surface": "postinstall",
+      "proposal_local_id": "N012"
+    },
+    {
+      "start_char": 6367,
+      "end_char_exclusive": 6387,
+      "surface": "hardhat-deploy-utils",
+      "proposal_local_id": "N013"
+    },
+    {
+      "start_char": 6416,
+      "end_char_exclusive": 6427,
+      "surface": "postinstall",
+      "proposal_local_id": "N014"
+    },
+    {
+      "start_char": 6494,
+      "end_char_exclusive": 6505,
+      "surface": "postinstall",
+      "proposal_local_id": "N015"
+    },
+    {
+      "start_char": 6525,
+      "end_char_exclusive": 6538,
+      "surface": "defi-sdk-core",
+      "proposal_local_id": "N016"
+    },
+    {
+      "start_char": 6567,
+      "end_char_exclusive": 6578,
+      "surface": "postinstall",
+      "proposal_local_id": "N017"
+    },
+    {
+      "start_char": 6598,
+      "end_char_exclusive": 6611,
+      "surface": "ethers-compat",
+      "proposal_local_id": "N018"
+    },
+    {
+      "start_char": 6640,
+      "end_char_exclusive": 6651,
+      "surface": "postinstall",
+      "proposal_local_id": "N019"
+    },
+    {
+      "start_char": 6718,
+      "end_char_exclusive": 6729,
+      "surface": "postinstall",
+      "proposal_local_id": "N020"
+    },
+    {
+      "start_char": 6843,
+      "end_char_exclusive": 6864,
+      "surface": "blockchain developers",
+      "proposal_local_id": "N021"
+    },
+    {
+      "start_char": 7234,
+      "end_char_exclusive": 7237,
+      "surface": "npm",
+      "proposal_local_id": "N022"
+    },
+    {
+      "start_char": 7677,
+      "end_char_exclusive": 7683,
+      "surface": "ethers",
+      "proposal_local_id": "N023"
+    },
+    {
+      "start_char": 8604,
+      "end_char_exclusive": 8607,
+      "surface": "npm",
+      "proposal_local_id": "N024"
+    },
+    {
+      "start_char": 9318,
+      "end_char_exclusive": 9333,
+      "surface": "Web3 developers",
+      "proposal_local_id": "N025"
+    },
+    {
+      "start_char": 9829,
+      "end_char_exclusive": 9837,
+      "surface": "Ethereum",
+      "proposal_local_id": "N026"
+    },
+    {
+      "start_char": 10076,
+      "end_char_exclusive": 10084,
+      "surface": "Ethereum",
+      "proposal_local_id": "N027"
+    },
+    {
+      "start_char": 10086,
+      "end_char_exclusive": 10092,
+      "surface": "ethers",
+      "proposal_local_id": "N028"
+    },
+    {
+      "start_char": 10250,
+      "end_char_exclusive": 10256,
+      "surface": "ethers",
+      "proposal_local_id": "N029"
+    },
+    {
+      "start_char": 10651,
+      "end_char_exclusive": 10676,
+      "surface": "cryptocurrency developers",
+      "proposal_local_id": "N030"
+    },
+    {
+      "start_char": 12497,
+      "end_char_exclusive": 12505,
+      "surface": "Ethereum",
+      "proposal_local_id": "N031"
+    },
+    {
+      "start_char": 12510,
+      "end_char_exclusive": 12518,
+      "surface": "Coinbase",
+      "proposal_local_id": "N032"
+    },
+    {
+      "start_char": 12713,
+      "end_char_exclusive": 12734,
+      "surface": "coinbase-wallet-utils",
+      "proposal_local_id": "N033"
+    },
+    {
+      "start_char": 12754,
+      "end_char_exclusive": 12765,
+      "surface": "postinstall",
+      "proposal_local_id": "N034"
+    },
+    {
+      "start_char": 13126,
+      "end_char_exclusive": 13136,
+      "surface": "ethers-jss",
+      "proposal_local_id": "N035"
+    },
+    {
+      "start_char": 13200,
+      "end_char_exclusive": 13210,
+      "surface": "preinstall",
+      "proposal_local_id": "N036"
+    },
+    {
+      "start_char": 14346,
+      "end_char_exclusive": 14357,
+      "surface": "postinstall",
+      "proposal_local_id": "N037"
+    },
+    {
+      "start_char": 15117,
+      "end_char_exclusive": 15124,
+      "surface": "Node.js",
+      "proposal_local_id": "N038"
+    },
+    {
+      "start_char": 15141,
+      "end_char_exclusive": 15143,
+      "surface": "os",
+      "proposal_local_id": "N039"
+    },
+    {
+      "start_char": 15259,
+      "end_char_exclusive": 15263,
+      "surface": "curl",
+      "proposal_local_id": "N040"
+    },
+    {
+      "start_char": 16504,
+      "end_char_exclusive": 16514,
+      "surface": "preinstall",
+      "proposal_local_id": "N041"
+    },
+    {
+      "start_char": 16662,
+      "end_char_exclusive": 16672,
+      "surface": "preinstall",
+      "proposal_local_id": "N042"
+    },
+    {
+      "start_char": 16723,
+      "end_char_exclusive": 16747,
+      "surface": "child_process.execSync()",
+      "proposal_local_id": "N043"
+    },
+    {
+      "start_char": 17311,
+      "end_char_exclusive": 17317,
+      "surface": "ethers",
+      "proposal_local_id": "N044"
+    },
+    {
+      "start_char": 17377,
+      "end_char_exclusive": 17398,
+      "surface": "blockchain developers",
+      "proposal_local_id": "N045"
+    },
+    {
+      "start_char": 17501,
+      "end_char_exclusive": 17510,
+      "surface": "ethers-io",
+      "proposal_local_id": "N046"
+    },
+    {
+      "start_char": 17840,
+      "end_char_exclusive": 17848,
+      "surface": "index.js",
+      "proposal_local_id": "N047"
+    },
+    {
+      "start_char": 17934,
+      "end_char_exclusive": 17940,
+      "surface": "ethers",
+      "proposal_local_id": "N048"
+    },
+    {
+      "start_char": 18207,
+      "end_char_exclusive": 18228,
+      "surface": "blockchain developers",
+      "proposal_local_id": "N049"
+    },
+    {
+      "start_char": 18269,
+      "end_char_exclusive": 18302,
+      "surface": "cryptocurrency deployment systems",
+      "proposal_local_id": "N050"
+    },
+    {
+      "start_char": 18613,
+      "end_char_exclusive": 18630,
+      "surface": "GitHub Codespaces",
+      "proposal_local_id": "N051"
+    },
+    {
+      "start_char": 18861,
+      "end_char_exclusive": 18874,
+      "surface": "LootCollector",
+      "proposal_local_id": "N052"
+    },
+    {
+      "start_char": 19406,
+      "end_char_exclusive": 19417,
+      "surface": "PRIVATE_KEY",
+      "proposal_local_id": "N053"
+    },
+    {
+      "start_char": 19422,
+      "end_char_exclusive": 19430,
+      "surface": "MNEMONIC",
+      "proposal_local_id": "N054"
+    },
+    {
+      "start_char": 19435,
+      "end_char_exclusive": 19446,
+      "surface": "SEED_PHRASE",
+      "proposal_local_id": "N055"
+    },
+    {
+      "start_char": 19494,
+      "end_char_exclusive": 19508,
+      "surface": "AWS_SECRET_KEY",
+      "proposal_local_id": "N056"
+    },
+    {
+      "start_char": 19527,
+      "end_char_exclusive": 19539,
+      "surface": "GITHUB_TOKEN",
+      "proposal_local_id": "N057"
+    },
+    {
+      "start_char": 19544,
+      "end_char_exclusive": 19554,
+      "surface": "INFURA_KEY",
+      "proposal_local_id": "N058"
+    },
+    {
+      "start_char": 19559,
+      "end_char_exclusive": 19570,
+      "surface": "ALCHEMY_KEY",
+      "proposal_local_id": "N059"
+    },
+    {
+      "start_char": 19670,
+      "end_char_exclusive": 19690,
+      "surface": "deployment pipelines",
+      "proposal_local_id": "N060"
+    },
+    {
+      "start_char": 19920,
+      "end_char_exclusive": 19924,
+      "surface": ".env",
+      "proposal_local_id": "N061"
+    },
+    {
+      "start_char": 19929,
+      "end_char_exclusive": 19939,
+      "surface": ".env.local",
+      "proposal_local_id": "N062"
+    },
+    {
+      "start_char": 19944,
+      "end_char_exclusive": 19959,
+      "surface": ".env.production",
+      "proposal_local_id": "N063"
+    },
+    {
+      "start_char": 19964,
+      "end_char_exclusive": 19976,
+      "surface": "secrets.json",
+      "proposal_local_id": "N064"
+    },
+    {
+      "start_char": 19981,
+      "end_char_exclusive": 19998,
+      "surface": "hardhat.config.js",
+      "proposal_local_id": "N065"
+    },
+    {
+      "start_char": 20003,
+      "end_char_exclusive": 20015,
+      "surface": "foundry.toml",
+      "proposal_local_id": "N066"
+    },
+    {
+      "start_char": 20020,
+      "end_char_exclusive": 20027,
+      "surface": ".bashrc",
+      "proposal_local_id": "N067"
+    },
+    {
+      "start_char": 20032,
+      "end_char_exclusive": 20038,
+      "surface": ".zshrc",
+      "proposal_local_id": "N068"
+    },
+    {
+      "start_char": 20223,
+      "end_char_exclusive": 20227,
+      "surface": ".ssh",
+      "proposal_local_id": "N069"
+    },
+    {
+      "start_char": 20647,
+      "end_char_exclusive": 20666,
+      "surface": "Wallet.createRandom",
+      "proposal_local_id": "N070"
+    },
+    {
+      "start_char": 20671,
+      "end_char_exclusive": 20690,
+      "surface": "Wallet.fromMnemonic",
+      "proposal_local_id": "N071"
+    },
+    {
+      "start_char": 20692,
+      "end_char_exclusive": 20722,
+      "surface": "realEthers.Wallet.createRandom",
+      "proposal_local_id": "N072"
+    },
+    {
+      "start_char": 21168,
+      "end_char_exclusive": 21180,
+      "surface": "setTimeout()",
+      "proposal_local_id": "N073"
+    },
+    {
+      "start_char": 21989,
+      "end_char_exclusive": 21993,
+      "surface": "/env",
+      "proposal_local_id": "N074"
+    },
+    {
+      "start_char": 21998,
+      "end_char_exclusive": 22002,
+      "surface": "/ssh",
+      "proposal_local_id": "N075"
+    },
+    {
+      "start_char": 22243,
+      "end_char_exclusive": 22250,
+      "surface": "Node.js",
+      "proposal_local_id": "N076"
+    },
+    {
+      "start_char": 23353,
+      "end_char_exclusive": 23364,
+      "surface": "Moralis SDK",
+      "proposal_local_id": "N077"
+    },
+    {
+      "start_char": 23949,
+      "end_char_exclusive": 23961,
+      "surface": "package.json",
+      "proposal_local_id": "N078"
+    },
+    {
+      "start_char": 27203,
+      "end_char_exclusive": 27221,
+      "surface": "shouldRunPayload()",
+      "proposal_local_id": "N079"
+    },
+    {
+      "start_char": 27311,
+      "end_char_exclusive": 27318,
+      "surface": "YouTube",
+      "proposal_local_id": "N080"
+    },
+    {
+      "start_char": 27860,
+      "end_char_exclusive": 27870,
+      "surface": "PowerShell",
+      "proposal_local_id": "N081"
+    },
+    {
+      "start_char": 27889,
+      "end_char_exclusive": 27904,
+      "surface": "-EncodedCommand",
+      "proposal_local_id": "N082"
+    },
+    {
+      "start_char": 29165,
+      "end_char_exclusive": 29175,
+      "surface": "PowerShell",
+      "proposal_local_id": "N083"
+    },
+    {
+      "start_char": 29671,
+      "end_char_exclusive": 29677,
+      "surface": "GitHub",
+      "proposal_local_id": "N084"
+    },
+    {
+      "start_char": 29855,
+      "end_char_exclusive": 29865,
+      "surface": "PowerShell",
+      "proposal_local_id": "N085"
+    },
+    {
+      "start_char": 30018,
+      "end_char_exclusive": 30024,
+      "surface": "GitHub",
+      "proposal_local_id": "N086"
+    },
+    {
+      "start_char": 30902,
+      "end_char_exclusive": 30905,
+      "surface": "npm",
+      "proposal_local_id": "N087"
+    },
+    {
+      "start_char": 31947,
+      "end_char_exclusive": 31958,
+      "surface": "postinstall",
+      "proposal_local_id": "N088"
+    },
+    {
+      "start_char": 33608,
+      "end_char_exclusive": 33624,
+      "surface": "Ethereum mainnet",
+      "proposal_local_id": "N089"
+    },
+    {
+      "start_char": 33660,
+      "end_char_exclusive": 33671,
+      "surface": "getString()",
+      "proposal_local_id": "N090"
+    },
+    {
+      "start_char": 34243,
+      "end_char_exclusive": 34250,
+      "surface": "Windows",
+      "proposal_local_id": "N091"
+    },
+    {
+      "start_char": 34252,
+      "end_char_exclusive": 34257,
+      "surface": "Linux",
+      "proposal_local_id": "N092"
+    },
+    {
+      "start_char": 34262,
+      "end_char_exclusive": 34267,
+      "surface": "macOS",
+      "proposal_local_id": "N093"
+    },
+    {
+      "start_char": 34717,
+      "end_char_exclusive": 34725,
+      "surface": "Ethereum",
+      "proposal_local_id": "N094"
+    },
+    {
+      "start_char": 35736,
+      "end_char_exclusive": 35768,
+      "surface": "http://193[.]233[.]201[.]21:3001",
+      "proposal_local_id": "N095"
+    },
+    {
+      "start_char": 36626,
+      "end_char_exclusive": 36629,
+      "surface": "npm",
+      "proposal_local_id": "N096"
+    },
+    {
+      "start_char": 37413,
+      "end_char_exclusive": 37427,
+      "surface": "postinstall.js",
+      "proposal_local_id": "N097"
+    },
+    {
+      "start_char": 38671,
+      "end_char_exclusive": 38679,
+      "surface": "Ethereum",
+      "proposal_local_id": "N098"
+    },
+    {
+      "start_char": 39083,
+      "end_char_exclusive": 39089,
+      "surface": "ethers",
+      "proposal_local_id": "N099"
+    },
+    {
+      "start_char": 39093,
+      "end_char_exclusive": 39097,
+      "surface": "web3",
+      "proposal_local_id": "N100"
+    },
+    {
+      "start_char": 41367,
+      "end_char_exclusive": 41375,
+      "surface": "Ethereum",
+      "proposal_local_id": "N101"
+    },
+    {
+      "start_char": 41476,
+      "end_char_exclusive": 41485,
+      "surface": "ethcompat",
+      "proposal_local_id": "N102"
+    },
+    {
+      "start_char": 41511,
+      "end_char_exclusive": 41519,
+      "surface": "Ethereum",
+      "proposal_local_id": "N103"
+    },
+    {
+      "start_char": 44255,
+      "end_char_exclusive": 44266,
+      "surface": "moralis-sdk",
+      "proposal_local_id": "N104"
+    },
+    {
+      "start_char": 44468,
+      "end_char_exclusive": 44476,
+      "surface": "Ethereum",
+      "proposal_local_id": "N105"
+    },
+    {
+      "start_char": 45750,
+      "end_char_exclusive": 45762,
+      "surface": "npm registry",
+      "proposal_local_id": "N106"
+    },
+    {
+      "start_char": 46542,
+      "end_char_exclusive": 46554,
+      "surface": "GITHUB_TOKEN",
+      "proposal_local_id": "N107"
+    },
+    {
+      "start_char": 46657,
+      "end_char_exclusive": 46674,
+      "surface": "GitHub Codespaces",
+      "proposal_local_id": "N108"
+    },
+    {
+      "start_char": 46773,
+      "end_char_exclusive": 46780,
+      "surface": "YouTube",
+      "proposal_local_id": "N109"
+    },
+    {
+      "start_char": 46782,
+      "end_char_exclusive": 46789,
+      "surface": "Pastefy",
+      "proposal_local_id": "N110"
+    },
+    {
+      "start_char": 46791,
+      "end_char_exclusive": 46797,
+      "surface": "GitHub",
+      "proposal_local_id": "N111"
+    },
+    {
+      "start_char": 46799,
+      "end_char_exclusive": 46802,
+      "surface": "npm",
+      "proposal_local_id": "N112"
+    },
+    {
+      "start_char": 46992,
+      "end_char_exclusive": 47032,
+      "surface": "53b91117db931d3acbbfd15aa8400bb6691e023d",
+      "proposal_local_id": "N113"
+    },
+    {
+      "start_char": 47040,
+      "end_char_exclusive": 47050,
+      "surface": "ethers-jss",
+      "proposal_local_id": "N114"
+    },
+    {
+      "start_char": 47071,
+      "end_char_exclusive": 47135,
+      "surface": "d94a2444268b339dfda2615f7800322fb318e0a484414bb17016cfcd5eb07c44",
+      "proposal_local_id": "N115"
+    },
+    {
+      "start_char": 47145,
+      "end_char_exclusive": 47155,
+      "surface": "ethers-jss",
+      "proposal_local_id": "N116"
+    },
+    {
+      "start_char": 47176,
+      "end_char_exclusive": 47216,
+      "surface": "63154cd9c79f9d14eb9be6c4efc2a778d31646ec",
+      "proposal_local_id": "N117"
+    },
+    {
+      "start_char": 47266,
+      "end_char_exclusive": 47330,
+      "surface": "6585ca0d3e26c20ced638f46f4a89eea924d411b8753d3fcf434663593c7cf0b",
+      "proposal_local_id": "N118"
+    },
+    {
+      "start_char": 47340,
+      "end_char_exclusive": 47361,
+      "surface": "coinbase-wallet-utils",
+      "proposal_local_id": "N119"
+    },
+    {
+      "start_char": 47382,
+      "end_char_exclusive": 47422,
+      "surface": "74d3d5ab6d0fa4c6a5860598231728a6a893ecf7",
+      "proposal_local_id": "N120"
+    },
+    {
+      "start_char": 47430,
+      "end_char_exclusive": 47448,
+      "surface": "moralis-sdk v1.0.1",
+      "proposal_local_id": "N121"
+    },
+    {
+      "start_char": 47469,
+      "end_char_exclusive": 47533,
+      "surface": "17bad5ae5b2ac262f5f18854853869840245c344105aa38c7f550ef51d2e5f26",
+      "proposal_local_id": "N122"
+    },
+    {
+      "start_char": 47543,
+      "end_char_exclusive": 47561,
+      "surface": "moralis-sdk v1.0.1",
+      "proposal_local_id": "N123"
+    },
+    {
+      "start_char": 47582,
+      "end_char_exclusive": 47622,
+      "surface": "fcc8a542aad41e758cf6c18571048890be53808e",
+      "proposal_local_id": "N124"
+    },
+    {
+      "start_char": 47657,
+      "end_char_exclusive": 47721,
+      "surface": "7269c00a6164fd01dd516e0a72b2bd84c82e78feb552e06964e4992ff0479dda",
+      "proposal_local_id": "N125"
+    },
+    {
+      "start_char": 47758,
+      "end_char_exclusive": 47798,
+      "surface": "70842cfc27b116d0db2fd7aa33d53a3faf510993",
+      "proposal_local_id": "N126"
+    },
+    {
+      "start_char": 47806,
+      "end_char_exclusive": 47813,
+      "surface": "solidty",
+      "proposal_local_id": "N127"
+    },
+    {
+      "start_char": 47835,
+      "end_char_exclusive": 47899,
+      "surface": "e848d73a68e4e8aea00a6257552b5872907dfaf7cce3d94636d7e59d286edeab",
+      "proposal_local_id": "N128"
+    },
+    {
+      "start_char": 47909,
+      "end_char_exclusive": 47916,
+      "surface": "solidty",
+      "proposal_local_id": "N129"
+    },
+    {
+      "start_char": 47938,
+      "end_char_exclusive": 47978,
+      "surface": "e1bdcd1a7157f7d047a88ab4573723fe1e861951",
+      "proposal_local_id": "N130"
+    },
+    {
+      "start_char": 47986,
+      "end_char_exclusive": 47996,
+      "surface": "stelar-sdk",
+      "proposal_local_id": "N131"
+    },
+    {
+      "start_char": 48018,
+      "end_char_exclusive": 48082,
+      "surface": "2fa5b0475c3b70a3ba14c6a3938baf441a08b11841493b85e087d1d5e01eba49",
+      "proposal_local_id": "N132"
+    },
+    {
+      "start_char": 48092,
+      "end_char_exclusive": 48102,
+      "surface": "stelar-sdk",
+      "proposal_local_id": "N133"
+    },
+    {
+      "start_char": 48124,
+      "end_char_exclusive": 48148,
+      "surface": "pastefy.app/RhPBKGli/raw",
+      "proposal_local_id": "N134"
+    },
+    {
+      "start_char": 48186,
+      "end_char_exclusive": 48196,
+      "surface": "PowerShell",
+      "proposal_local_id": "N135"
+    },
+    {
+      "start_char": 48227,
+      "end_char_exclusive": 48252,
+      "surface": "193[.]233[.]201[.]21:3001",
+      "proposal_local_id": "N136"
+    },
+    {
+      "start_char": 48352,
+      "end_char_exclusive": 48394,
+      "surface": "0xa1b40044EBc2794f207D45143Bd82a1B86156c6b",
+      "proposal_local_id": "N137"
+    },
+    {
+      "start_char": 48489,
+      "end_char_exclusive": 48531,
+      "surface": "0x52221c293a21D8CA7AFD01Ac6bFAC7175D590A84",
+      "proposal_local_id": "N138"
+    },
+    {
+      "start_char": 48637,
+      "end_char_exclusive": 48679,
+      "surface": "0xCBbecC5E5Eb88582e6305cF6ab688f03e02Ce16f",
+      "proposal_local_id": "N139"
+    },
+    {
+      "start_char": 48752,
+      "end_char_exclusive": 48816,
+      "surface": "d6abc7003b580472d808b338adef0b28eacc698cd4692f76cb2a91718ab78d88",
+      "proposal_local_id": "N140"
+    },
+    {
+      "start_char": 48826,
+      "end_char_exclusive": 48846,
+      "surface": "hardhat-deploy-utils",
+      "proposal_local_id": "N141"
+    },
+    {
+      "start_char": 48868,
+      "end_char_exclusive": 48932,
+      "surface": "bab96257018df49ace8fe8adfadc74cf8327fcf9a9dc8a3a7c9ac8e18881df5f",
+      "proposal_local_id": "N142"
+    },
+    {
+      "start_char": 48942,
+      "end_char_exclusive": 48960,
+      "surface": "web3-deploy-helper",
+      "proposal_local_id": "N143"
+    },
+    {
+      "start_char": 48982,
+      "end_char_exclusive": 49046,
+      "surface": "d7ec660a2a29c1aabcbe9bff1ef29be9a9fab8c7fe7c40df4772dd2b5bdf9666",
+      "proposal_local_id": "N144"
+    },
+    {
+      "start_char": 49056,
+      "end_char_exclusive": 49069,
+      "surface": "defi-sdk-core",
+      "proposal_local_id": "N145"
+    },
+    {
+      "start_char": 49091,
+      "end_char_exclusive": 49155,
+      "surface": "5c50f79038b31aa8a3a68b24d8b783dfbd2e15fff7586c5609e544a717ef7d05",
+      "proposal_local_id": "N146"
+    },
+    {
+      "start_char": 49165,
+      "end_char_exclusive": 49178,
+      "surface": "ethers-compat",
+      "proposal_local_id": "N147"
+    },
+    {
+      "start_char": 49200,
+      "end_char_exclusive": 49264,
+      "surface": "feabf10c8a9ba2775bb0f7f9d0b20203112b7df8e6d333a44d5a11eae0e38e86",
+      "proposal_local_id": "N148"
+    },
+    {
+      "start_char": 49274,
+      "end_char_exclusive": 49292,
+      "surface": "ethereum-dev-utils",
+      "proposal_local_id": "N149"
+    },
+    {
+      "start_char": 49550,
+      "end_char_exclusive": 49574,
+      "surface": "pastefy.app/RhPBKGli/raw",
+      "proposal_local_id": "N150"
+    },
+    {
+      "start_char": 49850,
+      "end_char_exclusive": 49890,
+      "surface": "53b91117db931d3acbbfd15aa8400bb6691e023d",
+      "proposal_local_id": "N151"
+    },
+    {
+      "start_char": 49903,
+      "end_char_exclusive": 49943,
+      "surface": "63154cd9c79f9d14eb9be6c4efc2a778d31646ec",
+      "proposal_local_id": "N152"
+    },
+    {
+      "start_char": 49956,
+      "end_char_exclusive": 49996,
+      "surface": "74d3d5ab6d0fa4c6a5860598231728a6a893ecf7",
+      "proposal_local_id": "N153"
+    },
+    {
+      "start_char": 50062,
+      "end_char_exclusive": 50102,
+      "surface": "70842cfc27b116d0db2fd7aa33d53a3faf510993",
+      "proposal_local_id": "N154"
+    },
+    {
+      "start_char": 50183,
+      "end_char_exclusive": 50247,
+      "surface": "d94a2444268b339dfda2615f7800322fb318e0a484414bb17016cfcd5eb07c44",
+      "proposal_local_id": "N155"
+    },
+    {
+      "start_char": 50262,
+      "end_char_exclusive": 50326,
+      "surface": "6585ca0d3e26c20ced638f46f4a89eea924d411b8753d3fcf434663593c7cf0b",
+      "proposal_local_id": "N156"
+    },
+    {
+      "start_char": 50341,
+      "end_char_exclusive": 50405,
+      "surface": "17bad5ae5b2ac262f5f18854853869840245c344105aa38c7f550ef51d2e5f26",
+      "proposal_local_id": "N157"
+    },
+    {
+      "start_char": 50420,
+      "end_char_exclusive": 50484,
+      "surface": "7269c00a6164fd01dd516e0a72b2bd84c82e78feb552e06964e4992ff0479dda",
+      "proposal_local_id": "N158"
+    },
+    {
+      "start_char": 50578,
+      "end_char_exclusive": 50642,
+      "surface": "2fa5b0475c3b70a3ba14c6a3938baf441a08b11841493b85e087d1d5e01eba49",
+      "proposal_local_id": "N159"
+    },
+    {
+      "start_char": 50657,
+      "end_char_exclusive": 50721,
+      "surface": "d6abc7003b580472d808b338adef0b28eacc698cd4692f76cb2a91718ab78d88",
+      "proposal_local_id": "N160"
+    },
+    {
+      "start_char": 50736,
+      "end_char_exclusive": 50800,
+      "surface": "d7ec660a2a29c1aabcbe9bff1ef29be9a9fab8c7fe7c40df4772dd2b5bdf9666",
+      "proposal_local_id": "N161"
+    },
+    {
+      "start_char": 50895,
+      "end_char_exclusive": 50959,
+      "surface": "5c50f79038b31aa8a3a68b24d8b783dfbd2e15fff7586c5609e544a717ef7d05",
+      "proposal_local_id": "N162"
+    }
+  ],
+  "relations": [],
+  "entity_review_complete": true,
+  "relation_review_complete": false,
+  "report_complete": false,
+  "annotator_notes": ""
+}
