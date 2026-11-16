@@ -1,0 +1,11 @@
+{
+  "protocol_version": "week4b-step11f1-predicate-only-calibrated-v2",
+  "members_sha256": "e79dab6155018b35c106d800d742416223b60417ef35abb18eb25a837b851a0b",
+  "priority_sha256": "6e6b1666c3866c56a1407f3a6398f18a31332ea9b582fecfe7d6ea1d8578db78",
+  "config_sha256": "7133f00530769345f46282bb8c8938b7fe99ea95de10314bc5128894f65c9236",
+  "groups_assessed": 15,
+  "members_assessed": 261,
+  "provenance_certified": false,
+  "gold_annotations_created": false,
+  "model_is_judge_not_ground_truth": true
+}

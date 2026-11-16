@@ -1,0 +1,33 @@
+{
+  "version": "week4b_step10_11_policy_metrics_v1",
+  "inputs": {
+    "staging": {
+      "path": "outputs\\week4\\week4b\\week4b-step10-staging-v1\\raw_to_candidate_qa_staging.csv",
+      "sha256": "854e2ccc3d1db3151ab2701fa68b66db81f94e333bcc4d10394e83df76f8eda5"
+    },
+    "bridge": {
+      "path": "outputs\\week4\\week4b\\week4b-week3-label-bridge-v1\\raw_label_bridge_complete.csv",
+      "sha256": "181beead59e00726d121b1f90d3b95bb6651e02734a5a957b9b3aa8414d948dd"
+    },
+    "decisions": {
+      "path": "outputs\\week4\\week4b\\week4b-step10-11-policy-metrics-v1\\step10_human_decisions_v1.csv",
+      "sha256": "79a5a9052e1f38f2fe7e5939f75ce57544da350e859b83bc979931c6013a2ded"
+    },
+    "evidence": {
+      "path": "outputs\\week4\\week4b\\week4b-step10-11-policy-metrics-v1\\evidence_contexts_41_FROZEN.csv",
+      "sha256": "924b4752ca5b37bf43b2a891b7fcd166b0465b5675ca2af2a90dfe7354ca97ec"
+    },
+    "gate2": {
+      "path": "outputs\\week3\\evidence_graph_v1\\gate2_audit.json",
+      "sha256": "14f63a60c96c6d6f2c4d35aaa19e02400c56c5fd5cd00c9577f110036923334c"
+    }
+  },
+  "outputs": {
+    "raw_to_canonical_SAFE_v1.csv": "26c1268b1bcde906625383ad593ff5826d26655ee3d1dc0bc1a0b57be97c6f3f",
+    "review_decision_register_v1.csv": "7b5a374140ad8000a1bda832d8d6d87a6e12f4cddfbd0b8480e8e5fc0ac45702",
+    "NFKC_duplicate_equivalence_v1.csv": "15e19e6f3d7d68f0025515bf2ce8930613014bc66cab0b100480a605aabe980a",
+    "step11_baseline_metrics_v1.json": "b9fe488ab0978c0678eb5b7b1ca5ccde7b81f18a9d72dc1134a065c23219efb7",
+    "step11_metrics_report_v1.md": "d190fe5ced20de774713f48b1489db131c99116046b3fbcf91178c665505efb7"
+  },
+  "notes": "Output strictly offline, no graph/Azure writes. Semantic approvals require human signoff."
+}

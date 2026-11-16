@@ -1,0 +1,6 @@
+embedding_index,source_row,predicate_sha256,embedding_dimensions,embedding_request_id,assertion_kind,embedding_text,raw_predicate_count,frequency_sum,predicate_ids
+0,1,fc16c23e55a4864ee236a79f026a1badbaa91d2d508a79dc4b2587bd452a9e9b,3072,ERQ-00001,ENTITY_RELATION,located in,1,544,ER-2997a6b9709a6e28
+1,2,7629342580eae1539618f3bfb7fdca1a9763ebbb2a65882bd255fce5146f338c,3072,ERQ-00002,ENTITY_RELATION,associated with,1,509,ER-eeedbd60d22b2d6c
+2,3,9472f22c1c3379de9ee6945a8bccb3cc53549ec2c6db15db4804acdd8905522d,3072,ERQ-00003,ENTITY_RELATION,includes,1,482,ER-8dfa17996d7eb3f0
+3,4,26cafb94003a654827f52047a9368c0821f01f4512828a68f7bd4b44e6a0afcf,3072,ERQ-00004,ENTITY_RELATION,targets,1,358,ER-15fe1db7d78c0499
+4,5,f480ffb2979d188849ef6ddeb7cefe0aec4406a459adc51df4808a3545d7095c,3072,ERQ-00005,ENTITY_RELATION,uses,1,317,ER-8797ec9ddf324de3

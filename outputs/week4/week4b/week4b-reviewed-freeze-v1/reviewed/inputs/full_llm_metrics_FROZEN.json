@@ -1,0 +1,51 @@
+{
+  "approved_semantic_compression_ratio": null,
+  "approved_semantic_merges": 0,
+  "candidate_members": 9622,
+  "distinct_embedding_labels": 33044,
+  "evidence_samples": 12254,
+  "fallback_unresolved_groups": 42,
+  "generation_mode_counts": {
+    "FALLBACK_UNRESOLVED_AFTER_2_INVALID": 42,
+    "LLM_VALIDATED": 583,
+    "METADATA_SPLIT_TITLE_ONLY": 1218
+  },
+  "hdbscan_candidate_groups": 1843,
+  "llm_deployments": [
+    "cti-gpt41mini-standard"
+  ],
+  "llm_groups_completed": 1843,
+  "llm_groups_remaining": 0,
+  "llm_member_status_counts": {
+    "HUMAN_LOCKED_NO_MERGE": 20,
+    "KEEP_SEPARATE": 3597,
+    "PROPOSED_UNVALIDATED": 5335,
+    "QA_HELD_NO_MERGE": 139,
+    "UNRESOLVED": 531
+  },
+  "noise_members": 23422,
+  "orthographic_baseline_units": 33044,
+  "orthographic_compression_ratio": 1.00006053,
+  "proposed_canonical_units_current_partial_view": 29522,
+  "proposed_compression_ratio_only_if_all_complete": 1.11936861,
+  "qa_held_potential_reduction": 98,
+  "qa_held_subgroup_members": 139,
+  "qa_held_subgroups": 41,
+  "raw_predicates": 33046,
+  "signed_human_decisions": {
+    "HOLD_TYPED_REVIEW": 3,
+    "ORTHOGRAPHIC_CASE_ONLY": 1,
+    "REJECT_AS_PROPOSED": 3
+  },
+  "signed_lexical_baseline_units": 33043,
+  "signed_lexical_compression_ratio": 1.00009079,
+  "status": "COMPLETE_LLM_PROPOSALS",
+  "version": "week4b-full-canonicalization-v1",
+  "warnings": [
+    "All LLM mergers are UNAPPROVED PROPOSALS, not validated equivalences.",
+    "Sampled evidence does not certify semantics across every occurrence.",
+    "Human decisions HOLD/REJECT/CASE_ONLY are protected from semantic merge.",
+    "Text-based QA holds are heuristics, not a semantic equivalence validator.",
+    "LLM fallback groups are explicitly marked UNRESOLVED with no merge."
+  ]
+}

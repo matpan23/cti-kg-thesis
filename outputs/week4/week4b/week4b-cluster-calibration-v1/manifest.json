@@ -1,0 +1,46 @@
+{
+  "version": "step11g_v1",
+  "created_utc": "2026-11-10T13:29:31.260370+00:00",
+  "configuration": {
+    "version": "step11g_v1",
+    "seed": 20261110,
+    "member_cosine_thresholds": [
+      0.7,
+      0.8,
+      0.9,
+      0.97
+    ],
+    "scope": "priority15",
+    "method": "cosine_complete_linkage"
+  },
+  "input_sha256": {
+    "outputs\\week4\\week4b\\week4b-semantic-review-v1\\review_members.csv": "e79dab6155018b35c106d800d742416223b60417ef35abb18eb25a837b851a0b",
+    "outputs\\week4\\week4b\\week4b-llm-assisted-review-v2\\llm_member_assessments.csv": "5ed5717776925431b9ca7a46edc01b830c87fd29fced03a875b73dc4f4c8c646",
+    "outputs\\week4\\week4b\\week4b-llm-assisted-review-v2\\llm_cluster_definitions.csv": "6856664b5a85ca8bb0af61decbc2dd889c70fb7a568b76ae7e18b2249ab7d33a",
+    "configs\\week4b_step11g_offline_calibration_v1.yaml": "bab195ed876a7dedb56b9cb773d7e818c132ddaf662475ede4ec4caa53bb8ad2",
+    "outputs\\week4\\week4b\\week4b-embedding-full-v1\\embeddings_entity_relations_v1.npz": "d58aa8031d9f57b0588770d502f5d9d1627ba88c0e70e7a72f6c0b3a168c442c",
+    "outputs\\week4\\week4b\\week4b-embedding-full-v1\\embedding_metadata_entity_relations_v1.csv": "fa5cc5361ab8406b8001e49ffecf53b607746cf67dc15419b8b9443b23907a5a",
+    "outputs\\week4\\week4b\\week4b-embedding-full-v1\\manifest_entity_relations_v1.json": "b9187fb84a3319a23c6f838d7df4f04af094623d4a4c4871a462faf183395688",
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_entity_relations_v1.csv": "00f003882979483304ff330cab5fe9575fea259e4e1aa7d5ab054bab2f012fd5",
+    "outputs\\week4\\week4b\\week4b-embedding-full-v1\\embeddings_event_arguments_v1.npz": "02911edcfadeb925d850884cbd7dc9d28bba22b34d60f193908487af00faac63",
+    "outputs\\week4\\week4b\\week4b-embedding-full-v1\\embedding_metadata_event_arguments_v1.csv": "c5d6518d79ad71192eef91d4c37e6db34af256bbb10a3b282e318623eea3f96c",
+    "outputs\\week4\\week4b\\week4b-embedding-full-v1\\manifest_event_arguments_v1.json": "aed01b5ef4ef1a2ddc3ac8506d11dddcd67654cf1b5778e08799bbcbe97c94b3",
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_event_arguments_v1.csv": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a"
+  },
+  "output_sha256": {
+    "candidate_post_split_assignments.csv": "51eb8905379a54d8ebc38abc4d2a2a0f9ceec189c4c25c1f70c4e36fe701f74e",
+    "group_diagnostics.csv": "d3cf60ce3fd7b8079f02eb680a2839146fdf5f6f41cceac8a426ac0601eeb14f",
+    "manual_review_queue.csv": "6e81be895967a9d19eb6578870ffd481725a1fae750b9021b16a77c8788f262e",
+    "step11g_results.md": "780c86d2395c66626d8d8b47c83f4607cce2bf9e2e306d5c0338cf8eaed3aed9",
+    "threshold_comparison.csv": "ae1e5c1bfabd6cc79d23f26f3474317858f0aa7182e57d8b7640e8d577ce0d8f",
+    "threshold_sweep_by_group.csv": "9a60d424d411ec822f74911638a5535515645969e11fca4a61356128eb90b410"
+  },
+  "provenance_certified": false,
+  "canonical_merge_authorized": false,
+  "observations": {
+    "priority_groups": 15,
+    "members": 261,
+    "comparisons": 4,
+    "review_queue": 17
+  }
+}

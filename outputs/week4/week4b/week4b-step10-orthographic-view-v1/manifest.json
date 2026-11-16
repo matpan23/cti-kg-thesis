@@ -1,0 +1,15 @@
+{
+  "canonical_approval": false,
+  "config_path": "configs\\week4b_step10_11_orthographic_v1.json",
+  "config_sha256": "988a4764c3d24efe68a329f9868e882e74fa8f0f0d2898bfbb3813d46a978e00",
+  "outputs_sha256": {
+    "orthographic_normalization_decisions.csv": "f69080cf4fe0fe5aa25b47cc4ffb9622ee35dbc712f071946e6ea97c024a4d4a",
+    "provenance_gap_report.md": "614de56d6b6f9cfdd93c4c551b9d953b6ecb675a8ae68aafd29684f531a18213",
+    "raw_to_orthographic_view.csv": "6a4c5c6e75a59ff06c365bcf24b016a94d535cd2fabc6fd11fa8c315d2d6a4fa",
+    "step10_11_baseline_metrics.json": "32e44a5d55e3388331023a45e1ceffe7f7fb8ff53b16e9c164352744114758dc",
+    "step10_11_baseline_results.md": "4fa78c346e8bbcb85de99143e342b385c2375e2963ee129156b7e39766f05659"
+  },
+  "semantic_merges": 0,
+  "source_baseline_manifest_sha256": "19535823623735c31867ddf69ff98160ae753e319563ee0d008fe3a750aa697c",
+  "version": "week4b_step10_11_orthographic_v1"
+}

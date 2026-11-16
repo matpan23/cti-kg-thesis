@@ -1,0 +1,19 @@
+{
+  "approved_semantic_merges": 0,
+  "evidence_sha256": "f3c2589cf55d65071ec56c1f25d20bbc68768cccfc9bbf6ffd2b145ecd083ae6",
+  "input_sha256": {
+    "bridge": "181beead59e00726d121b1f90d3b95bb6651e02734a5a957b9b3aa8414d948dd",
+    "gate2": "14f63a60c96c6d6f2c4d35aaa19e02400c56c5fd5cd00c9577f110036923334c",
+    "human_decisions": "79a5a9052e1f38f2fe7e5939f75ce57544da350e859b83bc979931c6013a2ded",
+    "staging": "854e2ccc3d1db3151ab2701fa68b66db81f94e333bcc4d10394e83df76f8eda5"
+  },
+  "outputs_sha256": {
+    "canonicalization_metrics.json": "b850c639d32a6c7552402ed463bf196b9af1d56b8cff4198ec8bf0fc1d2fb2b1",
+    "canonicalization_report.md": "61e265f45794ed2a0e7c8182552651fe73d2f93ca0e36b33c4101ef616c0ecea",
+    "cluster_proposal_status.csv": "bc874ab41c13f38915ad52a49137eed1a780444c5d7e224f880ea383aed88f56",
+    "qa_held_subgroups.csv": "8bab91c733422cc4f42691b437532e1853e20edb2232405682b96b3890075cef",
+    "raw_to_canonical_PROPOSED_NOT_APPROVED.csv": "7000bcf9355856164ddaeea20a5c7985378eaadf3d7162139e8d52506eb1b038",
+    "semantic_subgroup_proposals.csv": "1d24ce1c860bbe4bc8d0dd57a6289525ed59ff090a4fac224d5c4e341797a30a"
+  },
+  "version": "week4b-full-canonicalization-v1"
+}

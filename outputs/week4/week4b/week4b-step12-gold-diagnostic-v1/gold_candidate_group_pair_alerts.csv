@@ -1,0 +1,3 @@
+﻿universe,candidate_group_id,gold_predicate_1,gold_predicate_2,diagnostic_note,semantic_merge_approved,example_gold_reports
+entity_relations,P000010,communicates through,communicates to,POTENTIAL_OVERMERGE_ROLE_DESTINATION_VS_COMMUNICATION_CHANNEL,NO,G11
+entity_relations,P000039,impersonates,masquerades as,PLAUSIBLE_PARAPHRASE_ENDPOINT_TYPES_NEED_VALIDATION,NO,G09

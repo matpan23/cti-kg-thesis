@@ -1,0 +1,28 @@
+{
+  "candidate_groups": 1843,
+  "canonical_compression_ratio_final": null,
+  "canonical_predicates_approved": 0,
+  "embedding_requests": 33044,
+  "identity_baseline_ratio": 1.0,
+  "identity_effective_predicates": 33046,
+  "nfkc_duplicate_classes": 2,
+  "nfkc_only_extra_rows": 2,
+  "normalized_surface_distinct": 33044,
+  "note": "Mapping identita e candidate ortografiche; nessuna equivalenza semantica approvata.",
+  "provenance_certified": false,
+  "raw_predicates": 33046,
+  "semantic_merges_approved": 0,
+  "shared_embedding_requests": 2,
+  "status_counts": {
+    "GROUP_PENDING_SEMANTIC_VALIDATION": 9569,
+    "NOISE_OR_UNASSIGNED": 23422,
+    "PLAUSIBLE_NOT_VALIDATED_NO_MERGE": 11,
+    "REJECTED_AS_PROPOSED_NO_MERGE": 9,
+    "UNRESOLVED_NO_MERGE": 35
+  },
+  "universe_rows": {
+    "entity_relations": 12690,
+    "event_arguments": 20356
+  },
+  "version": "week4b_step10_identity_baseline_v1"
+}

@@ -1,0 +1,193 @@
+﻿universe,anchor_embedding_index,anchor_request_id,anchor_assertion_kind,anchor_embedding_text,candidate_rank,candidate_embedding_index,candidate_request_id,candidate_assertion_kind,candidate_embedding_text,sample_cosine_similarity,review_note
+entity_relations,7193,ERQ-07194,ENTITY_RELATION,inducted into,1,693,ERQ-00694,ENTITY_RELATION,introduced,0.4487839,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7193,ERQ-07194,ENTITY_RELATION,inducted into,2,9047,ERQ-09048,ENTITY_RELATION,organized into,0.446531,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7193,ERQ-07194,ENTITY_RELATION,inducted into,3,1275,ERQ-01276,ENTITY_RELATION,built into,0.4322087,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3259,ERQ-03260,ENTITY_RELATION,Admin State/Province,1,8076,ERQ-08077,ENTITY_RELATION,is same as registration address in,0.4000118,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3259,ERQ-03260,ENTITY_RELATION,Admin State/Province,2,3293,ERQ-03294,ENTITY_RELATION,Created Domain at,0.3771017,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3259,ERQ-03260,ENTITY_RELATION,Admin State/Province,3,9977,ERQ-09978,ENTITY_RELATION,resolved domain,0.3687255,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9687,ERQ-09688,ENTITY_RELATION,redirected update attempts of,1,6773,ERQ-06774,ENTITY_RELATION,has updater mechanism script matching,0.4832214,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9687,ERQ-09688,ENTITY_RELATION,redirected update attempts of,2,4009,ERQ-04010,ENTITY_RELATION,attempts to install,0.4661089,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9687,ERQ-09688,ENTITY_RELATION,redirected update attempts of,3,4003,ERQ-04004,ENTITY_RELATION,attempts to connect to,0.4630563,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6511,ERQ-06512,ENTITY_RELATION,has direct ties to,1,6806,ERQ-06807,ENTITY_RELATION,have a direct relationship with,0.6522654,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6511,ERQ-06512,ENTITY_RELATION,has direct ties to,2,6749,ERQ-06750,ENTITY_RELATION,has tangential relationship to,0.5299398,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6511,ERQ-06512,ENTITY_RELATION,has direct ties to,3,6812,ERQ-06813,ENTITY_RELATION,have been connected to,0.5177734,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,2180,ERQ-02181,ENTITY_RELATION,exfiltrates from,1,2178,ERQ-02179,ENTITY_RELATION,exfiltrated data to,0.7505704,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,2180,ERQ-02181,ENTITY_RELATION,exfiltrates from,2,10273,ERQ-10274,ENTITY_RELATION,secrets are exfiltrated from,0.7195232,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,2180,ERQ-02181,ENTITY_RELATION,exfiltrates from,3,5886,ERQ-05887,ENTITY_RELATION,exfiltrated data set,0.676579,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8532,ERQ-08533,ENTITY_RELATION,location of infection and data exfiltration,1,2178,ERQ-02179,ENTITY_RELATION,exfiltrated data to,0.6134023,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8532,ERQ-08533,ENTITY_RELATION,location of infection and data exfiltration,2,10273,ERQ-10274,ENTITY_RELATION,secrets are exfiltrated from,0.56954,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8532,ERQ-08533,ENTITY_RELATION,location of infection and data exfiltration,3,2402,ERQ-02403,ENTITY_RELATION,infects via,0.5414882,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8896,ERQ-08897,ENTITY_RELATION,notified targets,1,7958,ERQ-07959,ENTITY_RELATION,is notification to,0.5873987,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8896,ERQ-08897,ENTITY_RELATION,notified targets,2,501,ERQ-00502,ENTITY_RELATION,has targeted processes,0.5851092,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8896,ERQ-08897,ENTITY_RELATION,notified targets,3,617,ERQ-00618,ENTITY_RELATION,target of attacks,0.5709186,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6282,ERQ-06283,ENTITY_RELATION,had IP address at the same time as,1,9264,ERQ-09265,ENTITY_RELATION,pointed to same IP address as,0.6916513,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6282,ERQ-06283,ENTITY_RELATION,had IP address at the same time as,2,7970,ERQ-07971,ENTITY_RELATION,is on IP address,0.5866575,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6282,ERQ-06283,ENTITY_RELATION,had IP address at the same time as,3,9024,ERQ-09025,ENTITY_RELATION,operates on IP address,0.5029069,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8695,ERQ-08696,ENTITY_RELATION,may have been stealing confidential documents from,1,10273,ERQ-10274,ENTITY_RELATION,secrets are exfiltrated from,0.529607,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8695,ERQ-08696,ENTITY_RELATION,may have been stealing confidential documents from,2,4691,ERQ-04692,ENTITY_RELATION,conducted hacking activities against,0.4788887,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8695,ERQ-08696,ENTITY_RELATION,may have been stealing confidential documents from,3,10385,ERQ-10386,ENTITY_RELATION,sent stolen credentials to,0.458073,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3699,ERQ-03700,ENTITY_RELATION,appear to rotate over time,1,898,ERQ-00899,ENTITY_RELATION,rotates C2 endpoints,0.438475,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3699,ERQ-03700,ENTITY_RELATION,appear to rotate over time,2,11349,ERQ-11350,ENTITY_RELATION,used as pivot,0.3716752,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3699,ERQ-03700,ENTITY_RELATION,appear to rotate over time,3,9233,ERQ-09234,ENTITY_RELATION,pivoted to identify,0.3654083,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1504,ERQ-01505,ENTITY_RELATION,is file of,1,6035,ERQ-06036,ENTITY_RELATION,file name is,0.58977,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1504,ERQ-01505,ENTITY_RELATION,is file of,2,1030,ERQ-01031,ENTITY_RELATION,filename for,0.5806849,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1504,ERQ-01505,ENTITY_RELATION,is file of,3,826,ERQ-00827,ENTITY_RELATION,has file hash,0.569004,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,227,ERQ-00228,ENTITY_RELATION,dropped to,1,7698,ERQ-07699,ENTITY_RELATION,is dropped to and executed from,0.6000929,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,227,ERQ-00228,ENTITY_RELATION,dropped to,2,2071,ERQ-02072,ENTITY_RELATION,decompressed to,0.4312086,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,227,ERQ-00228,ENTITY_RELATION,dropped to,3,9236,ERQ-09237,ENTITY_RELATION,placed at,0.4189368,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1527,ERQ-01528,ENTITY_RELATION,is obfuscated by,1,7496,ERQ-07497,ENTITY_RELATION,is affected by obfuscation,0.7525375,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1527,ERQ-01528,ENTITY_RELATION,is obfuscated by,2,2510,ERQ-02511,ENTITY_RELATION,is hidden in,0.5439272,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1527,ERQ-01528,ENTITY_RELATION,is obfuscated by,3,8882,ERQ-08883,ENTITY_RELATION,not identified by,0.4586512,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3461,ERQ-03462,ENTITY_RELATION,accused of attacking,1,11949,ERQ-11950,ENTITY_RELATION,waged assault on,0.5382686,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3461,ERQ-03462,ENTITY_RELATION,accused of attacking,2,617,ERQ-00618,ENTITY_RELATION,target of attacks,0.5204586,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3461,ERQ-03462,ENTITY_RELATION,accused of attacking,3,10107,ERQ-10108,ENTITY_RELATION,revealed attacks by,0.5160178,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,739,ERQ-00740,ENTITY_RELATION,used to send,1,3367,ERQ-03368,ENTITY_RELATION,Send,0.6311656,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,739,ERQ-00740,ENTITY_RELATION,used to send,2,10366,ERQ-10367,ENTITY_RELATION,sent email from,0.6207894,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,739,ERQ-00740,ENTITY_RELATION,used to send,3,901,ERQ-00902,ENTITY_RELATION,sent emails to,0.6080682,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3562,ERQ-03563,ENTITY_RELATION,advertised on,1,2720,ERQ-02721,ENTITY_RELATION,offers for sale,0.5826415,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3562,ERQ-03563,ENTITY_RELATION,advertised on,2,12081,ERQ-12082,ENTITY_RELATION,was found on,0.4925958,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3562,ERQ-03563,ENTITY_RELATION,advertised on,3,2523,ERQ-02524,ENTITY_RELATION,is listed in,0.4831864,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5798,ERQ-05799,ENTITY_RELATION,establishes connection on,1,4003,ERQ-04004,ENTITY_RELATION,attempts to connect to,0.6598786,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5798,ERQ-05799,ENTITY_RELATION,establishes connection on,2,5795,ERQ-05796,ENTITY_RELATION,establishes by installing,0.575744,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5798,ERQ-05799,ENTITY_RELATION,establishes connection on,3,11879,ERQ-11880,ENTITY_RELATION,usually set up on,0.5245083,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6064,ERQ-06065,ENTITY_RELATION,finds API addresses for,1,8487,ERQ-08488,ENTITY_RELATION,loads APIs from,0.5242248,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6064,ERQ-06065,ENTITY_RELATION,finds API addresses for,2,8378,ERQ-08379,ENTITY_RELATION,leverages API,0.5134494,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6064,ERQ-06065,ENTITY_RELATION,finds API addresses for,3,9024,ERQ-09025,ENTITY_RELATION,operates on IP address,0.4950294,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9878,ERQ-09879,ENTITY_RELATION,report on,1,9880,ERQ-09881,ENTITY_RELATION,reported as,0.6456187,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9878,ERQ-09879,ENTITY_RELATION,report on,2,9890,ERQ-09891,ENTITY_RELATION,reported for,0.6411039,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9878,ERQ-09879,ENTITY_RELATION,report on,3,3892,ERQ-03893,ENTITY_RELATION,article about,0.5046091,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9890,ERQ-09891,ENTITY_RELATION,reported for,1,9880,ERQ-09881,ENTITY_RELATION,reported as,0.8647416,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9890,ERQ-09891,ENTITY_RELATION,reported for,2,9878,ERQ-09879,ENTITY_RELATION,report on,0.6411039,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9890,ERQ-09891,ENTITY_RELATION,reported for,3,11656,ERQ-11657,ENTITY_RELATION,user reported detections of,0.6045468,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5886,ERQ-05887,ENTITY_RELATION,exfiltrated data set,1,2178,ERQ-02179,ENTITY_RELATION,exfiltrated data to,0.8334571,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5886,ERQ-05887,ENTITY_RELATION,exfiltrated data set,2,2180,ERQ-02181,ENTITY_RELATION,exfiltrates from,0.676579,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5886,ERQ-05887,ENTITY_RELATION,exfiltrated data set,3,5890,ERQ-05891,ENTITY_RELATION,"exfiltrates data as attachment to email with subject, body, and attachment file name specific to type of data",0.6225192,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8806,ERQ-08807,ENTITY_RELATION,moved laterally towards,1,3551,ERQ-03552,ENTITY_RELATION,adjacent to,0.4195234,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8806,ERQ-08807,ENTITY_RELATION,moved laterally towards,2,3599,ERQ-03600,ENTITY_RELATION,align with,0.4082155,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8806,ERQ-08807,ENTITY_RELATION,moved laterally towards,3,9233,ERQ-09234,ENTITY_RELATION,pivoted to identify,0.3965818,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4166,ERQ-04167,ENTITY_RELATION,billed to,1,9880,ERQ-09881,ENTITY_RELATION,reported as,0.4392312,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4166,ERQ-04167,ENTITY_RELATION,billed to,2,3562,ERQ-03563,ENTITY_RELATION,advertised on,0.4363478,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4166,ERQ-04167,ENTITY_RELATION,billed to,3,8298,ERQ-08299,ENTITY_RELATION,labeled by,0.428843,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4691,ERQ-04692,ENTITY_RELATION,conducted hacking activities against,1,6454,ERQ-06455,ENTITY_RELATION,has carried out intrusions against,0.6997836,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4691,ERQ-04692,ENTITY_RELATION,conducted hacking activities against,2,7553,ERQ-07554,ENTITY_RELATION,is behind cyberattacks targeting,0.6200225,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4691,ERQ-04692,ENTITY_RELATION,conducted hacking activities against,3,1193,ERQ-01194,ENTITY_RELATION,used in targeted attacks against,0.6191758,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8133,ERQ-08134,ENTITY_RELATION,is splitted by,1,1101,ERQ-01102,ENTITY_RELATION,is executed by,0.4529864,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8133,ERQ-08134,ENTITY_RELATION,is splitted by,2,7770,ERQ-07771,ENTITY_RELATION,is formed by concatenating,0.4396353,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8133,ERQ-08134,ENTITY_RELATION,is splitted by,3,7737,ERQ-07738,ENTITY_RELATION,is executed into,0.4191196,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11879,ERQ-11880,ENTITY_RELATION,usually set up on,1,7620,ERQ-07621,ENTITY_RELATION,is configured as,0.5712456,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11879,ERQ-11880,ENTITY_RELATION,usually set up on,2,9236,ERQ-09237,ENTITY_RELATION,placed at,0.5306427,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11879,ERQ-11880,ENTITY_RELATION,usually set up on,3,5795,ERQ-05796,ENTITY_RELATION,establishes by installing,0.5266778,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6428,ERQ-06429,ENTITY_RELATION,has been in charge of North Korea’s covert operations and underground activities against South Korea,1,9040,ERQ-09041,ENTITY_RELATION,orchestrator of cyber-blockade,0.4045255,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6428,ERQ-06429,ENTITY_RELATION,has been in charge of North Korea’s covert operations and underground activities against South Korea,2,6454,ERQ-06455,ENTITY_RELATION,has carried out intrusions against,0.3904009,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6428,ERQ-06429,ENTITY_RELATION,has been in charge of North Korea’s covert operations and underground activities against South Korea,3,4691,ERQ-04692,ENTITY_RELATION,conducted hacking activities against,0.36128,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5352,ERQ-05353,ENTITY_RELATION,detects traffic type,1,11142,ERQ-11143,ENTITY_RELATION,traffic between,0.6343655,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5352,ERQ-05353,ENTITY_RELATION,detects traffic type,2,5346,ERQ-05347,ENTITY_RELATION,detects and blocks,0.500972,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5352,ERQ-05353,ENTITY_RELATION,detects traffic type,3,7681,ERQ-07682,ENTITY_RELATION,is detected by,0.4989139,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,519,ERQ-00520,ENTITY_RELATION,managed by,1,12154,ERQ-12155,ENTITY_RELATION,was operated by,0.642385,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,519,ERQ-00520,ENTITY_RELATION,managed by,2,7984,ERQ-07985,ENTITY_RELATION,is owned and controlled by,0.6003746,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,519,ERQ-00520,ENTITY_RELATION,managed by,3,2613,ERQ-02614,ENTITY_RELATION,likely operated by,0.5867782,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9332,ERQ-09333,ENTITY_RELATION,potentially used to mask,1,863,ERQ-00864,ENTITY_RELATION,is used in,0.4835714,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9332,ERQ-09333,ENTITY_RELATION,potentially used to mask,2,10,ERQ-00011,ENTITY_RELATION,used by,0.4716209,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9332,ERQ-09333,ENTITY_RELATION,potentially used to mask,3,10119,ERQ-10120,ENTITY_RELATION,revealed use of,0.4485225,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8298,ERQ-08299,ENTITY_RELATION,labeled by,1,8882,ERQ-08883,ENTITY_RELATION,not identified by,0.5557222,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8298,ERQ-08299,ENTITY_RELATION,labeled by,2,7175,ERQ-07176,ENTITY_RELATION,indicated by,0.5431403,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8298,ERQ-08299,ENTITY_RELATION,labeled by,3,7806,ERQ-07807,ENTITY_RELATION,is identified in,0.5075828,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8347,ERQ-08348,ENTITY_RELATION,leaked exploit,1,1863,ERQ-01864,ENTITY_RELATION,attempted to exploit,0.6949207,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8347,ERQ-08348,ENTITY_RELATION,leaked exploit,2,11307,ERQ-11308,ENTITY_RELATION,used CVE-2012-0158 exploit,0.6260654,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8347,ERQ-08348,ENTITY_RELATION,leaked exploit,3,5937,ERQ-05938,ENTITY_RELATION,exploited software to install backdoor,0.6204304,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11226,ERQ-11227,ENTITY_RELATION,uncovered lure leveraging document,1,11780,ERQ-11781,ENTITY_RELATION,uses lure,0.6131102,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11226,ERQ-11227,ENTITY_RELATION,uncovered lure leveraging document,2,1254,ERQ-01255,ENTITY_RELATION,are leveraging,0.51514,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11226,ERQ-11227,ENTITY_RELATION,uncovered lure leveraging document,3,1554,ERQ-01555,ENTITY_RELATION,leveraged vulnerability,0.5013044,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7999,ERQ-08000,ENTITY_RELATION,is performed in,1,1293,ERQ-01294,ENTITY_RELATION,carried out via,0.5650314,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7999,ERQ-08000,ENTITY_RELATION,is performed in,2,863,ERQ-00864,ENTITY_RELATION,is used in,0.5621427,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7999,ERQ-08000,ENTITY_RELATION,is performed in,3,1101,ERQ-01102,ENTITY_RELATION,is executed by,0.5554247,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8283,ERQ-08284,ENTITY_RELATION,key path,1,7996,ERQ-07997,ENTITY_RELATION,is path,0.6313546,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8283,ERQ-08284,ENTITY_RELATION,key path,2,9113,ERQ-09114,ENTITY_RELATION,parameter name,0.5013904,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8283,ERQ-08284,ENTITY_RELATION,key path,3,9771,ERQ-09772,ENTITY_RELATION,registry key value,0.4796739,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,816,ERQ-00817,ENTITY_RELATION,has access to,1,1788,ERQ-01789,ENTITY_RELATION,accessed using,0.6575834,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,816,ERQ-00817,ENTITY_RELATION,has access to,2,3087,ERQ-03088,ENTITY_RELATION,used to allow access to,0.6574413,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,816,ERQ-00817,ENTITY_RELATION,has access to,3,3445,ERQ-03446,ENTITY_RELATION,accesses via port,0.5553958,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3596,ERQ-03597,ENTITY_RELATION,alerts on,1,7958,ERQ-07959,ENTITY_RELATION,is notification to,0.5697355,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3596,ERQ-03597,ENTITY_RELATION,alerts on,2,8896,ERQ-08897,ENTITY_RELATION,notified targets,0.5265251,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3596,ERQ-03597,ENTITY_RELATION,alerts on,3,5349,ERQ-05350,ENTITY_RELATION,detects indicators related to,0.5235925,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6454,ERQ-06455,ENTITY_RELATION,has carried out intrusions against,1,4691,ERQ-04692,ENTITY_RELATION,conducted hacking activities against,0.6997836,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6454,ERQ-06455,ENTITY_RELATION,has carried out intrusions against,2,2750,ERQ-02751,ENTITY_RELATION,participated in intrusion into,0.6797804,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6454,ERQ-06455,ENTITY_RELATION,has carried out intrusions against,3,1193,ERQ-01194,ENTITY_RELATION,used in targeted attacks against,0.6368634,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,10261,ERQ-10262,ENTITY_RELATION,scans directory,1,5080,ERQ-05081,ENTITY_RELATION,creates directory,0.5050659,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,10261,ERQ-10262,ENTITY_RELATION,scans directory,2,10421,ERQ-10422,ENTITY_RELATION,serves files from,0.3746396,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,10261,ERQ-10262,ENTITY_RELATION,scans directory,3,10207,ERQ-10208,ENTITY_RELATION,runs via executable,0.3727968,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4415,ERQ-04416,ENTITY_RELATION,carry out,1,1293,ERQ-01294,ENTITY_RELATION,carried out via,0.6546206,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4415,ERQ-04416,ENTITY_RELATION,carry out,2,1292,ERQ-01293,ENTITY_RELATION,carried out orders from,0.5165327,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4415,ERQ-04416,ENTITY_RELATION,carry out,3,1795,ERQ-01796,ENTITY_RELATION,act as,0.5104543,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9566,ERQ-09567,ENTITY_RELATION,queried through,1,1788,ERQ-01789,ENTITY_RELATION,accessed using,0.4794624,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9566,ERQ-09567,ENTITY_RELATION,queried through,2,9570,ERQ-09571,ENTITY_RELATION,queries for country/geolocation,0.4544837,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,9566,ERQ-09567,ENTITY_RELATION,queried through,3,1293,ERQ-01294,ENTITY_RELATION,carried out via,0.4346093,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8354,ERQ-08355,ENTITY_RELATION,led,1,199,ERQ-00200,ENTITY_RELATION,called,0.4142334,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8354,ERQ-08355,ENTITY_RELATION,led,2,5924,ERQ-05925,ENTITY_RELATION,expects,0.3930216,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8354,ERQ-08355,ENTITY_RELATION,led,3,1854,ERQ-01855,ENTITY_RELATION,at layer,0.3912605,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,2523,ERQ-02524,ENTITY_RELATION,is listed in,1,7806,ERQ-07807,ENTITY_RELATION,is identified in,0.5506345,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,2523,ERQ-02524,ENTITY_RELATION,is listed in,2,863,ERQ-00864,ENTITY_RELATION,is used in,0.5148602,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,2523,ERQ-02524,ENTITY_RELATION,is listed in,3,7486,ERQ-07487,ENTITY_RELATION,is added as,0.5034868,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11991,ERQ-11992,ENTITY_RELATION,was aware of,1,6688,ERQ-06689,ENTITY_RELATION,has recognised,0.4691943,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11991,ERQ-11992,ENTITY_RELATION,was aware of,2,6815,ERQ-06816,ENTITY_RELATION,have been known to use,0.408309,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11991,ERQ-11992,ENTITY_RELATION,was aware of,3,10909,ERQ-10910,ENTITY_RELATION,suspected of,0.4019431,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,693,ERQ-00694,ENTITY_RELATION,introduced,1,394,ERQ-00395,ENTITY_RELATION,established,0.5628597,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,693,ERQ-00694,ENTITY_RELATION,introduced,2,11979,ERQ-11980,ENTITY_RELATION,was added,0.4957349,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,693,ERQ-00694,ENTITY_RELATION,introduced,3,7229,ERQ-07230,ENTITY_RELATION,initiate,0.4641523,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,10160,ERQ-10161,ENTITY_RELATION,run on,1,2886,ERQ-02887,ENTITY_RELATION,run,0.7902145,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,10160,ERQ-10161,ENTITY_RELATION,run on,2,1729,ERQ-01730,ENTITY_RELATION,used to run,0.7107701,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,10160,ERQ-10161,ENTITY_RELATION,run on,3,10207,ERQ-10208,ENTITY_RELATION,runs via executable,0.5878617,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7496,ERQ-07497,ENTITY_RELATION,is affected by obfuscation,1,1527,ERQ-01528,ENTITY_RELATION,is obfuscated by,0.7525375,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7496,ERQ-07497,ENTITY_RELATION,is affected by obfuscation,2,1837,ERQ-01838,ENTITY_RELATION,are impacted by,0.4458428,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7496,ERQ-07497,ENTITY_RELATION,is affected by obfuscation,3,3785,ERQ-03786,ENTITY_RELATION,are exposed when accessing,0.4263694,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7549,ERQ-07550,ENTITY_RELATION,is based on unique aspects of,1,4078,ERQ-04079,ENTITY_RELATION,based on code of,0.4595037,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7549,ERQ-07550,ENTITY_RELATION,is based on unique aspects of,2,11775,ERQ-11776,ENTITY_RELATION,uses key material from,0.4180358,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,7549,ERQ-07550,ENTITY_RELATION,is based on unique aspects of,3,1837,ERQ-01838,ENTITY_RELATION,are impacted by,0.4079262,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8248,ERQ-08249,ENTITY_RELATION,is won by,1,11077,ERQ-11078,ENTITY_RELATION,to be able to win,0.5529301,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8248,ERQ-08249,ENTITY_RELATION,is won by,2,2511,ERQ-02512,ENTITY_RELATION,is hosted by,0.4092259,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8248,ERQ-08249,ENTITY_RELATION,is won by,3,1101,ERQ-01102,ENTITY_RELATION,is executed by,0.4069688,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4591,ERQ-04592,ENTITY_RELATION,collects financial information of,1,1299,ERQ-01300,ENTITY_RELATION,collects information such as,0.6650324,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4591,ERQ-04592,ENTITY_RELATION,collects financial information of,2,4587,ERQ-04588,ENTITY_RELATION,collects and sends information about,0.6017048,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,4591,ERQ-04592,ENTITY_RELATION,collects financial information of,3,9658,ERQ-09659,ENTITY_RELATION,receives information about,0.4576887,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6036,ERQ-06037,ENTITY_RELATION,file name is retrieved,1,6035,ERQ-06036,ENTITY_RELATION,file name is,0.7960392,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6036,ERQ-06037,ENTITY_RELATION,file name is retrieved,2,11400,ERQ-11401,ENTITY_RELATION,used filename,0.7040598,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6036,ERQ-06037,ENTITY_RELATION,file name is retrieved,3,1030,ERQ-01031,ENTITY_RELATION,filename for,0.6729038,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5427,ERQ-05428,ENTITY_RELATION,discover campaign targeting,1,9019,ERQ-09020,ENTITY_RELATION,operates campaign targeting,0.65891,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5427,ERQ-05428,ENTITY_RELATION,discover campaign targeting,2,7575,ERQ-07576,ENTITY_RELATION,is campaign against,0.5245526,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5427,ERQ-05428,ENTITY_RELATION,discover campaign targeting,3,2998,ERQ-02999,ENTITY_RELATION,suspects campaign targets,0.5214424,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11750,ERQ-11751,ENTITY_RELATION,uses fallback mechanism,1,6773,ERQ-06774,ENTITY_RELATION,has updater mechanism script matching,0.4333608,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11750,ERQ-11751,ENTITY_RELATION,uses fallback mechanism,2,7035,ERQ-07036,ENTITY_RELATION,implemented using,0.3961541,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,11750,ERQ-11751,ENTITY_RELATION,uses fallback mechanism,3,1194,ERQ-01195,ENTITY_RELATION,used method,0.3913696,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1194,ERQ-01195,ENTITY_RELATION,used method,1,1079,ERQ-01080,ENTITY_RELATION,includes technique,0.5679202,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1194,ERQ-01195,ENTITY_RELATION,used method,2,1732,ERQ-01733,ENTITY_RELATION,used tool,0.5512186,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1194,ERQ-01195,ENTITY_RELATION,used method,3,10,ERQ-00011,ENTITY_RELATION,used by,0.5022166,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8100,ERQ-08101,ENTITY_RELATION,is set to disable certificate validation for,1,11610,ERQ-11611,ENTITY_RELATION,used to perform authentication to,0.4224625,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8100,ERQ-08101,ENTITY_RELATION,is set to disable certificate validation for,2,10612,ERQ-10613,ENTITY_RELATION,signed certificate by,0.4070934,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8100,ERQ-08101,ENTITY_RELATION,is set to disable certificate validation for,3,6779,ERQ-06780,ENTITY_RELATION,has value No Proxy,0.3721638,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1863,ERQ-01864,ENTITY_RELATION,attempted to exploit,1,3588,ERQ-03589,ENTITY_RELATION,aimed to exploit,0.7468965,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1863,ERQ-01864,ENTITY_RELATION,attempted to exploit,2,8347,ERQ-08348,ENTITY_RELATION,leaked exploit,0.6949207,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1863,ERQ-01864,ENTITY_RELATION,attempted to exploit,3,5933,ERQ-05934,ENTITY_RELATION,exploited as part of,0.6613653,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8955,ERQ-08956,ENTITY_RELATION,obtains value of,1,11908,ERQ-11909,ENTITY_RELATION,value contained,0.6047774,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8955,ERQ-08956,ENTITY_RELATION,obtains value of,2,1788,ERQ-01789,ENTITY_RELATION,accessed using,0.4908686,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8955,ERQ-08956,ENTITY_RELATION,obtains value of,3,1325,ERQ-01326,ENTITY_RELATION,contains string value,0.4694579,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8932,ERQ-08933,ENTITY_RELATION,observed interacting with compromised device by,1,11656,ERQ-11657,ENTITY_RELATION,user reported detections of,0.4953105,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8932,ERQ-08933,ENTITY_RELATION,observed interacting with compromised device by,2,8532,ERQ-08533,ENTITY_RELATION,location of infection and data exfiltration,0.4894299,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8932,ERQ-08933,ENTITY_RELATION,observed interacting with compromised device by,3,1863,ERQ-01864,ENTITY_RELATION,attempted to exploit,0.4877003,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5252,ERQ-05253,ENTITY_RELATION,denotes criminal intent by changes in,1,7175,ERQ-07176,ENTITY_RELATION,indicated by,0.4436654,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5252,ERQ-05253,ENTITY_RELATION,denotes criminal intent by changes in,2,8773,ERQ-08774,ENTITY_RELATION,modifications to,0.4232426,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,5252,ERQ-05253,ENTITY_RELATION,denotes criminal intent by changes in,3,5349,ERQ-05350,ENTITY_RELATION,detects indicators related to,0.4131359,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3803,ERQ-03804,ENTITY_RELATION,are likely a mix of,1,8387,ERQ-08388,ENTITY_RELATION,likely are,0.5879771,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3803,ERQ-03804,ENTITY_RELATION,are likely a mix of,2,7555,ERQ-07556,ENTITY_RELATION,is believed to be the group associated with,0.4044967,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3803,ERQ-03804,ENTITY_RELATION,are likely a mix of,3,7549,ERQ-07550,ENTITY_RELATION,is based on unique aspects of,0.392395,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3549,ERQ-03550,ENTITY_RELATION,adds string value,1,1325,ERQ-01326,ENTITY_RELATION,contains string value,0.6869761,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3549,ERQ-03550,ENTITY_RELATION,adds string value,2,7486,ERQ-07487,ENTITY_RELATION,is added as,0.4569602,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,3549,ERQ-03550,ENTITY_RELATION,adds string value,3,11979,ERQ-11980,ENTITY_RELATION,was added,0.4433414,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8171,ERQ-08172,ENTITY_RELATION,is the original name of the module,1,8601,ERQ-08602,ENTITY_RELATION,maintains original name in,0.4868836,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8171,ERQ-08172,ENTITY_RELATION,is the original name of the module,2,7295,ERQ-07296,ENTITY_RELATION,instantiate module with,0.4652648,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,8171,ERQ-08172,ENTITY_RELATION,is the original name of the module,3,412,ERQ-00413,ENTITY_RELATION,renamed from,0.4282153,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6289,ERQ-06290,ENTITY_RELATION,had active campaigns using,1,9019,ERQ-09020,ENTITY_RELATION,operates campaign targeting,0.6633049,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6289,ERQ-06290,ENTITY_RELATION,had active campaigns using,2,7575,ERQ-07576,ENTITY_RELATION,is campaign against,0.6267452,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,6289,ERQ-06290,ENTITY_RELATION,had active campaigns using,3,2998,ERQ-02999,ENTITY_RELATION,suspects campaign targets,0.5486674,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1607,ERQ-01608,ENTITY_RELATION,pointed at,1,9264,ERQ-09265,ENTITY_RELATION,pointed to same IP address as,0.5387247,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1607,ERQ-01608,ENTITY_RELATION,pointed at,2,7175,ERQ-07176,ENTITY_RELATION,indicated by,0.5110212,CAMPIONE: similarita' non prova equivalenza semantica
+entity_relations,1607,ERQ-01608,ENTITY_RELATION,pointed at,3,9236,ERQ-09237,ENTITY_RELATION,placed at,0.4656553,CAMPIONE: similarita' non prova equivalenza semantica

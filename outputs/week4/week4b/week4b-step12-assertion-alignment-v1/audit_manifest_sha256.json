@@ -1,0 +1,15 @@
+{
+  "status": "AUDIT_FROZEN_REPORT_NOT_FINAL_SEMANTIC_GOLD",
+  "files_sha256": {
+    "step12_assertion_alignment_summary.json": "b568ca4163773030f063818b456adf43e9fbc44f23e07de63572834097f59520",
+    "step12_assertion_alignment_report.md": "e1dd1632247e6cab3ce16b12d1cdf6fffd43eb37baeecc284e43fbe630457b18",
+    "strict_endpoint_evidence_candidates.csv": "b7c709f57275cb2ef6bace09bcb8014e8486f8bb5d6987072802b3ccb07b8b2b",
+    "model_assertion_overlap_diagnostics.csv": "cf59d3f03f4ef0da6e61e0947394622a171fa79e34d16e37ffa48ca24bc47915"
+  },
+  "inputs": {
+    "week4a_zip": "0223f0e4de694b536490b08ff78c36a8805d6f23bcee6f0aab33a4a3854f8a50",
+    "neo4j_export_csv": "80d10e694620b67a16bbbcdef7a283b1bf0a30993a6450ea2fc81db7e39bd380",
+    "gold_assertions_csv": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3",
+    "gold_presence_csv": "c203221e120d29d7351ae35b430654ea433bc0be6c5b12477833568ad9a4bd58"
+  }
+}

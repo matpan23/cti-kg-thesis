@@ -1,0 +1,11 @@
+{
+  "version": "week4b_step12_gold_diagnostic_v1",
+  "files": {
+    "docs/week4b_step12_gold_scope_and_protocol.md": "bf590aa18cf11638f2dc0bc6763be1ce843c9aa8202056140038880bf9f14304",
+    "outputs/week4/week4b/week4b-step12-gold-diagnostic-v1/gold_candidate_group_pair_alerts.csv": "3c8289ac7b1b9e9cd262e75eea76e848178b32d56d13faab32f132cbb0ff09fb",
+    "outputs/week4/week4b/week4b-step12-gold-diagnostic-v1/gold_predicate_label_overlap_77.csv": "1a5461903c05feab39a6f2ae2ea4c5f1eb96a805eaa0f02dfc164500d99adb93",
+    "outputs/week4/week4b/week4b-step12-gold-diagnostic-v1/step12_diagnostic_manifest.json": "881efaba337ca59f8272a08c02b5847bee647e95fc22759058ceddb406021c16",
+    "outputs/week4/week4b/week4b-step12-gold-diagnostic-v1/step12_gold_diagnostic_report.md": "510423555ea3b746de0ca8bcdb22b0aef2a578fa04c7eabb85af94bc29cd59e7",
+    "outputs/week4/week4b/week4b-step12-gold-diagnostic-v1/step12_gold_diagnostic_summary.json": "d9391a02641ef959926d269e12851c36a969548916afa79199107b8afa4aab49"
+  }
+}

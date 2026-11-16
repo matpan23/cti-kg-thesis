@@ -1,0 +1,193 @@
+﻿universe,anchor_embedding_index,anchor_request_id,anchor_assertion_kind,anchor_embedding_text,candidate_rank,candidate_embedding_index,candidate_request_id,candidate_assertion_kind,candidate_embedding_text,sample_cosine_similarity,review_note
+event_arguments,13251,EAQ-13252,EVENT_ARGUMENT,malware executed in-memory,1,13252,EAQ-13253,EVENT_ARGUMENT,malware executing commands,0.7342533,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,13251,EAQ-13252,EVENT_ARGUMENT,malware executed in-memory,2,10229,EAQ-10230,EVENT_ARGUMENT,executed malware file,0.7091554,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,13251,EAQ-13252,EVENT_ARGUMENT,malware executed in-memory,3,3984,EAQ-03985,EVENT_ARGUMENT,malware used in operation,0.6622109,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7427,EAQ-07428,EVENT_ARGUMENT,collected file copy,1,17107,EAQ-17108,EVENT_ARGUMENT,self-copied file,0.6513016,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7427,EAQ-07428,EVENT_ARGUMENT,collected file copy,2,8250,EAQ-08251,EVENT_ARGUMENT,copy executed,0.6242715,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7427,EAQ-07428,EVENT_ARGUMENT,collected file copy,3,3600,EAQ-03601,EVENT_ARGUMENT,file received,0.5669231,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11990,EAQ-11991,EVENT_ARGUMENT,infrastructure hostnames,1,4883,EAQ-04884,EVENT_ARGUMENT,used hostname,0.6311481,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11990,EAQ-11991,EVENT_ARGUMENT,infrastructure hostnames,2,1756,EAQ-01757,EVENT_ARGUMENT,used infrastructure,0.5908923,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11990,EAQ-11991,EVENT_ARGUMENT,infrastructure hostnames,3,480,EAQ-00481,EVENT_ARGUMENT,infrastructure component,0.5903385,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,876,EAQ-00877,EVENT_ARGUMENT,communication medium,1,7596,EAQ-07597,EVENT_ARGUMENT,communication device,0.64772,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,876,EAQ-00877,EVENT_ARGUMENT,communication medium,2,7595,EAQ-07596,EVENT_ARGUMENT,communication channel endpoint,0.5578687,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,876,EAQ-00877,EVENT_ARGUMENT,communication medium,3,13587,EAQ-13588,EVENT_ARGUMENT,means of contact,0.5039899,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15781,EAQ-15782,EVENT_ARGUMENT,published malicious packages,1,14780,EAQ-14781,EVENT_ARGUMENT,packages published,0.7501111,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15781,EAQ-15782,EVENT_ARGUMENT,published malicious packages,2,16218,EAQ-16219,EVENT_ARGUMENT,released malware file,0.479841,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15781,EAQ-15782,EVENT_ARGUMENT,published malicious packages,3,10409,EAQ-10410,EVENT_ARGUMENT,exploit system released,0.4668416,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11467,EAQ-11468,EVENT_ARGUMENT,hiring firm,1,6141,EAQ-06142,EVENT_ARGUMENT,applicant organization,0.4314702,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11467,EAQ-11468,EVENT_ARGUMENT,hiring firm,2,9795,EAQ-09796,EVENT_ARGUMENT,employed person,0.4305853,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11467,EAQ-11468,EVENT_ARGUMENT,hiring firm,3,5921,EAQ-05922,EVENT_ARGUMENT,agent teams,0.4268782,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,13864,EAQ-13865,EVENT_ARGUMENT,monitored module,1,13893,EAQ-13894,EVENT_ARGUMENT,monitoring service,0.6251336,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,13864,EAQ-13865,EVENT_ARGUMENT,monitored module,2,1597,EAQ-01598,EVENT_ARGUMENT,monitored surveillanceware family,0.5760898,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,13864,EAQ-13865,EVENT_ARGUMENT,monitored module,3,5012,EAQ-05013,EVENT_ARGUMENT,API used for monitoring,0.5686919,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,17638,EAQ-17639,EVENT_ARGUMENT,software used for reconnaissance,1,17508,EAQ-17509,EVENT_ARGUMENT,software created and launched,0.4858617,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,17638,EAQ-17639,EVENT_ARGUMENT,software used for reconnaissance,2,17530,EAQ-17531,EVENT_ARGUMENT,software fixed,0.4828126,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,17638,EAQ-17639,EVENT_ARGUMENT,software used for reconnaissance,3,17868,EAQ-17869,EVENT_ARGUMENT,spyware deployed,0.4595878,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,312,EAQ-00313,EVENT_ARGUMENT,target operating system,1,14570,EAQ-14571,EVENT_ARGUMENT,operating system supported,0.7488554,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,312,EAQ-00313,EVENT_ARGUMENT,target operating system,2,2352,EAQ-02353,EVENT_ARGUMENT,operating system tested on,0.7208179,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,312,EAQ-00313,EVENT_ARGUMENT,target operating system,3,18547,EAQ-18548,EVENT_ARGUMENT,target package,0.5385702,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15977,EAQ-15978,EVENT_ARGUMENT,recording database,1,8639,EAQ-08640,EVENT_ARGUMENT,data stored in,0.5289065,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15977,EAQ-15978,EVENT_ARGUMENT,recording database,2,16167,EAQ-16168,EVENT_ARGUMENT,registry value data,0.4729038,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15977,EAQ-15978,EVENT_ARGUMENT,recording database,3,12865,EAQ-12866,EVENT_ARGUMENT,log entry,0.444576,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,16970,EAQ-16971,EVENT_ARGUMENT,second stage component,1,18835,EAQ-18836,EVENT_ARGUMENT,test stage,0.5446616,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,16970,EAQ-16971,EVENT_ARGUMENT,second stage component,2,2201,EAQ-02202,EVENT_ARGUMENT,included component,0.5374376,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,16970,EAQ-16971,EVENT_ARGUMENT,second stage component,3,480,EAQ-00481,EVENT_ARGUMENT,infrastructure component,0.5373887,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14378,EAQ-14379,EVENT_ARGUMENT,object replaced,1,14384,EAQ-14385,EVENT_ARGUMENT,object saved,0.7221642,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14378,EAQ-14379,EVENT_ARGUMENT,object replaced,2,2066,EAQ-02067,EVENT_ARGUMENT,dropped object,0.63083,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14378,EAQ-14379,EVENT_ARGUMENT,object replaced,3,14373,EAQ-14374,EVENT_ARGUMENT,object queried,0.6147645,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9397,EAQ-09398,EVENT_ARGUMENT,disguised document,1,10676,EAQ-10677,EVENT_ARGUMENT,file disguised,0.6755505,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9397,EAQ-09398,EVENT_ARGUMENT,disguised document,2,9491,EAQ-09492,EVENT_ARGUMENT,document identified,0.6482043,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9397,EAQ-09398,EVENT_ARGUMENT,disguised document,3,9390,EAQ-09391,EVENT_ARGUMENT,disguise software,0.5778975,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,8438,EAQ-08439,EVENT_ARGUMENT,credentials to replace,1,16476,EAQ-16477,EVENT_ARGUMENT,reset credentials,0.6361201,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,8438,EAQ-08439,EVENT_ARGUMENT,credentials to replace,2,18162,EAQ-18163,EVENT_ARGUMENT,supplied credential,0.630527,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,8438,EAQ-08439,EVENT_ARGUMENT,credentials to replace,3,8386,EAQ-08387,EVENT_ARGUMENT,credential harvester,0.5779989,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4869,EAQ-04870,EVENT_ARGUMENT,uploaded malware,1,16218,EAQ-16219,EVENT_ARGUMENT,released malware file,0.7913047,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4869,EAQ-04870,EVENT_ARGUMENT,uploaded malware,2,5790,EAQ-05791,EVENT_ARGUMENT,additional malware downloaded,0.7318332,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4869,EAQ-04870,EVENT_ARGUMENT,uploaded malware,3,209,EAQ-00210,EVENT_ARGUMENT,delivered malware,0.7223918,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6969,EAQ-06970,EVENT_ARGUMENT,bypassed security mechanisms,1,6565,EAQ-06566,EVENT_ARGUMENT,authentication bypassed by,0.6516104,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6969,EAQ-06970,EVENT_ARGUMENT,bypassed security mechanisms,2,2951,EAQ-02952,EVENT_ARGUMENT,bypassed entity,0.6239225,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6969,EAQ-06970,EVENT_ARGUMENT,bypassed security mechanisms,3,17036,EAQ-17037,EVENT_ARGUMENT,security measure that failed,0.553597,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,19324,EAQ-19325,EVENT_ARGUMENT,underlying algorithm,1,12570,EAQ-12571,EVENT_ARGUMENT,leveraged encryption method,0.4149396,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,19324,EAQ-19325,EVENT_ARGUMENT,underlying algorithm,2,19090,EAQ-19091,EVENT_ARGUMENT,tool used to mimic decryption steps,0.4001987,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,19324,EAQ-19325,EVENT_ARGUMENT,underlying algorithm,3,7347,EAQ-07348,EVENT_ARGUMENT,code deleted,0.3866712,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15310,EAQ-15311,EVENT_ARGUMENT,posting organization,1,15308,EAQ-15309,EVENT_ARGUMENT,posting audience,0.6805027,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15310,EAQ-15311,EVENT_ARGUMENT,posting organization,2,14708,EAQ-14709,EVENT_ARGUMENT,origin organization,0.4463243,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15310,EAQ-15311,EVENT_ARGUMENT,posting organization,3,18189,EAQ-18190,EVENT_ARGUMENT,supporting organizations,0.4097072,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9103,EAQ-09104,EVENT_ARGUMENT,detection systems,1,1110,EAQ-01111,EVENT_ARGUMENT,detection name,0.6812638,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9103,EAQ-09104,EVENT_ARGUMENT,detection systems,2,9096,EAQ-09097,EVENT_ARGUMENT,detection rules provided,0.6383497,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9103,EAQ-09104,EVENT_ARGUMENT,detection systems,3,2022,EAQ-02023,EVENT_ARGUMENT,detected event,0.5230751,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3414,EAQ-03415,EVENT_ARGUMENT,email client,1,16525,EAQ-16526,EVENT_ARGUMENT,response subject,0.4326779,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3414,EAQ-03415,EVENT_ARGUMENT,email client,2,7576,EAQ-07577,EVENT_ARGUMENT,communicated with domain,0.4180299,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3414,EAQ-03415,EVENT_ARGUMENT,email client,3,5499,EAQ-05500,EVENT_ARGUMENT,account used to send phishing email,0.4151253,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5593,EAQ-05594,EVENT_ARGUMENT,activity demonstrated,1,1845,EAQ-01846,EVENT_ARGUMENT,artifact executed,0.4909588,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5593,EAQ-05594,EVENT_ARGUMENT,activity demonstrated,2,14843,EAQ-14844,EVENT_ARGUMENT,participation location,0.4864916,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5593,EAQ-05594,EVENT_ARGUMENT,activity demonstrated,3,1210,EAQ-01211,EVENT_ARGUMENT,operation type,0.4813869,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14007,EAQ-14008,EVENT_ARGUMENT,network environment to restrict from,1,14041,EAQ-14042,EVENT_ARGUMENT,network resource to block,0.6124229,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14007,EAQ-14008,EVENT_ARGUMENT,network environment to restrict from,2,19627,EAQ-19628,EVENT_ARGUMENT,users restricted,0.5102606,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14007,EAQ-14008,EVENT_ARGUMENT,network environment to restrict from,3,14006,EAQ-14007,EVENT_ARGUMENT,network endpoints,0.4804406,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,1125,EAQ-01126,EVENT_ARGUMENT,encrypted file,1,9858,EAQ-09859,EVENT_ARGUMENT,encrypted strings,0.7158979,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,1125,EAQ-01126,EVENT_ARGUMENT,encrypted file,2,10856,EAQ-10857,EVENT_ARGUMENT,file type temporary encrypted file,0.6645858,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,1125,EAQ-01126,EVENT_ARGUMENT,encrypted file,3,3440,EAQ-03441,EVENT_ARGUMENT,encrypted asset,0.6552505,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3959,EAQ-03960,EVENT_ARGUMENT,malware family discovered,1,13127,EAQ-13128,EVENT_ARGUMENT,malware agent disclosed,0.6587874,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3959,EAQ-03960,EVENT_ARGUMENT,malware family discovered,2,3984,EAQ-03985,EVENT_ARGUMENT,malware used in operation,0.6389562,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3959,EAQ-03960,EVENT_ARGUMENT,malware family discovered,3,13310,EAQ-13311,EVENT_ARGUMENT,malware involved in attack,0.6357899,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,2092,EAQ-02093,EVENT_ARGUMENT,event type,1,1129,EAQ-01130,EVENT_ARGUMENT,event id,0.7222059,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,2092,EAQ-02093,EVENT_ARGUMENT,event type,2,2022,EAQ-02023,EVENT_ARGUMENT,detected event,0.6738687,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,2092,EAQ-02093,EVENT_ARGUMENT,event type,3,19242,EAQ-19243,EVENT_ARGUMENT,triggered event,0.646466,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5639,EAQ-05640,EVENT_ARGUMENT,actor employing obfuscation,1,5696,EAQ-05697,EVENT_ARGUMENT,actor repeating tactic,0.5270084,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5639,EAQ-05640,EVENT_ARGUMENT,actor employing obfuscation,2,5641,EAQ-05642,EVENT_ARGUMENT,actor ensuring reporting,0.5222583,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5639,EAQ-05640,EVENT_ARGUMENT,actor employing obfuscation,3,5740,EAQ-05741,EVENT_ARGUMENT,actors identified,0.5117804,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,12649,EAQ-12650,EVENT_ARGUMENT,linker,1,12650,EAQ-12651,EVENT_ARGUMENT,links accessed,0.486742,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,12649,EAQ-12650,EVENT_ARGUMENT,linker,2,481,EAQ-00482,EVENT_ARGUMENT,initiator,0.4247394,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,12649,EAQ-12650,EVENT_ARGUMENT,linker,3,894,EAQ-00895,EVENT_ARGUMENT,coordinator,0.414584,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14608,EAQ-14609,EVENT_ARGUMENT,operation start date,1,1210,EAQ-01211,EVENT_ARGUMENT,operation type,0.5471271,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14608,EAQ-14609,EVENT_ARGUMENT,operation start date,2,8157,EAQ-08158,EVENT_ARGUMENT,continuation date,0.4978821,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14608,EAQ-14609,EVENT_ARGUMENT,operation start date,3,14552,EAQ-14553,EVENT_ARGUMENT,operated procedure,0.4838833,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7135,EAQ-07136,EVENT_ARGUMENT,carrying out,1,15334,EAQ-15335,EVENT_ARGUMENT,practice to carry out,0.6614051,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7135,EAQ-07136,EVENT_ARGUMENT,carrying out,2,10262,EAQ-10263,EVENT_ARGUMENT,executing program,0.4940659,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7135,EAQ-07136,EVENT_ARGUMENT,carrying out,3,49,EAQ-00050,EVENT_ARGUMENT,process,0.4779274,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9,EAQ-00010,EVENT_ARGUMENT,subject,1,16367,EAQ-16368,EVENT_ARGUMENT,reporting subject,0.5855936,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9,EAQ-00010,EVENT_ARGUMENT,subject,2,14320,EAQ-14321,EVENT_ARGUMENT,object of experience,0.4805775,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9,EAQ-00010,EVENT_ARGUMENT,subject,3,14350,EAQ-14351,EVENT_ARGUMENT,object of research,0.4768514,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9167,EAQ-09168,EVENT_ARGUMENT,device information extracted,1,8605,EAQ-08606,EVENT_ARGUMENT,data provided,0.4758121,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9167,EAQ-09168,EVENT_ARGUMENT,device information extracted,2,14570,EAQ-14571,EVENT_ARGUMENT,operating system supported,0.4357515,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9167,EAQ-09168,EVENT_ARGUMENT,device information extracted,3,2352,EAQ-02353,EVENT_ARGUMENT,operating system tested on,0.4345742,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14457,EAQ-14458,EVENT_ARGUMENT,observed payloads,1,10462,EAQ-10463,EVENT_ARGUMENT,exported payload,0.6976309,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14457,EAQ-14458,EVENT_ARGUMENT,observed payloads,2,4208,EAQ-04209,EVENT_ARGUMENT,payload served,0.6947497,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14457,EAQ-14458,EVENT_ARGUMENT,observed payloads,3,14936,EAQ-14937,EVENT_ARGUMENT,payload dumped,0.6341152,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14320,EAQ-14321,EVENT_ARGUMENT,object of experience,1,14300,EAQ-14301,EVENT_ARGUMENT,object of creation,0.6522868,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14320,EAQ-14321,EVENT_ARGUMENT,object of experience,2,14350,EAQ-14351,EVENT_ARGUMENT,object of research,0.6300241,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14320,EAQ-14321,EVENT_ARGUMENT,object of experience,3,14378,EAQ-14379,EVENT_ARGUMENT,object replaced,0.5677878,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5366,EAQ-05367,EVENT_ARGUMENT,about location,1,12754,EAQ-12755,EVENT_ARGUMENT,location created,0.7393607,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5366,EAQ-05367,EVENT_ARGUMENT,about location,2,12761,EAQ-12762,EVENT_ARGUMENT,location found on,0.6960763,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,5366,EAQ-05367,EVENT_ARGUMENT,about location,3,19307,EAQ-19308,EVENT_ARGUMENT,unavailability location,0.6109709,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,17508,EAQ-17509,EVENT_ARGUMENT,software created and launched,1,17530,EAQ-17531,EVENT_ARGUMENT,software fixed,0.6617931,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,17508,EAQ-17509,EVENT_ARGUMENT,software created and launched,2,17591,EAQ-17592,EVENT_ARGUMENT,software silently launched,0.5981516,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,17508,EAQ-17509,EVENT_ARGUMENT,software created and launched,3,15201,EAQ-15202,EVENT_ARGUMENT,plug-in launched,0.5715655,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9889,EAQ-09890,EVENT_ARGUMENT,end time,1,636,EAQ-00637,EVENT_ARGUMENT,time period,0.4294538,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9889,EAQ-09890,EVENT_ARGUMENT,end time,2,18951,EAQ-18952,EVENT_ARGUMENT,timestamp evidence,0.3890907,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9889,EAQ-09890,EVENT_ARGUMENT,end time,3,2092,EAQ-02093,EVENT_ARGUMENT,event type,0.3701076,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,993,EAQ-00994,EVENT_ARGUMENT,populates field,1,11075,EAQ-11076,EVENT_ARGUMENT,forming files,0.3750751,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,993,EAQ-00994,EVENT_ARGUMENT,populates field,2,12683,EAQ-12684,EVENT_ARGUMENT,loaded by,0.3492149,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,993,EAQ-00994,EVENT_ARGUMENT,populates field,3,14843,EAQ-14844,EVENT_ARGUMENT,participation location,0.3382934,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9496,EAQ-09497,EVENT_ARGUMENT,document name,1,9491,EAQ-09492,EVENT_ARGUMENT,document identified,0.7380137,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9496,EAQ-09497,EVENT_ARGUMENT,document name,2,9397,EAQ-09398,EVENT_ARGUMENT,disguised document,0.5616068,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9496,EAQ-09497,EVENT_ARGUMENT,document name,3,251,EAQ-00252,EVENT_ARGUMENT,file saved,0.4987705,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3855,EAQ-03856,EVENT_ARGUMENT,leaked items,1,9286,EAQ-09287,EVENT_ARGUMENT,disclosed versions,0.4440141,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3855,EAQ-03856,EVENT_ARGUMENT,leaked items,2,8276,EAQ-08277,EVENT_ARGUMENT,cracked credential data,0.432369,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3855,EAQ-03856,EVENT_ARGUMENT,leaked items,3,12656,EAQ-12657,EVENT_ARGUMENT,list retrieved,0.4060944,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6873,EAQ-06874,EVENT_ARGUMENT,botnet operators,1,6864,EAQ-06865,EVENT_ARGUMENT,botnet device type,0.6795401,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6873,EAQ-06874,EVENT_ARGUMENT,botnet operators,2,6854,EAQ-06855,EVENT_ARGUMENT,botmaster using DDNS,0.5956479,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6873,EAQ-06874,EVENT_ARGUMENT,botnet operators,3,3984,EAQ-03985,EVENT_ARGUMENT,malware used in operation,0.5305679,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15712,EAQ-15713,EVENT_ARGUMENT,protocol endpoint,1,17061,EAQ-17062,EVENT_ARGUMENT,security protocol,0.651176,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15712,EAQ-15713,EVENT_ARGUMENT,protocol endpoint,2,862,EAQ-00863,EVENT_ARGUMENT,application layer protocol,0.6240863,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15712,EAQ-15713,EVENT_ARGUMENT,protocol endpoint,3,7595,EAQ-07596,EVENT_ARGUMENT,communication channel endpoint,0.6031943,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7508,EAQ-07509,EVENT_ARGUMENT,command shell,1,11143,EAQ-11144,EVENT_ARGUMENT,function called by web shell,0.6082101,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7508,EAQ-07509,EVENT_ARGUMENT,command shell,2,5351,EAQ-05352,EVENT_ARGUMENT,WebShell,0.6025749,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,7508,EAQ-07509,EVENT_ARGUMENT,command shell,3,7541,EAQ-07542,EVENT_ARGUMENT,commands sent to reverse shell,0.5584939,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,10409,EAQ-10410,EVENT_ARGUMENT,exploit system released,1,3535,EAQ-03536,EVENT_ARGUMENT,exploit delivered,0.7513884,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,10409,EAQ-10410,EVENT_ARGUMENT,exploit system released,2,789,EAQ-00790,EVENT_ARGUMENT,exploit user,0.6908324,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,10409,EAQ-10410,EVENT_ARGUMENT,exploit system released,3,10415,EAQ-10416,EVENT_ARGUMENT,exploit used in,0.6854284,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14093,EAQ-14094,EVENT_ARGUMENT,new Network Provider,1,14019,EAQ-14020,EVENT_ARGUMENT,network lacking process,0.4788104,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14093,EAQ-14094,EVENT_ARGUMENT,new Network Provider,2,4062,EAQ-04063,EVENT_ARGUMENT,network hop,0.4475051,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14093,EAQ-14094,EVENT_ARGUMENT,new Network Provider,3,14029,EAQ-14030,EVENT_ARGUMENT,network port accessed,0.4428428,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6161,EAQ-06162,EVENT_ARGUMENT,applies to,1,6141,EAQ-06142,EVENT_ARGUMENT,applicant organization,0.4890151,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6161,EAQ-06162,EVENT_ARGUMENT,applies to,2,11789,EAQ-11790,EVENT_ARGUMENT,included person,0.4441726,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6161,EAQ-06162,EVENT_ARGUMENT,applies to,3,9,EAQ-00010,EVENT_ARGUMENT,subject,0.4285498,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9311,EAQ-09312,EVENT_ARGUMENT,discovered campaigns,1,16959,EAQ-16960,EVENT_ARGUMENT,second campaign,0.6229229,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9311,EAQ-09312,EVENT_ARGUMENT,discovered campaigns,2,4048,EAQ-04049,EVENT_ARGUMENT,named campaign,0.6153886,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9311,EAQ-09312,EVENT_ARGUMENT,discovered campaigns,3,247,EAQ-00248,EVENT_ARGUMENT,attack campaign,0.4569845,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14552,EAQ-14553,EVENT_ARGUMENT,operated procedure,1,1210,EAQ-01211,EVENT_ARGUMENT,operation type,0.6768928,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14552,EAQ-14553,EVENT_ARGUMENT,operated procedure,2,284,EAQ-00285,EVENT_ARGUMENT,process executed,0.5183871,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14552,EAQ-14553,EVENT_ARGUMENT,operated procedure,3,18778,EAQ-18779,EVENT_ARGUMENT,techniques performed,0.5017564,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14922,EAQ-14923,EVENT_ARGUMENT,payload containing compiled script,1,4208,EAQ-04209,EVENT_ARGUMENT,payload served,0.6362487,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14922,EAQ-14923,EVENT_ARGUMENT,payload containing compiled script,2,14921,EAQ-14922,EVENT_ARGUMENT,payload container type,0.6352375,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14922,EAQ-14923,EVENT_ARGUMENT,payload containing compiled script,3,14936,EAQ-14937,EVENT_ARGUMENT,payload dumped,0.6035053,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6322,EAQ-06323,EVENT_ARGUMENT,associated profile,1,1224,EAQ-01225,EVENT_ARGUMENT,profiled attribute,0.6511294,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6322,EAQ-06323,EVENT_ARGUMENT,associated profile,2,2571,EAQ-02572,EVENT_ARGUMENT,target account type,0.4430697,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,6322,EAQ-06323,EVENT_ARGUMENT,associated profile,3,9810,EAQ-09811,EVENT_ARGUMENT,enabled entity,0.4379643,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4208,EAQ-04209,EVENT_ARGUMENT,payload served,1,14936,EAQ-14937,EVENT_ARGUMENT,payload dumped,0.7606595,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4208,EAQ-04209,EVENT_ARGUMENT,payload served,2,10462,EAQ-10463,EVENT_ARGUMENT,exported payload,0.7143667,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4208,EAQ-04209,EVENT_ARGUMENT,payload served,3,14959,EAQ-14960,EVENT_ARGUMENT,payload performing copy,0.7013114,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15561,EAQ-15562,EVENT_ARGUMENT,process used to run DLL,1,1530,EAQ-01531,EVENT_ARGUMENT,injected DLL,0.6525009,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15561,EAQ-15562,EVENT_ARGUMENT,process used to run DLL,2,5130,EAQ-05131,EVENT_ARGUMENT,DLL modified,0.5239745,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15561,EAQ-15562,EVENT_ARGUMENT,process used to run DLL,3,284,EAQ-00285,EVENT_ARGUMENT,process executed,0.5038021,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9868,EAQ-09869,EVENT_ARGUMENT,encryption class,1,9858,EAQ-09859,EVENT_ARGUMENT,encrypted strings,0.6733126,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9868,EAQ-09869,EVENT_ARGUMENT,encryption class,2,119,EAQ-00120,EVENT_ARGUMENT,encryption key,0.6432963,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,9868,EAQ-09869,EVENT_ARGUMENT,encryption class,3,1125,EAQ-01126,EVENT_ARGUMENT,encrypted file,0.642024,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3590,EAQ-03591,EVENT_ARGUMENT,file extensions,1,10861,EAQ-10862,EVENT_ARGUMENT,file types enumerated,0.643088,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3590,EAQ-03591,EVENT_ARGUMENT,file extensions,2,10638,EAQ-10639,EVENT_ARGUMENT,file containing,0.4902371,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,3590,EAQ-03591,EVENT_ARGUMENT,file extensions,3,251,EAQ-00252,EVENT_ARGUMENT,file saved,0.4562047,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4777,EAQ-04778,EVENT_ARGUMENT,threads started,1,12650,EAQ-12651,EVENT_ARGUMENT,links accessed,0.4212468,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4777,EAQ-04778,EVENT_ARGUMENT,threads started,2,17907,EAQ-17908,EVENT_ARGUMENT,started file,0.4205408,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,4777,EAQ-04778,EVENT_ARGUMENT,threads started,3,7984,EAQ-07985,EVENT_ARGUMENT,connecting process,0.4109009,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15408,EAQ-15409,EVENT_ARGUMENT,privilege context,1,3462,EAQ-03463,EVENT_ARGUMENT,environment checked,0.4418944,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15408,EAQ-15409,EVENT_ARGUMENT,privilege context,2,19989,EAQ-19990,EVENT_ARGUMENT,within process,0.4250181,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15408,EAQ-15409,EVENT_ARGUMENT,privilege context,3,10267,EAQ-10268,EVENT_ARGUMENT,execution context executable,0.4127651,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,49,EAQ-00050,EVENT_ARGUMENT,process,1,15490,EAQ-15491,EVENT_ARGUMENT,process identified,0.6520309,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,49,EAQ-00050,EVENT_ARGUMENT,process,2,7984,EAQ-07985,EVENT_ARGUMENT,connecting process,0.6471413,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,49,EAQ-00050,EVENT_ARGUMENT,process,3,284,EAQ-00285,EVENT_ARGUMENT,process executed,0.6382455,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15323,EAQ-15324,EVENT_ARGUMENT,potential people tracked,1,19145,EAQ-19146,EVENT_ARGUMENT,tracked command,0.5369892,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15323,EAQ-15324,EVENT_ARGUMENT,potential people tracked,2,4747,EAQ-04748,EVENT_ARGUMENT,targeted victims,0.4439031,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15323,EAQ-15324,EVENT_ARGUMENT,potential people tracked,3,1597,EAQ-01598,EVENT_ARGUMENT,monitored surveillanceware family,0.4408647,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,10250,EAQ-10251,EVENT_ARGUMENT,executed upon opening the document,1,9491,EAQ-09492,EVENT_ARGUMENT,document identified,0.5132284,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,10250,EAQ-10251,EVENT_ARGUMENT,executed upon opening the document,2,9496,EAQ-09497,EVENT_ARGUMENT,document name,0.4956343,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,10250,EAQ-10251,EVENT_ARGUMENT,executed upon opening the document,3,612,EAQ-00613,EVENT_ARGUMENT,opened file,0.4736344,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,1210,EAQ-01211,EVENT_ARGUMENT,operation type,1,14552,EAQ-14553,EVENT_ARGUMENT,operated procedure,0.6768928,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,1210,EAQ-01211,EVENT_ARGUMENT,operation type,2,3512,EAQ-03513,EVENT_ARGUMENT,execution mode,0.5678117,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,1210,EAQ-01211,EVENT_ARGUMENT,operation type,3,14608,EAQ-14609,EVENT_ARGUMENT,operation start date,0.5471271,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15242,EAQ-15243,EVENT_ARGUMENT,political party supports,1,15629,EAQ-15630,EVENT_ARGUMENT,program supporter,0.4942573,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15242,EAQ-15243,EVENT_ARGUMENT,political party supports,2,18189,EAQ-18190,EVENT_ARGUMENT,supporting organizations,0.4774127,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15242,EAQ-15243,EVENT_ARGUMENT,political party supports,3,18192,EAQ-18193,EVENT_ARGUMENT,supporting tool,0.3649736,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,19276,EAQ-19277,EVENT_ARGUMENT,trojanized file,1,1790,EAQ-01791,EVENT_ARGUMENT,Trojan program used,0.7244594,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,19276,EAQ-19277,EVENT_ARGUMENT,trojanized file,2,16218,EAQ-16219,EVENT_ARGUMENT,released malware file,0.6140887,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,19276,EAQ-19277,EVENT_ARGUMENT,trojanized file,3,10229,EAQ-10230,EVENT_ARGUMENT,executed malware file,0.5841452,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15437,EAQ-15438,EVENT_ARGUMENT,probably injected process,1,378,EAQ-00379,EVENT_ARGUMENT,injection target process,0.7956278,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15437,EAQ-15438,EVENT_ARGUMENT,probably injected process,2,15498,EAQ-15499,EVENT_ARGUMENT,process injected with shellcode,0.6995184,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,15437,EAQ-15438,EVENT_ARGUMENT,probably injected process,3,1530,EAQ-01531,EVENT_ARGUMENT,injected DLL,0.6671789,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11456,EAQ-11457,EVENT_ARGUMENT,hijacked addresses,1,7776,EAQ-07777,EVENT_ARGUMENT,compromised computer at,0.4472599,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11456,EAQ-11457,EVENT_ARGUMENT,hijacked addresses,2,885,EAQ-00886,EVENT_ARGUMENT,compromised website,0.4388005,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,11456,EAQ-11457,EVENT_ARGUMENT,hijacked addresses,3,6399,EAQ-06400,EVENT_ARGUMENT,attack instances identified,0.4271255,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14414,EAQ-14415,EVENT_ARGUMENT,objects loaded,1,12683,EAQ-12684,EVENT_ARGUMENT,loaded by,0.7036282,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14414,EAQ-14415,EVENT_ARGUMENT,objects loaded,2,14384,EAQ-14385,EVENT_ARGUMENT,object saved,0.6304862,CAMPIONE: similarita' non prova equivalenza semantica
+event_arguments,14414,EAQ-14415,EVENT_ARGUMENT,objects loaded,3,12718,EAQ-12719,EVENT_ARGUMENT,loader function called,0.6065873,CAMPIONE: similarita' non prova equivalenza semantica

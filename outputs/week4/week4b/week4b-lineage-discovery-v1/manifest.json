@@ -1,0 +1,25 @@
+{
+  "step": "11D.2",
+  "inputs": {
+    "entity_relations": {
+      "path": "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_input_entity_relations_v1.csv",
+      "rows": 12690,
+      "sha256": "495387e26fefd5c0c5e6f90a05bb8bbc648b63e613768e0f9769b7a9fbb7b133"
+    },
+    "event_arguments": {
+      "path": "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_input_event_arguments_v1.csv",
+      "rows": 20356,
+      "sha256": "87fddb5c571357a0985ca6d70c84e7876c19c93a183c0db1d3601473ca347d59"
+    }
+  },
+  "code_references": 62,
+  "schema_candidates": 170,
+  "bridge_summary_rows": 124,
+  "bridge_candidate_rows": 5568,
+  "guarantees": [
+    "no Azure",
+    "no merge",
+    "no fuzzy matching",
+    "exact text bridges are diagnostic only"
+  ]
+}

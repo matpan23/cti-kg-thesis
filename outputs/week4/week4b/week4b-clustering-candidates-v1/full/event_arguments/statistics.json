@@ -1,0 +1,25 @@
+{
+  "selected_rows": 20355,
+  "dimensions": 3072,
+  "assertion_kind_counts": {
+    "EVENT_ARGUMENT": 20355
+  },
+  "pca": {
+    "pca_dimensions": 24,
+    "pca_explained_variance_ratio_sum": 0.3185327649116516
+  },
+  "hdbscan_clusters": 1075,
+  "candidate_groups_for_review": 1075,
+  "rows_in_candidate_groups": 5680,
+  "noise_or_unassigned_rows": 14675,
+  "noise_share": 0.720953,
+  "per_assertion_kind": [
+    {
+      "kind": "EVENT_ARGUMENT",
+      "hdbscan_clusters": 1075,
+      "agglo_candidate_groups": 1075,
+      "agglomerative_cosine_threshold": 0.995
+    }
+  ],
+  "warning": "Clustering PROVVISORIO. Nessun predicato canonico assegnato. Necessaria revisione umana."
+}

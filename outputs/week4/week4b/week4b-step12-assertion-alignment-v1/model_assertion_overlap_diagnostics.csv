@@ -1,0 +1,75 @@
+report_id,assertion_id,assertion_kind,predicate,overlaps_any_gold_evidence,number_gold_assertion_span_overlaps,has_any_gold_endpoint_surface_match,has_both_gold_endpoint_surfaces_directed_any_span,has_directed_endpoints_and_evidence_overlap_with_gold
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,target,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,object,True,1,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002::EVENT_ARGUMENT::A4,EVENT_ARGUMENT,instrument,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R6,ENTITY_RELATION,persistence mechanism is,True,2,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R7,ENTITY_RELATION,C2 communication channel,True,2,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R8,ENTITY_RELATION,communicates with domain,False,0,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A11,EVENT_ARGUMENT,access mechanism,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A12,EVENT_ARGUMENT,credential,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A13,EVENT_ARGUMENT,source host,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A14,EVENT_ARGUMENT,malware,True,2,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A15,EVENT_ARGUMENT,persistence mechanism,True,1,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A16,EVENT_ARGUMENT,communication channel,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A3,EVENT_ARGUMENT,database,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A4,EVENT_ARGUMENT,database,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A5,EVENT_ARGUMENT,tool,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A6,EVENT_ARGUMENT,tool,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A7,EVENT_ARGUMENT,data source,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R1,ENTITY_RELATION,executed commands,False,0,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R2,ENTITY_RELATION,used tool,True,2,True,True,True
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R3,ENTITY_RELATION,used tool,True,2,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A1,EVENT_ARGUMENT,recovered commands,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A10,EVENT_ARGUMENT,technique conducted,True,1,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A11,EVENT_ARGUMENT,tool used,True,1,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A12,EVENT_ARGUMENT,resource used,True,2,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A13,EVENT_ARGUMENT,targets,True,2,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A14,EVENT_ARGUMENT,actor,True,2,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A15,EVENT_ARGUMENT,tool used,True,2,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A16,EVENT_ARGUMENT,artifacts executed,True,2,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A17,EVENT_ARGUMENT,observation,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A18,EVENT_ARGUMENT,artifact observed,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,recovered malware,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A3,EVENT_ARGUMENT,commands executed by,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A4,EVENT_ARGUMENT,targets,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A5,EVENT_ARGUMENT,actor,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A6,EVENT_ARGUMENT,insight gained,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A7,EVENT_ARGUMENT,published tools,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A8,EVENT_ARGUMENT,subject,False,0,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A9,EVENT_ARGUMENT,tools used,False,0,False,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R1,ENTITY_RELATION,uses backdoor,True,7,True,True,True
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R10,ENTITY_RELATION,communicates to domain,True,2,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R11,ENTITY_RELATION,communicates to domain,True,3,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R12,ENTITY_RELATION,communicates to domain,True,3,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R13,ENTITY_RELATION,communicates to domain,True,3,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R14,ENTITY_RELATION,communicates to domain,True,1,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R2,ENTITY_RELATION,uses backdoor,True,11,True,True,True
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R8,ENTITY_RELATION,created detection rules for,True,9,True,False,False
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R9,ENTITY_RELATION,communicates to domain,True,2,True,False,False
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,partner organization,True,4,True,False,False
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002::EVENT_ARGUMENT::A3,EVENT_ARGUMENT,partner organization,True,4,True,False,False
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003::EVENT_ARGUMENT::A1,EVENT_ARGUMENT,partner,True,4,True,False,False
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,partner,True,4,True,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A1,EVENT_ARGUMENT,actor,False,0,True,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A12,EVENT_ARGUMENT,instrument,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,topic,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A3,EVENT_ARGUMENT,actor,False,0,True,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A5,EVENT_ARGUMENT,topic,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A6,EVENT_ARGUMENT,actor,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A7,EVENT_ARGUMENT,actor,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A8,EVENT_ARGUMENT,actor,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A9,EVENT_ARGUMENT,actor,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A1,EVENT_ARGUMENT,malware,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,operation type,True,3,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A5,EVENT_ARGUMENT,directories created,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R1,ENTITY_RELATION,drops,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R2,ENTITY_RELATION,creates,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,created directories,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A3,EVENT_ARGUMENT,payload version,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A4,EVENT_ARGUMENT,target directory,True,2,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A5,EVENT_ARGUMENT,unzipped payload,True,2,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A6,EVENT_ARGUMENT,called function,True,2,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004::EVENT_ARGUMENT::A1,EVENT_ARGUMENT,collected information about the victim,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A1,EVENT_ARGUMENT,object,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A2,EVENT_ARGUMENT,protected group,False,0,False,False,False
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A3,EVENT_ARGUMENT,protection layer,False,0,False,False,False

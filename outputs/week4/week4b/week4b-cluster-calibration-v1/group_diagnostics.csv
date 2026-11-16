@@ -1,0 +1,16 @@
+﻿universe,candidate_group_id,members,representative_request_id,representative_text,original_pairwise_cosine_min,original_pairwise_cosine_median,original_pairwise_cosine_max,llm_different,llm_nonidentical_equivalent,llm_inverse,llm_uncertain,provenance_certified
+entity_relations,P000001,8,ERQ-00008,owned by,0.204285,0.326546,0.771241,5,2,0,0,NO
+entity_relations,P000002,17,ERQ-00011,used by,0.248728,0.426095,0.862834,13,1,1,1,NO
+entity_relations,P000006,9,ERQ-09237,placed at,0.265066,0.356426,0.828475,7,0,0,1,NO
+entity_relations,P000007,20,ERQ-10208,runs via executable,0.227194,0.447147,0.917071,17,2,0,0,NO
+entity_relations,P000010,15,ERQ-01194,used in targeted attacks against,0.284167,0.510061,0.776057,14,0,0,0,NO
+entity_relations,P000017,16,ERQ-03925,associated exclusively with,0.215208,0.386517,0.716616,15,0,0,0,NO
+event_arguments,P000001,15,EAQ-14379,object replaced,0.089455,0.261917,0.722164,14,0,0,0,NO
+event_arguments,P000002,11,EAQ-02765,accused person,0.145536,0.317679,0.719463,10,0,0,0,NO
+event_arguments,P000004,47,EAQ-03985,malware used in operation,0.328504,0.569989,0.849766,44,2,0,0,NO
+event_arguments,P000007,9,EAQ-00172,API call,0.229042,0.405529,0.790329,5,3,0,0,NO
+event_arguments,P000008,17,EAQ-00177,installed software,0.235431,0.394033,0.79089,14,1,0,1,NO
+event_arguments,P000010,28,EAQ-00945,file used,0.218649,0.428573,0.804465,27,0,0,0,NO
+event_arguments,P000011,17,EAQ-10266,execution argument,0.291668,0.594394,0.852214,16,0,0,0,NO
+event_arguments,P000015,22,EAQ-00611,network accessed,0.157307,0.378477,0.793076,20,0,0,1,NO
+event_arguments,P000022,10,EAQ-18190,supporting organizations,0.203166,0.349357,0.907092,8,1,0,0,NO

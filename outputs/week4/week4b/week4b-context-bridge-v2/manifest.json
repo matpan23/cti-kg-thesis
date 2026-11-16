@@ -1,0 +1,11 @@
+{
+  "step": "Week 4b - STEP 11D.3.1",
+  "created_utc": "2026-11-09T15:54:26.722890+00:00",
+  "provenance_certified": false,
+  "method": "exact predicate label + exact structural-key bridge; no fuzzy/casefold/embedding similarity",
+  "outputs": {
+    "summary_rows": 33046,
+    "context_candidate_rows": 2,
+    "cluster_context_review_rows": 0
+  }
+}

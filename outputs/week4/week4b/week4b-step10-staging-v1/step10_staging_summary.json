@@ -1,0 +1,52 @@
+{
+  "automatic_merges": 0,
+  "canonical_predicates_approved": 0,
+  "embedding_requests": 33044,
+  "mapping_status_counts": {
+    "GROUP_PENDING_SEMANTIC_VALIDATION": 9569,
+    "NOISE_OR_UNASSIGNED": 23422,
+    "PLAUSIBLE_NOT_VALIDATED_NO_MERGE": 11,
+    "REJECTED_AS_PROPOSED_NO_MERGE": 9,
+    "UNRESOLVED_NO_MERGE": 35
+  },
+  "notes": [
+    "STAGING ONLY: non e il mapping canonico definitivo",
+    "Le proposte LLM e la QA sulle label NON autorizzano equivalenze",
+    "Nessun compression ratio canonico, Gold o Layer1 modificato"
+  ],
+  "provenance_certified": false,
+  "raw_rows": 33046,
+  "universe_statistics": {
+    "entity_relations": {
+      "cluster_groups": 768,
+      "embedding_requests": 12689,
+      "mapped_raw_ids": 12690,
+      "qa_embedding_requests": 25,
+      "raw_rows": 12690,
+      "raw_rows_not_embedded": 0,
+      "status_counts": {
+        "GROUP_PENDING_SEMANTIC_VALIDATION": 3918,
+        "NOISE_OR_UNASSIGNED": 8747,
+        "PLAUSIBLE_NOT_VALIDATED_NO_MERGE": 9,
+        "REJECTED_AS_PROPOSED_NO_MERGE": 4,
+        "UNRESOLVED_NO_MERGE": 12
+      }
+    },
+    "event_arguments": {
+      "cluster_groups": 1075,
+      "embedding_requests": 20355,
+      "mapped_raw_ids": 20356,
+      "qa_embedding_requests": 30,
+      "raw_rows": 20356,
+      "raw_rows_not_embedded": 0,
+      "status_counts": {
+        "GROUP_PENDING_SEMANTIC_VALIDATION": 5651,
+        "NOISE_OR_UNASSIGNED": 14675,
+        "PLAUSIBLE_NOT_VALIDATED_NO_MERGE": 2,
+        "REJECTED_AS_PROPOSED_NO_MERGE": 5,
+        "UNRESOLVED_NO_MERGE": 23
+      }
+    }
+  },
+  "version": "week4b_step10_staging_v1"
+}

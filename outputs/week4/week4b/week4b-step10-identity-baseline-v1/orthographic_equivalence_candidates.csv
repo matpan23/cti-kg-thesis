@@ -1,0 +1,3 @@
+﻿orthographic_candidate_id,universe,embedding_request_id,raw_predicate_ids_json,raw_surfaces_json,normalized_surface,normalization_rule,semantic_equivalence_approved,disposition
+ORTHO-0001,entity_relations,ERQ-00799,"[""ER-9a60f21432eec2e6"", ""ER-426088bd96b275a0""]","[""defines"", ""deﬁnes""]",defines,NFKC_ONLY,NO,ORTHOGRAPHIC_CANDIDATE_ONLY
+ORTHO-0002,event_arguments,EAQ-03523,"[""EA-51d0e73929f12720"", ""EA-39cebc15032795de""]","[""exfiltrated file"", ""exﬁltrated file""]",exfiltrated file,NFKC_ONLY,NO,ORTHOGRAPHIC_CANDIDATE_ONLY

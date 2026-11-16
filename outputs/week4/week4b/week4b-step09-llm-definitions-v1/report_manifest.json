@@ -1,0 +1,27 @@
+{
+  "protocol_version": "week4b-step09-label-only-definitions-v1",
+  "total_candidate_groups": 1843,
+  "total_members_in_candidates": 9622,
+  "groups_reviewed": 16,
+  "member_decisions": 219,
+  "noncohesive_names_discarded": 10,
+  "source": {
+    "queue": "d4416d2ecc350a71e0c9fa726ee0b8fb81ff63693270ecff362a040808e5c0eb",
+    "workspace_manifest": "eefdd2d6a33305d2cdd0d5f95a8a3f1af86dd67ba20d062732f21e0a20b767e2",
+    "full_manifests": {
+      "entity_relations": "eaec59ecd69bf9d06897d5a3f385acab8b5f302872767a4bfe2fd49d0477da61",
+      "event_arguments": "60105b8fda6d6fdee1f2cbcaed0b7891af852c3b70db4c0045a80d33582bf9be"
+    },
+    "config": "cbb3982175e031dda0d5e3705b81924b453105e360320c3fcb03d1117e1ab5dc"
+  },
+  "prompt_sha256": "0f5d8e5789453f71ba2feae6366213bf581d54bf9a0d0c741fc72574027a0aca",
+  "outputs_sha256": {
+    "llm_cluster_definitions.csv": "c619f47b70162bcaabb14b454fb5b916ecd640f0d429b7feae8472213ebba549",
+    "llm_member_assessments.csv": "ddbd2d25f67cff69f7f8a44d8c65123a2e5126f6a66e4e32ac3f4a18b33ed143",
+    "llm_review_queue.csv": "076e728278329b32186698ed685c10d275f245fe6c7be44e7b0b669224c16aca",
+    "step09_results.md": "fddfdfbeb2737604d19bbd446c5c15823643dd6eb56de49c2e8097f3f658be2d"
+  },
+  "gold_standard_annotations_created": false,
+  "canonical_mapping_created": false,
+  "automatic_merge_authorized": false
+}

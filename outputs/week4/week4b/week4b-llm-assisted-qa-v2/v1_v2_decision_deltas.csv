@@ -1,0 +1,46 @@
+﻿universe,candidate_group_id,embedding_request_id,embedding_text,judgement_v1,judgement_v2,changed
+entity_relations,P000001,ERQ-00008,owned by,EQUIVALENT,EQUIVALENT,NO
+entity_relations,P000001,ERQ-03811,are main shareholders of,UNCERTAIN,DIFFERENT,YES
+entity_relations,P000001,ERQ-04493,chief executive officer at,DIFFERENT,DIFFERENT,NO
+entity_relations,P000001,ERQ-05281,deputy chair of,DIFFERENT,DIFFERENT,NO
+entity_relations,P000001,ERQ-06645,has ownership stakes in,EQUIVALENT,EQUIVALENT,NO
+entity_relations,P000001,ERQ-07985,is owned and controlled by,EQUIVALENT,EQUIVALENT,NO
+entity_relations,P000001,ERQ-10404,served as head of,DIFFERENT,DIFFERENT,NO
+entity_relations,P000001,ERQ-11969,was a colonel in,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-00010,subject,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-00637,time period,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-02067,dropped object,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-06211,arrangement,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-07672,comparison industry sector,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-07674,comparison nation,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-14260,object found,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-14301,object of creation,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-14321,object of experience,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-14349,object of reproduction,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-14351,object of research,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-14379,object replaced,EQUIVALENT,EQUIVALENT,NO
+event_arguments,P000001,EAQ-14385,object saved,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-15114,perspective of,DIFFERENT,DIFFERENT,NO
+event_arguments,P000001,EAQ-15118,phase,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-00611,network accessed,EQUIVALENT,EQUIVALENT,NO
+event_arguments,P000015,EAQ-00752,accessed network,INVERSE,UNCERTAIN,YES
+event_arguments,P000015,EAQ-00863,application layer protocol,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-00877,communication medium,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-03709,hosting infrastructure,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-04063,network hop,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-04486,scanned network,UNCERTAIN,DIFFERENT,YES
+event_arguments,P000015,EAQ-04884,used hostname,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-05200,IP address subnet searched,UNCERTAIN,DIFFERENT,YES
+event_arguments,P000015,EAQ-07596,communication channel endpoint,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-07597,communication device,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-08181,control server address,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-11991,infrastructure hostnames,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-13992,network connection set up,UNCERTAIN,DIFFERENT,YES
+event_arguments,P000015,EAQ-14007,network endpoints,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-14008,network environment to restrict from,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-14020,network lacking process,DIFFERENT,DIFFERENT,NO
+event_arguments,P000015,EAQ-14030,network port accessed,UNCERTAIN,DIFFERENT,YES
+event_arguments,P000015,EAQ-14042,network resource to block,UNCERTAIN,DIFFERENT,YES
+event_arguments,P000015,EAQ-14054,network share connected,UNCERTAIN,DIFFERENT,YES
+event_arguments,P000015,EAQ-16798,scanned IP address,UNCERTAIN,DIFFERENT,YES
+event_arguments,P000015,EAQ-20236,连接的IP 地址,EQUIVALENT,DIFFERENT,YES

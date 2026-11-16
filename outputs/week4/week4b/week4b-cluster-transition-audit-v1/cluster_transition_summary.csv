@@ -1,0 +1,11 @@
+﻿configuration,universe,groups,assigned,noise,singletons,baseline_grouped_still_grouped,baseline_grouped_to_noise,baseline_noise_to_grouped,baseline_noise_still_noise,pairs_baseline_same,pairs_new_cross_baseline_groups,pairs_new_group_noise,pairs_new_both_noise,all_pairs
+baseline_step11b,entity_relations,25,231,569,0,231,0,0,569,1186,0,0,0,1186
+baseline_step11b,event_arguments,24,307,493,0,307,0,0,493,2816,0,0,0,2816
+baseline_split_0.60,entity_relations,148,231,569,95,231,0,0,569,125,0,0,0,125
+baseline_split_0.60,event_arguments,171,307,493,102,307,0,0,493,274,0,0,0,274
+baseline_split_0.70,entity_relations,196,231,569,169,231,0,0,569,44,0,0,0,44
+baseline_split_0.70,event_arguments,237,307,493,183,307,0,0,493,90,0,0,0,90
+hdbscan_leaf3_pca24,entity_relations,54,304,496,0,197,34,107,462,544,5,255,136,940
+hdbscan_leaf3_pca24,event_arguments,50,303,497,0,220,87,83,410,778,6,270,97,1151
+hdbscan_leaf5_pca32,entity_relations,20,197,603,0,169,62,28,541,634,154,193,60,1041
+hdbscan_leaf5_pca32,event_arguments,22,289,511,0,246,61,43,450,2042,93,671,75,2881

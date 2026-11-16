@@ -1,0 +1,5 @@
+﻿assertion_kind,embedding_text,predicate_id,predicate_raw,frequency,collision_group_size,collision_reason
+EVENT_ARGUMENT,exfiltrated file,EA-51d0e73929f12720,exfiltrated file,2,2,NFKC/whitespace technical normalization
+EVENT_ARGUMENT,exfiltrated file,EA-39cebc15032795de,exﬁltrated file,2,2,NFKC/whitespace technical normalization
+ENTITY_RELATION,defines,ER-9a60f21432eec2e6,defines,5,2,NFKC/whitespace technical normalization
+ENTITY_RELATION,defines,ER-426088bd96b275a0,deﬁnes,1,2,NFKC/whitespace technical normalization

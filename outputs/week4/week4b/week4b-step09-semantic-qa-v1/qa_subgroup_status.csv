@@ -1,0 +1,8 @@
+﻿universe,candidate_group_id,proposed_subgroup_id,proposed_name,member_count,qa_status,guard_flags,qa_explanation,source_qa,canonical_approved,automatic_merge_authorized
+entity_relations,P000001,SG001,located in,4,PLAUSIBLE_NOT_VALIDATED,,"Varianti ortografiche e ausiliari di “located in”; equivalenza apparente, manca il contesto.",DOCS_LABEL_ONLY_REVIEW,NO,NO
+entity_relations,P000001,SG002,located at,3,PLAUSIBLE_NOT_VALIDATED,,Varianti “located at” / “is located at” / maiuscole; mantenere solo come proposta.,DOCS_LABEL_ONLY_REVIEW,NO,NO
+entity_relations,P000001,SG003,located within,2,PLAUSIBLE_NOT_VALIDATED,,“located within” / “is located within”: plausibile variante grammaticale.,DOCS_LABEL_ONLY_REVIEW,NO,NO
+entity_relations,P000001,SG004,located on,2,REJECT_AS_PROPOSED,IN_ON_DIRECTION_MISMATCH_POSSIBLE,“are situated in” e “are located on” esprimono preposizioni incompatibili (in/on).,DOCS_LABEL_ONLY_REVIEW,NO,NO
+entity_relations,P000004,SG001,contains,2,REJECT_AS_PROPOSED,MODALITY_MISMATCH_POSSIBLE,"“can contain” esprime possibilità, “contains” asserisce il contenimento.",DOCS_LABEL_ONLY_REVIEW,NO,NO
+event_arguments,P000001,SG001,actor,2,PLAUSIBLE_NOT_VALIDATED,,“actor” e “Actor” differiscono solo per maiuscola; plausibile normalizzazione lessicale.,DOCS_LABEL_ONLY_REVIEW,NO,NO
+event_arguments,P000021,SG001,campaign,5,REJECT_AS_PROPOSED,EVENT_STATE_OR_ACTION_MISMATCH_POSSIBLE,"“campaigns increased” e “launched campaigns” esprimono eventi/azioni, non il solo ruolo “campaign”.",DOCS_LABEL_ONLY_REVIEW,NO,NO

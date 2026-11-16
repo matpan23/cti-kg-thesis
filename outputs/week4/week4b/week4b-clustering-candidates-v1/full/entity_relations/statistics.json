@@ -1,0 +1,25 @@
+{
+  "selected_rows": 12689,
+  "dimensions": 3072,
+  "assertion_kind_counts": {
+    "ENTITY_RELATION": 12689
+  },
+  "pca": {
+    "pca_dimensions": 24,
+    "pca_explained_variance_ratio_sum": 0.2996535301208496
+  },
+  "hdbscan_clusters": 768,
+  "candidate_groups_for_review": 768,
+  "rows_in_candidate_groups": 3942,
+  "noise_or_unassigned_rows": 8747,
+  "noise_share": 0.689337,
+  "per_assertion_kind": [
+    {
+      "kind": "ENTITY_RELATION",
+      "hdbscan_clusters": 768,
+      "agglo_candidate_groups": 768,
+      "agglomerative_cosine_threshold": 0.995
+    }
+  ],
+  "warning": "Clustering PROVVISORIO. Nessun predicato canonico assegnato. Necessaria revisione umana."
+}

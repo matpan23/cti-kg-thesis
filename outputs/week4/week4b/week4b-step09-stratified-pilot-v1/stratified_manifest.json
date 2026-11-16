@@ -1,0 +1,30 @@
+{
+  "protocol": "week4b-step09-stratified-pilot-v1",
+  "seed": 20261112,
+  "total_groups_selected": 12,
+  "completed": 12,
+  "remaining": 0,
+  "flags": {
+    "SPLIT_REQUIRED": 12
+  },
+  "completed_by_bucket": {
+    "entity_relations / 3-4": 2,
+    "entity_relations / 5-8": 2,
+    "entity_relations / 9+": 2,
+    "event_arguments / 3-4": 2,
+    "event_arguments / 5-8": 2,
+    "event_arguments / 9+": 2
+  },
+  "selected_by_bucket": {
+    "entity_relations / 3-4": 2,
+    "entity_relations / 5-8": 2,
+    "entity_relations / 9+": 2,
+    "event_arguments / 3-4": 2,
+    "event_arguments / 5-8": 2,
+    "event_arguments / 9+": 2
+  },
+  "llm_is_not_gold": true,
+  "automatic_merge_authorized": false,
+  "scope": "PREDICATE_LABEL_ONLY",
+  "note": "Non stimare precisione/F1; 2 gruppi per strato non stimano tassi robusti. Il campione serve a decidere se espandere lo STEP9."
+}

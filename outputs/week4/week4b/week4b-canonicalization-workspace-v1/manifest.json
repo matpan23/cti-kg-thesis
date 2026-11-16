@@ -1,0 +1,14 @@
+{
+  "version": "week4b_full_candidates_leaf3_pca24_v1",
+  "config_sha256": "f6d1129f6da0fe5889f17a2559f39a02c39f505d99f8ff9e2b8813dd206e470b",
+  "source_full_manifest_sha256": {
+    "entity_relations": "eaec59ecd69bf9d06897d5a3f385acab8b5f302872767a4bfe2fd49d0477da61",
+    "event_arguments": "60105b8fda6d6fdee1f2cbcaed0b7891af852c3b70db4c0045a80d33582bf9be"
+  },
+  "outputs_sha256": {
+    "candidate_definition_queue.csv": "d4416d2ecc350a71e0c9fa726ee0b8fb81ff63693270ecff362a040808e5c0eb",
+    "step06_09_full_candidates_summary.json": "58e780c43320ac91acff846645b2198c1dd5570c89f869a6152f6653818db4fc"
+  },
+  "status": "STEP6/7/8 candidate discovery complete; STEP9 definition queue PREPARED ONLY",
+  "no_canonical_merge": true
+}

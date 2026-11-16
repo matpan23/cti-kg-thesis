@@ -1,0 +1,14 @@
+{
+  "stage": "week4b_step11d1_provenance_mapping_v1",
+  "timestamp_utc": "2026-11-09T15:16:57.161056+00:00",
+  "reference_inputs_sha256": {
+    "outputs\\week4\\week4b\\week4b-semantic-review-v1\\review_members.csv": "e79dab6155018b35c106d800d742416223b60417ef35abb18eb25a837b851a0b",
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_entity_relations_v1.csv": "00f003882979483304ff330cab5fe9575fea259e4e1aa7d5ab054bab2f012fd5",
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_event_arguments_v1.csv": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a"
+  },
+  "files_examined": 34,
+  "evidence_with_same_id_csv_count": 0,
+  "report_sha256": "1d0c73b059df9d5dc81f48d414ac13bc2c278d89254f09eb0f006a31b7b1d2d0",
+  "inventory_sha256": "d41d040363e6e6a396cfbc9fd9a6bfe4382c50581a94566cd8c995e60f1be531",
+  "rule": "Condivisione ID = candidatura, NON prova semantica; nessun merge e nessun join eseguito"
+}

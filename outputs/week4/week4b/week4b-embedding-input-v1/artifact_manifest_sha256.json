@@ -1,0 +1,12 @@
+{
+  "marker": "WEEK4B_EMBEDDING_INPUT_V1_MANIFEST",
+  "files": {
+    "embedding_input_event_arguments_v1.csv": "87fddb5c571357a0985ca6d70c84e7876c19c93a183c0db1d3601473ca347d59",
+    "embedding_requests_event_arguments_v1.csv": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a",
+    "embedding_input_entity_relations_v1.csv": "495387e26fefd5c0c5e6f90a05bb8bbc648b63e613768e0f9769b7a9fbb7b133",
+    "embedding_requests_entity_relations_v1.csv": "00f003882979483304ff330cab5fe9575fea259e4e1aa7d5ab054bab2f012fd5",
+    "normalization_collisions_v1.csv": "4f3561e6b6af25154d27c5275655126891fee2a6376c264e989c22f54db4b521",
+    "freeze_receipt_embedding_input_v1.json": "0462c191a09c3a89c2199107cf9120df6ee5b6f9894c6c623326fdf9fc2db380",
+    "README_EMBEDDING_INPUT_V1.md": "1d2df07ee41e4a31ee2b8d68a87e5cd0b56fbfdaa6690fc786bc385885f51278"
+  }
+}

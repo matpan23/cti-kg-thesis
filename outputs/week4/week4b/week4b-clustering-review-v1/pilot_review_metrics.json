@@ -1,0 +1,34 @@
+{
+  "status": "PENDING_HUMAN_REVIEW",
+  "top_per_universe": 10,
+  "universes": [
+    {
+      "universe": "entity_relations",
+      "rows": 800,
+      "candidate_groups": 25,
+      "assigned": 231,
+      "unassigned": 569,
+      "unassigned_percent": 71.12,
+      "hdbscan_subclusters": 25,
+      "source_hashes": {
+        "candidate_assignments.csv": "44d1c0e841fe0bd256d8b50ea07757b882b13ddcf3ad03c7c70b2928cd99ee22",
+        "candidate_review_queue.csv": "3cc9acb75412c3bafa5586e82140ab6ff668cd5c5b003e08d22010737aecab58",
+        "statistics.json": "91661d04b3ffb97878104506cf6a41b3b68d41ff17572a7741e480d4a94b5297"
+      }
+    },
+    {
+      "universe": "event_arguments",
+      "rows": 800,
+      "candidate_groups": 24,
+      "assigned": 307,
+      "unassigned": 493,
+      "unassigned_percent": 61.62,
+      "hdbscan_subclusters": 24,
+      "source_hashes": {
+        "candidate_assignments.csv": "d9971b67ce5882a8c85fbb33a4ee920794659ea8daad6ed4f15a86ddc979825d",
+        "candidate_review_queue.csv": "f2c1b1a148ec8dd97c37cb3067380b5c978b4abff08069e551a98064e82539be",
+        "statistics.json": "122a2f51e4ba290b1458cbbb4a1f9414ddb21d77f9ab691743c0cda7ed7d0be3"
+      }
+    }
+  ]
+}

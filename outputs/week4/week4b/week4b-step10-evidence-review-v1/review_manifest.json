@@ -1,0 +1,21 @@
+{
+  "version": "week4b_step10_evidence_review_v1",
+  "input_sha256": {
+    "raw_staging": "854e2ccc3d1db3151ab2701fa68b66db81f94e333bcc4d10394e83df76f8eda5",
+    "bridge": "181beead59e00726d121b1f90d3b95bb6651e02734a5a957b9b3aa8414d948dd",
+    "member_subgroup_proposals": "a342b93ef95343c949596270d3bd6e3bf55ed4588753f9b3892ae22db129b0de",
+    "semantic_subgroup_proposals": "9de2a7e4686bdaba4964cbf0389774c49bba758b63489d3e57d29bfb064c48fb",
+    "qa_documental": "4ad58d7c3ae75c0aea1eae78754495c083589c0a1f0201ed3e5031ce059cdfba",
+    "week3_gate2_audit": "14f63a60c96c6d6f2c4d35aaa19e02400c56c5fd5cd00c9577f110036923334c"
+  },
+  "raw_predicates": 33046,
+  "full_neo4j_label_matches": 33046,
+  "assertions_week3_gate2": 87850,
+  "review_groups": 7,
+  "review_members": 20,
+  "plausible_members": 11,
+  "rejected_as_proposed_members": 9,
+  "semantic_merges_approved": 0,
+  "semantic_mapping_status": "UNAPPROVED_LABEL_LEVEL_REVIEW",
+  "provenance_scope": "Week3 Gate2 complete; Week4b kind+label linkage, not unique predicate_id→assertion_id"
+}

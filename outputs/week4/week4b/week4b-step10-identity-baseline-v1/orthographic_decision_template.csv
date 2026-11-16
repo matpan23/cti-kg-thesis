@@ -1,0 +1,3 @@
+﻿orthographic_candidate_id,universe,raw_predicate_ids_json,normalized_surface,decision,reviewer,rationale,evidence_ref,decision_version
+ORTHO-0001,entity_relations,"[""ER-9a60f21432eec2e6"", ""ER-426088bd96b275a0""]",defines,PENDING,,,,week4b_step10_identity_baseline_v1
+ORTHO-0002,event_arguments,"[""EA-51d0e73929f12720"", ""EA-39cebc15032795de""]",exfiltrated file,PENDING,,,,week4b_step10_identity_baseline_v1

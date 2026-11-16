@@ -1,0 +1,16 @@
+{
+  "automatic_semantic_merges": false,
+  "canonical_mapping_approved": false,
+  "config_path": "configs\\week4b_step10_identity_baseline_v1.json",
+  "config_sha256": "1bc97a840605d807b5089719ce22b619aa8286f5d171cb9c4e073eebb07da9cd",
+  "outputs_sha256": {
+    "orthographic_decision_template.csv": "66e12f0a5e1112324d06d30327d61a40df54afd22baba7bf0a5bd45a2844372b",
+    "orthographic_equivalence_candidates.csv": "4fc4690970b3b43753115e17e60d612835e258871fd7315be462bbe5a5aeb978",
+    "raw_to_identity_baseline.csv": "45512c734f5463b2a1b22d4c81af5b3259363b99e2c499357ba9f1df96ec4fc2",
+    "step10_identity_results.md": "debfeacf2ea6a988acf3c99d05629c4f030fc4f234c18d2f528c80aba3ea8f33",
+    "step10_identity_summary.json": "2c666d9568a720ed38d7849963722d89301d3dba5a445c84b18d5394897bbc50"
+  },
+  "source_path": "outputs\\week4\\week4b\\week4b-step10-staging-v1\\raw_to_candidate_qa_staging.csv",
+  "source_sha256": "854e2ccc3d1db3151ab2701fa68b66db81f94e333bcc4d10394e83df76f8eda5",
+  "version": "week4b_step10_identity_baseline_v1"
+}

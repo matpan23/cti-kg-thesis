@@ -1,0 +1,62 @@
+{
+  "status": "PASS_DIAGNOSTIC_NOT_PRF1",
+  "protocol": "step12_gold_model_assertion_diagnostic_v1",
+  "gold_gate3": "PASS",
+  "gold_reports": 3,
+  "gold_presence_candidates": 491,
+  "gold_presence_present": 166,
+  "gold_semantic_assertions": 169,
+  "model_assertions": 74,
+  "model_entity_relations": 17,
+  "model_event_arguments": 57,
+  "gold_exact_span_verified": 169,
+  "model_exact_span_verified": 74,
+  "model_labels_found_in_same_report_gold_normalized": 0,
+  "models_with_any_gold_evidence_overlap": 31,
+  "entity_relations_with_any_gold_evidence_overlap": 13,
+  "event_arguments_with_any_gold_evidence_overlap": 18,
+  "gold_assertions_with_any_model_span_overlap": 36,
+  "gold_assertions_with_any_entity_relation_span_overlap": 26,
+  "entity_relations_with_structural_candidates": 3,
+  "structural_candidate_pairs_gold_model": 7,
+  "by_report": [
+    {
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "gold_assertions": 58,
+      "model_assertions": 47,
+      "model_entity_relations": 15,
+      "model_event_arguments": 32
+    },
+    {
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "gold_assertions": 87,
+      "model_assertions": 4,
+      "model_entity_relations": 0,
+      "model_event_arguments": 4
+    },
+    {
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "gold_assertions": 24,
+      "model_assertions": 23,
+      "model_entity_relations": 2,
+      "model_event_arguments": 21
+    }
+  ],
+  "limitations": [
+    "Gold relazioni entity-pair, model 57 EVENT_ARGUMENT: task non direttamente comparabili",
+    "Label match non misura equivalenza semantica: nessuna F1 canonicalizzazione calcolabile",
+    "Evidence span overlap non equivale a vero positivo",
+    "Matching endpoints casefold/NFKC/whitespace identifica soltanto candidati strutturali",
+    "Il Gold non contiene giudizi indipendenti pairwise di equivalenza tra predicati",
+    "Nessuna merge decision modificata e nessuna scrittura Neo4j/Azure"
+  ],
+  "input_sha256": {
+    "week4a_zip": "0223f0e4de694b536490b08ff78c36a8805d6f23bcee6f0aab33a4a3854f8a50",
+    "neo4j_export_csv": "80d10e694620b67a16bbbcdef7a283b1bf0a30993a6450ea2fc81db7e39bd380",
+    "gold_assertions_csv": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3",
+    "gold_presence_csv": "c203221e120d29d7351ae35b430654ea433bc0be6c5b12477833568ad9a4bd58"
+  },
+  "precision": null,
+  "recall": null,
+  "f1": null
+}

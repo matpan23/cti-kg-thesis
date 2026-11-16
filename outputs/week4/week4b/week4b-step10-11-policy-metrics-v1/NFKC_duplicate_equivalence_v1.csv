@@ -1,0 +1,3 @@
+﻿universe,NFKC_surface,original_surfaces,predicate_ids,class_size,semantic_merge_authorized,decision_type
+entity_relations,defines,defines | deﬁnes,ER-9a60f21432eec2e6 | ER-426088bd96b275a0,2,NO,ORTHOGRAPHIC_NFKC_ONLY
+event_arguments,exfiltrated file,exfiltrated file | exﬁltrated file,EA-51d0e73929f12720 | EA-39cebc15032795de,2,NO,ORTHOGRAPHIC_NFKC_ONLY

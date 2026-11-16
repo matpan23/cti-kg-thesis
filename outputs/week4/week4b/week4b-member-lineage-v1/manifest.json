@@ -1,0 +1,35 @@
+{
+  "step": "11D.3.2",
+  "created_utc": "2026-11-09T16:06:04.244771+00:00",
+  "input_files": {
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_entity_relations_v1.csv": {
+      "sha256": "00f003882979483304ff330cab5fe9575fea259e4e1aa7d5ab054bab2f012fd5",
+      "rows": 12689
+    },
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_event_arguments_v1.csv": {
+      "sha256": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a",
+      "rows": 20355
+    },
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_input_entity_relations_v1.csv": {
+      "sha256": "495387e26fefd5c0c5e6f90a05bb8bbc648b63e613768e0f9769b7a9fbb7b133",
+      "rows": 12690
+    },
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_input_event_arguments_v1.csv": {
+      "sha256": "87fddb5c571357a0985ca6d70c84e7876c19c93a183c0db1d3601473ca347d59",
+      "rows": 20356
+    },
+    "outputs\\week4\\week4b\\week4b-context-bridge-v2\\context_bridge_summary.csv": {
+      "sha256": "053a52cac0fca569c3bd1eedd7d3cea5eb508c0bf94eed8e5447403a98adfaec",
+      "rows": 33046
+    },
+    "outputs\\week4\\week4b\\week4b-semantic-review-v1\\review_members.csv": {
+      "sha256": "e79dab6155018b35c106d800d742416223b60417ef35abb18eb25a837b851a0b",
+      "rows": 538
+    }
+  },
+  "members": 538,
+  "groups": 49,
+  "provenance_certified": false,
+  "calls_azure": 0,
+  "merge_performed": false
+}

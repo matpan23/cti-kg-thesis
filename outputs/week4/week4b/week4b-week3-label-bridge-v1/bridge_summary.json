@@ -1,0 +1,59 @@
+{
+  "audit_version": "week4b_week3_label_bridge_complete_2026_11_12_v1",
+  "status": "PASS_EXACT_TYPED_LABEL_INVENTORY",
+  "neo4j_unique_type_label_rows": 33046,
+  "week4b_raw_rows": 33046,
+  "week4b_predicate_id_unique": true,
+  "exact_typed_label_matches": 33046,
+  "neo4j_unmatched_type_labels": 0,
+  "week4b_unmatched_type_labels": 0,
+  "assertion_occurrences_represented": 87850,
+  "assertion_occurrences_expected_gate2": 87850,
+  "coverage_of_neoj4_label_inventory": 1.0,
+  "coverage_of_week4b_raw_inventory": 1.0,
+  "by_assertion_kind": {
+    "ENTITY_RELATION": {
+      "labels": 12690,
+      "assertions": 32079
+    },
+    "EVENT_ARGUMENT": {
+      "labels": 20356,
+      "assertions": 55771
+    }
+  },
+  "unicode_nfkc_duplicate_classes": [
+    {
+      "universe": "entity_relations",
+      "normalized_label": "defines",
+      "variants": [
+        "defines",
+        "deﬁnes"
+      ]
+    },
+    {
+      "universe": "event_arguments",
+      "normalized_label": "exfiltrated file",
+      "variants": [
+        "exfiltrated file",
+        "exﬁltrated file"
+      ]
+    }
+  ],
+  "semantic_merges_approved": 0,
+  "provenance_gate2_status": "PASS_PREVIOUS_WEEK3_AUDIT",
+  "week4b_assertion_occurrence_lineage_certified": false,
+  "qualification": "Deterministic exact kind+label lookup; source assertion occurrence lineage is not separately certified by this aggregate export. Count and example ID for each label, not full assertion_id list.",
+  "sources": {
+    "neo4j_aggregate_export": {
+      "filename": "neo4j_query_table_data_2026-11-12 (1).csv",
+      "sha256": "3e8c14908de47582aaab592cd402066c18110a4b6eaa135c60df3334ae9efe42"
+    },
+    "week4b_staging": {
+      "filename": "raw_to_candidate_qa_staging.csv",
+      "sha256": "854e2ccc3d1db3151ab2701fa68b66db81f94e333bcc4d10394e83df76f8eda5"
+    }
+  },
+  "artifacts": {
+    "raw_label_bridge_complete.csv_sha256": "181beead59e00726d121b1f90d3b95bb6651e02734a5a957b9b3aa8414d948dd"
+  }
+}

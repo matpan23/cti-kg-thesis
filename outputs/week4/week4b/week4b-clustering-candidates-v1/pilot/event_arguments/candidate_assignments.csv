@@ -1,0 +1,801 @@
+﻿universe,source_embedding_index,embedding_request_id,assertion_kind,embedding_text,hdbscan_cluster_id,candidate_group_id,hdbscan_membership_probability,review_required
+event_arguments,9,EAQ-00010,EVENT_ARGUMENT,subject,17,P000001,0.948277,YES
+event_arguments,40,EAQ-00041,EVENT_ARGUMENT,user,-1,,0.0,NOISE
+event_arguments,48,EAQ-00049,EVENT_ARGUMENT,reporter,18,P000002,1.0,YES
+event_arguments,49,EAQ-00050,EVENT_ARGUMENT,process,6,P000003,0.87984,YES
+event_arguments,82,EAQ-00083,EVENT_ARGUMENT,malware component,19,P000004,0.803264,YES
+event_arguments,117,EAQ-00118,EVENT_ARGUMENT,target region,-1,,0.0,NOISE
+event_arguments,119,EAQ-00120,EVENT_ARGUMENT,encryption key,12,P000005,1.0,YES
+event_arguments,163,EAQ-00164,EVENT_ARGUMENT,compromised system,16,P000006,1.0,YES
+event_arguments,171,EAQ-00172,EVENT_ARGUMENT,API call,3,P000007,1.0,YES
+event_arguments,176,EAQ-00177,EVENT_ARGUMENT,installed software,1,P000008,1.0,YES
+event_arguments,193,EAQ-00194,EVENT_ARGUMENT,arrested person,18,P000002,0.982967,YES
+event_arguments,209,EAQ-00210,EVENT_ARGUMENT,delivered malware,19,P000004,0.865331,YES
+event_arguments,214,EAQ-00215,EVENT_ARGUMENT,persistence location,-1,,0.0,NOISE
+event_arguments,238,EAQ-00239,EVENT_ARGUMENT,information sent,5,P000009,0.90918,YES
+event_arguments,241,EAQ-00242,EVENT_ARGUMENT,renamed file,11,P000010,0.971137,YES
+event_arguments,247,EAQ-00248,EVENT_ARGUMENT,attack campaign,-1,,0.0,NOISE
+event_arguments,251,EAQ-00252,EVENT_ARGUMENT,file saved,11,P000010,1.0,YES
+event_arguments,284,EAQ-00285,EVENT_ARGUMENT,process executed,7,P000011,0.767001,YES
+event_arguments,307,EAQ-00308,EVENT_ARGUMENT,service name,-1,,0.0,NOISE
+event_arguments,312,EAQ-00313,EVENT_ARGUMENT,target operating system,-1,,0.0,NOISE
+event_arguments,378,EAQ-00379,EVENT_ARGUMENT,injection target process,-1,,0.0,NOISE
+event_arguments,480,EAQ-00481,EVENT_ARGUMENT,infrastructure component,-1,,0.0,NOISE
+event_arguments,481,EAQ-00482,EVENT_ARGUMENT,initiator,-1,,0.0,NOISE
+event_arguments,505,EAQ-00506,EVENT_ARGUMENT,API endpoint,3,P000007,1.0,YES
+event_arguments,522,EAQ-00523,EVENT_ARGUMENT,created service,-1,,0.0,NOISE
+event_arguments,526,EAQ-00527,EVENT_ARGUMENT,decoded data,2,P000012,0.663835,YES
+event_arguments,536,EAQ-00537,EVENT_ARGUMENT,input data,-1,,0.0,NOISE
+event_arguments,563,EAQ-00564,EVENT_ARGUMENT,beacon destination,-1,,0.0,NOISE
+event_arguments,566,EAQ-00567,EVENT_ARGUMENT,certificate,13,P000013,1.0,YES
+event_arguments,582,EAQ-00583,EVENT_ARGUMENT,employee,18,P000002,1.0,YES
+event_arguments,603,EAQ-00604,EVENT_ARGUMENT,location of protests,24,P000014,1.0,YES
+event_arguments,610,EAQ-00611,EVENT_ARGUMENT,network accessed,9,P000015,1.0,YES
+event_arguments,612,EAQ-00613,EVENT_ARGUMENT,opened file,11,P000010,1.0,YES
+event_arguments,621,EAQ-00622,EVENT_ARGUMENT,request URL,3,P000007,1.0,YES
+event_arguments,636,EAQ-00637,EVENT_ARGUMENT,time period,17,P000001,0.941846,YES
+event_arguments,751,EAQ-00752,EVENT_ARGUMENT,accessed network,9,P000015,1.0,YES
+event_arguments,756,EAQ-00757,EVENT_ARGUMENT,associated threat group,-1,,0.0,NOISE
+event_arguments,789,EAQ-00790,EVENT_ARGUMENT,exploit user,15,P000016,1.0,YES
+event_arguments,791,EAQ-00792,EVENT_ARGUMENT,function performer,-1,,0.0,NOISE
+event_arguments,798,EAQ-00799,EVENT_ARGUMENT,incorporated domain name,-1,,0.0,NOISE
+event_arguments,862,EAQ-00863,EVENT_ARGUMENT,application layer protocol,9,P000015,0.780118,YES
+event_arguments,876,EAQ-00877,EVENT_ARGUMENT,communication medium,9,P000015,0.80717,YES
+event_arguments,885,EAQ-00886,EVENT_ARGUMENT,compromised website,-1,,0.0,NOISE
+event_arguments,894,EAQ-00895,EVENT_ARGUMENT,coordinator,-1,,0.0,NOISE
+event_arguments,907,EAQ-00908,EVENT_ARGUMENT,deleted marker file,11,P000010,0.987631,YES
+event_arguments,908,EAQ-00909,EVENT_ARGUMENT,deletion target,-1,,0.0,NOISE
+event_arguments,944,EAQ-00945,EVENT_ARGUMENT,file used,11,P000010,1.0,YES
+event_arguments,954,EAQ-00955,EVENT_ARGUMENT,initial access vector,-1,,0.0,NOISE
+event_arguments,962,EAQ-00963,EVENT_ARGUMENT,location targeted,24,P000014,0.904179,YES
+event_arguments,965,EAQ-00966,EVENT_ARGUMENT,lure theme,-1,,0.0,NOISE
+event_arguments,966,EAQ-00967,EVENT_ARGUMENT,malicious link,-1,,0.0,NOISE
+event_arguments,986,EAQ-00987,EVENT_ARGUMENT,patched technology,-1,,0.0,NOISE
+event_arguments,990,EAQ-00991,EVENT_ARGUMENT,persistence mechanism created,-1,,0.0,NOISE
+event_arguments,993,EAQ-00994,EVENT_ARGUMENT,populates field,-1,,0.0,NOISE
+event_arguments,1072,EAQ-01073,EVENT_ARGUMENT,category,-1,,0.0,NOISE
+event_arguments,1103,EAQ-01104,EVENT_ARGUMENT,defender,18,P000002,0.985563,YES
+event_arguments,1110,EAQ-01111,EVENT_ARGUMENT,detection name,5,P000009,0.966738,YES
+event_arguments,1125,EAQ-01126,EVENT_ARGUMENT,encrypted file,12,P000005,0.881269,YES
+event_arguments,1129,EAQ-01130,EVENT_ARGUMENT,event id,5,P000009,0.960449,YES
+event_arguments,1149,EAQ-01150,EVENT_ARGUMENT,function invoked,7,P000011,0.827128,YES
+event_arguments,1157,EAQ-01158,EVENT_ARGUMENT,hunting target,23,P000017,1.0,YES
+event_arguments,1158,EAQ-01159,EVENT_ARGUMENT,impersonated person,-1,,0.0,NOISE
+event_arguments,1210,EAQ-01211,EVENT_ARGUMENT,operation type,-1,,0.0,NOISE
+event_arguments,1224,EAQ-01225,EVENT_ARGUMENT,profiled attribute,-1,,0.0,NOISE
+event_arguments,1235,EAQ-01236,EVENT_ARGUMENT,releaser,18,P000002,0.893986,YES
+event_arguments,1337,EAQ-01338,EVENT_ARGUMENT,affected platform,-1,,0.0,NOISE
+event_arguments,1360,EAQ-01361,EVENT_ARGUMENT,bits replaced,-1,,0.0,NOISE
+event_arguments,1361,EAQ-01362,EVENT_ARGUMENT,breach,-1,,0.0,NOISE
+event_arguments,1377,EAQ-01378,EVENT_ARGUMENT,complainant,18,P000002,1.0,YES
+event_arguments,1431,EAQ-01432,EVENT_ARGUMENT,directory,-1,,0.0,NOISE
+event_arguments,1438,EAQ-01439,EVENT_ARGUMENT,discovered toolset,4,P000018,0.746187,YES
+event_arguments,1440,EAQ-01441,EVENT_ARGUMENT,disease,-1,,0.0,NOISE
+event_arguments,1477,EAQ-01478,EVENT_ARGUMENT,exfiltration target,-1,,0.0,NOISE
+event_arguments,1525,EAQ-01526,EVENT_ARGUMENT,information field requested,-1,,0.0,NOISE
+event_arguments,1530,EAQ-01531,EVENT_ARGUMENT,injected DLL,14,P000019,1.0,YES
+event_arguments,1597,EAQ-01598,EVENT_ARGUMENT,monitored surveillanceware family,19,P000004,0.687185,YES
+event_arguments,1734,EAQ-01735,EVENT_ARGUMENT,targeted account,-1,,0.0,NOISE
+event_arguments,1735,EAQ-01736,EVENT_ARGUMENT,targeted accounts,-1,,0.0,NOISE
+event_arguments,1746,EAQ-01747,EVENT_ARGUMENT,tool used by attackers,-1,,0.0,NOISE
+event_arguments,1756,EAQ-01757,EVENT_ARGUMENT,used infrastructure,-1,,0.0,NOISE
+event_arguments,1761,EAQ-01762,EVENT_ARGUMENT,value set,-1,,0.0,NOISE
+event_arguments,1763,EAQ-01764,EVENT_ARGUMENT,victim location,22,P000020,1.0,YES
+event_arguments,1790,EAQ-01791,EVENT_ARGUMENT,Trojan program used,19,P000004,0.73399,YES
+event_arguments,1831,EAQ-01832,EVENT_ARGUMENT,algorithm used for decryption,12,P000005,0.875406,YES
+event_arguments,1845,EAQ-01846,EVENT_ARGUMENT,artifact executed,-1,,0.0,NOISE
+event_arguments,1928,EAQ-01929,EVENT_ARGUMENT,commands received,-1,,0.0,NOISE
+event_arguments,1944,EAQ-01945,EVENT_ARGUMENT,compromised object,-1,,0.0,NOISE
+event_arguments,2022,EAQ-02023,EVENT_ARGUMENT,detected event,5,P000009,1.0,YES
+event_arguments,2066,EAQ-02067,EVENT_ARGUMENT,dropped object,17,P000001,0.904247,YES
+event_arguments,2092,EAQ-02093,EVENT_ARGUMENT,event type,5,P000009,0.968199,YES
+event_arguments,2181,EAQ-02182,EVENT_ARGUMENT,hook target function,-1,,0.0,NOISE
+event_arguments,2201,EAQ-02202,EVENT_ARGUMENT,included component,-1,,0.0,NOISE
+event_arguments,2208,EAQ-02209,EVENT_ARGUMENT,indicted individuals,18,P000002,0.904311,YES
+event_arguments,2233,EAQ-02234,EVENT_ARGUMENT,installer tool,1,P000008,1.0,YES
+event_arguments,2238,EAQ-02239,EVENT_ARGUMENT,interviewed officials,-1,,0.0,NOISE
+event_arguments,2256,EAQ-02257,EVENT_ARGUMENT,linked threat actor,21,P000021,1.0,YES
+event_arguments,2352,EAQ-02353,EVENT_ARGUMENT,operating system tested on,1,P000008,0.862556,YES
+event_arguments,2405,EAQ-02406,EVENT_ARGUMENT,process creating file,11,P000010,0.762234,YES
+event_arguments,2477,EAQ-02478,EVENT_ARGUMENT,resource used,-1,,0.0,NOISE
+event_arguments,2480,EAQ-02481,EVENT_ARGUMENT,response level example,-1,,0.0,NOISE
+event_arguments,2510,EAQ-02511,EVENT_ARGUMENT,service abused,-1,,0.0,NOISE
+event_arguments,2535,EAQ-02536,EVENT_ARGUMENT,source group,20,P000022,1.0,YES
+event_arguments,2571,EAQ-02572,EVENT_ARGUMENT,target account type,23,P000017,0.871154,YES
+event_arguments,2587,EAQ-02588,EVENT_ARGUMENT,target protocol,-1,,0.0,NOISE
+event_arguments,2594,EAQ-02595,EVENT_ARGUMENT,targeted data,-1,,0.0,NOISE
+event_arguments,2648,EAQ-02649,EVENT_ARGUMENT,variable assigned,8,P000023,1.0,YES
+event_arguments,2661,EAQ-02662,EVENT_ARGUMENT,vulnerable system,16,P000006,1.0,YES
+event_arguments,2663,EAQ-02664,EVENT_ARGUMENT,weapon,-1,,0.0,NOISE
+event_arguments,2693,EAQ-02694,EVENT_ARGUMENT,AV software checked,-1,,0.0,NOISE
+event_arguments,2764,EAQ-02765,EVENT_ARGUMENT,accused person,18,P000002,1.0,YES
+event_arguments,2811,EAQ-02812,EVENT_ARGUMENT,affected technology,-1,,0.0,NOISE
+event_arguments,2822,EAQ-02823,EVENT_ARGUMENT,alert source,5,P000009,0.977252,YES
+event_arguments,2866,EAQ-02867,EVENT_ARGUMENT,associate,-1,,0.0,NOISE
+event_arguments,2911,EAQ-02912,EVENT_ARGUMENT,avoidance target,23,P000017,0.965841,YES
+event_arguments,2923,EAQ-02924,EVENT_ARGUMENT,because of,-1,,0.0,NOISE
+event_arguments,2936,EAQ-02937,EVENT_ARGUMENT,blocker,-1,,0.0,NOISE
+event_arguments,2951,EAQ-02952,EVENT_ARGUMENT,bypassed entity,-1,,0.0,NOISE
+event_arguments,2960,EAQ-02961,EVENT_ARGUMENT,called by,-1,,0.0,NOISE
+event_arguments,2966,EAQ-02967,EVENT_ARGUMENT,calling function,-1,,0.0,NOISE
+event_arguments,2986,EAQ-02987,EVENT_ARGUMENT,certificate type,13,P000013,1.0,YES
+event_arguments,3020,EAQ-03021,EVENT_ARGUMENT,code executor,7,P000011,0.822184,YES
+event_arguments,3029,EAQ-03030,EVENT_ARGUMENT,codebase,-1,,0.0,NOISE
+event_arguments,3062,EAQ-03063,EVENT_ARGUMENT,communicating tool,-1,,0.0,NOISE
+event_arguments,3108,EAQ-03109,EVENT_ARGUMENT,configuration files,-1,,0.0,NOISE
+event_arguments,3112,EAQ-03113,EVENT_ARGUMENT,configuration stored,-1,,0.0,NOISE
+event_arguments,3122,EAQ-03123,EVENT_ARGUMENT,connected individual,-1,,0.0,NOISE
+event_arguments,3135,EAQ-03136,EVENT_ARGUMENT,construction project,-1,,0.0,NOISE
+event_arguments,3139,EAQ-03140,EVENT_ARGUMENT,contact unit,-1,,0.0,NOISE
+event_arguments,3199,EAQ-03200,EVENT_ARGUMENT,credential thief,-1,,0.0,NOISE
+event_arguments,3254,EAQ-03255,EVENT_ARGUMENT,decoded content,2,P000012,0.663835,YES
+event_arguments,3259,EAQ-03260,EVENT_ARGUMENT,decrypted output file,12,P000005,0.808338,YES
+event_arguments,3306,EAQ-03307,EVENT_ARGUMENT,detected service,5,P000009,0.908727,YES
+event_arguments,3348,EAQ-03349,EVENT_ARGUMENT,discovered mutex value,-1,,0.0,NOISE
+event_arguments,3366,EAQ-03367,EVENT_ARGUMENT,disguise type,-1,,0.0,NOISE
+event_arguments,3377,EAQ-03378,EVENT_ARGUMENT,distributed payload,2,P000012,1.0,YES
+event_arguments,3387,EAQ-03388,EVENT_ARGUMENT,download target website,-1,,0.0,NOISE
+event_arguments,3414,EAQ-03415,EVENT_ARGUMENT,email client,-1,,0.0,NOISE
+event_arguments,3440,EAQ-03441,EVENT_ARGUMENT,encrypted asset,-1,,0.0,NOISE
+event_arguments,3462,EAQ-03463,EVENT_ARGUMENT,environment checked,-1,,0.0,NOISE
+event_arguments,3491,EAQ-03492,EVENT_ARGUMENT,executable called,7,P000011,0.980755,YES
+event_arguments,3511,EAQ-03512,EVENT_ARGUMENT,execution framework,7,P000011,1.0,YES
+event_arguments,3512,EAQ-03513,EVENT_ARGUMENT,execution mode,7,P000011,1.0,YES
+event_arguments,3522,EAQ-03523,EVENT_ARGUMENT,exfiltrated file,-1,,0.0,NOISE
+event_arguments,3535,EAQ-03536,EVENT_ARGUMENT,exploit delivered,15,P000016,1.0,YES
+event_arguments,3590,EAQ-03591,EVENT_ARGUMENT,file extensions,11,P000010,0.747582,YES
+event_arguments,3600,EAQ-03601,EVENT_ARGUMENT,file received,11,P000010,1.0,YES
+event_arguments,3640,EAQ-03641,EVENT_ARGUMENT,forger,-1,,0.0,NOISE
+event_arguments,3652,EAQ-03653,EVENT_ARGUMENT,function address retrieved,-1,,0.0,NOISE
+event_arguments,3668,EAQ-03669,EVENT_ARGUMENT,government entity,-1,,0.0,NOISE
+event_arguments,3708,EAQ-03709,EVENT_ARGUMENT,hosting infrastructure,9,P000015,0.790996,YES
+event_arguments,3717,EAQ-03718,EVENT_ARGUMENT,image subject,-1,,0.0,NOISE
+event_arguments,3735,EAQ-03736,EVENT_ARGUMENT,indicated entity,-1,,0.0,NOISE
+event_arguments,3780,EAQ-03781,EVENT_ARGUMENT,injecting module,14,P000019,1.0,YES
+event_arguments,3855,EAQ-03856,EVENT_ARGUMENT,leaked items,-1,,0.0,NOISE
+event_arguments,3873,EAQ-03874,EVENT_ARGUMENT,linked vessel fleet,-1,,0.0,NOISE
+event_arguments,3874,EAQ-03875,EVENT_ARGUMENT,linked with,-1,,0.0,NOISE
+event_arguments,3877,EAQ-03878,EVENT_ARGUMENT,loaded artifact,-1,,0.0,NOISE
+event_arguments,3924,EAQ-03925,EVENT_ARGUMENT,malicious code URL,19,P000004,0.723221,YES
+event_arguments,3959,EAQ-03960,EVENT_ARGUMENT,malware family discovered,19,P000004,0.95455,YES
+event_arguments,3984,EAQ-03985,EVENT_ARGUMENT,malware used in operation,19,P000004,0.943652,YES
+event_arguments,4013,EAQ-04014,EVENT_ARGUMENT,method searched for,-1,,0.0,NOISE
+event_arguments,4021,EAQ-04022,EVENT_ARGUMENT,model server,-1,,0.0,NOISE
+event_arguments,4048,EAQ-04049,EVENT_ARGUMENT,named campaign,-1,,0.0,NOISE
+event_arguments,4062,EAQ-04063,EVENT_ARGUMENT,network hop,9,P000015,0.874798,YES
+event_arguments,4082,EAQ-04083,EVENT_ARGUMENT,nonce,-1,,0.0,NOISE
+event_arguments,4208,EAQ-04209,EVENT_ARGUMENT,payload served,2,P000012,1.0,YES
+event_arguments,4215,EAQ-04216,EVENT_ARGUMENT,perpetrators,-1,,0.0,NOISE
+event_arguments,4221,EAQ-04222,EVENT_ARGUMENT,persistence set through,-1,,0.0,NOISE
+event_arguments,4290,EAQ-04291,EVENT_ARGUMENT,processes checked,-1,,0.0,NOISE
+event_arguments,4301,EAQ-04302,EVENT_ARGUMENT,propagated malware,19,P000004,0.943731,YES
+event_arguments,4319,EAQ-04320,EVENT_ARGUMENT,queried cmdlet,-1,,0.0,NOISE
+event_arguments,4331,EAQ-04332,EVENT_ARGUMENT,ransomware launched,-1,,0.0,NOISE
+event_arguments,4441,EAQ-04442,EVENT_ARGUMENT,results in,-1,,0.0,NOISE
+event_arguments,4453,EAQ-04454,EVENT_ARGUMENT,review,-1,,0.0,NOISE
+event_arguments,4485,EAQ-04486,EVENT_ARGUMENT,scanned network,9,P000015,0.983258,YES
+event_arguments,4490,EAQ-04491,EVENT_ARGUMENT,screenshot target,-1,,0.0,NOISE
+event_arguments,4503,EAQ-04504,EVENT_ARGUMENT,security control to integrate into,-1,,0.0,NOISE
+event_arguments,4542,EAQ-04543,EVENT_ARGUMENT,shellcode used,-1,,0.0,NOISE
+event_arguments,4546,EAQ-04547,EVENT_ARGUMENT,signal handled,5,P000009,1.0,YES
+event_arguments,4622,EAQ-04623,EVENT_ARGUMENT,storage path,-1,,0.0,NOISE
+event_arguments,4624,EAQ-04625,EVENT_ARGUMENT,stored item,-1,,0.0,NOISE
+event_arguments,4626,EAQ-04627,EVENT_ARGUMENT,string marker,-1,,0.0,NOISE
+event_arguments,4665,EAQ-04666,EVENT_ARGUMENT,target actor,-1,,0.0,NOISE
+event_arguments,4726,EAQ-04727,EVENT_ARGUMENT,target vulnerabilities,-1,,0.0,NOISE
+event_arguments,4747,EAQ-04748,EVENT_ARGUMENT,targeted victims,-1,,0.0,NOISE
+event_arguments,4769,EAQ-04770,EVENT_ARGUMENT,temporarily disabled integration,-1,,0.0,NOISE
+event_arguments,4770,EAQ-04771,EVENT_ARGUMENT,temporary directory,11,P000010,0.723774,YES
+event_arguments,4777,EAQ-04778,EVENT_ARGUMENT,threads started,-1,,0.0,NOISE
+event_arguments,4868,EAQ-04869,EVENT_ARGUMENT,uploaded loader,10,P000024,1.0,YES
+event_arguments,4869,EAQ-04870,EVENT_ARGUMENT,uploaded malware,19,P000004,0.895116,YES
+event_arguments,4876,EAQ-04877,EVENT_ARGUMENT,used IV,-1,,0.0,NOISE
+event_arguments,4883,EAQ-04884,EVENT_ARGUMENT,used hostname,9,P000015,0.85946,YES
+event_arguments,4962,EAQ-04963,EVENT_ARGUMENT,攻撃対象,-1,,0.0,NOISE
+event_arguments,4966,EAQ-04967,EVENT_ARGUMENT,通報者,-1,,0.0,NOISE
+event_arguments,4993,EAQ-04994,EVENT_ARGUMENT,API endpoint targeted,-1,,0.0,NOISE
+event_arguments,5001,EAQ-05002,EVENT_ARGUMENT,API keys extracted,-1,,0.0,NOISE
+event_arguments,5012,EAQ-05013,EVENT_ARGUMENT,API used for monitoring,-1,,0.0,NOISE
+event_arguments,5130,EAQ-05131,EVENT_ARGUMENT,DLL modified,-1,,0.0,NOISE
+event_arguments,5166,EAQ-05167,EVENT_ARGUMENT,HTML attachments used,-1,,0.0,NOISE
+event_arguments,5178,EAQ-05179,EVENT_ARGUMENT,HTTP response code message,-1,,0.0,NOISE
+event_arguments,5199,EAQ-05200,EVENT_ARGUMENT,IP address subnet searched,9,P000015,1.0,YES
+event_arguments,5255,EAQ-05256,EVENT_ARGUMENT,RAT using DNS for command and control communication,-1,,0.0,NOISE
+event_arguments,5266,EAQ-05267,EVENT_ARGUMENT,SPL Memo program v2,-1,,0.0,NOISE
+event_arguments,5270,EAQ-05271,EVENT_ARGUMENT,Sender ID,-1,,0.0,NOISE
+event_arguments,5308,EAQ-05309,EVENT_ARGUMENT,URL displayed,3,P000007,1.0,YES
+event_arguments,5317,EAQ-05318,EVENT_ARGUMENT,URL reconstructed,-1,,0.0,NOISE
+event_arguments,5351,EAQ-05352,EVENT_ARGUMENT,WebShell,-1,,0.0,NOISE
+event_arguments,5366,EAQ-05367,EVENT_ARGUMENT,about location,24,P000014,1.0,YES
+event_arguments,5382,EAQ-05383,EVENT_ARGUMENT,abused product,-1,,0.0,NOISE
+event_arguments,5445,EAQ-05446,EVENT_ARGUMENT,accessed location,-1,,0.0,NOISE
+event_arguments,5499,EAQ-05500,EVENT_ARGUMENT,account used to send phishing email,-1,,0.0,NOISE
+event_arguments,5521,EAQ-05522,EVENT_ARGUMENT,accounts to scrub and verify,-1,,0.0,NOISE
+event_arguments,5527,EAQ-05528,EVENT_ARGUMENT,accused group,18,P000002,0.966245,YES
+event_arguments,5538,EAQ-05539,EVENT_ARGUMENT,acquired dataset,-1,,0.0,NOISE
+event_arguments,5593,EAQ-05594,EVENT_ARGUMENT,activity demonstrated,5,P000009,0.907412,YES
+event_arguments,5639,EAQ-05640,EVENT_ARGUMENT,actor employing obfuscation,-1,,0.0,NOISE
+event_arguments,5641,EAQ-05642,EVENT_ARGUMENT,actor ensuring reporting,-1,,0.0,NOISE
+event_arguments,5696,EAQ-05697,EVENT_ARGUMENT,actor repeating tactic,-1,,0.0,NOISE
+event_arguments,5734,EAQ-05735,EVENT_ARGUMENT,actor's tool,4,P000018,0.906642,YES
+event_arguments,5740,EAQ-05741,EVENT_ARGUMENT,actors identified,-1,,0.0,NOISE
+event_arguments,5759,EAQ-05760,EVENT_ARGUMENT,adapted data,-1,,0.0,NOISE
+event_arguments,5783,EAQ-05784,EVENT_ARGUMENT,added to,-1,,0.0,NOISE
+event_arguments,5790,EAQ-05791,EVENT_ARGUMENT,additional malware downloaded,19,P000004,1.0,YES
+event_arguments,5819,EAQ-05820,EVENT_ARGUMENT,administrator passwords,-1,,0.0,NOISE
+event_arguments,5854,EAQ-05855,EVENT_ARGUMENT,affected IT vendor,-1,,0.0,NOISE
+event_arguments,5921,EAQ-05922,EVENT_ARGUMENT,agent teams,20,P000022,0.9342,YES
+event_arguments,5932,EAQ-05933,EVENT_ARGUMENT,alert,-1,,0.0,NOISE
+event_arguments,5938,EAQ-05939,EVENT_ARGUMENT,alert sounded,5,P000009,1.0,YES
+event_arguments,5949,EAQ-05950,EVENT_ARGUMENT,alerted network infrastructure,-1,,0.0,NOISE
+event_arguments,5953,EAQ-05954,EVENT_ARGUMENT,alerted system file,-1,,0.0,NOISE
+event_arguments,5972,EAQ-05973,EVENT_ARGUMENT,aligned group,-1,,0.0,NOISE
+event_arguments,6012,EAQ-06013,EVENT_ARGUMENT,amount,-1,,0.0,NOISE
+event_arguments,6061,EAQ-06062,EVENT_ARGUMENT,analyzed installers,1,P000008,0.88787,YES
+event_arguments,6119,EAQ-06120,EVENT_ARGUMENT,api used,3,P000007,1.0,YES
+event_arguments,6138,EAQ-06139,EVENT_ARGUMENT,appended symbol,-1,,0.0,NOISE
+event_arguments,6141,EAQ-06142,EVENT_ARGUMENT,applicant organization,-1,,0.0,NOISE
+event_arguments,6145,EAQ-06146,EVENT_ARGUMENT,application domain,-1,,0.0,NOISE
+event_arguments,6161,EAQ-06162,EVENT_ARGUMENT,applies to,-1,,0.0,NOISE
+event_arguments,6164,EAQ-06165,EVENT_ARGUMENT,appointment required,-1,,0.0,NOISE
+event_arguments,6210,EAQ-06211,EVENT_ARGUMENT,arrangement,17,P000001,0.91152,YES
+event_arguments,6322,EAQ-06323,EVENT_ARGUMENT,associated profile,-1,,0.0,NOISE
+event_arguments,6330,EAQ-06331,EVENT_ARGUMENT,association target,-1,,0.0,NOISE
+event_arguments,6338,EAQ-06339,EVENT_ARGUMENT,attached archive,11,P000010,0.751241,YES
+event_arguments,6345,EAQ-06346,EVENT_ARGUMENT,attachment installed,-1,,0.0,NOISE
+event_arguments,6352,EAQ-06353,EVENT_ARGUMENT,attack artifact found,-1,,0.0,NOISE
+event_arguments,6361,EAQ-06362,EVENT_ARGUMENT,attack cause,-1,,0.0,NOISE
+event_arguments,6399,EAQ-06400,EVENT_ARGUMENT,attack instances identified,-1,,0.0,NOISE
+event_arguments,6473,EAQ-06474,EVENT_ARGUMENT,attack victims,22,P000020,1.0,YES
+event_arguments,6480,EAQ-06481,EVENT_ARGUMENT,attacker content,-1,,0.0,NOISE
+event_arguments,6482,EAQ-06483,EVENT_ARGUMENT,attacker country,21,P000021,1.0,YES
+event_arguments,6495,EAQ-06496,EVENT_ARGUMENT,attacker profiles,21,P000021,1.0,YES
+event_arguments,6519,EAQ-06520,EVENT_ARGUMENT,attendance location,-1,,0.0,NOISE
+event_arguments,6565,EAQ-06566,EVENT_ARGUMENT,authentication bypassed by,-1,,0.0,NOISE
+event_arguments,6582,EAQ-06583,EVENT_ARGUMENT,authentication methods tricked,-1,,0.0,NOISE
+event_arguments,6649,EAQ-06650,EVENT_ARGUMENT,backdoor establishing connection,-1,,0.0,NOISE
+event_arguments,6671,EAQ-06672,EVENT_ARGUMENT,backdoor type 2,-1,,0.0,NOISE
+event_arguments,6688,EAQ-06689,EVENT_ARGUMENT,backup includes,-1,,0.0,NOISE
+event_arguments,6739,EAQ-06740,EVENT_ARGUMENT,beaconing port,-1,,0.0,NOISE
+event_arguments,6832,EAQ-06833,EVENT_ARGUMENT,blocked website,-1,,0.0,NOISE
+event_arguments,6854,EAQ-06855,EVENT_ARGUMENT,botmaster using DDNS,-1,,0.0,NOISE
+event_arguments,6862,EAQ-06863,EVENT_ARGUMENT,botnet controlled,-1,,0.0,NOISE
+event_arguments,6864,EAQ-06865,EVENT_ARGUMENT,botnet device type,-1,,0.0,NOISE
+event_arguments,6873,EAQ-06874,EVENT_ARGUMENT,botnet operators,-1,,0.0,NOISE
+event_arguments,6899,EAQ-06900,EVENT_ARGUMENT,breached account owner,-1,,0.0,NOISE
+event_arguments,6910,EAQ-06911,EVENT_ARGUMENT,breaching group,-1,,0.0,NOISE
+event_arguments,6935,EAQ-06936,EVENT_ARGUMENT,buffer type,-1,,0.0,NOISE
+event_arguments,6969,EAQ-06970,EVENT_ARGUMENT,bypassed security mechanisms,-1,,0.0,NOISE
+event_arguments,7021,EAQ-07022,EVENT_ARGUMENT,calling executable,7,P000011,1.0,YES
+event_arguments,7066,EAQ-07067,EVENT_ARGUMENT,campaign target regions,23,P000017,0.861739,YES
+event_arguments,7091,EAQ-07092,EVENT_ARGUMENT,capability established,-1,,0.0,NOISE
+event_arguments,7123,EAQ-07124,EVENT_ARGUMENT,captured session,-1,,0.0,NOISE
+event_arguments,7135,EAQ-07136,EVENT_ARGUMENT,carrying out,-1,,0.0,NOISE
+event_arguments,7168,EAQ-07169,EVENT_ARGUMENT,certificate identifiers,13,P000013,1.0,YES
+event_arguments,7170,EAQ-07171,EVENT_ARGUMENT,certificate issuer,13,P000013,1.0,YES
+event_arguments,7200,EAQ-07201,EVENT_ARGUMENT,channel destination,-1,,0.0,NOISE
+event_arguments,7275,EAQ-07276,EVENT_ARGUMENT,citer,-1,,0.0,NOISE
+event_arguments,7322,EAQ-07323,EVENT_ARGUMENT,cloud service provider authenticated against,-1,,0.0,NOISE
+event_arguments,7347,EAQ-07348,EVENT_ARGUMENT,code deleted,-1,,0.0,NOISE
+event_arguments,7353,EAQ-07354,EVENT_ARGUMENT,code execution passed to,7,P000011,0.905077,YES
+event_arguments,7427,EAQ-07428,EVENT_ARGUMENT,collected file copy,11,P000010,0.945349,YES
+event_arguments,7464,EAQ-07465,EVENT_ARGUMENT,command executed if not admin,-1,,0.0,NOISE
+event_arguments,7469,EAQ-07470,EVENT_ARGUMENT,command files processed,-1,,0.0,NOISE
+event_arguments,7508,EAQ-07509,EVENT_ARGUMENT,command shell,7,P000011,0.723765,YES
+event_arguments,7510,EAQ-07511,EVENT_ARGUMENT,command structure,-1,,0.0,NOISE
+event_arguments,7534,EAQ-07535,EVENT_ARGUMENT,commands executor,7,P000011,0.902456,YES
+event_arguments,7541,EAQ-07542,EVENT_ARGUMENT,commands sent to reverse shell,-1,,0.0,NOISE
+event_arguments,7566,EAQ-07567,EVENT_ARGUMENT,commodity produced,-1,,0.0,NOISE
+event_arguments,7570,EAQ-07571,EVENT_ARGUMENT,communicate with domain,-1,,0.0,NOISE
+event_arguments,7576,EAQ-07577,EVENT_ARGUMENT,communicated with domain,-1,,0.0,NOISE
+event_arguments,7595,EAQ-07596,EVENT_ARGUMENT,communication channel endpoint,9,P000015,0.833828,YES
+event_arguments,7596,EAQ-07597,EVENT_ARGUMENT,communication device,9,P000015,0.797583,YES
+event_arguments,7630,EAQ-07631,EVENT_ARGUMENT,communication target prevented,-1,,0.0,NOISE
+event_arguments,7671,EAQ-07672,EVENT_ARGUMENT,comparison industry sector,17,P000001,0.862675,YES
+event_arguments,7673,EAQ-07674,EVENT_ARGUMENT,comparison nation,17,P000001,0.862675,YES
+event_arguments,7725,EAQ-07726,EVENT_ARGUMENT,component process,6,P000003,0.875865,YES
+event_arguments,7755,EAQ-07756,EVENT_ARGUMENT,compression utility used,-1,,0.0,NOISE
+event_arguments,7771,EAQ-07772,EVENT_ARGUMENT,compromised application,16,P000006,1.0,YES
+event_arguments,7772,EAQ-07773,EVENT_ARGUMENT,compromised communications,-1,,0.0,NOISE
+event_arguments,7776,EAQ-07777,EVENT_ARGUMENT,compromised computer at,-1,,0.0,NOISE
+event_arguments,7800,EAQ-07801,EVENT_ARGUMENT,compromised process,-1,,0.0,NOISE
+event_arguments,7809,EAQ-07810,EVENT_ARGUMENT,compromised technology,16,P000006,1.0,YES
+event_arguments,7834,EAQ-07835,EVENT_ARGUMENT,concatenated system information,-1,,0.0,NOISE
+event_arguments,7849,EAQ-07850,EVENT_ARGUMENT,concluding organization,20,P000022,1.0,YES
+event_arguments,7889,EAQ-07890,EVENT_ARGUMENT,configuration file location,-1,,0.0,NOISE
+event_arguments,7941,EAQ-07942,EVENT_ARGUMENT,confirmed activity,5,P000009,0.960449,YES
+event_arguments,7981,EAQ-07982,EVENT_ARGUMENT,connecting code,-1,,0.0,NOISE
+event_arguments,7984,EAQ-07985,EVENT_ARGUMENT,connecting process,6,P000003,1.0,YES
+event_arguments,8120,EAQ-08121,EVENT_ARGUMENT,content contained,-1,,0.0,NOISE
+event_arguments,8157,EAQ-08158,EVENT_ARGUMENT,continuation date,-1,,0.0,NOISE
+event_arguments,8168,EAQ-08169,EVENT_ARGUMENT,contradictory refugee count,-1,,0.0,NOISE
+event_arguments,8171,EAQ-08172,EVENT_ARGUMENT,control code sent,5,P000009,0.90918,YES
+event_arguments,8180,EAQ-08181,EVENT_ARGUMENT,control server address,9,P000015,0.874798,YES
+event_arguments,8218,EAQ-08219,EVENT_ARGUMENT,conversion target format,-1,,0.0,NOISE
+event_arguments,8250,EAQ-08251,EVENT_ARGUMENT,copy executed,-1,,0.0,NOISE
+event_arguments,8272,EAQ-08273,EVENT_ARGUMENT,country developing product,-1,,0.0,NOISE
+event_arguments,8276,EAQ-08277,EVENT_ARGUMENT,cracked credential data,-1,,0.0,NOISE
+event_arguments,8295,EAQ-08296,EVENT_ARGUMENT,created and used malware,19,P000004,0.83316,YES
+event_arguments,8386,EAQ-08387,EVENT_ARGUMENT,credential harvester,-1,,0.0,NOISE
+event_arguments,8438,EAQ-08439,EVENT_ARGUMENT,credentials to replace,-1,,0.0,NOISE
+event_arguments,8449,EAQ-08450,EVENT_ARGUMENT,criticizer group,-1,,0.0,NOISE
+event_arguments,8452,EAQ-08453,EVENT_ARGUMENT,crossed boundary,-1,,0.0,NOISE
+event_arguments,8462,EAQ-08463,EVENT_ARGUMENT,cryptominer software,1,P000008,0.904593,YES
+event_arguments,8489,EAQ-08490,EVENT_ARGUMENT,customized interface,-1,,0.0,NOISE
+event_arguments,8498,EAQ-08499,EVENT_ARGUMENT,cyber operations,-1,,0.0,NOISE
+event_arguments,8519,EAQ-08520,EVENT_ARGUMENT,damaged organization,-1,,0.0,NOISE
+event_arguments,8528,EAQ-08529,EVENT_ARGUMENT,data artifact created,-1,,0.0,NOISE
+event_arguments,8563,EAQ-08564,EVENT_ARGUMENT,data erased,-1,,0.0,NOISE
+event_arguments,8572,EAQ-08573,EVENT_ARGUMENT,data field prepared,-1,,0.0,NOISE
+event_arguments,8605,EAQ-08606,EVENT_ARGUMENT,data provided,-1,,0.0,NOISE
+event_arguments,8639,EAQ-08640,EVENT_ARGUMENT,data stored in,-1,,0.0,NOISE
+event_arguments,8671,EAQ-08672,EVENT_ARGUMENT,data upload destination,-1,,0.0,NOISE
+event_arguments,8707,EAQ-08708,EVENT_ARGUMENT,debugging technique,-1,,0.0,NOISE
+event_arguments,8745,EAQ-08746,EVENT_ARGUMENT,decoded script,2,P000012,0.663835,YES
+event_arguments,8804,EAQ-08805,EVENT_ARGUMENT,decrypter and decompressor,-1,,0.0,NOISE
+event_arguments,8851,EAQ-08852,EVENT_ARGUMENT,defense technique applied,-1,,0.0,NOISE
+event_arguments,8871,EAQ-08872,EVENT_ARGUMENT,deleted command file,11,P000010,0.993379,YES
+event_arguments,8876,EAQ-08877,EVENT_ARGUMENT,deleted entity,-1,,0.0,NOISE
+event_arguments,8948,EAQ-08949,EVENT_ARGUMENT,deployed malware variant,19,P000004,0.940307,YES
+event_arguments,8953,EAQ-08954,EVENT_ARGUMENT,deployed routine,-1,,0.0,NOISE
+event_arguments,9025,EAQ-09026,EVENT_ARGUMENT,destination of output,-1,,0.0,NOISE
+event_arguments,9038,EAQ-09039,EVENT_ARGUMENT,destroyed UI element,-1,,0.0,NOISE
+event_arguments,9064,EAQ-09065,EVENT_ARGUMENT,detected deployment,-1,,0.0,NOISE
+event_arguments,9096,EAQ-09097,EVENT_ARGUMENT,detection rules provided,5,P000009,0.92639,YES
+event_arguments,9103,EAQ-09104,EVENT_ARGUMENT,detection systems,-1,,0.0,NOISE
+event_arguments,9118,EAQ-09119,EVENT_ARGUMENT,developed framework,-1,,0.0,NOISE
+event_arguments,9132,EAQ-09133,EVENT_ARGUMENT,developer profile location,-1,,0.0,NOISE
+event_arguments,9167,EAQ-09168,EVENT_ARGUMENT,device information extracted,-1,,0.0,NOISE
+event_arguments,9286,EAQ-09287,EVENT_ARGUMENT,disclosed versions,-1,,0.0,NOISE
+event_arguments,9311,EAQ-09312,EVENT_ARGUMENT,discovered campaigns,-1,,0.0,NOISE
+event_arguments,9390,EAQ-09391,EVENT_ARGUMENT,disguise software,-1,,0.0,NOISE
+event_arguments,9397,EAQ-09398,EVENT_ARGUMENT,disguised document,-1,,0.0,NOISE
+event_arguments,9398,EAQ-09399,EVENT_ARGUMENT,disguised executable,-1,,0.0,NOISE
+event_arguments,9401,EAQ-09402,EVENT_ARGUMENT,disguised item,-1,,0.0,NOISE
+event_arguments,9460,EAQ-09461,EVENT_ARGUMENT,distributed information,-1,,0.0,NOISE
+event_arguments,9491,EAQ-09492,EVENT_ARGUMENT,document identified,-1,,0.0,NOISE
+event_arguments,9496,EAQ-09497,EVENT_ARGUMENT,document name,-1,,0.0,NOISE
+event_arguments,9574,EAQ-09575,EVENT_ARGUMENT,download initiator,1,P000008,1.0,YES
+event_arguments,9601,EAQ-09602,EVENT_ARGUMENT,downloaded file archive,11,P000010,0.80955,YES
+event_arguments,9606,EAQ-09607,EVENT_ARGUMENT,downloaded from,-1,,0.0,NOISE
+event_arguments,9629,EAQ-09630,EVENT_ARGUMENT,downloading implant,-1,,0.0,NOISE
+event_arguments,9754,EAQ-09755,EVENT_ARGUMENT,embedded attacker's public key,-1,,0.0,NOISE
+event_arguments,9767,EAQ-09768,EVENT_ARGUMENT,embedded malware format,19,P000004,0.740332,YES
+event_arguments,9795,EAQ-09796,EVENT_ARGUMENT,employed person,-1,,0.0,NOISE
+event_arguments,9809,EAQ-09810,EVENT_ARGUMENT,enabled effect,-1,,0.0,NOISE
+event_arguments,9810,EAQ-09811,EVENT_ARGUMENT,enabled entity,-1,,0.0,NOISE
+event_arguments,9833,EAQ-09834,EVENT_ARGUMENT,encoder used,-1,,0.0,NOISE
+event_arguments,9844,EAQ-09845,EVENT_ARGUMENT,encrypted C&C traffic,-1,,0.0,NOISE
+event_arguments,9858,EAQ-09859,EVENT_ARGUMENT,encrypted strings,12,P000005,1.0,YES
+event_arguments,9864,EAQ-09865,EVENT_ARGUMENT,encryption added to tool,12,P000005,0.825183,YES
+event_arguments,9868,EAQ-09869,EVENT_ARGUMENT,encryption class,12,P000005,1.0,YES
+event_arguments,9880,EAQ-09881,EVENT_ARGUMENT,encryption parameter,12,P000005,0.911084,YES
+event_arguments,9889,EAQ-09890,EVENT_ARGUMENT,end time,-1,,0.0,NOISE
+event_arguments,9963,EAQ-09964,EVENT_ARGUMENT,entity taken over,-1,,0.0,NOISE
+event_arguments,10013,EAQ-10014,EVENT_ARGUMENT,environment variable name,-1,,0.0,NOISE
+event_arguments,10062,EAQ-10063,EVENT_ARGUMENT,evaded environments,-1,,0.0,NOISE
+event_arguments,10097,EAQ-10098,EVENT_ARGUMENT,event responded to,5,P000009,1.0,YES
+event_arguments,10126,EAQ-10127,EVENT_ARGUMENT,example banking Trojan,19,P000004,0.655091,YES
+event_arguments,10157,EAQ-10158,EVENT_ARGUMENT,exclusion list path,-1,,0.0,NOISE
+event_arguments,10176,EAQ-10177,EVENT_ARGUMENT,executable file that imitates,-1,,0.0,NOISE
+event_arguments,10181,EAQ-10182,EVENT_ARGUMENT,executable invoked,7,P000011,0.989714,YES
+event_arguments,10229,EAQ-10230,EVENT_ARGUMENT,executed malware file,19,P000004,0.744251,YES
+event_arguments,10235,EAQ-10236,EVENT_ARGUMENT,executed payloads,2,P000012,0.778665,YES
+event_arguments,10250,EAQ-10251,EVENT_ARGUMENT,executed upon opening the document,-1,,0.0,NOISE
+event_arguments,10252,EAQ-10253,EVENT_ARGUMENT,executes payload,-1,,0.0,NOISE
+event_arguments,10262,EAQ-10263,EVENT_ARGUMENT,executing program,7,P000011,0.980755,YES
+event_arguments,10265,EAQ-10266,EVENT_ARGUMENT,execution argument,7,P000011,1.0,YES
+event_arguments,10267,EAQ-10268,EVENT_ARGUMENT,execution context executable,7,P000011,1.0,YES
+event_arguments,10276,EAQ-10277,EVENT_ARGUMENT,execution passed to,7,P000011,0.918996,YES
+event_arguments,10278,EAQ-10279,EVENT_ARGUMENT,execution phase,7,P000011,1.0,YES
+event_arguments,10352,EAQ-10353,EVENT_ARGUMENT,expert group to engage,20,P000022,0.949546,YES
+event_arguments,10356,EAQ-10357,EVENT_ARGUMENT,exploit CVE-ID,15,P000016,1.0,YES
+event_arguments,10407,EAQ-10408,EVENT_ARGUMENT,exploit present,-1,,0.0,NOISE
+event_arguments,10409,EAQ-10410,EVENT_ARGUMENT,exploit system released,15,P000016,1.0,YES
+event_arguments,10415,EAQ-10416,EVENT_ARGUMENT,exploit used in,15,P000016,0.989965,YES
+event_arguments,10430,EAQ-10431,EVENT_ARGUMENT,exploited code,15,P000016,1.0,YES
+event_arguments,10462,EAQ-10463,EVENT_ARGUMENT,exported payload,2,P000012,1.0,YES
+event_arguments,10463,EAQ-10464,EVENT_ARGUMENT,exported symbol,-1,,0.0,NOISE
+event_arguments,10488,EAQ-10489,EVENT_ARGUMENT,exposure location,24,P000014,1.0,YES
+event_arguments,10560,EAQ-10561,EVENT_ARGUMENT,fake error message,-1,,0.0,NOISE
+event_arguments,10563,EAQ-10564,EVENT_ARGUMENT,fake profiles created,-1,,0.0,NOISE
+event_arguments,10638,EAQ-10639,EVENT_ARGUMENT,file containing,11,P000010,1.0,YES
+event_arguments,10676,EAQ-10677,EVENT_ARGUMENT,file disguised,-1,,0.0,NOISE
+event_arguments,10808,EAQ-10809,EVENT_ARGUMENT,file source service,11,P000010,0.736858,YES
+event_arguments,10812,EAQ-10813,EVENT_ARGUMENT,file staged,11,P000010,0.766496,YES
+event_arguments,10819,EAQ-10820,EVENT_ARGUMENT,file submitted to,11,P000010,0.799927,YES
+event_arguments,10828,EAQ-10829,EVENT_ARGUMENT,file to be deleted,11,P000010,0.993379,YES
+event_arguments,10856,EAQ-10857,EVENT_ARGUMENT,file type temporary encrypted file,12,P000005,0.881269,YES
+event_arguments,10861,EAQ-10862,EVENT_ARGUMENT,file types enumerated,11,P000010,0.810402,YES
+event_arguments,10930,EAQ-10931,EVENT_ARGUMENT,files with attribute set,-1,,0.0,NOISE
+event_arguments,10945,EAQ-10946,EVENT_ARGUMENT,financial instruments used,-1,,0.0,NOISE
+event_arguments,10955,EAQ-10956,EVENT_ARGUMENT,fires,-1,,0.0,NOISE
+event_arguments,10956,EAQ-10957,EVENT_ARGUMENT,firewall list,-1,,0.0,NOISE
+event_arguments,10987,EAQ-10988,EVENT_ARGUMENT,first stage role,-1,,0.0,NOISE
+event_arguments,11007,EAQ-11008,EVENT_ARGUMENT,flagger,-1,,0.0,NOISE
+event_arguments,11057,EAQ-11058,EVENT_ARGUMENT,forensic tool used,4,P000018,0.725164,YES
+event_arguments,11075,EAQ-11076,EVENT_ARGUMENT,forming files,11,P000010,0.771787,YES
+event_arguments,11090,EAQ-11091,EVENT_ARGUMENT,forwarding entity,-1,,0.0,NOISE
+event_arguments,11119,EAQ-11120,EVENT_ARGUMENT,fraudulent portals,-1,,0.0,NOISE
+event_arguments,11120,EAQ-11121,EVENT_ARGUMENT,fraudulent schemes,-1,,0.0,NOISE
+event_arguments,11125,EAQ-11126,EVENT_ARGUMENT,from format,-1,,0.0,NOISE
+event_arguments,11127,EAQ-11128,EVENT_ARGUMENT,from process,6,P000003,1.0,YES
+event_arguments,11143,EAQ-11144,EVENT_ARGUMENT,function called by web shell,-1,,0.0,NOISE
+event_arguments,11180,EAQ-11181,EVENT_ARGUMENT,function parameter,-1,,0.0,NOISE
+event_arguments,11220,EAQ-11221,EVENT_ARGUMENT,function whose return value is saved,-1,,0.0,NOISE
+event_arguments,11246,EAQ-11247,EVENT_ARGUMENT,funder,18,P000002,1.0,YES
+event_arguments,11267,EAQ-11268,EVENT_ARGUMENT,generated keys,8,P000023,0.995141,YES
+event_arguments,11281,EAQ-11282,EVENT_ARGUMENT,generator script,-1,,0.0,NOISE
+event_arguments,11284,EAQ-11285,EVENT_ARGUMENT,geographic filter,-1,,0.0,NOISE
+event_arguments,11318,EAQ-11319,EVENT_ARGUMENT,group membership enumerated,-1,,0.0,NOISE
+event_arguments,11324,EAQ-11325,EVENT_ARGUMENT,group queried,-1,,0.0,NOISE
+event_arguments,11359,EAQ-11360,EVENT_ARGUMENT,hackers or hacker groups eligible for targeting,-1,,0.0,NOISE
+event_arguments,11409,EAQ-11410,EVENT_ARGUMENT,hash value,8,P000023,1.0,YES
+event_arguments,11411,EAQ-11412,EVENT_ARGUMENT,hash value retrieved,8,P000023,1.0,YES
+event_arguments,11427,EAQ-11428,EVENT_ARGUMENT,held value,8,P000023,1.0,YES
+event_arguments,11454,EAQ-11455,EVENT_ARGUMENT,higher frequency region,-1,,0.0,NOISE
+event_arguments,11456,EAQ-11457,EVENT_ARGUMENT,hijacked addresses,-1,,0.0,NOISE
+event_arguments,11467,EAQ-11468,EVENT_ARGUMENT,hiring firm,-1,,0.0,NOISE
+event_arguments,11475,EAQ-11476,EVENT_ARGUMENT,hook function,-1,,0.0,NOISE
+event_arguments,11527,EAQ-11528,EVENT_ARGUMENT,hosted web page,-1,,0.0,NOISE
+event_arguments,11549,EAQ-11550,EVENT_ARGUMENT,hunter,-1,,0.0,NOISE
+event_arguments,11591,EAQ-11592,EVENT_ARGUMENT,identified process,-1,,0.0,NOISE
+event_arguments,11734,EAQ-11735,EVENT_ARGUMENT,import table created,-1,,0.0,NOISE
+event_arguments,11738,EAQ-11739,EVENT_ARGUMENT,imported functions with an ‘SQL’ prefix,-1,,0.0,NOISE
+event_arguments,11746,EAQ-11747,EVENT_ARGUMENT,imprisoned lawyer,-1,,0.0,NOISE
+event_arguments,11759,EAQ-11760,EVENT_ARGUMENT,incident context,-1,,0.0,NOISE
+event_arguments,11765,EAQ-11766,EVENT_ARGUMENT,incident ransomware,-1,,0.0,NOISE
+event_arguments,11789,EAQ-11790,EVENT_ARGUMENT,included person,-1,,0.0,NOISE
+event_arguments,11817,EAQ-11818,EVENT_ARGUMENT,indication target,23,P000017,0.989351,YES
+event_arguments,11856,EAQ-11857,EVENT_ARGUMENT,infected location,-1,,0.0,NOISE
+event_arguments,11894,EAQ-11895,EVENT_ARGUMENT,infection launcher file,-1,,0.0,NOISE
+event_arguments,11902,EAQ-11903,EVENT_ARGUMENT,infection registered with,-1,,0.0,NOISE
+event_arguments,11912,EAQ-11913,EVENT_ARGUMENT,inferred attribute,-1,,0.0,NOISE
+event_arguments,11937,EAQ-11938,EVENT_ARGUMENT,information holder group,-1,,0.0,NOISE
+event_arguments,11990,EAQ-11991,EVENT_ARGUMENT,infrastructure hostnames,9,P000015,0.870397,YES
+event_arguments,12054,EAQ-12055,EVENT_ARGUMENT,injected beacon,-1,,0.0,NOISE
+event_arguments,12055,EAQ-12056,EVENT_ARGUMENT,injected binary,14,P000019,1.0,YES
+event_arguments,12068,EAQ-12069,EVENT_ARGUMENT,injected overlay element,14,P000019,0.924835,YES
+event_arguments,12072,EAQ-12073,EVENT_ARGUMENT,injecting function,-1,,0.0,NOISE
+event_arguments,12099,EAQ-12100,EVENT_ARGUMENT,input source,-1,,0.0,NOISE
+event_arguments,12108,EAQ-12109,EVENT_ARGUMENT,inserted folder,-1,,0.0,NOISE
+event_arguments,12119,EAQ-12120,EVENT_ARGUMENT,insister,-1,,0.0,NOISE
+event_arguments,12175,EAQ-12176,EVENT_ARGUMENT,installers,1,P000008,1.0,YES
+event_arguments,12192,EAQ-12193,EVENT_ARGUMENT,instruction parsed,-1,,0.0,NOISE
+event_arguments,12213,EAQ-12214,EVENT_ARGUMENT,intended integration,-1,,0.0,NOISE
+event_arguments,12242,EAQ-12243,EVENT_ARGUMENT,intercepting function,-1,,0.0,NOISE
+event_arguments,12305,EAQ-12306,EVENT_ARGUMENT,intrusion perpetrator,-1,,0.0,NOISE
+event_arguments,12356,EAQ-12357,EVENT_ARGUMENT,inviter,-1,,0.0,NOISE
+event_arguments,12386,EAQ-12387,EVENT_ARGUMENT,issued API request,3,P000007,1.0,YES
+event_arguments,12421,EAQ-12422,EVENT_ARGUMENT,key input,-1,,0.0,NOISE
+event_arguments,12427,EAQ-12428,EVENT_ARGUMENT,key needed for decryption,12,P000005,1.0,YES
+event_arguments,12479,EAQ-12480,EVENT_ARGUMENT,larger group,20,P000022,0.948364,YES
+event_arguments,12483,EAQ-12484,EVENT_ARGUMENT,later stage high profile targets,23,P000017,0.865905,YES
+event_arguments,12561,EAQ-12562,EVENT_ARGUMENT,lesser-known threat actor,21,P000021,1.0,YES
+event_arguments,12570,EAQ-12571,EVENT_ARGUMENT,leveraged encryption method,12,P000005,1.0,YES
+event_arguments,12603,EAQ-12604,EVENT_ARGUMENT,like,-1,,0.0,NOISE
+event_arguments,12612,EAQ-12613,EVENT_ARGUMENT,link clicked in phishing email,-1,,0.0,NOISE
+event_arguments,12649,EAQ-12650,EVENT_ARGUMENT,linker,-1,,0.0,NOISE
+event_arguments,12650,EAQ-12651,EVENT_ARGUMENT,links accessed,-1,,0.0,NOISE
+event_arguments,12656,EAQ-12657,EVENT_ARGUMENT,list retrieved,-1,,0.0,NOISE
+event_arguments,12681,EAQ-12682,EVENT_ARGUMENT,loaded backdoor file,-1,,0.0,NOISE
+event_arguments,12683,EAQ-12684,EVENT_ARGUMENT,loaded by,10,P000024,1.0,YES
+event_arguments,12690,EAQ-12691,EVENT_ARGUMENT,loaded file format,11,P000010,0.774575,YES
+event_arguments,12713,EAQ-12714,EVENT_ARGUMENT,loader deployed,10,P000024,1.0,YES
+event_arguments,12718,EAQ-12719,EVENT_ARGUMENT,loader function called,10,P000024,1.0,YES
+event_arguments,12723,EAQ-12724,EVENT_ARGUMENT,loader module,10,P000024,1.0,YES
+event_arguments,12754,EAQ-12755,EVENT_ARGUMENT,location created,24,P000014,0.958572,YES
+event_arguments,12761,EAQ-12762,EVENT_ARGUMENT,location found on,24,P000014,1.0,YES
+event_arguments,12774,EAQ-12775,EVENT_ARGUMENT,location of addition,-1,,0.0,NOISE
+event_arguments,12779,EAQ-12780,EVENT_ARGUMENT,location of attack attempt,-1,,0.0,NOISE
+event_arguments,12865,EAQ-12866,EVENT_ARGUMENT,log entry,-1,,0.0,NOISE
+event_arguments,12932,EAQ-12933,EVENT_ARGUMENT,lure instruction software,-1,,0.0,NOISE
+event_arguments,12999,EAQ-13000,EVENT_ARGUMENT,malicious URL loaded,19,P000004,0.723221,YES
+event_arguments,13015,EAQ-13016,EVENT_ARGUMENT,malicious artifact,-1,,0.0,NOISE
+event_arguments,13026,EAQ-13027,EVENT_ARGUMENT,malicious code file created and executed,19,P000004,0.692022,YES
+event_arguments,13031,EAQ-13032,EVENT_ARGUMENT,malicious code trigger,19,P000004,0.619418,YES
+event_arguments,13105,EAQ-13106,EVENT_ARGUMENT,malicious scripts loaded,19,P000004,0.723221,YES
+event_arguments,13108,EAQ-13109,EVENT_ARGUMENT,malicious software installed,19,P000004,1.0,YES
+event_arguments,13127,EAQ-13128,EVENT_ARGUMENT,malware agent disclosed,19,P000004,0.95455,YES
+event_arguments,13140,EAQ-13141,EVENT_ARGUMENT,malware attempting open,19,P000004,0.897836,YES
+event_arguments,13145,EAQ-13146,EVENT_ARGUMENT,malware beaconing,19,P000004,0.733885,YES
+event_arguments,13146,EAQ-13147,EVENT_ARGUMENT,malware behavior,19,P000004,0.943731,YES
+event_arguments,13160,EAQ-13161,EVENT_ARGUMENT,malware capability running,19,P000004,0.881169,YES
+event_arguments,13178,EAQ-13179,EVENT_ARGUMENT,malware component dropped,19,P000004,1.0,YES
+event_arguments,13195,EAQ-13196,EVENT_ARGUMENT,malware copied and executed,19,P000004,0.842538,YES
+event_arguments,13241,EAQ-13242,EVENT_ARGUMENT,malware emulating,19,P000004,0.919655,YES
+event_arguments,13250,EAQ-13251,EVENT_ARGUMENT,malware executables,19,P000004,0.841721,YES
+event_arguments,13251,EAQ-13252,EVENT_ARGUMENT,malware executed in-memory,19,P000004,0.881169,YES
+event_arguments,13252,EAQ-13253,EVENT_ARGUMENT,malware executing commands,19,P000004,0.881169,YES
+event_arguments,13305,EAQ-13306,EVENT_ARGUMENT,malware infection,19,P000004,0.910446,YES
+event_arguments,13310,EAQ-13311,EVENT_ARGUMENT,malware involved in attack,19,P000004,0.949338,YES
+event_arguments,13313,EAQ-13314,EVENT_ARGUMENT,malware launcher,19,P000004,0.807073,YES
+event_arguments,13315,EAQ-13316,EVENT_ARGUMENT,malware leveraging protocol,19,P000004,0.802283,YES
+event_arguments,13322,EAQ-13323,EVENT_ARGUMENT,malware loading plugin,19,P000004,0.791445,YES
+event_arguments,13328,EAQ-13329,EVENT_ARGUMENT,malware name in alert,19,P000004,0.856046,YES
+event_arguments,13469,EAQ-13470,EVENT_ARGUMENT,malware used in disruption,19,P000004,1.0,YES
+event_arguments,13493,EAQ-13494,EVENT_ARGUMENT,malware variants collected during,19,P000004,0.711219,YES
+event_arguments,13543,EAQ-13544,EVENT_ARGUMENT,marker string verified,-1,,0.0,NOISE
+event_arguments,13553,EAQ-13554,EVENT_ARGUMENT,masquerade target format,-1,,0.0,NOISE
+event_arguments,13569,EAQ-13570,EVENT_ARGUMENT,master server,-1,,0.0,NOISE
+event_arguments,13574,EAQ-13575,EVENT_ARGUMENT,matched library,-1,,0.0,NOISE
+event_arguments,13587,EAQ-13588,EVENT_ARGUMENT,means of contact,-1,,0.0,NOISE
+event_arguments,13609,EAQ-13610,EVENT_ARGUMENT,memory access target,-1,,0.0,NOISE
+event_arguments,13620,EAQ-13621,EVENT_ARGUMENT,memory dump file created,11,P000010,0.780987,YES
+event_arguments,13659,EAQ-13660,EVENT_ARGUMENT,message causing redirection,-1,,0.0,NOISE
+event_arguments,13676,EAQ-13677,EVENT_ARGUMENT,metadata,-1,,0.0,NOISE
+event_arguments,13714,EAQ-13715,EVENT_ARGUMENT,migration target environment,-1,,0.0,NOISE
+event_arguments,13737,EAQ-13738,EVENT_ARGUMENT,mined currency,-1,,0.0,NOISE
+event_arguments,13816,EAQ-13817,EVENT_ARGUMENT,module name hashed,-1,,0.0,NOISE
+event_arguments,13864,EAQ-13865,EVENT_ARGUMENT,monitored module,-1,,0.0,NOISE
+event_arguments,13889,EAQ-13890,EVENT_ARGUMENT,monitoring object,-1,,0.0,NOISE
+event_arguments,13893,EAQ-13894,EVENT_ARGUMENT,monitoring service,-1,,0.0,NOISE
+event_arguments,13915,EAQ-13916,EVENT_ARGUMENT,movement characterized,-1,,0.0,NOISE
+event_arguments,13955,EAQ-13956,EVENT_ARGUMENT,navigating instance,-1,,0.0,NOISE
+event_arguments,13991,EAQ-13992,EVENT_ARGUMENT,network connection set up,9,P000015,0.874798,YES
+event_arguments,14006,EAQ-14007,EVENT_ARGUMENT,network endpoints,9,P000015,0.870397,YES
+event_arguments,14007,EAQ-14008,EVENT_ARGUMENT,network environment to restrict from,9,P000015,0.781628,YES
+event_arguments,14019,EAQ-14020,EVENT_ARGUMENT,network lacking process,9,P000015,0.781558,YES
+event_arguments,14029,EAQ-14030,EVENT_ARGUMENT,network port accessed,9,P000015,1.0,YES
+event_arguments,14041,EAQ-14042,EVENT_ARGUMENT,network resource to block,9,P000015,0.858736,YES
+event_arguments,14053,EAQ-14054,EVENT_ARGUMENT,network share connected,9,P000015,1.0,YES
+event_arguments,14093,EAQ-14094,EVENT_ARGUMENT,new Network Provider,-1,,0.0,NOISE
+event_arguments,14100,EAQ-14101,EVENT_ARGUMENT,new attack vector,-1,,0.0,NOISE
+event_arguments,14133,EAQ-14134,EVENT_ARGUMENT,new operations domain,-1,,0.0,NOISE
+event_arguments,14148,EAQ-14149,EVENT_ARGUMENT,new tactics,-1,,0.0,NOISE
+event_arguments,14259,EAQ-14260,EVENT_ARGUMENT,object found,17,P000001,0.863651,YES
+event_arguments,14267,EAQ-14268,EVENT_ARGUMENT,object injected,-1,,0.0,NOISE
+event_arguments,14300,EAQ-14301,EVENT_ARGUMENT,object of creation,17,P000001,1.0,YES
+event_arguments,14320,EAQ-14321,EVENT_ARGUMENT,object of experience,17,P000001,1.0,YES
+event_arguments,14348,EAQ-14349,EVENT_ARGUMENT,object of reproduction,17,P000001,1.0,YES
+event_arguments,14350,EAQ-14351,EVENT_ARGUMENT,object of research,17,P000001,0.899897,YES
+event_arguments,14361,EAQ-14362,EVENT_ARGUMENT,object of theft,-1,,0.0,NOISE
+event_arguments,14373,EAQ-14374,EVENT_ARGUMENT,object queried,-1,,0.0,NOISE
+event_arguments,14378,EAQ-14379,EVENT_ARGUMENT,object replaced,17,P000001,1.0,YES
+event_arguments,14384,EAQ-14385,EVENT_ARGUMENT,object saved,17,P000001,1.0,YES
+event_arguments,14414,EAQ-14415,EVENT_ARGUMENT,objects loaded,10,P000024,0.78853,YES
+event_arguments,14453,EAQ-14454,EVENT_ARGUMENT,observed mount name,-1,,0.0,NOISE
+event_arguments,14457,EAQ-14458,EVENT_ARGUMENT,observed payloads,2,P000012,1.0,YES
+event_arguments,14488,EAQ-14489,EVENT_ARGUMENT,obtained hash,8,P000023,1.0,YES
+event_arguments,14536,EAQ-14537,EVENT_ARGUMENT,opened artifact,-1,,0.0,NOISE
+event_arguments,14552,EAQ-14553,EVENT_ARGUMENT,operated procedure,-1,,0.0,NOISE
+event_arguments,14558,EAQ-14559,EVENT_ARGUMENT,operating entities,-1,,0.0,NOISE
+event_arguments,14570,EAQ-14571,EVENT_ARGUMENT,operating system supported,1,P000008,0.998554,YES
+event_arguments,14608,EAQ-14609,EVENT_ARGUMENT,operation start date,-1,,0.0,NOISE
+event_arguments,14653,EAQ-14654,EVENT_ARGUMENT,organization changed,-1,,0.0,NOISE
+event_arguments,14708,EAQ-14709,EVENT_ARGUMENT,origin organization,20,P000022,1.0,YES
+event_arguments,14777,EAQ-14778,EVENT_ARGUMENT,package to uninstall,1,P000008,0.916238,YES
+event_arguments,14780,EAQ-14781,EVENT_ARGUMENT,packages published,-1,,0.0,NOISE
+event_arguments,14843,EAQ-14844,EVENT_ARGUMENT,participation location,24,P000014,0.905253,YES
+event_arguments,14921,EAQ-14922,EVENT_ARGUMENT,payload container type,2,P000012,0.916452,YES
+event_arguments,14922,EAQ-14923,EVENT_ARGUMENT,payload containing compiled script,2,P000012,0.936845,YES
+event_arguments,14936,EAQ-14937,EVENT_ARGUMENT,payload dumped,2,P000012,1.0,YES
+event_arguments,14937,EAQ-14938,EVENT_ARGUMENT,payload establishing persistence,2,P000012,0.771636,YES
+event_arguments,14959,EAQ-14960,EVENT_ARGUMENT,payload performing copy,2,P000012,0.877947,YES
+event_arguments,14993,EAQ-14994,EVENT_ARGUMENT,payloads embedded,2,P000012,1.0,YES
+event_arguments,15088,EAQ-15089,EVENT_ARGUMENT,persistence tool,-1,,0.0,NOISE
+event_arguments,15090,EAQ-15091,EVENT_ARGUMENT,persistent RATs,-1,,0.0,NOISE
+event_arguments,15113,EAQ-15114,EVENT_ARGUMENT,perspective of,17,P000001,0.941846,YES
+event_arguments,15117,EAQ-15118,EVENT_ARGUMENT,phase,17,P000001,0.91152,YES
+event_arguments,15140,EAQ-15141,EVENT_ARGUMENT,phishing page type used,-1,,0.0,NOISE
+event_arguments,15145,EAQ-15146,EVENT_ARGUMENT,phishing scam victim,-1,,0.0,NOISE
+event_arguments,15173,EAQ-15174,EVENT_ARGUMENT,pivoted on image file,11,P000010,0.778123,YES
+event_arguments,15181,EAQ-15182,EVENT_ARGUMENT,placed folder,11,P000010,0.816434,YES
+event_arguments,15182,EAQ-15183,EVENT_ARGUMENT,placement target,23,P000017,1.0,YES
+event_arguments,15187,EAQ-15188,EVENT_ARGUMENT,plan to test,-1,,0.0,NOISE
+event_arguments,15201,EAQ-15202,EVENT_ARGUMENT,plug-in launched,-1,,0.0,NOISE
+event_arguments,15202,EAQ-15203,EVENT_ARGUMENT,plugin checking software versions,-1,,0.0,NOISE
+event_arguments,15242,EAQ-15243,EVENT_ARGUMENT,political party supports,20,P000022,0.945895,YES
+event_arguments,15295,EAQ-15296,EVENT_ARGUMENT,possible used malware,19,P000004,1.0,YES
+event_arguments,15296,EAQ-15297,EVENT_ARGUMENT,possibly associated email,-1,,0.0,NOISE
+event_arguments,15308,EAQ-15309,EVENT_ARGUMENT,posting audience,-1,,0.0,NOISE
+event_arguments,15310,EAQ-15311,EVENT_ARGUMENT,posting organization,-1,,0.0,NOISE
+event_arguments,15323,EAQ-15324,EVENT_ARGUMENT,potential people tracked,-1,,0.0,NOISE
+event_arguments,15334,EAQ-15335,EVENT_ARGUMENT,practice to carry out,-1,,0.0,NOISE
+event_arguments,15408,EAQ-15409,EVENT_ARGUMENT,privilege context,-1,,0.0,NOISE
+event_arguments,15436,EAQ-15437,EVENT_ARGUMENT,probable target,23,P000017,1.0,YES
+event_arguments,15437,EAQ-15438,EVENT_ARGUMENT,probably injected process,14,P000019,1.0,YES
+event_arguments,15471,EAQ-15472,EVENT_ARGUMENT,process creator,-1,,0.0,NOISE
+event_arguments,15475,EAQ-15476,EVENT_ARGUMENT,process enumeration target,-1,,0.0,NOISE
+event_arguments,15490,EAQ-15491,EVENT_ARGUMENT,process identified,6,P000003,1.0,YES
+event_arguments,15493,EAQ-15494,EVENT_ARGUMENT,process image,-1,,0.0,NOISE
+event_arguments,15498,EAQ-15499,EVENT_ARGUMENT,process injected with shellcode,14,P000019,1.0,YES
+event_arguments,15516,EAQ-15517,EVENT_ARGUMENT,process name copied,6,P000003,0.956129,YES
+event_arguments,15517,EAQ-15518,EVENT_ARGUMENT,process name listed at byte 288,-1,,0.0,NOISE
+event_arguments,15523,EAQ-15524,EVENT_ARGUMENT,process performing query,-1,,0.0,NOISE
+event_arguments,15527,EAQ-15528,EVENT_ARGUMENT,process reading memory,-1,,0.0,NOISE
+event_arguments,15529,EAQ-15530,EVENT_ARGUMENT,process replicated,6,P000003,1.0,YES
+event_arguments,15561,EAQ-15562,EVENT_ARGUMENT,process used to run DLL,-1,,0.0,NOISE
+event_arguments,15629,EAQ-15630,EVENT_ARGUMENT,program supporter,-1,,0.0,NOISE
+event_arguments,15694,EAQ-15695,EVENT_ARGUMENT,protection,-1,,0.0,NOISE
+event_arguments,15696,EAQ-15697,EVENT_ARGUMENT,protection layer,-1,,0.0,NOISE
+event_arguments,15701,EAQ-15702,EVENT_ARGUMENT,protector software,1,P000008,0.904593,YES
+event_arguments,15712,EAQ-15713,EVENT_ARGUMENT,protocol endpoint,-1,,0.0,NOISE
+event_arguments,15715,EAQ-15716,EVENT_ARGUMENT,protocol imitation,-1,,0.0,NOISE
+event_arguments,15731,EAQ-15732,EVENT_ARGUMENT,provided item,-1,,0.0,NOISE
+event_arguments,15753,EAQ-15754,EVENT_ARGUMENT,proxy server,-1,,0.0,NOISE
+event_arguments,15764,EAQ-15765,EVENT_ARGUMENT,public key,12,P000005,0.944939,YES
+event_arguments,15781,EAQ-15782,EVENT_ARGUMENT,published malicious packages,-1,,0.0,NOISE
+event_arguments,15820,EAQ-15821,EVENT_ARGUMENT,queried system component,-1,,0.0,NOISE
+event_arguments,15823,EAQ-15824,EVENT_ARGUMENT,query interface used,-1,,0.0,NOISE
+event_arguments,15850,EAQ-15851,EVENT_ARGUMENT,ransom payment,-1,,0.0,NOISE
+event_arguments,15888,EAQ-15889,EVENT_ARGUMENT,reappeared variants,-1,,0.0,NOISE
+event_arguments,15893,EAQ-15894,EVENT_ARGUMENT,reboot target,-1,,0.0,NOISE
+event_arguments,15906,EAQ-15907,EVENT_ARGUMENT,received object,-1,,0.0,NOISE
+event_arguments,15955,EAQ-15956,EVENT_ARGUMENT,recommended posture,-1,,0.0,NOISE
+event_arguments,15977,EAQ-15978,EVENT_ARGUMENT,recording database,-1,,0.0,NOISE
+event_arguments,15991,EAQ-15992,EVENT_ARGUMENT,redirect chain,-1,,0.0,NOISE
+event_arguments,16006,EAQ-16007,EVENT_ARGUMENT,redirected file request,-1,,0.0,NOISE
+event_arguments,16019,EAQ-16020,EVENT_ARGUMENT,redirecting file,-1,,0.0,NOISE
+event_arguments,16026,EAQ-16027,EVENT_ARGUMENT,redirection source domain,-1,,0.0,NOISE
+event_arguments,16148,EAQ-16149,EVENT_ARGUMENT,registry key value set,-1,,0.0,NOISE
+event_arguments,16167,EAQ-16168,EVENT_ARGUMENT,registry value data,-1,,0.0,NOISE
+event_arguments,16186,EAQ-16187,EVENT_ARGUMENT,related attack,-1,,0.0,NOISE
+event_arguments,16187,EAQ-16188,EVENT_ARGUMENT,related case,-1,,0.0,NOISE
+event_arguments,16198,EAQ-16199,EVENT_ARGUMENT,relaunched script,-1,,0.0,NOISE
+event_arguments,16218,EAQ-16219,EVENT_ARGUMENT,released malware file,19,P000004,0.835106,YES
+event_arguments,16300,EAQ-16301,EVENT_ARGUMENT,replaced satellites,-1,,0.0,NOISE
+event_arguments,16301,EAQ-16302,EVENT_ARGUMENT,replaced software,1,P000008,0.86698,YES
+event_arguments,16322,EAQ-16323,EVENT_ARGUMENT,replication target folder,-1,,0.0,NOISE
+event_arguments,16367,EAQ-16368,EVENT_ARGUMENT,reporting subject,-1,,0.0,NOISE
+event_arguments,16390,EAQ-16391,EVENT_ARGUMENT,request body,3,P000007,0.994895,YES
+event_arguments,16421,EAQ-16422,EVENT_ARGUMENT,requests,3,P000007,0.994895,YES
+event_arguments,16476,EAQ-16477,EVENT_ARGUMENT,reset credentials,-1,,0.0,NOISE
+event_arguments,16525,EAQ-16526,EVENT_ARGUMENT,response subject,3,P000007,0.994895,YES
+event_arguments,16545,EAQ-16546,EVENT_ARGUMENT,responsible variant,-1,,0.0,NOISE
+event_arguments,16560,EAQ-16561,EVENT_ARGUMENT,restricted software,1,P000008,0.86216,YES
+event_arguments,16605,EAQ-16606,EVENT_ARGUMENT,retrieved attribute on WindowsXP,-1,,0.0,NOISE
+event_arguments,16613,EAQ-16614,EVENT_ARGUMENT,retrieved environment string,-1,,0.0,NOISE
+event_arguments,16679,EAQ-16680,EVENT_ARGUMENT,review for,-1,,0.0,NOISE
+event_arguments,16686,EAQ-16687,EVENT_ARGUMENT,reviewed previous attacks,-1,,0.0,NOISE
+event_arguments,16695,EAQ-16696,EVENT_ARGUMENT,risk type,-1,,0.0,NOISE
+event_arguments,16732,EAQ-16733,EVENT_ARGUMENT,running task,-1,,0.0,NOISE
+event_arguments,16743,EAQ-16744,EVENT_ARGUMENT,sale website,-1,,0.0,NOISE
+event_arguments,16766,EAQ-16767,EVENT_ARGUMENT,samples with algorithm,-1,,0.0,NOISE
+event_arguments,16797,EAQ-16798,EVENT_ARGUMENT,scanned IP address,9,P000015,0.970608,YES
+event_arguments,16836,EAQ-16837,EVENT_ARGUMENT,scheduled job created,-1,,0.0,NOISE
+event_arguments,16870,EAQ-16871,EVENT_ARGUMENT,script decoded,2,P000012,0.663835,YES
+event_arguments,16876,EAQ-16877,EVENT_ARGUMENT,script downloading URL,-1,,0.0,NOISE
+event_arguments,16934,EAQ-16935,EVENT_ARGUMENT,search locations,24,P000014,1.0,YES
+event_arguments,16957,EAQ-16958,EVENT_ARGUMENT,second call target function,-1,,0.0,NOISE
+event_arguments,16959,EAQ-16960,EVENT_ARGUMENT,second campaign,-1,,0.0,NOISE
+event_arguments,16970,EAQ-16971,EVENT_ARGUMENT,second stage component,-1,,0.0,NOISE
+event_arguments,16984,EAQ-16985,EVENT_ARGUMENT,sector focused on,20,P000022,0.933925,YES
+event_arguments,17000,EAQ-17001,EVENT_ARGUMENT,security company revealing malware,19,P000004,0.847787,YES
+event_arguments,17001,EAQ-17002,EVENT_ARGUMENT,security configuration,-1,,0.0,NOISE
+event_arguments,17011,EAQ-17012,EVENT_ARGUMENT,security environment,-1,,0.0,NOISE
+event_arguments,17036,EAQ-17037,EVENT_ARGUMENT,security measure that failed,-1,,0.0,NOISE
+event_arguments,17045,EAQ-17046,EVENT_ARGUMENT,security patch applied,-1,,0.0,NOISE
+event_arguments,17056,EAQ-17057,EVENT_ARGUMENT,security product detecting disablement,-1,,0.0,NOISE
+event_arguments,17061,EAQ-17062,EVENT_ARGUMENT,security protocol,-1,,0.0,NOISE
+event_arguments,17063,EAQ-17064,EVENT_ARGUMENT,security rule type,-1,,0.0,NOISE
+event_arguments,17086,EAQ-17087,EVENT_ARGUMENT,see guidance,-1,,0.0,NOISE
+event_arguments,17105,EAQ-17106,EVENT_ARGUMENT,self deleter,-1,,0.0,NOISE
+event_arguments,17107,EAQ-17108,EVENT_ARGUMENT,self-copied file,11,P000010,0.957009,YES
+event_arguments,17153,EAQ-17154,EVENT_ARGUMENT,sent files,11,P000010,0.755823,YES
+event_arguments,17231,EAQ-17232,EVENT_ARGUMENT,service directed to,-1,,0.0,NOISE
+event_arguments,17245,EAQ-17246,EVENT_ARGUMENT,service loading module,-1,,0.0,NOISE
+event_arguments,17286,EAQ-17287,EVENT_ARGUMENT,services provided,-1,,0.0,NOISE
+event_arguments,17295,EAQ-17296,EVENT_ARGUMENT,session key generated,-1,,0.0,NOISE
+event_arguments,17371,EAQ-17372,EVENT_ARGUMENT,shortcut target,-1,,0.0,NOISE
+event_arguments,17392,EAQ-17393,EVENT_ARGUMENT,signal mutex,-1,,0.0,NOISE
+event_arguments,17394,EAQ-17395,EVENT_ARGUMENT,signal recipient,-1,,0.0,NOISE
+event_arguments,17404,EAQ-17405,EVENT_ARGUMENT,signature owner,-1,,0.0,NOISE
+event_arguments,17472,EAQ-17473,EVENT_ARGUMENT,software application triggering tainted EIP,-1,,0.0,NOISE
+event_arguments,17473,EAQ-17474,EVENT_ARGUMENT,software attachment blocked by,-1,,0.0,NOISE
+event_arguments,17483,EAQ-17484,EVENT_ARGUMENT,software company,1,P000008,0.910801,YES
+event_arguments,17508,EAQ-17509,EVENT_ARGUMENT,software created and launched,1,P000008,0.86146,YES
+event_arguments,17530,EAQ-17531,EVENT_ARGUMENT,software fixed,1,P000008,1.0,YES
+event_arguments,17591,EAQ-17592,EVENT_ARGUMENT,software silently launched,-1,,0.0,NOISE
+event_arguments,17595,EAQ-17596,EVENT_ARGUMENT,software storing configuration,-1,,0.0,NOISE
+event_arguments,17638,EAQ-17639,EVENT_ARGUMENT,software used for reconnaissance,-1,,0.0,NOISE
+event_arguments,17651,EAQ-17652,EVENT_ARGUMENT,software with capabilities,1,P000008,0.902754,YES
+event_arguments,17714,EAQ-17715,EVENT_ARGUMENT,source of HTTP requests,-1,,0.0,NOISE
+event_arguments,17726,EAQ-17727,EVENT_ARGUMENT,source of c2 information,-1,,0.0,NOISE
+event_arguments,17779,EAQ-17780,EVENT_ARGUMENT,source page,-1,,0.0,NOISE
+event_arguments,17802,EAQ-17803,EVENT_ARGUMENT,source/destination system,-1,,0.0,NOISE
+event_arguments,17807,EAQ-17808,EVENT_ARGUMENT,spawned connection,-1,,0.0,NOISE
+event_arguments,17861,EAQ-17862,EVENT_ARGUMENT,spread via,-1,,0.0,NOISE
+event_arguments,17868,EAQ-17869,EVENT_ARGUMENT,spyware deployed,19,P000004,0.790063,YES
+event_arguments,17873,EAQ-17874,EVENT_ARGUMENT,spyware product revealed,19,P000004,0.695633,YES
+event_arguments,17879,EAQ-17880,EVENT_ARGUMENT,spyware used for infection,19,P000004,0.856623,YES
+event_arguments,17907,EAQ-17908,EVENT_ARGUMENT,started file,11,P000010,0.758521,YES
+event_arguments,17918,EAQ-17919,EVENT_ARGUMENT,starting domain,-1,,0.0,NOISE
+event_arguments,18002,EAQ-18003,EVENT_ARGUMENT,streaming application,-1,,0.0,NOISE
+event_arguments,18038,EAQ-18039,EVENT_ARGUMENT,subdirectory,-1,,0.0,NOISE
+event_arguments,18060,EAQ-18061,EVENT_ARGUMENT,subject malware sample,19,P000004,0.63797,YES
+event_arguments,18068,EAQ-18069,EVENT_ARGUMENT,subject of bulletin,-1,,0.0,NOISE
+event_arguments,18101,EAQ-18102,EVENT_ARGUMENT,subject of press release,-1,,0.0,NOISE
+event_arguments,18143,EAQ-18144,EVENT_ARGUMENT,submitted messages,-1,,0.0,NOISE
+event_arguments,18162,EAQ-18163,EVENT_ARGUMENT,supplied credential,-1,,0.0,NOISE
+event_arguments,18185,EAQ-18186,EVENT_ARGUMENT,supporting diaspora,-1,,0.0,NOISE
+event_arguments,18188,EAQ-18189,EVENT_ARGUMENT,supporting organization,20,P000022,1.0,YES
+event_arguments,18189,EAQ-18190,EVENT_ARGUMENT,supporting organizations,20,P000022,1.0,YES
+event_arguments,18192,EAQ-18193,EVENT_ARGUMENT,supporting tool,4,P000018,1.0,YES
+event_arguments,18196,EAQ-18197,EVENT_ARGUMENT,surrounded person,-1,,0.0,NOISE
+event_arguments,18233,EAQ-18234,EVENT_ARGUMENT,system access critical,-1,,0.0,NOISE
+event_arguments,18262,EAQ-18263,EVENT_ARGUMENT,system feature emptied,-1,,0.0,NOISE
+event_arguments,18326,EAQ-18327,EVENT_ARGUMENT,tag source,-1,,0.0,NOISE
+event_arguments,18406,EAQ-18407,EVENT_ARGUMENT,target domain names,-1,,0.0,NOISE
+event_arguments,18431,EAQ-18432,EVENT_ARGUMENT,target functions,-1,,0.0,NOISE
+event_arguments,18433,EAQ-18434,EVENT_ARGUMENT,target goal,23,P000017,1.0,YES
+event_arguments,18437,EAQ-18438,EVENT_ARGUMENT,target iOS version,-1,,0.0,NOISE
+event_arguments,18438,EAQ-18439,EVENT_ARGUMENT,target impersonated,-1,,0.0,NOISE
+event_arguments,18451,EAQ-18452,EVENT_ARGUMENT,target location and sector,24,P000014,0.904179,YES
+event_arguments,18458,EAQ-18459,EVENT_ARGUMENT,target memory sequence,-1,,0.0,NOISE
+event_arguments,18462,EAQ-18463,EVENT_ARGUMENT,target nations,-1,,0.0,NOISE
+event_arguments,18470,EAQ-18471,EVENT_ARGUMENT,target of DDOS attack,-1,,0.0,NOISE
+event_arguments,18512,EAQ-18513,EVENT_ARGUMENT,target of message,-1,,0.0,NOISE
+event_arguments,18530,EAQ-18531,EVENT_ARGUMENT,target of request,-1,,0.0,NOISE
+event_arguments,18533,EAQ-18534,EVENT_ARGUMENT,target of review,-1,,0.0,NOISE
+event_arguments,18542,EAQ-18543,EVENT_ARGUMENT,target of validation,-1,,0.0,NOISE
+event_arguments,18547,EAQ-18548,EVENT_ARGUMENT,target package,-1,,0.0,NOISE
+event_arguments,18562,EAQ-18563,EVENT_ARGUMENT,target process identifier found,-1,,0.0,NOISE
+event_arguments,18566,EAQ-18567,EVENT_ARGUMENT,target profile,23,P000017,0.871154,YES
+event_arguments,18572,EAQ-18573,EVENT_ARGUMENT,target rights level,23,P000017,0.951559,YES
+event_arguments,18717,EAQ-18718,EVENT_ARGUMENT,targets of Lebanese Cedar APT,-1,,0.0,NOISE
+event_arguments,18750,EAQ-18751,EVENT_ARGUMENT,team to agree materials,-1,,0.0,NOISE
+event_arguments,18778,EAQ-18779,EVENT_ARGUMENT,techniques performed,-1,,0.0,NOISE
+event_arguments,18783,EAQ-18784,EVENT_ARGUMENT,technology developed,-1,,0.0,NOISE
+event_arguments,18805,EAQ-18806,EVENT_ARGUMENT,temporary encrypted file path,12,P000005,0.815533,YES
+event_arguments,18818,EAQ-18819,EVENT_ARGUMENT,terminal closes,-1,,0.0,NOISE
+event_arguments,18835,EAQ-18836,EVENT_ARGUMENT,test stage,-1,,0.0,NOISE
+event_arguments,18848,EAQ-18849,EVENT_ARGUMENT,theft destination,-1,,0.0,NOISE
+event_arguments,18855,EAQ-18856,EVENT_ARGUMENT,third execution method,7,P000011,0.864929,YES
+event_arguments,18856,EAQ-18857,EVENT_ARGUMENT,third file concatenated,11,P000010,0.839733,YES
+event_arguments,18886,EAQ-18887,EVENT_ARGUMENT,threat actor assisted,21,P000021,1.0,YES
+event_arguments,18914,EAQ-18915,EVENT_ARGUMENT,threat group employing macro-embedded COVID-19 themes,-1,,0.0,NOISE
+event_arguments,18940,EAQ-18941,EVENT_ARGUMENT,time of hardening,-1,,0.0,NOISE
+event_arguments,18951,EAQ-18952,EVENT_ARGUMENT,timestamp evidence,-1,,0.0,NOISE
+event_arguments,18972,EAQ-18973,EVENT_ARGUMENT,to strengthen NHS organisations’ cyber-security,-1,,0.0,NOISE
+event_arguments,19024,EAQ-19025,EVENT_ARGUMENT,tool preferred,4,P000018,1.0,YES
+event_arguments,19028,EAQ-19029,EVENT_ARGUMENT,tool providers,4,P000018,1.0,YES
+event_arguments,19043,EAQ-19044,EVENT_ARGUMENT,tool template,4,P000018,1.0,YES
+event_arguments,19050,EAQ-19051,EVENT_ARGUMENT,tool to use,4,P000018,1.0,YES
+event_arguments,19060,EAQ-19061,EVENT_ARGUMENT,tool used for binding,4,P000018,0.85878,YES
+event_arguments,19061,EAQ-19062,EVENT_ARGUMENT,tool used for catching,4,P000018,0.880516,YES
+event_arguments,19090,EAQ-19091,EVENT_ARGUMENT,tool used to mimic decryption steps,-1,,0.0,NOISE
+event_arguments,19145,EAQ-19146,EVENT_ARGUMENT,tracked command,-1,,0.0,NOISE
+event_arguments,19179,EAQ-19180,EVENT_ARGUMENT,traffic source network,-1,,0.0,NOISE
+event_arguments,19223,EAQ-19224,EVENT_ARGUMENT,traveler,18,P000002,0.985563,YES
+event_arguments,19242,EAQ-19243,EVENT_ARGUMENT,triggered event,5,P000009,1.0,YES
+event_arguments,19248,EAQ-19249,EVENT_ARGUMENT,triggering action,5,P000009,0.89642,YES
+event_arguments,19263,EAQ-19264,EVENT_ARGUMENT,triggering signature,-1,,0.0,NOISE
+event_arguments,19276,EAQ-19277,EVENT_ARGUMENT,trojanized file,19,P000004,0.621262,YES
+event_arguments,19299,EAQ-19300,EVENT_ARGUMENT,ultimate objective,-1,,0.0,NOISE
+event_arguments,19307,EAQ-19308,EVENT_ARGUMENT,unavailability location,-1,,0.0,NOISE
+event_arguments,19324,EAQ-19325,EVENT_ARGUMENT,underlying algorithm,-1,,0.0,NOISE
+event_arguments,19377,EAQ-19378,EVENT_ARGUMENT,update event,-1,,0.0,NOISE
+event_arguments,19389,EAQ-19390,EVENT_ARGUMENT,updated data structure,-1,,0.0,NOISE
+event_arguments,19406,EAQ-19407,EVENT_ARGUMENT,updater script provided,-1,,0.0,NOISE
+event_arguments,19439,EAQ-19440,EVENT_ARGUMENT,uploaded webshell,-1,,0.0,NOISE
+event_arguments,19473,EAQ-19474,EVENT_ARGUMENT,used certificate,13,P000013,1.0,YES
+event_arguments,19510,EAQ-19511,EVENT_ARGUMENT,used icon,-1,,0.0,NOISE
+event_arguments,19525,EAQ-19526,EVENT_ARGUMENT,used module,-1,,0.0,NOISE
+event_arguments,19530,EAQ-19531,EVENT_ARGUMENT,used packer,-1,,0.0,NOISE
+event_arguments,19533,EAQ-19534,EVENT_ARGUMENT,used peripherals,-1,,0.0,NOISE
+event_arguments,19567,EAQ-19568,EVENT_ARGUMENT,user account attribute,-1,,0.0,NOISE
+event_arguments,19573,EAQ-19574,EVENT_ARGUMENT,user agent value,-1,,0.0,NOISE
+event_arguments,19603,EAQ-19604,EVENT_ARGUMENT,user of exploit chains,-1,,0.0,NOISE
+event_arguments,19609,EAQ-19610,EVENT_ARGUMENT,user on behalf of whom file is run,-1,,0.0,NOISE
+event_arguments,19627,EAQ-19628,EVENT_ARGUMENT,users restricted,-1,,0.0,NOISE
+event_arguments,19648,EAQ-19649,EVENT_ARGUMENT,using program,-1,,0.0,NOISE
+event_arguments,19664,EAQ-19665,EVENT_ARGUMENT,utility launched,-1,,0.0,NOISE
+event_arguments,19779,EAQ-19780,EVENT_ARGUMENT,victim message,22,P000020,1.0,YES
+event_arguments,19789,EAQ-19790,EVENT_ARGUMENT,victim system,22,P000020,1.0,YES
+event_arguments,19790,EAQ-19791,EVENT_ARGUMENT,victim systems,22,P000020,1.0,YES
+event_arguments,19791,EAQ-19792,EVENT_ARGUMENT,victim user,22,P000020,0.890526,YES
+event_arguments,19813,EAQ-19814,EVENT_ARGUMENT,violates,-1,,0.0,NOISE
+event_arguments,19849,EAQ-19850,EVENT_ARGUMENT,vulnerability found,16,P000006,1.0,YES
+event_arguments,19858,EAQ-19859,EVENT_ARGUMENT,vulnerability reported,-1,,0.0,NOISE
+event_arguments,19989,EAQ-19990,EVENT_ARGUMENT,within process,6,P000003,1.0,YES
+event_arguments,20003,EAQ-20004,EVENT_ARGUMENT,workspace artifacts cleaned,-1,,0.0,NOISE
+event_arguments,20049,EAQ-20050,EVENT_ARGUMENT,ターゲット,23,P000017,1.0,YES
+event_arguments,20131,EAQ-20132,EVENT_ARGUMENT,対象端末,-1,,0.0,NOISE
+event_arguments,20189,EAQ-20190,EVENT_ARGUMENT,等待回显来源,-1,,0.0,NOISE
+event_arguments,20234,EAQ-20235,EVENT_ARGUMENT,软件名称,1,P000008,0.945574,YES
+event_arguments,20235,EAQ-20236,EVENT_ARGUMENT,连接的IP 地址,9,P000015,0.832072,YES
+event_arguments,20246,EAQ-20247,EVENT_ARGUMENT,重定向目标,23,P000017,0.908376,YES
+event_arguments,20252,EAQ-20253,EVENT_ARGUMENT,공격 대상,23,P000017,0.90873,YES
+event_arguments,20291,EAQ-20292,EVENT_ARGUMENT,사용된 인증서,13,P000013,0.952928,YES
+event_arguments,20300,EAQ-20301,EVENT_ARGUMENT,실제 페이로드 유형,-1,,0.0,NOISE

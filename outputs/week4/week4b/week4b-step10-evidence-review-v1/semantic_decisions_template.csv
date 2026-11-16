@@ -1,0 +1,8 @@
+﻿universe,candidate_group_id,proposed_subgroup_id,proposed_name,qa_status,member_ids,member_labels,review_decision,approved_canonical_name,reviewer,review_date,decision_rationale,evidence_reviewed,decision_version
+entity_relations,P000001,SG001,located in,PLAUSIBLE_NOT_VALIDATED,ER-2997a6b9709a6e28 | ER-e02318eb1fce7531 | ER-c9bac81773773462 | ER-f30f8c34e8d4ca78,located in | located_in | is located in | Located in,PENDING,,,,,NO,week4b_step10_semantic_review_v1
+entity_relations,P000001,SG002,located at,PLAUSIBLE_NOT_VALIDATED,ER-22f42fb0f98face3 | ER-f88b5a3a95f5b079 | ER-63cc63e14b179acb,located at | is located at | Located at,PENDING,,,,,NO,week4b_step10_semantic_review_v1
+entity_relations,P000001,SG003,located within,PLAUSIBLE_NOT_VALIDATED,ER-e0f89563c399869a | ER-f8e4328bb26b2d68,located within | is located within,PENDING,,,,,NO,week4b_step10_semantic_review_v1
+entity_relations,P000001,SG004,located on,REJECT_AS_PROPOSED,ER-d395c92e1c47b6cb | ER-191a3ccb00b57974,are situated in | are located on,PENDING,,,,,NO,week4b_step10_semantic_review_v1
+entity_relations,P000004,SG001,contains,REJECT_AS_PROPOSED,ER-4359fc12a688e5ab | ER-3d9e670dea1c4a55,contains | can contain,PENDING,,,,,NO,week4b_step10_semantic_review_v1
+event_arguments,P000001,SG001,actor,PLAUSIBLE_NOT_VALIDATED,EA-8182b2dcefa5fe18 | EA-7eead5b35a4b2655,actor | Actor,PENDING,,,,,NO,week4b_step10_semantic_review_v1
+event_arguments,P000021,SG001,campaign,REJECT_AS_PROPOSED,EA-dd08185b5d047598 | EA-f8fb97df9fa1865e | EA-f8c0371dc9589592 | EA-534196e013b2b931 | EA-d5df42ca4969d84e,campaign | campaigns | Campaign | campaigns increased | launched campaigns,PENDING,,,,,NO,week4b_step10_semantic_review_v1

@@ -1,0 +1,46 @@
+﻿universe,candidate_group_id,embedding_request_id,embedding_text,group_representative,judgement,reason,proposed_subgroup,provenance_certified,evaluation_scope
+entity_relations,P000001,ERQ-00008,owned by,owned by,EQUIVALENT,Identical to representative 'owned by'.,ownership,NO,PREDICATE_ONLY
+entity_relations,P000001,ERQ-03811,are main shareholders of,owned by,UNCERTAIN,"Indicates main shareholders, related to ownership but more specific; may be a subtype or related but not identical.",ownership,NO,PREDICATE_ONLY
+entity_relations,P000001,ERQ-04493,chief executive officer at,owned by,DIFFERENT,"Indicates a leadership role (CEO), not ownership.",leadership,NO,PREDICATE_ONLY
+entity_relations,P000001,ERQ-05281,deputy chair of,owned by,DIFFERENT,"Indicates a leadership position (deputy chair), not ownership.",leadership,NO,PREDICATE_ONLY
+entity_relations,P000001,ERQ-06645,has ownership stakes in,owned by,EQUIVALENT,"Indicates ownership stakes, semantically equivalent to ownership relations.",ownership,NO,PREDICATE_ONLY
+entity_relations,P000001,ERQ-07985,is owned and controlled by,owned by,EQUIVALENT,"Indicates ownership and control, equivalent to ownership relations.",ownership,NO,PREDICATE_ONLY
+entity_relations,P000001,ERQ-10404,served as head of,owned by,DIFFERENT,"Indicates a leadership role (head of), not ownership.",leadership,NO,PREDICATE_ONLY
+entity_relations,P000001,ERQ-11969,was a colonel in,owned by,DIFFERENT,"Indicates a military rank (colonel), a leadership role but distinct from ownership.",leadership,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-00010,subject,object replaced,DIFFERENT,'subject' denotes a grammatical or semantic role distinct from object-related or temporal predicates.,Event Role - Subject,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-00637,time period,object replaced,DIFFERENT,"'time period' denotes a temporal attribute, not an object or perspective role.",Temporal Attribute,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-02067,dropped object,object replaced,DIFFERENT,'dropped object' is a specific object role but distinct from 'object replaced' and others; likely a separate object role.,Event Object Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-06211,arrangement,object replaced,DIFFERENT,"'arrangement' is a general relation or state, not an event argument role like objects or time.",Other Relation,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-07672,comparison industry sector,object replaced,DIFFERENT,"'comparison industry sector' is a comparative context, not an event argument role.",Comparative Context,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-07674,comparison nation,object replaced,DIFFERENT,"'comparison nation' is a comparative context, distinct from object or temporal roles.",Comparative Context,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-14260,object found,object replaced,DIFFERENT,'object found' is an object role but semantically distinct from 'object replaced'; different event roles.,Event Object Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-14301,object of creation,object replaced,DIFFERENT,"'object of creation' denotes a specific object role related to creation, distinct from 'object replaced'.",Event Object Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-14321,object of experience,object replaced,DIFFERENT,"'object of experience' denotes a specific experiential object role, distinct from others.",Event Object Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-14349,object of reproduction,object replaced,DIFFERENT,'object of reproduction' is a specific object role distinct from 'object replaced'.,Event Object Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-14351,object of research,object replaced,DIFFERENT,'object of research' is a specific object role distinct from 'object replaced'.,Event Object Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-14379,object replaced,object replaced,EQUIVALENT,Identical to representative 'object replaced'.,Event Object Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-14385,object saved,object replaced,DIFFERENT,'object saved' is a specific object role distinct from 'object replaced'.,Event Object Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-15114,perspective of,object replaced,DIFFERENT,"'perspective of' denotes a viewpoint or perspective, not an object or temporal role.",Perspective Role,NO,PREDICATE_ONLY
+event_arguments,P000001,EAQ-15118,phase,object replaced,DIFFERENT,"'phase' denotes a temporal or stage attribute, distinct from object or perspective roles.",Temporal Attribute,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-00611,network accessed,network accessed,EQUIVALENT,Identico al rappresentante 'network accessed'.,access events,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-00752,accessed network,network accessed,INVERSE,"'accessed network' è la forma inversa di 'network accessed', cambia la direzione semantica.",access events,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-00863,application layer protocol,network accessed,DIFFERENT,"'application layer protocol' è un tipo di protocollo, non un evento di accesso o risorsa di rete.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-00877,communication medium,network accessed,DIFFERENT,"'communication medium' è un tipo di mezzo di comunicazione, non un evento di accesso.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-03709,hosting infrastructure,network accessed,DIFFERENT,"'hosting infrastructure' indica infrastruttura che ospita, non un evento di accesso.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-04063,network hop,network accessed,DIFFERENT,"'network hop' è un salto nella rete, concetto diverso da accesso o scansione.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-04486,scanned network,network accessed,UNCERTAIN,"'scanned network' è un evento simile a 'network accessed' ma specifico per scansione, potrebbe essere sottogruppo distinto.",access events,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-04884,used hostname,network accessed,DIFFERENT,"'used hostname' indica un hostname utilizzato, non un evento di accesso a rete.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-05200,IP address subnet searched,network accessed,UNCERTAIN,"'IP address subnet searched' è un evento di scansione simile a 'scanned network', ma più specifico, possibile sottogruppo accesso/scansione.",access events,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-07596,communication channel endpoint,network accessed,DIFFERENT,"'communication channel endpoint' è un punto finale di canale, entità diversa da evento di accesso.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-07597,communication device,network accessed,DIFFERENT,"'communication device' è un dispositivo, non un evento di accesso.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-08181,control server address,network accessed,DIFFERENT,"'control server address' è un indirizzo di server, non un evento di accesso.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-11991,infrastructure hostnames,network accessed,DIFFERENT,"'infrastructure hostnames' sono nomi host di infrastruttura, non eventi di accesso.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-13992,network connection set up,network accessed,UNCERTAIN,"'network connection set up' è un evento di connessione, affine ad accesso ma distinto, possibile sottogruppo accesso/connessione.",access events,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-14007,network endpoints,network accessed,DIFFERENT,"'network endpoints' sono entità di rete, non eventi di accesso.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-14008,network environment to restrict from,network accessed,DIFFERENT,"'network environment to restrict from' è un contesto o ambiente, non un evento o entità di accesso.",other concepts,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-14020,network lacking process,network accessed,DIFFERENT,"'network lacking process' è un concetto astratto di processo mancante, non evento o entità di rete.",other concepts,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-14030,network port accessed,network accessed,UNCERTAIN,"'network port accessed' è un evento specifico di accesso a porta, affine a 'network accessed', possibile sottogruppo accesso.",access events,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-14042,network resource to block,network accessed,UNCERTAIN,"'network resource to block' è una risorsa di rete da bloccare, concetto diverso da evento di accesso ma legato a risorse di rete.",network components,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-14054,network share connected,network accessed,UNCERTAIN,"'network share connected' è un evento di connessione a risorsa di rete, affine ad accesso ma specifico.",access events,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-16798,scanned IP address,network accessed,UNCERTAIN,"'scanned IP address' è evento di scansione simile a 'scanned network', possibile sottogruppo accesso/scansione.",access events,NO,PREDICATE_ONLY
+event_arguments,P000015,EAQ-20236,连接的IP 地址,network accessed,EQUIVALENT,'连接的IP 地址' (IP address connected) è semanticamente equivalente a 'network accessed' in contesto di accesso IP.,access events,NO,PREDICATE_ONLY

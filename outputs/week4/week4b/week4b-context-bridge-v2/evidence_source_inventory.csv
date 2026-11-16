@@ -1,0 +1,13 @@
+﻿file,evidence_column,keys,rows
+outputs\week2\extraction_test20_v1\relation_assertions.csv,evidence_text,report_id;chunk_id;local_id,0
+outputs\week2\extraction_test20_v2\entity_mentions.csv,evidence_text,report_id;chunk_id;local_id,0
+outputs\week2\extraction_test20_v2\event_mentions.csv,evidence_text,report_id;chunk_id;local_id,0
+outputs\week2\extraction_test20_v2\relation_assertions.csv,evidence_text,report_id;chunk_id;local_id,0
+outputs\week2\manual_semantic_qa_r1\manual_invalid_chunks_3.csv,text,report_id;chunk_id,3
+outputs\week2\manual_semantic_qa_r1\manual_invalid_chunks_3_human_confirmed.csv,text,report_id;chunk_id,3
+outputs\week2\v5_2_r1_manual_qa\manual_v5_2_r1_problem_chunks.csv,text,report_id;chunk_id,3
+outputs\week2\v5_2_r1_manual_qa\manual_v5_2_r1_problem_chunks_human_confirmed.csv,text,report_id;chunk_id,3
+outputs\week4\week4a\annotations\pilot_v1_1\week4-pilot-v1_1-disagreement-classification\entity_disagreements_classified.csv,context,candidate_id,170
+outputs\week4\week4a\annotations\week4-final-gold-relation-v1_2\week4_final_gold_relation_assertions_v1_2.csv,evidence_text,report_id;relation_candidate_id,169
+outputs\week4\week4a\annotations\week4-pilot3-comparative-audit-v1\relation_disagreements.csv,evidence_text,relation_id,190
+outputs\week4\week4a\annotations\week4-v1_2-entity-arbitration-22\week4_v1_2_entity_arbitration_22.csv,context,report_id;candidate_id,22

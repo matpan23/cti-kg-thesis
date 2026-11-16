@@ -1,0 +1,15 @@
+{
+  "protocol_version": "week4b-step09-within-group-synonym-partition-v1",
+  "config_sha256": "8613384d7a7b7872a58efcc0bde7dfd885f4fd0921f00e2c8e0613d1ad60b727",
+  "source_sha256": "40ae90e8a317b1e13ef4f764ccc9f8e7f51592332f4e352394c7fbedf0aade56",
+  "groups_reviewed": 4,
+  "total_candidate_groups": 1843,
+  "outputs_sha256": {
+    "semantic_subgroup_proposals.csv": "9de2a7e4686bdaba4964cbf0389774c49bba758b63489d3e57d29bfb064c48fb",
+    "member_subgroup_proposals.csv": "a342b93ef95343c949596270d3bd6e3bf55ed4588753f9b3892ae22db129b0de",
+    "step09_subgroups_results.md": "4969a434a4867bf94fae620b336a66a9834a43bcdacd99797a7453cae209f357"
+  },
+  "automatic_merge_authorized": false,
+  "provenance_certified": false,
+  "mapping_raw_canonical_created": false
+}

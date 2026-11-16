@@ -1,0 +1,60 @@
+{
+  "version": "week4b_step10_11_policy_metrics_v1",
+  "status": "SAFE_BASELINE_COMPLETE_SEMANTIC_VALIDATION_OPEN",
+  "week3_gate2_status": "PASS",
+  "week3_gate2_assertion_provenance_coverage": 1.0,
+  "week3_week4b_exact_typed_label_coverage": 1.0,
+  "raw_predicates": 33046,
+  "raw_predicates_by_universe": {
+    "entity_relations": 12690,
+    "event_arguments": 20356
+  },
+  "embedding_requests": 33044,
+  "neo4j_assertions": 87850,
+  "assertions_by_universe": {
+    "entity_relations": 32079,
+    "event_arguments": 55771
+  },
+  "identity_ratio": 1.0,
+  "NFKC_distinct_typed_surfaces": 33044,
+  "NFKC_only_duplicate_classes": 2,
+  "NFKC_only_raw_reduction": 2,
+  "NFKC_only_ratio": 1.0000605253601258,
+  "NFKC_only_reduction_percent": 0.006052169702838468,
+  "lexical_distinct_with_signed_case_policy": 33043,
+  "signed_casefold_member_rows": 2,
+  "lexical_ratio_with_signed_case_policy": 1.0000907907877614,
+  "hdbscan_candidate_groups": 1843,
+  "hdbscan_assigned_raw_rows": 9624,
+  "hdbscan_assigned_embedding_requests": 9622,
+  "hdbscan_noise_embedding_requests": 23422,
+  "hdbscan_candidate_coverage_raw": 0.29123040610058704,
+  "hdbscan_candidate_coverage_embeddings": 0.29118750756567,
+  "evidence_review_nuclei": 7,
+  "evidence_review_unique_raw_predicates": 20,
+  "evidence_review_sampled_assertions": 41,
+  "evidence_review_occurrences_of_covered_labels": 4384,
+  "evidence_review_occurrence_fraction": 0.04990324416619237,
+  "evidence_review_sample_fraction_of_covered_occurrences": 0.009352189781021899,
+  "human_decision_counts": {
+    "HOLD_TYPED_REVIEW": 3,
+    "REJECT_AS_PROPOSED": 3,
+    "ORTHOGRAPHIC_CASE_ONLY": 1
+  },
+  "assistant_recommendation_counts_NOT_APPROVAL": {
+    "HOLD_TYPED_REVIEW": 3,
+    "REJECT_AS_PROPOSED": 3,
+    "ORTHOGRAPHIC_CASE_ONLY": 1
+  },
+  "semantic_merges_approved_groups": 0,
+  "semantic_merges_approved_member_rows": 0,
+  "semantic_raw_rows_reduced_from_signed_merges": 0,
+  "provisional_identity_plus_approved_semantic_class_count": 33046,
+  "provisional_semantic_reduction_ratio_NOT_FINAL": 1.0,
+  "canonical_semantic_compression_ratio_FINAL": null,
+  "semantic_coverage_complete": false,
+  "gold_evaluation_status": "NOT_VERIFIED_TWO_INDEPENDENT_ANNOTATORS_REQUIRED",
+  "week4b_freeze_status": "NOT_FROZEN",
+  "join_limitation": "EXACT_TYPE_AND_LABEL_NOT_ID_TO_SINGLE_ASSERTION",
+  "evidence_scope": "41_SAMPLED_ASSERTIONS_NOT_ALL_OCCURRENCES"
+}

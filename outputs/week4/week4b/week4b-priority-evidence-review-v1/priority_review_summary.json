@@ -1,0 +1,21 @@
+{
+  "distinct_predicates": 110,
+  "evidence_samples_exported": 140,
+  "note": "Evidence sample non equivale a verifica esaustiva delle occorrenze; nessuna fusione automaticamente approvata.",
+  "priority_proposals": 11,
+  "proposals_by_priority": {
+    "CRITICAL": 3,
+    "HIGH": 6,
+    "MEDIUM": 2
+  },
+  "source_sha256": {
+    "bridge": "181beead59e00726d121b1f90d3b95bb6651e02734a5a957b9b3aa8414d948dd",
+    "evidence": "f3c2589cf55d65071ec56c1f25d20bbc68768cccfc9bbf6ffd2b145ecd083ae6",
+    "mapping": "7000bcf9355856164ddaeea20a5c7985378eaadf3d7162139e8d52506eb1b038",
+    "queue": "26679a8a417fe9a8d19b7ff9052ab862a81375b62f04b3e1e48cfcba3da42ac1",
+    "seed": "9795dd32369ca2fbb7acc706fad08867a3afc9d83978d872739b580a240d8f25",
+    "summary": "9f7c5f21004203d57690fee86de63d2996f0ca98933938a524e131aed27fed36"
+  },
+  "status": "EVIDENCE_PREPARED_MANUAL_REVIEW_PENDING",
+  "version": "week4b-priority-evidence-review-v1"
+}

@@ -1,0 +1,19 @@
+{
+  "version": "week4b-stratified-qa-v1",
+  "sample_size": 24,
+  "population_total_proposals": 1814,
+  "excluded_prioritized_proposals": 11,
+  "sampling_population": 1803,
+  "stratum_population": {
+    "entity_relations|SPLIT_REQUIRED|PAIR": 352,
+    "entity_relations|SPLIT_REQUIRED|MULTI": 215,
+    "entity_relations|COHESIVE|MULTI": 174,
+    "event_arguments|SPLIT_REQUIRED|PAIR": 566,
+    "event_arguments|SPLIT_REQUIRED|MULTI": 312,
+    "event_arguments|COHESIVE|MULTI": 184
+  },
+  "selection_algorithm": "four per stratum, smallest SHA256(week4b-stratified-qa-v1|proposal_id_NOT_APPROVED), tie by id",
+  "sampling_scope": "manual diagnostic QA only; unequal stratum fractions; no prevalence estimates without weighting",
+  "source_inventory_sha256": "e6f9e70ea754c52d4c936178596b7678ba4a41a42934a3de0bdc363166104357",
+  "seed_sha256": "cc36d7f1bbbdb9b20e7276ff2c2f3641133bec363ec0bb74e7c7e08859c9092c"
+}

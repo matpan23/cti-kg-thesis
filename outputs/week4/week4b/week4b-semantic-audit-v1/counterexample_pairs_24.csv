@@ -1,0 +1,25 @@
+﻿universe,group,id_a,text_a,id_b,text_b,issue,decision,source_context_checked,annotation_class
+entity_relations,P000001,ERQ-00008,owned by,ERQ-04493,chief executive officer at,ownership vs organizational role,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000002,ERQ-00011,used by,ERQ-11506,used the term,use of asset vs use of a term,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000004,ERQ-00117,renamed to,ERQ-00413,renamed from,rename-to vs rename-from direction reversal,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000007,ERQ-10208,runs via executable,ERQ-06956,hosts DLL executable,execution vs hosting DLL,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000011,ERQ-08555,looks very similar with,ERQ-02102,differs from,similarity vs explicit difference,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000016,ERQ-02705,notifies of,ERQ-05538,does not notify,notify vs explicitly does not notify,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000017,ERQ-03925,associated exclusively with,ERQ-11246,unrelated to,exclusive association vs unrelated,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000018,ERQ-02239,had compromised,ERQ-06851,have protections in place through,compromise vs protection,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000019,ERQ-01541,is victim of,ERQ-11950,waged assault on,victim-of vs attacks-on; direction reversal,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+entity_relations,P000025,ERQ-09881,reported as,ERQ-09524,published report about,reported-as vs published-report-about,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000001,EAQ-14379,object replaced,EAQ-00637,time period,replaced object vs time role,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000002,EAQ-02765,accused person,EAQ-00194,arrested person,accused vs arrested; legal status not identical,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000004,EAQ-03985,malware used in operation,EAQ-13147,malware behavior,malware used vs malware behavior,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000005,EAQ-01126,encrypted file,EAQ-15765,public key,encrypted file vs public key,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000006,EAQ-00164,compromised system,EAQ-02662,vulnerable system,compromised vs vulnerable,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000007,EAQ-00172,API call,EAQ-00506,API endpoint,API call vs API endpoint,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000010,EAQ-00945,file used,EAQ-00908,deleted marker file,file used vs deleted marker file,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000011,EAQ-10266,execution argument,EAQ-07509,command shell,execution argument vs command shell,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000015,EAQ-00611,network accessed,EAQ-00863,application layer protocol,network accessed vs application layer protocol,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000016,EAQ-03536,exploit delivered,EAQ-10357,exploit CVE-ID,exploit delivered vs CVE identifier,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000017,EAQ-15183,placement target,EAQ-02912,avoidance target,placement target vs target account type,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000022,EAQ-18190,supporting organizations,EAQ-16985,sector focused on,support organization vs sector focused on,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000023,EAQ-11412,hash value retrieved,EAQ-11268,generated keys,hash retrieved vs generated keys,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH
+event_arguments,P000024,EAQ-12714,loader deployed,EAQ-12724,loader module,loader deployed vs module,NOT_EQUIVALENT_AS_PHRASINGS,NO,PRELIMINARY_NOT_GROUND_TRUTH

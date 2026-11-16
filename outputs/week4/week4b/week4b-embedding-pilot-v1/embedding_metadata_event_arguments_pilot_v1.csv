@@ -1,0 +1,6 @@
+embedding_index,source_row,predicate_sha256,embedding_dimensions,embedding_request_id,assertion_kind,embedding_text,raw_predicate_count,frequency_sum,predicate_ids
+0,1,50c9c4aeb40b5b206b6d98f516f8b8c0efd29ce2e56a76b345fb9240c225a1b7,3072,EAQ-00001,EVENT_ARGUMENT,actor,1,3250,EA-8182b2dcefa5fe18
+1,2,34a04005bcaf206eec990bd9637d9fdb6725e0a0c0d4aebf003f17f4c956eb5c,3072,EAQ-00002,EVENT_ARGUMENT,target,1,2452,EA-4359c8878697a217
+2,3,2958d416d08aa5a472d7b509036cb7eafd542add84527e66a145ea64cb4cdc75,3072,EAQ-00003,EVENT_ARGUMENT,object,1,2074,EA-634254d4934ac52e
+3,4,2f293f67aa33f2ce247b28d6fb2fef2623cfde731f96b3d7f84ae74e9e192bdd,3072,EAQ-00004,EVENT_ARGUMENT,malware,1,779,EA-dd51d5d1934baf4b
+4,5,e6eaea18e885e1078829b56df34896be5ab51439e8f0ba00cb1624b2c572c10e,3072,EAQ-00005,EVENT_ARGUMENT,location,1,444,EA-63c4512307a2913f

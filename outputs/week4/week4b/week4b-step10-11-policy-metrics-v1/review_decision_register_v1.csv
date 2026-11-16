@@ -1,0 +1,8 @@
+﻿universe,candidate_group_id,proposed_subgroup_id,proposed_name,members,sampled_evidence,occurrences_in_neo4j,assistant_recommendation_NOT_APPROVAL,human_decision,reviewer,review_date,approved_canonical_name,human_signoff
+entity_relations,P000001,SG001,located in,4,10,696,HOLD_TYPED_REVIEW,HOLD_TYPED_REVIEW,Matteo,2026-11-12,,YES
+entity_relations,P000001,SG002,located at,3,7,56,HOLD_TYPED_REVIEW,HOLD_TYPED_REVIEW,Matteo,2026-11-12,,YES
+entity_relations,P000001,SG003,located within,2,4,7,HOLD_TYPED_REVIEW,HOLD_TYPED_REVIEW,Matteo,2026-11-12,,YES
+entity_relations,P000001,SG004,located on,2,2,4,REJECT_AS_PROPOSED,REJECT_AS_PROPOSED,Matteo,2026-11-12,,YES
+entity_relations,P000004,SG001,contains,2,4,259,REJECT_AS_PROPOSED,REJECT_AS_PROPOSED,Matteo,2026-11-12,,YES
+event_arguments,P000001,SG001,actor,2,5,3252,ORTHOGRAPHIC_CASE_ONLY,ORTHOGRAPHIC_CASE_ONLY,Matteo,2026-11-12,,YES
+event_arguments,P000021,SG001,campaign,5,9,110,REJECT_AS_PROPOSED,REJECT_AS_PROPOSED,Matteo,2026-11-12,,YES

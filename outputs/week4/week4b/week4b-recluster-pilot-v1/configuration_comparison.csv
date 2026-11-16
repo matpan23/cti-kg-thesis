@@ -1,0 +1,11 @@
+﻿configuration,universe,sampled,candidate_groups,assigned,noise,noise_share,singleton_groups,pairs_grouped,largest_group,sentinel_different_cogrouped,sentinel_different_total,sentinel_equivalent_nonidentical_cogrouped,sentinel_equivalent_nonidentical_total,sentinel_inverse_cogrouped,sentinel_uncertain_cogrouped,interpretation
+baseline_step11b,entity_relations,800,25,231,569,0.71125,0,1186,20,71,71,5,5,1,2,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+baseline_split_0.60,entity_relations,800,148,231,569,0.71125,95,125,5,6,71,2,5,0,0,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+baseline_split_0.70,entity_relations,800,196,231,569,0.71125,169,44,4,4,71,2,5,0,0,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+hdbscan_leaf3_pca24,entity_relations,800,54,304,496,0.62,0,940,21,28,71,3,5,0,0,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+hdbscan_leaf5_pca32,entity_relations,800,20,197,603,0.75375,0,1041,20,48,71,5,5,1,2,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+baseline_step11b,event_arguments,800,24,307,493,0.61625,0,2816,47,158,158,7,7,0,2,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+baseline_split_0.60,event_arguments,800,171,307,493,0.61625,102,274,8,20,158,5,7,0,1,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+baseline_split_0.70,event_arguments,800,237,307,493,0.61625,183,90,5,7,158,4,7,0,1,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+hdbscan_leaf3_pca24,event_arguments,800,50,303,497,0.62125,0,1151,20,50,158,6,7,0,2,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"
+hdbscan_leaf5_pca32,event_arguments,800,22,289,511,0.63875,0,2881,52,118,158,5,7,0,2,"Sentinelle LLM solo diagnostiche, NON gold/F1/precision"

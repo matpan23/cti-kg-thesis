@@ -1,0 +1,26 @@
+{
+  "version": "week4b_step10_semantic_evidence_review_draft_v1",
+  "authority": "ASSISTANT_PRELIMINARY_RECOMMENDATIONS_NOT_HUMAN_ADJUDICATION",
+  "review_decisions_officially_approved": 0,
+  "semantic_merges_authorized": 0,
+  "nuclei": 7,
+  "member_labels": 20,
+  "sample_evidence_rows": 41,
+  "source_occurrences_across_20_labels": 4384,
+  "all_evidence_provenance_flag_true": true,
+  "all_evidence_offset_flags_true": true,
+  "assistant_recommendation_counts": {
+    "HOLD_TYPED_REVIEW": 3,
+    "REJECT_AS_PROPOSED": 3,
+    "ORTHOGRAPHIC_CASE_ONLY": 1
+  },
+  "input_sha256": {
+    "semantic_decisions_template.csv": "a965de9f69c7866ce44c2b037bf34286622d2d1ff7c3a5ac4215ce55403198c8",
+    "evidence_contexts.csv": "924b4752ca5b37bf43b2a891b7fcd166b0465b5675ca2af2a90dfe7354ca97ec",
+    "evidence_summary.json": "fdcc7457b932979d92b5e6a3b153eebbf3d018debeb24c9bf877b7cbecf4832f"
+  },
+  "output_sha256": {
+    "semantic_decisions_reviewed_DRAFT.csv": "257653a14e2dab0ae5458dffcae44c1dba1871f056e2d994901a4e415439cfd8",
+    "step10_semantic_evidence_review_DRAFT.md": "fbde2e9f862d818581697704d853ce4b3ccad6e5d0260200e85c00f704660c44"
+  }
+}

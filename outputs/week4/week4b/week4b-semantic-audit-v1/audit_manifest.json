@@ -1,0 +1,20 @@
+{
+  "method": "lexical/manual semantic audit of provided candidate labels; no source report context or Azure calls",
+  "inputs": {
+    "review_members.csv": {
+      "sha256": "e79dab6155018b35c106d800d742416223b60417ef35abb18eb25a837b851a0b",
+      "size_bytes": 56917
+    },
+    "review_priority_first.csv": {
+      "sha256": "6e6b1666c3866c56a1407f3a6398f18a31332ea9b582fecfe7d6ea1d8578db78",
+      "size_bytes": 3091
+    }
+  },
+  "counts": {
+    "members": 538,
+    "groups": 49,
+    "priority_groups": 15,
+    "priority_members": 261,
+    "counterexample_pairs": 24
+  }
+}

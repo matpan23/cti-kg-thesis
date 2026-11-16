@@ -1,0 +1,29 @@
+{
+  "automatic_merge_authorized": false,
+  "azure_calls": 0,
+  "canonical_mapping_created": false,
+  "gold_modified": false,
+  "output_sha256": {
+    "raw_to_candidate_qa_staging.csv": "854e2ccc3d1db3151ab2701fa68b66db81f94e333bcc4d10394e83df76f8eda5",
+    "step10_staging_results.md": "8a94ed0919c1ce2c02d3458607e989f67f2b3245a142fe2e94890e0f9d36b3d1",
+    "step10_staging_summary.json": "00d358b4ce1b58c1745769662162b0ef935b52a81d8067cf446d32bb23c56427"
+  },
+  "provenance_certified": false,
+  "source_sha256": {
+    "configs\\week4b_step10_staging_v1.json": "e60f28066b8260f180e1dbb01ffebcebbe73b10e67fa446105393f4d1f5ceab0",
+    "outputs\\week4\\week4b\\week4b-canonicalization-workspace-v1\\step06_09_full_candidates_summary.json": "58e780c43320ac91acff846645b2198c1dd5570c89f869a6152f6653818db4fc",
+    "outputs\\week4\\week4b\\week4b-clustering-candidates-v1\\full\\entity_relations\\candidate_assignments.csv": "3aefe5ebeb6e1fe1c8a9628d1494c8120fc4c3820edc015cc94816dc1c253944",
+    "outputs\\week4\\week4b\\week4b-clustering-candidates-v1\\full\\entity_relations\\manifest.json": "eaec59ecd69bf9d06897d5a3f385acab8b5f302872767a4bfe2fd49d0477da61",
+    "outputs\\week4\\week4b\\week4b-clustering-candidates-v1\\full\\event_arguments\\candidate_assignments.csv": "cdb2df9e233b206949360a9dfbbac6e06627aaee048e4b92250a143f3f1ce769",
+    "outputs\\week4\\week4b\\week4b-clustering-candidates-v1\\full\\event_arguments\\manifest.json": "60105b8fda6d6fdee1f2cbcaed0b7891af852c3b70db4c0045a80d33582bf9be",
+    "outputs\\week4\\week4b\\week4b-embedding-full-v1\\manifest_entity_relations_v1.json": "b9187fb84a3319a23c6f838d7df4f04af094623d4a4c4871a462faf183395688",
+    "outputs\\week4\\week4b\\week4b-embedding-full-v1\\manifest_event_arguments_v1.json": "aed01b5ef4ef1a2ddc3ac8506d11dddcd67654cf1b5778e08799bbcbe97c94b3",
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_input_entity_relations_v1.csv": "495387e26fefd5c0c5e6f90a05bb8bbc648b63e613768e0f9769b7a9fbb7b133",
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_input_event_arguments_v1.csv": "87fddb5c571357a0985ca6d70c84e7876c19c93a183c0db1d3601473ca347d59",
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_entity_relations_v1.csv": "00f003882979483304ff330cab5fe9575fea259e4e1aa7d5ab054bab2f012fd5",
+    "outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_event_arguments_v1.csv": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a",
+    "outputs\\week4\\week4b\\week4b-step09-semantic-qa-v1\\qa_manifest.json": "2f28ce18b77a12446302b54864b3f900c5a222248dd46667a1c13c9538f70fc3",
+    "outputs\\week4\\week4b\\week4b-step09-semantic-qa-v1\\qa_member_dispositions.csv": "ceb79accec19a37ace1b8e0d69b2325d9b901a5b2a75cb70050e2e01bdbf9ac1"
+  },
+  "version": "week4b_step10_staging_v1"
+}

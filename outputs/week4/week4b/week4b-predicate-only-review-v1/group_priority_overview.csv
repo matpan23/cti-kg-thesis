@@ -1,0 +1,50 @@
+﻿priority_rank,priority_group,universe,candidate_group_id,members,group_representative,provenance_certified,review_status
+1,YES,event_arguments,P000001,15,object replaced,NO,PENDING_HUMAN_REVIEW
+2,YES,event_arguments,P000015,22,network accessed,NO,PENDING_HUMAN_REVIEW
+3,YES,entity_relations,P000001,8,owned by,NO,PENDING_HUMAN_REVIEW
+4,YES,entity_relations,P000017,16,associated exclusively with,NO,PENDING_HUMAN_REVIEW
+5,YES,event_arguments,P000022,10,supporting organizations,NO,PENDING_HUMAN_REVIEW
+6,YES,event_arguments,P000008,17,installed software,NO,PENDING_HUMAN_REVIEW
+7,YES,event_arguments,P000010,28,file used,NO,PENDING_HUMAN_REVIEW
+8,YES,event_arguments,P000004,47,malware used in operation,NO,PENDING_HUMAN_REVIEW
+9,YES,event_arguments,P000011,17,execution argument,NO,PENDING_HUMAN_REVIEW
+10,YES,entity_relations,P000007,20,runs via executable,NO,PENDING_HUMAN_REVIEW
+11,YES,event_arguments,P000007,9,API call,NO,PENDING_HUMAN_REVIEW
+12,YES,event_arguments,P000002,11,accused person,NO,PENDING_HUMAN_REVIEW
+13,YES,entity_relations,P000010,15,used in targeted attacks against,NO,PENDING_HUMAN_REVIEW
+14,YES,entity_relations,P000002,17,used by,NO,PENDING_HUMAN_REVIEW
+15,YES,entity_relations,P000006,9,placed at,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000003,5,signed by,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000004,9,renamed to,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000005,17,hosts command and control server at IP,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000008,6,contains key,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000009,6,operates on,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000011,6,looks very similar with,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000012,5,used to send,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000013,12,accesses via port,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000014,9,used filename,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000015,7,loaded from,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000016,11,notifies of,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000018,6,compromised in case of,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000019,7,is victim of,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000020,6,exploited software to install backdoor,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000021,7,origin of,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000022,5,is detected by,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000023,9,XOR decrypts,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000024,8,discover malware strain,NO,PENDING_HUMAN_REVIEW
+,NO,entity_relations,P000025,5,reported as,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000003,8,connecting process,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000005,13,encrypted file,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000006,5,compromised system,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000009,16,detected event,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000012,15,payload served,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000013,6,certificate type,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000014,9,location created,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000016,6,exploit delivered,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000017,14,placement target,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000018,10,tool to use,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000019,6,injected binary,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000020,6,victim system,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000021,5,linked threat actor,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000023,6,hash value retrieved,NO,PENDING_HUMAN_REVIEW
+,NO,event_arguments,P000024,6,loader deployed,NO,PENDING_HUMAN_REVIEW

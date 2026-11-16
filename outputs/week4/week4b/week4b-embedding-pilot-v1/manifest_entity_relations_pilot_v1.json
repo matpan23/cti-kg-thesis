@@ -1,0 +1,26 @@
+{
+  "stage": "week4b_embedding_pilot_v1",
+  "universe": "entity_relations",
+  "created_utc": "2026-11-08T13:23:19.977963+00:00",
+  "model_deployment": "text-embedding-3-large",
+  "base_url": "https://mpanza13-8786-resource.services.ai.azure.com/openai/v1/",
+  "dimensions": 3072,
+  "encoding_format": "float",
+  "embedding_source_column": "embedding_text",
+  "matrix_storage_dtype": "float32",
+  "source_csv": "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_entity_relations_v1.csv",
+  "source_csv_sha256": "00f003882979483304ff330cab5fe9575fea259e4e1aa7d5ab054bab2f012fd5",
+  "pilot_count": 5,
+  "source_rows": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "tokens_reported": 7,
+  "matrix_file": "embeddings_entity_relations_pilot_v1.npz",
+  "metadata_file": "embedding_metadata_entity_relations_pilot_v1.csv",
+  "matrix_sha256": "5bf374ff0ee2c4cebe996ba3bcf22b8acc93e393ef681cc252e44a365ae5afc6",
+  "metadata_sha256": "8be460cba4d0d08b282ddf68c6943a6c83d964ab2fced93b8489303fa0aeb166"
+}

@@ -1,0 +1,43 @@
+{
+  "approved_semantic_compression_ratio": null,
+  "approved_semantic_merges": 0,
+  "candidate_for_merge_predicate_ids": 28,
+  "limitations": [
+    "Only 35/1814 candidate subgroup proposals have signed review; no population accuracy estimate.",
+    "Evidence was sampled, not all occurrences.",
+    "Signed review decisions with empty rationale or evidence IDs are not silently enriched.",
+    "The approved canonical predicate ID/name fields remain blank.",
+    "No Azure/Neo4j calls, no updates to underlying KG."
+  ],
+  "llm_merge_proposals_inventory": 1814,
+  "missing_all_assertion_references_count": 35,
+  "missing_review_rationale_count": 33,
+  "original_llm_proposed_compression_ratio": 1.11936861,
+  "original_llm_proposed_reduction_units": 3524,
+  "original_llm_proposed_units": 29522,
+  "policy": {
+    "CANDIDATE_FOR_MERGE": "retain LLM proposal only, NOT an approval",
+    "HOLD_TYPED_REVIEW": "restore each member to signed lexical baseline pending review",
+    "REJECT_AS_PROPOSED": "restore each member to signed lexical baseline; no semantic merge",
+    "suggested_subgroups": "free-text notes only; NOT automatically applied"
+  },
+  "proposals_without_signed_review": 1779,
+  "raw_predicates": 33046,
+  "rejected_or_held_candidate_reduction_removed": 132,
+  "review_vetoed_predicate_ids": 158,
+  "reviewed_llm_proposed_compression_ratio": 1.11438592,
+  "reviewed_predicate_ids": 186,
+  "revised_llm_proposed_reduction_percent": 10.26448,
+  "revised_llm_proposed_reduction_units": 3392,
+  "revised_llm_proposed_units_after_signed_review": 29654,
+  "signed_decision_counts": {
+    "CANDIDATE_FOR_MERGE": 9,
+    "HOLD_TYPED_REVIEW": 6,
+    "REJECT_AS_PROPOSED": 20
+  },
+  "signed_decisions_total": 35,
+  "signed_lexical_baseline_units": 33043,
+  "signed_lexical_only_compression_ratio": 1.00009079,
+  "status": "REVIEWED_LLM_PROPOSALS_NOT_SEMANTIC_APPROVED",
+  "version": "week4b-reviewed-proposals-v1"
+}

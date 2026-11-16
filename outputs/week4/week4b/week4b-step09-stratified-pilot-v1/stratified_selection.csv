@@ -1,0 +1,13 @@
+﻿universe,candidate_group_id,assertion_kind,members,stratum,sample_representative,llm_status,cluster_flag
+entity_relations,P000266,ENTITY_RELATION,4,3-4,director of,COMPLETED,SPLIT_REQUIRED
+entity_relations,P000734,ENTITY_RELATION,4,3-4,is isolated from,COMPLETED,SPLIT_REQUIRED
+entity_relations,P000025,ENTITY_RELATION,5,5-8,download,COMPLETED,SPLIT_REQUIRED
+entity_relations,P000233,ENTITY_RELATION,5,5-8,uses encryption method,COMPLETED,SPLIT_REQUIRED
+entity_relations,P000039,ENTITY_RELATION,21,9+,disguises as,COMPLETED,SPLIT_REQUIRED
+entity_relations,P000124,ENTITY_RELATION,10,9+,originated from,COMPLETED,SPLIT_REQUIRED
+event_arguments,P000601,EVENT_ARGUMENT,4,3-4,malware agents,COMPLETED,SPLIT_REQUIRED
+event_arguments,P000672,EVENT_ARGUMENT,3,3-4,embedded implant,COMPLETED,SPLIT_REQUIRED
+event_arguments,P000383,EVENT_ARGUMENT,8,5-8,blocked domains,COMPLETED,SPLIT_REQUIRED
+event_arguments,P000501,EVENT_ARGUMENT,7,5-8,replaced function,COMPLETED,SPLIT_REQUIRED
+event_arguments,P000041,EVENT_ARGUMENT,11,9+,malware downloaded and executed,COMPLETED,SPLIT_REQUIRED
+event_arguments,P000128,EVENT_ARGUMENT,17,9+,installation method,COMPLETED,SPLIT_REQUIRED

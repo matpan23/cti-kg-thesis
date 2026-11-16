@@ -1,0 +1,56 @@
+﻿universe,candidate_group_id,embedding_request_id,embedding_text,proposed_subgroup_id,proposed_name,decision_status,reason,automatic_merge_authorized,provenance_certified
+entity_relations,P000001,ERQ-00001,located in,SG001,located in,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Questi membri esprimono la stessa relazione di localizzazione interna, con variazioni minime di forma e maiuscole/minuscole, senza cambiare significato o direzione.",NO,NO
+entity_relations,P000001,ERQ-00014,located_in,SG001,located in,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Questi membri esprimono la stessa relazione di localizzazione interna, con variazioni minime di forma e maiuscole/minuscole, senza cambiare significato o direzione.",NO,NO
+entity_relations,P000001,ERQ-00016,located in country,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-00050,located at,SG002,located at,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Questi membri condividono la stessa relazione di localizzazione puntuale, con differenze solo di maiuscole o presenza della forma 'is'.",NO,NO
+entity_relations,P000001,ERQ-00115,is located in,SG001,located in,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Questi membri esprimono la stessa relazione di localizzazione interna, con variazioni minime di forma e maiuscole/minuscole, senza cambiare significato o direzione.",NO,NO
+entity_relations,P000001,ERQ-00213,located on,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-00595,is located at,SG002,located at,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Questi membri condividono la stessa relazione di localizzazione puntuale, con differenze solo di maiuscole o presenza della forma 'is'.",NO,NO
+entity_relations,P000001,ERQ-00814,geolocated in,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-00870,located within,SG003,located within,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Entrambi esprimono la stessa relazione di localizzazione interna con enfasi su 'within', sinonimi diretti e sostituibili.",NO,NO
+entity_relations,P000001,ERQ-01119,location of,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-01257,are situated in,SG004,located on,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Entrambi indicano la stessa relazione spaziale di localizzazione su una superficie, con variazioni minime di forma e numero.",NO,NO
+entity_relations,P000001,ERQ-02526,is located within,SG003,located within,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Entrambi esprimono la stessa relazione di localizzazione interna con enfasi su 'within', sinonimi diretti e sostituibili.",NO,NO
+entity_relations,P000001,ERQ-02641,located under,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-03335,Located at,SG002,located at,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Questi membri condividono la stessa relazione di localizzazione puntuale, con differenze solo di maiuscole o presenza della forma 'is'.",NO,NO
+entity_relations,P000001,ERQ-03336,Located in,SG001,located in,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Questi membri esprimono la stessa relazione di localizzazione interna, con variazioni minime di forma e maiuscole/minuscole, senza cambiare significato o direzione.",NO,NO
+entity_relations,P000001,ERQ-03809,are located on,SG004,located on,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"Entrambi indicano la stessa relazione spaziale di localizzazione su una superficie, con variazioni minime di forma e numero.",NO,NO
+entity_relations,P000001,ERQ-06236,geo-located near,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-07908,is located behind,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-07909,is located under,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-08523,located in the center of,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-08527,located with,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000001,ERQ-09226,physically located in,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+entity_relations,P000004,ERQ-00007,contains,SG001,contains,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"The labels 'contains' and 'can contain' both express a bidirectional, substitutable containment relation with the same direction and polarity, differing only in modality but not in fundamental meaning.",NO,NO
+entity_relations,P000004,ERQ-00973,can contain,SG001,contains,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"The labels 'contains' and 'can contain' both express a bidirectional, substitutable containment relation with the same direction and polarity, differing only in modality but not in fundamental meaning.",NO,NO
+entity_relations,P000004,ERQ-11879,usually contains,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000001,EAQ-00001,actor,SG001,actor,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,Le etichette 'actor' e 'Actor' sono varianti ortografiche dello stesso termine con identico significato e ruolo come partecipante attivo in un evento.,NO,NO
+event_arguments,P000001,EAQ-00990,performer,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000001,EAQ-02695,Actor,SG001,actor,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,Le etichette 'actor' e 'Actor' sono varianti ortografiche dello stesso termine con identico significato e ruolo come partecipante attivo in un evento.,NO,NO
+event_arguments,P000021,EAQ-00029,campaign,SG001,campaign,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"These labels represent the core concept of 'campaign' as a role or argument, differing only in number (singular/plural) or simple plurality indication, with no added descriptive or directional modifiers.",NO,NO
+event_arguments,P000021,EAQ-00566,campaigns,SG001,campaign,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"These labels represent the core concept of 'campaign' as a role or argument, differing only in number (singular/plural) or simple plurality indication, with no added descriptive or directional modifiers.",NO,NO
+event_arguments,P000021,EAQ-01898,campaign name,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-02711,Campaign,SG001,campaign,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"These labels represent the core concept of 'campaign' as a role or argument, differing only in number (singular/plural) or simple plurality indication, with no added descriptive or directional modifiers.",NO,NO
+event_arguments,P000021,EAQ-02969,campaign discovered,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-02971,campaign named,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-02972,campaign observed,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-02974,campaign revealed,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-02977,campaign uncovered,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-04049,named campaign,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-04318,published campaign,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07044,campaign dubbed,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07053,campaign launched,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07054,campaign leader,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07062,campaign reported,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07064,campaign started,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07072,campaign used,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07075,campaign utilized,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07076,campaign volume,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-07079,campaigns increased,SG001,campaign,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"These labels represent the core concept of 'campaign' as a role or argument, differing only in number (singular/plural) or simple plurality indication, with no added descriptive or directional modifiers.",NO,NO
+event_arguments,P000021,EAQ-08979,described campaign,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-10028,escalated campaign,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-12497,launched campaigns,SG001,campaign,LLM_SYNONYM_PROPOSAL_NOT_VALIDATED,"These labels represent the core concept of 'campaign' as a role or argument, differing only in number (singular/plural) or simple plurality indication, with no added descriptive or directional modifiers.",NO,NO
+event_arguments,P000021,EAQ-14531,ongoing campaign,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-16647,revealed campaign,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-16960,second campaign,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO
+event_arguments,P000021,EAQ-18940,time of campaign,,,UNRESOLVED_NO_MERGE,Non assegnato a nessun sottogruppo sinonimico dalla proposta LLM,NO,NO

@@ -1,0 +1,33 @@
+{
+  "stage": "week4b_semantic_review_export_v1",
+  "created_utc": "2026-11-08T18:02:59.045482+00:00",
+  "source_manifest_sha256": {
+    "entity_relations": "cdafa1ca008f36e4c4fe909a4e6a0b39ffc38d60d7f45f7e38d1b323e028fa0e",
+    "event_arguments": "d673ccb709806d0e39278e3d193f150cdca76b22725bf76ee697ed06688554de"
+  },
+  "source_verified_output_hashes": {
+    "entity_relations": {
+      "candidate_assignments.csv": "44d1c0e841fe0bd256d8b50ea07757b882b13ddcf3ad03c7c70b2928cd99ee22",
+      "candidate_review_queue.csv": "3cc9acb75412c3bafa5586e82140ab6ff668cd5c5b003e08d22010737aecab58",
+      "statistics.json": "91661d04b3ffb97878104506cf6a41b3b68d41ff17572a7741e480d4a94b5297"
+    },
+    "event_arguments": {
+      "candidate_assignments.csv": "d9971b67ce5882a8c85fbb33a4ee920794659ea8daad6ed4f15a86ddc979825d",
+      "candidate_review_queue.csv": "f2c1b1a148ec8dd97c37cb3067380b5c978b4abff08069e551a98064e82539be",
+      "statistics.json": "122a2f51e4ba290b1458cbbb4a1f9414ddb21d77f9ab691743c0cda7ed7d0be3"
+    }
+  },
+  "initial_export_sha256": {
+    "review_groups.csv": "951a09814965209a4bfecd69bd2c9b350cdd6e3ecbbac2f94bb064702235233e",
+    "review_members.csv": "e79dab6155018b35c106d800d742416223b60417ef35abb18eb25a837b851a0b",
+    "review_noise_sample.csv": "48ae4f3606f6de2fd17ffc88c66aef221101d2896f00b3184f5f1b6207aa1bf0",
+    "review_priority_first.csv": "6e6b1666c3866c56a1407f3a6398f18a31332ea9b582fecfe7d6ea1d8578db78",
+    "review_overview.md": "5e1c3819b55909bb0d566c7fc9b9e9cf104d727300795649e9d69bb2c61f0e8b"
+  },
+  "counts": {
+    "groups": 49,
+    "members": 538,
+    "noise_sample": 40
+  },
+  "caution": "editable CSV fields blank; no human decisions nor canonicalization; do not treat as gold standard"
+}

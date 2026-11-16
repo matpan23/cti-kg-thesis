@@ -1,0 +1,13 @@
+{
+  "version": "week4b_step10_evidence_review_v1",
+  "member_count": 20,
+  "nuclei_count": 7,
+  "sample_count": 41,
+  "unique_reviewed_member_ids": 20,
+  "evidence_paths_sampled_and_offsets_verified": 41,
+  "sample_limit_distinct_reports_per_label": 3,
+  "input_manifest_sha256": "404bcb6054261d54cc60f3052c073c9faa2a969504c44d9c03f696d7dabc9db9",
+  "semantic_merges_approved": 0,
+  "sample_scope": "EXAMPLES_NOT_ALL_OCCURRENCES",
+  "join_scope": "EXACT_KIND_AND_LABEL_NOT_UNIQUE_PREDICATE_ID_TO_ASSERTION_ID"
+}

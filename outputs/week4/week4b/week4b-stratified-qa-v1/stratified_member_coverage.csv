@@ -1,0 +1,77 @@
+﻿stratum,universe,candidate_group_id,proposal_id_NOT_APPROVED,predicate_id,predicate_raw,embedding_request_id,evidence_sample_count
+entity_relations|COHESIVE|MULTI,entity_relations,P000261,PROP-0f5aebe44f13bb5e0844,ER-1d507fe86d1387c3,uploads to,ERQ-03053,2
+entity_relations|COHESIVE|MULTI,entity_relations,P000261,PROP-0f5aebe44f13bb5e0844,ER-239a802b0a6052be,uploads files or databases to,ERQ-11275,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000261,PROP-0f5aebe44f13bb5e0844,ER-4743d0c8964547b3,uploads files to,ERQ-00733,2
+entity_relations|COHESIVE|MULTI,entity_relations,P000261,PROP-0f5aebe44f13bb5e0844,ER-55a3f4c917470670,uploading to,ERQ-11272,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000261,PROP-0f5aebe44f13bb5e0844,ER-a20d1eb36c2d6171,uploads data to,ERQ-00916,2
+entity_relations|COHESIVE|MULTI,entity_relations,P000261,PROP-0f5aebe44f13bb5e0844,ER-c1aad916a391b786,uploads artifacts with,ERQ-11274,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000468,PROP-3a9b8ba7c990c5043a91,ER-00de7c60acb5eda8,connected to email address,ERQ-04763,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000468,PROP-3a9b8ba7c990c5043a91,ER-0f861e00345d1960,associated with email address,ERQ-01853,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000468,PROP-3a9b8ba7c990c5043a91,ER-2480e47a78e643f2,was connected to email address,ERQ-12014,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000468,PROP-3a9b8ba7c990c5043a91,ER-81730b58da82bb10,linked to email address,ERQ-08428,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000468,PROP-3a9b8ba7c990c5043a91,ER-dabb1ada8ca45576,associated with email,ERQ-01852,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000736,PROP-3c06d48909c4ebe3fca0,ER-462c49047c49555a,persisted by,ERQ-09206,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000736,PROP-3c06d48909c4ebe3fca0,ER-9ba7be630dce4df7,made persistent by,ERQ-08570,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000736,PROP-3c06d48909c4ebe3fca0,ER-eeda2e8da8fc3a49,is persisted via,ERQ-08003,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000718,PROP-0e37cb00c349c96bcad4,ER-3f38a79df31952a3,has telephone number,ERQ-06756,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000718,PROP-0e37cb00c349c96bcad4,ER-c58ab5a746c15efd,includes phone number,ERQ-07134,1
+entity_relations|COHESIVE|MULTI,entity_relations,P000718,PROP-0e37cb00c349c96bcad4,ER-cd627eaf386858b1,has phone number,ERQ-06656,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000031,PROP-adbf7a9b5a46cfd5cc1f,ER-00ed8d7803721726,SHA-256 hash of,ERQ-00120,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000031,PROP-adbf7a9b5a46cfd5cc1f,ER-5b99ba87a1bc1bc6,is SHA256 hash of,ERQ-00372,2
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000031,PROP-adbf7a9b5a46cfd5cc1f,ER-a2bd2e0cadf782cf,SHA256 hash of,ERQ-03364,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000251,PROP-734fe611f4b775a44f8f,ER-05da18da770feb96,infiltrate,ERQ-07203,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000251,PROP-734fe611f4b775a44f8f,ER-a208716b4db971fa,infiltrated,ERQ-00693,2
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000251,PROP-734fe611f4b775a44f8f,ER-f40e4221fb0f082a,infiltrates,ERQ-07204,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000676,PROP-a8a16f4600ff131fd9cb,ER-1a9b0c94047f6e12,reveals data breach by,ERQ-10124,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000676,PROP-a8a16f4600ff131fd9cb,ER-30d703e31afaef14,reveals security breach,ERQ-10127,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000676,PROP-a8a16f4600ff131fd9cb,ER-d8ac503985a6f1fd,reveals security breach during which,ERQ-10128,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000326,PROP-fa578982d9ab525e8f77,ER-09580f19498a5c71,has compile date,ERQ-06473,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000326,PROP-fa578982d9ab525e8f77,ER-90a929059da35bff,has compilation timestamp,ERQ-01421,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000326,PROP-fa578982d9ab525e8f77,ER-f14e3c7360fec1be,has compilation date,ERQ-01043,1
+entity_relations|SPLIT_REQUIRED|MULTI,entity_relations,P000326,PROP-fa578982d9ab525e8f77,ER-f2d7bb49dbea5323,compiled on date,ERQ-04644,1
+entity_relations|SPLIT_REQUIRED|PAIR,entity_relations,P000509,PROP-d671a5747f8ddff759cd,ER-b7ad6fe76fde11e4,exfiltrated data from,ERQ-05886,1
+entity_relations|SPLIT_REQUIRED|PAIR,entity_relations,P000509,PROP-d671a5747f8ddff759cd,ER-dffa481f5a734974,exfiltrated data to,ERQ-02179,2
+entity_relations|SPLIT_REQUIRED|PAIR,entity_relations,P000042,PROP-49a7e5cb032d990a9dd3,ER-26dba19880e2aaf3,delivers,ERQ-00076,2
+entity_relations|SPLIT_REQUIRED|PAIR,entity_relations,P000042,PROP-49a7e5cb032d990a9dd3,ER-f0bc47d5862d32d6,deliver,ERQ-02081,2
+entity_relations|SPLIT_REQUIRED|PAIR,entity_relations,P000518,PROP-b7def7243b4c55236ae2,ER-4bd032a505cc566c,has hired,ERQ-06565,1
+entity_relations|SPLIT_REQUIRED|PAIR,entity_relations,P000518,PROP-b7def7243b4c55236ae2,ER-fab5bead5a458bbb,is listed as having hired,ERQ-07897,1
+entity_relations|SPLIT_REQUIRED|PAIR,entity_relations,P000399,PROP-144e4ae0b284a08e4d29,ER-3f823419226ef0b8,used for hosting,ERQ-11419,1
+entity_relations|SPLIT_REQUIRED|PAIR,entity_relations,P000399,PROP-144e4ae0b284a08e4d29,ER-7077865f307af514,used to host,ERQ-03099,2
+event_arguments|COHESIVE|MULTI,event_arguments,P001009,PROP-7dfc3d038a88129ae07c,EA-b070a7c1ad377f8f,targeted information type,EAQ-18666,1
+event_arguments|COHESIVE|MULTI,event_arguments,P001009,PROP-7dfc3d038a88129ae07c,EA-b5fd233516046de1,targeted information,EAQ-18665,1
+event_arguments|COHESIVE|MULTI,event_arguments,P001009,PROP-7dfc3d038a88129ae07c,EA-f97e4452f8fae73c,information targeted,EAQ-11960,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000366,PROP-2f43b90e74d262bdd724,EA-9034eb89ae3b8b64,introduced persistence mechanism,EAQ-12296,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000366,PROP-2f43b90e74d262bdd724,EA-aaaefc8b820c00eb,persistence mechanism written,EAQ-15072,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000366,PROP-2f43b90e74d262bdd724,EA-eb76831f19dfa11c,persistence mechanism created,EAQ-00991,2
+event_arguments|COHESIVE|MULTI,event_arguments,P000366,PROP-2f43b90e74d262bdd724,EA-ee4407d0803cc155,created persistence mechanism,EAQ-08336,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000366,PROP-2f43b90e74d262bdd724,EA-faa7b6ac32fa69aa,added persistence mechanism,EAQ-05780,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000861,PROP-432a2f3b02acad5a6881,EA-280340c072046726,stored variable,EAQ-17991,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000861,PROP-432a2f3b02acad5a6881,EA-69801a54183d2c88,value saved,EAQ-19703,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000861,PROP-432a2f3b02acad5a6881,EA-ed002e429a375616,value stored in,EAQ-04910,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000664,PROP-f214f12131d85b2e067c,EA-89531f42aea5a07f,system command called,EAQ-18246,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000664,PROP-f214f12131d85b2e067c,EA-bee01d8b2691e0e2,system command,EAQ-18245,1
+event_arguments|COHESIVE|MULTI,event_arguments,P000664,PROP-f214f12131d85b2e067c,EA-eee2a2a516443cc2,used system command,EAQ-02639,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000357,PROP-1f2c4fb0662ba772b87d,EA-2d00ea2849647da8,deceptive tactic,EAQ-08726,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000357,PROP-1f2c4fb0662ba772b87d,EA-34456838b6216028,masquerade lure,EAQ-13551,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000357,PROP-1f2c4fb0662ba772b87d,EA-df7990ee2dad2bc5,deceptive lure,EAQ-08723,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000586,PROP-b04b04c740604facbd0f,EA-663b9e60fb67515b,function address obtained,EAQ-02165,2
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000586,PROP-b04b04c740604facbd0f,EA-b0f6cc31daf1f242,function address found,EAQ-11136,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000586,PROP-b04b04c740604facbd0f,EA-fa038f5f531d8c4a,address obtained,EAQ-02792,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000525,PROP-8a35244ccc0f9006fbf8,EA-43bf9cda749647c4,target of cyberattack,EAQ-18490,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000525,PROP-8a35244ccc0f9006fbf8,EA-502873ae44e0523a,target of cyber offensive,EAQ-18489,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000525,PROP-8a35244ccc0f9006fbf8,EA-957a5431883b24de,target of cyber attack,EAQ-04702,2
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000525,PROP-8a35244ccc0f9006fbf8,EA-9a990aa3f37c9dba,target of cyber attacks,EAQ-01726,2
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000181,PROP-96c2b199c5e5738f9178,EA-02d77f5ad5f07089,injected into process,EAQ-12064,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000181,PROP-96c2b199c5e5738f9178,EA-107b66a1b92c7030,injected process,EAQ-00356,2
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000181,PROP-96c2b199c5e5738f9178,EA-6ae63b12157ddb7f,legitimate process injected into,EAQ-12554,1
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000181,PROP-96c2b199c5e5738f9178,EA-75a1d99c6947f4b3,process injected,EAQ-00996,2
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000181,PROP-96c2b199c5e5738f9178,EA-8b2ed6c92925aa6b,process injected into,EAQ-01221,2
+event_arguments|SPLIT_REQUIRED|MULTI,event_arguments,P000181,PROP-96c2b199c5e5738f9178,EA-c41baf083e34bd67,probably injected process,EAQ-15438,1
+event_arguments|SPLIT_REQUIRED|PAIR,event_arguments,P000422,PROP-e1748300bacf09ab2cf6,EA-cc03eb9e97db3ee4,payloads,EAQ-01216,2
+event_arguments|SPLIT_REQUIRED|PAIR,event_arguments,P000422,PROP-e1748300bacf09ab2cf6,EA-e23edd4ebd341ed6,payloads described,EAQ-14993,1
+event_arguments|SPLIT_REQUIRED|PAIR,event_arguments,P000965,PROP-9550a45c5add5df610b2,EA-5c914581781864fe,detection systems,EAQ-09104,1
+event_arguments|SPLIT_REQUIRED|PAIR,event_arguments,P000965,PROP-9550a45c5add5df610b2,EA-fe7103744d140dfa,detection system,EAQ-09103,1
+event_arguments|SPLIT_REQUIRED|PAIR,event_arguments,P000031,PROP-6b649936acf4e5c5fa9b,EA-3554400cc8abd143,software created for,EAQ-17510,1
+event_arguments|SPLIT_REQUIRED|PAIR,event_arguments,P000031,PROP-6b649936acf4e5c5fa9b,EA-74491a1e4aa8ca3d,software created,EAQ-01691,2
+event_arguments|SPLIT_REQUIRED|PAIR,event_arguments,P000548,PROP-129168ffe4f98d1e9684,EA-6efbc340eec5a354,amount transferred,EAQ-06021,1
+event_arguments|SPLIT_REQUIRED|PAIR,event_arguments,P000548,PROP-129168ffe4f98d1e9684,EA-cac64427e26d21be,money transferred,EAQ-13840,1

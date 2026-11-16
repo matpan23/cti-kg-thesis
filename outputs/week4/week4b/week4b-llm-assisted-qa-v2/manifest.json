@@ -1,0 +1,13 @@
+{
+  "step": "11F.2",
+  "timestamp_utc": "2026-11-10T11:43:02.841092+00:00",
+  "source_v1_sha256": "45530a5a4011ac8783aec3d9700510369c7757682ee2e841e9f87cb1d1b170ab",
+  "source_v2_sha256": "5ed5717776925431b9ca7a46edc01b830c87fd29fced03a875b73dc4f4c8c646",
+  "groups_priority_completed": 15,
+  "groups_priority_remaining": 0,
+  "evaluated_v2": 261,
+  "changed_vs_v1": 10,
+  "nontrivial_equivalences_to_verify": 12,
+  "automatic_merge": false,
+  "provenance_certified": false
+}

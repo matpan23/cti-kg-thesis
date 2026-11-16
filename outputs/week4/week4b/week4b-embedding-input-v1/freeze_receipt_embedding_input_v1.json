@@ -1,0 +1,58 @@
+{
+  "marker": "WEEK4B_EMBEDDING_INPUT_V1_FROZEN",
+  "stage": "WEEK4B_PREDICATE_CANONICALIZATION_EMBEDDING_INPUT",
+  "normalization_policy": {
+    "semantic_normalization": false,
+    "unicode": "NFKC",
+    "whitespace": "strip + collapse all whitespace runs to one ASCII space",
+    "casefold": "stored only as diagnostic key; NOT used as embedding text",
+    "embedding_text": "predicate_normalized",
+    "deduplication_for_embedding_requests": "exact equality of predicate_normalized only",
+    "raw_predicates_preserved": true
+  },
+  "stats": {
+    "EVENT_ARGUMENT": {
+      "source_rows": 20356,
+      "source_frequency_sum": 55771,
+      "raw_unique_predicates": 20356,
+      "normalized_unique_embedding_texts": 20355,
+      "embedding_requests": 20355,
+      "normalization_collision_groups": 1,
+      "raw_rows_in_normalization_collisions": 2,
+      "casefold_unique_keys": 20319,
+      "casefold_collision_groups": 37,
+      "source_sha256": "0b531fbe70c072c95d8cc871eaab5836afb171fd262c594ccac64169ec631e36",
+      "embedding_input_sha256": "87fddb5c571357a0985ca6d70c84e7876c19c93a183c0db1d3601473ca347d59",
+      "embedding_requests_sha256": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a"
+    },
+    "ENTITY_RELATION": {
+      "source_rows": 12690,
+      "source_frequency_sum": 32079,
+      "raw_unique_predicates": 12690,
+      "normalized_unique_embedding_texts": 12689,
+      "embedding_requests": 12689,
+      "normalization_collision_groups": 1,
+      "raw_rows_in_normalization_collisions": 2,
+      "casefold_unique_keys": 12637,
+      "casefold_collision_groups": 49,
+      "source_sha256": "6b43aac3922c2920bd07f06ae997da65bb00be24726dbb0d1f998c6b4591fa29",
+      "embedding_input_sha256": "495387e26fefd5c0c5e6f90a05bb8bbc648b63e613768e0f9769b7a9fbb7b133",
+      "embedding_requests_sha256": "00f003882979483304ff330cab5fe9575fea259e4e1aa7d5ab054bab2f012fd5"
+    }
+  },
+  "totals": {
+    "raw_predicate_universe": 33046,
+    "assertion_occurrences_represented": 87850,
+    "unique_embedding_requests": 33044,
+    "requests_saved_by_technical_normalization": 2
+  },
+  "qa": {
+    "blank_predicates": 0,
+    "nonpositive_frequencies": 0,
+    "raw_duplicates_within_each_inventory": 0,
+    "expected_event_argument_frequency_sum": 55771,
+    "expected_entity_relation_frequency_sum": 32079,
+    "frequency_sums_match_expected": true,
+    "entity_and_event_kept_separate": true
+  }
+}

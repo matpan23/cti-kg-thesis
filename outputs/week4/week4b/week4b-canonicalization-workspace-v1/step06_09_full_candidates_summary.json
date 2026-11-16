@@ -1,0 +1,27 @@
+{
+  "universe_statistics": {
+    "entity_relations": {
+      "total": 12689,
+      "groups": 768,
+      "assigned": 3942,
+      "noise": 8747
+    },
+    "event_arguments": {
+      "total": 20355,
+      "groups": 1075,
+      "assigned": 5680,
+      "noise": 14675
+    }
+  },
+  "total_embedding_requests": 33044,
+  "total_candidate_groups": 1843,
+  "total_assigned": 9622,
+  "total_noise": 23422,
+  "candidate_assignment_coverage": 0.291188,
+  "notes": [
+    "Gruppi non canonici, naming da verificare",
+    "Non calcolare il compression ratio canonico usando il numero dei candidati",
+    "No provenance certificata su tutti i raw predicates",
+    "Il Gold Standard della Week4a rimane separato"
+  ]
+}

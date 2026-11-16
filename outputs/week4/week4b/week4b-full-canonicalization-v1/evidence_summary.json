@@ -1,0 +1,12 @@
+{
+  "assertions_scanned": 87850,
+  "candidate_assertions_found": 43093,
+  "evidence_sha256": "f3c2589cf55d65071ec56c1f25d20bbc68768cccfc9bbf6ffd2b145ecd083ae6",
+  "members_with_evidence": 9622,
+  "provenance_scope": "Verified paths in frozen Week3, sampled contexts only",
+  "queue_sha256": "26679a8a417fe9a8d19b7ff9052ab862a81375b62f04b3e1e48cfcba3da42ac1",
+  "sample_count": 12254,
+  "sample_limit_distinct_reports_per_member": 2,
+  "selection_method": "deterministic_hash_ranking_distinct_reports",
+  "version": "week4b-full-canonicalization-v1"
+}

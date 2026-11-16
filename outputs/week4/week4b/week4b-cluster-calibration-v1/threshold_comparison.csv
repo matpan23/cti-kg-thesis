@@ -1,0 +1,5 @@
+﻿member_cosine_threshold,priority_groups_original,subgroups_proposed,singleton_subgroups,original_pairs,retained_pairs,pair_retention_share,llm_different_to_rep_still_together,llm_nonidentical_equivalent_to_rep_still_together,interpretation
+0.7,15,211,175,2818,69,0.024485,11,6,"proxy diagnostici basati su giudizi LLM, NON accuratezza o precisione"
+0.8,15,251,241,2818,10,0.003549,0,2,"proxy diagnostici basati su giudizi LLM, NON accuratezza o precisione"
+0.9,15,259,257,2818,2,0.00071,0,1,"proxy diagnostici basati su giudizi LLM, NON accuratezza o precisione"
+0.97,15,261,261,2818,0,0.0,0,0,"proxy diagnostici basati su giudizi LLM, NON accuratezza o precisione"

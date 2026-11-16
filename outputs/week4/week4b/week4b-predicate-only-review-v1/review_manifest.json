@@ -1,0 +1,16 @@
+{
+  "step": "11E",
+  "created_utc": "2026-11-09T16:16:12.499979+00:00",
+  "source_sha256": "56d58bd5e031d214756c2987e45e216c70b6b656c263218599ac7a4af81ccf6f",
+  "source_path": "outputs\\week4\\week4b\\week4b-member-lineage-v1\\cluster_context_review.csv",
+  "priority_sha256": "6e6b1666c3866c56a1407f3a6398f18a31332ea9b582fecfe7d6ea1d8578db78",
+  "priority_path": "docs\\week4b-step11e-priority-groups-snapshot.csv",
+  "members": 538,
+  "groups": 49,
+  "priority_groups": 15,
+  "priority_members": 261,
+  "annotation_scope": "predicate_text_only",
+  "report_provenance_certified": false,
+  "merge_performed": false,
+  "azure_calls": 0
+}

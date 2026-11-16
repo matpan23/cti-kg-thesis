@@ -1,0 +1,33 @@
+{
+  "stage": "week4b_step11d_context_audit_v1",
+  "utc": "2026-11-09T15:07:42.792423+00:00",
+  "parameters": {
+    "top_k": 3,
+    "reports_root": null
+  },
+  "input_sha256": {
+    "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-semantic-review-v1\\review_members.csv": "e79dab6155018b35c106d800d742416223b60417ef35abb18eb25a837b851a0b",
+    "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-semantic-audit-v1\\counterexample_pairs_24.csv": "093b6648b1040cc5f571ca37657a9fb6cbfb2e65578ccf37b479e53bd845a699",
+    "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-embedding-full-v1\\embeddings_entity_relations_v1.npz": "d58aa8031d9f57b0588770d502f5d9d1627ba88c0e70e7a72f6c0b3a168c442c",
+    "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-embedding-full-v1\\embedding_metadata_entity_relations_v1.csv": "fa5cc5361ab8406b8001e49ffecf53b607746cf67dc15419b8b9443b23907a5a",
+    "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_entity_relations_v1.csv": "00f003882979483304ff330cab5fe9575fea259e4e1aa7d5ab054bab2f012fd5",
+    "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-embedding-full-v1\\embeddings_event_arguments_v1.npz": "02911edcfadeb925d850884cbd7dc9d28bba22b34d60f193908487af00faac63",
+    "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-embedding-full-v1\\embedding_metadata_event_arguments_v1.csv": "c5d6518d79ad71192eef91d4c37e6db34af256bbb10a3b282e318623eea3f96c",
+    "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_event_arguments_v1.csv": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a"
+  },
+  "output_sha256": {
+    "context_evidence.csv": "a09a8f9d987c3c5b67866dbd2a5c6aa92b551af1726cf09c256fd4cb90354c7e",
+    "predicate_context_register.csv": "83f38848ebc9f5d7c1c70c1e9c92887cd3bb4e13947e9c39b8ab2400077b9172",
+    "provenance_join_template.csv": "9ebd88c4d7013982c8c41cdd58fe6cab31db2de76e34e0d648d0933c63a6eaeb",
+    "semantic_pair_review_queue.csv": "8a35b5db042901a28261110f8478d1d96a73ec0527a53d18dcb7bb2e761739fe",
+    "step11d_results.md": "6e68936cb22c23b0ce44e0942038addf467dbe8a229106852a19cd98b03d1b72"
+  },
+  "counts": {
+    "members": 538,
+    "groups": 49,
+    "pairs": 1286,
+    "evidence_rows": 0,
+    "source_span_matches": 0
+  },
+  "policy": "No auto-merge; labels awaiting human verification; no API usage."
+}

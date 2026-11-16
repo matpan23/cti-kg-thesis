@@ -1,0 +1,22 @@
+{
+  "universe": "event_arguments",
+  "vectors": 20355,
+  "dimensions": 3072,
+  "dtype": "float32",
+  "l2_norm_min": 0.99939066,
+  "l2_norm_median": 0.99999374,
+  "l2_norm_max": 1.00073397,
+  "distinct_embedding_text_casefold": 20319,
+  "duplicate_text_rows_beyond_first": 36,
+  "assertion_kind_counts": {
+    "EVENT_ARGUMENT": 20355
+  },
+  "sample_seed": 20261108,
+  "sample_pool": 512,
+  "sample_anchor_count": 64,
+  "sample_best_cosine_min": 0.3750751,
+  "sample_best_cosine_median": 0.6494247,
+  "sample_best_cosine_max": 0.7956278,
+  "warning": "Le similarita' sono solo diagnostiche e non costituiscono cluster o ground truth.",
+  "input_manifest_sha256": "aed01b5ef4ef1a2ddc3ac8506d11dddcd67654cf1b5778e08799bbcbe97c94b3"
+}

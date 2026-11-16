@@ -1,0 +1,26 @@
+{
+  "stage": "week4b_embedding_pilot_v1",
+  "universe": "event_arguments",
+  "created_utc": "2026-11-08T13:23:20.219999+00:00",
+  "model_deployment": "text-embedding-3-large",
+  "base_url": "https://mpanza13-8786-resource.services.ai.azure.com/openai/v1/",
+  "dimensions": 3072,
+  "encoding_format": "float",
+  "embedding_source_column": "embedding_text",
+  "matrix_storage_dtype": "float32",
+  "source_csv": "D:\\Matteo2\\Scuola\\UNI\\TesiMagistrale\\cti-kg-thesis-starter\\outputs\\week4\\week4b\\week4b-embedding-input-v1\\embedding_requests_event_arguments_v1.csv",
+  "source_csv_sha256": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a",
+  "pilot_count": 5,
+  "source_rows": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "tokens_reported": 6,
+  "matrix_file": "embeddings_event_arguments_pilot_v1.npz",
+  "metadata_file": "embedding_metadata_event_arguments_pilot_v1.csv",
+  "matrix_sha256": "9c4b4803ce775fda85af8bdd265d58a7c0d832bc2fe7398415cc448ec705a834",
+  "metadata_sha256": "131ff2722e02db4494db6f902345e09afec13cd5cfeb2ee58e56804217b98f49"
+}

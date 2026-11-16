@@ -1,0 +1,32 @@
+{
+  "candidate_groups_not_approved": 1843,
+  "canonical_compression_ratio_final": null,
+  "canonical_predicates_approved": 0,
+  "embedding_requests": 33044,
+  "identity_baseline_ratio": 1.0,
+  "identity_predicates_1_to_1": 33046,
+  "mapping_kind": "DETERMINISTIC_ORTHOGRAPHIC_VIEW_NOT_SEMANTIC_CANONICAL",
+  "mapping_status_counts": {
+    "GROUP_PENDING_SEMANTIC_VALIDATION": 9569,
+    "NOISE_OR_UNASSIGNED": 23422,
+    "PLAUSIBLE_NOT_VALIDATED_NO_MERGE": 11,
+    "REJECTED_AS_PROPOSED_NO_MERGE": 9,
+    "UNRESOLVED_NO_MERGE": 35
+  },
+  "orthographic_changed_surface_rows": 8,
+  "orthographic_duplicate_classes": 2,
+  "orthographic_effective_predicates": 33044,
+  "orthographic_only_compression_ratio": 1.0000605253601258,
+  "orthographic_only_reduction_percent": 0.006052169702838468,
+  "orthographic_raw_rows_reduced": 2,
+  "provenance_certified_from_staging": false,
+  "provenance_certified_raw_rows": 0,
+  "provenance_gate_status": "NOT_VERIFIED_FROM_THIS_DATASET",
+  "raw_predicates": 33046,
+  "semantic_merges_approved": 0,
+  "universe_rows": {
+    "entity_relations": 12690,
+    "event_arguments": 20356
+  },
+  "version": "week4b_step10_11_orthographic_v1"
+}

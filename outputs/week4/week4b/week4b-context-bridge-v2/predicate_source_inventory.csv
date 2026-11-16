@@ -1,0 +1,11 @@
+﻿scope,file,predicate_column,keys,rows
+entity_relations,outputs\week2\extraction_test20_v5_2_authoritative_combined\entity_relations.csv,relation_label,report_id;chunk_id;local_id,394
+event_arguments,outputs\week2\extraction_test20_v5_2_authoritative_combined\event_arguments.csv,role_label,report_id;chunk_id;local_id,953
+entity_relations,outputs\week2\extraction_test20_v5_2_grounding_r1\entity_relations.csv,relation_label,report_id;chunk_id;local_id,380
+event_arguments,outputs\week2\extraction_test20_v5_2_grounding_r1\event_arguments.csv,role_label,report_id;chunk_id;local_id,912
+entity_relations,outputs\week2\extraction_test20_v5_2\entity_relations.csv,relation_label,report_id;chunk_id;local_id,237
+event_arguments,outputs\week2\extraction_test20_v5_2\event_arguments.csv,role_label,report_id;chunk_id;local_id,626
+entity_relations,outputs\week2\extraction_test20_v4_grounding_r1\relation_assertions.csv,relation_label,report_id;chunk_id;local_id,1204
+event_arguments,outputs\week2\extraction_test20_v4_grounding_r1\relation_assertions.csv,relation_label,report_id;chunk_id;local_id,1204
+entity_relations,outputs\week2\extraction_test20_v4\relation_assertions.csv,relation_label,report_id;chunk_id;local_id,809
+event_arguments,outputs\week2\extraction_test20_v4\relation_assertions.csv,relation_label,report_id;chunk_id;local_id,809

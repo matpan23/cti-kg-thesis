@@ -1,0 +1,16 @@
+﻿priority_rank,universe,candidate_group_id,members,member_cosine_min,risk_priority,sample_representative,sample_outliers,reason_to_review
+1,event_arguments,P000001,15,0.368872,HIGH,object replaced,comparison industry sector || arrangement || phase,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+2,event_arguments,P000015,22,0.519935,HIGH,network accessed,communication medium || application layer protocol || communication device,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+3,entity_relations,P000001,8,0.53394,HIGH,owned by,was a colonel in || chief executive officer at || deputy chair of,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+4,entity_relations,P000017,16,0.542905,HIGH,associated exclusively with,is a combination of || is considered to be among || is a sub-group of,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+5,event_arguments,P000022,10,0.548166,HIGH,supporting organizations,political party supports || agent teams || sector focused on,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+6,event_arguments,P000008,17,0.550918,MEDIUM,installed software,package to uninstall || download initiator || cryptominer software,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+7,event_arguments,P000010,28,0.553037,MEDIUM,file used,temporary directory || pivoted on image file || file extensions,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+8,event_arguments,P000004,47,0.554511,MEDIUM,malware used in operation,example banking Trojan || spyware product revealed || monitored surveillanceware family,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+9,event_arguments,P000011,17,0.564156,MEDIUM,execution argument,command shell || function invoked || third execution method,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+10,entity_relations,P000007,20,0.567086,MEDIUM,runs via executable,hosts DLL executable || loads and executes software component || run,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+11,event_arguments,P000007,9,0.574357,MEDIUM,API call,URL displayed || response subject || requests,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+12,event_arguments,P000002,11,0.580022,MEDIUM,accused person,funder || indicted individuals || releaser,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+13,entity_relations,P000010,15,0.58361,MEDIUM,used in targeted attacks against,designed to make victims download and install || participated in intrusion into || suspects campaign targets,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+14,entity_relations,P000002,17,0.587892,MEDIUM,used by,includes technique || is primary tool || 用途,dispersione intra-gruppo elevata; controllare equivalenza e direzione
+15,entity_relations,P000006,9,0.590081,MEDIUM,placed at,lapped || restored || relocated,dispersione intra-gruppo elevata; controllare equivalenza e direzione

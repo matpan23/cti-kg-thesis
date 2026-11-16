@@ -1,0 +1,111 @@
+﻿review_priority,universe,candidate_group_id,proposal_id,predicate_id,predicate_raw,embedding_request_id,label_occurrences_in_neo4j,label_distinct_reports,evidence_samples_available,distinct_sampled_reports
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-ce66cbc9e08a61fb,operation analyzed,EAQ-14583,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-aba39d130cea7adb,operation attributed to,EAQ-14584,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-4212734e8c318312,operation believed,EAQ-14585,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-451279e7bc1715b6,operation checked,EAQ-14586,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-5e5d9540cb4423b3,operation conducted,EAQ-14588,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-88e27d0b6b2c2972,operation conducted by,EAQ-14589,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-5189773409f06248,operation disclosed,EAQ-14594,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-756bc176354abaab,operation discovered,EAQ-14595,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-6c7a1a55178b02bd,operation examined,EAQ-14596,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-9018ea180f240a95,operation facilitated,EAQ-14598,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-7e91b5f53afedcaf,operation found,EAQ-14599,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-331d8f7a4a1cfe9b,operation linked,EAQ-04151,2,2,2,2
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-cccf24f217126b12,operation mentioned,EAQ-14603,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-2e322c454dc34f01,operation named,EAQ-04154,2,2,2,2
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-a03227223ce7a7e0,operation researched,EAQ-14607,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-195a4edf334b1662,operation revealed,EAQ-14608,1,1,1,1
+CRITICAL,event_arguments,P000506,PROP-27bf0a2f17b3e1df839b,EA-4224493b622794c6,operation uncovered,EAQ-14618,1,1,1,1
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-4c7292b29438f9f6,are hosted on,ERQ-01837,2,2,2,2
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-f5d1ad410d35687f,hosted as,ERQ-06931,1,1,1,1
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-5e6f40dff0bd5046,hosted at,ERQ-00587,7,7,2,2
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-9f5fd81c57cf4cc2,hosted by,ERQ-00128,23,13,2,2
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-2a4737c36e731148,hosted in,ERQ-00333,12,8,2,2
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-b1caf536177a9c8a,hosted on,ERQ-00043,61,48,2,2
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-f60c7183604b0396,is hosted at,ERQ-07801,1,1,1,1
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-41d83c771436e776,is hosted in,ERQ-02513,2,1,1,1
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-3dea185dd91a1c41,is hosted on,ERQ-00594,7,7,2,2
+CRITICAL,entity_relations,P000024,PROP-917a65d09ceafb4d4186,ER-1904efc8f6aba0c1,was hosted in,ERQ-12093,1,1,1,1
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-c1212d12066e8bd9,Connect to,ERQ-03291,1,1,1,1
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-65dbfc57a84d020e,attempted to connect to,ERQ-03990,1,1,1,1
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-e87489e37dfed349,connect to,ERQ-00428,9,6,2,2
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-a40b5d2f74e41423,connecting to,ERQ-04768,1,1,1,1
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-fc135c786865202b,connection to,ERQ-04769,1,1,1,1
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-a6cc674e28569fca,connection went to,ERQ-04770,1,1,1,1
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-1ddd86900daba683,to connect to,ERQ-11086,1,1,1,1
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-97b50665a39e24ea,tried to connect to,ERQ-11181,1,1,1,1
+CRITICAL,entity_relations,P000175,PROP-93f4e912b06bb84f2dd4,ER-7d09f39712d0a181,try to connect to,ERQ-11208,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-b3290baf7d1089f6,credential data obtained,EAQ-08384,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-f9986ac77d239fb9,credentials accessed,EAQ-08407,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-453ab8001acd0b65,credentials acquired,EAQ-08408,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-dbad43d4ac8406b6,credentials analysed,EAQ-08409,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-96bb7c919c0f72c1,credentials collected,EAQ-03201,2,2,2,2
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-334b95d7aa99e0ba,credentials gathered,EAQ-08416,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-c7a066469f07038c,credentials gathered for,EAQ-08417,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-2fe85275fc753af9,credentials harvested,EAQ-01402,4,4,2,2
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-cf7fa5a3981b8c36,credentials obtained,EAQ-01981,3,3,2,2
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-25faaad5278b5dd2,credentials obtained for,EAQ-08423,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-308aae5cfee85d23,credentials obtained with,EAQ-08424,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-fd17445aee50e46b,credentials retrieved,EAQ-08429,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-c941adc0b571c47e,retrieved credential data,EAQ-16610,1,1,1,1
+HIGH,event_arguments,P000083,PROP-227ed0fc05e32710f9e0,EA-f0f261d49767864e,retrieved credentials,EAQ-16611,1,1,1,1
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-45c83521fed93c5b,data communicated,EAQ-08545,1,1,1,1
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-35343ca8dc901132,data sent,EAQ-00072,58,40,2,2
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-806ee1075913f3d8,data sent by,EAQ-08621,1,1,1,1
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-d57b5b210eedc02a,data sent out,EAQ-08622,1,1,1,1
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-67c0d68feae84b2c,data sent to,EAQ-00903,6,6,2,2
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-7ccb9f1556b351fd,data transferred,EAQ-08664,1,1,1,1
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-c287bc04cdc94550,data transmitted,EAQ-00674,8,4,2,2
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-8ddf208f1866a9c2,information communicated,EAQ-03757,2,1,1,1
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-c79140159cc39f6b,information sent,EAQ-00239,21,10,2,2
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-a0e2e5074b6abe24,sent data,EAQ-00548,10,8,2,2
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-098d6b01d7223630,sent information,EAQ-02507,3,3,2,2
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-f78b190d202f9f9f,transmitted data,EAQ-04835,2,2,2,2
+HIGH,event_arguments,P000043,PROP-012574bc36792fa6745e,EA-c890fe911a4631a5,transmitted information,EAQ-19220,1,1,1,1
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-a611754934b42c59,embedded shellcode,EAQ-09776,1,1,1,1
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-d15110125bd22f7b,extracted shellcode,EAQ-10531,1,1,1,1
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-4d931189ffecf4a5,loaded shellcode,EAQ-12703,1,1,1,1
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-911331bc697b4ce0,selected shellcode,EAQ-17100,1,1,1,1
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-e1168fc425e9ab9f,shellcode,EAQ-00628,9,9,2,2
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-260b0de964c0f19e,shellcode entry point,EAQ-17358,1,1,1,1
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-aada388644294b93,shellcode used,EAQ-04543,2,2,2,2
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-2e9ec241f8c33e3e,shellcode written,EAQ-17364,1,1,1,1
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-2e2af7e4d77683d2,written shellcode,EAQ-20037,1,1,1,1
+HIGH,event_arguments,P000285,PROP-09a9d586aa194040ccf6,EA-b9171783c01a73c6,连接的ShellCode,EAQ-20237,1,1,1,1
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-5cc29ce40994ad5c,downloaded and launched malware,EAQ-09592,1,1,1,1
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-93bef1c9d0adeda3,downloaded/executed malware,EAQ-09619,1,1,1,1
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-019bf8f4d3328b27,dropped and executed malware,EAQ-09649,1,1,1,1
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-3a8f5d1a4412f09b,malicious executable downloaded and run,EAQ-13056,1,1,1,1
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-901d316d9023be5f,malware deployed and executed,EAQ-13217,1,1,1,1
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-facba3a8d4b98c70,malware downloaded and executed,EAQ-13233,1,1,1,1
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-e3e16d0756cfd14b,malware downloaded and run,EAQ-03954,2,2,2,2
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-33713dd035c527f8,malware dropped and executed,EAQ-13238,1,1,1,1
+HIGH,event_arguments,P000041,PROP-0461b2b5d32b4d459d17,EA-a0880e57993710f2,malware loaded and executed,EAQ-13318,1,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-4f4e4a2ce9db5314,has browser agent strings,ERQ-06448,1,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-69cf3fafa31fcb05,has user agent string,ERQ-06776,1,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-8a0fa05cbb7d2737,includes user-agent,ERQ-07156,1,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-d6a93f004480c4dd,mentions User-Agent,ERQ-08737,1,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-0a6690fe2473cf25,specifies user agent,ERQ-10690,1,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-d3442f7ce10b93f8,used user agent,ERQ-03115,2,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-23c16004f768008e,uses User-Agent,ERQ-11685,1,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-b1e4c386a1069e43,uses unique user-agent,ERQ-01208,4,1,1,1
+HIGH,entity_relations,P000364,PROP-30571bfae8120b764bef,ER-e040f148d12bb668,uses user-agent string,ERQ-11857,1,1,1,1
+HIGH,entity_relations,P000064,PROP-63e17812f656aa87f3d5,ER-9580a9909d017889,functionality implemented in,ERQ-06194,1,1,1,1
+HIGH,entity_relations,P000064,PROP-63e17812f656aa87f3d5,ER-017443fd0b61f034,implemented,ERQ-01457,3,2,2,2
+HIGH,entity_relations,P000064,PROP-63e17812f656aa87f3d5,ER-1d6023084cb0e88f,implemented as,ERQ-07033,1,1,1,1
+HIGH,entity_relations,P000064,PROP-63e17812f656aa87f3d5,ER-9703691c64e1ae42,implemented in,ERQ-00129,23,6,2,2
+HIGH,entity_relations,P000064,PROP-63e17812f656aa87f3d5,ER-e61fb8ea1b53e000,implemented in the form of,ERQ-07035,1,1,1,1
+HIGH,entity_relations,P000064,PROP-63e17812f656aa87f3d5,ER-2e1a5c7730350746,implemented using,ERQ-07036,1,1,1,1
+HIGH,entity_relations,P000064,PROP-63e17812f656aa87f3d5,ER-53b5132c748ad39b,implemented with,ERQ-07038,1,1,1,1
+HIGH,entity_relations,P000064,PROP-63e17812f656aa87f3d5,ER-5703c2bf38ec805b,implemented within,ERQ-07039,1,1,1,1
+MEDIUM,entity_relations,P000006,PROP-29e25fa2770a65223e8b,ER-f1f6265c4a890f83,also called,ERQ-00154,20,14,2,2
+MEDIUM,entity_relations,P000006,PROP-29e25fa2770a65223e8b,ER-11960f858a38db0c,also known as,ERQ-00009,225,91,2,2
+MEDIUM,entity_relations,P000006,PROP-29e25fa2770a65223e8b,ER-a826cbb3f2abd63a,are known as,ERQ-00961,4,1,1,1
+MEDIUM,entity_relations,P000006,PROP-29e25fa2770a65223e8b,ER-a814db60b1b3ece0,is also known as,ERQ-01096,4,3,2,2
+MEDIUM,entity_relations,P000006,PROP-29e25fa2770a65223e8b,ER-448977253453824a,is also known by,ERQ-07506,1,1,1,1
+MEDIUM,entity_relations,P000006,PROP-29e25fa2770a65223e8b,ER-4dca0d07f5d913ea,is commonly referred to as,ERQ-02473,2,1,1,1
+MEDIUM,entity_relations,P000006,PROP-29e25fa2770a65223e8b,ER-9bf5903ca5c7de10,is known as,ERQ-01518,3,3,2,2
+MEDIUM,entity_relations,P000006,PROP-29e25fa2770a65223e8b,ER-7aa30468cd0b810c,known as,ERQ-00270,15,12,2,2
+MEDIUM,event_arguments,P000002,PROP-674260dac00b70a60ed8,EA-951a0e7630ef4453,Target,EAQ-05287,1,1,1,1
+MEDIUM,event_arguments,P000002,PROP-674260dac00b70a60ed8,EA-4359c8878697a217,target,EAQ-00002,2452,549,2,2
+MEDIUM,event_arguments,P000002,PROP-674260dac00b70a60ed8,EA-3185a37b92f0d5e5,ターゲット,EAQ-20050,1,1,1,1

@@ -1,0 +1,44 @@
+{
+  "version": "step11h_v1",
+  "created_utc": "2026-11-10T13:53:42.380595+00:00",
+  "inputs": {
+    "configs\\week4b_step11h_recluster_v1.yaml": "053057bb6d6a42921bf30d6938f1037c878c96e84189dfc5486fe6f0d88f97ea",
+    "outputs\\week4\\week4b\\week4b-semantic-review-v1\\review_members.csv": "e79dab6155018b35c106d800d742416223b60417ef35abb18eb25a837b851a0b",
+    "outputs\\week4\\week4b\\week4b-llm-assisted-review-v2\\llm_member_assessments.csv": "5ed5717776925431b9ca7a46edc01b830c87fd29fced03a875b73dc4f4c8c646",
+    "src/week4b_clustering_candidates.py": "28a932411e42dd724d1c18222e4a558a4c0065b1fa6b60dfbd259c2acbce95e3",
+    "pilot_entity_relations": "44d1c0e841fe0bd256d8b50ea07757b882b13ddcf3ad03c7c70b2928cd99ee22",
+    "pilot_event_arguments": "d9971b67ce5882a8c85fbb33a4ee920794659ea8daad6ed4f15a86ddc979825d"
+  },
+  "config": {
+    "version": "step11h_v1",
+    "seed": 20261108,
+    "pilot_size": 800,
+    "post_split_member_cosines": [
+      0.6,
+      0.7
+    ],
+    "variants": [
+      {
+        "name": "hdbscan_leaf3_pca24",
+        "min_cluster_size": 3,
+        "min_samples": 3,
+        "pca_dims": 24,
+        "min_cosine_centroids": 0.995
+      },
+      {
+        "name": "hdbscan_leaf5_pca32",
+        "min_cluster_size": 5,
+        "min_samples": 5,
+        "pca_dims": 32,
+        "min_cosine_centroids": 0.995
+      }
+    ]
+  },
+  "outputs": {
+    "configuration_comparison.csv": "6e779b1a95a37095f89cdfb280ea4efa073ee9454c210e6404195979d39fcbd2",
+    "sentinel_pair_audit.csv": "ed9c489ff5502ec8e907a9f15032ed96de607f7b08a98cb202e972754607af90",
+    "pilot_assignments_by_configuration.csv": "4c111ae05f4f1279b51839f0e08d68eb2a43276a413ed10ef093dbc85c5c8493",
+    "step11h_results.md": "be047511bc045014a42e80cb289111b3dee5bfbee968f84f0ba3d17969126d5f"
+  },
+  "notes": "label-only diagnostic, not certified provenance or gold; original data immutable"
+}

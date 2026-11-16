@@ -1,0 +1,55 @@
+{
+  "version": "week4b-full-canonicalization-audit-v1",
+  "source_hashes": {
+    "metrics": {
+      "file": "canonicalization_metrics(2).json",
+      "sha256": "b850c639d32a6c7552402ed463bf196b9af1d56b8cff4198ec8bf0fc1d2fb2b1",
+      "bytes": 1771
+    },
+    "cluster": {
+      "file": "cluster_proposal_status(2).csv",
+      "sha256": "bc874ab41c13f38915ad52a49137eed1a780444c5d7e224f880ea383aed88f56",
+      "bytes": 1318846
+    },
+    "qa_held": {
+      "file": "qa_held_subgroups(1).csv",
+      "sha256": "8bab91c733422cc4f42691b437532e1853e20edb2232405682b96b3890075cef",
+      "bytes": 9395
+    },
+    "mapping": {
+      "file": "raw_to_canonical_PROPOSED_NOT_APPROVED(1).csv",
+      "sha256": "7000bcf9355856164ddaeea20a5c7985378eaadf3d7162139e8d52506eb1b038",
+      "bytes": 7053054
+    }
+  },
+  "checks": {
+    "raw_predicates": 33046,
+    "cluster_groups": 1843,
+    "cluster_members_embeddings": 9622,
+    "llm_checkpoint_unique": 1843,
+    "cluster_flag_counts": {
+      "SPLIT_REQUIRED": 1429,
+      "COHESIVE": 372,
+      "UNRESOLVED": 42
+    },
+    "qa_held_subgroups": 41,
+    "qa_held_members": 139,
+    "candidate_merged_subgroups": 1814,
+    "candidate_merge_member_rows": 5336,
+    "candidate_merge_elementary_reductions_before_lexical_overlap": 3522,
+    "unit_count_after_proposals": 29522,
+    "compression_ratio_raw_to_proposed": 1.11936861,
+    "reduction_raw_to_proposed": 3524,
+    "percentage_reduction_raw_to_proposed": 10.663923,
+    "proposed_merges_approved": 0,
+    "raw_vs_embedding_extra_rows_due_to_shared_NFKC_requests": 2,
+    "data_integrity_pass": true,
+    "semantic_equivalence_certified": false
+  },
+  "warnings": [
+    "Il risultato è una compressione PROPOSTA, non la versione canonica semanticamente approvata.",
+    "LLM_VALIDATED indica conformità della risposta ai vincoli formali, non equivalenza semantica dimostrata.",
+    "Il QA per pattern testuali non intercetta tutti gli over-merge: esempi non sospesi individuati nell’audit.",
+    "Conteggi di stato in righe raw possono eccedere i conteggi in richieste embedding di 2 per normalizzazione Unicode NFKC."
+  ]
+}

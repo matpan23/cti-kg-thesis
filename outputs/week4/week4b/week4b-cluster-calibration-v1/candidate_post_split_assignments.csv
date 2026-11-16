@@ -1,0 +1,1045 @@
+﻿universe,candidate_group_id,embedding_request_id,embedding_text,source_embedding_index,member_cosine_threshold,proposed_subcluster_id,is_singleton,original_representative,llm_judgement_to_original_representative,provenance_certified,canonical_merge_authorized
+entity_relations,P000001,ERQ-00008,owned by,7,0.7,entity_relations-P000001-T0700-S001,NO,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-03811,are main shareholders of,3810,0.7,entity_relations-P000001-T0700-S002,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-04493,chief executive officer at,4492,0.7,entity_relations-P000001-T0700-S003,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-05281,deputy chair of,5280,0.7,entity_relations-P000001-T0700-S004,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-06645,has ownership stakes in,6644,0.7,entity_relations-P000001-T0700-S005,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-07985,is owned and controlled by,7984,0.7,entity_relations-P000001-T0700-S001,NO,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-10404,served as head of,10403,0.7,entity_relations-P000001-T0700-S006,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-11969,was a colonel in,11968,0.7,entity_relations-P000001-T0700-S007,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-00008,owned by,7,0.8,entity_relations-P000001-T0800-S001,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-03811,are main shareholders of,3810,0.8,entity_relations-P000001-T0800-S002,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-04493,chief executive officer at,4492,0.8,entity_relations-P000001-T0800-S003,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-05281,deputy chair of,5280,0.8,entity_relations-P000001-T0800-S004,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-06645,has ownership stakes in,6644,0.8,entity_relations-P000001-T0800-S005,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-07985,is owned and controlled by,7984,0.8,entity_relations-P000001-T0800-S006,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-10404,served as head of,10403,0.8,entity_relations-P000001-T0800-S007,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-11969,was a colonel in,11968,0.8,entity_relations-P000001-T0800-S008,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-00008,owned by,7,0.9,entity_relations-P000001-T0900-S001,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-03811,are main shareholders of,3810,0.9,entity_relations-P000001-T0900-S002,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-04493,chief executive officer at,4492,0.9,entity_relations-P000001-T0900-S003,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-05281,deputy chair of,5280,0.9,entity_relations-P000001-T0900-S004,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-06645,has ownership stakes in,6644,0.9,entity_relations-P000001-T0900-S005,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-07985,is owned and controlled by,7984,0.9,entity_relations-P000001-T0900-S006,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-10404,served as head of,10403,0.9,entity_relations-P000001-T0900-S007,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-11969,was a colonel in,11968,0.9,entity_relations-P000001-T0900-S008,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-00008,owned by,7,0.97,entity_relations-P000001-T0970-S001,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-03811,are main shareholders of,3810,0.97,entity_relations-P000001-T0970-S002,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-04493,chief executive officer at,4492,0.97,entity_relations-P000001-T0970-S003,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-05281,deputy chair of,5280,0.97,entity_relations-P000001-T0970-S004,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-06645,has ownership stakes in,6644,0.97,entity_relations-P000001-T0970-S005,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-07985,is owned and controlled by,7984,0.97,entity_relations-P000001-T0970-S006,YES,owned by,EQUIVALENT,NO,NO
+entity_relations,P000001,ERQ-10404,served as head of,10403,0.97,entity_relations-P000001-T0970-S007,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000001,ERQ-11969,was a colonel in,11968,0.97,entity_relations-P000001-T0970-S008,YES,owned by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-00011,used by,10,0.7,entity_relations-P000002-T0700-S001,NO,used by,EQUIVALENT,NO,NO
+entity_relations,P000002,ERQ-00083,Use,82,0.7,entity_relations-P000002-T0700-S002,YES,used by,INVERSE,NO,NO
+entity_relations,P000002,ERQ-00245,用途,244,0.7,entity_relations-P000002-T0700-S003,YES,used by,UNCERTAIN,NO,NO
+entity_relations,P000002,ERQ-00864,is used in,863,0.7,entity_relations-P000002-T0700-S001,NO,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01080,includes technique,1079,0.7,entity_relations-P000002-T0700-S004,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01195,used method,1194,0.7,entity_relations-P000002-T0700-S005,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01247,also used by,1246,0.7,entity_relations-P000002-T0700-S001,NO,used by,EQUIVALENT,NO,NO
+entity_relations,P000002,ERQ-01733,used tool,1732,0.7,entity_relations-P000002-T0700-S006,NO,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-06816,have been known to use,6815,0.7,entity_relations-P000002-T0700-S007,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-06866,have used,6865,0.7,entity_relations-P000002-T0700-S008,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-07152,includes tools,7151,0.7,entity_relations-P000002-T0700-S006,NO,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-08022,is primary tool,8021,0.7,entity_relations-P000002-T0700-S009,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-10740,started using,10739,0.7,entity_relations-P000002-T0700-S010,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11375,used by subset of,11374,0.7,entity_relations-P000002-T0700-S011,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11445,used in country,11444,0.7,entity_relations-P000002-T0700-S012,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11446,used in creating,11445,0.7,entity_relations-P000002-T0700-S013,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11506,used the term,11505,0.7,entity_relations-P000002-T0700-S014,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-00011,used by,10,0.8,entity_relations-P000002-T0800-S001,NO,used by,EQUIVALENT,NO,NO
+entity_relations,P000002,ERQ-00083,Use,82,0.8,entity_relations-P000002-T0800-S002,YES,used by,INVERSE,NO,NO
+entity_relations,P000002,ERQ-00245,用途,244,0.8,entity_relations-P000002-T0800-S003,YES,used by,UNCERTAIN,NO,NO
+entity_relations,P000002,ERQ-00864,is used in,863,0.8,entity_relations-P000002-T0800-S004,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01080,includes technique,1079,0.8,entity_relations-P000002-T0800-S005,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01195,used method,1194,0.8,entity_relations-P000002-T0800-S006,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01247,also used by,1246,0.8,entity_relations-P000002-T0800-S001,NO,used by,EQUIVALENT,NO,NO
+entity_relations,P000002,ERQ-01733,used tool,1732,0.8,entity_relations-P000002-T0800-S007,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-06816,have been known to use,6815,0.8,entity_relations-P000002-T0800-S008,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-06866,have used,6865,0.8,entity_relations-P000002-T0800-S009,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-07152,includes tools,7151,0.8,entity_relations-P000002-T0800-S010,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-08022,is primary tool,8021,0.8,entity_relations-P000002-T0800-S011,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-10740,started using,10739,0.8,entity_relations-P000002-T0800-S012,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11375,used by subset of,11374,0.8,entity_relations-P000002-T0800-S013,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11445,used in country,11444,0.8,entity_relations-P000002-T0800-S014,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11446,used in creating,11445,0.8,entity_relations-P000002-T0800-S015,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11506,used the term,11505,0.8,entity_relations-P000002-T0800-S016,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-00011,used by,10,0.9,entity_relations-P000002-T0900-S001,YES,used by,EQUIVALENT,NO,NO
+entity_relations,P000002,ERQ-00083,Use,82,0.9,entity_relations-P000002-T0900-S002,YES,used by,INVERSE,NO,NO
+entity_relations,P000002,ERQ-00245,用途,244,0.9,entity_relations-P000002-T0900-S003,YES,used by,UNCERTAIN,NO,NO
+entity_relations,P000002,ERQ-00864,is used in,863,0.9,entity_relations-P000002-T0900-S004,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01080,includes technique,1079,0.9,entity_relations-P000002-T0900-S005,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01195,used method,1194,0.9,entity_relations-P000002-T0900-S006,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01247,also used by,1246,0.9,entity_relations-P000002-T0900-S007,YES,used by,EQUIVALENT,NO,NO
+entity_relations,P000002,ERQ-01733,used tool,1732,0.9,entity_relations-P000002-T0900-S008,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-06816,have been known to use,6815,0.9,entity_relations-P000002-T0900-S009,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-06866,have used,6865,0.9,entity_relations-P000002-T0900-S010,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-07152,includes tools,7151,0.9,entity_relations-P000002-T0900-S011,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-08022,is primary tool,8021,0.9,entity_relations-P000002-T0900-S012,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-10740,started using,10739,0.9,entity_relations-P000002-T0900-S013,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11375,used by subset of,11374,0.9,entity_relations-P000002-T0900-S014,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11445,used in country,11444,0.9,entity_relations-P000002-T0900-S015,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11446,used in creating,11445,0.9,entity_relations-P000002-T0900-S016,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11506,used the term,11505,0.9,entity_relations-P000002-T0900-S017,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-00011,used by,10,0.97,entity_relations-P000002-T0970-S001,YES,used by,EQUIVALENT,NO,NO
+entity_relations,P000002,ERQ-00083,Use,82,0.97,entity_relations-P000002-T0970-S002,YES,used by,INVERSE,NO,NO
+entity_relations,P000002,ERQ-00245,用途,244,0.97,entity_relations-P000002-T0970-S003,YES,used by,UNCERTAIN,NO,NO
+entity_relations,P000002,ERQ-00864,is used in,863,0.97,entity_relations-P000002-T0970-S004,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01080,includes technique,1079,0.97,entity_relations-P000002-T0970-S005,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01195,used method,1194,0.97,entity_relations-P000002-T0970-S006,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-01247,also used by,1246,0.97,entity_relations-P000002-T0970-S007,YES,used by,EQUIVALENT,NO,NO
+entity_relations,P000002,ERQ-01733,used tool,1732,0.97,entity_relations-P000002-T0970-S008,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-06816,have been known to use,6815,0.97,entity_relations-P000002-T0970-S009,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-06866,have used,6865,0.97,entity_relations-P000002-T0970-S010,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-07152,includes tools,7151,0.97,entity_relations-P000002-T0970-S011,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-08022,is primary tool,8021,0.97,entity_relations-P000002-T0970-S012,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-10740,started using,10739,0.97,entity_relations-P000002-T0970-S013,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11375,used by subset of,11374,0.97,entity_relations-P000002-T0970-S014,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11445,used in country,11444,0.97,entity_relations-P000002-T0970-S015,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11446,used in creating,11445,0.97,entity_relations-P000002-T0970-S016,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000002,ERQ-11506,used the term,11505,0.97,entity_relations-P000002-T0970-S017,YES,used by,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-00228,dropped to,227,0.7,entity_relations-P000006-T0700-S001,NO,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01016,dropped into,1015,0.7,entity_relations-P000006-T0700-S001,NO,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01276,built into,1275,0.7,entity_relations-P000006-T0700-S002,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01548,lapped,1547,0.7,entity_relations-P000006-T0700-S003,YES,placed at,UNCERTAIN,NO,NO
+entity_relations,P000006,ERQ-09237,placed at,9236,0.7,entity_relations-P000006-T0700-S004,NO,placed at,EQUIVALENT,NO,NO
+entity_relations,P000006,ERQ-09238,placed behind,9237,0.7,entity_relations-P000006-T0700-S004,NO,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-09826,relocated,9825,0.7,entity_relations-P000006-T0700-S005,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-10029,restored,10028,0.7,entity_relations-P000006-T0700-S006,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-12478,wrapped in,12477,0.7,entity_relations-P000006-T0700-S007,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-00228,dropped to,227,0.8,entity_relations-P000006-T0800-S001,NO,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01016,dropped into,1015,0.8,entity_relations-P000006-T0800-S001,NO,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01276,built into,1275,0.8,entity_relations-P000006-T0800-S002,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01548,lapped,1547,0.8,entity_relations-P000006-T0800-S003,YES,placed at,UNCERTAIN,NO,NO
+entity_relations,P000006,ERQ-09237,placed at,9236,0.8,entity_relations-P000006-T0800-S004,YES,placed at,EQUIVALENT,NO,NO
+entity_relations,P000006,ERQ-09238,placed behind,9237,0.8,entity_relations-P000006-T0800-S005,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-09826,relocated,9825,0.8,entity_relations-P000006-T0800-S006,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-10029,restored,10028,0.8,entity_relations-P000006-T0800-S007,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-12478,wrapped in,12477,0.8,entity_relations-P000006-T0800-S008,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-00228,dropped to,227,0.9,entity_relations-P000006-T0900-S001,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01016,dropped into,1015,0.9,entity_relations-P000006-T0900-S002,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01276,built into,1275,0.9,entity_relations-P000006-T0900-S003,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01548,lapped,1547,0.9,entity_relations-P000006-T0900-S004,YES,placed at,UNCERTAIN,NO,NO
+entity_relations,P000006,ERQ-09237,placed at,9236,0.9,entity_relations-P000006-T0900-S005,YES,placed at,EQUIVALENT,NO,NO
+entity_relations,P000006,ERQ-09238,placed behind,9237,0.9,entity_relations-P000006-T0900-S006,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-09826,relocated,9825,0.9,entity_relations-P000006-T0900-S007,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-10029,restored,10028,0.9,entity_relations-P000006-T0900-S008,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-12478,wrapped in,12477,0.9,entity_relations-P000006-T0900-S009,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-00228,dropped to,227,0.97,entity_relations-P000006-T0970-S001,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01016,dropped into,1015,0.97,entity_relations-P000006-T0970-S002,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01276,built into,1275,0.97,entity_relations-P000006-T0970-S003,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-01548,lapped,1547,0.97,entity_relations-P000006-T0970-S004,YES,placed at,UNCERTAIN,NO,NO
+entity_relations,P000006,ERQ-09237,placed at,9236,0.97,entity_relations-P000006-T0970-S005,YES,placed at,EQUIVALENT,NO,NO
+entity_relations,P000006,ERQ-09238,placed behind,9237,0.97,entity_relations-P000006-T0970-S006,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-09826,relocated,9825,0.97,entity_relations-P000006-T0970-S007,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-10029,restored,10028,0.97,entity_relations-P000006-T0970-S008,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000006,ERQ-12478,wrapped in,12477,0.97,entity_relations-P000006-T0970-S009,YES,placed at,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-00257,executed by,256,0.7,entity_relations-P000007-T0700-S001,NO,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-01102,is executed by,1101,0.7,entity_relations-P000007-T0700-S001,NO,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-01730,used to run,1729,0.7,entity_relations-P000007-T0700-S002,NO,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-01756,was executed via,1755,0.7,entity_relations-P000007-T0700-S001,NO,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02887,run,2886,0.7,entity_relations-P000007-T0700-S003,NO,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02890,runs as child of,2889,0.7,entity_relations-P000007-T0700-S004,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02896,runs under,2895,0.7,entity_relations-P000007-T0700-S002,NO,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-03992,attempted to execute,3991,0.7,entity_relations-P000007-T0700-S005,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05831,execute arbitrary code via,5830,0.7,entity_relations-P000007-T0700-S006,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05851,executed unknown script via,5850,0.7,entity_relations-P000007-T0700-S007,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05865,executes from directory,5864,0.7,entity_relations-P000007-T0700-S008,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-06956,hosts DLL executable,6955,0.7,entity_relations-P000007-T0700-S009,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-07699,is dropped to and executed from,7698,0.7,entity_relations-P000007-T0700-S010,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-07738,is executed into,7737,0.7,entity_relations-P000007-T0700-S001,NO,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-08470,loaded and executed inside,8469,0.7,entity_relations-P000007-T0700-S011,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-08492,loads and executes software component,8491,0.7,entity_relations-P000007-T0700-S012,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10160,run from,10159,0.7,entity_relations-P000007-T0700-S003,NO,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10161,run on,10160,0.7,entity_relations-P000007-T0700-S003,NO,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10171,runs as detached background process,10170,0.7,entity_relations-P000007-T0700-S013,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10208,runs via executable,10207,0.7,entity_relations-P000007-T0700-S014,YES,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-00257,executed by,256,0.8,entity_relations-P000007-T0800-S001,NO,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-01102,is executed by,1101,0.8,entity_relations-P000007-T0800-S001,NO,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-01730,used to run,1729,0.8,entity_relations-P000007-T0800-S002,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-01756,was executed via,1755,0.8,entity_relations-P000007-T0800-S003,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02887,run,2886,0.8,entity_relations-P000007-T0800-S004,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02890,runs as child of,2889,0.8,entity_relations-P000007-T0800-S005,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02896,runs under,2895,0.8,entity_relations-P000007-T0800-S006,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-03992,attempted to execute,3991,0.8,entity_relations-P000007-T0800-S007,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05831,execute arbitrary code via,5830,0.8,entity_relations-P000007-T0800-S008,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05851,executed unknown script via,5850,0.8,entity_relations-P000007-T0800-S009,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05865,executes from directory,5864,0.8,entity_relations-P000007-T0800-S010,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-06956,hosts DLL executable,6955,0.8,entity_relations-P000007-T0800-S011,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-07699,is dropped to and executed from,7698,0.8,entity_relations-P000007-T0800-S012,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-07738,is executed into,7737,0.8,entity_relations-P000007-T0800-S013,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-08470,loaded and executed inside,8469,0.8,entity_relations-P000007-T0800-S014,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-08492,loads and executes software component,8491,0.8,entity_relations-P000007-T0800-S015,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10160,run from,10159,0.8,entity_relations-P000007-T0800-S016,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10161,run on,10160,0.8,entity_relations-P000007-T0800-S017,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10171,runs as detached background process,10170,0.8,entity_relations-P000007-T0800-S018,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10208,runs via executable,10207,0.8,entity_relations-P000007-T0800-S019,YES,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-00257,executed by,256,0.9,entity_relations-P000007-T0900-S001,NO,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-01102,is executed by,1101,0.9,entity_relations-P000007-T0900-S001,NO,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-01730,used to run,1729,0.9,entity_relations-P000007-T0900-S002,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-01756,was executed via,1755,0.9,entity_relations-P000007-T0900-S003,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02887,run,2886,0.9,entity_relations-P000007-T0900-S004,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02890,runs as child of,2889,0.9,entity_relations-P000007-T0900-S005,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02896,runs under,2895,0.9,entity_relations-P000007-T0900-S006,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-03992,attempted to execute,3991,0.9,entity_relations-P000007-T0900-S007,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05831,execute arbitrary code via,5830,0.9,entity_relations-P000007-T0900-S008,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05851,executed unknown script via,5850,0.9,entity_relations-P000007-T0900-S009,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05865,executes from directory,5864,0.9,entity_relations-P000007-T0900-S010,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-06956,hosts DLL executable,6955,0.9,entity_relations-P000007-T0900-S011,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-07699,is dropped to and executed from,7698,0.9,entity_relations-P000007-T0900-S012,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-07738,is executed into,7737,0.9,entity_relations-P000007-T0900-S013,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-08470,loaded and executed inside,8469,0.9,entity_relations-P000007-T0900-S014,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-08492,loads and executes software component,8491,0.9,entity_relations-P000007-T0900-S015,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10160,run from,10159,0.9,entity_relations-P000007-T0900-S016,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10161,run on,10160,0.9,entity_relations-P000007-T0900-S017,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10171,runs as detached background process,10170,0.9,entity_relations-P000007-T0900-S018,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10208,runs via executable,10207,0.9,entity_relations-P000007-T0900-S019,YES,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-00257,executed by,256,0.97,entity_relations-P000007-T0970-S001,YES,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-01102,is executed by,1101,0.97,entity_relations-P000007-T0970-S002,YES,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000007,ERQ-01730,used to run,1729,0.97,entity_relations-P000007-T0970-S003,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-01756,was executed via,1755,0.97,entity_relations-P000007-T0970-S004,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02887,run,2886,0.97,entity_relations-P000007-T0970-S005,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02890,runs as child of,2889,0.97,entity_relations-P000007-T0970-S006,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-02896,runs under,2895,0.97,entity_relations-P000007-T0970-S007,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-03992,attempted to execute,3991,0.97,entity_relations-P000007-T0970-S008,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05831,execute arbitrary code via,5830,0.97,entity_relations-P000007-T0970-S009,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05851,executed unknown script via,5850,0.97,entity_relations-P000007-T0970-S010,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-05865,executes from directory,5864,0.97,entity_relations-P000007-T0970-S011,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-06956,hosts DLL executable,6955,0.97,entity_relations-P000007-T0970-S012,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-07699,is dropped to and executed from,7698,0.97,entity_relations-P000007-T0970-S013,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-07738,is executed into,7737,0.97,entity_relations-P000007-T0970-S014,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-08470,loaded and executed inside,8469,0.97,entity_relations-P000007-T0970-S015,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-08492,loads and executes software component,8491,0.97,entity_relations-P000007-T0970-S016,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10160,run from,10159,0.97,entity_relations-P000007-T0970-S017,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10161,run on,10160,0.97,entity_relations-P000007-T0970-S018,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10171,runs as detached background process,10170,0.97,entity_relations-P000007-T0970-S019,YES,runs via executable,DIFFERENT,NO,NO
+entity_relations,P000007,ERQ-10208,runs via executable,10207,0.97,entity_relations-P000007-T0970-S020,YES,runs via executable,EQUIVALENT,NO,NO
+entity_relations,P000010,ERQ-00383,targeted for spyware injection on website,382,0.7,entity_relations-P000010-T0700-S001,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-00618,target of attacks,617,0.7,entity_relations-P000010-T0700-S002,NO,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-01194,used in targeted attacks against,1193,0.7,entity_relations-P000010-T0700-S002,NO,used in targeted attacks against,EQUIVALENT,NO,NO
+entity_relations,P000010,ERQ-02751,participated in intrusion into,2750,0.7,entity_relations-P000010-T0700-S003,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-02999,suspects campaign targets,2998,0.7,entity_relations-P000010-T0700-S004,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04071,aware of attempted attacks on,4070,0.7,entity_relations-P000010-T0700-S005,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04114,began investigating attacks on,4113,0.7,entity_relations-P000010-T0700-S006,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04692,conducted hacking activities against,4691,0.7,entity_relations-P000010-T0700-S007,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-05313,designed to make victims download and install,5312,0.7,entity_relations-P000010-T0700-S008,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06167,found evidence of attacks from,6166,0.7,entity_relations-P000010-T0700-S009,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06294,had been affected by a malware operation that targeted visitors of,6293,0.7,entity_relations-P000010-T0700-S010,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06455,has carried out intrusions against,6454,0.7,entity_relations-P000010-T0700-S011,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-07554,is behind cyberattacks targeting,7553,0.7,entity_relations-P000010-T0700-S012,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-10843,successful 2010 attack against,10842,0.7,entity_relations-P000010-T0700-S013,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-10980,targeted by malware for,10979,0.7,entity_relations-P000010-T0700-S014,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-00383,targeted for spyware injection on website,382,0.8,entity_relations-P000010-T0800-S001,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-00618,target of attacks,617,0.8,entity_relations-P000010-T0800-S002,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-01194,used in targeted attacks against,1193,0.8,entity_relations-P000010-T0800-S003,YES,used in targeted attacks against,EQUIVALENT,NO,NO
+entity_relations,P000010,ERQ-02751,participated in intrusion into,2750,0.8,entity_relations-P000010-T0800-S004,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-02999,suspects campaign targets,2998,0.8,entity_relations-P000010-T0800-S005,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04071,aware of attempted attacks on,4070,0.8,entity_relations-P000010-T0800-S006,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04114,began investigating attacks on,4113,0.8,entity_relations-P000010-T0800-S007,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04692,conducted hacking activities against,4691,0.8,entity_relations-P000010-T0800-S008,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-05313,designed to make victims download and install,5312,0.8,entity_relations-P000010-T0800-S009,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06167,found evidence of attacks from,6166,0.8,entity_relations-P000010-T0800-S010,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06294,had been affected by a malware operation that targeted visitors of,6293,0.8,entity_relations-P000010-T0800-S011,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06455,has carried out intrusions against,6454,0.8,entity_relations-P000010-T0800-S012,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-07554,is behind cyberattacks targeting,7553,0.8,entity_relations-P000010-T0800-S013,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-10843,successful 2010 attack against,10842,0.8,entity_relations-P000010-T0800-S014,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-10980,targeted by malware for,10979,0.8,entity_relations-P000010-T0800-S015,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-00383,targeted for spyware injection on website,382,0.9,entity_relations-P000010-T0900-S001,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-00618,target of attacks,617,0.9,entity_relations-P000010-T0900-S002,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-01194,used in targeted attacks against,1193,0.9,entity_relations-P000010-T0900-S003,YES,used in targeted attacks against,EQUIVALENT,NO,NO
+entity_relations,P000010,ERQ-02751,participated in intrusion into,2750,0.9,entity_relations-P000010-T0900-S004,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-02999,suspects campaign targets,2998,0.9,entity_relations-P000010-T0900-S005,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04071,aware of attempted attacks on,4070,0.9,entity_relations-P000010-T0900-S006,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04114,began investigating attacks on,4113,0.9,entity_relations-P000010-T0900-S007,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04692,conducted hacking activities against,4691,0.9,entity_relations-P000010-T0900-S008,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-05313,designed to make victims download and install,5312,0.9,entity_relations-P000010-T0900-S009,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06167,found evidence of attacks from,6166,0.9,entity_relations-P000010-T0900-S010,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06294,had been affected by a malware operation that targeted visitors of,6293,0.9,entity_relations-P000010-T0900-S011,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06455,has carried out intrusions against,6454,0.9,entity_relations-P000010-T0900-S012,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-07554,is behind cyberattacks targeting,7553,0.9,entity_relations-P000010-T0900-S013,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-10843,successful 2010 attack against,10842,0.9,entity_relations-P000010-T0900-S014,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-10980,targeted by malware for,10979,0.9,entity_relations-P000010-T0900-S015,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-00383,targeted for spyware injection on website,382,0.97,entity_relations-P000010-T0970-S001,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-00618,target of attacks,617,0.97,entity_relations-P000010-T0970-S002,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-01194,used in targeted attacks against,1193,0.97,entity_relations-P000010-T0970-S003,YES,used in targeted attacks against,EQUIVALENT,NO,NO
+entity_relations,P000010,ERQ-02751,participated in intrusion into,2750,0.97,entity_relations-P000010-T0970-S004,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-02999,suspects campaign targets,2998,0.97,entity_relations-P000010-T0970-S005,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04071,aware of attempted attacks on,4070,0.97,entity_relations-P000010-T0970-S006,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04114,began investigating attacks on,4113,0.97,entity_relations-P000010-T0970-S007,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-04692,conducted hacking activities against,4691,0.97,entity_relations-P000010-T0970-S008,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-05313,designed to make victims download and install,5312,0.97,entity_relations-P000010-T0970-S009,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06167,found evidence of attacks from,6166,0.97,entity_relations-P000010-T0970-S010,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06294,had been affected by a malware operation that targeted visitors of,6293,0.97,entity_relations-P000010-T0970-S011,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-06455,has carried out intrusions against,6454,0.97,entity_relations-P000010-T0970-S012,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-07554,is behind cyberattacks targeting,7553,0.97,entity_relations-P000010-T0970-S013,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-10843,successful 2010 attack against,10842,0.97,entity_relations-P000010-T0970-S014,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000010,ERQ-10980,targeted by malware for,10979,0.97,entity_relations-P000010-T0970-S015,YES,used in targeted attacks against,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-01331,correlated to,1330,0.7,entity_relations-P000017-T0700-S001,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-01830,are affiliated with,1829,0.7,entity_relations-P000017-T0700-S002,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-02451,is a combination of,2450,0.7,entity_relations-P000017-T0700-S003,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03266,Associated with C2,3265,0.7,entity_relations-P000017-T0700-S004,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03552,adjacent to,3551,0.7,entity_relations-P000017-T0700-S005,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03600,align with,3599,0.7,entity_relations-P000017-T0700-S006,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03925,associated exclusively with,3924,0.7,entity_relations-P000017-T0700-S007,NO,associated exclusively with,EQUIVALENT,NO,NO
+entity_relations,P000017,ERQ-06512,has direct ties to,6511,0.7,entity_relations-P000017-T0700-S008,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-06750,has tangential relationship to,6749,0.7,entity_relations-P000017-T0700-S009,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-06807,have a direct relationship with,6806,0.7,entity_relations-P000017-T0700-S010,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07465,is a sub-group of,7464,0.7,entity_relations-P000017-T0700-S011,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07556,is believed to be the group associated with,7555,0.7,entity_relations-P000017-T0700-S012,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07626,is connected with,7625,0.7,entity_relations-P000017-T0700-S013,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07628,is considered to be among,7627,0.7,entity_relations-P000017-T0700-S014,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-08673,may be associated with,8672,0.7,entity_relations-P000017-T0700-S007,NO,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-11246,unrelated to,11245,0.7,entity_relations-P000017-T0700-S015,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-01331,correlated to,1330,0.8,entity_relations-P000017-T0800-S001,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-01830,are affiliated with,1829,0.8,entity_relations-P000017-T0800-S002,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-02451,is a combination of,2450,0.8,entity_relations-P000017-T0800-S003,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03266,Associated with C2,3265,0.8,entity_relations-P000017-T0800-S004,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03552,adjacent to,3551,0.8,entity_relations-P000017-T0800-S005,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03600,align with,3599,0.8,entity_relations-P000017-T0800-S006,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03925,associated exclusively with,3924,0.8,entity_relations-P000017-T0800-S007,YES,associated exclusively with,EQUIVALENT,NO,NO
+entity_relations,P000017,ERQ-06512,has direct ties to,6511,0.8,entity_relations-P000017-T0800-S008,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-06750,has tangential relationship to,6749,0.8,entity_relations-P000017-T0800-S009,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-06807,have a direct relationship with,6806,0.8,entity_relations-P000017-T0800-S010,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07465,is a sub-group of,7464,0.8,entity_relations-P000017-T0800-S011,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07556,is believed to be the group associated with,7555,0.8,entity_relations-P000017-T0800-S012,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07626,is connected with,7625,0.8,entity_relations-P000017-T0800-S013,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07628,is considered to be among,7627,0.8,entity_relations-P000017-T0800-S014,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-08673,may be associated with,8672,0.8,entity_relations-P000017-T0800-S015,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-11246,unrelated to,11245,0.8,entity_relations-P000017-T0800-S016,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-01331,correlated to,1330,0.9,entity_relations-P000017-T0900-S001,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-01830,are affiliated with,1829,0.9,entity_relations-P000017-T0900-S002,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-02451,is a combination of,2450,0.9,entity_relations-P000017-T0900-S003,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03266,Associated with C2,3265,0.9,entity_relations-P000017-T0900-S004,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03552,adjacent to,3551,0.9,entity_relations-P000017-T0900-S005,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03600,align with,3599,0.9,entity_relations-P000017-T0900-S006,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03925,associated exclusively with,3924,0.9,entity_relations-P000017-T0900-S007,YES,associated exclusively with,EQUIVALENT,NO,NO
+entity_relations,P000017,ERQ-06512,has direct ties to,6511,0.9,entity_relations-P000017-T0900-S008,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-06750,has tangential relationship to,6749,0.9,entity_relations-P000017-T0900-S009,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-06807,have a direct relationship with,6806,0.9,entity_relations-P000017-T0900-S010,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07465,is a sub-group of,7464,0.9,entity_relations-P000017-T0900-S011,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07556,is believed to be the group associated with,7555,0.9,entity_relations-P000017-T0900-S012,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07626,is connected with,7625,0.9,entity_relations-P000017-T0900-S013,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07628,is considered to be among,7627,0.9,entity_relations-P000017-T0900-S014,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-08673,may be associated with,8672,0.9,entity_relations-P000017-T0900-S015,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-11246,unrelated to,11245,0.9,entity_relations-P000017-T0900-S016,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-01331,correlated to,1330,0.97,entity_relations-P000017-T0970-S001,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-01830,are affiliated with,1829,0.97,entity_relations-P000017-T0970-S002,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-02451,is a combination of,2450,0.97,entity_relations-P000017-T0970-S003,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03266,Associated with C2,3265,0.97,entity_relations-P000017-T0970-S004,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03552,adjacent to,3551,0.97,entity_relations-P000017-T0970-S005,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03600,align with,3599,0.97,entity_relations-P000017-T0970-S006,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-03925,associated exclusively with,3924,0.97,entity_relations-P000017-T0970-S007,YES,associated exclusively with,EQUIVALENT,NO,NO
+entity_relations,P000017,ERQ-06512,has direct ties to,6511,0.97,entity_relations-P000017-T0970-S008,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-06750,has tangential relationship to,6749,0.97,entity_relations-P000017-T0970-S009,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-06807,have a direct relationship with,6806,0.97,entity_relations-P000017-T0970-S010,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07465,is a sub-group of,7464,0.97,entity_relations-P000017-T0970-S011,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07556,is believed to be the group associated with,7555,0.97,entity_relations-P000017-T0970-S012,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07626,is connected with,7625,0.97,entity_relations-P000017-T0970-S013,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-07628,is considered to be among,7627,0.97,entity_relations-P000017-T0970-S014,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-08673,may be associated with,8672,0.97,entity_relations-P000017-T0970-S015,YES,associated exclusively with,DIFFERENT,NO,NO
+entity_relations,P000017,ERQ-11246,unrelated to,11245,0.97,entity_relations-P000017-T0970-S016,YES,associated exclusively with,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-00010,subject,9,0.7,event_arguments-P000001-T0700-S001,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-00637,time period,636,0.7,event_arguments-P000001-T0700-S002,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-02067,dropped object,2066,0.7,event_arguments-P000001-T0700-S003,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-06211,arrangement,6210,0.7,event_arguments-P000001-T0700-S004,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-07672,comparison industry sector,7671,0.7,event_arguments-P000001-T0700-S005,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-07674,comparison nation,7673,0.7,event_arguments-P000001-T0700-S006,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14260,object found,14259,0.7,event_arguments-P000001-T0700-S007,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14301,object of creation,14300,0.7,event_arguments-P000001-T0700-S008,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14321,object of experience,14320,0.7,event_arguments-P000001-T0700-S009,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14349,object of reproduction,14348,0.7,event_arguments-P000001-T0700-S010,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14351,object of research,14350,0.7,event_arguments-P000001-T0700-S011,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14379,object replaced,14378,0.7,event_arguments-P000001-T0700-S012,NO,object replaced,EQUIVALENT,NO,NO
+event_arguments,P000001,EAQ-14385,object saved,14384,0.7,event_arguments-P000001-T0700-S012,NO,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-15114,perspective of,15113,0.7,event_arguments-P000001-T0700-S013,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-15118,phase,15117,0.7,event_arguments-P000001-T0700-S014,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-00010,subject,9,0.8,event_arguments-P000001-T0800-S001,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-00637,time period,636,0.8,event_arguments-P000001-T0800-S002,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-02067,dropped object,2066,0.8,event_arguments-P000001-T0800-S003,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-06211,arrangement,6210,0.8,event_arguments-P000001-T0800-S004,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-07672,comparison industry sector,7671,0.8,event_arguments-P000001-T0800-S005,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-07674,comparison nation,7673,0.8,event_arguments-P000001-T0800-S006,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14260,object found,14259,0.8,event_arguments-P000001-T0800-S007,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14301,object of creation,14300,0.8,event_arguments-P000001-T0800-S008,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14321,object of experience,14320,0.8,event_arguments-P000001-T0800-S009,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14349,object of reproduction,14348,0.8,event_arguments-P000001-T0800-S010,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14351,object of research,14350,0.8,event_arguments-P000001-T0800-S011,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14379,object replaced,14378,0.8,event_arguments-P000001-T0800-S012,YES,object replaced,EQUIVALENT,NO,NO
+event_arguments,P000001,EAQ-14385,object saved,14384,0.8,event_arguments-P000001-T0800-S013,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-15114,perspective of,15113,0.8,event_arguments-P000001-T0800-S014,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-15118,phase,15117,0.8,event_arguments-P000001-T0800-S015,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-00010,subject,9,0.9,event_arguments-P000001-T0900-S001,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-00637,time period,636,0.9,event_arguments-P000001-T0900-S002,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-02067,dropped object,2066,0.9,event_arguments-P000001-T0900-S003,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-06211,arrangement,6210,0.9,event_arguments-P000001-T0900-S004,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-07672,comparison industry sector,7671,0.9,event_arguments-P000001-T0900-S005,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-07674,comparison nation,7673,0.9,event_arguments-P000001-T0900-S006,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14260,object found,14259,0.9,event_arguments-P000001-T0900-S007,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14301,object of creation,14300,0.9,event_arguments-P000001-T0900-S008,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14321,object of experience,14320,0.9,event_arguments-P000001-T0900-S009,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14349,object of reproduction,14348,0.9,event_arguments-P000001-T0900-S010,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14351,object of research,14350,0.9,event_arguments-P000001-T0900-S011,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14379,object replaced,14378,0.9,event_arguments-P000001-T0900-S012,YES,object replaced,EQUIVALENT,NO,NO
+event_arguments,P000001,EAQ-14385,object saved,14384,0.9,event_arguments-P000001-T0900-S013,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-15114,perspective of,15113,0.9,event_arguments-P000001-T0900-S014,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-15118,phase,15117,0.9,event_arguments-P000001-T0900-S015,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-00010,subject,9,0.97,event_arguments-P000001-T0970-S001,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-00637,time period,636,0.97,event_arguments-P000001-T0970-S002,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-02067,dropped object,2066,0.97,event_arguments-P000001-T0970-S003,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-06211,arrangement,6210,0.97,event_arguments-P000001-T0970-S004,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-07672,comparison industry sector,7671,0.97,event_arguments-P000001-T0970-S005,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-07674,comparison nation,7673,0.97,event_arguments-P000001-T0970-S006,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14260,object found,14259,0.97,event_arguments-P000001-T0970-S007,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14301,object of creation,14300,0.97,event_arguments-P000001-T0970-S008,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14321,object of experience,14320,0.97,event_arguments-P000001-T0970-S009,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14349,object of reproduction,14348,0.97,event_arguments-P000001-T0970-S010,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14351,object of research,14350,0.97,event_arguments-P000001-T0970-S011,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-14379,object replaced,14378,0.97,event_arguments-P000001-T0970-S012,YES,object replaced,EQUIVALENT,NO,NO
+event_arguments,P000001,EAQ-14385,object saved,14384,0.97,event_arguments-P000001-T0970-S013,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-15114,perspective of,15113,0.97,event_arguments-P000001-T0970-S014,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000001,EAQ-15118,phase,15117,0.97,event_arguments-P000001-T0970-S015,YES,object replaced,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00049,reporter,48,0.7,event_arguments-P000002-T0700-S001,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00194,arrested person,193,0.7,event_arguments-P000002-T0700-S002,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00583,employee,582,0.7,event_arguments-P000002-T0700-S003,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01104,defender,1103,0.7,event_arguments-P000002-T0700-S004,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01236,releaser,1235,0.7,event_arguments-P000002-T0700-S005,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01378,complainant,1377,0.7,event_arguments-P000002-T0700-S006,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-02209,indicted individuals,2208,0.7,event_arguments-P000002-T0700-S007,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-02765,accused person,2764,0.7,event_arguments-P000002-T0700-S008,NO,accused person,EQUIVALENT,NO,NO
+event_arguments,P000002,EAQ-05528,accused group,5527,0.7,event_arguments-P000002-T0700-S008,NO,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-11247,funder,11246,0.7,event_arguments-P000002-T0700-S009,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-19224,traveler,19223,0.7,event_arguments-P000002-T0700-S010,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00049,reporter,48,0.8,event_arguments-P000002-T0800-S001,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00194,arrested person,193,0.8,event_arguments-P000002-T0800-S002,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00583,employee,582,0.8,event_arguments-P000002-T0800-S003,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01104,defender,1103,0.8,event_arguments-P000002-T0800-S004,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01236,releaser,1235,0.8,event_arguments-P000002-T0800-S005,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01378,complainant,1377,0.8,event_arguments-P000002-T0800-S006,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-02209,indicted individuals,2208,0.8,event_arguments-P000002-T0800-S007,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-02765,accused person,2764,0.8,event_arguments-P000002-T0800-S008,YES,accused person,EQUIVALENT,NO,NO
+event_arguments,P000002,EAQ-05528,accused group,5527,0.8,event_arguments-P000002-T0800-S009,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-11247,funder,11246,0.8,event_arguments-P000002-T0800-S010,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-19224,traveler,19223,0.8,event_arguments-P000002-T0800-S011,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00049,reporter,48,0.9,event_arguments-P000002-T0900-S001,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00194,arrested person,193,0.9,event_arguments-P000002-T0900-S002,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00583,employee,582,0.9,event_arguments-P000002-T0900-S003,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01104,defender,1103,0.9,event_arguments-P000002-T0900-S004,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01236,releaser,1235,0.9,event_arguments-P000002-T0900-S005,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01378,complainant,1377,0.9,event_arguments-P000002-T0900-S006,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-02209,indicted individuals,2208,0.9,event_arguments-P000002-T0900-S007,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-02765,accused person,2764,0.9,event_arguments-P000002-T0900-S008,YES,accused person,EQUIVALENT,NO,NO
+event_arguments,P000002,EAQ-05528,accused group,5527,0.9,event_arguments-P000002-T0900-S009,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-11247,funder,11246,0.9,event_arguments-P000002-T0900-S010,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-19224,traveler,19223,0.9,event_arguments-P000002-T0900-S011,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00049,reporter,48,0.97,event_arguments-P000002-T0970-S001,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00194,arrested person,193,0.97,event_arguments-P000002-T0970-S002,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-00583,employee,582,0.97,event_arguments-P000002-T0970-S003,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01104,defender,1103,0.97,event_arguments-P000002-T0970-S004,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01236,releaser,1235,0.97,event_arguments-P000002-T0970-S005,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-01378,complainant,1377,0.97,event_arguments-P000002-T0970-S006,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-02209,indicted individuals,2208,0.97,event_arguments-P000002-T0970-S007,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-02765,accused person,2764,0.97,event_arguments-P000002-T0970-S008,YES,accused person,EQUIVALENT,NO,NO
+event_arguments,P000002,EAQ-05528,accused group,5527,0.97,event_arguments-P000002-T0970-S009,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-11247,funder,11246,0.97,event_arguments-P000002-T0970-S010,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000002,EAQ-19224,traveler,19223,0.97,event_arguments-P000002-T0970-S011,YES,accused person,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-00083,malware component,82,0.7,event_arguments-P000004-T0700-S001,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-00210,delivered malware,209,0.7,event_arguments-P000004-T0700-S002,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-01598,monitored surveillanceware family,1597,0.7,event_arguments-P000004-T0700-S003,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-01791,Trojan program used,1790,0.7,event_arguments-P000004-T0700-S004,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03925,malicious code URL,3924,0.7,event_arguments-P000004-T0700-S005,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03960,malware family discovered,3959,0.7,event_arguments-P000004-T0700-S006,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03985,malware used in operation,3984,0.7,event_arguments-P000004-T0700-S007,NO,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-04302,propagated malware,4301,0.7,event_arguments-P000004-T0700-S008,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-04870,uploaded malware,4869,0.7,event_arguments-P000004-T0700-S009,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-05791,additional malware downloaded,5790,0.7,event_arguments-P000004-T0700-S010,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-08296,created and used malware,8295,0.7,event_arguments-P000004-T0700-S011,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-08949,deployed malware variant,8948,0.7,event_arguments-P000004-T0700-S002,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-09768,embedded malware format,9767,0.7,event_arguments-P000004-T0700-S012,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-10127,example banking Trojan,10126,0.7,event_arguments-P000004-T0700-S013,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-10230,executed malware file,10229,0.7,event_arguments-P000004-T0700-S014,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13000,malicious URL loaded,12999,0.7,event_arguments-P000004-T0700-S015,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13027,malicious code file created and executed,13026,0.7,event_arguments-P000004-T0700-S005,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13032,malicious code trigger,13031,0.7,event_arguments-P000004-T0700-S005,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13106,malicious scripts loaded,13105,0.7,event_arguments-P000004-T0700-S015,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13109,malicious software installed,13108,0.7,event_arguments-P000004-T0700-S016,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13128,malware agent disclosed,13127,0.7,event_arguments-P000004-T0700-S017,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13141,malware attempting open,13140,0.7,event_arguments-P000004-T0700-S018,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13146,malware beaconing,13145,0.7,event_arguments-P000004-T0700-S019,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13147,malware behavior,13146,0.7,event_arguments-P000004-T0700-S020,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13161,malware capability running,13160,0.7,event_arguments-P000004-T0700-S021,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13179,malware component dropped,13178,0.7,event_arguments-P000004-T0700-S001,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13196,malware copied and executed,13195,0.7,event_arguments-P000004-T0700-S014,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13242,malware emulating,13241,0.7,event_arguments-P000004-T0700-S022,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13251,malware executables,13250,0.7,event_arguments-P000004-T0700-S014,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13252,malware executed in-memory,13251,0.7,event_arguments-P000004-T0700-S014,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13253,malware executing commands,13252,0.7,event_arguments-P000004-T0700-S014,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13306,malware infection,13305,0.7,event_arguments-P000004-T0700-S023,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13311,malware involved in attack,13310,0.7,event_arguments-P000004-T0700-S007,NO,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-13314,malware launcher,13313,0.7,event_arguments-P000004-T0700-S024,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13316,malware leveraging protocol,13315,0.7,event_arguments-P000004-T0700-S025,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13323,malware loading plugin,13322,0.7,event_arguments-P000004-T0700-S026,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13329,malware name in alert,13328,0.7,event_arguments-P000004-T0700-S027,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13470,malware used in disruption,13469,0.7,event_arguments-P000004-T0700-S007,NO,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-13494,malware variants collected during,13493,0.7,event_arguments-P000004-T0700-S028,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-15296,possible used malware,15295,0.7,event_arguments-P000004-T0700-S011,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-16219,released malware file,16218,0.7,event_arguments-P000004-T0700-S009,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17001,security company revealing malware,17000,0.7,event_arguments-P000004-T0700-S017,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17869,spyware deployed,17868,0.7,event_arguments-P000004-T0700-S029,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17874,spyware product revealed,17873,0.7,event_arguments-P000004-T0700-S030,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17880,spyware used for infection,17879,0.7,event_arguments-P000004-T0700-S029,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-18061,subject malware sample,18060,0.7,event_arguments-P000004-T0700-S031,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-19277,trojanized file,19276,0.7,event_arguments-P000004-T0700-S004,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-00083,malware component,82,0.8,event_arguments-P000004-T0800-S001,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-00210,delivered malware,209,0.8,event_arguments-P000004-T0800-S002,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-01598,monitored surveillanceware family,1597,0.8,event_arguments-P000004-T0800-S003,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-01791,Trojan program used,1790,0.8,event_arguments-P000004-T0800-S004,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03925,malicious code URL,3924,0.8,event_arguments-P000004-T0800-S005,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03960,malware family discovered,3959,0.8,event_arguments-P000004-T0800-S006,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03985,malware used in operation,3984,0.8,event_arguments-P000004-T0800-S007,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-04302,propagated malware,4301,0.8,event_arguments-P000004-T0800-S008,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-04870,uploaded malware,4869,0.8,event_arguments-P000004-T0800-S009,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-05791,additional malware downloaded,5790,0.8,event_arguments-P000004-T0800-S010,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-08296,created and used malware,8295,0.8,event_arguments-P000004-T0800-S011,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-08949,deployed malware variant,8948,0.8,event_arguments-P000004-T0800-S012,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-09768,embedded malware format,9767,0.8,event_arguments-P000004-T0800-S013,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-10127,example banking Trojan,10126,0.8,event_arguments-P000004-T0800-S014,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-10230,executed malware file,10229,0.8,event_arguments-P000004-T0800-S015,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13000,malicious URL loaded,12999,0.8,event_arguments-P000004-T0800-S016,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13027,malicious code file created and executed,13026,0.8,event_arguments-P000004-T0800-S017,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13032,malicious code trigger,13031,0.8,event_arguments-P000004-T0800-S018,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13106,malicious scripts loaded,13105,0.8,event_arguments-P000004-T0800-S016,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13109,malicious software installed,13108,0.8,event_arguments-P000004-T0800-S019,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13128,malware agent disclosed,13127,0.8,event_arguments-P000004-T0800-S020,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13141,malware attempting open,13140,0.8,event_arguments-P000004-T0800-S021,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13146,malware beaconing,13145,0.8,event_arguments-P000004-T0800-S022,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13147,malware behavior,13146,0.8,event_arguments-P000004-T0800-S023,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13161,malware capability running,13160,0.8,event_arguments-P000004-T0800-S024,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13179,malware component dropped,13178,0.8,event_arguments-P000004-T0800-S001,NO,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13196,malware copied and executed,13195,0.8,event_arguments-P000004-T0800-S025,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13242,malware emulating,13241,0.8,event_arguments-P000004-T0800-S026,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13251,malware executables,13250,0.8,event_arguments-P000004-T0800-S027,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13252,malware executed in-memory,13251,0.8,event_arguments-P000004-T0800-S028,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13253,malware executing commands,13252,0.8,event_arguments-P000004-T0800-S029,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13306,malware infection,13305,0.8,event_arguments-P000004-T0800-S030,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13311,malware involved in attack,13310,0.8,event_arguments-P000004-T0800-S031,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-13314,malware launcher,13313,0.8,event_arguments-P000004-T0800-S032,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13316,malware leveraging protocol,13315,0.8,event_arguments-P000004-T0800-S033,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13323,malware loading plugin,13322,0.8,event_arguments-P000004-T0800-S034,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13329,malware name in alert,13328,0.8,event_arguments-P000004-T0800-S035,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13470,malware used in disruption,13469,0.8,event_arguments-P000004-T0800-S036,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-13494,malware variants collected during,13493,0.8,event_arguments-P000004-T0800-S037,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-15296,possible used malware,15295,0.8,event_arguments-P000004-T0800-S038,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-16219,released malware file,16218,0.8,event_arguments-P000004-T0800-S039,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17001,security company revealing malware,17000,0.8,event_arguments-P000004-T0800-S040,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17869,spyware deployed,17868,0.8,event_arguments-P000004-T0800-S041,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17874,spyware product revealed,17873,0.8,event_arguments-P000004-T0800-S042,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17880,spyware used for infection,17879,0.8,event_arguments-P000004-T0800-S043,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-18061,subject malware sample,18060,0.8,event_arguments-P000004-T0800-S044,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-19277,trojanized file,19276,0.8,event_arguments-P000004-T0800-S045,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-00083,malware component,82,0.9,event_arguments-P000004-T0900-S001,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-00210,delivered malware,209,0.9,event_arguments-P000004-T0900-S002,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-01598,monitored surveillanceware family,1597,0.9,event_arguments-P000004-T0900-S003,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-01791,Trojan program used,1790,0.9,event_arguments-P000004-T0900-S004,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03925,malicious code URL,3924,0.9,event_arguments-P000004-T0900-S005,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03960,malware family discovered,3959,0.9,event_arguments-P000004-T0900-S006,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03985,malware used in operation,3984,0.9,event_arguments-P000004-T0900-S007,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-04302,propagated malware,4301,0.9,event_arguments-P000004-T0900-S008,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-04870,uploaded malware,4869,0.9,event_arguments-P000004-T0900-S009,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-05791,additional malware downloaded,5790,0.9,event_arguments-P000004-T0900-S010,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-08296,created and used malware,8295,0.9,event_arguments-P000004-T0900-S011,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-08949,deployed malware variant,8948,0.9,event_arguments-P000004-T0900-S012,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-09768,embedded malware format,9767,0.9,event_arguments-P000004-T0900-S013,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-10127,example banking Trojan,10126,0.9,event_arguments-P000004-T0900-S014,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-10230,executed malware file,10229,0.9,event_arguments-P000004-T0900-S015,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13000,malicious URL loaded,12999,0.9,event_arguments-P000004-T0900-S016,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13027,malicious code file created and executed,13026,0.9,event_arguments-P000004-T0900-S017,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13032,malicious code trigger,13031,0.9,event_arguments-P000004-T0900-S018,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13106,malicious scripts loaded,13105,0.9,event_arguments-P000004-T0900-S019,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13109,malicious software installed,13108,0.9,event_arguments-P000004-T0900-S020,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13128,malware agent disclosed,13127,0.9,event_arguments-P000004-T0900-S021,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13141,malware attempting open,13140,0.9,event_arguments-P000004-T0900-S022,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13146,malware beaconing,13145,0.9,event_arguments-P000004-T0900-S023,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13147,malware behavior,13146,0.9,event_arguments-P000004-T0900-S024,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13161,malware capability running,13160,0.9,event_arguments-P000004-T0900-S025,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13179,malware component dropped,13178,0.9,event_arguments-P000004-T0900-S026,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13196,malware copied and executed,13195,0.9,event_arguments-P000004-T0900-S027,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13242,malware emulating,13241,0.9,event_arguments-P000004-T0900-S028,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13251,malware executables,13250,0.9,event_arguments-P000004-T0900-S029,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13252,malware executed in-memory,13251,0.9,event_arguments-P000004-T0900-S030,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13253,malware executing commands,13252,0.9,event_arguments-P000004-T0900-S031,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13306,malware infection,13305,0.9,event_arguments-P000004-T0900-S032,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13311,malware involved in attack,13310,0.9,event_arguments-P000004-T0900-S033,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-13314,malware launcher,13313,0.9,event_arguments-P000004-T0900-S034,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13316,malware leveraging protocol,13315,0.9,event_arguments-P000004-T0900-S035,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13323,malware loading plugin,13322,0.9,event_arguments-P000004-T0900-S036,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13329,malware name in alert,13328,0.9,event_arguments-P000004-T0900-S037,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13470,malware used in disruption,13469,0.9,event_arguments-P000004-T0900-S038,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-13494,malware variants collected during,13493,0.9,event_arguments-P000004-T0900-S039,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-15296,possible used malware,15295,0.9,event_arguments-P000004-T0900-S040,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-16219,released malware file,16218,0.9,event_arguments-P000004-T0900-S041,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17001,security company revealing malware,17000,0.9,event_arguments-P000004-T0900-S042,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17869,spyware deployed,17868,0.9,event_arguments-P000004-T0900-S043,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17874,spyware product revealed,17873,0.9,event_arguments-P000004-T0900-S044,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17880,spyware used for infection,17879,0.9,event_arguments-P000004-T0900-S045,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-18061,subject malware sample,18060,0.9,event_arguments-P000004-T0900-S046,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-19277,trojanized file,19276,0.9,event_arguments-P000004-T0900-S047,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-00083,malware component,82,0.97,event_arguments-P000004-T0970-S001,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-00210,delivered malware,209,0.97,event_arguments-P000004-T0970-S002,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-01598,monitored surveillanceware family,1597,0.97,event_arguments-P000004-T0970-S003,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-01791,Trojan program used,1790,0.97,event_arguments-P000004-T0970-S004,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03925,malicious code URL,3924,0.97,event_arguments-P000004-T0970-S005,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03960,malware family discovered,3959,0.97,event_arguments-P000004-T0970-S006,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-03985,malware used in operation,3984,0.97,event_arguments-P000004-T0970-S007,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-04302,propagated malware,4301,0.97,event_arguments-P000004-T0970-S008,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-04870,uploaded malware,4869,0.97,event_arguments-P000004-T0970-S009,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-05791,additional malware downloaded,5790,0.97,event_arguments-P000004-T0970-S010,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-08296,created and used malware,8295,0.97,event_arguments-P000004-T0970-S011,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-08949,deployed malware variant,8948,0.97,event_arguments-P000004-T0970-S012,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-09768,embedded malware format,9767,0.97,event_arguments-P000004-T0970-S013,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-10127,example banking Trojan,10126,0.97,event_arguments-P000004-T0970-S014,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-10230,executed malware file,10229,0.97,event_arguments-P000004-T0970-S015,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13000,malicious URL loaded,12999,0.97,event_arguments-P000004-T0970-S016,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13027,malicious code file created and executed,13026,0.97,event_arguments-P000004-T0970-S017,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13032,malicious code trigger,13031,0.97,event_arguments-P000004-T0970-S018,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13106,malicious scripts loaded,13105,0.97,event_arguments-P000004-T0970-S019,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13109,malicious software installed,13108,0.97,event_arguments-P000004-T0970-S020,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13128,malware agent disclosed,13127,0.97,event_arguments-P000004-T0970-S021,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13141,malware attempting open,13140,0.97,event_arguments-P000004-T0970-S022,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13146,malware beaconing,13145,0.97,event_arguments-P000004-T0970-S023,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13147,malware behavior,13146,0.97,event_arguments-P000004-T0970-S024,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13161,malware capability running,13160,0.97,event_arguments-P000004-T0970-S025,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13179,malware component dropped,13178,0.97,event_arguments-P000004-T0970-S026,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13196,malware copied and executed,13195,0.97,event_arguments-P000004-T0970-S027,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13242,malware emulating,13241,0.97,event_arguments-P000004-T0970-S028,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13251,malware executables,13250,0.97,event_arguments-P000004-T0970-S029,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13252,malware executed in-memory,13251,0.97,event_arguments-P000004-T0970-S030,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13253,malware executing commands,13252,0.97,event_arguments-P000004-T0970-S031,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13306,malware infection,13305,0.97,event_arguments-P000004-T0970-S032,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13311,malware involved in attack,13310,0.97,event_arguments-P000004-T0970-S033,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-13314,malware launcher,13313,0.97,event_arguments-P000004-T0970-S034,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13316,malware leveraging protocol,13315,0.97,event_arguments-P000004-T0970-S035,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13323,malware loading plugin,13322,0.97,event_arguments-P000004-T0970-S036,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13329,malware name in alert,13328,0.97,event_arguments-P000004-T0970-S037,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-13470,malware used in disruption,13469,0.97,event_arguments-P000004-T0970-S038,YES,malware used in operation,EQUIVALENT,NO,NO
+event_arguments,P000004,EAQ-13494,malware variants collected during,13493,0.97,event_arguments-P000004-T0970-S039,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-15296,possible used malware,15295,0.97,event_arguments-P000004-T0970-S040,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-16219,released malware file,16218,0.97,event_arguments-P000004-T0970-S041,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17001,security company revealing malware,17000,0.97,event_arguments-P000004-T0970-S042,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17869,spyware deployed,17868,0.97,event_arguments-P000004-T0970-S043,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17874,spyware product revealed,17873,0.97,event_arguments-P000004-T0970-S044,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-17880,spyware used for infection,17879,0.97,event_arguments-P000004-T0970-S045,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-18061,subject malware sample,18060,0.97,event_arguments-P000004-T0970-S046,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000004,EAQ-19277,trojanized file,19276,0.97,event_arguments-P000004-T0970-S047,YES,malware used in operation,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-00172,API call,171,0.7,event_arguments-P000007-T0700-S001,NO,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-00506,API endpoint,505,0.7,event_arguments-P000007-T0700-S001,NO,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-00622,request URL,621,0.7,event_arguments-P000007-T0700-S002,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-05309,URL displayed,5308,0.7,event_arguments-P000007-T0700-S003,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-06120,api used,6119,0.7,event_arguments-P000007-T0700-S001,NO,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-12387,issued API request,12386,0.7,event_arguments-P000007-T0700-S004,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-16391,request body,16390,0.7,event_arguments-P000007-T0700-S005,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-16422,requests,16421,0.7,event_arguments-P000007-T0700-S006,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-16526,response subject,16525,0.7,event_arguments-P000007-T0700-S007,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-00172,API call,171,0.8,event_arguments-P000007-T0800-S001,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-00506,API endpoint,505,0.8,event_arguments-P000007-T0800-S002,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-00622,request URL,621,0.8,event_arguments-P000007-T0800-S003,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-05309,URL displayed,5308,0.8,event_arguments-P000007-T0800-S004,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-06120,api used,6119,0.8,event_arguments-P000007-T0800-S005,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-12387,issued API request,12386,0.8,event_arguments-P000007-T0800-S006,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-16391,request body,16390,0.8,event_arguments-P000007-T0800-S007,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-16422,requests,16421,0.8,event_arguments-P000007-T0800-S008,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-16526,response subject,16525,0.8,event_arguments-P000007-T0800-S009,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-00172,API call,171,0.9,event_arguments-P000007-T0900-S001,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-00506,API endpoint,505,0.9,event_arguments-P000007-T0900-S002,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-00622,request URL,621,0.9,event_arguments-P000007-T0900-S003,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-05309,URL displayed,5308,0.9,event_arguments-P000007-T0900-S004,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-06120,api used,6119,0.9,event_arguments-P000007-T0900-S005,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-12387,issued API request,12386,0.9,event_arguments-P000007-T0900-S006,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-16391,request body,16390,0.9,event_arguments-P000007-T0900-S007,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-16422,requests,16421,0.9,event_arguments-P000007-T0900-S008,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-16526,response subject,16525,0.9,event_arguments-P000007-T0900-S009,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-00172,API call,171,0.97,event_arguments-P000007-T0970-S001,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-00506,API endpoint,505,0.97,event_arguments-P000007-T0970-S002,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-00622,request URL,621,0.97,event_arguments-P000007-T0970-S003,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-05309,URL displayed,5308,0.97,event_arguments-P000007-T0970-S004,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-06120,api used,6119,0.97,event_arguments-P000007-T0970-S005,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-12387,issued API request,12386,0.97,event_arguments-P000007-T0970-S006,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-16391,request body,16390,0.97,event_arguments-P000007-T0970-S007,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000007,EAQ-16422,requests,16421,0.97,event_arguments-P000007-T0970-S008,YES,API call,EQUIVALENT,NO,NO
+event_arguments,P000007,EAQ-16526,response subject,16525,0.97,event_arguments-P000007-T0970-S009,YES,API call,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-00177,installed software,176,0.7,event_arguments-P000008-T0700-S001,YES,installed software,EQUIVALENT,NO,NO
+event_arguments,P000008,EAQ-02234,installer tool,2233,0.7,event_arguments-P000008-T0700-S002,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-02353,operating system tested on,2352,0.7,event_arguments-P000008-T0700-S003,NO,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-06062,analyzed installers,6061,0.7,event_arguments-P000008-T0700-S004,NO,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-08463,cryptominer software,8462,0.7,event_arguments-P000008-T0700-S005,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-09575,download initiator,9574,0.7,event_arguments-P000008-T0700-S006,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-12176,installers,12175,0.7,event_arguments-P000008-T0700-S004,NO,installed software,EQUIVALENT,NO,NO
+event_arguments,P000008,EAQ-14571,operating system supported,14570,0.7,event_arguments-P000008-T0700-S003,NO,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-14778,package to uninstall,14777,0.7,event_arguments-P000008-T0700-S007,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-15702,protector software,15701,0.7,event_arguments-P000008-T0700-S008,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-16302,replaced software,16301,0.7,event_arguments-P000008-T0700-S009,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-16561,restricted software,16560,0.7,event_arguments-P000008-T0700-S010,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17484,software company,17483,0.7,event_arguments-P000008-T0700-S011,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17509,software created and launched,17508,0.7,event_arguments-P000008-T0700-S012,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17531,software fixed,17530,0.7,event_arguments-P000008-T0700-S013,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17652,software with capabilities,17651,0.7,event_arguments-P000008-T0700-S014,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-20235,软件名称,20234,0.7,event_arguments-P000008-T0700-S015,YES,installed software,UNCERTAIN,NO,NO
+event_arguments,P000008,EAQ-00177,installed software,176,0.8,event_arguments-P000008-T0800-S001,YES,installed software,EQUIVALENT,NO,NO
+event_arguments,P000008,EAQ-02234,installer tool,2233,0.8,event_arguments-P000008-T0800-S002,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-02353,operating system tested on,2352,0.8,event_arguments-P000008-T0800-S003,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-06062,analyzed installers,6061,0.8,event_arguments-P000008-T0800-S004,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-08463,cryptominer software,8462,0.8,event_arguments-P000008-T0800-S005,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-09575,download initiator,9574,0.8,event_arguments-P000008-T0800-S006,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-12176,installers,12175,0.8,event_arguments-P000008-T0800-S007,YES,installed software,EQUIVALENT,NO,NO
+event_arguments,P000008,EAQ-14571,operating system supported,14570,0.8,event_arguments-P000008-T0800-S008,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-14778,package to uninstall,14777,0.8,event_arguments-P000008-T0800-S009,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-15702,protector software,15701,0.8,event_arguments-P000008-T0800-S010,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-16302,replaced software,16301,0.8,event_arguments-P000008-T0800-S011,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-16561,restricted software,16560,0.8,event_arguments-P000008-T0800-S012,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17484,software company,17483,0.8,event_arguments-P000008-T0800-S013,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17509,software created and launched,17508,0.8,event_arguments-P000008-T0800-S014,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17531,software fixed,17530,0.8,event_arguments-P000008-T0800-S015,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17652,software with capabilities,17651,0.8,event_arguments-P000008-T0800-S016,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-20235,软件名称,20234,0.8,event_arguments-P000008-T0800-S017,YES,installed software,UNCERTAIN,NO,NO
+event_arguments,P000008,EAQ-00177,installed software,176,0.9,event_arguments-P000008-T0900-S001,YES,installed software,EQUIVALENT,NO,NO
+event_arguments,P000008,EAQ-02234,installer tool,2233,0.9,event_arguments-P000008-T0900-S002,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-02353,operating system tested on,2352,0.9,event_arguments-P000008-T0900-S003,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-06062,analyzed installers,6061,0.9,event_arguments-P000008-T0900-S004,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-08463,cryptominer software,8462,0.9,event_arguments-P000008-T0900-S005,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-09575,download initiator,9574,0.9,event_arguments-P000008-T0900-S006,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-12176,installers,12175,0.9,event_arguments-P000008-T0900-S007,YES,installed software,EQUIVALENT,NO,NO
+event_arguments,P000008,EAQ-14571,operating system supported,14570,0.9,event_arguments-P000008-T0900-S008,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-14778,package to uninstall,14777,0.9,event_arguments-P000008-T0900-S009,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-15702,protector software,15701,0.9,event_arguments-P000008-T0900-S010,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-16302,replaced software,16301,0.9,event_arguments-P000008-T0900-S011,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-16561,restricted software,16560,0.9,event_arguments-P000008-T0900-S012,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17484,software company,17483,0.9,event_arguments-P000008-T0900-S013,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17509,software created and launched,17508,0.9,event_arguments-P000008-T0900-S014,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17531,software fixed,17530,0.9,event_arguments-P000008-T0900-S015,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17652,software with capabilities,17651,0.9,event_arguments-P000008-T0900-S016,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-20235,软件名称,20234,0.9,event_arguments-P000008-T0900-S017,YES,installed software,UNCERTAIN,NO,NO
+event_arguments,P000008,EAQ-00177,installed software,176,0.97,event_arguments-P000008-T0970-S001,YES,installed software,EQUIVALENT,NO,NO
+event_arguments,P000008,EAQ-02234,installer tool,2233,0.97,event_arguments-P000008-T0970-S002,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-02353,operating system tested on,2352,0.97,event_arguments-P000008-T0970-S003,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-06062,analyzed installers,6061,0.97,event_arguments-P000008-T0970-S004,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-08463,cryptominer software,8462,0.97,event_arguments-P000008-T0970-S005,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-09575,download initiator,9574,0.97,event_arguments-P000008-T0970-S006,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-12176,installers,12175,0.97,event_arguments-P000008-T0970-S007,YES,installed software,EQUIVALENT,NO,NO
+event_arguments,P000008,EAQ-14571,operating system supported,14570,0.97,event_arguments-P000008-T0970-S008,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-14778,package to uninstall,14777,0.97,event_arguments-P000008-T0970-S009,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-15702,protector software,15701,0.97,event_arguments-P000008-T0970-S010,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-16302,replaced software,16301,0.97,event_arguments-P000008-T0970-S011,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-16561,restricted software,16560,0.97,event_arguments-P000008-T0970-S012,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17484,software company,17483,0.97,event_arguments-P000008-T0970-S013,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17509,software created and launched,17508,0.97,event_arguments-P000008-T0970-S014,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17531,software fixed,17530,0.97,event_arguments-P000008-T0970-S015,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-17652,software with capabilities,17651,0.97,event_arguments-P000008-T0970-S016,YES,installed software,DIFFERENT,NO,NO
+event_arguments,P000008,EAQ-20235,软件名称,20234,0.97,event_arguments-P000008-T0970-S017,YES,installed software,UNCERTAIN,NO,NO
+event_arguments,P000010,EAQ-00242,renamed file,241,0.7,event_arguments-P000010-T0700-S001,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00252,file saved,251,0.7,event_arguments-P000010-T0700-S002,NO,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00613,opened file,612,0.7,event_arguments-P000010-T0700-S003,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00908,deleted marker file,907,0.7,event_arguments-P000010-T0700-S004,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00945,file used,944,0.7,event_arguments-P000010-T0700-S005,NO,file used,EQUIVALENT,NO,NO
+event_arguments,P000010,EAQ-02406,process creating file,2405,0.7,event_arguments-P000010-T0700-S006,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-03591,file extensions,3590,0.7,event_arguments-P000010-T0700-S007,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-03601,file received,3600,0.7,event_arguments-P000010-T0700-S002,NO,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-04771,temporary directory,4770,0.7,event_arguments-P000010-T0700-S008,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-06339,attached archive,6338,0.7,event_arguments-P000010-T0700-S009,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-07428,collected file copy,7427,0.7,event_arguments-P000010-T0700-S010,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-08872,deleted command file,8871,0.7,event_arguments-P000010-T0700-S011,NO,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-09602,downloaded file archive,9601,0.7,event_arguments-P000010-T0700-S012,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10639,file containing,10638,0.7,event_arguments-P000010-T0700-S005,NO,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10809,file source service,10808,0.7,event_arguments-P000010-T0700-S013,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10813,file staged,10812,0.7,event_arguments-P000010-T0700-S014,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10820,file submitted to,10819,0.7,event_arguments-P000010-T0700-S015,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10829,file to be deleted,10828,0.7,event_arguments-P000010-T0700-S011,NO,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10862,file types enumerated,10861,0.7,event_arguments-P000010-T0700-S016,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-11076,forming files,11075,0.7,event_arguments-P000010-T0700-S017,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-12691,loaded file format,12690,0.7,event_arguments-P000010-T0700-S018,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-13621,memory dump file created,13620,0.7,event_arguments-P000010-T0700-S019,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-15174,pivoted on image file,15173,0.7,event_arguments-P000010-T0700-S020,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-15182,placed folder,15181,0.7,event_arguments-P000010-T0700-S021,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17108,self-copied file,17107,0.7,event_arguments-P000010-T0700-S022,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17154,sent files,17153,0.7,event_arguments-P000010-T0700-S023,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17908,started file,17907,0.7,event_arguments-P000010-T0700-S024,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-18857,third file concatenated,18856,0.7,event_arguments-P000010-T0700-S025,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00242,renamed file,241,0.8,event_arguments-P000010-T0800-S001,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00252,file saved,251,0.8,event_arguments-P000010-T0800-S002,NO,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00613,opened file,612,0.8,event_arguments-P000010-T0800-S003,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00908,deleted marker file,907,0.8,event_arguments-P000010-T0800-S004,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00945,file used,944,0.8,event_arguments-P000010-T0800-S005,YES,file used,EQUIVALENT,NO,NO
+event_arguments,P000010,EAQ-02406,process creating file,2405,0.8,event_arguments-P000010-T0800-S006,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-03591,file extensions,3590,0.8,event_arguments-P000010-T0800-S007,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-03601,file received,3600,0.8,event_arguments-P000010-T0800-S002,NO,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-04771,temporary directory,4770,0.8,event_arguments-P000010-T0800-S008,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-06339,attached archive,6338,0.8,event_arguments-P000010-T0800-S009,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-07428,collected file copy,7427,0.8,event_arguments-P000010-T0800-S010,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-08872,deleted command file,8871,0.8,event_arguments-P000010-T0800-S011,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-09602,downloaded file archive,9601,0.8,event_arguments-P000010-T0800-S012,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10639,file containing,10638,0.8,event_arguments-P000010-T0800-S013,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10809,file source service,10808,0.8,event_arguments-P000010-T0800-S014,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10813,file staged,10812,0.8,event_arguments-P000010-T0800-S015,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10820,file submitted to,10819,0.8,event_arguments-P000010-T0800-S016,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10829,file to be deleted,10828,0.8,event_arguments-P000010-T0800-S017,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10862,file types enumerated,10861,0.8,event_arguments-P000010-T0800-S018,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-11076,forming files,11075,0.8,event_arguments-P000010-T0800-S019,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-12691,loaded file format,12690,0.8,event_arguments-P000010-T0800-S020,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-13621,memory dump file created,13620,0.8,event_arguments-P000010-T0800-S021,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-15174,pivoted on image file,15173,0.8,event_arguments-P000010-T0800-S022,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-15182,placed folder,15181,0.8,event_arguments-P000010-T0800-S023,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17108,self-copied file,17107,0.8,event_arguments-P000010-T0800-S024,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17154,sent files,17153,0.8,event_arguments-P000010-T0800-S025,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17908,started file,17907,0.8,event_arguments-P000010-T0800-S026,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-18857,third file concatenated,18856,0.8,event_arguments-P000010-T0800-S027,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00242,renamed file,241,0.9,event_arguments-P000010-T0900-S001,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00252,file saved,251,0.9,event_arguments-P000010-T0900-S002,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00613,opened file,612,0.9,event_arguments-P000010-T0900-S003,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00908,deleted marker file,907,0.9,event_arguments-P000010-T0900-S004,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00945,file used,944,0.9,event_arguments-P000010-T0900-S005,YES,file used,EQUIVALENT,NO,NO
+event_arguments,P000010,EAQ-02406,process creating file,2405,0.9,event_arguments-P000010-T0900-S006,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-03591,file extensions,3590,0.9,event_arguments-P000010-T0900-S007,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-03601,file received,3600,0.9,event_arguments-P000010-T0900-S008,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-04771,temporary directory,4770,0.9,event_arguments-P000010-T0900-S009,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-06339,attached archive,6338,0.9,event_arguments-P000010-T0900-S010,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-07428,collected file copy,7427,0.9,event_arguments-P000010-T0900-S011,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-08872,deleted command file,8871,0.9,event_arguments-P000010-T0900-S012,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-09602,downloaded file archive,9601,0.9,event_arguments-P000010-T0900-S013,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10639,file containing,10638,0.9,event_arguments-P000010-T0900-S014,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10809,file source service,10808,0.9,event_arguments-P000010-T0900-S015,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10813,file staged,10812,0.9,event_arguments-P000010-T0900-S016,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10820,file submitted to,10819,0.9,event_arguments-P000010-T0900-S017,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10829,file to be deleted,10828,0.9,event_arguments-P000010-T0900-S018,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10862,file types enumerated,10861,0.9,event_arguments-P000010-T0900-S019,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-11076,forming files,11075,0.9,event_arguments-P000010-T0900-S020,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-12691,loaded file format,12690,0.9,event_arguments-P000010-T0900-S021,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-13621,memory dump file created,13620,0.9,event_arguments-P000010-T0900-S022,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-15174,pivoted on image file,15173,0.9,event_arguments-P000010-T0900-S023,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-15182,placed folder,15181,0.9,event_arguments-P000010-T0900-S024,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17108,self-copied file,17107,0.9,event_arguments-P000010-T0900-S025,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17154,sent files,17153,0.9,event_arguments-P000010-T0900-S026,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17908,started file,17907,0.9,event_arguments-P000010-T0900-S027,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-18857,third file concatenated,18856,0.9,event_arguments-P000010-T0900-S028,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00242,renamed file,241,0.97,event_arguments-P000010-T0970-S001,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00252,file saved,251,0.97,event_arguments-P000010-T0970-S002,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00613,opened file,612,0.97,event_arguments-P000010-T0970-S003,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00908,deleted marker file,907,0.97,event_arguments-P000010-T0970-S004,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-00945,file used,944,0.97,event_arguments-P000010-T0970-S005,YES,file used,EQUIVALENT,NO,NO
+event_arguments,P000010,EAQ-02406,process creating file,2405,0.97,event_arguments-P000010-T0970-S006,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-03591,file extensions,3590,0.97,event_arguments-P000010-T0970-S007,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-03601,file received,3600,0.97,event_arguments-P000010-T0970-S008,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-04771,temporary directory,4770,0.97,event_arguments-P000010-T0970-S009,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-06339,attached archive,6338,0.97,event_arguments-P000010-T0970-S010,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-07428,collected file copy,7427,0.97,event_arguments-P000010-T0970-S011,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-08872,deleted command file,8871,0.97,event_arguments-P000010-T0970-S012,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-09602,downloaded file archive,9601,0.97,event_arguments-P000010-T0970-S013,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10639,file containing,10638,0.97,event_arguments-P000010-T0970-S014,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10809,file source service,10808,0.97,event_arguments-P000010-T0970-S015,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10813,file staged,10812,0.97,event_arguments-P000010-T0970-S016,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10820,file submitted to,10819,0.97,event_arguments-P000010-T0970-S017,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10829,file to be deleted,10828,0.97,event_arguments-P000010-T0970-S018,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-10862,file types enumerated,10861,0.97,event_arguments-P000010-T0970-S019,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-11076,forming files,11075,0.97,event_arguments-P000010-T0970-S020,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-12691,loaded file format,12690,0.97,event_arguments-P000010-T0970-S021,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-13621,memory dump file created,13620,0.97,event_arguments-P000010-T0970-S022,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-15174,pivoted on image file,15173,0.97,event_arguments-P000010-T0970-S023,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-15182,placed folder,15181,0.97,event_arguments-P000010-T0970-S024,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17108,self-copied file,17107,0.97,event_arguments-P000010-T0970-S025,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17154,sent files,17153,0.97,event_arguments-P000010-T0970-S026,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-17908,started file,17907,0.97,event_arguments-P000010-T0970-S027,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000010,EAQ-18857,third file concatenated,18856,0.97,event_arguments-P000010-T0970-S028,YES,file used,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-00285,process executed,284,0.7,event_arguments-P000011-T0700-S001,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-01150,function invoked,1149,0.7,event_arguments-P000011-T0700-S002,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03021,code executor,3020,0.7,event_arguments-P000011-T0700-S003,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03492,executable called,3491,0.7,event_arguments-P000011-T0700-S004,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03512,execution framework,3511,0.7,event_arguments-P000011-T0700-S005,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03513,execution mode,3512,0.7,event_arguments-P000011-T0700-S006,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07022,calling executable,7021,0.7,event_arguments-P000011-T0700-S004,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07354,code execution passed to,7353,0.7,event_arguments-P000011-T0700-S007,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07509,command shell,7508,0.7,event_arguments-P000011-T0700-S008,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07535,commands executor,7534,0.7,event_arguments-P000011-T0700-S003,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10182,executable invoked,10181,0.7,event_arguments-P000011-T0700-S004,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10263,executing program,10262,0.7,event_arguments-P000011-T0700-S009,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10266,execution argument,10265,0.7,event_arguments-P000011-T0700-S005,NO,execution argument,EQUIVALENT,NO,NO
+event_arguments,P000011,EAQ-10268,execution context executable,10267,0.7,event_arguments-P000011-T0700-S004,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10277,execution passed to,10276,0.7,event_arguments-P000011-T0700-S007,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10279,execution phase,10278,0.7,event_arguments-P000011-T0700-S005,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-18856,third execution method,18855,0.7,event_arguments-P000011-T0700-S010,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-00285,process executed,284,0.8,event_arguments-P000011-T0800-S001,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-01150,function invoked,1149,0.8,event_arguments-P000011-T0800-S002,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03021,code executor,3020,0.8,event_arguments-P000011-T0800-S003,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03492,executable called,3491,0.8,event_arguments-P000011-T0800-S004,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03512,execution framework,3511,0.8,event_arguments-P000011-T0800-S005,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03513,execution mode,3512,0.8,event_arguments-P000011-T0800-S006,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07022,calling executable,7021,0.8,event_arguments-P000011-T0800-S007,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07354,code execution passed to,7353,0.8,event_arguments-P000011-T0800-S008,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07509,command shell,7508,0.8,event_arguments-P000011-T0800-S009,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07535,commands executor,7534,0.8,event_arguments-P000011-T0800-S003,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10182,executable invoked,10181,0.8,event_arguments-P000011-T0800-S004,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10263,executing program,10262,0.8,event_arguments-P000011-T0800-S010,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10266,execution argument,10265,0.8,event_arguments-P000011-T0800-S011,YES,execution argument,EQUIVALENT,NO,NO
+event_arguments,P000011,EAQ-10268,execution context executable,10267,0.8,event_arguments-P000011-T0800-S012,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10277,execution passed to,10276,0.8,event_arguments-P000011-T0800-S008,NO,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10279,execution phase,10278,0.8,event_arguments-P000011-T0800-S013,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-18856,third execution method,18855,0.8,event_arguments-P000011-T0800-S014,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-00285,process executed,284,0.9,event_arguments-P000011-T0900-S001,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-01150,function invoked,1149,0.9,event_arguments-P000011-T0900-S002,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03021,code executor,3020,0.9,event_arguments-P000011-T0900-S003,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03492,executable called,3491,0.9,event_arguments-P000011-T0900-S004,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03512,execution framework,3511,0.9,event_arguments-P000011-T0900-S005,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03513,execution mode,3512,0.9,event_arguments-P000011-T0900-S006,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07022,calling executable,7021,0.9,event_arguments-P000011-T0900-S007,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07354,code execution passed to,7353,0.9,event_arguments-P000011-T0900-S008,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07509,command shell,7508,0.9,event_arguments-P000011-T0900-S009,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07535,commands executor,7534,0.9,event_arguments-P000011-T0900-S010,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10182,executable invoked,10181,0.9,event_arguments-P000011-T0900-S011,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10263,executing program,10262,0.9,event_arguments-P000011-T0900-S012,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10266,execution argument,10265,0.9,event_arguments-P000011-T0900-S013,YES,execution argument,EQUIVALENT,NO,NO
+event_arguments,P000011,EAQ-10268,execution context executable,10267,0.9,event_arguments-P000011-T0900-S014,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10277,execution passed to,10276,0.9,event_arguments-P000011-T0900-S015,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10279,execution phase,10278,0.9,event_arguments-P000011-T0900-S016,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-18856,third execution method,18855,0.9,event_arguments-P000011-T0900-S017,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-00285,process executed,284,0.97,event_arguments-P000011-T0970-S001,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-01150,function invoked,1149,0.97,event_arguments-P000011-T0970-S002,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03021,code executor,3020,0.97,event_arguments-P000011-T0970-S003,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03492,executable called,3491,0.97,event_arguments-P000011-T0970-S004,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03512,execution framework,3511,0.97,event_arguments-P000011-T0970-S005,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-03513,execution mode,3512,0.97,event_arguments-P000011-T0970-S006,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07022,calling executable,7021,0.97,event_arguments-P000011-T0970-S007,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07354,code execution passed to,7353,0.97,event_arguments-P000011-T0970-S008,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07509,command shell,7508,0.97,event_arguments-P000011-T0970-S009,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-07535,commands executor,7534,0.97,event_arguments-P000011-T0970-S010,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10182,executable invoked,10181,0.97,event_arguments-P000011-T0970-S011,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10263,executing program,10262,0.97,event_arguments-P000011-T0970-S012,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10266,execution argument,10265,0.97,event_arguments-P000011-T0970-S013,YES,execution argument,EQUIVALENT,NO,NO
+event_arguments,P000011,EAQ-10268,execution context executable,10267,0.97,event_arguments-P000011-T0970-S014,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10277,execution passed to,10276,0.97,event_arguments-P000011-T0970-S015,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-10279,execution phase,10278,0.97,event_arguments-P000011-T0970-S016,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000011,EAQ-18856,third execution method,18855,0.97,event_arguments-P000011-T0970-S017,YES,execution argument,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-00611,network accessed,610,0.7,event_arguments-P000015-T0700-S001,NO,network accessed,EQUIVALENT,NO,NO
+event_arguments,P000015,EAQ-00752,accessed network,751,0.7,event_arguments-P000015-T0700-S001,NO,network accessed,UNCERTAIN,NO,NO
+event_arguments,P000015,EAQ-00863,application layer protocol,862,0.7,event_arguments-P000015-T0700-S002,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-00877,communication medium,876,0.7,event_arguments-P000015-T0700-S003,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-03709,hosting infrastructure,3708,0.7,event_arguments-P000015-T0700-S004,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04063,network hop,4062,0.7,event_arguments-P000015-T0700-S005,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04486,scanned network,4485,0.7,event_arguments-P000015-T0700-S006,NO,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04884,used hostname,4883,0.7,event_arguments-P000015-T0700-S007,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-05200,IP address subnet searched,5199,0.7,event_arguments-P000015-T0700-S008,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-07596,communication channel endpoint,7595,0.7,event_arguments-P000015-T0700-S009,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-07597,communication device,7596,0.7,event_arguments-P000015-T0700-S010,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-08181,control server address,8180,0.7,event_arguments-P000015-T0700-S011,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-11991,infrastructure hostnames,11990,0.7,event_arguments-P000015-T0700-S012,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-13992,network connection set up,13991,0.7,event_arguments-P000015-T0700-S013,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14007,network endpoints,14006,0.7,event_arguments-P000015-T0700-S014,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14008,network environment to restrict from,14007,0.7,event_arguments-P000015-T0700-S015,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14020,network lacking process,14019,0.7,event_arguments-P000015-T0700-S016,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14030,network port accessed,14029,0.7,event_arguments-P000015-T0700-S001,NO,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14042,network resource to block,14041,0.7,event_arguments-P000015-T0700-S017,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14054,network share connected,14053,0.7,event_arguments-P000015-T0700-S018,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-16798,scanned IP address,16797,0.7,event_arguments-P000015-T0700-S006,NO,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-20236,连接的IP 地址,20235,0.7,event_arguments-P000015-T0700-S019,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-00611,network accessed,610,0.8,event_arguments-P000015-T0800-S001,YES,network accessed,EQUIVALENT,NO,NO
+event_arguments,P000015,EAQ-00752,accessed network,751,0.8,event_arguments-P000015-T0800-S002,YES,network accessed,UNCERTAIN,NO,NO
+event_arguments,P000015,EAQ-00863,application layer protocol,862,0.8,event_arguments-P000015-T0800-S003,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-00877,communication medium,876,0.8,event_arguments-P000015-T0800-S004,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-03709,hosting infrastructure,3708,0.8,event_arguments-P000015-T0800-S005,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04063,network hop,4062,0.8,event_arguments-P000015-T0800-S006,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04486,scanned network,4485,0.8,event_arguments-P000015-T0800-S007,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04884,used hostname,4883,0.8,event_arguments-P000015-T0800-S008,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-05200,IP address subnet searched,5199,0.8,event_arguments-P000015-T0800-S009,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-07596,communication channel endpoint,7595,0.8,event_arguments-P000015-T0800-S010,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-07597,communication device,7596,0.8,event_arguments-P000015-T0800-S011,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-08181,control server address,8180,0.8,event_arguments-P000015-T0800-S012,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-11991,infrastructure hostnames,11990,0.8,event_arguments-P000015-T0800-S013,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-13992,network connection set up,13991,0.8,event_arguments-P000015-T0800-S014,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14007,network endpoints,14006,0.8,event_arguments-P000015-T0800-S015,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14008,network environment to restrict from,14007,0.8,event_arguments-P000015-T0800-S016,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14020,network lacking process,14019,0.8,event_arguments-P000015-T0800-S017,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14030,network port accessed,14029,0.8,event_arguments-P000015-T0800-S018,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14042,network resource to block,14041,0.8,event_arguments-P000015-T0800-S019,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14054,network share connected,14053,0.8,event_arguments-P000015-T0800-S020,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-16798,scanned IP address,16797,0.8,event_arguments-P000015-T0800-S021,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-20236,连接的IP 地址,20235,0.8,event_arguments-P000015-T0800-S022,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-00611,network accessed,610,0.9,event_arguments-P000015-T0900-S001,YES,network accessed,EQUIVALENT,NO,NO
+event_arguments,P000015,EAQ-00752,accessed network,751,0.9,event_arguments-P000015-T0900-S002,YES,network accessed,UNCERTAIN,NO,NO
+event_arguments,P000015,EAQ-00863,application layer protocol,862,0.9,event_arguments-P000015-T0900-S003,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-00877,communication medium,876,0.9,event_arguments-P000015-T0900-S004,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-03709,hosting infrastructure,3708,0.9,event_arguments-P000015-T0900-S005,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04063,network hop,4062,0.9,event_arguments-P000015-T0900-S006,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04486,scanned network,4485,0.9,event_arguments-P000015-T0900-S007,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04884,used hostname,4883,0.9,event_arguments-P000015-T0900-S008,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-05200,IP address subnet searched,5199,0.9,event_arguments-P000015-T0900-S009,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-07596,communication channel endpoint,7595,0.9,event_arguments-P000015-T0900-S010,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-07597,communication device,7596,0.9,event_arguments-P000015-T0900-S011,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-08181,control server address,8180,0.9,event_arguments-P000015-T0900-S012,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-11991,infrastructure hostnames,11990,0.9,event_arguments-P000015-T0900-S013,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-13992,network connection set up,13991,0.9,event_arguments-P000015-T0900-S014,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14007,network endpoints,14006,0.9,event_arguments-P000015-T0900-S015,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14008,network environment to restrict from,14007,0.9,event_arguments-P000015-T0900-S016,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14020,network lacking process,14019,0.9,event_arguments-P000015-T0900-S017,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14030,network port accessed,14029,0.9,event_arguments-P000015-T0900-S018,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14042,network resource to block,14041,0.9,event_arguments-P000015-T0900-S019,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14054,network share connected,14053,0.9,event_arguments-P000015-T0900-S020,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-16798,scanned IP address,16797,0.9,event_arguments-P000015-T0900-S021,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-20236,连接的IP 地址,20235,0.9,event_arguments-P000015-T0900-S022,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-00611,network accessed,610,0.97,event_arguments-P000015-T0970-S001,YES,network accessed,EQUIVALENT,NO,NO
+event_arguments,P000015,EAQ-00752,accessed network,751,0.97,event_arguments-P000015-T0970-S002,YES,network accessed,UNCERTAIN,NO,NO
+event_arguments,P000015,EAQ-00863,application layer protocol,862,0.97,event_arguments-P000015-T0970-S003,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-00877,communication medium,876,0.97,event_arguments-P000015-T0970-S004,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-03709,hosting infrastructure,3708,0.97,event_arguments-P000015-T0970-S005,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04063,network hop,4062,0.97,event_arguments-P000015-T0970-S006,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04486,scanned network,4485,0.97,event_arguments-P000015-T0970-S007,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-04884,used hostname,4883,0.97,event_arguments-P000015-T0970-S008,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-05200,IP address subnet searched,5199,0.97,event_arguments-P000015-T0970-S009,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-07596,communication channel endpoint,7595,0.97,event_arguments-P000015-T0970-S010,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-07597,communication device,7596,0.97,event_arguments-P000015-T0970-S011,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-08181,control server address,8180,0.97,event_arguments-P000015-T0970-S012,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-11991,infrastructure hostnames,11990,0.97,event_arguments-P000015-T0970-S013,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-13992,network connection set up,13991,0.97,event_arguments-P000015-T0970-S014,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14007,network endpoints,14006,0.97,event_arguments-P000015-T0970-S015,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14008,network environment to restrict from,14007,0.97,event_arguments-P000015-T0970-S016,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14020,network lacking process,14019,0.97,event_arguments-P000015-T0970-S017,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14030,network port accessed,14029,0.97,event_arguments-P000015-T0970-S018,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14042,network resource to block,14041,0.97,event_arguments-P000015-T0970-S019,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-14054,network share connected,14053,0.97,event_arguments-P000015-T0970-S020,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-16798,scanned IP address,16797,0.97,event_arguments-P000015-T0970-S021,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000015,EAQ-20236,连接的IP 地址,20235,0.97,event_arguments-P000015-T0970-S022,YES,network accessed,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-02536,source group,2535,0.7,event_arguments-P000022-T0700-S001,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-05922,agent teams,5921,0.7,event_arguments-P000022-T0700-S002,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-07850,concluding organization,7849,0.7,event_arguments-P000022-T0700-S003,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-10353,expert group to engage,10352,0.7,event_arguments-P000022-T0700-S004,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-12480,larger group,12479,0.7,event_arguments-P000022-T0700-S005,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-14709,origin organization,14708,0.7,event_arguments-P000022-T0700-S006,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-15243,political party supports,15242,0.7,event_arguments-P000022-T0700-S007,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-16985,sector focused on,16984,0.7,event_arguments-P000022-T0700-S008,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-18189,supporting organization,18188,0.7,event_arguments-P000022-T0700-S009,NO,supporting organizations,EQUIVALENT,NO,NO
+event_arguments,P000022,EAQ-18190,supporting organizations,18189,0.7,event_arguments-P000022-T0700-S009,NO,supporting organizations,EQUIVALENT,NO,NO
+event_arguments,P000022,EAQ-02536,source group,2535,0.8,event_arguments-P000022-T0800-S001,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-05922,agent teams,5921,0.8,event_arguments-P000022-T0800-S002,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-07850,concluding organization,7849,0.8,event_arguments-P000022-T0800-S003,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-10353,expert group to engage,10352,0.8,event_arguments-P000022-T0800-S004,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-12480,larger group,12479,0.8,event_arguments-P000022-T0800-S005,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-14709,origin organization,14708,0.8,event_arguments-P000022-T0800-S006,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-15243,political party supports,15242,0.8,event_arguments-P000022-T0800-S007,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-16985,sector focused on,16984,0.8,event_arguments-P000022-T0800-S008,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-18189,supporting organization,18188,0.8,event_arguments-P000022-T0800-S009,NO,supporting organizations,EQUIVALENT,NO,NO
+event_arguments,P000022,EAQ-18190,supporting organizations,18189,0.8,event_arguments-P000022-T0800-S009,NO,supporting organizations,EQUIVALENT,NO,NO
+event_arguments,P000022,EAQ-02536,source group,2535,0.9,event_arguments-P000022-T0900-S001,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-05922,agent teams,5921,0.9,event_arguments-P000022-T0900-S002,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-07850,concluding organization,7849,0.9,event_arguments-P000022-T0900-S003,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-10353,expert group to engage,10352,0.9,event_arguments-P000022-T0900-S004,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-12480,larger group,12479,0.9,event_arguments-P000022-T0900-S005,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-14709,origin organization,14708,0.9,event_arguments-P000022-T0900-S006,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-15243,political party supports,15242,0.9,event_arguments-P000022-T0900-S007,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-16985,sector focused on,16984,0.9,event_arguments-P000022-T0900-S008,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-18189,supporting organization,18188,0.9,event_arguments-P000022-T0900-S009,NO,supporting organizations,EQUIVALENT,NO,NO
+event_arguments,P000022,EAQ-18190,supporting organizations,18189,0.9,event_arguments-P000022-T0900-S009,NO,supporting organizations,EQUIVALENT,NO,NO
+event_arguments,P000022,EAQ-02536,source group,2535,0.97,event_arguments-P000022-T0970-S001,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-05922,agent teams,5921,0.97,event_arguments-P000022-T0970-S002,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-07850,concluding organization,7849,0.97,event_arguments-P000022-T0970-S003,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-10353,expert group to engage,10352,0.97,event_arguments-P000022-T0970-S004,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-12480,larger group,12479,0.97,event_arguments-P000022-T0970-S005,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-14709,origin organization,14708,0.97,event_arguments-P000022-T0970-S006,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-15243,political party supports,15242,0.97,event_arguments-P000022-T0970-S007,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-16985,sector focused on,16984,0.97,event_arguments-P000022-T0970-S008,YES,supporting organizations,DIFFERENT,NO,NO
+event_arguments,P000022,EAQ-18189,supporting organization,18188,0.97,event_arguments-P000022-T0970-S009,YES,supporting organizations,EQUIVALENT,NO,NO
+event_arguments,P000022,EAQ-18190,supporting organizations,18189,0.97,event_arguments-P000022-T0970-S010,YES,supporting organizations,EQUIVALENT,NO,NO

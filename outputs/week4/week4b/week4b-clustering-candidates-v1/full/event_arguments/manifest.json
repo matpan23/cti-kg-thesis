@@ -1,0 +1,31 @@
+{
+  "config": {
+    "stage": "week4b_clustering_candidates_v1",
+    "universe": "event_arguments",
+    "mode": "full",
+    "seed": 20261108,
+    "pilot_size": null,
+    "selected_rows": 20355,
+    "input_sha256": {
+      "matrix": "02911edcfadeb925d850884cbd7dc9d28bba22b34d60f193908487af00faac63",
+      "metadata": "c5d6518d79ad71192eef91d4c37e6db34af256bbb10a3b282e318623eea3f96c",
+      "input": "aef91bb73ac709f22682120324179594ed95e151d9465cec08c6a9962990be6a"
+    },
+    "sklearn_version": "1.9.1",
+    "min_cluster_size": 3,
+    "min_samples": 3,
+    "pca_dims": 24,
+    "minimum_agglomerative_cosine": 0.995,
+    "hdbscan_cluster_selection_method": "leaf",
+    "hdbscan_algorithm": "ball_tree",
+    "agglomerative_linkage": "complete",
+    "note": "proposte, non predicati canonici"
+  },
+  "created_utc": "2026-11-10T18:41:50.268095+00:00",
+  "output_sha256": {
+    "candidate_assignments.csv": "cdb2df9e233b206949360a9dfbbac6e06627aaee048e4b92250a143f3f1ce769",
+    "candidate_review_queue.csv": "f27075fbedfdf3701a2876f98a2f137593e3caae7b0fb221e0090c10e08930e2",
+    "statistics.json": "2f647155bbc7d9288acf99cb5aad30d7c682a47d2270793e877b9d17e8e277ac"
+  },
+  "interpretation": "solo candidati, revisione umana obbligatoria, nessuna canonicalizzazione"
+}

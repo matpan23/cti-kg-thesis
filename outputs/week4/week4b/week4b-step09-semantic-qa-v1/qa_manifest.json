@@ -1,0 +1,35 @@
+{
+  "automatic_merge_authorized": false,
+  "canonical_mapping_created": false,
+  "gold_modified": false,
+  "llm_calls": 0,
+  "output_sha256": {
+    "qa_member_dispositions.csv": "ceb79accec19a37ace1b8e0d69b2325d9b901a5b2a75cb70050e2e01bdbf9ac1",
+    "qa_subgroup_status.csv": "17efd887e10d8786517cd09ad51e25e670b0d323b288bbe7b774a35d19d076d9",
+    "step09_semantic_qa_results.md": "253848a4dd1676563b72c048a5dc75bb1af13de11d7e80e7f41dfb27c23ad60c"
+  },
+  "protocol": "week4b-step09-semantic-qa-gate-v1",
+  "provenance_certified": false,
+  "source_sha256": {
+    "docs/week4b_step09_pilot_subgroup_qa.csv": "4ad58d7c3ae75c0aea1eae78754495c083589c0a1f0201ed3e5031ce059cdfba",
+    "member_subgroup_proposals.csv": "a342b93ef95343c949596270d3bd6e3bf55ed4588753f9b3892ae22db129b0de",
+    "semantic_subgroup_proposals.csv": "9de2a7e4686bdaba4964cbf0389774c49bba758b63489d3e57d29bfb064c48fb",
+    "subgroups_manifest.json": "cd5a5db465c763478984e943ea404bc1e02f47a7ea8a10d911982131a62134e1"
+  },
+  "summary": {
+    "group_proposals": 7,
+    "groups_reviewed_by_docs": 7,
+    "guard_affected_groups": 3,
+    "qa_member_dispositions": {
+      "PLAUSIBLE_NOT_VALIDATED_NO_MERGE": 11,
+      "REJECTED_AS_PROPOSED_NO_MERGE": 9,
+      "UNRESOLVED_NO_MERGE": 35
+    },
+    "qa_rows": 7,
+    "qa_status_counts": {
+      "PLAUSIBLE_NOT_VALIDATED": 4,
+      "REJECT_AS_PROPOSED": 3
+    },
+    "total_member_rows": 55
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "evidence_samples_exported": 94,
+  "input_sha256": {
+    "evidence": "f3c2589cf55d65071ec56c1f25d20bbc68768cccfc9bbf6ffd2b145ecd083ae6",
+    "mapping": "7000bcf9355856164ddaeea20a5c7985378eaadf3d7162139e8d52506eb1b038",
+    "queue": "26679a8a417fe9a8d19b7ff9052ab862a81375b62f04b3e1e48cfcba3da42ac1",
+    "seed": "cc36d7f1bbbdb9b20e7276ff2c2f3641133bec363ec0bb74e7c7e08859c9092c",
+    "selection_manifest": "44e4420e436caec5e012c4ffc2c3b23657b5465dc4a41bb4dd63795bf77f00f2",
+    "summary": "9f7c5f21004203d57690fee86de63d2996f0ca98933938a524e131aed27fed36"
+  },
+  "limitations": [
+    "24 group-level proposals in equal-sized strata; not self-weighting or a population accuracy estimate",
+    "Evidence contexts are sampled, not every occurrence",
+    "No merge is approved; decisions default PENDING and must be signed by actual reviewers"
+  ],
+  "predicate_ids_sampled": 76,
+  "prioritized_previous_reviews_excluded": 11,
+  "proposals_sampled": 24,
+  "sampling_population": 1803,
+  "status": "READY_FOR_INDEPENDENT_MANUAL_REVIEW",
+  "stratum_counts": {
+    "entity_relations|COHESIVE|MULTI": 4,
+    "entity_relations|SPLIT_REQUIRED|MULTI": 4,
+    "entity_relations|SPLIT_REQUIRED|PAIR": 4,
+    "event_arguments|COHESIVE|MULTI": 4,
+    "event_arguments|SPLIT_REQUIRED|MULTI": 4,
+    "event_arguments|SPLIT_REQUIRED|PAIR": 4
+  },
+  "version": "week4b-stratified-qa-v1"
+}

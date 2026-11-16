@@ -113,3 +113,19 @@ Thumbs.db
 # Week4 remaining22 generated campaign material
 outputs/week4/week4a/annotations/gold25_remaining22_v1_2/input/
 outputs/week4/week4a/annotations/gold25_remaining22_v1_2/packages/
+
+# Week4b large reproducible embedding artifacts
+outputs/week4/week4b/week4b-embedding-full-v1/
+outputs/week4/week4b/**/_checkpoints/outputs/week4/week4b/**/checkpoints/
+
+# Generated Week4b per-item artifacts
+**/checkpoints/
+**/_checkpoints/
+outputs/week4/week4b/week4b-full-canonicalization-v1/validation_incidents/
+outputs/week4/week4b/week4b-full-canonicalization-v1/cluster_queue.jsonl
+outputs/week4/week4b/week4b-full-canonicalization-v1/member_evidence.jsonl
+outputs/week4/week4b/week4b-lineage-discovery-v1/exact_text_bridge_candidates.csv
+outputs/week4/week4b/week4b-priority-evidence-review-v1/priority_evidence_contexts.csv
+outputs/week4/week4b/week4b-priority-evidence-review-v1/priority_evidence_review_report_DRAFT.md
+outputs/week4/week4b/**/*_DRAFT.*
+outputs/week4/week4b/week4b-priority-evidence-review-v1/priority_review_brief.md
