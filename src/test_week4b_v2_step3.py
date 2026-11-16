@@ -18,7 +18,7 @@ spec.loader.exec_module(m)
 
 class Week4bV2Step3Tests(unittest.TestCase):
     def test_versions(self):
-        self.assertEqual(m.PATCH_VERSION, "week4b-v2-step3-v2-20261116")
+        self.assertEqual(m.PATCH_VERSION, "week4b-v2-step3-v3-20261116")
         self.assertEqual(m.PROMPT_VERSION, "week4b-v2-step3-define-v1")
         self.assertEqual(len(m.prompt_sha256()), 64)
 
@@ -152,6 +152,98 @@ class Week4bV2Step3Tests(unittest.TestCase):
         self.assertEqual(metrics["distinct_sentence_examples_added"], 1)
         self.assertEqual(metrics["repeat_sentence_assertion_examples_added"], 1)
         self.assertEqual(metrics["still_short"], [])
+
+
+    def test_chat_completions_structured_transport(self):
+        class Usage:
+            prompt_tokens = 10
+            completion_tokens = 5
+            total_tokens = 15
+
+        class Message:
+            refusal = None
+            parsed = m.PredicateDefinition(
+                definition="Indicates that a subject employs an object for an activity.",
+                subject_role="active entity",
+                object_role="resource or tool",
+            )
+
+        class Choice:
+            message = Message()
+
+        class Completion:
+            id = "resp-test"
+            choices = [Choice()]
+            usage = Usage()
+
+        class Parser:
+            def __init__(self):
+                self.kwargs = None
+
+            def parse(self, **kwargs):
+                self.kwargs = kwargs
+                return Completion()
+
+        class Completions:
+            def __init__(self):
+                self.parse = Parser().parse
+
+        class Chat:
+            def __init__(self):
+                self.completions = type("C", (), {})()
+                self.completions.parse = Parser().parse
+
+        parser = Parser()
+
+        class FakeClient:
+            pass
+
+        client = FakeClient()
+        client.beta = type("Beta", (), {})()
+        client.beta.chat = type("Chat", (), {})()
+        client.beta.chat.completions = type("Completions", (), {})()
+        client.beta.chat.completions.parse = parser.parse
+
+        item = {
+            "rank": 1,
+            "norm_key": "use",
+            "examples": [
+                {"evidence_text": "A uses B."},
+                {"evidence_text": "C uses D."},
+                {"evidence_text": "E uses F."},
+            ],
+        }
+
+        parsed, meta = m.call_definition(
+            client=client,
+            deployment="cti-gpt41mini-standard",
+            item=item,
+            temperature=0.0,
+            max_retries=1,
+            retry_base_seconds=0.0,
+        )
+        self.assertEqual(parsed.subject_role, "active entity")
+        self.assertEqual(meta["api_transport"], "chat.completions.parse")
+        self.assertEqual(meta["usage"]["input_tokens"], 10)
+        self.assertEqual(
+            parser.kwargs["response_format"],
+            m.PredicateDefinition,
+        )
+        self.assertEqual(len(parser.kwargs["messages"]), 2)
+
+    def test_retryability(self):
+        class E400(Exception):
+            status_code = 400
+
+        class E429(Exception):
+            status_code = 429
+
+        class E500(Exception):
+            status_code = 500
+
+        self.assertFalse(m._is_retryable_api_error(E400()))
+        self.assertTrue(m._is_retryable_api_error(E429()))
+        self.assertTrue(m._is_retryable_api_error(E500()))
 
 
     def test_checkpoint_roundtrip(self):

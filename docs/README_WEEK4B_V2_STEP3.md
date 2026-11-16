@@ -204,3 +204,23 @@ NEO4J_DATABASE
 ```
 
 `NEO4J_PASSWORD` deve essere presente nel `.env` quando il backfill è necessario.
+
+
+## Patch v3 — Azure Structured Outputs transport
+
+La chiamata LLM ufficiale usa:
+
+```python
+client.beta.chat.completions.parse(
+    model=deployment,
+    messages=[...],
+    response_format=PredicateDefinition,
+    temperature=0.0,
+)
+```
+
+Il prompt, `PROMPT_VERSION` e `PROMPT_SHA256` non cambiano: questa patch modifica
+solo il trasporto API.
+
+Gli errori HTTP 400 non vengono ritentati. Sono ritentati solo errori transitori
+come 429, 5xx e problemi di rete/timeout.

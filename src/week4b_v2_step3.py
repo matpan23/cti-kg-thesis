@@ -27,7 +27,7 @@ except Exception as exc:  # pragma: no cover
     ) from exc
 
 
-PATCH_VERSION = "week4b-v2-step3-v2-20261116"
+PATCH_VERSION = "week4b-v2-step3-v3-20261116"
 PROMPT_VERSION = "week4b-v2-step3-define-v1"
 
 DEFAULT_HEAD = Path(
@@ -571,6 +571,29 @@ def make_client(settings: dict[str, str]):
     )
 
 
+def _is_retryable_api_error(exc: Exception) -> bool:
+    """Retry only transient/network/provider errors, never deterministic 4xx bugs."""
+    status = getattr(exc, "status_code", None)
+    if status is not None:
+        try:
+            status = int(status)
+        except Exception:
+            status = None
+
+    if status is not None:
+        return status == 429 or status >= 500
+
+    name = type(exc).__name__.lower()
+    transient_markers = (
+        "timeout",
+        "connection",
+        "apiconnection",
+        "ratelimit",
+        "internalserver",
+    )
+    return any(marker in name for marker in transient_markers)
+
+
 def call_definition(
     client,
     deployment: str,
@@ -579,51 +602,73 @@ def call_definition(
     max_retries: int,
     retry_base_seconds: float,
 ) -> tuple[PredicateDefinition, dict[str, Any]]:
+    """Call Azure OpenAI Structured Outputs through Chat Completions.
+
+    Azure documents Pydantic Structured Outputs for GPT-4.1-mini through
+    beta.chat.completions.parse(messages=..., response_format=...).
+    """
     last_exc: Exception | None = None
 
     for attempt in range(1, max_retries + 1):
         try:
             started = time.time()
-            response = client.responses.parse(
+            completion = client.beta.chat.completions.parse(
                 model=deployment,
-                input=[
+                messages=[
                     {"role": "system", "content": SYSTEM_PROMPT},
                     {"role": "user", "content": build_user_prompt(item)},
                 ],
-                text_format=PredicateDefinition,
+                response_format=PredicateDefinition,
                 temperature=temperature,
             )
             elapsed = time.time() - started
 
-            parsed = response.output_parsed
-            if parsed is None:
-                raise RuntimeError("Structured output returned no output_parsed value.")
+            if not completion.choices:
+                raise RuntimeError("Structured output returned no choices.")
 
-            usage = getattr(response, "usage", None)
+            message = completion.choices[0].message
+            refusal = normalize_spaces(getattr(message, "refusal", "") or "")
+            if refusal:
+                raise RuntimeError(f"Model refusal: {refusal}")
+
+            parsed = getattr(message, "parsed", None)
+            if parsed is None:
+                raise RuntimeError(
+                    "Structured output returned no parsed Pydantic object."
+                )
+
+            usage = getattr(completion, "usage", None)
             usage_dict: dict[str, Any] = {}
             if usage is not None:
-                for attr in (
-                    "input_tokens",
-                    "output_tokens",
-                    "total_tokens",
-                ):
-                    value = getattr(usage, attr, None)
+                mapping = {
+                    "prompt_tokens": "input_tokens",
+                    "completion_tokens": "output_tokens",
+                    "total_tokens": "total_tokens",
+                }
+                for src_attr, dst_attr in mapping.items():
+                    value = getattr(usage, src_attr, None)
                     if value is not None:
-                        usage_dict[attr] = value
+                        usage_dict[dst_attr] = int(value)
 
             return parsed, {
-                "response_id": str(getattr(response, "id", "") or ""),
+                "response_id": str(getattr(completion, "id", "") or ""),
                 "latency_seconds": round(elapsed, 3),
                 "usage": usage_dict,
                 "attempt": attempt,
+                "api_transport": "chat.completions.parse",
             }
 
         except KeyboardInterrupt:
             raise
-        except Exception as exc:  # retry transient/provider errors conservatively
+        except Exception as exc:
             last_exc = exc
-            if attempt >= max_retries:
-                break
+
+            # A 400 is deterministic for this request shape; retrying only
+            # wastes time and quota. Retry 429/5xx/network failures only.
+            retryable = _is_retryable_api_error(exc)
+            if (not retryable) or attempt >= max_retries:
+                raise
+
             delay = min(retry_base_seconds * (2 ** (attempt - 1)), 30.0)
             print(
                 f"RETRY | rank={item['rank']} | key={item['norm_key']} | "
@@ -1005,6 +1050,7 @@ def main() -> int:
             "latency_seconds": meta["latency_seconds"],
             "usage": meta["usage"],
             "attempt": meta["attempt"],
+            "api_transport": meta.get("api_transport", "chat.completions.parse"),
         }
 
         append_checkpoint(cp, record)
@@ -1051,6 +1097,7 @@ def main() -> int:
         "examples_per_key": examples_per_key,
         "temperature": temperature,
         "deployment": settings["deployment"],
+        "api_transport": "chat.completions.parse",
         "auto_vague_flag_count": vague_count,
         "manual_review_sample_size": len(manual_review),
         "manual_review_seed": seed,
@@ -1072,6 +1119,7 @@ def main() -> int:
         "temperature": temperature,
         "examples_per_key": examples_per_key,
         "deployment": settings["deployment"],
+        "api_transport": "chat.completions.parse",
         "head_input": str(args.head),
         "normalized_input": str(args.normalized),
         "counts_input": str(args.counts),
