@@ -1,0 +1,7 @@
+{
+  "protocol_version": "week4b-v2-step2",
+  "seed": 42,
+  "target_coverage": 0.85,
+  "max_keys": 400,
+  "scope": "ENTITY_RELATION_ONLY"
+}
