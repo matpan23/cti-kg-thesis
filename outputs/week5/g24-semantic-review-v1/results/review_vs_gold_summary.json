@@ -1,0 +1,28 @@
+{
+  "scope": "G24 14 structurally recovered ENTITY_RELATION candidate reviews",
+  "review_rows": 14,
+  "user_review_decisions": {
+    "YES": 12,
+    "NO": 2
+  },
+  "review_reasons_nonempty": 0,
+  "provisional_gold_comparison": {
+    "PLAUSIBLE_GOLD_MATCH": 10,
+    "SOURCE_SUPPORTED_NO_DIRECT_GOLD_PAIR": 2,
+    "SOURCE_MEANING_CONCERN": 2
+  },
+  "gold_relation_assertions_G24": 87,
+  "human_gold_pair_adjudications_completed": 0,
+  "tp_fp_fn_not_computed": true,
+  "partial_f1_not_computed": true,
+  "strict_f1_not_computed": true,
+  "gate4": "NOT_ASSESSED",
+  "note": "Source-supported statements need not be included as same-shape Gold pairs. This is not a benchmark metric.",
+  "sha256_inputs": {
+    "G24.txt": "be225a6a69a36856dc1b36a7ec0e50f2a354e8add5cb382ebfbedafe6545e6f4",
+    "gold_g24_entity_inventory_v1_2.csv": "11bdafa3acd536caac28174d392098abf321da75f28328c125940857ef420d99",
+    "gold_g24_relation_assertions_v1_2.csv": "c98bdc7932cfcb9ada0b91ca299f23aede22530cdd79f0d72c602943597e0199",
+    "reviewer_submitted_14.csv": "9c9c6be85c60ddf94ebb414a9af808c01b9a572992fdc45ca880a8b86c8e0c7d",
+    "structural_candidates_frozen_14.csv": "ad07fbfa898537eaefb55af2cfb5d5896831a88a04f325ad232e50c2fb04ef1f"
+  }
+}

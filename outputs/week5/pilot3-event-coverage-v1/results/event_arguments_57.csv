@@ -1,0 +1,155 @@
+﻿frame_id,report,chunk_id,model_assertion_id,event_trigger,role_label,argument_entity_surface,event_local_id_if_verified,frame_identity_basis,evidence_absolute_start_char,evidence_absolute_end_char_exclusive,evidence_text_original,note
+G09-EF0001,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A5,became,topic,coronavirus,,HEURISTIC_TRIGGER_SAME_CHUNK,451,542,"Since the coronavirus became a worldwide health issue, the desire for more information and
+",An argument alone is not an entity-entity relation.
+G09-EF0002,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A6,capitalize,actor,threat actors,,HEURISTIC_TRIGGER_SAME_CHUNK,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",An argument alone is not an entity-entity relation.
+G09-EF0003,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A9,circulated,actor,cybercriminals,,HEURISTIC_TRIGGER_SAME_CHUNK,801,1080,"Proﬁting from global health concerns, natural disasters, and other extreme weather events is
+nothing new for cybercriminals. Scams related to SARS, H1N1 (swine ﬂu), and avian ﬂu have
+circulated online for more than a decade. According to reports from ZDnet, many state-sponsored
+",An argument alone is not an entity-entity relation.
+G09-EF0004,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A3,delivers,actor,APT36,,HEURISTIC_TRIGGER_SAME_CHUNK,10,93,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",An argument alone is not an entity-entity relation.
+G09-EF0005,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A8,generate,actor,threat actors,,HEURISTIC_TRIGGER_SAME_CHUNK,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",An argument alone is not an entity-entity relation.
+G09-EF0006,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A1,jumps on,actor,APT36,,HEURISTIC_TRIGGER_SAME_CHUNK,10,93,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",An argument alone is not an entity-entity relation.
+G09-EF0006,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A2,jumps on,topic,coronavirus,,HEURISTIC_TRIGGER_SAME_CHUNK,10,93,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",An argument alone is not an entity-entity relation.
+G09-EF0007,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A7,spread,actor,threat actors,,HEURISTIC_TRIGGER_SAME_CHUNK,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",An argument alone is not an entity-entity relation.
+G09-EF0008,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A12,was using,instrument,decoy health advisory document,,HEURISTIC_TRIGGER_SAME_CHUNK,1334,1428,"Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+",An argument alone is not an entity-entity relation.
+G09-EF0009,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A5,creates,directories created,directories with the names “Edlacar” and “Uahaiws”,,HEURISTIC_TRIGGER_SAME_CHUNK,2921,3045,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+and then checks the OS type.
+",An argument alone is not an entity-entity relation.
+G09-EF0010,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A2,performs,operation type,cyber-espionage operations,,HEURISTIC_TRIGGER_SAME_CHUNK,1566,1657,"embassies, and the government of India. APT36 performs cyber-espionage operations with the
+",An argument alone is not an entity-entity relation.
+G09-EF0011,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A1,spread,malware,Remote Administration Tool (RAT),,HEURISTIC_TRIGGER_SAME_CHUNK,1428,1471,"spread a Remote Administration Tool (RAT).
+",An argument alone is not an entity-entity relation.
+G09-EF0012,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A6,calls,called function,"Shell
+function",,HEURISTIC_TRIGGER_SAME_CHUNK,3808,3944,"“UnAldizip” function, dropping the RAT payload into the Edlacar directory. Finally, it calls the Shell
+function to execute the payload.
+",An argument alone is not an entity-entity relation.
+G09-EF0013,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A2,creates,created directories,two directories with the names “Edlacar” and “Uahaiws”,,HEURISTIC_TRIGGER_SAME_CHUNK,2921,3016,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+",An argument alone is not an entity-entity relation.
+G09-EF0014,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A4,drops,target directory,Uahaiws directory,,HEURISTIC_TRIGGER_SAME_CHUNK,3718,3808,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+",An argument alone is not an entity-entity relation.
+G09-EF0015,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A3,picks,payload version,"32bit or 64bit version of its RAT payload in zip
+format",,HEURISTIC_TRIGGER_SAME_CHUNK,3288,3459,"Based on the OS type, the macro picks either a 32bit or 64bit version of its RAT payload in zip
+format that is stored in one of the two textboxes in UserForm1 (Figure 3).
+",An argument alone is not an entity-entity relation.
+G09-EF0016,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A5,unzips,unzipped payload,RAT payload,,HEURISTIC_TRIGGER_SAME_CHUNK,3718,3911,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar directory. Finally, it calls the Shell
+",An argument alone is not an entity-entity relation.
+G09-EF0017,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004::EVENT_ARGUMENT::A1,sends,collected information about the victim,"list of running processes and
+their IDs",,HEURISTIC_TRIGGER_SAME_CHUNK,4558,4812,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5).
+",An argument alone is not an entity-entity relation.
+G09-EF0018,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A1,block,object,malicious macro execution,,HEURISTIC_TRIGGER_SAME_CHUNK,6178,6274,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+",An argument alone is not an entity-entity relation.
+G09-EF0019,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A2,protected,protected group,Malwarebytes users,,HEURISTIC_TRIGGER_SAME_CHUNK,6178,6274,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+",An argument alone is not an entity-entity relation.
+G09-EF0019,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A3,protected,protection layer,application behavior protection layer,,HEURISTIC_TRIGGER_SAME_CHUNK,6178,6374,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+well as its payload with our application behavior protection layer and real-time malware detection.
+",An argument alone is not an entity-entity relation.
+G11-EF0001,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001::EVENT_ARGUMENT::A2,suffered a network compromise,target,UK Government,,HEURISTIC_TRIGGER_SAME_CHUNK,300,391,"client, which provides a range of services to UK Government, suffered a network compromise
+",An argument alone is not an entity-entity relation.
+G11-EF0002,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002::EVENT_ARGUMENT::A4,install,instrument,Windows run key,,HEURISTIC_TRIGGER_SAME_CHUNK,1899,2078,"in order to install its persistence mechanism. This was achieved through the use of a simple
+Windows run key. We believe that APT15 could have employed this technique in order to
+",An argument alone is not an entity-entity relation.
+G11-EF0003,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002::EVENT_ARGUMENT::A2,required,object,batch scripts,,HEURISTIC_TRIGGER_SAME_CHUNK,1805,1899,"All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts
+",An argument alone is not an entity-entity relation.
+G11-EF0004,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A7,dump data,data source,Microsoft Exchange mailboxes,,HEURISTIC_TRIGGER_SAME_CHUNK,2683,2798,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+Microsoft Exchange mailboxes.
+",An argument alone is not an entity-entity relation.
+G11-EF0005,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A4,"issue
+a query to dump all data",database,SQL SharePoint database,,HEURISTIC_TRIGGER_SAME_CHUNK,2496,2683,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'spdata'. The group
+",An argument alone is not an entity-entity relation.
+G11-EF0006,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A11,managed to regain access,access mechanism,corporate VPN solution,,HEURISTIC_TRIGGER_SAME_CHUNK,3058,3239,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+",An argument alone is not an entity-entity relation.
+G11-EF0006,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A12,managed to regain access,credential,VPN certificate,,HEURISTIC_TRIGGER_SAME_CHUNK,3058,3239,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+",An argument alone is not an entity-entity relation.
+G11-EF0006,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A13,managed to regain access,source host,compromised host,,HEURISTIC_TRIGGER_SAME_CHUNK,3058,3257,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+compromised host.
+",An argument alone is not an entity-entity relation.
+G11-EF0007,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A14,opted for,malware,DNS based backdoor,,HEURISTIC_TRIGGER_SAME_CHUNK,3257,3342,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+",An argument alone is not an entity-entity relation.
+G11-EF0008,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A5,used,tool,keyloggers,,HEURISTIC_TRIGGER_SAME_CHUNK,2683,2768,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+",An argument alone is not an entity-entity relation.
+G11-EF0008,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A6,used,tool,.NET tool,,HEURISTIC_TRIGGER_SAME_CHUNK,2683,2768,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+",An argument alone is not an entity-entity relation.
+G11-EF0009,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A15,was achieved,persistence mechanism,Nwsapagent,,HEURISTIC_TRIGGER_SAME_CHUNK,3342,3411,"used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+",An argument alone is not an entity-entity relation.
+G11-EF0010,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A16,was performed,communication channel,TXT record of the DNS protocol,,HEURISTIC_TRIGGER_SAME_CHUNK,3411,3494,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+",An argument alone is not an entity-entity relation.
+G11-EF0011,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A3,would connect,database,SQL SharePoint database,,HEURISTIC_TRIGGER_SAME_CHUNK,2496,2587,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+",An argument alone is not an entity-entity relation.
+G11-EF0012,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A7,can be found,published tools,decode scripts,,HEURISTIC_TRIGGER_SAME_CHUNK,4041,4127,"decode scripts can be found on our Github page: https://github.com/nccgroup/Royal_APT
+",An argument alone is not an entity-entity relation.
+G11-EF0013,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A10,conducted,technique conducted,Lateral movement,,HEURISTIC_TRIGGER_SAME_CHUNK,4415,4503,"Lateral movement was conducted through by a combination of net command, mounting the C$
+",An argument alone is not an entity-entity relation.
+G11-EF0013,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A11,conducted,tool used,net command,,HEURISTIC_TRIGGER_SAME_CHUNK,4415,4503,"Lateral movement was conducted through by a combination of net command, mounting the C$
+",An argument alone is not an entity-entity relation.
+G11-EF0013,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A12,conducted,resource used,"C$
+share of hosts",,HEURISTIC_TRIGGER_SAME_CHUNK,4415,4593,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+",An argument alone is not an entity-entity relation.
+G11-EF0013,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A13,conducted,targets,compromised hosts,,HEURISTIC_TRIGGER_SAME_CHUNK,4415,4593,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+",An argument alone is not an entity-entity relation.
+G11-EF0014,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A6,gain,insight gained,attacker's TTPs,,HEURISTIC_TRIGGER_SAME_CHUNK,3951,4041,"the compromised hosts and were able to gain a clear insight into the attacker's TTPs. Our
+",An argument alone is not an entity-entity relation.
+G11-EF0015,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A17,noticed,observation,typographical mistake,,HEURISTIC_TRIGGER_SAME_CHUNK,4707,4796,"During our analysis of the decoded attacker commands we noticed a typographical mistake,
+",An argument alone is not an entity-entity relation.
+G11-EF0015,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A18,noticed,artifact observed,folder name 'systme',,HEURISTIC_TRIGGER_SAME_CHUNK,4707,4889,"During our analysis of the decoded attacker commands we noticed a typographical mistake,
+shown below in the folder name 'systme'. This indicates that a human operative was executing
+",An argument alone is not an entity-entity relation.
+G11-EF0016,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A8,reaffirmed,subject,APT15,,HEURISTIC_TRIGGER_SAME_CHUNK,4127,4217,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+",An argument alone is not an entity-entity relation.
+G11-EF0017,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A3,uncover,commands executed by,attacker,,HEURISTIC_TRIGGER_SAME_CHUNK,3720,3861,"these files and reverse engineer the encoding routine used by the backdoors in order to
+uncover the exact commands executed by the attacker.
+",An argument alone is not an entity-entity relation.
+G11-EF0018,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A14,used,actor,APT15,,HEURISTIC_TRIGGER_SAME_CHUNK,4503,4685,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+",An argument alone is not an entity-entity relation.
+G11-EF0018,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A15,used,tool used,RemoteExec,,HEURISTIC_TRIGGER_SAME_CHUNK,4503,4685,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+",An argument alone is not an entity-entity relation.
+G11-EF0018,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A16,used,artifacts executed,"batch
+scripts and binaries",,HEURISTIC_TRIGGER_SAME_CHUNK,4503,4707,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries.
+",An argument alone is not an entity-entity relation.
+G11-EF0019,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A9,utilised,tools used,Windows commands,,HEURISTIC_TRIGGER_SAME_CHUNK,4217,4293,"the land'. They utilised Windows commands in order to enumerate and conduct
+",An argument alone is not an entity-entity relation.
+G11-EF0020,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A1,were able to recover,recovered commands,C2 commands,,HEURISTIC_TRIGGER_SAME_CHUNK,3634,3808,"based backdoors, a number of C2 commands were cached to disk. We were able to recover
+these files and reverse engineer the encoding routine used by the backdoors in order to
+",An argument alone is not an entity-entity relation.
+G11-EF0020,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A2,were able to recover,recovered malware,backdoors,,HEURISTIC_TRIGGER_SAME_CHUNK,3634,3808,"based backdoors, a number of C2 commands were cached to disk. We were able to recover
+these files and reverse engineer the encoding routine used by the backdoors in order to
+",An argument alone is not an entity-entity relation.
+G11-EF0020,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A4,were able to recover,targets,compromised hosts,,HEURISTIC_TRIGGER_SAME_CHUNK,3861,4041,"In total, we were able to recover more than 200 commands executed by the attacker against
+the compromised hosts and were able to gain a clear insight into the attacker's TTPs. Our
+",An argument alone is not an entity-entity relation.
+G11-EF0020,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A5,were able to recover,actor,attacker,,HEURISTIC_TRIGGER_SAME_CHUNK,3861,3951,"In total, we were able to recover more than 200 commands executed by the attacker against
+",An argument alone is not an entity-entity relation.
+G24-EF0001,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002::EVENT_ARGUMENT::A2,identifies,partner organization,Huawei Technologies,EV4,RAW_LOCAL_EVENT_ID,2697,2910,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+",An argument alone is not an entity-entity relation.
+G24-EF0001,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002::EVENT_ARGUMENT::A3,identifies,partner organization,Guangdong Information Technology Security Evaluation Center,EV4,RAW_LOCAL_EVENT_ID,2697,2918,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",An argument alone is not an entity-entity relation.
+G24-EF0002,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003::EVENT_ARGUMENT::A1,cooperatively partners with,partner,Huawei Technologies,EV1,RAW_LOCAL_EVENT_ID,2731,2918,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",An argument alone is not an entity-entity relation.
+G24-EF0002,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003::EVENT_ARGUMENT::A2,cooperatively partners with,partner,Guangdong Information Technology Security Evaluation Center,EV1,RAW_LOCAL_EVENT_ID,2731,2918,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",An argument alone is not an entity-entity relation.

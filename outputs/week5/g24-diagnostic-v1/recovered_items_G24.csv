@@ -1,0 +1,7 @@
+﻿chunk_index,item_kind,local_id,extraction_rejection_reason,grounding_final_state
+2,entity,E13,surface/trigger not found by exact or whitespace-normalized matching in mention window,NOT_REJECTED_IN_GROUNDING
+2,event,EV3,surface/trigger not found by exact or whitespace-normalized matching in mention window,NOT_REJECTED_IN_GROUNDING
+3,entity,E5,surface/trigger not found by exact or whitespace-normalized matching in mention window,NOT_REJECTED_IN_GROUNDING
+3,event,EV4,surface/trigger not found by exact or whitespace-normalized matching in mention window,NOT_REJECTED_IN_GROUNDING
+6,entity,E7,surface/trigger not found by exact or whitespace-normalized matching in mention window,NOT_REJECTED_IN_GROUNDING
+6,event,EV2,surface/trigger not found by exact or whitespace-normalized matching in mention window,NOT_REJECTED_IN_GROUNDING

@@ -1,0 +1,71 @@
+{
+  "version": "week5-pilot3-pair-adjudication-v1",
+  "label": "HUMAN_PAIR_ADJUDICATED_PILOT3_CLOSED_WORLD_NOT_GATE4",
+  "metric_scope": "ENTITY_RELATION vs annotated Gold relation assertions; EVENT_ARGUMENT excluded",
+  "scores": {
+    "baseline_original_17": {
+      "gold": 169,
+      "predictions": 17,
+      "tp": 10,
+      "fp": 7,
+      "fn": 159,
+      "precision": 0.5882352941176471,
+      "recall": 0.05917159763313609,
+      "f1": 0.10752688172043011
+    },
+    "improved_29": {
+      "gold": 169,
+      "predictions": 29,
+      "tp": 20,
+      "fp": 9,
+      "fn": 149,
+      "precision": 0.6896551724137931,
+      "recall": 0.11834319526627218,
+      "f1": 0.20202020202020202
+    },
+    "per_report_improved": {
+      "G09": {
+        "gold": 24,
+        "predictions": 2,
+        "tp": 0,
+        "fp": 2,
+        "fn": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "G11": {
+        "gold": 58,
+        "predictions": 15,
+        "tp": 10,
+        "fp": 5,
+        "fn": 48,
+        "precision": 0.6666666666666666,
+        "recall": 0.1724137931034483,
+        "f1": 0.273972602739726
+      },
+      "G24": {
+        "gold": 87,
+        "predictions": 12,
+        "tp": 10,
+        "fp": 2,
+        "fn": 77,
+        "precision": 0.8333333333333334,
+        "recall": 0.11494252873563218,
+        "f1": 0.20202020202020202
+      }
+    }
+  },
+  "gold3_not_25": true,
+  "strict_typed": null,
+  "gate4": "NOT_ASSESSED",
+  "review_file_sha256": "f4e9a575d9f8f2e5ce3174bf1325076815a5994f53af1822aaba3a602b089cc2",
+  "input_sha256": {
+    "pilot_manifest": "61735e74b6918f1b69ae0abf6420e6818308a1d6f8e5b7ab15985af7f19c0fbc",
+    "original_model_export": "80d10e694620b67a16bbbcdef7a283b1bf0a30993a6450ea2fc81db7e39bd380",
+    "gold_assertions": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3",
+    "candidate_14": "ad07fbfa898537eaefb55af2cfb5d5896831a88a04f325ad232e50c2fb04ef1f",
+    "reviewer_14_synced": "9c9c6be85c60ddf94ebb414a9af808c01b9a572992fdc45ca880a8b86c8e0c7d",
+    "provisional_audit": "1e38382e11f296cf3ef57babfdd94f643098083fb02b561884bb01109ec3afb5"
+  }
+}

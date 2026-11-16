@@ -1,0 +1,116 @@
+﻿frame_id,report,chunk_id,trigger_surface,frame_identity_basis,local_event_id_if_verified,argument_count,arguments_roles_and_entities,model_assertion_ids,evidence_absolute_start_char,evidence_absolute_end_char_exclusive,evidence_text_original,interpretation_warning
+G09-EF0001,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,became,HEURISTIC_TRIGGER_SAME_CHUNK,,1,topic=coronavirus,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A5,451,542,"Since the coronavirus became a worldwide health issue, the desire for more information and
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0002,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,capitalize,HEURISTIC_TRIGGER_SAME_CHUNK,,1,actor=threat actors,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A6,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0003,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,circulated,HEURISTIC_TRIGGER_SAME_CHUNK,,1,actor=cybercriminals,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A9,801,1080,"Proﬁting from global health concerns, natural disasters, and other extreme weather events is
+nothing new for cybercriminals. Scams related to SARS, H1N1 (swine ﬂu), and avian ﬂu have
+circulated online for more than a decade. According to reports from ZDnet, many state-sponsored
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0004,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,delivers,HEURISTIC_TRIGGER_SAME_CHUNK,,1,actor=APT36,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A3,10,93,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0005,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,generate,HEURISTIC_TRIGGER_SAME_CHUNK,,1,actor=threat actors,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A8,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0006,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,jumps on,HEURISTIC_TRIGGER_SAME_CHUNK,,2,actor=APT36 | topic=coronavirus,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A1 | CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A2,10,93,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0007,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,spread,HEURISTIC_TRIGGER_SAME_CHUNK,,1,actor=threat actors,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A7,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0008,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,was using,HEURISTIC_TRIGGER_SAME_CHUNK,,1,instrument=decoy health advisory document,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A12,1334,1428,"Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0009,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,creates,HEURISTIC_TRIGGER_SAME_CHUNK,,1,directories created=directories with the names “Edlacar” and “Uahaiws”,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A5,2921,3045,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+and then checks the OS type.
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0010,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,performs,HEURISTIC_TRIGGER_SAME_CHUNK,,1,operation type=cyber-espionage operations,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A2,1566,1657,"embassies, and the government of India. APT36 performs cyber-espionage operations with the
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0011,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,spread,HEURISTIC_TRIGGER_SAME_CHUNK,,1,malware=Remote Administration Tool (RAT),CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A1,1428,1471,"spread a Remote Administration Tool (RAT).
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0012,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,calls,HEURISTIC_TRIGGER_SAME_CHUNK,,1,"called function=Shell
+function",CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A6,3808,3944,"“UnAldizip” function, dropping the RAT payload into the Edlacar directory. Finally, it calls the Shell
+function to execute the payload.
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0013,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,creates,HEURISTIC_TRIGGER_SAME_CHUNK,,1,created directories=two directories with the names “Edlacar” and “Uahaiws”,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A2,2921,3016,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0014,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,drops,HEURISTIC_TRIGGER_SAME_CHUNK,,1,target directory=Uahaiws directory,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A4,3718,3808,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0015,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,picks,HEURISTIC_TRIGGER_SAME_CHUNK,,1,"payload version=32bit or 64bit version of its RAT payload in zip
+format",CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A3,3288,3459,"Based on the OS type, the macro picks either a 32bit or 64bit version of its RAT payload in zip
+format that is stored in one of the two textboxes in UserForm1 (Figure 3).
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0016,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,unzips,HEURISTIC_TRIGGER_SAME_CHUNK,,1,unzipped payload=RAT payload,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A5,3718,3911,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar directory. Finally, it calls the Shell
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0017,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004,sends,HEURISTIC_TRIGGER_SAME_CHUNK,,1,"collected information about the victim=list of running processes and
+their IDs",CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004::EVENT_ARGUMENT::A1,4558,4812,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5).
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0018,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,block,HEURISTIC_TRIGGER_SAME_CHUNK,,1,object=malicious macro execution,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A1,6178,6274,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G09-EF0019,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,protected,HEURISTIC_TRIGGER_SAME_CHUNK,,2,protected group=Malwarebytes users | protection layer=application behavior protection layer,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A2 | CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A3,6178,6374,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+well as its payload with our application behavior protection layer and real-time malware detection.
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0001,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,suffered a network compromise,HEURISTIC_TRIGGER_SAME_CHUNK,,1,target=UK Government,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001::EVENT_ARGUMENT::A2,300,391,"client, which provides a range of services to UK Government, suffered a network compromise
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0002,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,install,HEURISTIC_TRIGGER_SAME_CHUNK,,1,instrument=Windows run key,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002::EVENT_ARGUMENT::A4,1899,2078,"in order to install its persistence mechanism. This was achieved through the use of a simple
+Windows run key. We believe that APT15 could have employed this technique in order to
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0003,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,required,HEURISTIC_TRIGGER_SAME_CHUNK,,1,object=batch scripts,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002::EVENT_ARGUMENT::A2,1805,1899,"All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0004,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,dump data,HEURISTIC_TRIGGER_SAME_CHUNK,,1,data source=Microsoft Exchange mailboxes,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A7,2683,2798,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+Microsoft Exchange mailboxes.
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0005,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,"issue
+a query to dump all data",HEURISTIC_TRIGGER_SAME_CHUNK,,1,database=SQL SharePoint database,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A4,2496,2683,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'spdata'. The group
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0006,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,managed to regain access,HEURISTIC_TRIGGER_SAME_CHUNK,,3,access mechanism=corporate VPN solution | credential=VPN certificate | source host=compromised host,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A11 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A12 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A13,3058,3257,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+compromised host.
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0007,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,opted for,HEURISTIC_TRIGGER_SAME_CHUNK,,1,malware=DNS based backdoor,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A14,3257,3342,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0008,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,used,HEURISTIC_TRIGGER_SAME_CHUNK,,2,tool=keyloggers | tool=.NET tool,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A5 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A6,2683,2768,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0009,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,was achieved,HEURISTIC_TRIGGER_SAME_CHUNK,,1,persistence mechanism=Nwsapagent,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A15,3342,3411,"used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0010,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,was performed,HEURISTIC_TRIGGER_SAME_CHUNK,,1,communication channel=TXT record of the DNS protocol,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A16,3411,3494,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0011,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,would connect,HEURISTIC_TRIGGER_SAME_CHUNK,,1,database=SQL SharePoint database,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A3,2496,2587,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0012,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,can be found,HEURISTIC_TRIGGER_SAME_CHUNK,,1,published tools=decode scripts,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A7,4041,4127,"decode scripts can be found on our Github page: https://github.com/nccgroup/Royal_APT
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0013,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,conducted,HEURISTIC_TRIGGER_SAME_CHUNK,,4,"technique conducted=Lateral movement | tool used=net command | resource used=C$
+share of hosts | targets=compromised hosts",AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A10 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A11 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A12 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A13,4415,4593,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0014,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,gain,HEURISTIC_TRIGGER_SAME_CHUNK,,1,insight gained=attacker's TTPs,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A6,3951,4041,"the compromised hosts and were able to gain a clear insight into the attacker's TTPs. Our
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0015,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,noticed,HEURISTIC_TRIGGER_SAME_CHUNK,,2,observation=typographical mistake | artifact observed=folder name 'systme',AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A17 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A18,4707,4889,"During our analysis of the decoded attacker commands we noticed a typographical mistake,
+shown below in the folder name 'systme'. This indicates that a human operative was executing
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0016,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,reaffirmed,HEURISTIC_TRIGGER_SAME_CHUNK,,1,subject=APT15,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A8,4127,4217,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0017,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,uncover,HEURISTIC_TRIGGER_SAME_CHUNK,,1,commands executed by=attacker,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A3,3720,3861,"these files and reverse engineer the encoding routine used by the backdoors in order to
+uncover the exact commands executed by the attacker.
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0018,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,used,HEURISTIC_TRIGGER_SAME_CHUNK,,3,"actor=APT15 | tool used=RemoteExec | artifacts executed=batch
+scripts and binaries",AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A14 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A15 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A16,4503,4707,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries.
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0019,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,utilised,HEURISTIC_TRIGGER_SAME_CHUNK,,1,tools used=Windows commands,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A9,4217,4293,"the land'. They utilised Windows commands in order to enumerate and conduct
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G11-EF0020,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,were able to recover,HEURISTIC_TRIGGER_SAME_CHUNK,,4,recovered commands=C2 commands | recovered malware=backdoors | targets=compromised hosts | actor=attacker,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A1 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A2 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A4 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A5,3634,4041,"based backdoors, a number of C2 commands were cached to disk. We were able to recover
+these files and reverse engineer the encoding routine used by the backdoors in order to
+uncover the exact commands executed by the attacker.
+In total, we were able to recover more than 200 commands executed by the attacker against
+the compromised hosts and were able to gain a clear insight into the attacker's TTPs. Our
+",Grouping by identical trigger in same chunk is provisional; may conflate different events.
+G24-EF0001,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,identifies,RAW_LOCAL_EVENT_ID,EV4,2,partner organization=Huawei Technologies | partner organization=Guangdong Information Technology Security Evaluation Center,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002::EVENT_ARGUMENT::A2 | AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002::EVENT_ARGUMENT::A3,2697,2918,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",Event ID from G24 original parsed LLM output; semantic mapping still unverified.
+G24-EF0002,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,cooperatively partners with,RAW_LOCAL_EVENT_ID,EV1,2,partner=Huawei Technologies | partner=Guangdong Information Technology Security Evaluation Center,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003::EVENT_ARGUMENT::A1 | AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003::EVENT_ARGUMENT::A2,2731,2918,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",Event ID from G24 original parsed LLM output; semantic mapping still unverified.

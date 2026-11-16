@@ -1,0 +1,5 @@
+﻿prediction_id,report,subject_surface,predicate,object_surface,model_evidence,pair_decision_original,reviewer_reason_original,candidate_universe_exact_endpoint_pair_count,candidate_universe_exact_endpoint_pairs,gold_assertions_exact_endpoint_pair_count,gold_assertions_exact_endpoint_pairs,audit_flag,next_action
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::ENTITY_RELATION::R1,G09,APT36,delivers,Crimson RAT,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",UNCERTAIN,"Relazione esplicita nella fonte, ma coppia non presente nell'universo Gold. Richiede audit della copertura.",0,,0,,EXACT_PAIR_NOT_IN_CANDIDATE_UNIVERSE,INDEPENDENT_GOLD_COVERAGE_AUDIT_REQUIRED
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004::ENTITY_RELATION::R1,G09,Crimson RAT,connects to,hardcoded C&C IP addresses,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+",UNCERTAIN,"Relazione esplicita nella fonte, ma coppia non presente nell'universo Gold. Richiede audit della copertura.",0,,0,,EXACT_PAIR_NOT_IN_CANDIDATE_UNIVERSE,INDEPENDENT_GOLD_COVERAGE_AUDIT_REQUIRED

@@ -1,0 +1,88 @@
+{
+  "experiment": "week5-g24-evidence-scoped-recovery-v1",
+  "original_grounding_baseline": {
+    "accepted_entities": 29,
+    "accepted_events": 15,
+    "accepted_entity_relations": 0,
+    "accepted_event_arguments": 4,
+    "rejections": 83
+  },
+  "proposed_entity_relations": 30,
+  "decision_counts": {
+    "STRUCTURAL_CANDIDATE_REVIEW_REQUIRED": 14,
+    "UNRESOLVED": 10,
+    "AMBIGUOUS": 6
+  },
+  "by_chunk": [
+    {
+      "chunk_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001",
+      "proposed": 4,
+      "structural_candidates": 3,
+      "ambiguous": 0,
+      "unresolved": 1,
+      "rejected": 0
+    },
+    {
+      "chunk_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002",
+      "proposed": 7,
+      "structural_candidates": 5,
+      "ambiguous": 0,
+      "unresolved": 2,
+      "rejected": 0
+    },
+    {
+      "chunk_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003",
+      "proposed": 3,
+      "structural_candidates": 0,
+      "ambiguous": 1,
+      "unresolved": 2,
+      "rejected": 0
+    },
+    {
+      "chunk_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00004",
+      "proposed": 4,
+      "structural_candidates": 2,
+      "ambiguous": 2,
+      "unresolved": 0,
+      "rejected": 0
+    },
+    {
+      "chunk_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005",
+      "proposed": 5,
+      "structural_candidates": 2,
+      "ambiguous": 0,
+      "unresolved": 3,
+      "rejected": 0
+    },
+    {
+      "chunk_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00006",
+      "proposed": 5,
+      "structural_candidates": 1,
+      "ambiguous": 3,
+      "unresolved": 1,
+      "rejected": 0
+    },
+    {
+      "chunk_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00007",
+      "proposed": 2,
+      "structural_candidates": 1,
+      "ambiguous": 0,
+      "unresolved": 1,
+      "rejected": 0
+    }
+  ],
+  "label": "STRUCTURALLY_GROUNDED_CANDIDATES_NOT_GOLD_TRUE_POSITIVES",
+  "strict": {
+    "must_overlap_original_mention_citation": true,
+    "must_overlap_original_entity_evidence": true,
+    "must_overlap_original_assertion_evidence": true,
+    "max_assertion_endpoint_closure_extra_units": 2,
+    "max_evidence_lines": 12,
+    "reject_ambiguous_endpoint_occurrences": true,
+    "no_fuzzy_matching": true,
+    "semantic_validation_needed": true
+  },
+  "no_azure": true,
+  "no_neo4j": true,
+  "f1_not_evaluated": true
+}

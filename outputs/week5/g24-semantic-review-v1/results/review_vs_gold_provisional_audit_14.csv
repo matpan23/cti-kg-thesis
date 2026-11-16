@@ -1,0 +1,46 @@
+﻿chunk_suffix,local_id,subject_surface,predicate,object_surface,original_reviewer_decision,original_reviewer_reason,original_reviewer_identifier,audit_category,provisional_gold_relation_candidate_id,provisional_gold_assertion_index,gold_subject,gold_predicate,gold_object,gold_assertion_status,assistant_audit_reason_not_final,suggested_followup_not_an_override,evidence_text
+00001,R1,APT3,attributed to,Chinese Ministry of State Security,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0003,1,APT3,is attributed to,Chinese Ministry of State Security,HEDGED,"Source reports a high-confidence *attribution*, not independent proof; preserve HEDGED qualifier.","YES (source-supported, preserving uncertainty)","This is the first time researchers have been able to attribute a
+threat actor group with a high degree of confidence to the
+Ministry of State Security.
+Key Takeaways
+APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the
+Chinese Ministry of State Security (MSS).
+"
+00001,R2,intrusiontruth,attributed APT3 to,Guangzhou Boyu Information Technology Company,YES,,Matteo,SOURCE_SUPPORTED_NO_DIRECT_GOLD_PAIR,,,,,,,Ternary statement encodes APT3 inside predicate; Gold instead records APT3 attributed to company. Do not equate these directed triples.,YES for source support; separate Gold coverage review,"On May 9, a mysterious group called “intrusiontruth” attributed APT3 to a company, Guangzhou Boyu
+Information Technology Company, based in Guangzhou, China.
+"
+00001,R4,intrusiontruth,identified contractor for,Chinese Ministry of State Security,YES,,Matteo,SOURCE_SUPPORTED_NO_DIRECT_GOLD_PAIR,,,,,,,Sentence says intrusiontruth identified an MSS contractor as behind intrusions. Extracted pair omits contractor identity and APT3; not the same triple as Gold.,YES with qualification; no direct Gold pairing,"On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions.
+"
+00002,R1,APT3,also known as,UPS,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0022,1,APT3,is also known as,UPS,ASSERTED,APT3 is explicitly also known as UPS in evidence.,YES,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+"
+00002,R2,APT3,also known as,Gothic Panda,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0025,1,APT3,is another name for,Gothic Panda,ASSERTED,APT3 alias Gothic Panda explicitly stated; predicate wording differs from Gold but meaning agrees.,YES,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+"
+00002,R3,APT3,also known as,TG-011,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0026,1,APT3,is another name for,TG-011,ASSERTED,APT3 alias TG-011 explicitly stated; predicate wording differs from Gold but meaning agrees.,YES,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+"
+00002,R6,Boyusec,cooperatively partners with,Huawei Technologies,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0056,1,Boyusec,partners with,Huawei Technologies,ASSERTED,Evidence explicitly lists Boyusec partnership with Huawei Technologies.,YES,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+"
+00002,R7,Boyusec,cooperatively partners with,Guangdong Information Technology Security Evaluation Center,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0057,1,Boyusec,partners with,Guangdong Information Technology Security Evaluation Center,ASSERTED,Evidence explicitly lists Boyusec partnership with Guangdong Information Technology Security Evaluation Center.,YES,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+"
+00004,R2,CNITSEC,is run by,MSS,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0095,1,MSS,runs,CNITSEC,ASSERTED,CNITSEC is run by MSS; same meaning as inverse directed Gold MSS runs CNITSEC.,YES (inverse direction) ,"Digital Domain, CNITSEC is run by the MSS and houses much of the intelligence service’s technical cyber
+"
+00004,R4,Wu Shizhong,self-identifies as,MSS,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0099,1,Wu Shizhong,self-identifies as,MSS,ASSERTED,Wu Shizhong self-identifies as MSS; source and Gold use same wording.,YES,"activities in intelligence operations. CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+"
+00005,R3,MSS,composed of,provincial-level governments,NO,,Matteo,SOURCE_MEANING_CONCERN,,,,,,,"Evidence says national, provincial and local *elements*, not provincial-level *governments*. Stronger specific organizational category is unsupported.",NO suggested; request human reconsideration,"According to scholars of Chinese intelligence, the MSS is composed of national, provincial, and local elements.
+Many of these elements, especially at the provincial and local levels, include organizations with valid public missions
+to act as a cover for MSS intelligence operations. Some of these organizations include think tanks such as CICIR,
+while others include provincial-level governments and local offices.
+"
+00005,R4,MSS,composed of,local offices,NO,,Matteo,SOURCE_MEANING_CONCERN,,,,,,,"Evidence says local *elements*, not *offices*. This substitutes an organizational type not explicitly asserted.",NO suggested; request human reconsideration,"According to scholars of Chinese intelligence, the MSS is composed of national, provincial, and local elements.
+Many of these elements, especially at the provincial and local levels, include organizations with valid public missions
+to act as a cover for MSS intelligence operations. Some of these organizations include think tanks such as CICIR,
+while others include provincial-level governments and local offices.
+"
+00006,R4,Huawei,partner of,Boyusec,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0127,1,Boyusec,partners with,Huawei,ASSERTED,Partner relation is symmetric in this context; reverse surface order is supported by Boyusec-Huawei partnership.,YES (symmetric relation),"According to its website, Boyusec has only two collaborative partners, one of which (Huawei) it is working
+"
+00007,R1,Boyusec,is an asset of,MSS,YES,,Matteo,PLAUSIBLE_GOLD_MATCH,G24-RC0140,1,Boyusec,is an asset of,MSS,HEDGED,Source says research indicates Boyusec is an MSS asset. Retain HEDGED/attribution qualifier.,"YES (source-supported, preserving uncertainty)","APT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is
+an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.
+"

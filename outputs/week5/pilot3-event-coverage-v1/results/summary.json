@@ -1,0 +1,46 @@
+{
+  "candidate_event_frames": 41,
+  "evaluation_scope": "OFFLINE_DIAGNOSTIC_ONLY_NOT_NEW_F1",
+  "event_arguments_by_report": {
+    "G09": 21,
+    "G11": 32,
+    "G24": 4
+  },
+  "frame_identity_heuristic_other_reports": 39,
+  "frame_identity_verified_g24": 2,
+  "frozen_baseline_entity_relation_f1": 0.10752688172043011,
+  "frozen_improved_entity_relation_f1": 0.20202020202020202,
+  "frozen_neo4j_event_arguments": 57,
+  "gate4": "NOT_ASSESSED",
+  "input_sha256": {
+    "G09_original.txt": "c6a54f5528150d75444a3a99813ca82b8387d61f61af7e0018a72559e2fddc9b",
+    "G11_original.txt": "efc1fdc0258bd7461e968e68749a4e313f7014f8dd84422b03786490de00e0c5",
+    "G24_original.txt": "be225a6a69a36856dc1b36a7ec0e50f2a354e8add5cb382ebfbedafe6545e6f4",
+    "g24_chunks_verified_frozen.jsonl": "9ebca2f0fb5def7c7a8f472fb774a67babb6742f94d4d30a9ad2dc8ca0c2a55c",
+    "g24_raw_extractions_v5_2_frozen.jsonl": "d9f903a2a2d75dbc19e10a082740bc2e6393147bc59344486e7e342be06b0368",
+    "gold_entity_inventory_v1_2_frozen.csv": "304b9ef12dadeadc75918c269ad0f45ae9a9fa40ce38a1f47f0d5bba171381d7",
+    "gold_relation_assertions_v1_2_frozen.csv": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3",
+    "model_neo4j_pilot3_frozen.csv": "80d10e694620b67a16bbbcdef7a283b1bf0a30993a6450ea2fc81db7e39bd380",
+    "pair_decisions_29_adjudicated_frozen.csv": "f4e9a575d9f8f2e5ce3174bf1325076815a5994f53af1822aaba3a602b089cc2",
+    "scores_after_human_pair_review_frozen.json": "67c5b036b8c671c6031a2fc4b2caa613b6a06766cfef4e9e3af9b7511589adb8"
+  },
+  "missing_gold_by_report": {
+    "G09": 24,
+    "G11": 48,
+    "G24": 77
+  },
+  "no_azure_no_neo4j": true,
+  "original_gold_assertions": 169,
+  "partial_event_frame": "NOT_EVALUATED",
+  "raw_g24_entity_relation_proposals": 30,
+  "reviewed_entity_relation_matches": 20,
+  "strict_typed": "NOT_EVALUATED",
+  "unmatched_gold_assertions": 149,
+  "unmatched_signal_counts": {
+    "NO_OVERLAPPING_RELATION_EVIDENCE_IN_SAVED_G24_RAW": 33,
+    "RAW_ENTITY_RELATION_EVIDENCE_OVERLAP_ONLY": 44,
+    "RAW_EXTRACTION_NOT_INCLUDED_FOR_THIS_REPORT": 72
+  },
+  "user_review_is_required_for_semantic_and_causal_claims": true,
+  "version": "week5-pilot3-event-coverage-v1"
+}

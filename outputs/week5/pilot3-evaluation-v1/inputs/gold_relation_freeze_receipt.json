@@ -1,0 +1,45 @@
+{
+  "status": "WEEK4_FINAL_GOLD_RELATION_V1_2_FROZEN",
+  "artifact_id": "week4-final-gold-relation-v1.2",
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gate3_status": "PASS",
+  "kappa_entity_frozen": 0.8991899189918992,
+  "kappa_relation_presence_frozen": 0.8160395961508125,
+  "relation_candidate_universe_total": 491,
+  "gold_present_relations": 166,
+  "gold_absent_relations": 325,
+  "semantic_auto_accept_total": 34,
+  "semantic_reviewed_total": 132,
+  "semantic_selected_source_counts": {
+    "A": 92,
+    "B": 40
+  },
+  "final_assertion_total": 169,
+  "distinct_final_predicate_strings": 77,
+  "assertion_status_counts": {
+    "HEDGED": 19,
+    "ASSERTED": 149,
+    "NEGATED": 1
+  },
+  "deterministic_repair_count": 1,
+  "hashes": {
+    "canonical_final_gold_relation_sha256": "0e2ee83e7cdb3557634b9c96283bfd5574371597f926cc4ba54737f02741929b",
+    "final_gold_relation_json_file_sha256": "16b5ca52fe6e2c8656280c3319391fa7dc2845290542dac798d419a31f1d0131",
+    "final_gold_relation_assertions_csv_sha256": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3",
+    "uploaded_review_132_original_sha256": "7b10056be9156ae5ed456b6753d5fbcb32f28d3f36dbadd6a446ef2fc9c6a9ed",
+    "corrected_review_132_sha256": "72e031d42c452516f90c942841da9f7ea5cf950e167f2066a7831ecf8bea36c4",
+    "presence_gold_zip_sha256": "48be5079ebd04db2f67a4596e18d9f083657f835510e7573948ff3423e3ff952",
+    "semantic_review_package_zip_sha256": "e5db0ba9107a4ba762e37a4f77684b85e7961be774579eb9a1172250a452a1b4"
+  },
+  "validation": {
+    "review_complete_true": true,
+    "all_132_selected_sources_valid": true,
+    "all_132_final_assertions_nonempty": true,
+    "selected_A_matches_assertions_A_after_repair": true,
+    "selected_B_matches_assertions_B": true,
+    "all_final_endpoints_valid": true,
+    "all_final_evidence_offsets_and_text_valid": true,
+    "semantic_present_ids_match_frozen_presence_gold": true,
+    "kappa_not_recomputed_after_adjudication": true
+  }
+}

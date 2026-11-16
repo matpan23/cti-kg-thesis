@@ -1,0 +1,298 @@
+﻿gold_id,report_id,relation_candidate_id,assertion_index,subject_candidate_id,predicate,object_candidate_id,assertion_status,evidence_start_char,evidence_end_char_exclusive,evidence_text,semantic_gold_source,subject_surface,object_surface,gold_key,report
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0025,1,G09-MC0013,has ties with,G09-MC0014,HEDGED,1243,1289,Hades group (believed to have ties with APT28),ARBITRATOR_SELECTED_A,Hades group,APT28,G09-RC0025::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0036,1,G09-MC0015,is associated with,G09-MC0016,ASSERTED,1291,1304,TA542 (Emotet,ARBITRATOR_SELECTED_B,TA542,Emotet,G09-RC0036::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0043,1,G09-MC0017,is associated with,G09-MC0018,ASSERTED,1318,1332,Sweed (Lokibot,ARBITRATOR_SELECTED_B,Sweed,Lokibot,G09-RC0043::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0048,1,G09-MC0022,is state-sponsored by,G09-HM0001,HEDGED,1471,1522,APT36 is believed to be a Pakistani state-sponsored,ARBITRATOR_SELECTED_A,APT36,Pakistani,G09-RC0048::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0051,1,G09-MC0022,targets,G09-HM0002,HEDGED,1471,1564,APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,A_B_EXACT_AGREEMENT,APT36,defense,G09-RC0051::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0053,1,G09-MC0022,targets,G09-HM0003,HEDGED,1471,1604,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India",A_B_EXACT_AGREEMENT,APT36,government of India,G09-RC0053::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0055,1,G09-MC0022,targets,G09-MC0023,HEDGED,1471,1575,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies",A_B_EXACT_AGREEMENT,APT36,embassies,G09-RC0055::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0056,1,G09-MC0025,aims to collect sensitive information from,G09-MC0026,ASSERTED,1606,1710,"APT36 performs cyber-espionage operations with the
+intent of collecting sensitive information from India",ARBITRATOR_SELECTED_A,APT36,India,G09-RC0056::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0057,1,G09-MC0027,is another name for,G09-MC0028,ASSERTED,1770,1845,"This group, active since 2016, is also known as Transparent Tribe, ProjectM",ARBITRATOR_SELECTED_B,Transparent Tribe,ProjectM,G09-RC0057::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0058,1,G09-MC0027,is another name for,G09-MC0029,ASSERTED,1770,1861,"This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard",ARBITRATOR_SELECTED_B,Transparent Tribe,"Mythic
+Leopard",G09-RC0058::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0059,1,G09-MC0027,is another name for,G09-MC0030,ASSERTED,1770,1877,"This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis",ARBITRATOR_SELECTED_B,Transparent Tribe,TEMP.Lapis,G09-RC0059::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0060,1,G09-MC0028,is another name for,G09-MC0029,ASSERTED,1770,1861,"This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard",ARBITRATOR_SELECTED_B,ProjectM,"Mythic
+Leopard",G09-RC0060::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0061,1,G09-MC0028,is another name for,G09-MC0030,ASSERTED,1770,1877,"This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis",ARBITRATOR_SELECTED_B,ProjectM,TEMP.Lapis,G09-RC0061::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0062,1,G09-MC0029,is another name for,G09-MC0030,ASSERTED,1770,1877,"This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis",ARBITRATOR_SELECTED_B,"Mythic
+Leopard",TEMP.Lapis,G09-RC0062::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0063,1,G09-HM0005,masquerades as,G09-HM0004,ASSERTED,2481,2569,"masquerading as the government of India (email.gov.in.maildrive[.]email/?
+att=1579160420",ARBITRATOR_SELECTED_A,"email.gov.in.maildrive[.]email/?
+att=1579160420",government of India,G09-RC0063::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0064,1,G09-MC0041,impersonates,G09-HM0004,ASSERTED,2400,2520,"APT36 used a spear phishing email with a link to a malicious
+document (Figure 1) masquerading as the government of India",ARBITRATOR_SELECTED_A,APT36,government of India,G09-RC0064::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0065,1,G09-MC0041,uses,G09-HM0005,ASSERTED,2400,2569,"APT36 used a spear phishing email with a link to a malicious
+document (Figure 1) masquerading as the government of India (email.gov.in.maildrive[.]email/?
+att=1579160420",ARBITRATOR_SELECTED_A,APT36,"email.gov.in.maildrive[.]email/?
+att=1579160420",G09-RC0065::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0067,1,G09-HM0008,unzips a payload placed in,G09-HM0007,ASSERTED,3718,3818,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip",ARBITRATOR_SELECTED_B,UnAldizip,Uahaiws,G09-RC0067::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0069,1,G09-HM0008,extracts the RAT payload into,G09-HM0009,ASSERTED,3779,3871,"unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar",ARBITRATOR_SELECTED_A,UnAldizip,Edlacar,G09-RC0069::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0070,1,G09-MC0071,is written in,G09-MC0072,ASSERTED,3960,3996,Crimson RAT has been written in .Net,A_B_EXACT_AGREEMENT,Crimson RAT,.Net,G09-RC0070::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0071,1,G09-MC0091,has deployed,G09-MC0092,ASSERTED,4861,4968,"APT36 has used many different malware families in the past, but has mostly deployed RATs, such
+as BreachRAT",A_B_EXACT_AGREEMENT,APT36,BreachRAT,G09-RC0071::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0072,1,G09-MC0091,has deployed,G09-MC0093,ASSERTED,4861,4979,"APT36 has used many different malware families in the past, but has mostly deployed RATs, such
+as BreachRAT, DarkComet",A_B_EXACT_AGREEMENT,APT36,DarkComet,G09-RC0072::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0073,1,G09-MC0091,has deployed,G09-MC0094,ASSERTED,4861,4995,"APT36 has used many different malware families in the past, but has mostly deployed RATs, such
+as BreachRAT, DarkComet, Luminosity RAT",A_B_EXACT_AGREEMENT,APT36,Luminosity RAT,G09-RC0073::1,G09
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,G09-RC0074,1,G09-MC0091,has deployed,G09-MC0095,ASSERTED,4861,5006,"APT36 has used many different malware families in the past, but has mostly deployed RATs, such
+as BreachRAT, DarkComet, Luminosity RAT, and njRAT",A_B_EXACT_AGREEMENT,APT36,njRAT,G09-RC0074::1,G09
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0001,1,G11-MC0010,is also known as,G11-MC0011,ASSERTED,445,477,"APT15 is also known as, Ke3chang",ARBITRATOR_SELECTED_A,APT15,Ke3chang,G11-RC0001::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0002,1,G11-MC0010,is also known as,G11-MC0012,ASSERTED,445,485,"APT15 is also known as, Ke3chang, Mirage",ARBITRATOR_SELECTED_A,APT15,Mirage,G11-RC0002::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0003,1,G11-MC0010,is also known as,G11-MC0013,ASSERTED,445,503,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF",ARBITRATOR_SELECTED_A,APT15,Vixen Panda GREF,G11-RC0003::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0004,1,G11-MC0010,is also known as,G11-MC0014,ASSERTED,445,522,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon",ARBITRATOR_SELECTED_A,APT15,Playful Dragon,G11-RC0004::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0005,1,G11-MC0011,is another name for,G11-MC0012,ASSERTED,445,485,"APT15 is also known as, Ke3chang, Mirage",ARBITRATOR_SELECTED_B,Ke3chang,Mirage,G11-RC0005::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0006,1,G11-MC0011,is another name for,G11-MC0013,ASSERTED,445,503,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF",ARBITRATOR_SELECTED_B,Ke3chang,Vixen Panda GREF,G11-RC0006::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0007,1,G11-MC0011,is another name for,G11-MC0014,ASSERTED,445,522,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon",ARBITRATOR_SELECTED_B,Ke3chang,Playful Dragon,G11-RC0007::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0008,1,G11-MC0012,is another name for,G11-MC0013,ASSERTED,445,503,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF",ARBITRATOR_SELECTED_B,Mirage,Vixen Panda GREF,G11-RC0008::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0009,1,G11-MC0012,is another name for,G11-MC0014,ASSERTED,445,522,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon",ARBITRATOR_SELECTED_B,Mirage,Playful Dragon,G11-RC0009::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0010,1,G11-MC0013,is another name for,G11-MC0014,ASSERTED,445,522,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon",ARBITRATOR_SELECTED_B,Vixen Panda GREF,Playful Dragon,G11-RC0010::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0012,1,G11-MC0015,targets information related to,G11-HM0001,HEDGED,612,688,believe APT15 was targeting information related to UK government departments,ARBITRATOR_SELECTED_A,APT15,UK government departments,G11-RC0012::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0013,1,G11-MC0015,targets information related to,G11-HM0002,HEDGED,612,712,"believe APT15 was targeting information related to UK government departments and military
+technology",ARBITRATOR_SELECTED_A,APT15,"military
+technology",G11-RC0013::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0014,1,G11-MC0019,appears alongside,G11-MC0020,ASSERTED,867,980,"BS2005 - which has traditionally been used by the group
+- now appears alongside the additional backdoors RoyalCli",A_B_EXACT_AGREEMENT,BS2005,RoyalCli,G11-RC0014::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0015,1,G11-MC0019,appears alongside,G11-MC0021,ASSERTED,867,993,"BS2005 - which has traditionally been used by the group
+- now appears alongside the additional backdoors RoyalCli and RoyalDNS",A_B_EXACT_AGREEMENT,BS2005,RoyalDNS,G11-RC0015::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0017,1,G11-MC0022,is an evolution of,G11-MC0023,HEDGED,999,1053,RoyalCli backdoor appears to be an evolution of BS2005,ARBITRATOR_SELECTED_A,RoyalCli,BS2005,G11-RC0017::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0020,1,G11-MC0024,is named after,G11-HM0003,ASSERTED,1115,1268,"RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb",ARBITRATOR_SELECTED_A,RoyalCli,c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb,G11-RC0020::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0024,1,G11-HM0004,is abbreviated as,G11-HM0005,ASSERTED,1359,1381,Internet Explorer (IE),ARBITRATOR_SELECTED_A,Internet Explorer,IE,G11-RC0024::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0025,1,G11-MC0024,communicates through,G11-HM0004,ASSERTED,1115,1376,"RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer",ARBITRATOR_SELECTED_B,RoyalCli,Internet Explorer,G11-RC0025::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0026,1,G11-MC0027,communicates with C2 through,G11-HM0004,ASSERTED,1269,1376,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer",ARBITRATOR_SELECTED_A,RoyalCli,Internet Explorer,G11-RC0026::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0027,1,G11-MC0028,communicates with C2 through,G11-HM0004,ASSERTED,1282,1376,"BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer",ARBITRATOR_SELECTED_A,BS2005,Internet Explorer,G11-RC0027::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0029,1,G11-MC0024,communicates through,G11-HM0005,ASSERTED,1115,1380,"RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE",ARBITRATOR_SELECTED_B,RoyalCli,IE,G11-RC0029::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0030,1,G11-MC0027,communicates with C2 through,G11-HM0005,ASSERTED,1269,1381,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE)",ARBITRATOR_SELECTED_A,RoyalCli,IE,G11-RC0030::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0031,1,G11-MC0028,communicates with C2 through,G11-HM0005,ASSERTED,1282,1381,"BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE)",ARBITRATOR_SELECTED_A,BS2005,IE,G11-RC0031::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0034,1,G11-MC0024,uses the same C2 communication mechanism as,G11-MC0028,ASSERTED,1115,1288,"RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005",ARBITRATOR_SELECTED_B,RoyalCli,BS2005,G11-RC0034::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0035,1,G11-MC0024,uses the COM interface,G11-MC0031,ASSERTED,1115,1421,"RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2",ARBITRATOR_SELECTED_B,RoyalCli,IWebBrowser2,G11-RC0035::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0036,1,G11-MC0027,uses the same C2 communication mechanism as,G11-MC0028,ASSERTED,1269,1288,RoyalCli and BS2005,ARBITRATOR_SELECTED_B,RoyalCli,BS2005,G11-RC0036::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0037,1,G11-MC0027,uses,G11-MC0031,ASSERTED,1269,1421,"RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2",ARBITRATOR_SELECTED_A,RoyalCli,IWebBrowser2,G11-RC0037::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0038,1,G11-MC0028,uses,G11-MC0031,ASSERTED,1282,1421,"BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer (IE) by using the COM interface IWebBrowser2",ARBITRATOR_SELECTED_A,BS2005,IWebBrowser2,G11-RC0038::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0042,1,G11-MC0037,requires to create batch scripts for persistence,G11-MC0038,NEGATED,1805,1898,All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts,ARBITRATOR_SELECTED_A,RoyalDNS,APT15,G11-RC0042::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0044,1,G11-MC0044,enumerates,G11-HM0009,ASSERTED,2318,2396,"Microsoft SharePoint enumeration and data
+dumping tool, known as 'spwebmember'",ARBITRATOR_SELECTED_A,spwebmember,Microsoft SharePoint,G11-RC0044::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0044,2,G11-MC0044,dumps data from,G11-HM0009,ASSERTED,2318,2396,"Microsoft SharePoint enumeration and data
+dumping tool, known as 'spwebmember'",ARBITRATOR_SELECTED_A,spwebmember,Microsoft SharePoint,G11-RC0044::2,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0046,1,G11-MC0050,uses,G11-MC0051,ASSERTED,2798,2836,APT15 was also observed using Mimikatz,A_B_EXACT_AGREEMENT,APT15,Mimikatz,G11-RC0046::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0047,1,G11-MC0057,opted for,G11-MC0059,ASSERTED,3268,3314,APT15 opted for a DNS based backdoor: RoyalDNS,ARBITRATOR_SELECTED_A,APT15,RoyalDNS,G11-RC0047::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0070,1,G11-HM0014,is used in combination with,G11-HM0015,ASSERTED,4415,4502,"Lateral movement was conducted through by a combination of net command, mounting the C$",ARBITRATOR_SELECTED_B,net,C$,G11-RC0070::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0073,1,G11-MC0081,is similar to,G11-MC0083,ASSERTED,4607,4648,RemoteExec (similar to Microsoft's Psexec,A_B_EXACT_AGREEMENT,RemoteExec,Psexec,G11-RC0073::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0080,1,G11-MC0090,has hash,G11-HM0017,ASSERTED,5145,5217,BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b,ARBITRATOR_SELECTED_A,BS2005,750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b,G11-RC0080::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0091,1,G11-MC0091,has file hash,G11-HM0018,ASSERTED,5218,5290,BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f,ARBITRATOR_SELECTED_B,BS2005,6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f,G11-RC0091::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0101,1,G11-MC0092,has file hash,G11-HM0019,ASSERTED,5291,5365,RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785,ARBITRATOR_SELECTED_B,RoyalCli,6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785,G11-RC0101::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0110,1,G11-MC0093,has hash,G11-HM0020,ASSERTED,5366,5448,MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce,ARBITRATOR_SELECTED_A,MS Exchange Tool,16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce,G11-RC0110::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0115,1,G11-MC0087,uses,G11-MC0091,ASSERTED,5031,5224,"backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005",ARBITRATOR_SELECTED_A,APT15,BS2005,G11-RC0115::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0116,1,G11-MC0087,uses,G11-MC0092,ASSERTED,5031,5299,"backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli",ARBITRATOR_SELECTED_A,APT15,RoyalCli,G11-RC0116::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0117,1,G11-MC0087,uses,G11-MC0093,ASSERTED,5031,5382,"backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool",ARBITRATOR_SELECTED_A,APT15,MS Exchange Tool,G11-RC0117::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0119,1,G11-MC0088,has file hash,G11-MC0089,ASSERTED,5068,5143,Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d,ARBITRATOR_SELECTED_B,Royal DNS,bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d,G11-RC0119::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0124,1,G11-MC0096,operates through,G11-MC0088,ASSERTED,5068,5571,"Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors",ARBITRATOR_SELECTED_B,APT15,Royal DNS,G11-RC0124::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0133,1,G11-MC0096,operates through,G11-MC0090,ASSERTED,5145,5571,"BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors",ARBITRATOR_SELECTED_B,APT15,BS2005,G11-RC0133::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0136,1,G11-MC0096,operates through,G11-MC0091,ASSERTED,5218,5571,"BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors",ARBITRATOR_SELECTED_B,APT15,BS2005,G11-RC0136::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0138,1,G11-MC0096,operates through,G11-MC0092,ASSERTED,5291,5571,"RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors",ARBITRATOR_SELECTED_B,APT15,RoyalCli,G11-RC0138::1,G11
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,G11-RC0139,1,G11-MC0096,operates through,G11-MC0093,ASSERTED,5366,5571,"MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors",ARBITRATOR_SELECTED_B,APT15,MS Exchange Tool,G11-RC0139::1,G11
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0001,1,G24-MC0004,is attributed to,G24-HM0001,HEDGED,395,546,"APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the
+Chinese Ministry of State Security (MSS)",ARBITRATOR_SELECTED_A,APT3,MSS,G24-RC0001::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0002,1,G24-MC0005,is abbreviated as,G24-HM0001,ASSERTED,506,546,Chinese Ministry of State Security (MSS),ARBITRATOR_SELECTED_A,Chinese Ministry of State Security,MSS,G24-RC0002::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0004,1,G24-MC0007,is attributed to,G24-MC0008,ASSERTED,601,676,"attributed APT3 to a company, Guangzhou Boyu
+Information Technology Company",A_B_EXACT_AGREEMENT,APT3,"Guangzhou Boyu
+Information Technology Company",G24-RC0004::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0007,1,G24-MC0008,is based in,G24-MC0009,ASSERTED,631,696,"Guangzhou Boyu
+Information Technology Company, based in Guangzhou",A_B_EXACT_AGREEMENT,"Guangzhou Boyu
+Information Technology Company",Guangzhou,G24-RC0007::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0008,1,G24-MC0008,is based in,G24-MC0010,ASSERTED,631,703,"Guangzhou Boyu
+Information Technology Company, based in Guangzhou, China",A_B_EXACT_AGREEMENT,"Guangzhou Boyu
+Information Technology Company",China,G24-RC0008::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0009,1,G24-MC0009,is located in,G24-MC0010,ASSERTED,687,703,"Guangzhou, China",A_B_EXACT_AGREEMENT,Guangzhou,China,G24-RC0009::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0010,1,G24-MC0011,works on behalf of,G24-MC0012,ASSERTED,801,872,"Boyusec, is working on behalf of the Chinese Ministry of State Security",A_B_EXACT_AGREEMENT,Boyusec,Chinese Ministry of State Security,G24-RC0010::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0011,1,G24-MC0015,is abbreviated as,G24-HM0002,ASSERTED,1167,1207,"Chinese Ministry of State
+Security (MSS)",ARBITRATOR_SELECTED_A,"Chinese Ministry of State
+Security",MSS,G24-RC0011::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0012,1,G24-MC0016,is attributed to a contractor for,G24-HM0002,ASSERTED,1146,1236,"a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3",ARBITRATOR_SELECTED_A,APT3,MSS,G24-RC0012::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0013,1,G24-MC0016,is attributed to a contractor for,G24-MC0015,ASSERTED,1146,1236,"a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3",ARBITRATOR_SELECTED_A,APT3,"Chinese Ministry of State
+Security",G24-RC0013::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0014,1,G24-MC0021,uses,G24-MC0022,ASSERTED,1434,1459,an APT3 tool called Pirpi,ARBITRATOR_SELECTED_A,APT3,Pirpi,G24-RC0014::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0019,1,G24-MC0023,is also known as,G24-MC0024,ASSERTED,1529,1603,"Guangzhou Boyu Information Technology
+Company, Ltd (also known as Boyusec)",ARBITRATOR_SELECTED_A,"Guangzhou Boyu Information Technology
+Company, Ltd",Boyusec,G24-RC0019::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0020,1,G24-MC0029,fulfills intelligence collection requirements on behalf of,G24-MC0030,HEDGED,1747,1898,"APT3 has traditionally targeted a wide-range of companies and technologies, likely to fulfill intelligence collection
+requirements on behalf of the MSS",ARBITRATOR_SELECTED_A,APT3,MSS,G24-RC0020::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0021,1,G24-MC0032,is responsible for the intrusion activity of,G24-MC0031,ASSERTED,1964,2102,"APT3 and
+has discovered additional information corroborating that the MSS is responsible for the intrusion activity conducted
+by the group",ARBITRATOR_SELECTED_A,MSS,APT3,G24-RC0021::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0023,1,G24-HM0003,is another name for,G24-MC0035,ASSERTED,2159,2196,"APT3 (also known as UPS, Gothic Panda",ARBITRATOR_SELECTED_B,UPS,Gothic Panda,G24-RC0023::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0024,1,G24-HM0003,is another name for,G24-MC0036,ASSERTED,2159,2208,"APT3 (also known as UPS, Gothic Panda, and TG-011",ARBITRATOR_SELECTED_B,UPS,TG-011,G24-RC0024::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0027,1,G24-MC0035,is another name for,G24-MC0036,ASSERTED,2159,2208,"APT3 (also known as UPS, Gothic Panda, and TG-011",ARBITRATOR_SELECTED_B,Gothic Panda,TG-011,G24-RC0027::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0028,1,G24-MC0042,victimized,G24-HM0004,ASSERTED,2458,2634,"Victims of APT3 intrusions include
+companies in the defense, telecommunications, transportation, and advanced technology sectors — as well as
+government departments and bureaus",ARBITRATOR_SELECTED_A,APT3,government departments and bureaus,G24-RC0028::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0033,1,G24-HM0004,are located in,G24-MC0047,ASSERTED,2600,2647,government departments and bureaus in Hong Kong,ARBITRATOR_SELECTED_A,government departments and bureaus,Hong Kong,G24-RC0033::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0034,1,G24-HM0004,are located in,G24-MC0048,ASSERTED,2600,2657,"government departments and bureaus in Hong Kong, the U.S.",ARBITRATOR_SELECTED_A,government departments and bureaus,U.S.,G24-RC0034::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0035,1,G24-MC0042,victimized companies in,G24-MC0043,ASSERTED,2458,2517,"Victims of APT3 intrusions include
+companies in the defense",ARBITRATOR_SELECTED_A,APT3,defense,G24-RC0035::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0036,1,G24-MC0042,victimized companies in,G24-MC0044,ASSERTED,2458,2537,"Victims of APT3 intrusions include
+companies in the defense, telecommunications",ARBITRATOR_SELECTED_A,APT3,telecommunications,G24-RC0036::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0037,1,G24-MC0042,victimized companies in,G24-MC0045,ASSERTED,2458,2553,"Victims of APT3 intrusions include
+companies in the defense, telecommunications, transportation",ARBITRATOR_SELECTED_A,APT3,transportation,G24-RC0037::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0038,1,G24-MC0042,victimized companies in,G24-MC0046,ASSERTED,2458,2586,"Victims of APT3 intrusions include
+companies in the defense, telecommunications, transportation, and advanced technology sectors",ARBITRATOR_SELECTED_A,APT3,advanced technology sectors,G24-RC0038::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0039,1,G24-MC0042,victimized government departments in,G24-MC0047,ASSERTED,2458,2647,"Victims of APT3 intrusions include
+companies in the defense, telecommunications, transportation, and advanced technology sectors — as well as
+government departments and bureaus in Hong Kong",ARBITRATOR_SELECTED_A,APT3,Hong Kong,G24-RC0039::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0040,1,G24-MC0042,victimized government departments in,G24-MC0048,ASSERTED,2458,2657,"Victims of APT3 intrusions include
+companies in the defense, telecommunications, transportation, and advanced technology sectors — as well as
+government departments and bureaus in Hong Kong, the U.S.",ARBITRATOR_SELECTED_A,APT3,U.S.,G24-RC0040::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0058,1,G24-MC0049,partners with,G24-MC0052,ASSERTED,2700,2915,"Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC",ARBITRATOR_SELECTED_B,Boyusec,"Guangdong
+ITSEC",G24-RC0058::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0061,1,G24-MC0051,is also known as,G24-MC0052,ASSERTED,2836,2916,"Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC)",ARBITRATOR_SELECTED_A,Guangdong Information Technology Security Evaluation Center,"Guangdong
+ITSEC",G24-RC0061::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0062,1,G24-MC0057,jointly produces a product with,G24-MC0058,ASSERTED,3158,3199,Boyusec and Huawei were jointly producing,ARBITRATOR_SELECTED_A,Boyusec,Huawei,G24-RC0062::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0063,1,G24-MC0062,is closely connected to,G24-MC0063,ASSERTED,3514,3556,Boyusec and the MSS are “closely connected,ARBITRATOR_SELECTED_A,Boyusec,MSS,G24-RC0063::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0068,1,G24-MC0064,is a cover company for,G24-MC0065,HEDGED,3568,3617,"Boyusec
+appears to be a cover company for the MSS",ARBITRATOR_SELECTED_A,Boyusec,MSS,G24-RC0068::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0069,1,G24-MC0067,is located in,G24-MC0068,ASSERTED,3691,3731,Room 1103 of the Huapu Square West Tower,A_B_EXACT_AGREEMENT,Room 1103,Huapu Square West Tower,G24-RC0069::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0070,1,G24-MC0067,is located in,G24-MC0069,ASSERTED,3691,3744,Room 1103 of the Huapu Square West Tower in Guangzhou,ARBITRATOR_SELECTED_B,Room 1103,Guangzhou,G24-RC0070::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0071,1,G24-MC0067,is located in,G24-MC0070,ASSERTED,3691,3751,"Room 1103 of the Huapu Square West Tower in Guangzhou, China",ARBITRATOR_SELECTED_B,Room 1103,China,G24-RC0071::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0072,1,G24-MC0068,is located in,G24-MC0069,ASSERTED,3708,3744,Huapu Square West Tower in Guangzhou,A_B_EXACT_AGREEMENT,Huapu Square West Tower,Guangzhou,G24-RC0072::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0073,1,G24-MC0068,is located in,G24-MC0070,ASSERTED,3708,3751,"Huapu Square West Tower in Guangzhou, China",A_B_EXACT_AGREEMENT,Huapu Square West Tower,China,G24-RC0073::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0074,1,G24-MC0069,is located in,G24-MC0070,ASSERTED,3735,3751,"Guangzhou, China",A_B_EXACT_AGREEMENT,Guangzhou,China,G24-RC0074::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0075,1,G24-MC0071,partners with,G24-MC0072,ASSERTED,3753,3821,"Boyusec’s work with its other “cooperative partner,” Guangdong ITSEC",A_B_EXACT_AGREEMENT,Boyusec,Guangdong ITSEC,G24-RC0075::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0077,1,G24-HM0005,runs,G24-MC0076,ASSERTED,3964,4038,"MSS-run
+organization called China Information Technology Evaluation Center",A_B_EXACT_AGREEMENT,MSS,China Information Technology Evaluation Center,G24-RC0077::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0078,1,G24-HM0005,runs,G24-MC0077,ASSERTED,3964,4048,"MSS-run
+organization called China Information Technology Evaluation Center (CNITSEC)",ARBITRATOR_SELECTED_A,MSS,CNITSEC,G24-RC0078::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0081,1,G24-MC0074,is subordinate to,G24-MC0076,ASSERTED,3927,4038,"Guangdong ITSEC is subordinate to an MSS-run
+organization called China Information Technology Evaluation Center",A_B_EXACT_AGREEMENT,Guangdong ITSEC,China Information Technology Evaluation Center,G24-RC0081::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0082,1,G24-MC0074,is subordinate to,G24-MC0077,ASSERTED,3927,4048,"Guangdong ITSEC is subordinate to an MSS-run
+organization called China Information Technology Evaluation Center (CNITSEC)",ARBITRATOR_SELECTED_A,Guangdong ITSEC,CNITSEC,G24-RC0082::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0085,1,G24-MC0076,is abbreviated as,G24-MC0077,ASSERTED,3992,4048,China Information Technology Evaluation Center (CNITSEC),ARBITRATOR_SELECTED_A,China Information Technology Evaluation Center,CNITSEC,G24-RC0085::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0090,1,G24-MC0078,works with,G24-MC0079,ASSERTED,4058,4103,"Boyusec has been working
+with Guangdong ITSEC",ARBITRATOR_SELECTED_A,Boyusec,Guangdong ITSEC,G24-RC0090::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0091,1,G24-MC0081,certifies,G24-MC0080,ASSERTED,4146,4262,"Guangdong ITSEC is one in a nation-wide network of security evaluation centers certified and administered by
+CNITSEC",ARBITRATOR_SELECTED_A,CNITSEC,Guangdong ITSEC,G24-RC0091::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0091,2,G24-MC0081,administers,G24-MC0080,ASSERTED,4146,4262,"Guangdong ITSEC is one in a nation-wide network of security evaluation centers certified and administered by
+CNITSEC",ARBITRATOR_SELECTED_A,CNITSEC,Guangdong ITSEC,G24-RC0091::2,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0092,1,G24-MC0082,is a branch of,G24-MC0083,ASSERTED,4302,4367,"Guangdong ITSEC became the sixteenth nationwide branch of
+CNITSEC",ARBITRATOR_SELECTED_A,Guangdong ITSEC,CNITSEC,G24-RC0092::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0093,1,G24-MC0084,lists itself as,G24-HM0006,ASSERTED,4381,4451,Guangdong ITSEC’s site also lists itself as CNITSEC’s Guangdong Office,ARBITRATOR_SELECTED_A,Guangdong ITSEC,CNITSEC’s Guangdong Office,G24-RC0093::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0094,1,G24-MC0084,is the Guangdong office of,G24-MC0085,ASSERTED,4381,4451,Guangdong ITSEC’s site also lists itself as CNITSEC’s Guangdong Office,ARBITRATOR_SELECTED_A,Guangdong ITSEC,CNITSEC,G24-RC0094::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0096,1,G24-MC0091,uses,G24-MC0090,ASSERTED,4692,4718,CNITSEC is used by the MSS,ARBITRATOR_SELECTED_A,MSS,CNITSEC,G24-RC0096::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0097,1,G24-MC0093,uses vulnerabilities derived from,G24-MC0095,HEDGED,4832,4915,"it is believed China may also use vulnerabilities derived from CNITSEC’s
+activities",ARBITRATOR_SELECTED_A,China,CNITSEC,G24-RC0097::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0098,1,G24-HM0007,is director of,G24-MC0096,ASSERTED,4944,4975,"CNITSEC’s Director, Wu Shizhong",A_B_EXACT_AGREEMENT,Wu Shizhong,CNITSEC,G24-RC0098::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0100,1,G24-HM0007,is deputy head of,G24-MC0099,ASSERTED,4964,5106,"Wu Shizhong, even self-identifies as MSS, including for his
+work as a deputy head of China’s National Information Security Standards Committee",ARBITRATOR_SELECTED_A,Wu Shizhong,National Information Security Standards Committee,G24-RC0100::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0104,1,G24-HM0008,co-established,G24-MC0104,ASSERTED,5294,5390,"Boyusec revealed a collaboratively established joint
+active defense lab (referred to as an ADUL)",ARBITRATOR_SELECTED_A,Boyusec,ADUL,G24-RC0104::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0105,1,G24-HM0008,co-established a joint lab with,G24-MC0105,ASSERTED,5294,5411,"Boyusec revealed a collaboratively established joint
+active defense lab (referred to as an ADUL) with Guangdong ITSEC",ARBITRATOR_SELECTED_A,Boyusec,Guangdong ITSEC,G24-RC0105::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0106,1,G24-MC0105,co-established,G24-MC0104,ASSERTED,5313,5411,"collaboratively established joint
+active defense lab (referred to as an ADUL) with Guangdong ITSEC",ARBITRATOR_SELECTED_A,Guangdong ITSEC,ADUL,G24-RC0106::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0107,1,G24-MC0110,exemplifies the operations of,G24-MC0111,ASSERTED,5842,5912,The lifecycle of APT3 is emblematic of how the MSS conducts operations,ARBITRATOR_SELECTED_A,APT3,MSS,G24-RC0107::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0109,1,G24-MC0115,follows the operational concept of,G24-MC0117,ASSERTED,6365,6495,"In the case of APT3 and Boyusec, this MSS operational concept serves as a model for understanding the cyber
+activity and lifecycle",ARBITRATOR_SELECTED_A,APT3,MSS,G24-RC0109::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0113,1,G24-MC0116,follows the operational concept of,G24-MC0117,ASSERTED,6389,6495,"Boyusec, this MSS operational concept serves as a model for understanding the cyber
+activity and lifecycle",ARBITRATOR_SELECTED_A,Boyusec,MSS,G24-RC0113::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0120,1,G24-MC0118,cites as a partner,G24-MC0119,ASSERTED,6503,6634,"Boyusec has a website, an online presence, and a stated “information security services” mission, it
+cites only two partners, Huawei",ARBITRATOR_SELECTED_B,Boyusec,Huawei,G24-RC0120::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0121,1,G24-MC0118,partners with,G24-MC0120,ASSERTED,6503,6654,"Boyusec has a website, an online presence, and a stated “information security services” mission, it
+cites only two partners, Huawei and Guangdong ITSEC",ARBITRATOR_SELECTED_A,Boyusec,Guangdong ITSEC,G24-RC0121::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0123,1,G24-MC0123,supports cyber activity on behalf of,G24-MC0124,ASSERTED,6714,6813,"Boyusec to supporting and engaging in cyber
+activity on behalf of the Chinese intelligence services",ARBITRATOR_SELECTED_A,Boyusec,Chinese intelligence services,G24-RC0123::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0123,2,G24-MC0123,engages in cyber activity on behalf of,G24-MC0124,ASSERTED,6714,6813,"Boyusec to supporting and engaging in cyber
+activity on behalf of the Chinese intelligence services",ARBITRATOR_SELECTED_A,Boyusec,Chinese intelligence services,G24-RC0123::2,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0124,1,G24-MC0126,partners with a field office of,G24-MC0127,ASSERTED,6872,6937,"Boyusec’s other partner is a field office for a
+branch of the MSS",A_B_EXACT_AGREEMENT,Boyusec,MSS,G24-RC0124::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0125,1,G24-MC0128,works with,G24-MC0129,ASSERTED,6939,7020,Boyusec and Guangdong ITSEC have been documented working collaboratively together,ARBITRATOR_SELECTED_A,Boyusec,Guangdong ITSEC,G24-RC0125::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0130,1,G24-MC0135,is a field site for a branch of,G24-MC0136,ASSERTED,7434,7505,"Guangdong ITSEC, which is actually a field site for a
+branch of the MSS",ARBITRATOR_SELECTED_A,Guangdong ITSEC,MSS,G24-RC0130::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0131,1,G24-MC0140,is attributed to,G24-MC0141,HEDGED,7657,7758,"attribute APT3 to the Chinese
+Ministry of State Security and Boyusec with a high degree of confidence",ARBITRATOR_SELECTED_A,APT3,"Chinese
+Ministry of State Security",G24-RC0131::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0132,1,G24-MC0140,is attributed to,G24-MC0142,HEDGED,7657,7758,"attribute APT3 to the Chinese
+Ministry of State Security and Boyusec with a high degree of confidence",ARBITRATOR_SELECTED_A,APT3,Boyusec,G24-RC0132::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0134,1,G24-MC0143,works with,G24-MC0144,ASSERTED,7760,7877,"Boyusec has a documented history of
+producing malicious technology and working with the Chinese intelligence services",A_B_EXACT_AGREEMENT,Boyusec,Chinese intelligence services,G24-RC0134::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0135,1,G24-MC0145,is attributed to,G24-MC0146,HEDGED,7879,7993,APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the MSS,A_B_EXACT_AGREEMENT,APT3,MSS,G24-RC0135::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0141,1,G24-MC0150,supports the goals of,G24-MC0152,HEDGED,8426,8545,"Boyusec is
+an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals",ARBITRATOR_SELECTED_A,Boyusec,China,G24-RC0141::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0142,1,G24-MC0151,supports the goals of,G24-MC0152,HEDGED,8453,8545,"MSS and their activities support China’s political, economic, diplomatic, and military goals",ARBITRATOR_SELECTED_A,MSS,China,G24-RC0142::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0143,1,G24-MC0153,has intelligence requirements defined in,G24-HM0010,ASSERTED,8547,8740,"The MSS derives intelligence collection requirements from state and party leadership, many of which are defined
+broadly every five years in official government directives called Five Year Plans",ARBITRATOR_SELECTED_A,MSS,Five Year Plans,G24-RC0143::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0144,1,G24-HM0011,highlights,G24-MC0156,ASSERTED,8784,8873,"sectors highlighted by the most recent Five Year Plan, including green/alternative energy",ARBITRATOR_SELECTED_A,Five Year Plan,green/alternative energy,G24-RC0144::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0145,1,G24-HM0011,highlights,G24-MC0157,ASSERTED,8784,8913,"sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+and technology",ARBITRATOR_SELECTED_A,Five Year Plan,"defense-related science
+and technology",G24-RC0145::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0146,1,G24-HM0011,highlights,G24-MC0158,ASSERTED,8784,8925,"sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+and technology, biomedical",ARBITRATOR_SELECTED_A,Five Year Plan,biomedical,G24-RC0146::1,G24
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,G24-RC0147,1,G24-HM0011,highlights,G24-MC0159,ASSERTED,8784,8940,"sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+and technology, biomedical, and aerospace",ARBITRATOR_SELECTED_A,Five Year Plan,aerospace,G24-RC0147::1,G24

@@ -1,0 +1,126 @@
+{
+  "version": "week5-pilot3-pair-adjudication-v1",
+  "status": "PENDING_PAIR_ADJUDICATION_NOT_GATE4",
+  "reports": 3,
+  "gold_relation_assertions": 169,
+  "gold_report_counts": {
+    "G09": 24,
+    "G11": 58,
+    "G24": 87
+  },
+  "original_entity_relations": 17,
+  "recovered_g24_source_review_yes": 12,
+  "recovered_g24_source_review_no_excluded": 2,
+  "improved_entity_relations": 29,
+  "event_arguments_excluded_separate": 57,
+  "provisional_gold_pair_suggestions_G24": 10,
+  "expert_proposals_original17": {
+    "SUGGEST_NO_MATCH": 7,
+    "CHECK_COREFERENCE": 1,
+    "SUGGEST_MATCH": 9
+  },
+  "lexical_exact_baseline_entity_only": {
+    "gold": 169,
+    "predictions": 17,
+    "tp": 0,
+    "fp": 17,
+    "fn": 169,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "lexical_exact_improved_entity_only": {
+    "gold": 169,
+    "predictions": 29,
+    "tp": 2,
+    "fp": 27,
+    "fn": 167,
+    "precision": 0.06896551724137931,
+    "recall": 0.011834319526627219,
+    "f1": 0.020202020202020204
+  },
+  "partial_semantic": {
+    "status": "NOT_ASSESSED_PENDING_29_PAIR_DECISIONS",
+    "precision": null,
+    "recall": null,
+    "f1": null
+  },
+  "strict_typed": {
+    "status": "NOT_ASSESSED_TYPES_AND_MODALITY_NOT_COMPARABLE",
+    "precision": null,
+    "recall": null,
+    "f1": null
+  },
+  "counterfactual_if_10_suggestions_accepted_and_all_other_19_no_match": {
+    "is_experimental_result": false,
+    "assumption": "10 suggested pairs accepted, 2 G24 without Gold match and 17 old predictions assigned no match; hypothetical only",
+    "gold": 169,
+    "predictions": 29,
+    "tp": 10,
+    "fp": 19,
+    "fn": 159,
+    "precision": 0.3448275862068966,
+    "recall": 0.05917159763313609,
+    "f1": 0.10101010101010101
+  },
+  "assistant_proposal_sensitivity_not_a_result": {
+    "is_experimental_result": false,
+    "if_all_SUGGEST_MATCH_accepted_other_predictions_unmatched": {
+      "matched_pairs": 19,
+      "baseline_original_17": {
+        "gold": 169,
+        "predictions": 17,
+        "tp": 9,
+        "fp": 8,
+        "fn": 160,
+        "precision": 0.5294117647058824,
+        "recall": 0.05325443786982249,
+        "f1": 0.0967741935483871
+      },
+      "improved_29": {
+        "gold": 169,
+        "predictions": 29,
+        "tp": 19,
+        "fp": 10,
+        "fn": 150,
+        "precision": 0.6551724137931034,
+        "recall": 0.11242603550295859,
+        "f1": 0.1919191919191919
+      }
+    },
+    "if_also_co_reference_candidate_accepted": {
+      "matched_pairs": 20,
+      "baseline_original_17": {
+        "gold": 169,
+        "predictions": 17,
+        "tp": 10,
+        "fp": 7,
+        "fn": 159,
+        "precision": 0.5882352941176471,
+        "recall": 0.05917159763313609,
+        "f1": 0.10752688172043011
+      },
+      "improved_29": {
+        "gold": 169,
+        "predictions": 29,
+        "tp": 20,
+        "fp": 9,
+        "fn": 149,
+        "precision": 0.6896551724137931,
+        "recall": 0.11834319526627218,
+        "f1": 0.20202020202020202
+      }
+    },
+    "warning": "Model-assisted exploratory scenarios, not human adjudication, independent benchmark or EDC partial F1."
+  },
+  "gate4": "NOT_ASSESSED",
+  "source_sha256": {
+    "pilot_manifest": "61735e74b6918f1b69ae0abf6420e6818308a1d6f8e5b7ab15985af7f19c0fbc",
+    "original_model_export": "80d10e694620b67a16bbbcdef7a283b1bf0a30993a6450ea2fc81db7e39bd380",
+    "gold_assertions": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3",
+    "candidate_14": "ad07fbfa898537eaefb55af2cfb5d5896831a88a04f325ad232e50c2fb04ef1f",
+    "reviewer_14_synced": "9c9c6be85c60ddf94ebb414a9af808c01b9a572992fdc45ca880a8b86c8e0c7d",
+    "provisional_audit": "1e38382e11f296cf3ef57babfdd94f643098083fb02b561884bb01109ec3afb5"
+  },
+  "note": "Gold 3/25 annotated; distinct ENTITY_RELATION and EVENT_ARGUMENT units. Source YES does not imply Gold MATCH."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "week5-g24-grounding-recovery-v1",
+  "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+  "inputs": {
+    "g24_chunk_validation_reference.csv": "cde1f1845c646f9880e738c83c6c0bd7765ba53c450dbfb93d3f66b81a56ea53",
+    "g24_grounding_rejections_reference.csv": "12085a2b0f1109f960cf1eb612a56b1f3829cf9733972143b39f45c52ed4c89f",
+    "g24_raw_extractions.jsonl": "d9f903a2a2d75dbc19e10a082740bc2e6393147bc59344486e7e342be06b0368",
+    "g24_report_original.txt": "be225a6a69a36856dc1b36a7ec0e50f2a354e8add5cb382ebfbedafe6545e6f4"
+  },
+  "original_generic_grounding_sha256": "367b31228245ce1e410e1d4cca5911df7a5c5b8164504500d68c418b23d22e84"
+}

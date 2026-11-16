@@ -1,0 +1,94 @@
+﻿assertion_id,report,report_id,chunk_id,source,assertion_kind,subject_surface,predicate,object_surface,evidence_start_char,evidence_end_char_exclusive,evidence_text
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R1,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,malicious macro,drops,RAT variant called Crimson RAT,2851,3016,"has two hidden macros that drop a RAT variant called Crimson RAT. The
+malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+"
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R2,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,malicious macro,creates,two directories with the names “Edlacar” and “Uahaiws”,2921,3016,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R6,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,DNS based backdoor,persistence mechanism is,Nwsapagent,3257,3411,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R7,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,DNS based backdoor,C2 communication channel,TXT record of the DNS protocol,3257,3494,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R8,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,TXT record of the DNS protocol,communicates with domain,andspurs[.]com,3411,3542,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+communicating with the domain 'andspurs[.]com'.
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R1,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,APT15,executed commands,Windows commands,4127,4293,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+the land'. They utilised Windows commands in order to enumerate and conduct
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R2,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,APT15,used tool,RemoteExec,4503,4685,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R3,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,APT15,used tool,net command,4415,4593,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R1,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,APT15,uses backdoor,Royal DNS,4986,5145,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R10,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,RoyalCli backdoor,communicates to domain,video.memozilla[.]org,5697,5818,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+video.memozilla[.]org
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R11,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,BS2005 backdoor,communicates to domain,Run.linodepower[.]com,5818,5899,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R12,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,BS2005 backdoor,communicates to domain,Singa.linodepower[.]com,5818,5923,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R13,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,BS2005 backdoor,communicates to domain,log.autocount[.]org,5818,5943,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R14,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,RoyalDNS backdoor,communicates to domain,andspurs[.]com,5943,6014,"RoyalDNS backdoor was seen communicating to the domain:
+andspurs[.]com
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R2,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,APT15,uses backdoor,BS2005,4986,5291,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R8,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,NCC Group & Fox-IT,created detection rules for,RoyalCli,5291,5537,"RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R9,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005,FROZEN_NEO4J_WEEK3,ENTITY_RELATION,RoyalCli backdoor,communicates to domain,News.memozilla[.]org,5697,5796,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+"
+G24_RECOVERED::00001::R1,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,APT3,attributed to,Chinese Ministry of State Security,229,548,"This is the first time researchers have been able to attribute a
+threat actor group with a high degree of confidence to the
+Ministry of State Security.
+Key Takeaways
+APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the
+Chinese Ministry of State Security (MSS).
+"
+G24_RECOVERED::00001::R2,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,intrusiontruth,attributed APT3 to,Guangzhou Boyu Information Technology Company,548,705,"On May 9, a mysterious group called “intrusiontruth” attributed APT3 to a company, Guangzhou Boyu
+Information Technology Company, based in Guangzhou, China.
+"
+G24_RECOVERED::00001::R4,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,intrusiontruth,identified contractor for,Chinese Ministry of State Security,1073,1255,"On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions.
+"
+G24_RECOVERED::00002::R1,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,APT3,also known as,UPS,2159,2272,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+"
+G24_RECOVERED::00002::R2,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,APT3,also known as,Gothic Panda,2159,2272,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+"
+G24_RECOVERED::00002::R3,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,APT3,also known as,TG-011,2159,2272,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+"
+G24_RECOVERED::00002::R6,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,Boyusec,cooperatively partners with,Huawei Technologies,2697,2910,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+"
+G24_RECOVERED::00002::R7,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,Boyusec,cooperatively partners with,Guangdong Information Technology Security Evaluation Center,2697,2918,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+"
+G24_RECOVERED::00004::R2,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00004,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,CNITSEC,is run by,MSS,4577,4681,"Digital Domain, CNITSEC is run by the MSS and houses much of the intelligence service’s technical cyber
+"
+G24_RECOVERED::00004::R4,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00004,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,Wu Shizhong,self-identifies as,MSS,4905,5024,"activities in intelligence operations. CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+"
+G24_RECOVERED::00006::R4,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00006,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,Huawei,partner of,Boyusec,7262,7369,"According to its website, Boyusec has only two collaborative partners, one of which (Huawei) it is working
+"
+G24_RECOVERED::00007::R1,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00007,OFFLINE_G24_RECOVERY_REVIEW_YES,ENTITY_RELATION,Boyusec,is an asset of,MSS,8320,8547,"APT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is
+an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.
+"

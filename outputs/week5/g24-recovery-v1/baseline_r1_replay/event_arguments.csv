@@ -1,0 +1,16 @@
+﻿report_id,chunk_id,local_id,event_local_id,event_trigger_surface,argument_entity_local_id,argument_surface,role_label,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_extra_unit_count,evidence_text_original,evidence_absolute_start_char,evidence_absolute_end_char_exclusive,confidence
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,A2,EV4,identifies,E11,Huawei Technologies,partner organization,U026|U027,U026|U027,MODEL_EVIDENCE,0,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+",2697,2910,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,A3,EV4,identifies,E12,Guangdong Information Technology Security Evaluation Center,partner organization,U026|U027|U028,U026|U027|U028,MODEL_EVIDENCE,0,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",2697,2918,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,A1,EV1,cooperatively partners with,E1,Huawei Technologies,partner,U001|U002|U003,U001|U002|U003,MODEL_EVIDENCE,0,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",2731,2918,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,A2,EV1,cooperatively partners with,E2,Guangdong Information Technology Security Evaluation Center,partner,U001|U002|U003,U001|U002|U003,MODEL_EVIDENCE,0,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",2731,2918,1.0

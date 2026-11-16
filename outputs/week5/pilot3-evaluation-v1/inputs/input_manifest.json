@@ -1,0 +1,16 @@
+{
+  "version": "week5-pilot3-evaluation-v1",
+  "source_week4a_zip_sha256": "0223f0e4de694b536490b08ff78c36a8805d6f23bcee6f0aab33a4a3854f8a50",
+  "source_neo4j_csv_sha256": "80d10e694620b67a16bbbcdef7a283b1bf0a30993a6450ea2fc81db7e39bd380",
+  "input_sha256": {
+    "G09.txt": "c6a54f5528150d75444a3a99813ca82b8387d61f61af7e0018a72559e2fddc9b",
+    "G11.txt": "efc1fdc0258bd7461e968e68749a4e313f7014f8dd84422b03786490de00e0c5",
+    "G24.txt": "be225a6a69a36856dc1b36a7ec0e50f2a354e8add5cb382ebfbedafe6545e6f4",
+    "gold_entity_inventory_v1_2.csv": "304b9ef12dadeadc75918c269ad0f45ae9a9fa40ce38a1f47f0d5bba171381d7",
+    "gold_relation_assertions_v1_2.csv": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3",
+    "gold_relation_freeze_receipt.json": "57cd9b0215a0bd79aa4c9e10b3b561e4b1d74716d33c8cd02b4e83a445dd4170",
+    "gold_relation_presence_freeze_receipt.json": "a1f3a033beb25f7c3c72a60c0dfe66cca790921809754769a50acf959341d7e0",
+    "gold_relation_presence_v1_2.csv": "c203221e120d29d7351ae35b430654ea433bc0be6c5b12477833568ad9a4bd58",
+    "model_neo4j_pilot3.csv": "80d10e694620b67a16bbbcdef7a283b1bf0a30993a6450ea2fc81db7e39bd380"
+  }
+}

@@ -1,0 +1,116 @@
+﻿frame_id,report,chunk_id,event_trigger,frame_identity_basis,roles_and_entities,argument_count,event_evidence,suggested_gold_id_NOT_APPROVED,suggested_gold_assertion_index_NOT_APPROVED,suggested_gold_already_in_20_matches,frame_review_decision,reviewed_gold_relation_candidate_id,reviewed_gold_assertion_index,reviewer_identifier,reviewer_reason,WARNING
+G09-EF0001,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,became,HEURISTIC_TRIGGER_SAME_CHUNK,topic=coronavirus,1,"Since the coronavirus became a worldwide health issue, the desire for more information and
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0002,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,capitalize,HEURISTIC_TRIGGER_SAME_CHUNK,actor=threat actors,1,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0003,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,circulated,HEURISTIC_TRIGGER_SAME_CHUNK,actor=cybercriminals,1,"Proﬁting from global health concerns, natural disasters, and other extreme weather events is
+nothing new for cybercriminals. Scams related to SARS, H1N1 (swine ﬂu), and avian ﬂu have
+circulated online for more than a decade. According to reports from ZDnet, many state-sponsored
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0004,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,delivers,HEURISTIC_TRIGGER_SAME_CHUNK,actor=APT36,1,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",G09-RC0048,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0005,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,generate,HEURISTIC_TRIGGER_SAME_CHUNK,actor=threat actors,1,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0006,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,jumps on,HEURISTIC_TRIGGER_SAME_CHUNK,actor=APT36 | topic=coronavirus,2,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",G09-RC0048,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0007,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,spread,HEURISTIC_TRIGGER_SAME_CHUNK,actor=threat actors,1,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0008,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,was using,HEURISTIC_TRIGGER_SAME_CHUNK,instrument=decoy health advisory document,1,"Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0009,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,creates,HEURISTIC_TRIGGER_SAME_CHUNK,directories created=directories with the names “Edlacar” and “Uahaiws”,1,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+and then checks the OS type.
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0010,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,performs,HEURISTIC_TRIGGER_SAME_CHUNK,operation type=cyber-espionage operations,1,"embassies, and the government of India. APT36 performs cyber-espionage operations with the
+",G09-RC0056,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0011,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,spread,HEURISTIC_TRIGGER_SAME_CHUNK,malware=Remote Administration Tool (RAT),1,"spread a Remote Administration Tool (RAT).
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0012,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,calls,HEURISTIC_TRIGGER_SAME_CHUNK,"called function=Shell
+function",1,"“UnAldizip” function, dropping the RAT payload into the Edlacar directory. Finally, it calls the Shell
+function to execute the payload.
+",G09-RC0069,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0013,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,creates,HEURISTIC_TRIGGER_SAME_CHUNK,created directories=two directories with the names “Edlacar” and “Uahaiws”,1,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0014,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,drops,HEURISTIC_TRIGGER_SAME_CHUNK,target directory=Uahaiws directory,1,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+",G09-RC0067,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0015,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,picks,HEURISTIC_TRIGGER_SAME_CHUNK,"payload version=32bit or 64bit version of its RAT payload in zip
+format",1,"Based on the OS type, the macro picks either a 32bit or 64bit version of its RAT payload in zip
+format that is stored in one of the two textboxes in UserForm1 (Figure 3).
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0016,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,unzips,HEURISTIC_TRIGGER_SAME_CHUNK,unzipped payload=RAT payload,1,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar directory. Finally, it calls the Shell
+",G09-RC0067,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0017,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004,sends,HEURISTIC_TRIGGER_SAME_CHUNK,"collected information about the victim=list of running processes and
+their IDs",1,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5).
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0018,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,block,HEURISTIC_TRIGGER_SAME_CHUNK,object=malicious macro execution,1,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G09-EF0019,G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,protected,HEURISTIC_TRIGGER_SAME_CHUNK,protected group=Malwarebytes users | protection layer=application behavior protection layer,2,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+well as its payload with our application behavior protection layer and real-time malware detection.
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0001,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,suffered a network compromise,HEURISTIC_TRIGGER_SAME_CHUNK,target=UK Government,1,"client, which provides a range of services to UK Government, suffered a network compromise
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0002,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,install,HEURISTIC_TRIGGER_SAME_CHUNK,instrument=Windows run key,1,"in order to install its persistence mechanism. This was achieved through the use of a simple
+Windows run key. We believe that APT15 could have employed this technique in order to
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0003,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,required,HEURISTIC_TRIGGER_SAME_CHUNK,object=batch scripts,1,"All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts
+",G11-RC0042,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0004,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,dump data,HEURISTIC_TRIGGER_SAME_CHUNK,data source=Microsoft Exchange mailboxes,1,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+Microsoft Exchange mailboxes.
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0005,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,"issue
+a query to dump all data",HEURISTIC_TRIGGER_SAME_CHUNK,database=SQL SharePoint database,1,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'spdata'. The group
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0006,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,managed to regain access,HEURISTIC_TRIGGER_SAME_CHUNK,access mechanism=corporate VPN solution | credential=VPN certificate | source host=compromised host,3,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+compromised host.
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0007,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,opted for,HEURISTIC_TRIGGER_SAME_CHUNK,malware=DNS based backdoor,1,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+",G11-RC0047,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0008,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,used,HEURISTIC_TRIGGER_SAME_CHUNK,tool=keyloggers | tool=.NET tool,2,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0009,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,was achieved,HEURISTIC_TRIGGER_SAME_CHUNK,persistence mechanism=Nwsapagent,1,"used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+",G11-RC0048,1,YES,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0010,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,was performed,HEURISTIC_TRIGGER_SAME_CHUNK,communication channel=TXT record of the DNS protocol,1,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0011,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,would connect,HEURISTIC_TRIGGER_SAME_CHUNK,database=SQL SharePoint database,1,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0012,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,can be found,HEURISTIC_TRIGGER_SAME_CHUNK,published tools=decode scripts,1,"decode scripts can be found on our Github page: https://github.com/nccgroup/Royal_APT
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0013,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,conducted,HEURISTIC_TRIGGER_SAME_CHUNK,"technique conducted=Lateral movement | tool used=net command | resource used=C$
+share of hosts | targets=compromised hosts",4,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+",G11-RC0070,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0014,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,gain,HEURISTIC_TRIGGER_SAME_CHUNK,insight gained=attacker's TTPs,1,"the compromised hosts and were able to gain a clear insight into the attacker's TTPs. Our
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0015,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,noticed,HEURISTIC_TRIGGER_SAME_CHUNK,observation=typographical mistake | artifact observed=folder name 'systme',2,"During our analysis of the decoded attacker commands we noticed a typographical mistake,
+shown below in the folder name 'systme'. This indicates that a human operative was executing
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0016,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,reaffirmed,HEURISTIC_TRIGGER_SAME_CHUNK,subject=APT15,1,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+",G11-RC0001,1,NO,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0017,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,uncover,HEURISTIC_TRIGGER_SAME_CHUNK,commands executed by=attacker,1,"these files and reverse engineer the encoding routine used by the backdoors in order to
+uncover the exact commands executed by the attacker.
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0018,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,used,HEURISTIC_TRIGGER_SAME_CHUNK,"actor=APT15 | tool used=RemoteExec | artifacts executed=batch
+scripts and binaries",3,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries.
+",G11-RC0071,1,YES,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0019,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,utilised,HEURISTIC_TRIGGER_SAME_CHUNK,tools used=Windows commands,1,"the land'. They utilised Windows commands in order to enumerate and conduct
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G11-EF0020,G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,were able to recover,HEURISTIC_TRIGGER_SAME_CHUNK,recovered commands=C2 commands | recovered malware=backdoors | targets=compromised hosts | actor=attacker,4,"based backdoors, a number of C2 commands were cached to disk. We were able to recover
+these files and reverse engineer the encoding routine used by the backdoors in order to
+uncover the exact commands executed by the attacker.
+In total, we were able to recover more than 200 commands executed by the attacker against
+the compromised hosts and were able to gain a clear insight into the attacker's TTPs. Our
+",,,,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G24-EF0001,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,identifies,RAW_LOCAL_EVENT_ID,partner organization=Huawei Technologies | partner organization=Guangdong Information Technology Security Evaluation Center,2,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",G24-RC0057,1,YES,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.
+G24-EF0002,G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,cooperatively partners with,RAW_LOCAL_EVENT_ID,partner=Huawei Technologies | partner=Guangdong Information Technology Security Evaluation Center,2,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",G24-RC0057,1,YES,UNREVIEWED,,,,,An event frame is not automatically an entity relation; inspect all roles and the Gold sentence.

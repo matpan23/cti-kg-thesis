@@ -1,0 +1,55 @@
+{
+  "status": "WEEK4_FINAL_GOLD_RELATION_PRESENCE_V1_2_FROZEN",
+  "artifact_id": "week4-final-gold-relation-presence-v1.2",
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "candidate_total": 491,
+  "agreement_total": 453,
+  "arbitrated_total": 38,
+  "present_total": 166,
+  "absent_total": 325,
+  "kappa_relation_pooled_frozen": 0.8160395961508125,
+  "gate_threshold": 0.7,
+  "gate3_relation_presence_status": "PASS",
+  "per_report": {
+    "G09": {
+      "candidate_total": 108,
+      "present_total": 24,
+      "absent_total": 84,
+      "agreement_total": 98,
+      "arbitrated_total": 10,
+      "relation_candidate_universe_sha256": "9d2fa709c8593bf5eb7475a602424f65fea5e565a80b7b720972ae94ef369846"
+    },
+    "G11": {
+      "candidate_total": 230,
+      "present_total": 57,
+      "absent_total": 173,
+      "agreement_total": 213,
+      "arbitrated_total": 17,
+      "relation_candidate_universe_sha256": "087158d763d062aa4698259413e9800d1938d45c2c4e16a80ba81ce376d6114f"
+    },
+    "G24": {
+      "candidate_total": 153,
+      "present_total": 85,
+      "absent_total": 68,
+      "agreement_total": 142,
+      "arbitrated_total": 11,
+      "relation_candidate_universe_sha256": "e483fdfe81908a02e27041139072062c2d7212dc701862c0ff606e06039e317d"
+    }
+  },
+  "validation": {
+    "same_relation_candidate_universe_A_B": true,
+    "all_A_B_decisions_binary": true,
+    "all_38_disagreements_arbitrated": true,
+    "arbitration_complete_true": true,
+    "arbitrator_rationale_required": false,
+    "kappa_not_recomputed_after_arbitration": true
+  },
+  "hashes": {
+    "canonical_final_gold_relation_presence_sha256": "1d9ce54682d89b46cb5274ab0dbe296307d05d16b6603838245147ad716d78fb",
+    "final_gold_json_file_sha256": "00b41a236df7d38243c183d240bf38976216e2ebc37094a2a0b1e35f50768900",
+    "final_gold_csv_file_sha256": "c203221e120d29d7351ae35b430654ea433bc0be6c5b12477833568ad9a4bd58",
+    "arbitration_json_file_sha256": "b2fc6ffdefa1f3f3f3c05e37a26507c94e89957e0ee863dbc5a5c66730191031",
+    "annotator_A_zip_sha256": "ea2e4ec5bb3f67ea4e08b0f5a65037bdcb64664efe54e3f85d0e6bed80329b5d",
+    "annotator_B_zip_sha256": "a398b27ffbfb431c7d1ddfe8db83172547c1abb001dcaf55776d033eb639bdbc"
+  }
+}

@@ -1,0 +1,46 @@
+﻿report_id,chunk_id,local_id,subject_surface,predicate,object_surface,evidence_text,reviewer_decision,reviewer_reason,reviewer_identifier
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,R1,APT3,attributed to,Chinese Ministry of State Security,"This is the first time researchers have been able to attribute a
+threat actor group with a high degree of confidence to the
+Ministry of State Security.
+Key Takeaways
+APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the
+Chinese Ministry of State Security (MSS).
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,R2,intrusiontruth,attributed APT3 to,Guangzhou Boyu Information Technology Company,"On May 9, a mysterious group called “intrusiontruth” attributed APT3 to a company, Guangzhou Boyu
+Information Technology Company, based in Guangzhou, China.
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,R4,intrusiontruth,identified contractor for,Chinese Ministry of State Security,"On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions.
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,R1,APT3,also known as,UPS,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,R2,APT3,also known as,Gothic Panda,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,R3,APT3,also known as,TG-011,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,R6,Boyusec,cooperatively partners with,Huawei Technologies,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,R7,Boyusec,cooperatively partners with,Guangdong Information Technology Security Evaluation Center,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00004,R2,CNITSEC,is run by,MSS,"Digital Domain, CNITSEC is run by the MSS and houses much of the intelligence service’s technical cyber
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00004,R4,Wu Shizhong,self-identifies as,MSS,"activities in intelligence operations. CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,R3,MSS,composed of,provincial-level governments,"According to scholars of Chinese intelligence, the MSS is composed of national, provincial, and local elements.
+Many of these elements, especially at the provincial and local levels, include organizations with valid public missions
+to act as a cover for MSS intelligence operations. Some of these organizations include think tanks such as CICIR,
+while others include provincial-level governments and local offices.
+",NO,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,R4,MSS,composed of,local offices,"According to scholars of Chinese intelligence, the MSS is composed of national, provincial, and local elements.
+Many of these elements, especially at the provincial and local levels, include organizations with valid public missions
+to act as a cover for MSS intelligence operations. Some of these organizations include think tanks such as CICIR,
+while others include provincial-level governments and local offices.
+",NO,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00006,R4,Huawei,partner of,Boyusec,"According to its website, Boyusec has only two collaborative partners, one of which (Huawei) it is working
+",YES,,Matteo
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00007,R1,Boyusec,is an asset of,MSS,"APT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is
+an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.
+",YES,,Matteo

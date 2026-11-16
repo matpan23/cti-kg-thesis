@@ -1,0 +1,72 @@
+{
+  "by_report": {
+    "G09": {
+      "REJECTED_ENDPOINT": 5,
+      "REJECTED_EVIDENCE_CLOSURE": 3,
+      "accepted": 2,
+      "candidates": 2,
+      "proposed": 10,
+      "rejected": 8,
+      "unresolved": 6
+    },
+    "G11": {
+      "REJECTED_ENDPOINT": 15,
+      "REJECTED_EVIDENCE_CLOSURE": 5,
+      "accepted": 15,
+      "candidates": 10,
+      "proposed": 35,
+      "rejected": 20,
+      "unresolved": 10
+    }
+  },
+  "entity_relations_grounded_original": 17,
+  "entity_relations_grounding_rejected": 28,
+  "frozen_scores_unchanged": {
+    "baseline_17_f1": 0.10752688172043011,
+    "improved_29_f1": 0.20202020202020202
+  },
+  "gate4": "NOT_ASSESSED",
+  "grounding_rejected_endpoint": 20,
+  "grounding_rejected_evidence_closure": 8,
+  "grounding_rejections_all_item_kinds": 64,
+  "neo4j_event_arguments_all_three_reports": 57,
+  "no_azure": true,
+  "no_neo4j_write": true,
+  "old_frames_requiring_split": 1,
+  "original_event_arguments_g09_g11": 53,
+  "original_extraction_rejections_all_item_kinds": 109,
+  "previous_heuristic_frames": 41,
+  "raw_entity_relations_proposed": 45,
+  "rejected_still_unresolved": 16,
+  "reports": {
+    "G09": 5,
+    "G11": 5
+  },
+  "semantic_true_positives_automatically_added": 0,
+  "source_chunks": 10,
+  "source_zip_sha256": "41802117633f61355510a644c9d7f6b86a6298bb4d0ba11e570efcce5932ff8d",
+  "split_details": {
+    "CHANGE": "SPLIT_REQUIRED",
+    "old_frame_id": "G11-EF0020",
+    "old_identity_basis": "HEURISTIC_TRIGGER_SAME_CHUNK",
+    "report": "G11",
+    "source_argument_ids": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A1 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A2 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A4 | AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A5",
+    "verified_frame_ids": "G11-VEF0012|G11-VEF0014",
+    "verified_group_count": 2
+  },
+  "structural_candidates_to_review": 12,
+  "unmatched_gold_g09_g11": 72,
+  "verified_frames": 42,
+  "verified_frames_by_report": {
+    "G09": 19,
+    "G11": 21,
+    "G24": 2
+  },
+  "version": "week5-pilot3-raw-rootcause-v1",
+  "warnings": [
+    "12 recovered relations pass conservative structure checks only; human review required.",
+    "Overlap with a Gold evidence span does not establish a matching fact.",
+    "Verified event identity does not turn an event argument into a binary relation.",
+    "Only 3/25 frozen selection reports have definitive Gold; Gate4 is not evaluated."
+  ]
+}

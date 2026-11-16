@@ -1,0 +1,155 @@
+﻿assertion_id,report_id,chunk_id,assertion_kind,predicate,subject_surface,object_surface,evidence_start_char,evidence_end_char_exclusive,evidence_text,source,report
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001::EVENT_ARGUMENT::A2,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,EVENT_ARGUMENT,target,suffered a network compromise,UK Government,300,391,"client, which provides a range of services to UK Government, suffered a network compromise
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002::EVENT_ARGUMENT::A2,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,EVENT_ARGUMENT,object,required,batch scripts,1805,1899,"All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002::EVENT_ARGUMENT::A4,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,EVENT_ARGUMENT,instrument,install,Windows run key,1899,2078,"in order to install its persistence mechanism. This was achieved through the use of a simple
+Windows run key. We believe that APT15 could have employed this technique in order to
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,access mechanism,managed to regain access,corporate VPN solution,3058,3239,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A12,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,credential,managed to regain access,VPN certificate,3058,3239,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A13,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,source host,managed to regain access,compromised host,3058,3257,"Upon ejection from the network, APT15 managed to regain access a couple of weeks later via
+the corporate VPN solution with a stolen VPN certificate, which they had extracted from a
+compromised host.
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A14,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,malware,opted for,DNS based backdoor,3257,3342,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A15,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,persistence mechanism,was achieved,Nwsapagent,3342,3411,"used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A16,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,communication channel,was performed,TXT record of the DNS protocol,3411,3494,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A3,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,database,would connect,SQL SharePoint database,2496,2587,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A4,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,database,"issue
+a query to dump all data",SQL SharePoint database,2496,2683,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'spdata'. The group
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A5,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,tool,used,keyloggers,2683,2768,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A6,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,tool,used,.NET tool,2683,2768,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::EVENT_ARGUMENT::A7,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,EVENT_ARGUMENT,data source,dump data,Microsoft Exchange mailboxes,2683,2798,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+Microsoft Exchange mailboxes.
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A1,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,recovered commands,were able to recover,C2 commands,3634,3808,"based backdoors, a number of C2 commands were cached to disk. We were able to recover
+these files and reverse engineer the encoding routine used by the backdoors in order to
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A10,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,technique conducted,conducted,Lateral movement,4415,4503,"Lateral movement was conducted through by a combination of net command, mounting the C$
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,tool used,conducted,net command,4415,4503,"Lateral movement was conducted through by a combination of net command, mounting the C$
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A12,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,resource used,conducted,"C$
+share of hosts",4415,4593,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A13,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,targets,conducted,compromised hosts,4415,4593,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A14,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,actor,used,APT15,4503,4685,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A15,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,tool used,used,RemoteExec,4503,4685,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A16,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,artifacts executed,used,"batch
+scripts and binaries",4503,4707,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+scripts and binaries.
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A17,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,observation,noticed,typographical mistake,4707,4796,"During our analysis of the decoded attacker commands we noticed a typographical mistake,
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A18,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,artifact observed,noticed,folder name 'systme',4707,4889,"During our analysis of the decoded attacker commands we noticed a typographical mistake,
+shown below in the folder name 'systme'. This indicates that a human operative was executing
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A2,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,recovered malware,were able to recover,backdoors,3634,3808,"based backdoors, a number of C2 commands were cached to disk. We were able to recover
+these files and reverse engineer the encoding routine used by the backdoors in order to
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A3,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,commands executed by,uncover,attacker,3720,3861,"these files and reverse engineer the encoding routine used by the backdoors in order to
+uncover the exact commands executed by the attacker.
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A4,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,targets,were able to recover,compromised hosts,3861,4041,"In total, we were able to recover more than 200 commands executed by the attacker against
+the compromised hosts and were able to gain a clear insight into the attacker's TTPs. Our
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A5,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,actor,were able to recover,attacker,3861,3951,"In total, we were able to recover more than 200 commands executed by the attacker against
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A6,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,insight gained,gain,attacker's TTPs,3951,4041,"the compromised hosts and were able to gain a clear insight into the attacker's TTPs. Our
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A7,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,published tools,can be found,decode scripts,4041,4127,"decode scripts can be found on our Github page: https://github.com/nccgroup/Royal_APT
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A8,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,subject,reaffirmed,APT15,4127,4217,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+",FROZEN_NEO4J_WEEK3,G11
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::EVENT_ARGUMENT::A9,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004,EVENT_ARGUMENT,tools used,utilised,Windows commands,4217,4293,"the land'. They utilised Windows commands in order to enumerate and conduct
+",FROZEN_NEO4J_WEEK3,G11
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002::EVENT_ARGUMENT::A2,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,EVENT_ARGUMENT,partner organization,identifies,Huawei Technologies,2697,2910,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+",FROZEN_NEO4J_WEEK3,G24
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002::EVENT_ARGUMENT::A3,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,EVENT_ARGUMENT,partner organization,identifies,Guangdong Information Technology Security Evaluation Center,2697,2918,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",FROZEN_NEO4J_WEEK3,G24
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003::EVENT_ARGUMENT::A1,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,EVENT_ARGUMENT,partner,cooperatively partners with,Huawei Technologies,2731,2918,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",FROZEN_NEO4J_WEEK3,G24
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003::EVENT_ARGUMENT::A2,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,EVENT_ARGUMENT,partner,cooperatively partners with,Guangdong Information Technology Security Evaluation Center,2731,2918,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",FROZEN_NEO4J_WEEK3,G24
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A1,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,actor,jumps on,APT36,10,93,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A12,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,instrument,was using,decoy health advisory document,1334,1428,"Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A2,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,topic,jumps on,coronavirus,10,93,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A3,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,actor,delivers,APT36,10,93,"APT36 jumps on the coronavirus bandwagon, delivers Crimson RAT | Malwarebytes Labs
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A5,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,topic,became,coronavirus,451,542,"Since the coronavirus became a worldwide health issue, the desire for more information and
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A6,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,actor,capitalize,threat actors,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A7,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,actor,spread,threat actors,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A8,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,actor,generate,threat actors,634,728,"opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001::EVENT_ARGUMENT::A9,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,EVENT_ARGUMENT,actor,circulated,cybercriminals,801,1080,"Proﬁting from global health concerns, natural disasters, and other extreme weather events is
+nothing new for cybercriminals. Scams related to SARS, H1N1 (swine ﬂu), and avian ﬂu have
+circulated online for more than a decade. According to reports from ZDnet, many state-sponsored
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A1,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,EVENT_ARGUMENT,malware,spread,Remote Administration Tool (RAT),1428,1471,"spread a Remote Administration Tool (RAT).
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A2,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,EVENT_ARGUMENT,operation type,performs,cyber-espionage operations,1566,1657,"embassies, and the government of India. APT36 performs cyber-espionage operations with the
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002::EVENT_ARGUMENT::A5,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00002,EVENT_ARGUMENT,directories created,creates,directories with the names “Edlacar” and “Uahaiws”,2921,3045,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+and then checks the OS type.
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A2,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,EVENT_ARGUMENT,created directories,creates,two directories with the names “Edlacar” and “Uahaiws”,2921,3016,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A3,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,EVENT_ARGUMENT,payload version,picks,"32bit or 64bit version of its RAT payload in zip
+format",3288,3459,"Based on the OS type, the macro picks either a 32bit or 64bit version of its RAT payload in zip
+format that is stored in one of the two textboxes in UserForm1 (Figure 3).
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A4,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,EVENT_ARGUMENT,target directory,drops,Uahaiws directory,3718,3808,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A5,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,EVENT_ARGUMENT,unzipped payload,unzips,RAT payload,3718,3911,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar directory. Finally, it calls the Shell
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::EVENT_ARGUMENT::A6,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,EVENT_ARGUMENT,called function,calls,"Shell
+function",3808,3944,"“UnAldizip” function, dropping the RAT payload into the Edlacar directory. Finally, it calls the Shell
+function to execute the payload.
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004::EVENT_ARGUMENT::A1,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00004,EVENT_ARGUMENT,collected information about the victim,sends,"list of running processes and
+their IDs",4558,4812,"Upon running the payload, Crimson RAT connects to its hardcoded C&C IP addresses and sends
+collected information about the victim back to the server, including a list of running processes and
+their IDs, the machine hostname, and its username (Figure 5).
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A1,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,EVENT_ARGUMENT,object,block,malicious macro execution,6178,6274,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A2,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,EVENT_ARGUMENT,protected group,protected,Malwarebytes users,6178,6274,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+",FROZEN_NEO4J_WEEK3,G09
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005::EVENT_ARGUMENT::A3,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00005,EVENT_ARGUMENT,protection layer,protected,application behavior protection layer,6178,6374,"Malwarebytes users are protected against this attack. We block the malicious macro execution as
+well as its payload with our application behavior protection layer and real-time malware detection.
+",FROZEN_NEO4J_WEEK3,G09

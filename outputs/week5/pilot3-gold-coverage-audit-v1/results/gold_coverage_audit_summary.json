@@ -1,0 +1,22 @@
+{
+  "version": "week5-gold-coverage-audit-v1",
+  "scope": "unresolved G09/G11 only; exact surface pair lookup; does not decide semantics",
+  "source_rows": 11,
+  "unresolved_rows": 2,
+  "unresolved_by_report": {
+    "G09": 2
+  },
+  "no_exact_candidate_pair": 2,
+  "source_file_sha256": {
+    "gold_relation_presence_v1_2_frozen.csv": "c203221e120d29d7351ae35b430654ea433bc0be6c5b12477833568ad9a4bd58",
+    "original_11_column_template_frozen.csv": "b3ff3dba9139bafcecfacde87716cbca038fdc7d44664b6cdd4cba89e7c02ed7",
+    "pair_decisions_11.csv": "b1c2c72aaef03ee280db1eb6fac27966fe850091782b4f9c0ead9a557987268b",
+    "gold_relation_assertions_v1_2_frozen.csv": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3"
+  },
+  "semantic_gold_coverage": "NOT_ASSESSED",
+  "semantic_tp_fp_fn": "NOT_RECALCULATED",
+  "Gate4": "NOT_ASSESSED",
+  "changes_to_existing_reviews": 0,
+  "azure_calls": 0,
+  "neo4j_writes": 0
+}

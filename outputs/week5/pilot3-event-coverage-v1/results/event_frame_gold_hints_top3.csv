@@ -1,0 +1,57 @@
+﻿frame_id,report,rank,gold_relation_candidate_id,gold_assertion_index,gold_subject,gold_predicate,gold_object,gold_assertion_status,gold_already_matched_in_20_pairs,exact_argument_matches_gold_subject,exact_argument_matches_gold_object,evidence_overlap_characters,retrieval_rank_score_not_semantic,gold_evidence,IMPORTANT
+G09-EF0004,G09,1,G09-RC0048,1,APT36,is state-sponsored by,Pakistani,HEDGED,NO,YES,NO,0,10,APT36 is believed to be a Pakistani state-sponsored,"Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0004,G09,2,G09-RC0051,1,APT36,targets,defense,HEDGED,NO,YES,NO,0,10,APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,"Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0004,G09,3,G09-RC0053,1,APT36,targets,government of India,HEDGED,NO,YES,NO,0,10,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0006,G09,1,G09-RC0048,1,APT36,is state-sponsored by,Pakistani,HEDGED,NO,YES,NO,0,10,APT36 is believed to be a Pakistani state-sponsored,"Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0006,G09,2,G09-RC0051,1,APT36,targets,defense,HEDGED,NO,YES,NO,0,10,APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,"Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0006,G09,3,G09-RC0053,1,APT36,targets,government of India,HEDGED,NO,YES,NO,0,10,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0010,G09,1,G09-RC0056,1,APT36,aims to collect sensitive information from,India,ASSERTED,NO,NO,NO,51,1,"APT36 performs cyber-espionage operations with the
+intent of collecting sensitive information from India","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0010,G09,2,G09-RC0053,1,APT36,targets,government of India,HEDGED,NO,NO,NO,38,1,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies, and the government of India","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0010,G09,3,G09-RC0055,1,APT36,targets,embassies,HEDGED,NO,NO,NO,9,1,"APT36 is believed to be a Pakistani state-sponsored threat actor mainly targeting the defense,
+embassies","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0012,G09,1,G09-RC0069,1,UnAldizip,extracts the RAT payload into,Edlacar,ASSERTED,NO,NO,NO,63,1,"unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0012,G09,2,G09-RC0067,1,UnAldizip,unzips a payload placed in,Uahaiws,ASSERTED,NO,NO,NO,10,1,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0014,G09,1,G09-RC0067,1,UnAldizip,unzips a payload placed in,Uahaiws,ASSERTED,NO,NO,NO,90,1,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0014,G09,2,G09-RC0069,1,UnAldizip,extracts the RAT payload into,Edlacar,ASSERTED,NO,NO,NO,29,1,"unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0016,G09,1,G09-RC0067,1,UnAldizip,unzips a payload placed in,Uahaiws,ASSERTED,NO,NO,NO,100,1,"Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G09-EF0016,G09,2,G09-RC0069,1,UnAldizip,extracts the RAT payload into,Edlacar,ASSERTED,NO,NO,NO,92,1,"unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0003,G11,1,G11-RC0042,1,RoyalDNS,requires to create batch scripts for persistence,APT15,NEGATED,NO,NO,NO,93,1,All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts,"Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0007,G11,1,G11-RC0047,1,APT15,opted for,RoyalDNS,ASSERTED,NO,NO,NO,46,1,APT15 opted for a DNS based backdoor: RoyalDNS,"Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0007,G11,2,G11-RC0048,1,RoyalDNS,achieves persistence through,Nwsapagent,ASSERTED,YES,NO,NO,22,1,"persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0009,G11,1,G11-RC0048,1,RoyalDNS,achieves persistence through,Nwsapagent,ASSERTED,YES,NO,YES,67,11,"persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0013,G11,1,G11-RC0070,1,net,is used in combination with,C$,ASSERTED,NO,NO,NO,87,1,"Lateral movement was conducted through by a combination of net command, mounting the C$","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0013,G11,2,G11-RC0071,1,APT15,uses,RemoteExec,ASSERTED,YES,NO,NO,18,1,"APT15 then used a
+tool known as RemoteExec","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0016,G11,1,G11-RC0001,1,APT15,is also known as,Ke3chang,ASSERTED,NO,YES,NO,0,10,"APT15 is also known as, Ke3chang","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0016,G11,2,G11-RC0002,1,APT15,is also known as,Mirage,ASSERTED,NO,YES,NO,0,10,"APT15 is also known as, Ke3chang, Mirage","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0016,G11,3,G11-RC0003,1,APT15,is also known as,Vixen Panda GREF,ASSERTED,NO,YES,NO,0,10,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0018,G11,1,G11-RC0071,1,APT15,uses,RemoteExec,ASSERTED,YES,YES,YES,42,21,"APT15 then used a
+tool known as RemoteExec","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0018,G11,2,G11-RC0073,1,RemoteExec,is similar to,Psexec,ASSERTED,NO,YES,NO,41,11,RemoteExec (similar to Microsoft's Psexec,"Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G11-EF0018,G11,3,G11-RC0001,1,APT15,is also known as,Ke3chang,ASSERTED,NO,YES,NO,0,10,"APT15 is also known as, Ke3chang","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G24-EF0001,G24,1,G24-RC0057,1,Boyusec,partners with,Guangdong Information Technology Security Evaluation Center,ASSERTED,YES,NO,YES,195,11,"Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G24-EF0001,G24,2,G24-RC0056,1,Boyusec,partners with,Huawei Technologies,ASSERTED,YES,NO,YES,127,11,"Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G24-EF0001,G24,3,G24-RC0061,1,Guangdong Information Technology Security Evaluation Center,is also known as,"Guangdong
+ITSEC",ASSERTED,NO,YES,NO,80,11,"Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC)","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G24-EF0002,G24,1,G24-RC0057,1,Boyusec,partners with,Guangdong Information Technology Security Evaluation Center,ASSERTED,YES,NO,YES,164,11,"Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G24-EF0002,G24,2,G24-RC0056,1,Boyusec,partners with,Huawei Technologies,ASSERTED,YES,NO,YES,96,11,"Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."
+G24-EF0002,G24,3,G24-RC0061,1,Guangdong Information Technology Security Evaluation Center,is also known as,"Guangdong
+ITSEC",ASSERTED,NO,YES,NO,80,11,"Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC)","Potential retrieval hint only. Never mark MATCH without reviewing full frame, direction, modality and Gold evidence."

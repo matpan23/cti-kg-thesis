@@ -1,0 +1,94 @@
+model_assertion_id,report,model_source,subject_surface,predicate,object_surface,model_evidence,source_support_review,provisional_audit_category,suggested_gold_relation_candidate_id,suggested_gold_assertion_index,suggestion_reason_not_adjudication,assistant_proposal_type_not_signed,pair_decision,gold_relation_candidate_id,gold_assertion_index,modality_review,reviewer_identifier,reviewer_reason
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R1,G09,FROZEN_NEO4J_WEEK3,malicious macro,drops,RAT variant called Crimson RAT,"has two hidden macros that drop a RAT variant called Crimson RAT. The
+malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,,,Gold G09 does not directly annotate macro dropping Crimson RAT in this form.,SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,"NO_MATCH: il Gold G09 non contiene la relazione macro malevola → drop di Crimson RAT; le asserzioni sul payload riguardano UnAldizip e le directory, non questa tripla."
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R2,G09,FROZEN_NEO4J_WEEK3,malicious macro,creates,two directories with the names “Edlacar” and “Uahaiws”,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,,,Gold G09 does not directly annotate macro creating both named directories as this triple.,SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,NO_MATCH: nelle 24 asserzioni Gold G09 non compare macro malevola → creazione delle due directory Edlacar e Uahaiws; le relazioni con le directory hanno soggetto UnAldizip.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R6,G11,FROZEN_NEO4J_WEEK3,DNS based backdoor,persistence mechanism is,Nwsapagent,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0048,1,Possible co-reference: DNS-based backdoor means RoyalDNS; verify it is same antecedent.,CHECK_COREFERENCE,MATCH,G11-RC0048,1,,Matteo,MATCH: il testo identifica esplicitamente il DNS-based backdoor come RoyalDNS; entrambe le evidenze attestano la persistenza mediante il servizio Nwsapagent.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R7,G11,FROZEN_NEO4J_WEEK3,DNS based backdoor,C2 communication channel,TXT record of the DNS protocol,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,,,C2 TXT DNS record: no directly equivalent Gold pair identified.,SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,NO_MATCH: il Gold G11 non registra RoyalDNS/backdoor → uso di record TXT DNS per il canale C2; la relazione Gold relativa al dominio non equivale al meccanismo TXT.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R8,G11,FROZEN_NEO4J_WEEK3,TXT record of the DNS protocol,communicates with domain,andspurs[.]com,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+communicating with the domain 'andspurs[.]com'.
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,,,Model subject is TXT record; Gold G11-RC0230 has RoyalDNS as subject. Do not equate.,SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,"NO_MATCH: il soggetto del modello è il record TXT DNS, mentre il Gold sul dominio andspurs[.]com ha RoyalDNS come soggetto; non sono la stessa relazione."
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R1,G11,FROZEN_NEO4J_WEEK3,APT15,executed commands,Windows commands,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+the land'. They utilised Windows commands in order to enumerate and conduct
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,,,Gold has no corresponding APT15-to-Windows-commands relation in its 58 annotations.,SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,NO_MATCH: il Gold G11 non contiene APT15 → esecuzione di comandi Windows; non si può ricondurre ad altri comandi/tool per mera affinità.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R2,G11,FROZEN_NEO4J_WEEK3,APT15,used tool,RemoteExec,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0071,1,APT15 uses RemoteExec; used tool is paraphrase.,SUGGEST_MATCH,MATCH,G11-RC0071,1,,Matteo,MATCH: entrambe le evidenze attestano che APT15 impiega RemoteExec; «used tool» è parafrasi di «uses».
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R3,G11,FROZEN_NEO4J_WEEK3,APT15,used tool,net command,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,,,Gold has no equivalent APT15-to-net-command assertion.,SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,"NO_MATCH: il Gold registra net → utilizzo in combinazione con C$, non APT15 → utilizzo del comando net; differiscono soggetto e relazione."
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R1,G11,FROZEN_NEO4J_WEEK3,APT15,uses backdoor,Royal DNS,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0112,1,"APT15 uses Royal DNS backdoor, same explicit relation.",SUGGEST_MATCH,MATCH,G11-RC0112,1,,Matteo,MATCH: il modello e il Gold indicano Royal DNS fra le backdoor in uso da APT15; «uses backdoor» ed «uses» esprimono lo stesso fatto.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R10,G11,FROZEN_NEO4J_WEEK3,RoyalCli backdoor,communicates to domain,video.memozilla[.]org,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+video.memozilla[.]org
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0196,1,RoyalCli backdoor attempts to communicate with video.memozilla domain.,SUGGEST_MATCH,MATCH,G11-RC0196,1,,Matteo,"MATCH: le evidenze associano RoyalCli a video.memozilla[.]org; «attempting to communicate» è formulazione più precisa, ma coerente con la comunicazione attribuita dal modello."
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R11,G11,FROZEN_NEO4J_WEEK3,BS2005 backdoor,communicates to domain,Run.linodepower[.]com,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0216,1,BS2005 uses Run.linodepower domain for C2.,SUGGEST_MATCH,MATCH,G11-RC0216,1,,Matteo,MATCH: BS2005 usa Run.linodepower[.]com per C2; «communicates to domain» corrisponde all’uso del dominio C2 nell’evidenza.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R12,G11,FROZEN_NEO4J_WEEK3,BS2005 backdoor,communicates to domain,Singa.linodepower[.]com,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0217,1,BS2005 uses Singa.linodepower domain for C2.,SUGGEST_MATCH,MATCH,G11-RC0217,1,,Matteo,MATCH: BS2005 usa Singa.linodepower[.]com per C2; le due evidenze coincidono sul dominio e sulla funzione C2.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R13,G11,FROZEN_NEO4J_WEEK3,BS2005 backdoor,communicates to domain,log.autocount[.]org,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0218,1,BS2005 uses log.autocount domain for C2.,SUGGEST_MATCH,MATCH,G11-RC0218,1,,Matteo,MATCH: BS2005 usa log.autocount[.]org per C2; entrambe le evidenze riportano lo stesso dominio C2.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R14,G11,FROZEN_NEO4J_WEEK3,RoyalDNS backdoor,communicates to domain,andspurs[.]com,"RoyalDNS backdoor was seen communicating to the domain:
+andspurs[.]com
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0230,1,RoyalDNS communicates to andspurs domain.,SUGGEST_MATCH,MATCH,G11-RC0230,1,,Matteo,MATCH: RoyalDNS è visto comunicare con andspurs[.]com; il Gold e il modello descrivono lo stesso rapporto.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R2,G11,FROZEN_NEO4J_WEEK3,APT15,uses backdoor,BS2005,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0114,1,"APT15 uses BS2005, one of multiple Gold mentions.",SUGGEST_MATCH,MATCH,G11-RC0114,1,,Matteo,"MATCH: l’elenco delle backdoor in uso da APT15 include BS2005, come nell’asserzione Gold G11-RC0114, indice 1."
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R8,G11,FROZEN_NEO4J_WEEK3,NCC Group & Fox-IT,created detection rules for,RoyalCli,"RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,,,"Model ties Suricata rules to RoyalCli, but evidence says they detect APT15; unsafe equivalence.",SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,NO_MATCH: il passo del modello dice che NCC Group & Fox-IT hanno creato regole Suricata per l’attività di APT15; non attesta specificamente regole per RoyalCli e non vi è una coppia Gold equivalente.
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R9,G11,FROZEN_NEO4J_WEEK3,RoyalCli backdoor,communicates to domain,News.memozilla[.]org,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+",NOT_APPLICABLE,UNREVIEWED_ORIGINAL,G11-RC0195,1,RoyalCli backdoor attempts to communicate with News.memozilla domain.,SUGGEST_MATCH,MATCH,G11-RC0195,1,,Matteo,MATCH: l’evidenza lega RoyalCli a News.memozilla[.]org come tentativo di comunicazione; la relazione Gold specifica tale tentativo.
+G24_RECOVERED::00001::R1,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,APT3,attributed to,Chinese Ministry of State Security,"This is the first time researchers have been able to attribute a
+threat actor group with a high degree of confidence to the
+Ministry of State Security.
+Key Takeaways
+APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the
+Chinese Ministry of State Security (MSS).
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0003,1,"Source reports a high-confidence *attribution*, not independent proof; preserve HEDGED qualifier.",SUGGEST_MATCH,MATCH,G24-RC0003,1,SOURCE_HEDGE_PRESERVED,Matteo,"MATCH: entrambe le evidenze descrivono l’attribuzione di APT3 al Chinese Ministry of State Security con alta confidenza; «attributed to» mantiene la natura di attribuzione, non di certezza assoluta (Gold HEDGED)."
+G24_RECOVERED::00001::R2,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,intrusiontruth,attributed APT3 to,Guangzhou Boyu Information Technology Company,"On May 9, a mysterious group called “intrusiontruth” attributed APT3 to a company, Guangzhou Boyu
+Information Technology Company, based in Guangzhou, China.
+",YES,SOURCE_SUPPORTED_NO_DIRECT_GOLD_PAIR,,,Ternary statement encodes APT3 inside predicate; Gold instead records APT3 attributed to company. Do not equate these directed triples.,SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,"NO_MATCH: nel modello il soggetto è intrusiontruth (autore dell’attribuzione), mentre il Gold G24-RC0004 ha soggetto APT3; la tripla diretta non coincide."
+G24_RECOVERED::00001::R4,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,intrusiontruth,identified contractor for,Chinese Ministry of State Security,"On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions.
+",YES,SOURCE_SUPPORTED_NO_DIRECT_GOLD_PAIR,,,Sentence says intrusiontruth identified an MSS contractor as behind intrusions. Extracted pair omits contractor identity and APT3; not the same triple as Gold.,SUGGEST_NO_MATCH,NO_MATCH,,,,Matteo,"NO_MATCH: la tripla modello parla dell’identificazione da parte di intrusiontruth di un appaltatore MSS senza nominarlo come oggetto; il Gold descrive l’attribuzione di APT3 a un appaltatore, relazione diversa."
+G24_RECOVERED::00002::R1,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,APT3,also known as,UPS,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0022,1,APT3 is explicitly also known as UPS in evidence.,SUGGEST_MATCH,MATCH,G24-RC0022,1,,Matteo,MATCH: APT3 è esplicitamente indicato anche con l’alias UPS in entrambe le evidenze.
+G24_RECOVERED::00002::R2,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,APT3,also known as,Gothic Panda,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0025,1,APT3 alias Gothic Panda explicitly stated; predicate wording differs from Gold but meaning agrees.,SUGGEST_MATCH,MATCH,G24-RC0025,1,,Matteo,"MATCH: «also known as» e «is another name for» esprimono lo stesso alias APT3/Gothic Panda, documentato nel testo."
+G24_RECOVERED::00002::R3,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,APT3,also known as,TG-011,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0026,1,APT3 alias TG-011 explicitly stated; predicate wording differs from Gold but meaning agrees.,SUGGEST_MATCH,MATCH,G24-RC0026,1,,Matteo,"MATCH: «also known as» e «is another name for» esprimono lo stesso alias APT3/TG-011, documentato nel testo."
+G24_RECOVERED::00002::R6,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,Boyusec,cooperatively partners with,Huawei Technologies,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0056,1,Evidence explicitly lists Boyusec partnership with Huawei Technologies.,SUGGEST_MATCH,MATCH,G24-RC0056,1,,Matteo,MATCH: le evidenze riportano esplicitamente Huawei Technologies come partner cooperativo di Boyusec.
+G24_RECOVERED::00002::R7,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,Boyusec,cooperatively partners with,Guangdong Information Technology Security Evaluation Center,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0057,1,Evidence explicitly lists Boyusec partnership with Guangdong Information Technology Security Evaluation Center.,SUGGEST_MATCH,MATCH,G24-RC0057,1,,Matteo,MATCH: le evidenze riportano esplicitamente il Guangdong Information Technology Security Evaluation Center come partner cooperativo di Boyusec.
+G24_RECOVERED::00004::R2,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,CNITSEC,is run by,MSS,"Digital Domain, CNITSEC is run by the MSS and houses much of the intelligence service’s technical cyber
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0095,1,CNITSEC is run by MSS; same meaning as inverse directed Gold MSS runs CNITSEC.,SUGGEST_MATCH,MATCH,G24-RC0095,1,,Matteo,"MATCH: «CNITSEC is run by MSS» e «MSS runs CNITSEC» sono formulazioni attiva/passiva dello stesso fatto, verificato in entrambe le evidenze."
+G24_RECOVERED::00004::R4,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,Wu Shizhong,self-identifies as,MSS,"activities in intelligence operations. CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0099,1,Wu Shizhong self-identifies as MSS; source and Gold use same wording.,SUGGEST_MATCH,MATCH,G24-RC0099,1,,Matteo,MATCH: modello e Gold riportano testualmente che Wu Shizhong si autoidentifica come MSS.
+G24_RECOVERED::00006::R4,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,Huawei,partner of,Boyusec,"According to its website, Boyusec has only two collaborative partners, one of which (Huawei) it is working
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0127,1,Partner relation is symmetric in this context; reverse surface order is supported by Boyusec-Huawei partnership.,SUGGEST_MATCH,MATCH,G24-RC0127,1,,Matteo,MATCH: Huawei è uno dei partner collaborativi di Boyusec; il rapporto «partner of» è reciproco e coincide con il Gold nonostante l’inversione degli argomenti.
+G24_RECOVERED::00007::R1,G24,OFFLINE_G24_RECOVERY_REVIEW_YES,Boyusec,is an asset of,MSS,"APT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is
+an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.
+",YES,PLAUSIBLE_GOLD_MATCH,G24-RC0140,1,Source says research indicates Boyusec is an MSS asset. Retain HEDGED/attribution qualifier.,SUGGEST_MATCH,MATCH,G24-RC0140,1,MODALITY_NOT_REPRESENTED,Matteo,MATCH: entrambe le evidenze riportano che la ricerca indica Boyusec come asset dell’MSS; la tripla del modello «is an asset of» non codifica però la cautela epistemica del Gold HEDGED.

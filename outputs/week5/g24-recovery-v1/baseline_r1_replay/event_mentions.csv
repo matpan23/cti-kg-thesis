@@ -1,0 +1,42 @@
+﻿report_id,chunk_id,local_id,trigger_surface,trigger_text_original,event_type,mention_unit_ids_model,mention_unit_ids_resolved,mention_window_mode,mention_window_extra_units,mention_match_mode,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_extra_unit_count,evidence_text_original,chunk_start_char,chunk_end_char_exclusive,absolute_start_char,absolute_end_char_exclusive,confidence
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,EV2,attributed,attributed,attribution,U015,U015,MODEL_WINDOW,0,EXACT,U015,U015,MODEL_EVIDENCE,0,"On May 9, a mysterious group called “intrusiontruth” attributed APT3 to a company, Guangzhou Boyu
+",601,611,601,611,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,EV3,corroborated,corroborated,corroboration,U017|U018,U017|U018,MODEL_WINDOW,0,EXACT,U017|U018,U017|U018,MODEL_EVIDENCE,0,"Recorded Future’s open source research and analysis has corroborated the company, also known as
+Boyusec, is working on behalf of the Chinese Ministry of State Security.
+",761,773,761,773,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00001,EV4,identified,identified,identification,U022|U023,U022|U023,MODEL_WINDOW,0,EXACT,U022|U023,U022|U023,MODEL_EVIDENCE,0,"On May 9, a mysterious group calling itself “ intrusiontruth” identified a contractor for the Chinese Ministry of State
+Security (MSS) as the group behind the APT3 cyber intrusions.
+",1135,1145,1135,1145,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,EV1,has been active,has been active,state,U020,U020,MODEL_WINDOW,0,EXACT,U020,U020,MODEL_EVIDENCE,0,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",829,844,2247,2262,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,EV2,utilizes,utilizes,action,U021,U021,MODEL_WINDOW,0,EXACT,U021,U021,MODEL_EVIDENCE,0,"least 2010. APT3 utilizes a broad range of tools and techniques including spearphishing attacks, zero-day exploits,
+",871,879,2289,2297,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,EV3,has discovered,has discovered,action,U011,U011|U012,LOCAL_ADJACENT_EXPANSION_L0_R1,1,EXACT,U011,U011|U012,LOCAL_ENDPOINT_CLOSURE,1,"requirements on behalf of the MSS (see research below). Recorded Future has been closely following APT3 and
+has discovered additional information corroborating that the MSS is responsible for the intrusion activity conducted
+",555,569,1973,1987,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,EV4,identifies,identifies,action,U026,U026,MODEL_WINDOW,0,EXACT,U026,U026,MODEL_EVIDENCE,0,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+",1324,1334,2742,2752,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,EV1,cooperatively partners with,cooperatively partners with,partnership,U001,U001,MODEL_WINDOW,0,EXACT,U001|U002|U003,U001|U002|U003,MODEL_EVIDENCE,0,"explicitly identifies two organizations that it cooperatively partners with,
+Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",48,75,2779,2806,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,EV2,working together to produce,working together to produce,collaborative production,U011|U012,U011|U012,MODEL_WINDOW,0,EXACT,U011|U012,U011|U012,MODEL_EVIDENCE,0,"a product that Boyusec and Huawei were jointly producing. According to the Pentagon’s report, the two companies
+were working together to produce security products, likely containing a backdoor, that would allow Chinese
+",529,556,3260,3287,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,EV3,appears to be a cover company for,appears to be a cover company for,cover company status,U015,U015,MODEL_WINDOW,0,EXACT,U015,U015,MODEL_EVIDENCE,0,"appears to be a cover company for the MSS.
+",845,878,3576,3609,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,EV4,has been working with,"has been working
+with",collaboration,U024,U024|U025,LOCAL_ADJACENT_EXPANSION_L0_R1,1,WHITESPACE_NORMALIZED,U024|U025,U024|U025,MODEL_EVIDENCE,0,"organization called China Information Technology Evaluation Center (CNITSEC) and that Boyusec has been working
+with Guangdong ITSEC on a joint active defense lab since 2014.
+",1335,1356,4066,4087,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00004,EV1,has been working,has been working,collaborative work,U001|U002,U001|U002,MODEL_WINDOW,0,EXACT,U001|U002,U001|U002,MODEL_EVIDENCE,0,"has been working
+with Guangdong ITSEC on a joint active defense lab since 2014.
+",0,16,4066,4082,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00006,EV2,has a documented history of producing malicious technology and working with the Chinese intelligence services,"has a documented history of
+producing malicious technology and working with the Chinese intelligence services",history of producing malicious technology and collaboration,U020,U019|U020,LOCAL_ADJACENT_EXPANSION_L1_R0,1,WHITESPACE_NORMALIZED,U020,U019|U020,LOCAL_ENDPOINT_CLOSURE,1,"Ministry of State Security and Boyusec with a high degree of confidence. Boyusec has a documented history of
+producing malicious technology and working with the Chinese intelligence services.
+",1028,1137,7768,7877,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00006,EV3,has been attributed with a high degree of confidence directly to the MSS,has been attributed with a high degree of confidence directly to the MSS,attribution,U021,U021,MODEL_WINDOW,0,EXACT,U021,U021,MODEL_EVIDENCE,0,"APT3 is the first threat actor group that has been attributed with a high degree of confidence directly to the MSS.
+",1181,1253,7921,7993,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00007,EV1,support,support,activity support,U004,U004,MODEL_WINDOW,0,EXACT,U004,U004,MODEL_EVIDENCE,0,"an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.
+",348,355,8478,8485,1.0

@@ -1,0 +1,99 @@
+{
+  "version": "week5-pilot3-evaluation-v1",
+  "status": "PILOT_DIAGNOSTIC_NOT_GATE4",
+  "gold_reports": 3,
+  "gold_relation_assertions": 169,
+  "model_assertions": 74,
+  "model_entity_relations": 17,
+  "model_event_arguments": 57,
+  "lexical_exact_operational_all_model": {
+    "gold": 169,
+    "predictions": 74,
+    "tp": 0,
+    "fp": 74,
+    "fn": 169,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "lexical_exact_operational_entity_relations_only": {
+    "gold": 169,
+    "predictions": 17,
+    "tp": 0,
+    "fp": 17,
+    "fn": 169,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "partial_semantic": {
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "status": "REQUIRES_SEMANTIC_ADJUDICATION"
+  },
+  "strict_typed": {
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "status": "TYPES_NOT_AVAILABLE_FOR_BOTH_GOLD_AND_EXPORT"
+  },
+  "gate4": {
+    "status": "NOT_ASSESSED",
+    "required_partial_f1": 0.75
+  },
+  "per_report": [
+    {
+      "report": "G09",
+      "report_id": "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01",
+      "gold_assertions": 24,
+      "model_all": 23,
+      "model_entity_relations": 2,
+      "model_event_arguments": 21,
+      "exact_lexical_tp_all": 0,
+      "exact_lexical_tp_entity_relations_only": 0
+    },
+    {
+      "report": "G11",
+      "report_id": "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c",
+      "gold_assertions": 58,
+      "model_all": 47,
+      "model_entity_relations": 15,
+      "model_event_arguments": 32,
+      "exact_lexical_tp_all": 0,
+      "exact_lexical_tp_entity_relations_only": 0
+    },
+    {
+      "report": "G24",
+      "report_id": "AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6",
+      "gold_assertions": 87,
+      "model_all": 4,
+      "model_entity_relations": 0,
+      "model_event_arguments": 4,
+      "exact_lexical_tp_all": 0,
+      "exact_lexical_tp_entity_relations_only": 0
+    }
+  ],
+  "limitations": [
+    "Exact e solo coincidenza delle triple normalizzate (direzione preservata), non sinonimia semantica.",
+    "I 57 EVENT_ARGUMENT del modello non sono direttamente comparabili al Gold entity-pair.",
+    "Ranking dei candidati non assegna mai automaticamente TP.",
+    "Il Gold congelato e limitato ai tre report G09/G11/G24, non a 25 report.",
+    "Partial e strict richiedono un protocollo di giudizio e campi compatibili; Gate 4 non valutato."
+  ],
+  "complete_within_report_pairs": 3626,
+  "shortlist_pairs": 593,
+  "gold_spans_verified": 169,
+  "model_spans_verified": 74,
+  "source_input_sha256": {
+    "G09.txt": "c6a54f5528150d75444a3a99813ca82b8387d61f61af7e0018a72559e2fddc9b",
+    "G11.txt": "efc1fdc0258bd7461e968e68749a4e313f7014f8dd84422b03786490de00e0c5",
+    "G24.txt": "be225a6a69a36856dc1b36a7ec0e50f2a354e8add5cb382ebfbedafe6545e6f4",
+    "gold_entity_inventory_v1_2.csv": "304b9ef12dadeadc75918c269ad0f45ae9a9fa40ce38a1f47f0d5bba171381d7",
+    "gold_relation_assertions_v1_2.csv": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3",
+    "gold_relation_freeze_receipt.json": "57cd9b0215a0bd79aa4c9e10b3b561e4b1d74716d33c8cd02b4e83a445dd4170",
+    "gold_relation_presence_freeze_receipt.json": "a1f3a033beb25f7c3c72a60c0dfe66cca790921809754769a50acf959341d7e0",
+    "gold_relation_presence_v1_2.csv": "c203221e120d29d7351ae35b430654ea433bc0be6c5b12477833568ad9a4bd58",
+    "model_neo4j_pilot3.csv": "80d10e694620b67a16bbbcdef7a283b1bf0a30993a6450ea2fc81db7e39bd380"
+  }
+}

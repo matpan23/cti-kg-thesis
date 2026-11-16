@@ -1,0 +1,73 @@
+﻿report_id,chunk_id,local_id,surface_form,surface_text_original,semantic_type,mention_unit_ids_model,mention_unit_ids_resolved,mention_window_mode,mention_window_extra_units,mention_match_mode,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_extra_unit_count,evidence_text_original,chunk_start_char,chunk_end_char_exclusive,absolute_start_char,absolute_end_char_exclusive,confidence
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E3,"Guangzhou Boyu Information Technology Company, Ltd","Guangzhou Boyu Information Technology
+Company, Ltd",company,U002|U003,U002|U003,MODEL_WINDOW,0,WHITESPACE_NORMALIZED,U002|U003,U002|U003,MODEL_EVIDENCE,0,"shareholders in a Chinese information security company named Guangzhou Boyu Information Technology
+Company, Ltd (also known as Boyusec).
+",111,161,1529,1579,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E5,Dong Hao,Dong Hao,person,U009,U009,MODEL_WINDOW,0,EXACT,U009,U009,MODEL_EVIDENCE,0,"Dong Hao and Boyusec.
+",307,315,1725,1733,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E7,UPS,UPS,alias for APT3,U020,U020,MODEL_WINDOW,0,EXACT,U020,U020,MODEL_EVIDENCE,0,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",761,764,2179,2182,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E8,Gothic Panda,Gothic Panda,alias for APT3,U020,U020,MODEL_WINDOW,0,EXACT,U020,U020,MODEL_EVIDENCE,0,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",766,778,2184,2196,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E9,TG-011,TG-011,alias for APT3,U020,U020,MODEL_WINDOW,0,EXACT,U020,U020,MODEL_EVIDENCE,0,"APT3 (also known as UPS, Gothic Panda, and TG-011) is a sophisticated threat group that has been active since at
+",784,790,2202,2208,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E10,Boyusec’s website,Boyusec’s website,website,U026,U026,MODEL_WINDOW,0,EXACT,U026,U026,MODEL_EVIDENCE,0,"On Boyusec’s website, the company explicitly identifies two organizations that it cooperatively partners with,
+",1282,1299,2700,2717,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E11,Huawei Technologies,Huawei Technologies,organization,U027,U027,MODEL_WINDOW,0,EXACT,U027,U027,MODEL_EVIDENCE,0,"Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+",1390,1409,2808,2827,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E12,Guangdong Information Technology Security Evaluation Center,Guangdong Information Technology Security Evaluation Center,organization,U027|U028,U027|U028,MODEL_WINDOW,0,EXACT,U027|U028,U027|U028,MODEL_EVIDENCE,0,"Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",1418,1477,2836,2895,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00002,E13,Guangdong ITSEC,"Guangdong
+ITSEC",organization,U028,U027|U028,LOCAL_ADJACENT_EXPANSION_L1_R0,1,WHITESPACE_NORMALIZED,U028,U027|U028,LOCAL_ENDPOINT_CLOSURE,1,"Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",1482,1497,2900,2915,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,E1,Huawei Technologies,Huawei Technologies,organization,U002,U002,MODEL_WINDOW,0,EXACT,U002,U002,MODEL_EVIDENCE,0,"Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+",77,96,2808,2827,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,E2,Guangdong Information Technology Security Evaluation Center,Guangdong Information Technology Security Evaluation Center,organization,U002|U003,U002|U003,MODEL_WINDOW,0,EXACT,U002|U003,U002|U003,MODEL_EVIDENCE,0,"Huawei Technologies and the Guangdong Information Technology Security Evaluation Center (or Guangdong
+ITSEC).
+",105,164,2836,2895,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00003,E5,China Information Technology Evaluation Center,China Information Technology Evaluation Center,organization,U023,U023|U024,LOCAL_ADJACENT_EXPANSION_L0_R1,1,EXACT,U023,U023|U024,LOCAL_ENDPOINT_CLOSURE,1,"laid out below, Recorded Future’s research has concluded that Guangdong ITSEC is subordinate to an MSS-run
+organization called China Information Technology Evaluation Center (CNITSEC) and that Boyusec has been working
+",1261,1307,3992,4038,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00004,E4,Wu Shizhong,Wu Shizhong,person,U010|U011,U010|U011,MODEL_WINDOW,0,EXACT,U010|U011,U010|U011,MODEL_EVIDENCE,0,"activities in intelligence operations. CNITSEC’s Director, Wu Shizhong, even self-identifies as MSS, including for his
+work as a deputy head of China’s National Information Security Standards Committee as recently as January 2016.
+",898,909,4964,4975,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E3,Guangzhou Boyu Information Technology Company,Guangzhou Boyu Information Technology Company,organization,U009,U009,MODEL_WINDOW,0,EXACT,U009,U009,MODEL_EVIDENCE,0,"Guangzhou Boyu Information Technology Company and Guangdong ITSEC cooperated closely to establish a joint
+",306,351,5697,5742,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E4,joint active defense lab (ADUL),"joint
+active defense lab (ADUL)",organization,U009|U010,U009|U010,MODEL_WINDOW,0,WHITESPACE_NORMALIZED,U009|U010,U009|U010,MODEL_EVIDENCE,0,"Guangzhou Boyu Information Technology Company and Guangdong ITSEC cooperated closely to establish a joint
+active defense lab (ADUL).”
+",406,437,5797,5828,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E7,scholars of Chinese intelligence,scholars of Chinese intelligence,group,U013,U013,MODEL_WINDOW,0,EXACT,U013,U013,MODEL_EVIDENCE,0,"According to scholars of Chinese intelligence, the MSS is composed of national, provincial, and local elements.
+",572,604,5963,5995,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E8,CICIR,CICIR,think tank,U015,U015,MODEL_WINDOW,0,EXACT,U015,U015,MODEL_EVIDENCE,0,"to act as a cover for MSS intelligence operations. Some of these organizations include think tanks such as CICIR,
+",898,903,6289,6294,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E9,provincial-level governments,provincial-level governments,government organizations,U016,U016,MODEL_WINDOW,0,EXACT,U016,U016,MODEL_EVIDENCE,0,"while others include provincial-level governments and local offices.
+",926,954,6317,6345,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E10,local offices,local offices,government organizations,U016,U016,MODEL_WINDOW,0,EXACT,U016,U016,MODEL_EVIDENCE,0,"while others include provincial-level governments and local offices.
+",959,972,6350,6363,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E11,Huawei,Huawei,organization,U020,U020,MODEL_WINDOW,0,EXACT,U020,U020,MODEL_EVIDENCE,0,"cites only two partners, Huawei and Guangdong ITSEC.
+",1237,1243,6628,6634,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E12,Intrusiontruth,Intrusiontruth,organization,U021,U021,MODEL_WINDOW,0,EXACT,U021,U021,MODEL_EVIDENCE,0,"Intrusiontruth and the Washington Free Beacon have linked Boyusec to supporting and engaging in cyber
+",1265,1279,6656,6670,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E13,Washington Free Beacon,Washington Free Beacon,organization,U021,U021,MODEL_WINDOW,0,EXACT,U021,U021,MODEL_EVIDENCE,0,"Intrusiontruth and the Washington Free Beacon have linked Boyusec to supporting and engaging in cyber
+",1288,1310,6679,6701,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00005,E14,Recorded Future,Recorded Future,organization,U023,U023,MODEL_WINDOW,0,EXACT,U023,U023,MODEL_EVIDENCE,0,"Recorded Future’s open source research has revealed that Boyusec’s other partner is a field office for a
+",1424,1439,6815,6830,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00006,E5,Huawei,Huawei,organization,U009,U009,MODEL_WINDOW,0,EXACT,U009,U009,MODEL_EVIDENCE,0,"According to its website, Boyusec has only two collaborative partners, one of which (Huawei) it is working
+",607,613,7347,7353,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00006,E7,Chinese Ministry of State Security,"Chinese
+Ministry of State Security",organization,U018,U018|U019,LOCAL_ADJACENT_EXPANSION_L0_R1,1,WHITESPACE_NORMALIZED,U018,U018|U019,LOCAL_ENDPOINT_CLOSURE,1,"The implications are clear and expansive. Recorded Future’s research leads us to attribute APT3 to the Chinese
+Ministry of State Security and Boyusec with a high degree of confidence. Boyusec has a documented history of
+",939,973,7679,7713,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00007,E1,APT3,APT3,cyber threat group,U003,U003,MODEL_WINDOW,0,EXACT,U003,U003,MODEL_EVIDENCE,0,"APT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is
+",190,194,8320,8324,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00007,E2,Boyusec,Boyusec,asset of MSS,U003|U004,U003|U004,MODEL_WINDOW,0,EXACT,U003|U004,U003|U004,MODEL_EVIDENCE,0,"APT3 is not just another cyber threat group engaging in malicious cyber activity; research indicates that Boyusec is
+an asset of the MSS and their activities support China’s political, economic, diplomatic, and military goals.
+",296,303,8426,8433,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00007,E4,Five Year Plans,Five Year Plans,official government directives,U005|U006,U005|U006,MODEL_WINDOW,0,EXACT,U005|U006,U005|U006,MODEL_EVIDENCE,0,"The MSS derives intelligence collection requirements from state and party leadership, many of which are defined
+broadly every five years in official government directives called Five Year Plans. Many APT3 victims have fallen into
+",595,610,8725,8740,1.0
+AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6::chunk-00007,E5,Five Year Plan,Five Year Plan,official government directive,U011,U011,MODEL_WINDOW,0,EXACT,U011,U011,MODEL_EVIDENCE,0,"sectors highlighted by the most recent Five Year Plan, including green/alternative energy, defense-related science
+",693,707,8823,8837,1.0

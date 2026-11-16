@@ -1,0 +1,12 @@
+{
+  "experiment": "week5-g24-grounding-recovery-v1",
+  "generated_files_sha256": {
+    "README_results.md": "43a1f90a0f394bdbc1b70d26aee8110e013880e24d81327514b45869a9becfb0",
+    "all_proposed_entity_relations_30.csv": "ffa008b7b6085c8ffa840cdc8079b584ab75c66900486b4348dfbc1aacdbb309",
+    "experiment_summary.json": "bd71b7188da5228986f1eda0f002598c956ce7b8e4d056fda6b896bed5f88970",
+    "human_review_template_14.csv": "cc17f62d99bc8e19c010479869593f79ee999f992ad52d40a0f2a34e7de7cfb3",
+    "per_chunk_summary.csv": "28fa5b4ece95494f9931bbc49c42b9e7cd1689a4bd9736e64b98661c7bd88e42",
+    "structural_candidates_for_human_review.csv": "ad07fbfa898537eaefb55af2cfb5d5896831a88a04f325ad232e50c2fb04ef1f",
+    "unresolved_or_ambiguous.csv": "00cadbb221d4ce28326ad0fc8ce3c41ffa05affcf22e8902d7c190a035c8928f"
+  }
+}

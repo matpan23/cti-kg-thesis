@@ -1,0 +1,278 @@
+﻿model_assertion_id,report,rank_not_semantic,rank_score_only,model_subject,model_predicate,model_object,gold_relation_candidate_id,gold_assertion_index,gold_subject,gold_predicate,gold_object,gold_status,model_evidence,gold_evidence
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R1,G09,1,12.8397,malicious macro,drops,RAT variant called Crimson RAT,G09-RC0062,1,"Mythic
+Leopard",is another name for,TEMP.Lapis,ASSERTED,"has two hidden macros that drop a RAT variant called Crimson RAT. The
+malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+","This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis"
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R1,G09,2,12.3147,malicious macro,drops,RAT variant called Crimson RAT,G09-RC0067,1,UnAldizip,unzips a payload placed in,Uahaiws,ASSERTED,"has two hidden macros that drop a RAT variant called Crimson RAT. The
+malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+","Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip"
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R1,G09,3,11.1113,malicious macro,drops,RAT variant called Crimson RAT,G09-RC0069,1,UnAldizip,extracts the RAT payload into,Edlacar,ASSERTED,"has two hidden macros that drop a RAT variant called Crimson RAT. The
+malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+","unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar"
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R2,G09,1,14.2065,malicious macro,creates,two directories with the names “Edlacar” and “Uahaiws”,G09-RC0062,1,"Mythic
+Leopard",is another name for,TEMP.Lapis,ASSERTED,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+","This group, active since 2016, is also known as Transparent Tribe, ProjectM, Mythic
+Leopard, and TEMP.Lapis"
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R2,G09,2,13.153,malicious macro,creates,two directories with the names “Edlacar” and “Uahaiws”,G09-RC0069,1,UnAldizip,extracts the RAT payload into,Edlacar,ASSERTED,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+","unzips its content using the
+“UnAldizip” function, dropping the RAT payload into the Edlacar"
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003::ENTITY_RELATION::R2,G09,3,12.5469,malicious macro,creates,two directories with the names “Edlacar” and “Uahaiws”,G09-RC0067,1,UnAldizip,unzips a payload placed in,Uahaiws,ASSERTED,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+","Then it drops the zip payload into the Uahaiws directory and unzips its content using the
+“UnAldizip"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R6,G11,1,62.8462,DNS based backdoor,persistence mechanism is,Nwsapagent,G11-RC0048,1,RoyalDNS,achieves persistence through,Nwsapagent,ASSERTED,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+","persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R6,G11,2,27.9473,DNS based backdoor,persistence mechanism is,Nwsapagent,G11-RC0047,1,APT15,opted for,RoyalDNS,ASSERTED,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+",APT15 opted for a DNS based backdoor: RoyalDNS
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R6,G11,3,16.0061,DNS based backdoor,persistence mechanism is,Nwsapagent,G11-RC0044,1,spwebmember,enumerates,Microsoft SharePoint,ASSERTED,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+","Microsoft SharePoint enumeration and data
+dumping tool, known as 'spwebmember'"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R7,G11,1,28.0797,DNS based backdoor,C2 communication channel,TXT record of the DNS protocol,G11-RC0047,1,APT15,opted for,RoyalDNS,ASSERTED,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+",APT15 opted for a DNS based backdoor: RoyalDNS
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R7,G11,2,27.05,DNS based backdoor,C2 communication channel,TXT record of the DNS protocol,G11-RC0048,1,RoyalDNS,achieves persistence through,Nwsapagent,ASSERTED,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+","persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R7,G11,3,13.6931,DNS based backdoor,C2 communication channel,TXT record of the DNS protocol,G11-RC0044,1,spwebmember,enumerates,Microsoft SharePoint,ASSERTED,"This time, APT15 opted for a DNS based backdoor: RoyalDNS. The persistence mechanism
+used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+","Microsoft SharePoint enumeration and data
+dumping tool, known as 'spwebmember'"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R8,G11,1,45.1417,TXT record of the DNS protocol,communicates with domain,andspurs[.]com,G11-RC0230,1,RoyalDNS,communicates to,andspurs[.]com,ASSERTED,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+communicating with the domain 'andspurs[.]com'.
+","RoyalDNS backdoor was seen communicating to the domain:
+andspurs[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R8,G11,2,15.3674,TXT record of the DNS protocol,communicates with domain,andspurs[.]com,G11-RC0217,1,BS2005,uses for C2,Singa.linodepower[.]com,ASSERTED,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+communicating with the domain 'andspurs[.]com'.
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003::ENTITY_RELATION::R8,G11,3,14.881,TXT record of the DNS protocol,communicates with domain,andspurs[.]com,G11-RC0216,1,BS2005,uses for C2,Run.linodepower[.]com,ASSERTED,"C2 of this backdoor was performed using the TXT record of the DNS protocol. C2 was
+communicating with the domain 'andspurs[.]com'.
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R1,G11,1,44.3295,APT15,executed commands,Windows commands,G11-RC0003,1,APT15,is also known as,Vixen Panda GREF,ASSERTED,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+the land'. They utilised Windows commands in order to enumerate and conduct
+","APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R1,G11,2,43.3807,APT15,executed commands,Windows commands,G11-RC0139,1,APT15,operates through,MS Exchange Tool,ASSERTED,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+the land'. They utilised Windows commands in order to enumerate and conduct
+","MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R1,G11,3,42.7054,APT15,executed commands,Windows commands,G11-RC0117,1,APT15,uses,MS Exchange Tool,ASSERTED,"Analysis of the commands executed by APT15 reaffirmed the group's preference to 'live off
+the land'. They utilised Windows commands in order to enumerate and conduct
+","backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R2,G11,1,92.7692,APT15,used tool,RemoteExec,G11-RC0071,1,APT15,uses,RemoteExec,ASSERTED,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+","APT15 then used a
+tool known as RemoteExec"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R2,G11,2,44.7692,APT15,used tool,RemoteExec,G11-RC0116,1,APT15,uses,RoyalCli,ASSERTED,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+","backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R2,G11,3,44.2308,APT15,used tool,RemoteExec,G11-RC0117,1,APT15,uses,MS Exchange Tool,ASSERTED,"share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+tool known as RemoteExec (similar to Microsoft's Psexec) in order to remotely execute batch
+","backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R3,G11,1,52.3407,APT15,used tool,net command,G11-RC0071,1,APT15,uses,RemoteExec,ASSERTED,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+","APT15 then used a
+tool known as RemoteExec"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R3,G11,2,45.7621,APT15,used tool,net command,G11-RC0001,1,APT15,is also known as,Ke3chang,ASSERTED,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+","APT15 is also known as, Ke3chang"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00004::ENTITY_RELATION::R3,G11,3,44.6978,APT15,used tool,net command,G11-RC0003,1,APT15,is also known as,Vixen Panda GREF,ASSERTED,"Lateral movement was conducted through by a combination of net command, mounting the C$
+share of hosts and manually copying files to or from compromised hosts. APT15 then used a
+","APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R1,G11,1,93.75,APT15,uses backdoor,Royal DNS,G11-RC0112,1,APT15,uses,Royal DNS,ASSERTED,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+","Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R1,G11,2,81.3407,APT15,uses backdoor,Royal DNS,G11-RC0124,1,APT15,operates through,Royal DNS,ASSERTED,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+","Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R1,G11,3,65.4426,APT15,uses backdoor,Royal DNS,G11-RC0116,1,APT15,uses,RoyalCli,ASSERTED,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+","backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R10,G11,1,71.94,RoyalCli backdoor,communicates to domain,video.memozilla[.]org,G11-RC0196,1,RoyalCli,attempts to communicate to,video.memozilla[.]org,ASSERTED,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+video.memozilla[.]org
+","RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+video.memozilla[.]org"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R10,G11,2,53.9746,RoyalCli backdoor,communicates to domain,video.memozilla[.]org,G11-RC0195,1,RoyalCli,attempts to communicate with,News.memozilla[.]org,ASSERTED,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+video.memozilla[.]org
+","The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R10,G11,3,24.3573,RoyalCli backdoor,communicates to domain,video.memozilla[.]org,G11-RC0025,1,RoyalCli,communicates through,Internet Explorer,ASSERTED,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+video.memozilla[.]org
+","RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R11,G11,1,70.3068,BS2005 backdoor,communicates to domain,Run.linodepower[.]com,G11-RC0216,1,BS2005,uses for C2,Run.linodepower[.]com,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R11,G11,2,52.4555,BS2005 backdoor,communicates to domain,Run.linodepower[.]com,G11-RC0217,1,BS2005,uses for C2,Singa.linodepower[.]com,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R11,G11,3,40.6192,BS2005 backdoor,communicates to domain,Run.linodepower[.]com,G11-RC0218,1,BS2005,uses for C2,log.autocount[.]org,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R12,G11,1,70.3068,BS2005 backdoor,communicates to domain,Singa.linodepower[.]com,G11-RC0217,1,BS2005,uses for C2,Singa.linodepower[.]com,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R12,G11,2,53.4432,BS2005 backdoor,communicates to domain,Singa.linodepower[.]com,G11-RC0216,1,BS2005,uses for C2,Run.linodepower[.]com,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R12,G11,3,39.5449,BS2005 backdoor,communicates to domain,Singa.linodepower[.]com,G11-RC0218,1,BS2005,uses for C2,log.autocount[.]org,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R13,G11,1,70.3068,BS2005 backdoor,communicates to domain,log.autocount[.]org,G11-RC0218,1,BS2005,uses for C2,log.autocount[.]org,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R13,G11,2,42.3068,BS2005 backdoor,communicates to domain,log.autocount[.]org,G11-RC0217,1,BS2005,uses for C2,Singa.linodepower[.]com,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R13,G11,3,41.6068,BS2005 backdoor,communicates to domain,log.autocount[.]org,G11-RC0216,1,BS2005,uses for C2,Run.linodepower[.]com,ASSERTED,"The BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com
+Singa.linodepower[.]com
+log.autocount[.]org
+","BS2005 backdoor utilised the following domains for C2:
+Run.linodepower[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R14,G11,1,73.44,RoyalDNS backdoor,communicates to domain,andspurs[.]com,G11-RC0230,1,RoyalDNS,communicates to,andspurs[.]com,ASSERTED,"RoyalDNS backdoor was seen communicating to the domain:
+andspurs[.]com
+","RoyalDNS backdoor was seen communicating to the domain:
+andspurs[.]com"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R14,G11,2,19.7468,RoyalDNS backdoor,communicates to domain,andspurs[.]com,G11-RC0042,1,RoyalDNS,requires to create batch scripts for persistence,APT15,NEGATED,"RoyalDNS backdoor was seen communicating to the domain:
+andspurs[.]com
+",All of the backdoors identified - excluding RoyalDNS - required APT15 to create batch scripts
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R14,G11,3,19.58,RoyalDNS backdoor,communicates to domain,andspurs[.]com,G11-RC0196,1,RoyalCli,attempts to communicate to,video.memozilla[.]org,ASSERTED,"RoyalDNS backdoor was seen communicating to the domain:
+andspurs[.]com
+","RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+video.memozilla[.]org"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R2,G11,1,93.75,APT15,uses backdoor,BS2005,G11-RC0114,1,APT15,uses,BS2005,ASSERTED,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+","backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R2,G11,2,93.75,APT15,uses backdoor,BS2005,G11-RC0115,1,APT15,uses,BS2005,ASSERTED,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+","backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R2,G11,3,81.2289,APT15,uses backdoor,BS2005,G11-RC0133,1,APT15,operates through,BS2005,ASSERTED,"Below are a number of hashes relating to the backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+","BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R8,G11,1,60.6057,NCC Group & Fox-IT,created detection rules for,RoyalCli,G11-RC0138,1,APT15,operates through,RoyalCli,ASSERTED,"RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+","RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R8,G11,2,40.4639,NCC Group & Fox-IT,created detection rules for,RoyalCli,G11-RC0116,1,APT15,uses,RoyalCli,ASSERTED,"RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+","backdoors identified in use by APT15
+Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R8,G11,3,37.9586,NCC Group & Fox-IT,created detection rules for,RoyalCli,G11-RC0124,1,APT15,operates through,Royal DNS,ASSERTED,"RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+","Royal DNS: bc937f6e958b339f6925023bc2af375d669084e9551fd3753e501ef26e36b39d>
+BS2005: 750d9eecd533f89b8aa13aeab173a1cf813b021b6824bc30e60f5db6fa7b950b
+BS2005: 6ea9cc475d41ca07fa206eb84b10cf2bbd2392366890de5ae67241afa2f4269f
+RoyalCli: 6df9b712ff56009810c4000a0ad47e41b7a6183b69416251e060b5c80cd05785
+MS Exchange Tool: 16b868d1bef6be39f69b4e976595e7bd46b6c0595cf6bc482229dbb9e64f1bce
+NCC Group & Fox-IT have created a number of Suricata IDS rules to detect APT15 activity
+through the use of these backdoors"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R9,G11,1,71.56,RoyalCli backdoor,communicates to domain,News.memozilla[.]org,G11-RC0195,1,RoyalCli,attempts to communicate with,News.memozilla[.]org,ASSERTED,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+","The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R9,G11,2,53.5466,RoyalCli backdoor,communicates to domain,News.memozilla[.]org,G11-RC0196,1,RoyalCli,attempts to communicate to,video.memozilla[.]org,ASSERTED,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+","RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+video.memozilla[.]org"
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R9,G11,3,24.5365,RoyalCli backdoor,communicates to domain,News.memozilla[.]org,G11-RC0025,1,RoyalCli,communicates through,Internet Explorer,ASSERTED,"The RoyalCli backdoor was attempting to communicate to the following domains:
+News.memozilla[.]org
+","RoyalCli was chosen by us due to a debugging path left in the
+binary:
+c:\users\wizard\documents\visual studio 2010\Projects\RoyalCli\Release\RoyalCli.pdb
+RoyalCli and BS2005 both communicate with the attacker's command and control (C2) through
+Internet Explorer"

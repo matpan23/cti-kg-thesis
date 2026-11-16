@@ -1,0 +1,13 @@
+{
+  "version": "week5-pilot3-evaluation-v1",
+  "input_manifest_sha256": "61735e74b6918f1b69ae0abf6420e6818308a1d6f8e5b7ab15985af7f19c0fbc",
+  "output_sha256": {
+    "all_within_report_candidate_pairs.csv": "4d26ea622422defdc394cd53d3efbac24a638e894a9badc2c2fff44bd1b88290",
+    "entity_relation_first_pass_17.csv": "740964a9e38091ff2863cc6511a6e80b507123ab9149b575f0b80c9046494bd8",
+    "evaluation_metrics.json": "6ed87560e51be38947a66cfdbf650b617b74fd2cd67d3db951595422c2a8cc9f",
+    "evaluation_report.md": "48a52719de38c283f1868f5201d119aeb6e132ad099dd77765173a46fc6d3b90",
+    "human_pair_review_template.csv": "3305a313466b8c3f8e9472abb08ef9e5a4b40751295b13c20128da9571d68c9f",
+    "ranked_review_shortlist.csv": "1e3b0a848f8b90a6485bce6ffb6f5f92205cc9c2bf8443f7fb4e35bb94f5125c",
+    "report_counts.csv": "12c3c3e9e39b97921104a75e265c0ced757b308e37ad3d72a6e657acb931b596"
+  }
+}
