@@ -1,0 +1,8 @@
+{
+  "protocol_version": "week4b-v2-step0-1",
+  "seed": 42,
+  "spacy_model": "en_core_web_sm",
+  "examples_per_predicate": 3,
+  "neo4j_database": "neo4j",
+  "scope": "ENTITY_RELATION_ONLY"
+}
