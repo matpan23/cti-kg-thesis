@@ -1,4 +1,4 @@
-# Week 2 — Schema-free Extraction V5 Semantic Challenge
+﻿# Week 2 â€” Schema-free Extraction V5 Semantic Challenge
 
 V5 changes only the semantic extraction contract. The existing chunking and immutable
 evidence-unit design remain unchanged.
@@ -28,7 +28,7 @@ The challenge set is deterministic (seed 42) and contains exactly 30 unique chun
 
 This is an engineering challenge set, not a representative benchmark and not the Week-4 gold set.
 
-## Step 1 — prepare the challenge
+## Step 1 â€” prepare the challenge
 
 The confirmed QA files must exist at:
 
@@ -51,7 +51,7 @@ WEEK2_V5_CHALLENGE_PREPARE_OK
 challenge_chunks = 30
 ```
 
-## Step 2 — one-chunk smoke
+## Step 2 â€” one-chunk smoke
 
 ```powershell
 python src/week2_schemafree_extraction_v5.py `
@@ -61,7 +61,7 @@ python src/week2_schemafree_extraction_v5.py `
 
 Inspect the JSON before continuing.
 
-## Step 3 — 10-chunk smoke
+## Step 3 â€” 10-chunk smoke
 
 Only after the one-chunk smoke is technically valid:
 
@@ -71,7 +71,7 @@ python src/week2_schemafree_extraction_v5.py `
   --max-chunks 10
 ```
 
-## Step 4 — full 30-chunk challenge
+## Step 4 â€” full 30-chunk challenge
 
 Only after smoke inspection:
 

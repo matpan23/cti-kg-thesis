@@ -1,4 +1,4 @@
-# Week 1 — CyberMonitor PDF download
+﻿# Week 1 â€” CyberMonitor PDF download
 
 ## Preconditions
 

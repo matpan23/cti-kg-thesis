@@ -1,4 +1,4 @@
-# Week 2 — Manual Semantic QA after V4 + Grounding R1
+﻿# Week 2 â€” Manual Semantic QA after V4 + Grounding R1
 
 This is the manual inspection step required before scaling the extraction to the full corpus.
 
@@ -65,7 +65,7 @@ Fill:
 - `review_grounding_ok`: are the subject/object and evidence traceable to the text?
 - `review_semantic_label_ok`: does the free-form relation label match what the evidence says?
 - `review_description_supported`: leave blank.
-- `review_relation_supported`: does the evidence explicitly support subject → relation → object?
+- `review_relation_supported`: does the evidence explicitly support subject â†’ relation â†’ object?
 - `review_overall_ok`: YES only when the relation should enter the immutable evidence graph.
 
 Use `UNCERTAIN` whenever the report text itself is unclear.

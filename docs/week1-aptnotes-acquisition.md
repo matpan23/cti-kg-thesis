@@ -1,4 +1,4 @@
-# Week 1 — APTnotes acquisition, Step A
+﻿# Week 1 â€” APTnotes acquisition, Step A
 
 ## Purpose
 

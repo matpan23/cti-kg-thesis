@@ -1,4 +1,4 @@
-# Week 1 — Combined Panza + APTnotes deduplication
+﻿# Week 1 â€” Combined Panza + APTnotes deduplication
 
 ## Why this experiment exists
 
@@ -117,5 +117,5 @@ creates:
 
 Only then is the **report-count half** of Gate 1 final.
 
-The other half of Gate 1 — median >= 2 distinct vendors per attested alias cluster —
+The other half of Gate 1 â€” median >= 2 distinct vendors per attested alias cluster â€”
 remains a separate Week 1 experiment using exact case-insensitive alias matching.

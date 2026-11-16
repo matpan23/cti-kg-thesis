@@ -1,4 +1,4 @@
-# Week2 V5.2 — authoritative Test20 recovery policy freeze
+﻿# Week2 V5.2 â€” authoritative Test20 recovery policy freeze
 
 This is an OFFLINE policy-freeze step. It makes zero Azure calls and does not yet
 materialize the final combined 310-chunk Test20.

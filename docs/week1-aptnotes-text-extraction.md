@@ -1,4 +1,4 @@
-# Week 1 — APTnotes PDF → reproducible text snapshot
+﻿# Week 1 â€” APTnotes PDF â†’ reproducible text snapshot
 
 ## Purpose
 

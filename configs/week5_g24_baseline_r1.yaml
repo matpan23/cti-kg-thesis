@@ -1,0 +1,10 @@
+experiment:
+  id: week5-g24-r1-frozen-replay
+  source_run: week2-full-v5-2
+paths:
+  raw_extractions: outputs/week5/g24-recovery-v1/inputs/g24_raw_extractions.jsonl
+  challenge_chunks: outputs/week5/g24-recovery-v1/inputs/g24_chunks_verified.jsonl
+  output_dir: outputs/week5/g24-recovery-v1/baseline_r1_replay
+grounding:
+  max_adjacent_mention_expansion_units: 2
+  max_assertion_endpoint_closure_extra_units: 2

@@ -1,4 +1,4 @@
-# Week 2 — Schema-free extraction Test20 V3
+﻿# Week 2 â€” Schema-free extraction Test20 V3
 
 ## Why V3
 

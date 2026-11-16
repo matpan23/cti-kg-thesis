@@ -1,4 +1,4 @@
-# Week 1 — APTnotes acquisition, Step A2
+﻿# Week 1 â€” APTnotes acquisition, Step A2
 
 ## Why V2 exists
 

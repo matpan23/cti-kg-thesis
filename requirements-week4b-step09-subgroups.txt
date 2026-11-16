@@ -1,0 +1,2 @@
+# Riutilizza le dipendenze esistenti di STEP9 (openai, python-dotenv, numpy, sklearn).
+-r requirements-week4b-step09.txt

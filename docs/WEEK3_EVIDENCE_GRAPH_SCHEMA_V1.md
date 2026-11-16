@@ -1,4 +1,4 @@
-# Week 3 — Evidence Graph v1
+﻿# Week 3 â€” Evidence Graph v1
 
 Schema:
 
@@ -18,13 +18,13 @@ Schema:
 (:RelationAssertion)-[:EVIDENCED_BY]->(:EvidenceSpan)
 ```
 
-## Autorità testuale
+## AutoritÃ  testuale
 
-- `chunks.jsonl` congelato dalla Week 2 è la fonte testuale operativa autorevole.
+- `chunks.jsonl` congelato dalla Week 2 Ã¨ la fonte testuale operativa autorevole.
 - `Report.text` viene ricostruito deterministicamente dai chunk congelati usando gli offset assoluti.
 - Il loader fallisce in caso di gap, overlap incoerente o SHA-256 del report ricostruito diverso dal `document_sha256`.
 - Gli `EvidenceSpan` sono sempre slice esatte del chunk congelato.
-- Gli snapshot `document_text/*.txt` non sono usati come autorità di caricamento, perché il diagnostico Week 3 ha trovato 1 snapshot mancante e 15 mismatch locali pur con `chunks.jsonl` frozen integro.
+- Gli snapshot `document_text/*.txt` non sono usati come autoritÃ  di caricamento, perchÃ© il diagnostico Week 3 ha trovato 1 snapshot mancante e 15 mismatch locali pur con `chunks.jsonl` frozen integro.
 
 ## ID deterministici
 
@@ -51,7 +51,7 @@ RelationAssertion event argument:
 <chunk_id>::EVENT_ARGUMENT::<local_id>
 ```
 
-## Immutabilità semantica
+## ImmutabilitÃ  semantica
 
 Week 3 non esegue:
 - canonicalizzazione;

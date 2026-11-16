@@ -1,4 +1,4 @@
-# Week 2 — V5.2 + Grounding R1 Manual QA
+﻿# Week 2 â€” V5.2 + Grounding R1 Manual QA
 
 This is the final engineering QA of the 30-chunk challenge before any 310-chunk Test20 run.
 

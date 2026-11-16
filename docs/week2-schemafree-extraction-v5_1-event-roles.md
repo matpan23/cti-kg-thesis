@@ -1,4 +1,4 @@
-# Week 2 — V5.1 Event/Relation Separation
+﻿# Week 2 â€” V5.1 Event/Relation Separation
 
 V5 challenge QA was human-confirmed and showed that the main remaining failure mode was
 not provenance grounding. It was relation representation: an EventMention trigger such as

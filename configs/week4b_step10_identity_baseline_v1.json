@@ -1,0 +1,22 @@
+{
+  "version": "week4b_step10_identity_baseline_v1",
+  "source_sha256": "854e2ccc3d1db3151ab2701fa68b66db81f94e333bcc4d10394e83df76f8eda5",
+  "normalization": "NFKC_ONLY",
+  "semantic_merges_authorized": false,
+  "expected_raw_rows": 33046,
+  "expected_embedding_requests": 33044,
+  "expected_candidate_groups": 1843,
+  "expected_shared_embedding_requests": 2,
+  "expected_nfkc_duplicate_classes": 2,
+  "expected_universe_rows": {
+    "entity_relations": 12690,
+    "event_arguments": 20356
+  },
+  "expected_statuses": {
+    "GROUP_PENDING_SEMANTIC_VALIDATION": 9569,
+    "NOISE_OR_UNASSIGNED": 23422,
+    "PLAUSIBLE_NOT_VALIDATED_NO_MERGE": 11,
+    "REJECTED_AS_PROPOSED_NO_MERGE": 9,
+    "UNRESOLVED_NO_MERGE": 35
+  }
+}

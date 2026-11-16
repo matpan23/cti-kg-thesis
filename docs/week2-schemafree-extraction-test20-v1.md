@@ -1,4 +1,4 @@
-# Week 2 — Schema-free Structured Output extraction, Standard test20 V1
+﻿# Week 2 â€” Schema-free Structured Output extraction, Standard test20 V1
 
 ## Purpose
 
@@ -77,7 +77,7 @@ that the Standard-deployment validation remains bounded.
 
 This selection rule must not be reused as the thesis evaluation sampling rule.
 
-## Phase A — prepare only
+## Phase A â€” prepare only
 
 ```powershell
 pip install -r requirements-week2-extraction-test20-v1.txt
@@ -100,7 +100,7 @@ Outputs:
 
 Inspect `test20_reports.csv` before making API calls.
 
-## Phase B — run on Standard deployment
+## Phase B â€” run on Standard deployment
 
 The runner reuses the Azure variables already configured in `.env`:
 

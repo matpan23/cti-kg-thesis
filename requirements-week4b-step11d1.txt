@@ -1,0 +1,1 @@
+# Nessuna dipendenza da installare: script e test utilizzano solo la standard library Python 3.11+

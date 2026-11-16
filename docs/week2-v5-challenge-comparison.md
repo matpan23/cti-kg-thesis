@@ -1,4 +1,4 @@
-# Week 2 — V5 challenge comparison
+﻿# Week 2 â€” V5 challenge comparison
 
 Run this only after the full 30-chunk V5 challenge has completed.
 

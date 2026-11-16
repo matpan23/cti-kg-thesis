@@ -1,4 +1,4 @@
-# Week 2 — V5.2 Grounding R1
+﻿# Week 2 â€” V5.2 Grounding R1
 
 Offline revalidation of the already-produced V5.2 raw outputs.
 
@@ -10,7 +10,7 @@ The 10-chunk V5.2 diagnostic showed three different classes of primary mention f
 
 1. the model cited a mention window one line too narrow, e.g. `BRONZE UNION` but only cited the
    line containing `UNION`;
-2. PDF presentation ligatures such as `ﬁ` and `ﬀ` caused otherwise identical strings such as
+2. PDF presentation ligatures such as `ï¬` and `ï¬€` caused otherwise identical strings such as
    `kldconfig.exe`, `XML file`, and SHA1 hashes to fail literal comparison;
 3. genuinely ambiguous or lexically incorrect surfaces also occurred and should remain rejected.
 
@@ -22,7 +22,7 @@ Mention resolution tries, in order:
 
 1. exact match;
 2. whitespace-run normalization;
-3. explicit PDF presentation-ligature normalization (`ﬀ`, `ﬁ`, `ﬂ`, `ﬃ`, `ﬄ`, `ﬅ`, `ﬆ`)
+3. explicit PDF presentation-ligature normalization (`ï¬€`, `ï¬`, `ï¬‚`, `ï¬ƒ`, `ï¬„`, `ï¬…`, `ï¬†`)
    plus whitespace-run normalization.
 
 If the model-provided mention window fails, the validator may inspect **at most one adjacent
@@ -45,13 +45,13 @@ No whole-chunk search is performed.
 
 For example:
 
-`kldconﬁg.exe` -> `kldconfig.exe`
+`kldconï¬g.exe` -> `kldconfig.exe`
 
 is an allowed PDF-ligature normalization.
 
 But:
 
-`klgconﬁg.plug` -> `kldconfig.plug`
+`klgconï¬g.plug` -> `kldconfig.plug`
 
 is **not** allowed because it changes lexical content.
 

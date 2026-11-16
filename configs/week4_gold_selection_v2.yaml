@@ -1,0 +1,38 @@
+experiment_id: week4-gold-selection-v2
+seed: 42
+
+inputs:
+  report_selection_features: outputs/week4/gold_set_selection_v1/report_selection_features.csv
+
+selection:
+  total_reports: 25
+
+  strata:
+    multi_alias_cross_vendor: 10
+    relation_dense: 12
+    sparse_controls: 3
+
+  preferred_limits:
+    max_chunks: 50
+    max_document_chars: 80000
+    max_failed_chunk_ratio: 0.10
+
+  global_balance:
+    max_per_vendor: 2
+    max_per_collection: 12
+
+  relation_dense:
+    min_chunks: 5
+    min_assertions: 20
+    min_distinct_predicates: 10
+
+  sparse_controls:
+    hard_negative_count: 1
+    sparse_positive_count: 2
+    max_chunks: 15
+    hard_negative_max_mentions: 10
+    sparse_positive_max_assertions: 10
+    sparse_positive_max_accepted_items: 80
+
+outputs:
+  dir: outputs/week4/gold_set_selection_v2

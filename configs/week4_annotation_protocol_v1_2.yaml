@@ -1,0 +1,53 @@
+protocol_id: week4-schemafree-annotation-v1.2
+gold_set_id: week4-gold25-v1
+guideline_version: week4-schemafree-annotation-v1.2
+candidate_universe_version: week4-iaa-candidate-universe-v1.2
+calibration:
+  required: true
+  calibration_id: week4-calibration-v1.2
+  overall_min_correct: 22
+  items_total: 24
+  per_family_min_correct: 3
+  items_per_family: 4
+  counts_toward_gate3: false
+entity_policy:
+  decision_order:
+  - scaffolding
+  - nested_or_fragment
+  - specific_named_or_formal_identifier
+  - generic_class_or_technical_concept
+  - bounded_target_or_named_policy_exception
+  scaffolding: ABSENT
+  non_independent_fragment: ABSENT
+  specific_named_or_formal_identifier: PRESENT
+  generic_class_or_technical_concept: ABSENT
+  bounded_explicit_target_or_policy_exception: PRESENT
+gliner:
+  proposal_only: true
+  labels_exposed: false
+  scores_exposed: false
+  automatic_accept: false
+entity_candidate_universe:
+  base: exact_deduplicated_public_gliner_spans
+  supplement: anonymized_exact_deduplicated_human_additions
+  fuzzy_matching_for_kappa: false
+  final_decisions:
+  - PRESENT
+  - ABSENT
+iaa:
+  aggregation: pooled_candidate_level_across_pilot3
+  entity_metric: cohens_kappa
+  relation_metric: cohens_kappa
+  gate3:
+    kappa_entity_min: 0.7
+    kappa_relation_min: 0.7
+relation_stage:
+  blocked_until_entity_gate_pass: true
+  candidate_universe: all_unordered_nonoverlapping_accepted_mention_pairs_within_frozen_evidence_unit
+pilot:
+  gold_ids:
+  - G09
+  - G11
+  - G24
+  rerun_after_calibration_pass: true
+  previous_v1_1_decisions_must_not_be_exposed: true

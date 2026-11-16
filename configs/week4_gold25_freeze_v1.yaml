@@ -1,0 +1,42 @@
+experiment_id: week4-gold25-freeze-v1
+gold_set_id: week4-gold25-v1
+
+inputs:
+  candidates_v2: outputs/week4/gold_set_selection_v2/gold25_candidates_v2.csv
+  report_features: outputs/week4/gold_set_selection_v1/report_selection_features.csv
+  week3_freeze_receipt: outputs/week3/evidence_graph_v1/freeze_receipt.json
+
+replacement:
+  gold_id: G17
+  old_report_id: PZ:2c659848-dde7-4e4a-9d22-9ebbe479145f
+  new_report_id: AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46
+  stratum: B_RELATION_DENSE
+  reason: Replace predominantly Korean-language report with an English relation-dense candidate after manual language audit.
+
+manual_decisions:
+  G06:
+    report_id: CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87
+    decision: KEEP
+    note: Content is English and technically suitable. publisher_raw=Medium is retained as corpus metadata; Sebdraven is visible in the report text as author.
+
+constraints:
+  total_reports: 25
+  max_chunks: 50
+  max_document_chars: 80000
+  max_failed_chunk_ratio: 0.10
+  max_per_vendor: 2
+  max_per_collection: 12
+  expected_strata:
+    A_MULTI_ALIAS_CROSS_VENDOR: 10
+    B_RELATION_DENSE: 12
+    C_SPARSE_CONTROL: 3
+  control_subtypes:
+    HARD_NEGATIVE: 1
+    SPARSE_POSITIVE: 2
+  relation_dense:
+    min_chunks: 5
+    min_assertions: 20
+    min_distinct_predicates: 10
+
+outputs:
+  dir: outputs/week4/gold_set_v1

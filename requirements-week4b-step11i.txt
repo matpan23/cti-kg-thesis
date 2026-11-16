@@ -1,0 +1,2 @@
+# STEP 11I usa soltanto la standard library di Python 3.11+.
+# Nessun pacchetto esterno da installare.

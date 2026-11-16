@@ -1,4 +1,4 @@
-# V5.2 SAFE runner patch
+﻿# V5.2 SAFE runner patch
 
 This patch edits the existing `src/week2_schemafree_extraction_v5_2.py` in place and first creates:
 
@@ -14,7 +14,7 @@ It fixes the heterogeneous sort key and adds:
 - `checkpoint_state.json` with per-process API-call count;
 - output-directory creation before any Azure call.
 
-## Step 1 — patch only
+## Step 1 â€” patch only
 
 ```powershell
 python src\patch_week2_v5_2_safe_checkpoint.py
@@ -26,7 +26,7 @@ Expected marker:
 
 Stop there.
 
-## Step 2 — only after Step 1 is checked
+## Step 2 â€” only after Step 1 is checked
 
 A 3-chunk smoke config is included and writes to a separate directory:
 

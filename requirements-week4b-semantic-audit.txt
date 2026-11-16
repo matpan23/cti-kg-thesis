@@ -1,0 +1,1 @@
+# Audit su CSV con la sola libreria standard di Python 3.11+; nessuna installazione richiesta.

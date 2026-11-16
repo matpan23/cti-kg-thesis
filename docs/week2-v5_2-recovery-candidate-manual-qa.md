@@ -1,4 +1,4 @@
-# Test20 V5.2 recovery candidate + manual QA preparation
+﻿# Test20 V5.2 recovery candidate + manual QA preparation
 
 This step is OFFLINE: zero Azure calls.
 

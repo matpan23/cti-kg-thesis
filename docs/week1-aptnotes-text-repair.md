@@ -1,4 +1,4 @@
-# Week 1 — APTnotes text repair
+﻿# Week 1 â€” APTnotes text repair
 
 This step handles the three documents flagged by the first PDF-text extraction.
 

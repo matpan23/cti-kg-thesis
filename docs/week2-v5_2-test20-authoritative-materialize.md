@@ -1,4 +1,4 @@
-# Week2 V5.2 — materialize authoritative combined Test20
+﻿# Week2 V5.2 â€” materialize authoritative combined Test20
 
 OFFLINE only. Zero Azure calls.
 

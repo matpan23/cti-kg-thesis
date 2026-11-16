@@ -1,0 +1,17 @@
+version: step11h_v1
+seed: 20261108
+pilot_size: 800
+post_split_member_cosines:
+  - 0.60
+  - 0.70
+variants:
+  - name: hdbscan_leaf3_pca24
+    min_cluster_size: 3
+    min_samples: 3
+    pca_dims: 24
+    min_cosine_centroids: 0.995
+  - name: hdbscan_leaf5_pca32
+    min_cluster_size: 5
+    min_samples: 5
+    pca_dims: 32
+    min_cosine_centroids: 0.995

@@ -1,4 +1,4 @@
-# Week 1 — CyberMonitor metadata review summary
+﻿# Week 1 â€” CyberMonitor metadata review summary
 
 This step validates the 20 manually reviewed CyberMonitor metadata rows before
 the 700-report PDF download.

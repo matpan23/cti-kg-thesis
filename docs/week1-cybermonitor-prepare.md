@@ -1,4 +1,4 @@
-# Week 1 — CyberMonitor corpus expansion, Step C1: metadata preparation
+﻿# Week 1 â€” CyberMonitor corpus expansion, Step C1: metadata preparation
 
 ## Why this step exists
 

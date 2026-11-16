@@ -1,0 +1,47 @@
+experiment_id: week4-gliner-pilot-preannotation-v1
+pilot_id: week4-pilot3-v1
+gold_set_id: week4-gold25-v1
+guideline_version: week4-schemafree-annotation-v1
+
+inputs:
+  pilot_manifest: outputs/week4/annotations/pilot_v1/pilot_manifest.csv
+
+model:
+  pretrained_name: urchade/gliner_medium-v2.1
+  threshold: 0.30
+  max_chars_per_window: 1800
+  overlap_chars: 250
+
+# These labels are only retrieval prompts for GLiNER.
+# They are never exported to annotators and are not part of the gold ontology.
+internal_recall_labels:
+  - threat actor
+  - malware
+  - tool
+  - campaign
+  - organization
+  - victim
+  - sector
+  - country
+  - location
+  - domain
+  - ip address
+  - url
+  - email address
+  - file
+  - file path
+  - process
+  - command
+  - registry key
+  - vulnerability
+  - hash
+  - software
+  - service
+  - protocol
+  - cloud service
+  - technique
+  - account
+  - credential
+
+outputs:
+  root: outputs/week4/annotations/pilot_v1/gliner_preannotations_v1

@@ -1,4 +1,4 @@
-# Week2 V5.2 recovery — HUMAN_CONFIRMED freeze
+﻿# Week2 V5.2 recovery â€” HUMAN_CONFIRMED freeze
 
 This package freezes the user's explicit confirmation of the manual pre-review.
 

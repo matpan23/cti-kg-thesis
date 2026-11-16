@@ -1,4 +1,4 @@
-# Python
+﻿# Python
 .venv/
 __pycache__/
 *.py[cod]
@@ -71,3 +71,41 @@ outputs/week1/cross_vendor/alias_matches.csv
 outputs/week1/cross_vendor_expanded_v2/alias_matches.csv
 # Local script backups
 *.bak
+
+# ============================================================
+# Gold - modello per riepilogo file md settimana
+# ============================================================
+
+gold/COMANDI_POWERSHELL_E_SCRIPT_TESI.md
+
+
+# ============================================================
+# Local annotation workspaces / transfer packages
+# ============================================================
+annotation_remaining22_A/
+annotation_remaining22_B/
+
+ANNOTATORE_A_REMAINING22_E1.zip
+ANNOTATORE_B_REMAINING22_E1.zip
+week4_gold25_remaining22_stage1_v1_2.zip
+
+gold25_review_bundle/
+gold25_review_bundle.zip
+
+repo_state.txt
+week4_week5_gold_inventory.txt
+
+# Generated annotator packages
+gold/*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Large/generated binary artifacts
+*.npz
+*.npy
+
+# OS / editor
+.DS_Store
+Thumbs.db

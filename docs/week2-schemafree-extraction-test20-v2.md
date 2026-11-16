@@ -1,4 +1,4 @@
-# Week 2 — Schema-free extraction Test20 V2
+﻿# Week 2 â€” Schema-free extraction Test20 V2
 
 V1 demonstrated that asking the LLM to count exact character offsets is unreliable. V2 keeps the extraction schema-free but moves span localization to deterministic Python code.
 

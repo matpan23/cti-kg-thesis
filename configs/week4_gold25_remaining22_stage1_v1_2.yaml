@@ -1,0 +1,21 @@
+experiment_id: week4-gold25-remaining22-stage1-v1.2
+gold_set_id: week4-gold25-v1
+protocol_id: week4-schemafree-annotation-v1.2
+candidate_universe_version: week4-iaa-candidate-universe-v1.2
+
+pilot_gold_ids:
+  - G09
+  - G11
+  - G24
+
+inputs:
+  gold25_frozen: outputs/week4/week4a/gold_set_v1/gold25_frozen.csv
+  gold25_freeze_receipt: outputs/week4/week4a/gold_set_v1/freeze_receipt.json
+  pilot_entity_gate_receipt: outputs/week4/week4a/week4-final-gold-entity-v1_2/freeze_receipt_final_gold_entity_v1_2.json
+  pilot_relation_gate_receipt: outputs/week4/week4a/annotations/week4-final-gold-relation-v1_2/freeze_receipt_final_gold_relation_v1_2.json
+  gliner_reference_config: configs/week4_gliner_pilot_preannotation_v1.yaml
+  guidelines: docs/WEEK4_SCHEMAFREE_ANNOTATION_GUIDELINES_V1_2.md
+  universe_spec: docs/WEEK4_IAA_CANDIDATE_UNIVERSE_V1_2.md
+
+outputs:
+  root: outputs/week4/week4a/annotations/gold25_remaining22_v1_2

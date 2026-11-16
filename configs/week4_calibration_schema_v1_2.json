@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Week4CalibrationResponseV1_2",
+  "type": "object",
+  "required": [
+    "calibration_id",
+    "protocol_id",
+    "annotator_id",
+    "items",
+    "complete",
+    "annotator_notes"
+  ],
+  "properties": {
+    "calibration_id": {
+      "const": "week4-calibration-v1.2"
+    },
+    "protocol_id": {
+      "const": "week4-schemafree-annotation-v1.2"
+    },
+    "annotator_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "items": {
+      "type": "array",
+      "minItems": 24,
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "required": [
+          "calibration_id",
+          "rule_family",
+          "context",
+          "candidate_surface",
+          "decision",
+          "notes"
+        ],
+        "properties": {
+          "calibration_id": {
+            "type": "string",
+            "pattern": "^CAL-[A-Z][0-9]{2}$"
+          },
+          "rule_family": {
+            "enum": [
+              "SCAFFOLDING",
+              "GENERIC_CONCEPT",
+              "SPAN_AND_FRAGMENT",
+              "REPORTING_REFERENCE",
+              "SPECIFIC_BODY_ENTITY",
+              "TARGET_POLICY_EXCEPTION"
+            ]
+          },
+          "context": {
+            "type": "string",
+            "minLength": 1
+          },
+          "candidate_surface": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "enum": [
+              "UNREVIEWED",
+              "PRESENT",
+              "ABSENT"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "complete": {
+      "type": "boolean"
+    },
+    "annotator_notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

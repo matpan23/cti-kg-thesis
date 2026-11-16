@@ -1,4 +1,4 @@
-# V5.2 VALID_EMPTY Recovery R2 — occurrence-local mentions
+﻿# V5.2 VALID_EMPTY Recovery R2 â€” occurrence-local mentions
 
 R2 changes only the recovery prompt/runner. The V5.2 schema, raw localizer and Grounding R1 remain unchanged.
 

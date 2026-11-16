@@ -1,4 +1,4 @@
-# Week 1 — Near-duplicate detection
+﻿# Week 1 â€” Near-duplicate detection
 
 ## Purpose
 Detect reports that are not byte-identical but may be the same CTI report republished with formatting or minor textual changes.

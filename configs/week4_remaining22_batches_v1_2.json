@@ -1,0 +1,126 @@
+{
+  "version": "week4-gold25-remaining22-batches-v1.2",
+  "strategy": "LPT balanced by frozen GLiNER E1 candidate count; grouping only, no sampling",
+  "total_reports": 22,
+  "total_candidates_per_annotator": 5306,
+  "batches": [
+    {
+      "batch_id": "B1",
+      "candidate_count": 1058,
+      "reports": [
+        {
+          "gold_id": "G22",
+          "candidates": 629
+        },
+        {
+          "gold_id": "G03",
+          "candidates": 214
+        },
+        {
+          "gold_id": "G01",
+          "candidates": 157
+        },
+        {
+          "gold_id": "G13",
+          "candidates": 58
+        }
+      ]
+    },
+    {
+      "batch_id": "B2",
+      "candidate_count": 1071,
+      "reports": [
+        {
+          "gold_id": "G16",
+          "candidates": 628
+        },
+        {
+          "gold_id": "G18",
+          "candidates": 237
+        },
+        {
+          "gold_id": "G08",
+          "candidates": 117
+        },
+        {
+          "gold_id": "G02",
+          "candidates": 89
+        }
+      ]
+    },
+    {
+      "batch_id": "B3",
+      "candidate_count": 1067,
+      "reports": [
+        {
+          "gold_id": "G14",
+          "candidates": 575
+        },
+        {
+          "gold_id": "G04",
+          "candidates": 253
+        },
+        {
+          "gold_id": "G17",
+          "candidates": 190
+        },
+        {
+          "gold_id": "G07",
+          "candidates": 49
+        }
+      ]
+    },
+    {
+      "batch_id": "B4",
+      "candidate_count": 1075,
+      "reports": [
+        {
+          "gold_id": "G20",
+          "candidates": 347
+        },
+        {
+          "gold_id": "G10",
+          "candidates": 262
+        },
+        {
+          "gold_id": "G19",
+          "candidates": 245
+        },
+        {
+          "gold_id": "G25",
+          "candidates": 140
+        },
+        {
+          "gold_id": "G06",
+          "candidates": 81
+        }
+      ]
+    },
+    {
+      "batch_id": "B5",
+      "candidate_count": 1035,
+      "reports": [
+        {
+          "gold_id": "G12",
+          "candidates": 296
+        },
+        {
+          "gold_id": "G21",
+          "candidates": 272
+        },
+        {
+          "gold_id": "G05",
+          "candidates": 258
+        },
+        {
+          "gold_id": "G15",
+          "candidates": 200
+        },
+        {
+          "gold_id": "G23",
+          "candidates": 9
+        }
+      ]
+    }
+  ]
+}

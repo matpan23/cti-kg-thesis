@@ -1,0 +1,7 @@
+{
+  "protocol": "week4b-step09-stratified-pilot-v1",
+  "seed": 20261112,
+  "per_stratum_per_universe": 2,
+  "max_new_groups_per_batch": 4,
+  "note": "Pilot diagnostico 12 gruppi (6 per universo) con checkpoint originali STEP9. Nessuna promozione canonica."
+}

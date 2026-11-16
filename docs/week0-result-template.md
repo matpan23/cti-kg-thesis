@@ -1,4 +1,4 @@
-# Week 0 result
+﻿# Week 0 result
 
 Date: 24/08/2026
 Git: OK
@@ -46,7 +46,7 @@ Parsed output:
 - Publisher: Mistral AI
 - Model: mistralai-mistral-nemo-instruct-2407
 - Licenza: Apache 2.0
-- Visibile in Microsoft Foundry: sì
+- Visibile in Microsoft Foundry: sÃ¬
 - Deployment effettuato: no
 - Uso previsto: ablation A4 nelle fasi sperimentali successive
 

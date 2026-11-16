@@ -1,4 +1,4 @@
-# Week2 — freeze full-corpus extraction configuration
+﻿# Week2 â€” freeze full-corpus extraction configuration
 
 This is an OFFLINE freeze step. It makes zero Azure calls and does NOT start the 24,570-chunk extraction.
 

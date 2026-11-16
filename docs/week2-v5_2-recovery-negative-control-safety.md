@@ -1,4 +1,4 @@
-# V5.2 recovery negative-control safety freeze
+﻿# V5.2 recovery negative-control safety freeze
 
 Purpose: decide whether R2 may be applied automatically to all `VALID_EMPTY` chunks at full-corpus scale.
 

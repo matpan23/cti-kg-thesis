@@ -1,4 +1,4 @@
-# Week2 V5.2 — full-corpus zero-Azure preflight
+﻿# Week2 V5.2 â€” full-corpus zero-Azure preflight
 
 This step does **not** call Azure and does **not** start the 24,570-chunk run.
 

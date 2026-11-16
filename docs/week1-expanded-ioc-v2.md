@@ -1,4 +1,4 @@
-# Week 1 — IoC extraction on final expanded corpus V2
+﻿# Week 1 â€” IoC extraction on final expanded corpus V2
 
 ## Purpose
 

@@ -1,0 +1,22 @@
+experiment_id: week4-pilot3-setup-v1
+pilot_id: week4-pilot3-v1
+gold_set_id: week4-gold25-v1
+guideline_version: week4-schemafree-annotation-v1
+
+inputs:
+  gold25_frozen: outputs/week4/gold_set_v1/gold25_frozen.csv
+  annotation_schema: configs/week4_annotation_schema_v1.json
+
+pilot_reports:
+  - gold_id: G09
+    expected_stratum: A_MULTI_ALIAS_CROSS_VENDOR
+    rationale: Compact English multi-alias report with non-trivial extraction density.
+  - gold_id: G11
+    expected_stratum: B_RELATION_DENSE
+    rationale: Compact English relation-dense report with substantial predicate diversity.
+  - gold_id: G24
+    expected_stratum: C_SPARSE_CONTROL
+    rationale: Sparse-positive control, useful for testing conservative annotation and false positives.
+
+outputs:
+  root: outputs/week4/annotations/pilot_v1

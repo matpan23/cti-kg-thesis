@@ -1,0 +1,3 @@
+# STEP 11D: confronto di embedding 3072D (NO SDK Azure, NO Neo4j)
+# Usa il .venv già attivo. Nessuna libreria per LLM o rete richiesta.
+numpy>=1.26,<3

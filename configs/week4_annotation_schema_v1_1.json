@@ -1,0 +1,298 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Week4SchemaFreeAnnotationV1_1",
+  "type": "object",
+  "required": [
+    "protocol_id",
+    "gold_set_id",
+    "guideline_version",
+    "candidate_universe_version",
+    "annotator_id",
+    "report_id",
+    "document_sha256",
+    "entity_candidate_universe_sha256",
+    "relation_candidate_universe_sha256",
+    "mentions",
+    "new_mention_proposals",
+    "relations",
+    "entity_review_complete",
+    "relation_review_complete",
+    "report_complete",
+    "annotator_notes"
+  ],
+  "properties": {
+    "protocol_id": {
+      "const": "week4-schemafree-annotation-v1.1"
+    },
+    "gold_set_id": {
+      "const": "week4-gold25-v1"
+    },
+    "guideline_version": {
+      "const": "week4-schemafree-annotation-v1.1"
+    },
+    "candidate_universe_version": {
+      "const": "week4-iaa-candidate-universe-v1.1"
+    },
+    "annotator_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "entity_candidate_universe_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "relation_candidate_universe_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "mentions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "candidate_id",
+          "start_char",
+          "end_char_exclusive",
+          "surface",
+          "proposal_source",
+          "decision",
+          "notes"
+        ],
+        "properties": {
+          "candidate_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+-MC[0-9]{4,}$"
+          },
+          "start_char": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_char_exclusive": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "surface": {
+            "type": "string",
+            "minLength": 1
+          },
+          "proposal_source": {
+            "enum": [
+              "GLINER",
+              "HUMAN_ADDED"
+            ]
+          },
+          "decision": {
+            "enum": [
+              "UNREVIEWED",
+              "PRESENT",
+              "ABSENT"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "new_mention_proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "proposal_local_id",
+          "start_char",
+          "end_char_exclusive",
+          "surface",
+          "notes"
+        ],
+        "properties": {
+          "proposal_local_id": {
+            "type": "string",
+            "pattern": "^N[0-9]{3,}$"
+          },
+          "start_char": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_char_exclusive": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "surface": {
+            "type": "string",
+            "minLength": 1
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "relation_candidate_id",
+          "evidence_unit_id",
+          "endpoint_1_candidate_id",
+          "endpoint_2_candidate_id",
+          "decision",
+          "assertions",
+          "notes"
+        ],
+        "properties": {
+          "relation_candidate_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+-RC[0-9]{4,}$"
+          },
+          "evidence_unit_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+-EU[0-9]{4,}$"
+          },
+          "endpoint_1_candidate_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+-MC[0-9]{4,}$"
+          },
+          "endpoint_2_candidate_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+-MC[0-9]{4,}$"
+          },
+          "decision": {
+            "enum": [
+              "UNREVIEWED",
+              "PRESENT",
+              "ABSENT"
+            ]
+          },
+          "assertions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "subject_candidate_id",
+                "predicate",
+                "object_candidate_id",
+                "evidence_start_char",
+                "evidence_end_char_exclusive",
+                "evidence_text",
+                "assertion_status",
+                "notes"
+              ],
+              "properties": {
+                "subject_candidate_id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_-]+-MC[0-9]{4,}$"
+                },
+                "predicate": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "object_candidate_id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_-]+-MC[0-9]{4,}$"
+                },
+                "evidence_start_char": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "evidence_end_char_exclusive": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "evidence_text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "assertion_status": {
+                  "enum": [
+                    "ASSERTED",
+                    "HEDGED",
+                    "NEGATED"
+                  ]
+                },
+                "notes": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "PRESENT"
+                }
+              },
+              "required": [
+                "decision"
+              ]
+            },
+            "then": {
+              "properties": {
+                "assertions": {
+                  "minItems": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "ABSENT"
+                }
+              },
+              "required": [
+                "decision"
+              ]
+            },
+            "then": {
+              "properties": {
+                "assertions": {
+                  "maxItems": 0
+                }
+              }
+            }
+          }
+        ],
+        "additionalProperties": false
+      }
+    },
+    "entity_review_complete": {
+      "type": "boolean"
+    },
+    "relation_review_complete": {
+      "type": "boolean"
+    },
+    "report_complete": {
+      "type": "boolean"
+    },
+    "annotator_notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

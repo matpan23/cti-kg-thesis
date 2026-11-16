@@ -1,0 +1,27 @@
+experiment_id: week4-gold-selection-v1
+seed: 42
+
+inputs:
+  cluster_attestation: outputs/week1/cross_vendor_expanded_v2/cluster_attestation.csv
+  alias_matches: outputs/week1/cross_vendor_expanded_v2/alias_matches.csv
+  week3_freeze_receipt: outputs/week3/evidence_graph_v1/freeze_receipt.json
+
+neo4j:
+  database: neo4j
+  schema_version: week3-evidence-graph-v1
+
+selection:
+  total_reports: 25
+
+  # Operational stratification chosen for this thesis run.
+  # The thesis plan requires 25 vendor-balanced reports with oversampling
+  # of Week-1 multi-alias clusters; it does not prescribe these exact quotas.
+  multi_alias_cross_vendor: 10
+  relation_rich: 10
+  generic_low_entity: 5
+
+  max_per_vendor_primary: 2
+  max_per_collection_primary: 5
+
+outputs:
+  dir: outputs/week4/gold_set_selection_v1

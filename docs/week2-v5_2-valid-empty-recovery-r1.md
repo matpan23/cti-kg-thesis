@@ -1,4 +1,4 @@
-# Week 2 — V5.2 VALID_EMPTY Recovery R1
+﻿# Week 2 â€” V5.2 VALID_EMPTY Recovery R1
 
 Targeted second-pass experiment for the human-confirmed Test20 semantic omissions.
 
@@ -39,7 +39,7 @@ to concrete CTI entities/actions that were often omitted in the first pass.
 
 ## Controlled execution
 
-### Step 1 — Prepare the 29 targets (zero Azure calls)
+### Step 1 â€” Prepare the 29 targets (zero Azure calls)
 
 ```powershell
 python src\week2_prepare_v5_2_valid_empty_recovery.py `
@@ -56,7 +56,7 @@ and:
 
 Stop here and inspect the summary before making Azure calls.
 
-### Step 2 — Recovery extraction
+### Step 2 â€” Recovery extraction
 
 Only after Step 1 is accepted:
 
@@ -71,7 +71,7 @@ Expected:
 
 This makes 29 Azure calls if all complete successfully.
 
-### Step 3 — Grounding R1 offline
+### Step 3 â€” Grounding R1 offline
 
 ```powershell
 python src\week2_revalidate_v5_2_grounding_r1_generic.py `

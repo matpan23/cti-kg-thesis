@@ -1,0 +1,2 @@
+# STEP 11C usa solo Python standard library.
+# Nessuna dipendenza aggiuntiva, nessuna API Azure.

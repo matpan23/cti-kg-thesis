@@ -1,4 +1,4 @@
-# Fix: chunking summary field names
+﻿# Fix: chunking summary field names
 
 The project's actual `outputs/week2/chunking_v1/summary.json` uses:
 

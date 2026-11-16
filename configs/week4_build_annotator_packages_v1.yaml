@@ -1,0 +1,21 @@
+experiment_id: week4-build-annotator-packages-v1
+pilot_id: week4-pilot3-v1
+gold_set_id: week4-gold25-v1
+guideline_version: week4-schemafree-annotation-v1
+
+inputs:
+  pilot_manifest: outputs/week4/annotations/pilot_v1/pilot_manifest.csv
+  guidelines: docs/WEEK4_SCHEMAFREE_ANNOTATION_GUIDELINES_V1.md
+  gliner_dir: outputs/week4/annotations/pilot_v1/gliner_preannotations_v1
+  annotator_a_dir: outputs/week4/annotations/pilot_v1/annotator_A
+  annotator_b_dir: outputs/week4/annotations/pilot_v1/annotator_B
+
+pilot_gold_ids:
+  - G09
+  - G11
+  - G24
+
+outputs:
+  package_dir: outputs/week4/annotations/pilot_v1/packages
+  annotator_a_zip: Week4_Pilot_Annotator_A.zip
+  annotator_b_zip: Week4_Pilot_Annotator_B.zip

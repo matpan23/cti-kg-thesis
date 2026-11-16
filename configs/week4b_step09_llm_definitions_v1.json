@@ -1,0 +1,9 @@
+{
+  "protocol_version": "week4b-step09-label-only-definitions-v1",
+  "deployment_env": "AZURE_OPENAI_DEPLOYMENT",
+  "pilot_groups_per_universe": 2,
+  "max_groups_per_batch": 4,
+  "max_completion_tokens": 8000,
+  "temperature": 0,
+  "notes": "Soltanto naming/definition diagnostici dei cluster HDBSCAN full; nessun merge, gold o mapping canonico."
+}

@@ -1,0 +1,12 @@
+{
+  "version": "week4b_step10_11_orthographic_v1",
+  "normalization": "NFKC_ONLY",
+  "allow_semantic_merges": false,
+  "expected": {
+    "raw_predicates": 33046,
+    "embedding_requests": 33044,
+    "candidate_groups": 1843,
+    "orthographic_distinct": 33044,
+    "duplicate_classes": 2
+  }
+}

@@ -1,0 +1,126 @@
+protocol_id: week4-schemafree-annotation-v1.1
+gold_set_id: week4-gold25-v1
+guideline_version: week4-schemafree-annotation-v1.1
+candidate_universe_version: week4-iaa-candidate-universe-v1.1
+annotation:
+  authority: frozen_report_text
+  offsets: half_open_absolute_char
+  entity_types: false
+  canonical_entity_resolution: false
+  relation_predicate_vocabulary: free
+  relation_direction: semantic
+  external_knowledge_allowed: false
+  cross_evidence_unit_relations_allowed: false
+  document_scaffolding_excluded: true
+  generic_anaphoric_mentions_excluded: true
+  standalone_dates_numbers_excluded: true
+workflow:
+  entity_E1: review frozen GLiNER base candidates and propose missed mentions
+  entity_E2: review anonymized frozen supplement from both annotators
+  entity_iaa: compute pooled candidate-level Cohen kappa on final frozen entity universe
+  entity_arbitration: freeze common accepted mention inventory after IAA
+  relation_R1: review frozen same-evidence-unit mention-pair universe
+  relation_iaa: compute pooled candidate-level Cohen kappa on frozen relation universe
+  relation_arbitration: resolve disagreements only after independent relation files
+    are frozen
+  draft_state_note: UNREVIEWED is allowed only while an annotator is working. It must
+    be absent when the corresponding review_complete flag is true and is never used
+    in Cohen kappa.
+gliner:
+  enabled: true
+  purpose: proposal_only
+  human_review_required: true
+  expose_type_labels_to_annotators: false
+  expose_model_score_to_annotators: false
+  automatically_accept_proposals: false
+entity_candidate_universe:
+  base_source: public_untyped_gliner_proposals
+  base_exact_dedup_key:
+  - start_char
+  - end_char_exclusive
+  - surface
+  human_supplement: true
+  supplement_proposer_identity_hidden: true
+  supplement_exact_dedup_only: true
+  fuzzy_alignment_for_kappa: false
+  decision_values:
+  - PRESENT
+  - ABSENT
+  draft_decision_values:
+  - UNREVIEWED
+  - PRESENT
+  - ABSENT
+  final_decision_values:
+  - PRESENT
+  - ABSENT
+relation_candidate_universe:
+  mention_inventory: arbiter_frozen_entity_present_inventory
+  evidence_unit_generator: sentence_units_v1_1
+  implementation: src/week4_build_iaa_candidate_universe_v1_1.py
+  candidate_identity:
+  - report_id
+  - evidence_unit_id
+  - endpoint_1_candidate_id
+  - endpoint_2_candidate_id
+  endpoint_pair_order: unordered_for_candidate_identity
+  exclude_overlapping_mentions: true
+  decision_values:
+  - PRESENT
+  - ABSENT
+  present_definition: one_or_more_explicit_assertions_within_same_evidence_unit
+  negated_counts_as_relation_present_for_iaa: true
+  positive_extraction_statuses:
+  - ASSERTED
+  - HEDGED
+  draft_decision_values:
+  - UNREVIEWED
+  - PRESENT
+  - ABSENT
+  final_decision_values:
+  - PRESENT
+  - ABSENT
+assertion_status:
+  allowed:
+  - ASSERTED
+  - HEDGED
+  - NEGATED
+iaa:
+  aggregation_for_gate: pooled_candidate_level_across_pilot3
+  per_report_metrics: diagnostic_only
+  entity_presence: cohens_kappa
+  relation_presence: cohens_kappa
+  predicate_surface_exact_agreement: report_separately
+  predicate_semantic_agreement: arbiter_report_separately
+  direction_agreement: report_separately
+  assertion_status_agreement: report_separately
+  also_report:
+  - dice
+  - jaccard
+  - prevalence
+  - n11
+  - n10
+  - n01
+  - n00
+  gate3:
+    kappa_entity_min: 0.7
+    kappa_relation_min: 0.7
+    requires_schema_validation_pass: true
+    requires_identical_candidate_universe_hashes: true
+pilot:
+  reports: 3
+  gold_ids:
+  - G09
+  - G11
+  - G24
+  restart_required_after_guideline_revision: true
+annotators:
+  independent_entity_pass: true
+  independent_relation_pass: true
+  hide_supplement_proposer_identity: true
+  arbiter_after_each_independent_stage: true
+schema:
+  path: configs/week4_annotation_schema_v1_1.json
+candidate_universe_spec:
+  path: docs/WEEK4_IAA_CANDIDATE_UNIVERSE_V1_1.md
+outputs:
+  annotation_root: outputs/week4/annotations/pilot_v1_1

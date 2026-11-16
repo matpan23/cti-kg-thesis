@@ -1,0 +1,4 @@
+# Non sono richieste nuove dipendenze rispetto allo STEP 11B.
+# Se lo STEP 11B funziona nella .venv, usa le versioni gia' installate.
+numpy>=1.26
+scikit-learn>=1.4

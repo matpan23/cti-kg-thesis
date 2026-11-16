@@ -1,0 +1,11 @@
+version: step11g_v1
+scope: priority15
+method: cosine_complete_linkage
+seed: 20261110
+member_cosine_thresholds:
+  - 0.70
+  - 0.80
+  - 0.90
+  - 0.97
+# NOTE: soglie di cosine fra MEMBRI, NON la soglia 0.97 fra centroidi del vecchio STEP11B.
+# Output solo diagnostico: non scegliere automaticamente la migliore soglia dai giudizi LLM.

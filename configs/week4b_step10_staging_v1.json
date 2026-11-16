@@ -1,0 +1,11 @@
+{
+  "version": "week4b_step10_staging_v1",
+  "source": ["embedding_input_entity_relations_v1.csv", "embedding_input_event_arguments_v1.csv"],
+  "decision_policy": "NO_AUTOMATIC_CANONICALIZATION",
+  "noise_policy": "KEEP_AS_UNRESOLVED",
+  "ambiguous_policy": "KEEP_AS_UNRESOLVED",
+  "unreviewed_group_policy": "REQUIRES_SEMANTIC_VALIDATION",
+  "provenance_policy": "NOT_CERTIFIED",
+  "merge_authorized": false,
+  "seed": 20261112
+}

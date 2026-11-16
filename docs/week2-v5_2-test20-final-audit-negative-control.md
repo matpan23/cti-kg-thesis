@@ -1,4 +1,4 @@
-# Week2 V5.2 — final authoritative Test20 audit + recovery negative control
+﻿# Week2 V5.2 â€” final authoritative Test20 audit + recovery negative control
 
 This is the final safety gate before deciding what can be scaled to the full 24,570-chunk corpus.
 

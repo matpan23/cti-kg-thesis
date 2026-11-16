@@ -1,5 +1,5 @@
-
-# Week2 V5.2 — selective retry preparation for RateLimitError only
+﻿
+# Week2 V5.2 â€” selective retry preparation for RateLimitError only
 
 This is an offline preparation step. It makes zero Azure calls.
 

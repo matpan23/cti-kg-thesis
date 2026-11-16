@@ -1,4 +1,4 @@
-# Week 2 — V4 grounding revalidation R1
+﻿# Week 2 â€” V4 grounding revalidation R1
 
 This is an OFFLINE revalidation of the already-completed V4 Standard Test20 run.
 

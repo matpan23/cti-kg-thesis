@@ -1,4 +1,4 @@
-# Week 1 — Expanded Global Dedup V2
+﻿# Week 1 â€” Expanded Global Dedup V2
 
 ## Error fixed
 

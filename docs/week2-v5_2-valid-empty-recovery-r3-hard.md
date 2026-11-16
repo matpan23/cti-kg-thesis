@@ -1,4 +1,4 @@
-# V5.2 VALID_EMPTY Recovery R3 — hard residual smoke
+﻿# V5.2 VALID_EMPTY Recovery R3 â€” hard residual smoke
 
 This package targets ONLY three human-confirmed hard residual VALID_EMPTY chunks that remained empty after R2 + Grounding R1:
 
@@ -29,7 +29,7 @@ It also adds an anti-overextraction guard so generic cybersecurity advice and co
 
 ## Controlled execution
 
-### Step 1 — prepare the 3-chunk smoke, zero Azure
+### Step 1 â€” prepare the 3-chunk smoke, zero Azure
 
 ```powershell
 python src\week2_prepare_v5_2_valid_empty_recovery_r3_hard.py
@@ -42,14 +42,14 @@ Expected:
 
 STOP and verify before extraction.
 
-### Step 2 — raw R3 smoke, 3 Azure calls
+### Step 2 â€” raw R3 smoke, 3 Azure calls
 
 ```powershell
 python src\week2_schemafree_extraction_v5_2_valid_empty_recovery_r3_hard.py `
   --config configs\week2_v5_2_valid_empty_recovery_r3_hard_smoke.yaml
 ```
 
-### Step 3 — unchanged Grounding R1, zero Azure
+### Step 3 â€” unchanged Grounding R1, zero Azure
 
 ```powershell
 python src\week2_revalidate_v5_2_grounding_r1_generic.py `

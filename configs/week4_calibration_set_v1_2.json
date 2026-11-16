@@ -1,0 +1,201 @@
+{
+  "calibration_id": "week4-calibration-v1.2",
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "annotator_id": "__SET_BY_PACKAGE_BUILDER__",
+  "items": [
+    {
+      "calibration_id": "CAL-S01",
+      "rule_family": "SCAFFOLDING",
+      "context": "Report title: `APT Falcon deploys NightRAT | Example Security Labs`",
+      "candidate_surface": "APT Falcon",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-S02",
+      "rule_family": "SCAFFOLDING",
+      "context": "Body sentence: `APT Falcon deployed NightRAT against the ministry in April.`",
+      "candidate_surface": "APT Falcon",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-S03",
+      "rule_family": "SCAFFOLDING",
+      "context": "`Figure 4: NightRAT network traffic`",
+      "candidate_surface": "Figure 4",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-S04",
+      "rule_family": "SCAFFOLDING",
+      "context": "Repeated page header: `NightRAT | Example Security Labs | 4/9`",
+      "candidate_surface": "NightRAT",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-G01",
+      "rule_family": "GENERIC_CONCEPT",
+      "context": "`The actor used spear phishing to obtain initial access.`",
+      "candidate_surface": "spear phishing",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-G02",
+      "rule_family": "GENERIC_CONCEPT",
+      "context": "`The document exploited CVE-2025-12345.`",
+      "candidate_surface": "CVE-2025-12345",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-G03",
+      "rule_family": "GENERIC_CONCEPT",
+      "context": "`The malware sends credentials and a list of running processes to its server.`",
+      "candidate_surface": "credentials",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-G04",
+      "rule_family": "GENERIC_CONCEPT",
+      "context": "`The sample contacted 203.0.113[.]17 over a custom TCP protocol.`",
+      "candidate_surface": "203.0.113[.]17",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-N01",
+      "rule_family": "SPAN_AND_FRAGMENT",
+      "context": "`The decoy redirected users to hxxps://mail.example[.]com/login?id=4412.`",
+      "candidate_surface": "hxxps://mail.example[.]com/login?id=4412",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-N02",
+      "rule_family": "SPAN_AND_FRAGMENT",
+      "context": "`The decoy redirected users to hxxps://mail.example[.]com/login?id=4412.`",
+      "candidate_surface": "id=4412",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-N03",
+      "rule_family": "SPAN_AND_FRAGMENT",
+      "context": "`Traffic was sent to 203.0.113[.]17.`",
+      "candidate_surface": "203.0.113",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-N04",
+      "rule_family": "SPAN_AND_FRAGMENT",
+      "context": "`The report refers to the actor as Orion group.`",
+      "candidate_surface": "Orion",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-R01",
+      "rule_family": "REPORTING_REFERENCE",
+      "context": "`According to Example Security, the campaign began in May.`",
+      "candidate_surface": "Example Security",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-R02",
+      "rule_family": "REPORTING_REFERENCE",
+      "context": "`Researchers published the decoder at https://github.com/example/decoder.`",
+      "candidate_surface": "https://github.com/example/decoder",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-R03",
+      "rule_family": "REPORTING_REFERENCE",
+      "context": "`APT Falcon compromised Example Energy Corp and exfiltrated engineering files.`",
+      "candidate_surface": "Example Energy Corp",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-R04",
+      "rule_family": "REPORTING_REFERENCE",
+      "context": "`Recorded by ResearchCo in its quarterly threat report.`",
+      "candidate_surface": "ResearchCo",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-E01",
+      "rule_family": "SPECIFIC_BODY_ENTITY",
+      "context": "`The actor enumerated Microsoft SharePoint and dumped selected site data.`",
+      "candidate_surface": "Microsoft SharePoint",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-E02",
+      "rule_family": "SPECIFIC_BODY_ENTITY",
+      "context": "`The operators used WinRAR to archive collected files.`",
+      "candidate_surface": "WinRAR",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-E03",
+      "rule_family": "SPECIFIC_BODY_ENTITY",
+      "context": "`Finally, the macro calls the UnpackData function to extract the payload.`",
+      "candidate_surface": "UnpackData",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-E04",
+      "rule_family": "SPECIFIC_BODY_ENTITY",
+      "context": "`The malware was written in a managed programming framework.`",
+      "candidate_surface": "programming framework",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-T01",
+      "rule_family": "TARGET_POLICY_EXCEPTION",
+      "context": "`The actor mainly targeted defense and aerospace organizations.`",
+      "candidate_surface": "defense",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-T02",
+      "rule_family": "TARGET_POLICY_EXCEPTION",
+      "context": "`The actor mainly targeted defense and aerospace organizations.`",
+      "candidate_surface": "organizations",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-T03",
+      "rule_family": "TARGET_POLICY_EXCEPTION",
+      "context": "`Victim selection aligned with priorities in the national Five Year Plan.`",
+      "candidate_surface": "Five Year Plan",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    },
+    {
+      "calibration_id": "CAL-T04",
+      "rule_family": "TARGET_POLICY_EXCEPTION",
+      "context": "`The malware steals data from the victim.`",
+      "candidate_surface": "victim",
+      "decision": "UNREVIEWED",
+      "notes": ""
+    }
+  ],
+  "complete": false,
+  "annotator_notes": ""
+}

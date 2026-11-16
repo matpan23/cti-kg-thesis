@@ -1,4 +1,4 @@
-# Week 1 — Manual IoC review summary
+﻿# Week 1 â€” Manual IoC review summary
 
 This step closes the QA loop for the deterministic IoC pre-extraction stage.
 

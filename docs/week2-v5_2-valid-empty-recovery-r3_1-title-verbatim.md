@@ -1,4 +1,4 @@
-# V5.2 VALID_EMPTY Recovery R3.1 — title verbatim grounding
+﻿# V5.2 VALID_EMPTY Recovery R3.1 â€” title verbatim grounding
 
 Target: `AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00001` only.
 

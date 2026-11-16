@@ -1,0 +1,14 @@
+{
+  "version": "week4b_full_candidates_leaf3_pca24_v1",
+  "description": "Candidate discovery only, frozen configuration from STEP 11H pilot; not an accepted semantic merge policy",
+  "universes": ["entity_relations", "event_arguments"],
+  "parameters": {
+    "min_cluster_size": 3,
+    "min_samples": 3,
+    "pca_dims": 24,
+    "min_cosine_centroids": 0.995,
+    "seed": 20261108
+  },
+  "source": "STEP 11H exploratory pilot; 11I transition audit: 78/229 DIFFERENT pairs co-grouped, 993/1600 noise, 769 newly paired",
+  "limitations": ["chosen using 15 high-risk groups; no held-out model-selection evidence", "no provenance certified for all predicates", "no automatic canonicalization"]
+}

@@ -1,4 +1,4 @@
-# Week 0 — Completion checklist
+﻿# Week 0 â€” Completion checklist
 
 Source plan objective: environment ready before the experimental clock starts.
 

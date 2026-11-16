@@ -1,0 +1,7 @@
+protocol_version: week4b-step11f1-predicate-only-calibrated-v2
+model_env_variable: AZURE_OPENAI_DEPLOYMENT
+pilot_group_count: 3
+max_completion_tokens: 6000
+temperature: 0.0
+seed_for_deterministic_local_selection: 42
+note: 'Gruppi prioritari in ordine fisso; nessuna fusione automatica; solo label di predicato.'

@@ -1,4 +1,4 @@
-# Week 1 — Deterministic IoC extraction on the final 353-report corpus
+﻿# Week 1 â€” Deterministic IoC extraction on the final 353-report corpus
 
 ## Thesis-plan requirement
 

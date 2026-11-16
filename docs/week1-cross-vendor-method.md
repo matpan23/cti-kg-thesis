@@ -1,4 +1,4 @@
-# Week 1 — Cross-vendor exact alias verification
+﻿# Week 1 â€” Cross-vendor exact alias verification
 
 This experiment implements the core Week 1 verification required by the thesis plan.
 

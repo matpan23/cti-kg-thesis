@@ -1,0 +1,18 @@
+﻿universe,candidate_group_id,embedding_request_id,representative,embedding_text,judgement_llm_v2,preliminary_screening_category,preliminary_screening_note,provenance_certified,gold_standard
+entity_relations,P000001,ERQ-06645,owned by,has ownership stakes in,EQUIVALENT,DIRECTION_OR_SCOPE,Possedere una quota di X non significa essere posseduto da X; direzione e quota differiscono.,NO,NO
+entity_relations,P000001,ERQ-07985,owned by,is owned and controlled by,EQUIVALENT,ADDED_CONDITION,Owned and controlled by aggiunge controllo; non sinonimia bidirezionale senza contesto.,NO,NO
+entity_relations,P000002,ERQ-00083,used by,Use,INVERSE,ROLE_DIRECTION_UNRESOLVED,Use vs used by: possibile inversione ma argomenti assenti; non assegnare INVERSE automaticamente.,NO,NO
+entity_relations,P000002,ERQ-00245,used by,用途,UNCERTAIN,MULTILINGUAL_ROLE_NOUN,"用途 indica uso/scopo: nome o ruolo, non chiaramente una relazione inversa.",NO,NO
+entity_relations,P000002,ERQ-01247,used by,also used by,EQUIVALENT,MODIFIER_PRESUPPOSITION,Also used by aggiunge una presupposizione; semanticamente vicino ma non equivalenza totale.,NO,NO
+entity_relations,P000006,ERQ-01548,placed at,lapped,UNCERTAIN,INSUFFICIENT_CONTEXT,"Lapped ambiguo, non evidenza di sinonimia con placed at.",NO,NO
+entity_relations,P000007,ERQ-00257,runs via executable,executed by,EQUIVALENT,ROLE_MISMATCH,Executed by identifica agente/esecutore; runs via executable identifica mezzo.,NO,NO
+entity_relations,P000007,ERQ-01102,runs via executable,is executed by,EQUIVALENT,ROLE_MISMATCH,Is executed by identifica agente; runs via executable indica mezzo.,NO,NO
+event_arguments,P000004,EAQ-13311,malware used in operation,malware involved in attack,EQUIVALENT,ENTAILMENT_NOT_EQUIVALENCE,Malware involved in attack non implica che sia stato usato operativamente.,NO,NO
+event_arguments,P000004,EAQ-13470,malware used in operation,malware used in disruption,EQUIVALENT,NARROWER_SCOPE,"Used in disruption descrive sottoevento, non l’intero ruolo operativo.",NO,NO
+event_arguments,P000007,EAQ-06120,API call,api used,EQUIVALENT,EVENT_ROLE_MISMATCH,API call è un evento; api used può descrivere uno strumento/ruolo.,NO,NO
+event_arguments,P000007,EAQ-12387,API call,issued API request,EQUIVALENT,POTENTIAL_NEAR_EQUIVALENCE,"Issued API request e API call possono coincidere come evento, ma il ruolo potrebbe differire.",NO,NO
+event_arguments,P000007,EAQ-16422,API call,requests,EQUIVALENT,UNDERSPECIFIED,Requests non specifica API né il ruolo del predicato.,NO,NO
+event_arguments,P000008,EAQ-12176,installed software,installers,EQUIVALENT,AGENT_PATIENT_DIFFERENCE,"Installers sono agenti/programmi di installazione, installed software è il prodotto installato.",NO,NO
+event_arguments,P000008,EAQ-20235,installed software,软件名称,UNCERTAIN,MULTILINGUAL_DIFFERENT_ROLE,"软件名称 indica nome del software, non software installato.",NO,NO
+event_arguments,P000015,EAQ-00752,network accessed,accessed network,UNCERTAIN,ROLE_DIRECTION_UNRESOLVED,"Network accessed vs accessed network potenzialmente parafrasi, ma senza argomenti il verso è ignoto.",NO,NO
+event_arguments,P000022,EAQ-18189,supporting organizations,supporting organization,EQUIVALENT,MORPHOLOGICAL_VARIANT,"Singolare/plurale del medesimo ruolo: plausibile equivalenza superficiale, non ancora certificata.",NO,NO

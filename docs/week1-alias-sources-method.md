@@ -1,4 +1,4 @@
-# Week 1 — Cross-vendor alias verification, Step A: reference snapshots
+﻿# Week 1 â€” Cross-vendor alias verification, Step A: reference snapshots
 
 ## Thesis-plan requirement
 

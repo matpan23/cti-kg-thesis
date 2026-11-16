@@ -1,4 +1,4 @@
-# Week 2 — Semantic recursive chunking V1
+﻿# Week 2 â€” Semantic recursive chunking V1
 
 ## Objective
 

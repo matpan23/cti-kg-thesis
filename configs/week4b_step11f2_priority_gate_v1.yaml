@@ -1,0 +1,6 @@
+protocol_version: week4b-step11f2-priority-gate-v1
+max_new_groups_per_batch: 4
+automatic_merge: false
+provenance_certified: false
+seed_for_local_selection: 42
+note: "Usare solo come diagnostica del pilot HDBSCAN, senza canonicalizzazione automatica."

@@ -1,4 +1,4 @@
-# Week 1 — CyberMonitor PDF text extraction and quality filtering
+﻿# Week 1 â€” CyberMonitor PDF text extraction and quality filtering
 
 ## Input
 

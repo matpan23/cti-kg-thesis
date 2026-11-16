@@ -1,0 +1,56 @@
+protocol_id: week4-schemafree-annotation-v1
+gold_set_id: week4-gold25-v1
+guideline_version: week4-schemafree-annotation-v1
+
+annotation:
+  authority: frozen_report_text
+  offsets: half_open_absolute_char
+  entity_types: false
+  canonical_entity_resolution: false
+  relation_predicate_vocabulary: free
+  relation_direction: semantic
+  evidence_policy: minimal_single_sentence_preferred
+  external_knowledge_allowed: false
+
+assertion_status:
+  allowed:
+    - ASSERTED
+    - HEDGED
+    - NEGATED
+  positive_for_extraction_evaluation:
+    - ASSERTED
+    - HEDGED
+
+gliner:
+  enabled: true
+  purpose: proposal_only
+  human_review_required: true
+  expose_type_labels_to_annotators: false
+  automatically_accept_proposals: false
+
+iaa:
+  metrics:
+    entity_presence: cohens_kappa
+    relation_presence: cohens_kappa
+    predicate_surface_exact_agreement: report_separately
+    predicate_semantic_agreement: arbiter_report_separately
+  gate3:
+    kappa_entity_min: 0.70
+    kappa_relation_min: 0.70
+
+pilot:
+  reports: 3
+  strata:
+    - A_MULTI_ALIAS_CROSS_VENDOR
+    - B_RELATION_DENSE
+    - C_SPARSE_CONTROL
+
+annotators:
+  independent_first_pass: true
+  arbiter_after_freeze: true
+
+schema:
+  path: configs/week4_annotation_schema_v1.json
+
+outputs:
+  annotation_root: outputs/week4/annotations

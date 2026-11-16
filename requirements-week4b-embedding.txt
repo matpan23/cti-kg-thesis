@@ -1,0 +1,3 @@
+# Pacchetto Week 4b STEP 10: installa nel .venv del progetto
+openai>=1.68.0,<3
+numpy>=1.26,<3

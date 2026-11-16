@@ -1,0 +1,27 @@
+{
+  "protocol_version": "week4b-step09-within-group-synonym-partition-v1",
+  "deployment_env": "AZURE_OPENAI_DEPLOYMENT",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "pilot_groups_per_universe": 2,
+  "max_calls_per_run": 30,
+  "notes": "Solo proposte: nessun merge, nessun Gold, nessun mapping finale.",
+  "pilot_group_keys": [
+    [
+      "entity_relations",
+      "P000004"
+    ],
+    [
+      "entity_relations",
+      "P000001"
+    ],
+    [
+      "event_arguments",
+      "P000001"
+    ],
+    [
+      "event_arguments",
+      "P000021"
+    ]
+  ]
+}

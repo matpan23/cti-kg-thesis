@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Week4SchemaFreeAnnotationV1",
+  "type": "object",
+  "required": [
+    "protocol_id",
+    "gold_set_id",
+    "guideline_version",
+    "annotator_id",
+    "report_id",
+    "document_sha256",
+    "mentions",
+    "relations"
+  ],
+  "properties": {
+    "protocol_id": {
+      "const": "week4-schemafree-annotation-v1"
+    },
+    "gold_set_id": {
+      "const": "week4-gold25-v1"
+    },
+    "guideline_version": {
+      "const": "week4-schemafree-annotation-v1"
+    },
+    "annotator_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "mentions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "mention_id",
+          "start_char",
+          "end_char_exclusive",
+          "surface",
+          "decision"
+        ],
+        "properties": {
+          "mention_id": {
+            "type": "string"
+          },
+          "start_char": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_char_exclusive": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "surface": {
+            "type": "string"
+          },
+          "decision": {
+            "enum": [
+              "ACCEPT",
+              "REJECT"
+            ]
+          },
+          "proposal_source": {
+            "enum": [
+              "GLINER",
+              "HUMAN_ADDED",
+              "NONE"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "relation_id",
+          "subject_mention_id",
+          "predicate",
+          "object_mention_id",
+          "evidence_start_char",
+          "evidence_end_char_exclusive",
+          "evidence_text",
+          "assertion_status",
+          "decision"
+        ],
+        "properties": {
+          "relation_id": {
+            "type": "string"
+          },
+          "subject_mention_id": {
+            "type": "string"
+          },
+          "predicate": {
+            "type": "string",
+            "minLength": 1
+          },
+          "object_mention_id": {
+            "type": "string"
+          },
+          "evidence_start_char": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "evidence_end_char_exclusive": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "evidence_text": {
+            "type": "string"
+          },
+          "assertion_status": {
+            "enum": [
+              "ASSERTED",
+              "HEDGED",
+              "NEGATED"
+            ]
+          },
+          "decision": {
+            "enum": [
+              "ACCEPT",
+              "REJECT"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "report_complete": {
+      "type": "boolean"
+    },
+    "annotator_notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,4 +1,4 @@
-# Week 1 — Expanded cross-vendor verification V2
+﻿# Week 1 â€” Expanded cross-vendor verification V2
 
 ## Purpose
 
