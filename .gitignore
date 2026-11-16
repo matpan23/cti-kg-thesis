@@ -109,3 +109,7 @@ __pycache__/
 # OS / editor
 .DS_Store
 Thumbs.db
+
+# Week4 remaining22 generated campaign material
+outputs/week4/week4a/annotations/gold25_remaining22_v1_2/input/
+outputs/week4/week4a/annotations/gold25_remaining22_v1_2/packages/
