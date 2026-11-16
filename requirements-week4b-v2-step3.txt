@@ -1,0 +1,4 @@
+openai>=2.0.0
+pydantic>=2.8.2
+python-dotenv>=1.0.1
+neo4j>=5.20.0

@@ -1,0 +1,25 @@
+{
+  "protocol_version": "week4b-v2-step3",
+  "seed": 42,
+  "expected_head_keys": 400,
+  "examples_per_key": 3,
+  "temperature": 0.0,
+  "manual_review_sample_size": 20,
+  "max_retries": 5,
+  "retry_base_seconds": 2.0,
+  "azure": {
+    "endpoint_env": "AZURE_OPENAI_ENDPOINT",
+    "api_key_env": "AZURE_OPENAI_API_KEY",
+    "deployment_env": "AZURE_OPENAI_DEPLOYMENT",
+    "default_deployment": "gpt-4.1-mini"
+  },
+  "neo4j": {
+    "uri_env": "NEO4J_URI",
+    "user_env": "NEO4J_USER",
+    "password_env": "NEO4J_PASSWORD",
+    "database_env": "NEO4J_DATABASE",
+    "default_uri": "bolt://localhost:7687",
+    "default_user": "neo4j",
+    "default_database": "neo4j"
+  }
+}
