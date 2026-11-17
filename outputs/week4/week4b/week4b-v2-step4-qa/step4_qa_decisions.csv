@@ -1,0 +1,21 @@
+﻿rank,norm_key,decision,reason,original_canonical_id,original_canonical_name,validated_canonical_id,validated_canonical_name,n_assertions,raw_mapping_rows_changed
+47,attack,SPLIT_SELF_CANONICAL,Attack is an explicit malicious action; targeting is an intention/direction relation. Related but not equivalent.,C0003,targets,C0236,attacks,78,24
+66,store in,SPLIT_SELF_CANONICAL,Storage/placement in a container or location is not equivalent to generic inclusion/containment.,C0004,includes,C0237,stored_in,57,16
+85,have,SPLIT_SELF_CANONICAL,Have is broader than legal or controlling ownership and must not be collapsed into owns.,C0008,owns,C0238,has,44,19
+91,member of,SPLIT_SELF_CANONICAL,Membership is a specific organizational relation; affiliation is broader and does not imply membership.,C0049,affiliate_with,C0239,member_of,42,9
+124,base on,SPLIT_SELF_CANONICAL,Being based on or derived from a foundation does not necessarily imply being a variant of it.,C0054,variant_of,C0240,based_on,34,5
+126,control,SPLIT_SELF_CANONICAL,Control expresses controller→controlled resource; operated_by is not safely equivalent and may invert semantic roles.,C0048,operated_by,C0241,controls_2,34,8
+145,publish,SPLIT_SELF_CANONICAL,Publishing makes information publicly available; revealing/disclosing is related but not semantically identical.,C0090,reveal_of,C0242,publishes,31,13
+161,enable,SPLIT_SELF_CANONICAL,Enable causes or allows functionality; support/facilitation is broader and does not entail activation.,C0062,supports,C0243,enables,27,5
+187,drop to,SPLIT_SELF_CANONICAL,Dropping/placing a file is an action with a destination; located_in is a static location relation.,C0002,located_in,C0244,drops_to,23,5
+189,instal in,SPLIT_SELF_CANONICAL,"Installation in a location is an installation/placement relation, not merely static location.",C0002,located_in,C0245,installed_in,23,6
+198,identify by,SPLIT_SELF_CANONICAL,Identification/attribution to an identifying source is not equivalent to discovery.,C0033,discovers,C0246,identified_by,22,11
+201,replace with,SPLIT_SELF_CANONICAL,The Step 3 roles describe entity-being-substituted→replacement; a generic replaces relation can use the opposite semantic orientation.,C0114,replaces,C0247,replace_with,22,6
+241,usage,KEEP_MERGE,"The validated definition explicitly models IP/network infrastructure hosting or operating a tool/payload, which is compatible with hosts.",C0021,hosts,C0021,hosts,,
+258,report,SPLIT_SELF_CANONICAL,Reporting is a communication/reporting act and should not be generalized to arbitrary provision.,C0099,provide_to,C0248,reports,19,10
+274,find,SPLIT_SELF_CANONICAL,Finding/discovering an item is not equivalent to observing it.,C0050,observes,C0249,finds,18,10
+307,work at,SPLIT_SELF_CANONICAL,Employment/workplace relation is more specific than generic affiliation.,C0049,affiliate_with,C0250,works_at,17,3
+332,check for,SPLIT_SELF_CANONICAL,Checking/searching for an item does not entail successful discovery.,C0033,discovers,C0251,checks_for,15,8
+345,phishe,SPLIT_SELF_CANONICAL,Phishing is a specific attack technique/action; it is not equivalent to generic targeting.,C0003,targets,C0252,phishes,15,4
+380,decode,SPLIT_SELF_CANONICAL,Decoding includes Base64 and other encodings; decryption is only a subset and is not equivalent.,C0078,decrypts,C0253,decodes,13,8
+398,read,SPLIT_SELF_CANONICAL,Reading/accessing data does not necessarily imply a retrieval-from relation.,C0172,retrieves_from,C0254,reads,13,9

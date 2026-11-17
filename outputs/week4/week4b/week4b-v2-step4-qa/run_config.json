@@ -1,0 +1,9 @@
+{
+  "protocol_version": "week4b-v2-step4-qa-v1",
+  "patch_version": "week4b-v2-step4-qa-v1-20261117",
+  "input_dir": "outputs\\week4\\week4b\\week4b-v2-step4",
+  "definitions_validated": "outputs/week4/week4b/week4b-v2-step3-qa/definitions_validated.csv",
+  "output_dir": "outputs\\week4\\week4b\\week4b-v2-step4-qa",
+  "step5_register_input": "outputs\\week4\\week4b\\week4b-v2-step4-qa\\canonical_register_v2_validated.csv",
+  "step5_mapping_input": "outputs\\week4\\week4b\\week4b-v2-step4-qa\\raw_to_canonical_v2_validated.csv"
+}

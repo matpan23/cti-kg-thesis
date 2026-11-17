@@ -1,0 +1,27 @@
+{
+  "protocol_version": "week4b-v2-step4-qa-v1",
+  "patch_version": "week4b-v2-step4-qa-v1-20261117",
+  "source_step4_patch_version": "week4b-v2-step4-v1-20261117",
+  "source_prompt_version": "week4b-v2-step4-canonicalize-v1",
+  "source_prompt_sha256": "aa8ccefcc6f16aaf120de6ee083bc6a9010fcf85a3438446d58ca7c4eebb22fe",
+  "reviewed_merges": 20,
+  "kept_merges": 1,
+  "split_merges": 19,
+  "original_head_canonicals": 235,
+  "validated_head_canonicals": 254,
+  "original_head_merges": 165,
+  "validated_head_merges": 146,
+  "head_creates_original": 232,
+  "blocked_self_canonical_original": 3,
+  "qa_self_canonicals_added": 19,
+  "tail_self_canonicals": 5516,
+  "original_total_canonicals_including_tail": 5751,
+  "validated_total_canonicals_including_tail": 5770,
+  "raw_mapping_rows": 12690,
+  "policy": {
+    "original_step4_outputs_preserved": true,
+    "over_merge_preferred_error": false,
+    "under_merge_preferred_over_over_merge": true,
+    "qa_splits_are_posthoc_and_audited": true
+  }
+}
