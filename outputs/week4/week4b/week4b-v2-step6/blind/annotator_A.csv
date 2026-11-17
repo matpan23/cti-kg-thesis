@@ -1,0 +1,910 @@
+﻿pair_id,predicate_a,evidence_a,predicate_b,evidence_b,label,notes
+P0001,relies on,"On top of the driver layer, Windows provides the HTTP Server API, a user-mode component
+that provides the interface for interacting with HTTP.sys. In addition, the Internet Information
+Services (IIS) under the hood relies on HTTP API to interact with the HTTP.sys driver. In a",uses credentials from,"FIN5, which earlier this year was profiled by researchers at Trend Micro and has 
+been in action since at least 2008, uses real credentials from the victim 
+organization's virtual private network, Remote Desktop Protocol, Citrix, or VNC.",,
+P0002,described as,"netname:        NETDIRECT-NET
+descr:          Leaseweb Germany GmbH (previously netdirekt e. K.)",identified as,"password ""we kome"" was used to decrypt the payload. The decrypted payload contains a PHP web-shell and has been identified as P.A.S. 
+v.3.0.10. This version (see Screenshot) and v.3.1.0 have similar functionality, except v.3.0.10 has safeMode, open base directory, and",,
+P0003,downloaded from,"script named “1.sh” that exploited the “Dirty COW” Linux Kernel Privilege 
+Escalation vulnerability, CVE-2016-5165, from IP address 185.61.148.145.",downloads,The encoded PowerShell command downloads another PowerShell script from a remote server and,,
+P0004,used for,"down.  As of 2014, IP addresses 175.45.176.0 - 175.45.177.255 appear to be used for websites, 
+nameservers, databases, email, and voice over IP (VoIP).",用途,"cdn.libjs.co 
+62.113.238.135 
+2013/9/6 
+C2",,
+P0005,绑定IP,"pad.werzo.net 
+185.29.8.39",has IP address,"ns1.kptc.kp 
+175.45.176.15",,
+P0006,executed by,the reverse shell that will be executed by cmd.exe on,executes via,followed by an EXEC function to execute each downloaded file via the living off the land binary (LOLBin) regsvr32.exe.,,
+P0007,resolves to,C&C server: buy.miraclecz.com (IP: 74.121.191.33),has IP address,"ns1.kptc.kp 
+175.45.176.15",,
+P0008,downloaded by,"In most cases, based on the availability of active C2 connections, the next stage is a PowerShell script that is 
+downloaded by the Jupyter C2 client as described in a previous section.",downloaded from,"script named “1.sh” that exploited the “Dirty COW” Linux Kernel Privilege 
+Escalation vulnerability, CVE-2016-5165, from IP address 185.61.148.145.",,
+P0009,used as,"malware tool uncovered during the investigation into the Lazarus Group, a variant of SierraJuliett, was used as a first tier 
+C2 server in these attacks.",used in,"We discovered the earliest of the series, SC5k (v1) downloader, in November 2021, when it was used in OilRig’s Outer Space
+campaign, documented in our recent blogpost. In the current blogpost, we focus on all of the SC5k successors that OilRig",,
+P0010,located in,"share, a Windows Registry entry is created in the SYSTEM Registry Hive under",located at,"share, a Windows Registry entry is created in the SYSTEM Registry Hive under 
+the path HKLM\SYSTEM\ControlSet001\services\PSEXESVC. Once the service",,
+P0011,tied to,CPR has tied to Iran.,FinSpy Master IP,"41.63.169.xxx
+41.63.169.xxx
+Angola",,
+P0012,has AS number,"Server Solutions L.L.C. 
+AS46562",has autonomous system number,"CloudFlare Inc.
+13335",,
+P0013,affiliated with,"Scarred Manticore, an actor affiliated with the Ministry of Intelligence and Security
+(MOIS).",is in group,"File creation
+excel.exe, winword.exe, powerpnt.exe, visio.exe, acrord32.exe, notepad.exe,",,
+P0014,contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",contain scripts to conduct,"the open source github repository MS17-010 and contains python scripts to conduct
+EternalBlue, EternalChampion, EternalSynergy, EternalRomance attacks, along with old",,
+P0015,file name,"In both variations, the install.bat batch file was used to install persistence for a trial-version of Cobalt Strike BEACON
+loader named storesyncsvc.dll (MD5: 5909983db4d9023e4098e56361c96a6f).",is file hash of,9f5da7524817736cd85d87dae93fdbe478385baac1c0aa3102b6ad50d7e5e368 (dll),,
+P0016,relies on,"On top of the driver layer, Windows provides the HTTP Server API, a user-mode component
+that provides the interface for interacting with HTTP.sys. In addition, the Internet Information
+Services (IIS) under the hood relies on HTTP API to interact with the HTTP.sys driver. In a",requires,"Dynamic API loading allows the malware authors to remove the names of the telling APIs from the import table but still 
+requires the malware authors to provide the full name of the desired API functions to GetProcAddress. This leads to 
+another facet of dynamic API loading: API name obfuscation. GetProcAddress, in order to load any API function into",,
+P0017,included in,"The  operators  can  download  specialized  tools  onto  an  infected  system,  adding  any  functionality  they  want  by  including  it  in
+the  encrypted  file  system,  Blasco  said.",contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",,
+P0018,has type,"FoggyWeb
+Loader",classified as,"and the Client.py file classified as MASEPIE.
+Using MASEPIE, OPENSSH (for building a tunnel), STEELHOOK PowerShell scripts",,
+P0019,contain scripts to conduct,"the open source github repository MS17-010 and contains python scripts to conduct
+EternalBlue, EternalChampion, EternalSynergy, EternalRomance attacks, along with old",embedded in,"implant from a malicious VBA script embedded in two 
+Excel documents, which contained Visual Basic macros",,
+P0020,corresponds to,"The previous operation is important because the follow-up malware will override the CLSID
+“{D9144DCD-E998-4ECA-AB6A-DCD83CCBA16D}” to gain persistence in the victims’
+system, performing a COM Hijacking technique. The aforementioned CLSID corresponds to
+the “Enhanced Storage Shell Extension DLL” and is handled by the file “EhStorShell.dll”.",replaced with,"particular Tiny.cc shortcode received by Satter, the unshortened link to the phishing page had
+been replaced with a benign URL: myaccount.google[.]com.",,
+P0021,has C&C domain,"14e04fcd7d769512b8a5e6e4905cd541 
+xboyu.dlinkddns.com",has IP,"microsofthelpcenter.info
+87.236.215.13",,
+P0022,described as,"netname:        NETDIRECT-NET
+descr:          Leaseweb Germany GmbH (previously netdirekt e. K.)",named as,"The next step it to create a new mutex object to avoid running multiple instances. It names the mutex as 
+“Assassin”.",,
+P0023,generates,"We’ve noted that the Tarrask malware generates several artifacts upon the creation of a scheduled task, whether using
+the Task Scheduler GUI or the schtasks command line utility. Profiling the use of either of these tools can aid
+investigators in tracking this persistence mechanism.
+The following registry keys are created upon creation of a new task:",created on,"The threat actors commonly created web shells on the intended targets’ publicly accessible
+email and web servers. The threat actors used three different filenames (“global.aspx,",,
+P0024,found on,"sharing of information throughout the theatre. The malware file was even 
+found on a classified network. This is one more example of how an",in,creating the service entry directly in the registry. Several other service names and descriptions have been,,
+P0025,replaced,"binaries. Originally, the attackers placed the SSHDOOR binaries in /usr/bin 
+and /usr/sbin as a replacement for the system OpenSSH client and server 
+binaries. However, upon the remediation of system ALPHA, the attackers",replaced with,"particular Tiny.cc shortcode received by Satter, the unshortened link to the phishing page had
+been replaced with a benign URL: myaccount.google[.]com.",,
+P0026,uses credentials from,"FIN5, which earlier this year was profiled by researchers at Trend Micro and has 
+been in action since at least 2008, uses real credentials from the victim 
+organization's virtual private network, Remote Desktop Protocol, Citrix, or VNC.",used to load,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",,
+P0027,has SHA256 hash,"found that the ME_ADAudit.exe sample maintained a consistent SHA256 hash of
+805b92787ca7833eef5e61e2df1310e4b6544955e812e60b5f834f904623fd9f, therefore suggesting that the actor deployed the same customized",has SHA-256 hash,"(QQMgr.inf):	  ace7e3535f2f1fe32e693920a9f411eea21682c87a8e6661d3b67330cd221a2a",,
+P0028,is hash of,"SMB worm tool:
+MD5: f6f48551d7723d87daeef2e840ae008f",has hash,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-",,
+P0029,Characterized_By,"(D) private.directinvesting.com
+Characterized_By
+(W) Address lookup",has description,"dcomnetsrv.dll 
+Description 
+Nautilus Loader DLL",,
+P0030,registered with Service Provider,"itrbank[.]ru
+31.31.204[.]161
+Reg.Ru",registered_to_ISP,"77.220.172.204
+petra.cdn.protonvideo.to
+LLC Mnogobyte",,
+P0031,enables,"communication processor or data concentrator in 
+a substation, enabling communications and data 
+transfer between field devices in the substations 
+and the control center.64 Servers and workstations",allows modification of,"The builder (in Fig 6) allows the user to modify the campaign code and notes, anti-debugger",,
+P0032,leveraged,Strategic Web Compromise of the Myanmar Presidential website that leveraged the Evilgrab malware [2].,employs,"The Carbanak/FIN7 syndicate has had an interesting history over the past four-
+plus years of observation. The syndicate began targeting Russian and European 
+banking institutions, employing mules to run money from ATMs and direct",,
+P0033,dropped in,"SparrowDoor is initially loaded via DLL search order hijacking, using three elements – a legitimate K7
+Computing executable (Indexer.exe) used as the DLL hijacking host, a malicious DLL (K7UI.dll), and
+encrypted shellcode (MpSvc.dll) – all of which are dropped in %PROGRAMDATA%\Software\. It can be",placed in,"binaries. Originally, the attackers placed the SSHDOOR binaries in /usr/bin 
+and /usr/sbin as a replacement for the system OpenSSH client and server",,
+P0034,MD5 hash of,"(conhost.exe):	  f70b295c6a5121b918682310ce0c2165",has SHA256 hash,"found that the ME_ADAudit.exe sample maintained a consistent SHA256 hash of
+805b92787ca7833eef5e61e2df1310e4b6544955e812e60b5f834f904623fd9f, therefore suggesting that the actor deployed the same customized",,
+P0035,has hash,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-",has SHA1 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be
+SHA1            : 6bc46528da6cd224fa5e58ccd9df5b05c46c673d",,
+P0036,compromised,"On October 1, 2008 Wireshark was used to capture packets from a computer in the London OOT. An 
+analysis revealed that this computer was compromised by malware which sent communication to, and",breached,"In July 2006, North Korea’s Unit 121 reportedly breached South Korean and U.S. military 
+entities.308 This attack was concurrent with the regime’s test-fire of at least one long-range",,
+P0037,contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",embedded in,"implant from a malicious VBA script embedded in two 
+Excel documents, which contained Visual Basic macros",,
+P0038,hacked,"17	 “A security firm claims it was Russia that hacked Sony – and that it still has access.” Business Insider. February 5, 2015. http://www.businessinsider.com/a-security-firm-claims-it-was-russia-that-hacked-sony-and-that-",compromised,"On October 1, 2008 Wireshark was used to capture packets from a computer in the London OOT. An 
+analysis revealed that this computer was compromised by malware which sent communication to, and",,
+P0039,has MD5 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be",has hash,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-",,
+P0040,has SHA-256 hash,"(QQMgr.inf):	  ace7e3535f2f1fe32e693920a9f411eea21682c87a8e6661d3b67330cd221a2a",has SHA1 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be
+SHA1            : 6bc46528da6cd224fa5e58ccd9df5b05c46c673d",,
+P0041,has alias,"jeno_1980 account which had the alias “Tawnya Grilith” attached to it. In the process of their investigation, they tied",also known as,"Clarification on Threat Actor UAC-0056
+UAC-0056 has a history of public reporting but is most commonly known as UNC2589",,
+P0042,includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",consists of,"A suicide script is a method by which a running executable can ensure, upon termination, that its presence is removed 
+from a host system. As running executable are locked by Windows, it is necessary for malware binaries to deploy suicide 
+scripts in order to remove themselves from a victim’s machine. The typical suicide script consists of a Windows batch file",,
+P0043,runs,"RAON_ASRT runs the Secuinside CTF competition.362 Their parent organization RaonSecure 
+operates a whitehat training program.363 The group also runs the Korea WhiteHat Contest, which",executed with C2,Executed as /tmp/updateserver with C2 at 154.85.32.52:43223,,
+P0044,contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",contains ports for,"Reading the ﬁrst one’s code, in fact, the “portScan” contains an Integer array listing few of
+the well-known network ports, covering major local network services such as HTTP,",,
+P0045,saved to,hxxp://185.112.156[.]92/down.exe C:\windows\system\down.exe 0,writes,"package is a surprisingly obscure piece of software from a company in Texas that writes an industrial 
+process simulator that has “over 1,000 active users.”8",,
+P0046,provides,"VPN we mentioned previously. NIC is responsible for 
+providing IT services, such as email and VPN access, to",provided by,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",,
+P0047,manages,ntdsutil.exe – a command line tool for managing Active Directory –,operates,"RAON_ASRT runs the Secuinside CTF competition.362 Their parent organization RaonSecure 
+operates a whitehat training program.363 The group also runs the Korea WhiteHat Contest, which",,
+P0048,employs,"The Carbanak/FIN7 syndicate has had an interesting history over the past four-
+plus years of observation. The syndicate began targeting Russian and European 
+banking institutions, employing mules to run money from ATMs and direct",used versions of,"We also built rules for statically linked library like OpenSSL, libcurl, ZIP etc. of specific versions, as Lazarus 
+was seen to be pretty conservative in using the same versions over the years. Those rules were named",,
+P0049,used as,"malware tool uncovered during the investigation into the Lazarus Group, a variant of SierraJuliett, was used as a first tier 
+C2 server in these attacks.",uses credentials from,"FIN5, which earlier this year was profiled by researchers at Trend Micro and has 
+been in action since at least 2008, uses real credentials from the victim 
+organization's virtual private network, Remote Desktop Protocol, Citrix, or VNC.",,
+P0050,linked with,"associated with AbdAllah_Internet which is linked with cybercrime 
+hosting such as thecanadianmeds.com. These are known Russian 
+Business Network routes.",related to,"Flame:  Common name for attacks, most likely by exploits. Ef_trace.txt relation.",,
+P0051,controls,"Neuron service acts as a Command & Control (C2) server inside the victim network 
+for infected Neuron clients. While Neuron service examples observed by the NCSC",controlled by,"attack by a botnet constructed with the first 
+iteration of BlackEnergy, and controlled by CC 
+servers hosted on Russian state-owned compa­",,
+P0052,"locates, decrypts, and reads stored credentials and cookies from","and instantiates a new process from there. The purpose of Strealer is to steal credentials and cookies from web browsers. Its design is very simple, and
+yet effective. Strealer knows how to locate, decrypt, and read stored credentials and cookies from Internet
+Explorer, Firefox, Chrome, and Opera. These stolen credentials are then normally stored in a JSON-like",reads,"So, the malware reads the first 5 bytes and decodes it using the key, obtaining the",,
+P0053,refers to,"interception of firewall on the targeted host. Considering the relationship between this attack and Cobalt Strike 
+platform, we name it as APT-TOCS (TOCS refers to Threat on Cobalt Strike.) for now.",references,"대상_list_(20180411)_지역업체.xls. This document was 
+observed downloading the implant from the distribution 
+server. It references Onnara, a government agency",,
+P0054,provided by,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",provides forum for,"need to establish reporting processes to ensure potential cybersecurity incidents are appropriately 
+reported in all cases. This should provide a forum for key stakeholders e.g. Clinical Operations,",,
+P0055,related to,"Flame:  Common name for attacks, most likely by exploits. Ef_trace.txt relation.",associated IP address,"manhaton.123nat[.]com	  (122.10.112[.]126)",,
+P0056,installed by,"VPN server with an agent SoftEther VPN
+Shanghai Telecom installed",installed,installed by the Kimsuky group using remote control malware. While remote control-type,,
+P0057,employs,"The Carbanak/FIN7 syndicate has had an interesting history over the past four-
+plus years of observation. The syndicate began targeting Russian and European 
+banking institutions, employing mules to run money from ATMs and direct",utilized by,"The LIONTAIL backdoor components are the main implants utilized in the latest Scarred
+Manticore intrusions. Utilizing access from a publicly facing server, the threat actor chains a",,
+P0058,opens,The malicious binary opens the process object using the OpenProcess routine (0x410 = PROCESS_QUERY_INFORMATION |,launches,6.	 “svchost.exe -DcomLaunch” launches iexplorer.exe,,
+P0059,utilizes,"A fourth stealthy warship emerged in April 2004: a new fast-attack craft (FAC). Now being 
+produced at two or three shipyards, this new FAC utilizes a wave-piercing catamaran (twin) 
+hull design, which improves stability at high speeds even in rough seas. It is based on a",used in,"We discovered the earliest of the series, SC5k (v1) downloader, in November 2021, when it was used in OilRig’s Outer Space
+campaign, documented in our recent blogpost. In the current blogpost, we focus on all of the SC5k successors that OilRig",,
+P0060,impersonates,"a55b0c98ac3965067d0270a95e60e87e 
+ikeext.dll",mimics,"Other samples include multiple URLs on ports 80, 443, and 444 (on Exchange servers)
+mimicking existing services, such as:",,
+P0061,targets,"This report details a campaign conducted by a likely Chinese state-sponsored 
+threat activity group targeting the Indian power sector. The activity was identified",target of attacks,"thirty Taiwan government agencies and at least twice as many 
+Taiwan companies. The attacks focus on the Defense Ministry, Election 
+Commission, and the National Police Administration among others. This is part of 
+an ongoing series of attacks against the Taiwan government and private industry",,
+P0062,provides forum for,"need to establish reporting processes to ensure potential cybersecurity incidents are appropriately 
+reported in all cases. This should provide a forum for key stakeholders e.g. Clinical Operations,",provided to,"The hearer thread's purpose is to receive instructions from the remote servers and provide
+them to the main thread. Such instructions are commands and/or one or more Lua scripts.",,
+P0063,named by,"This collection of malware, dubbed the Seven Pointed Dagger by ASERT experts,",dubbed,"Novetta has dubbed this scheme of inserting junk characters into API name strings as “Space-Dot Encoding” based on the 
+fact that the bulk of the implementations of the system only introduces spaces and dots.",,
+P0064,reported by,as earlier BadBazaar variants reported by Lookout.,reported on,This area of the map is what Cylance reported on as PassCV in 2016. The,,
+P0065,consists of,"A suicide script is a method by which a running executable can ensure, upon termination, that its presence is removed 
+from a host system. As running executable are locked by Windows, it is necessary for malware binaries to deploy suicide 
+scripts in order to remove themselves from a victim’s machine. The typical suicide script consists of a Windows batch file",contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",,
+P0066,accepts command,"view-file (magic header 0xFC72E393): file manager that accepts three commands: 
+o 'get' - read files",received,"contributed MH17 articles received numerous spearphishing emails, with Higgins alone receiving at least 16 phishing emails",,
+P0067,observed in,"The default parameters (3 and 5) for the second-layer encoding scheme used by Trochilus were observed in 
+this batch of samples, where the final payload was encoded inside data.dat by a routine called",in,creating the service entry directly in the registry. Several other service names and descriptions have been,,
+P0068,embeds,"The second VBScript payload is embedded in the loader script as a Base64 string:
+The loader script decodes the base64 string. This is then saved to a ﬁle named ""AdobeUpdateManagementTool.vbs"" into the",contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",,
+P0069,author of,Gas Industries is one of perpetual conflict.  Timothy Thomas discusses this in his books Recasting the Red Star and The,authored by,"Adding further to this complexity, Unrestricted Warfare, a book by two PLA senior colonels, 
+Qiao Liang and Wang Xiangsui, claims that warfare is no longer strictly a military operation,",,
+P0070,executes,"The script then executes 1.bat, which in turn executes syn.exe and proceeds to delete all three files from",executes via,followed by an EXEC function to execute each downloaded file via the living off the land binary (LOLBin) regsvr32.exe.,,
+P0071,similar to,"of the electrical grid itself. Using existing remote 
+access tools similar to RDP and Radmin,145 threat",aligns with,"The Cyber Security Advisors (CSA) program bolsters cybersecurity preparedness, risk
+mitigation, and incident response capabilities of critical infrastructure entities and more
+closely aligns them with the Federal Government. CSAs are DHS personnel assigned to",,
+P0072,collects,"leveraged in further future action against them. Indeed, the malware collects data 
+including contact lists stored on the victim’s mobile device, phone call records, SMS",captured,"Recently, 360 Threat Intelligence Center captured a bait document designed speciﬁcally for
+Arabic users. It is an Ofﬁce Word document with malicious macros embedded to drop and",,
+P0073,mimics,"Other samples include multiple URLs on ports 80, 443, and 444 (on Exchange servers)
+mimicking existing services, such as:",spoofs,"the same effect. In four of the other emails, the security links direct the target to a Google Sites page that spoofs a Google login
+page. Once the target visits the Bitly, TINYCC, or Google Sites URLs, they are prompted to enter their Google credentials,",,
+P0074,is,"timestamp of 9 February 2022 02:38:30 UTC and contains a Program Database (PDB) path reference to
+D:\Development\GOLD-BACKDOOR\Release\FirstBackdoor.pdb, from which was named.",has type,"FoggyWeb
+Loader",,
+P0075,found in,"“Bb102@jH4$t3hg%6&G1s*2J3gCNwVr*UeI!Dr3hytg^CHGf%ion”. This particular AES key was also found in both 
+Joanap and KorDllbot malware belonging to the previously mentioned MicrosoftCodeSigningPCA certificate cluster.",contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",,
+P0076,enables,"communication processor or data concentrator in 
+a substation, enabling communications and data 
+transfer between field devices in the substations 
+and the control center.64 Servers and workstations",allows access to,"machines is maintained using the Chinese gh0st RAT (Remote Access Tool). These Trojans generally 
+allow for near-unrestricted access to the infected systems.",,
+P0077,is pointed to by,"108.171.108.190 is pointed to by may2008.dyndns.info, menu.dyndns.biz, flashsoft.no-ip.biz,",resolves to,C&C server: buy.miraclecz.com (IP: 74.121.191.33),,
+P0078,created by,"This Excel document was created May 31 by the author 
+Lion, a day before the implant was compiled and hosted",creates,"The 1.dll module is the final payload, a backdoor that we have dubbed Milestone. Its code is based on the
+leaked source code of Gh0st RAT/Netbot Attacker and is packed with Themida.
+The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+creating the service entry directly in the registry. Several other service names and descriptions have been",,
+P0079,retrieves,Windows Installer to retrieve an MSI package from an actor-controlled IP resource and,"locates, decrypts, and reads stored credentials and cookies from","and instantiates a new process from there. The purpose of Strealer is to steal credentials and cookies from web browsers. Its design is very simple, and
+yet effective. Strealer knows how to locate, decrypt, and read stored credentials and cookies from Internet
+Explorer, Firefox, Chrome, and Opera. These stolen credentials are then normally stored in a JSON-like",,
+P0080,is part of,"The shortened URL connected to 'hxxxp://koala (dot) acsocietyy (dot) com/acc/image/20170112001 (dot) jpg.' This file was in fact another piece of PowerShell code modified from
+‘PowerSploit'. That file opens a decoy document and executes an approximately 60kb chunk of position independent shellcode. The shellcode upon further decoding and analysis is",consists of,"A suicide script is a method by which a running executable can ensure, upon termination, that its presence is removed 
+from a host system. As running executable are locked by Windows, it is necessary for malware binaries to deploy suicide 
+scripts in order to remove themselves from a victim’s machine. The typical suicide script consists of a Windows batch file",,
+P0081,written to,"the blue boxes. In the box labeled “1,” we see file PSEXESVC.exe service binary 
+being written to the C:\Windows directory, which represents the ADMIN$",copied to,"cp ""$env:temp\xxx"" ""$_\dism"" -Recurse -Force;",,
+P0082,has MD5 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be",is hash of,"SMB worm tool:
+MD5: f6f48551d7723d87daeef2e840ae008f",,
+P0083,is composed of,"necessary to establish its current capabilities.  The Chinese People’s Liberation Army (PLA) 
+is composed of five main service branches, the PLA Ground Force, PLA Navy, PLA Air",consists of,"A suicide script is a method by which a running executable can ensure, upon termination, that its presence is removed 
+from a host system. As running executable are locked by Windows, it is necessary for malware binaries to deploy suicide 
+scripts in order to remove themselves from a victim’s machine. The typical suicide script consists of a Windows batch file",,
+P0084,Malicious hash of,"SHA1 Malicious /usr/bin/ssh-keygen
+42271d3d763c4b2a2167efc7e7904a934141a0fd SHA1 Malicious /usr/bin/ssh-keygen",SHA1 Malicious,3243f52d0f781efd1c662a9fc00ea2e3c214f1b6 SHA1 Malicious /usr/bin/ssh,,
+P0085,affects,"breakers and disrupt power distribution to over 
+225,000 customers within three distribution areas.",modified,"The SVR modified the NoLMHash registry using the following reg command: 
+ 
+reg add HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa /v NoLMHash /t 
+REG_DWORD /d ""0"" /f",,
+P0086,used to phish users of platform,"2019. This particular domain, “everification-session-load[.]com”, was used to phish users of several 
+different platforms including Sina and Yahoo!. The base domain was active from July 19, 2018",uses credentials from,"FIN5, which earlier this year was profiled by researchers at Trend Micro and has 
+been in action since at least 2008, uses real credentials from the victim 
+organization's virtual private network, Remote Desktop Protocol, Citrix, or VNC.",,
+P0087,decrypts,"file, Backdoor:W32/OnionDuke.B, which is then decrypted, written to disk, and executed. 
+Next, the DLL decrypts an embedded configuration file, which attempts to contact a",decodes,"encoded with a single-byte XOR, is read by Frau.dll and decoded as a payload.",,
+P0088,included in,"The  operators  can  download  specialized  tools  onto  an  infected  system,  adding  any  functionality  they  want  by  including  it  in
+the  encrypted  file  system,  Blasco  said.",contains ports for,"Reading the ﬁrst one’s code, in fact, the “portScan” contains an Integer array listing few of
+the well-known network ports, covering major local network services such as HTTP,",,
+P0089,created on,"The threat actors commonly created web shells on the intended targets’ publicly accessible
+email and web servers. The threat actors used three different filenames (“global.aspx,",drops,The maldoc contains a macro that would drop a malicious obfuscated VBS in a directory on,,
+P0090,focuses on,"Trooper (also known as KeyBoy) levels its campaigns against 
+Taiwanese, Philippine, and Hong Kong targets, focusing on their 
+government, healthcare, transportation, and high-tech industries.",target of attacks,"thirty Taiwan government agencies and at least twice as many 
+Taiwan companies. The attacks focus on the Defense Ministry, Election 
+Commission, and the National Police Administration among others. This is part of 
+an ongoing series of attacks against the Taiwan government and private industry",,
+P0091,includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",embedded in,"implant from a malicious VBA script embedded in two 
+Excel documents, which contained Visual Basic macros",,
+P0092,has description,"dcomnetsrv.dll 
+Description 
+Nautilus Loader DLL",has attribute,"If a SecureCRT installation is located, the dropper extracts information from sessions that have 
+Username=root, Protocol=SSH and a saved password. If these conditions are satisfied, the 
+username, hostname, port, and password are extracted. The password is then decrypted.",,
+P0093,filename,"(rundll32.exe %APPDATA\Roaming\Apple\hqwhbr.lck, #2).  Connects directly to
+177.10.96.30:443 for command and control.
+Filename: hqwhbr.lck:schemas",has file name,"example, “ctlmon.exe,” is indicative of their latest work.
+Carbanak/FIN7 Go Trojan
+File Name:  ctlmon.exe",,
+P0094,used to load,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",used in,"We discovered the earliest of the series, SC5k (v1) downloader, in November 2021, when it was used in OilRig’s Outer Space
+campaign, documented in our recent blogpost. In the current blogpost, we focus on all of the SC5k successors that OilRig",,
+P0095,member of,"circles had been reporting back to North Korea for almost 10 years. The embedded spies included 
+a Democratic Party representative. According to the agency, the spies were on a mission to",is in group,"File creation
+excel.exe, winword.exe, powerpnt.exe, visio.exe, acrord32.exe, notepad.exe,",,
+P0096,downloaded by,"In most cases, based on the availability of active C2 connections, the next stage is a PowerShell script that is 
+downloaded by the Jupyter C2 client as described in a previous section.",downloads,The encoded PowerShell command downloads another PowerShell script from a remote server and,,
+P0097,contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",,
+P0098,holds position,"In early 2011, political and military tensions were high. In February, James Clapper, United States 
+Director of National Intelligence, testified that North Korea likely had undeclared uranium",owns,"However, they uploaded the script to their GitHub repository, yuibrun/hmm. We believe that the threat 
+actor owns this GitHub account since it also has attack tools and malware uploaded to it. We will share",,
+P0099,has SHA-256 hash,"(QQMgr.inf):	  ace7e3535f2f1fe32e693920a9f411eea21682c87a8e6661d3b67330cd221a2a",is hash of,"SMB worm tool:
+MD5: f6f48551d7723d87daeef2e840ae008f",,
+P0100,masquerades as,"infects computers by masquerading as a proxy for Windows 
+update 
+– uses a fake certificate that looks like a valid Microsoft certificate",spoofs,"the same effect. In four of the other emails, the security links direct the target to a Google Sites page that spoofs a Google login
+page. Once the target visits the Bitly, TINYCC, or Google Sites URLs, they are prompted to enter their Google credentials,",,
+P0101,derived from,"abandon a particular zone and move to a new one. Damballa also reviewed historical DNS resolution 
+data derived from our passive observation systems to identify when (and how frequently) the CnC",are believed to have come from,"Attacks from the online groups Lazarus, Silent Chollima, Group 123, Hidden Cobra,
+DarkSeoul, Blockbuster, Operation Troy, and 10 Days of Rain are believed to have come
+from North Korea. But how can we know with certainty? And what connection does a",,
+P0102,has alias,"jeno_1980 account which had the alias “Tawnya Grilith” attached to it. In the process of their investigation, they tied",alias,"associated with an attacker group identified as “DarkHotel” (Microsoft calls it as ""Dubnium"") [1]. This blog entry will",,
+P0103,is component of,SideCopy also uses a document copier (Figure 23). This component searches for,includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",,
+P0104,has payload delivery method,"HyperBro RAT - Stage 2 
+Payload delivery",delivered via,"During an attack, a malicious Microsoft Word document called [redacted].docx is delivered via email
+spear-phishing, which, when executed manually by the user, employs a remote template injection to",,
+P0105,Geo Location,"89.163.248.8
+Reverse shell metepreter
+Germany",located at,"share, a Windows Registry entry is created in the SYSTEM Registry Hive under 
+the path HKLM\SYSTEM\ControlSet001\services\PSEXESVC. Once the service",,
+P0106,tied to,CPR has tied to Iran.,related to,"Flame:  Common name for attacks, most likely by exploits. Ef_trace.txt relation.",,
+P0107,hosts,"to switch from a legitimate ad banner to a drop site that hosts an exploit kit, typically based on Java, Flash,",Usage,"62.210.25.121
+Reverse shell metepreter (port 80)",,
+P0108,found on,"sharing of information throughout the theatre. The malware file was even 
+found on a classified network. This is one more example of how an",is in,Figure 5: VirusTotal Report for Malware fvJcrgR0.exe from Fleaflicker.com Incident,,
+P0109,linked with,"associated with AbdAllah_Internet which is linked with cybercrime 
+hosting such as thecanadianmeds.com. These are known Russian 
+Business Network routes.",linked to,"appears to jump out, which is linked to several domains: 657603405@qq[.]com. This",,
+P0110,MD5 hash of,"(conhost.exe):	  f70b295c6a5121b918682310ce0c2165",has MD5 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be",,
+P0111,interacts with,"In all versions, the SC5k downloader repeatedly logs into a remote Exchange server using the ExchangeService .NET class in the
+Microsoft.Exchange.WebServices.Data namespace to interact with the EWS API. Once connected, SC5k reads email messages",communicates to,ViperRAT samples are capable of communicating to C2 servers through an exposed API as well as websockets.,,
+P0112,registered in Country,"itrbank[.]ru
+31.31.204[.]161
+Reg.Ru
+Russia",registered domain,"a person using the email address ‘dubkill@163.com,’ this same email address was also used to register 
+‘dcsvn.org’ which was used to imitate the official military domain in Vietnam. This attack was publicly",,
+P0113,target of attacks,"thirty Taiwan government agencies and at least twice as many 
+Taiwan companies. The attacks focus on the Defense Ministry, Election 
+Commission, and the National Police Administration among others. This is part of 
+an ongoing series of attacks against the Taiwan government and private industry",targeted by,"Documents stolen from a prominent journalist and critic of the Russian government were
+manipulated and then released as a “leak” to discredit domestic and foreign critics of the
+government. We call this technique “tainted leaks.”",,
+P0114,owned by,"Communications’ user databases. CyWorld1 is South
+Korea’s largest social networking site and Nate is a
+popular South Korean web portal. Both services are
+owned by SK Communications. (Sung­jin, 2011)",holds position,"In early 2011, political and military tensions were high. In February, James Clapper, United States 
+Director of National Intelligence, testified that North Korea likely had undeclared uranium",,
+P0115,involved in,"Symantec reported another malware to be involved along with the Koredos malware - the stealthy backdoor 
+Prioxer (9). Prioxer made a return in connection with the DarkSeoul (often known as Jokra) attacks in 2013. This",has engaged in,"Huaying Haitai has previously hired Chinese students with Japanese language skills; this is significant, as STONE PANDA has engaged in
+several campaigns targeting Japanese firms.",,
+P0116,in,creating the service entry directly in the registry. Several other service names and descriptions have been,contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",,
+P0117,has SHA-256 hash,"(QQMgr.inf):	  ace7e3535f2f1fe32e693920a9f411eea21682c87a8e6661d3b67330cd221a2a",MD5 hash of,"(conhost.exe):	  f70b295c6a5121b918682310ce0c2165",,
+P0118,located on,"incident, though they would ensure that the SSHDOOR binaries remained 
+on BRAVO as a backup ingress mechanism. Additionally, they downloaded",located in,"share, a Windows Registry entry is created in the SYSTEM Registry Hive under",,
+P0119,has attribute,"If a SecureCRT installation is located, the dropper extracts information from sessions that have 
+Username=root, Protocol=SSH and a saved password. If these conditions are satisfied, the 
+username, hostname, port, and password are extracted. The password is then decrypted.",has characterization,"185[.]64[.]105[.]100
+Operational Node",,
+P0120,has IP,"microsofthelpcenter.info
+87.236.215.13",C&C IP,"0AD4892EAD67E65EC3DD4C978FCE7D92
+ZwGuKEMphiZgNT.com
+great-codes.com
+188.138.16.214",,
+P0121,comprised of,"1.	 The Lazarus Group is a well-established group that appears to be comprised of various sets of developers and 
+operators for their custom malware.",consists of,"A suicide script is a method by which a running executable can ensure, upon termination, that its presence is removed 
+from a host system. As running executable are locked by Windows, it is necessary for malware binaries to deploy suicide 
+scripts in order to remove themselves from a victim’s machine. The typical suicide script consists of a Windows batch file",,
+P0122,embedded in,"implant from a malicious VBA script embedded in two 
+Excel documents, which contained Visual Basic macros",included in,"The  operators  can  download  specialized  tools  onto  an  infected  system,  adding  any  functionality  they  want  by  including  it  in
+the  encrypted  file  system,  Blasco  said.",,
+P0123,has type,"FoggyWeb
+Loader",is type,"Content of the phishing email, along with its attachment
+The title “Sổ tay vấn đề pháp lý cho các nhà hoạt động nhân quyền” translates to: “Handbook of legal
+issues for human rights activists.” It’s a subject line for a spear phishing campaign targeting Vietnamese",,
+P0124,described as,"netname:        NETDIRECT-NET
+descr:          Leaseweb Germany GmbH (previously netdirekt e. K.)",classified as,"and the Client.py file classified as MASEPIE.
+Using MASEPIE, OPENSSH (for building a tunnel), STEELHOOK PowerShell scripts",,
+P0125,assigned to,"The attackers seem to use a dedicated proxy and Poison Ivy server combination for each target. 
+When a target discovers the IP address of a proxy, this address is reassigned to another target.",has ISP,"62.112.10.207
+dash-t001-l001-c017-s001.pixars.org
+WorldStream B.V.",,
+P0126,installed on,"copy-on-write vulnerability. The attackers quickly installed a backdoor SSH 
+and SSHD binary, but soon discovered the Linux environment used key-based",installed by,"VPN server with an agent SoftEther VPN
+Shanghai Telecom installed",,
+P0127,SHA-256 hash of,"(iuso.exe)	  cf717a646a015ee72f965488f8df2dd3c36c4714ccc755c295645fe8d150d082",has hash,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-",,
+P0128,hosted by,"• The information site Stopgeorgia.ru which provided information and 
+tools for independent hackers to attack Georgian sites was hosted 
+by AS36351 Softlayer of Plano Texas. This is a well known location",hosted in,"OLEStream Structure which contains a link to the exploit of the CVE-2021-40444
+vulnerability hosted in the attackers’ server. This allows the document to automatically",,
+P0129,MD5 hash of,"(conhost.exe):	  f70b295c6a5121b918682310ce0c2165",SHA-256 hash of,"(iuso.exe)	  cf717a646a015ee72f965488f8df2dd3c36c4714ccc755c295645fe8d150d082",,
+P0130,uses credentials from,"FIN5, which earlier this year was profiled by researchers at Trend Micro and has 
+been in action since at least 2008, uses real credentials from the victim 
+organization's virtual private network, Remote Desktop Protocol, Citrix, or VNC.",used versions of,"We also built rules for statically linked library like OpenSSL, libcurl, ZIP etc. of specific versions, as Lazarus 
+was seen to be pretty conservative in using the same versions over the years. Those rules were named",,
+P0131,is,"timestamp of 9 February 2022 02:38:30 UTC and contains a Program Database (PDB) path reference to
+D:\Development\GOLD-BACKDOOR\Release\FirstBackdoor.pdb, from which was named.",classified as,"and the Client.py file classified as MASEPIE.
+Using MASEPIE, OPENSSH (for building a tunnel), STEELHOOK PowerShell scripts",,
+P0132,carries out,"Most bank attacks are carried out by the Bluenoroff subgroup, while ATM attacks are usually attributed",performs,"targeted system. Once found, the exploit is sent through 
+the backdoor (still in ram) to perform a privilege escalation.",,
+P0133,has identifier,"Technique
+T1087.002",has value,"This hash function uses a magic number. A very similar import method and hash function is 
+used in Duqu and Duqu 2.0 although the magic numbers are different: 0x86F186F1 and",,
+P0134,used by,Malware used by cyber threat actor:,employs,"The Carbanak/FIN7 syndicate has had an interesting history over the past four-
+plus years of observation. The syndicate began targeting Russian and European 
+banking institutions, employing mules to run money from ATMs and direct",,
+P0135,drops,The maldoc contains a macro that would drop a malicious obfuscated VBS in a directory on,created by,"This Excel document was created May 31 by the author 
+Lion, a day before the implant was compiled and hosted",,
+P0136,hosted on,"The Threat Actor (TA) employs steganography to conceal a malicious Gzip-compressed payload
+within a PNG file, which is hosted on a Content Delivery Network (CDN).",hosted by,"• The information site Stopgeorgia.ru which provided information and 
+tools for independent hackers to attack Georgian sites was hosted 
+by AS36351 Softlayer of Plano Texas. This is a well known location",,
+P0137,provided by,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",provided to,"The hearer thread's purpose is to receive instructions from the remote servers and provide
+them to the main thread. Such instructions are commands and/or one or more Lua scripts.",,
+P0138,leverages,"NGLite is characterized by its author as an “anonymous cross-platform remote control program based on blockchain technology.” It leverages
+New Kind of Network (NKN) infrastructure for its command and control (C2) communications, which theoretically results in anonymity for its",uses credentials from,"FIN5, which earlier this year was profiled by researchers at Trend Micro and has 
+been in action since at least 2008, uses real credentials from the victim 
+organization's virtual private network, Remote Desktop Protocol, Citrix, or VNC.",,
+P0139,deployed,"Recently, multiple US Defense/Aerospace contractors were targeted by a malvertising campaign. These 
+contractors had deployed world-class enterprise security defense in depth approaches to protect their",installed by,"VPN server with an agent SoftEther VPN
+Shanghai Telecom installed",,
+P0140,sent to,"Figure 24 North Korean students training for cyber war.235 
+ 
+The successful students are then sent to Kim Il-sung University, Kim Chaek University of",provided to,"The hearer thread's purpose is to receive instructions from the remote servers and provide
+them to the main thread. Such instructions are commands and/or one or more Lua scripts.",,
+P0141,accessed,"clearly showed the threat actor accessing targeted users’ machines in sequence and browsing
+to the Chrome and DPAPI directories one after another. Parsing Shellbags for an
+administrative account leveraged by the threat actor resulted in entries similar to the below.",accessed by,"to run every day at 10:10 AM. Task Scheduler functions are abused by using its COM object via the
+CoCreateInstance() function.",,
+P0142,is hash of,"SMB worm tool:
+MD5: f6f48551d7723d87daeef2e840ae008f",MD5 hash of,"(conhost.exe):	  f70b295c6a5121b918682310ce0c2165",,
+P0143,masquerades as,"infects computers by masquerading as a proxy for Windows 
+update 
+– uses a fake certificate that looks like a valid Microsoft certificate",mimics,"Other samples include multiple URLs on ports 80, 443, and 444 (on Exchange servers)
+mimicking existing services, such as:",,
+P0144,aka,Iranian espionage group Seedworm (aka Muddywater) has been targeting organizations,has alias,"jeno_1980 account which had the alias “Tawnya Grilith” attached to it. In the process of their investigation, they tied",,
+P0145,HQ location,"Vodafone 
+UK",based in,"IP addresses were observed. Out of those, 43 were within the same IP address 
+range based in Sichuan province, China. The remaining two were based in South",,
+P0146,has alias,"jeno_1980 account which had the alias “Tawnya Grilith” attached to it. In the process of their investigation, they tied",also referred to as,"infrastructure and malware with the LAZARUS GROUP APT6 (Novetta), also referred 
+to as ZINC (Microsoft), and HIDDEN COBRA (DHS). This activity group has variously",,
+P0147,embeds,"The second VBScript payload is embedded in the loader script as a Base64 string:
+The loader script decodes the base64 string. This is then saved to a ﬁle named ""AdobeUpdateManagementTool.vbs"" into the",embedded in,"implant from a malicious VBA script embedded in two 
+Excel documents, which contained Visual Basic macros",,
+P0148,targeted by,"Documents stolen from a prominent journalist and critic of the Russian government were
+manipulated and then released as a “leak” to discredit domestic and foreign critics of the
+government. We call this technique “tainted leaks.”",focuses on,"Trooper (also known as KeyBoy) levels its campaigns against 
+Taiwanese, Philippine, and Hong Kong targets, focusing on their 
+government, healthcare, transportation, and high-tech industries.",,
+P0149,allows modification of,"The builder (in Fig 6) allows the user to modify the campaign code and notes, anti-debugger",allows access to,"machines is maintained using the Chinese gh0st RAT (Remote Access Tool). These Trojans generally 
+allow for near-unrestricted access to the infected systems.",,
+P0150,modified,"The SVR modified the NoLMHash registry using the following reg command: 
+ 
+reg add HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa /v NoLMHash /t 
+REG_DWORD /d ""0"" /f",leading to,DFIR Report in partnership with Proofpoint published analysis on a ClickFix-style infection served through LandUpdate808 (aka KongTuke) web-injects leading to NodeSnake in May-June 2025.,,
+P0151,modified,"The SVR modified the NoLMHash registry using the following reg command: 
+ 
+reg add HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa /v NoLMHash /t 
+REG_DWORD /d ""0"" /f",made alterations to,"PWNLNX1: A Backdoor
+The WINNTI GROUP made very few alterations to the backdoor designated as PWNLNX1",,
+P0152,MD5 hash of,"(conhost.exe):	  f70b295c6a5121b918682310ce0c2165",has SHA1 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be
+SHA1            : 6bc46528da6cd224fa5e58ccd9df5b05c46c673d",,
+P0153,conducts espionage against,operations against Iranian diplomats by U.S. and other Western intelligence agencies.33,conducted,"least 2009, with a DDoS attack on U.S. and South Korean websites using the MYDOOM worm. Until late 2015,
+Lazarus Group cyber activities primarily focused on South Korean and U.S. government and financial organizations,",,
+P0154,created on,"The threat actors commonly created web shells on the intended targets’ publicly accessible
+email and web servers. The threat actors used three different filenames (“global.aspx,",creates,"The 1.dll module is the final payload, a backdoor that we have dubbed Milestone. Its code is based on the
+leaked source code of Gh0st RAT/Netbot Attacker and is packed with Themida.
+The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+creating the service entry directly in the registry. Several other service names and descriptions have been",,
+P0155,embeds,"The second VBScript payload is embedded in the loader script as a Base64 string:
+The loader script decodes the base64 string. This is then saved to a ﬁle named ""AdobeUpdateManagementTool.vbs"" into the",consists of,"A suicide script is a method by which a running executable can ensure, upon termination, that its presence is removed 
+from a host system. As running executable are locked by Windows, it is necessary for malware binaries to deploy suicide 
+scripts in order to remove themselves from a victim’s machine. The typical suicide script consists of a Windows batch file",,
+P0156,classified as,"and the Client.py file classified as MASEPIE.
+Using MASEPIE, OPENSSH (for building a tunnel), STEELHOOK PowerShell scripts",is type,"Content of the phishing email, along with its attachment
+The title “Sổ tay vấn đề pháp lý cho các nhà hoạt động nhân quyền” translates to: “Handbook of legal
+issues for human rights activists.” It’s a subject line for a spear phishing campaign targeting Vietnamese",,
+P0157,share structural fingerprints with,"We analyzed multiple RAR samples across several distinct build groups. While file names, encoding keys, and C&C addresses differ between builds, all share structural fingerprints: the DLL export name result.dll with a single Func export, the non-standard PE offset e_lfanew = 0x110, statically linked libcurl 8.14.0-DEV, identical RC4 exfiltration keys, and the same builder machine SID embedded in all LNK files. One sample (SHA256: 3d371ef71e40c34a75c168d4647db096c2f386499d99a88d4e16b63cd4acda25) is examined below.",share,"organisations have varying levels of autonomy over 
+IT and cybersecurity decision making, yet the risk is 
+shared - with organisations dependent on each other",,
+P0158,issued,"least June 2019. Since June 2019, the actor has issued more than 50 SSL certificates that",released,"or clandestinely without the Chinese government knowing. Though this may seem farfetched, a report released by a 
+Luxemburg security firm details how, in the wake of Mandiant’s APT1 report, they decided to engage in an intelligence",,
+P0159,made alterations to,"PWNLNX1: A Backdoor
+The WINNTI GROUP made very few alterations to the backdoor designated as PWNLNX1",generates,"We’ve noted that the Tarrask malware generates several artifacts upon the creation of a scheduled task, whether using
+the Task Scheduler GUI or the schtasks command line utility. Profiling the use of either of these tools can aid
+investigators in tracking this persistence mechanism.
+The following registry keys are created upon creation of a new task:",,
+P0160,connects,"APT10 heavily leverages the shared nature of client-side MSP 
+infrastructure to move laterally between MSPs and other 
+victims. Systems that share access and thus credentials, from",connects to,"95.215.46.116, under the name ‘auditd.’ Upon execution, it creates a TCP socket 
+and connects to C2 IP address 95.215.46.116 over TCP/443, creating a reverse",,
+P0161,derived from,"abandon a particular zone and move to a new one. Damballa also reviewed historical DNS resolution 
+data derived from our passive observation systems to identify when (and how frequently) the CnC",from,"Tom Burling, from Tulip Systems, which began hosting the President's site on its",,
+P0162,is hash of,"SMB worm tool:
+MD5: f6f48551d7723d87daeef2e840ae008f",has SHA256 hash,"found that the ME_ADAudit.exe sample maintained a consistent SHA256 hash of
+805b92787ca7833eef5e61e2df1310e4b6544955e812e60b5f834f904623fd9f, therefore suggesting that the actor deployed the same customized",,
+P0163,used by,Malware used by cyber threat actor:,uses,"track as Threat Activity Group 26 (TAG-26). We have observed 
+TAG-26 targeting multiple high-value organizations in India using 
+ShadowPad, Poison Ivy, and the RoyalRoad RTF weaponizer.",,
+P0164,described as,"netname:        NETDIRECT-NET
+descr:          Leaseweb Germany GmbH (previously netdirekt e. K.)",has description,"dcomnetsrv.dll 
+Description 
+Nautilus Loader DLL",,
+P0165,sent from,"malicious code can execute. In this case, the attacker(s) sent a carefully crafted email message which 
+was configured to appear as if it was sent from campaigns@freetibet.org with an attached infected",sends,"Cisco Secure Email (formerly Cisco Email Security) can block malicious emails sent by threat
+actors as part of their campaign. You can try Secure Email for free here.",,
+P0166,绑定IP,"pad.werzo.net 
+185.29.8.39",resolves_to_domain,"144.76.163.81
+sbl-59-v2.streamalloha.live",,
+P0167,detected as,"According to CrowdStrike, a third malware component downloaded an IRC RAT from various 
+compromised websites. This RAT is detected by Symantec as Backdoor.Prioxer. Prioxer has been",detected by,"third malware component downloaded an IRC RAT from various 
+compromised websites. This RAT is detected by Symantec as Backdoor.Prioxer. Prioxer has been",,
+P0168,comprised of,"1.	 The Lazarus Group is a well-established group that appears to be comprised of various sets of developers and 
+operators for their custom malware.",includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",,
+P0169,saved to,hxxp://185.112.156[.]92/down.exe C:\windows\system\down.exe 0,copied to,"cp ""$env:temp\xxx"" ""$_\dism"" -Recurse -Force;",,
+P0170,SHA1 Hash of,"2fe816b0e0309786aed9cc9e85798bd77bb89e9d SHA1 Hash of /usr/sbin/auditdb (GS-
+Netcat)",SHA1 Malicious,3243f52d0f781efd1c662a9fc00ea2e3c214f1b6 SHA1 Malicious /usr/bin/ssh,,
+P0171,has ASN,"Palestinian Territory, Occupied Gaza Hadara Technologies Private Shareholding Company, 
+ASN: AS15975",has autonomous system number,"CloudFlare Inc.
+13335",,
+P0172,consists of,"A suicide script is a method by which a running executable can ensure, upon termination, that its presence is removed 
+from a host system. As running executable are locked by Windows, it is necessary for malware binaries to deploy suicide 
+scripts in order to remove themselves from a victim’s machine. The typical suicide script consists of a Windows batch file",contains ports for,"Reading the ﬁrst one’s code, in fact, the “portScan” contains an Integer array listing few of
+the well-known network ports, covering major local network services such as HTTP,",,
+P0173,found in,"“Bb102@jH4$t3hg%6&G1s*2J3gCNwVr*UeI!Dr3hytg^CHGf%ion”. This particular AES key was also found in both 
+Joanap and KorDllbot malware belonging to the previously mentioned MicrosoftCodeSigningPCA certificate cluster.",is in,Figure 5: VirusTotal Report for Malware fvJcrgR0.exe from Fleaflicker.com Incident,,
+P0174,written to,"the blue boxes. In the box labeled “1,” we see file PSEXESVC.exe service binary 
+being written to the C:\Windows directory, which represents the ADMIN$",saved to,hxxp://185.112.156[.]92/down.exe C:\windows\system\down.exe 0,,
+P0175,is composed of,"necessary to establish its current capabilities.  The Chinese People’s Liberation Army (PLA) 
+is composed of five main service branches, the PLA Ground Force, PLA Navy, PLA Air",is part of,"The shortened URL connected to 'hxxxp://koala (dot) acsocietyy (dot) com/acc/image/20170112001 (dot) jpg.' This file was in fact another piece of PowerShell code modified from
+‘PowerSploit'. That file opens a decoy document and executes an approximately 60kb chunk of position independent shellcode. The shellcode upon further decoding and analysis is",,
+P0176,located at,"share, a Windows Registry entry is created in the SYSTEM Registry Hive under 
+the path HKLM\SYSTEM\ControlSet001\services\PSEXESVC. Once the service",located on,"incident, though they would ensure that the SSHDOOR binaries remained 
+on BRAVO as a backup ingress mechanism. Additionally, they downloaded",,
+P0177,leading to,DFIR Report in partnership with Proofpoint published analysis on a ClickFix-style infection served through LandUpdate808 (aka KongTuke) web-injects leading to NodeSnake in May-June 2025.,affects,"breakers and disrupt power distribution to over 
+225,000 customers within three distribution areas.",,
+P0178,found on,"sharing of information throughout the theatre. The malware file was even 
+found on a classified network. This is one more example of how an",found in,"“Bb102@jH4$t3hg%6&G1s*2J3gCNwVr*UeI!Dr3hytg^CHGf%ion”. This particular AES key was also found in both 
+Joanap and KorDllbot malware belonging to the previously mentioned MicrosoftCodeSigningPCA certificate cluster.",,
+P0179,has value,"This hash function uses a magic number. A very similar import method and hash function is 
+used in Duqu and Duqu 2.0 although the magic numbers are different: 0x86F186F1 and",has attributes,"Presumably to thwart detection or casual analysis, the VBA macro code has some code obfuscation with 
+class and module attributes being used to store values (Figure 3) that are later referenced (Figure 4).",,
+P0180,has file name,"example, “ctlmon.exe,” is indicative of their latest work.
+Carbanak/FIN7 Go Trojan
+File Name:  ctlmon.exe",named,"tools or libraries is named HP-Socket, which is a ‘High Performance TCP/UDP Socket 
+Component’.",,
+P0181,retrieved from,"As an extra layer of security, the client RC4 encrypts any data being sent. The key 
+used is the Machine GUID retrieved from the registry",reads,"So, the malware reads the first 5 bytes and decodes it using the key, obtaining the",,
+P0182,matches user name,"BRBRB-D8FB22AF1
+antonie",aligns with,"The Cyber Security Advisors (CSA) program bolsters cybersecurity preparedness, risk
+mitigation, and incident response capabilities of critical infrastructure entities and more
+closely aligns them with the Federal Government. CSAs are DHS personnel assigned to",,
+P0183,uses credentials from,"FIN5, which earlier this year was profiled by researchers at Trend Micro and has 
+been in action since at least 2008, uses real credentials from the victim 
+organization's virtual private network, Remote Desktop Protocol, Citrix, or VNC.",used in,"We discovered the earliest of the series, SC5k (v1) downloader, in November 2021, when it was used in OilRig’s Outer Space
+campaign, documented in our recent blogpost. In the current blogpost, we focus on all of the SC5k successors that OilRig",,
+P0184,signed with,leads from the backdoor led us to discover a novel kernel rootkit signed with a stolen digital certificate.,signed by,"disk. Next, the dropper executes syn.exe, a benign executable signed by Synaptics, in order to side-load",,
+P0185,registered with Service Provider,"itrbank[.]ru
+31.31.204[.]161
+Reg.Ru",registered domain,"a person using the email address ‘dubkill@163.com,’ this same email address was also used to register 
+‘dcsvn.org’ which was used to imitate the official military domain in Vietnam. This attack was publicly",,
+P0186,has IP,"microsofthelpcenter.info
+87.236.215.13",is pointed to by,"108.171.108.190 is pointed to by may2008.dyndns.info, menu.dyndns.biz, flashsoft.no-ip.biz,",,
+P0187,executed by,the reverse shell that will be executed by cmd.exe on,executed with C2,Executed as /tmp/updateserver with C2 at 154.85.32.52:43223,,
+P0188,alias,"associated with an attacker group identified as “DarkHotel” (Microsoft calls it as ""Dubnium"") [1]. This blog entry will",also referred to as,"infrastructure and malware with the LAZARUS GROUP APT6 (Novetta), also referred 
+to as ZINC (Microsoft), and HIDDEN COBRA (DHS). This activity group has variously",,
+P0189,contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",embeds,"The second VBScript payload is embedded in the loader script as a Base64 string:
+The loader script decodes the base64 string. This is then saved to a ﬁle named ""AdobeUpdateManagementTool.vbs"" into the",,
+P0190,has IP,"microsofthelpcenter.info
+87.236.215.13",has domain name,"Communication with the command and control server
+The trojan has command and control server: blog[.]globnewsline[.]com.",,
+P0191,installed,installed by the Kimsuky group using remote control malware. While remote control-type,installed on,"copy-on-write vulnerability. The attackers quickly installed a backdoor SSH 
+and SSHD binary, but soon discovered the Linux environment used key-based",,
+P0192,are believed to have come from,"Attacks from the online groups Lazarus, Silent Chollima, Group 123, Hidden Cobra,
+DarkSeoul, Blockbuster, Operation Troy, and 10 Days of Rain are believed to have come
+from North Korea. But how can we know with certainty? And what connection does a",from,"Tom Burling, from Tulip Systems, which began hosting the President's site on its",,
+P0193,has MD5 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be",SHA-256 hash of,"(iuso.exe)	  cf717a646a015ee72f965488f8df2dd3c36c4714ccc755c295645fe8d150d082",,
+P0194,interacts with,"In all versions, the SC5k downloader repeatedly logs into a remote Exchange server using the ExchangeService .NET class in the
+Microsoft.Exchange.WebServices.Data namespace to interact with the EWS API. Once connected, SC5k reads email messages",communicates via,"Communications are detailed in the Neuron service section. The Neuron client and 
+service primarily communicate via HTTP requests.",,
+P0195,identified as,"password ""we kome"" was used to decrypt the payload. The decrypted payload contains a PHP web-shell and has been identified as P.A.S. 
+v.3.0.10. This version (see Screenshot) and v.3.1.0 have similar functionality, except v.3.0.10 has safeMode, open base directory, and",identifies,"Cisco Secure Malware Analytics (Threat Grid) identifies 
+malicious binaries and builds protection into all Cisco",,
+P0196,uses credentials from,"FIN5, which earlier this year was profiled by researchers at Trend Micro and has 
+been in action since at least 2008, uses real credentials from the victim 
+organization's virtual private network, Remote Desktop Protocol, Citrix, or VNC.",utilizes,"A fourth stealthy warship emerged in April 2004: a new fast-attack craft (FAC). Now being 
+produced at two or three shipyards, this new FAC utilizes a wave-piercing catamaran (twin) 
+hull design, which improves stability at high speeds even in rough seas. It is based on a",,
+P0197,hosted on,"The Threat Actor (TA) employs steganography to conceal a malicious Gzip-compressed payload
+within a PNG file, which is hosted on a Content Delivery Network (CDN).",hosted in,"OLEStream Structure which contains a link to the exploit of the CVE-2021-40444
+vulnerability hosted in the attackers’ server. This allows the document to automatically",,
+P0198,contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",is in,Figure 5: VirusTotal Report for Malware fvJcrgR0.exe from Fleaflicker.com Incident,,
+P0199,impersonates,"a55b0c98ac3965067d0270a95e60e87e 
+ikeext.dll",spoofs,"the same effect. In four of the other emails, the security links direct the target to a Google Sites page that spoofs a Google login
+page. Once the target visits the Bitly, TINYCC, or Google Sites URLs, they are prompted to enter their Google credentials,",,
+P0200,has attributes,"Presumably to thwart detection or casual analysis, the VBA macro code has some code obfuscation with 
+class and module attributes being used to store values (Figure 3) that are later referenced (Figure 4).",set to,"Finally, SC5k v3 repeatedly creates a new draft on the shared Exchange account with the From field set to <victimID>@yahoo.com,",,
+P0201,used as,"malware tool uncovered during the investigation into the Lazarus Group, a variant of SierraJuliett, was used as a first tier 
+C2 server in these attacks.",used to phish users of platform,"2019. This particular domain, “everification-session-load[.]com”, was used to phish users of several 
+different platforms including Sina and Yahoo!. The base domain was active from July 19, 2018",,
+P0202,matches user name,"BRBRB-D8FB22AF1
+antonie",similar to,"of the electrical grid itself. Using existing remote 
+access tools similar to RDP and Radmin,145 threat",,
+P0203,C&C IP,"0AD4892EAD67E65EC3DD4C978FCE7D92
+ZwGuKEMphiZgNT.com
+great-codes.com
+188.138.16.214",绑定IP,"pad.werzo.net 
+185.29.8.39",,
+P0204,associated with,"RAT binary file was written to %System%\FastUserSwitchingCompatibilitysex.dll. The installer then created a Windows
+service and associated service dynamic link library (DLL) chosen from the names listed in Table 1.",related to,"Flame:  Common name for attacks, most likely by exploits. Ef_trace.txt relation.",,
+P0205,SHA-256 hash of,"(iuso.exe)	  cf717a646a015ee72f965488f8df2dd3c36c4714ccc755c295645fe8d150d082",SHA1 Malicious,3243f52d0f781efd1c662a9fc00ea2e3c214f1b6 SHA1 Malicious /usr/bin/ssh,,
+P0206,used to load,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",leverages,"NGLite is characterized by its author as an “anonymous cross-platform remote control program based on blockchain technology.” It leverages
+New Kind of Network (NKN) infrastructure for its command and control (C2) communications, which theoretically results in anonymity for its",,
+P0207,provides forum for,"need to establish reporting processes to ensure potential cybersecurity incidents are appropriately 
+reported in all cases. This should provide a forum for key stakeholders e.g. Clinical Operations,",provides,"VPN we mentioned previously. NIC is responsible for 
+providing IT services, such as email and VPN access, to",,
+P0208,released,"or clandestinely without the Chinese government knowing. Though this may seem farfetched, a report released by a 
+Luxemburg security firm details how, in the wake of Mandiant’s APT1 report, they decided to engage in an intelligence",published,"In March 2017, the ShadowBrokers published a chunk of stolen data 
+that included two frameworks: DanderSpritz and FuzzBunch.",,
+P0209,infected with,"data: When Ahmed Mansoor re-
+ceived the RCS document, he opened it, infecting his computer",infects,"rendered in real-time. Most of the content is legitimate ads. A small fraction is malicious content linking 
+to landing pages that infect users. Real-time ad networks are being used, often unwittingly, and some",,
+P0210,is pointed to by,"108.171.108.190 is pointed to by may2008.dyndns.info, menu.dyndns.biz, flashsoft.no-ip.biz,",has IP address,"ns1.kptc.kp 
+175.45.176.15",,
+P0211,retrieved from,"As an extra layer of security, the client RC4 encrypts any data being sent. The key 
+used is the Machine GUID retrieved from the registry",retrieves,Windows Installer to retrieve an MSI package from an actor-controlled IP resource and,,
+P0212,used to load,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",used to phish users of platform,"2019. This particular domain, “everification-session-load[.]com”, was used to phish users of several 
+different platforms including Sina and Yahoo!. The base domain was active from July 19, 2018",,
+P0213,runs,"RAON_ASRT runs the Secuinside CTF competition.362 Their parent organization RaonSecure 
+operates a whitehat training program.363 The group also runs the Korea WhiteHat Contest, which",executes,"The script then executes 1.bat, which in turn executes syn.exe and proceeds to delete all three files from",,
+P0214,set to,"Finally, SC5k v3 repeatedly creates a new draft on the shared Exchange account with the From field set to <victimID>@yahoo.com,",has identifier,"Technique
+T1087.002",,
+P0215,hacked,"17	 “A security firm claims it was Russia that hacked Sony – and that it still has access.” Business Insider. February 5, 2015. http://www.businessinsider.com/a-security-firm-claims-it-was-russia-that-hacked-sony-and-that-",breached,"In July 2006, North Korea’s Unit 121 reportedly breached South Korean and U.S. military 
+entities.308 This attack was concurrent with the regime’s test-fire of at least one long-range",,
+P0216,used to load,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",utilizes,"A fourth stealthy warship emerged in April 2004: a new fast-attack craft (FAC). Now being 
+produced at two or three shipyards, this new FAC utilizes a wave-piercing catamaran (twin) 
+hull design, which improves stability at high speeds even in rough seas. It is based on a",,
+P0217,has detection,"CCLibrary.exe
+MSIL/OilRig.A",Maliciousness of,842c04b5269871f16034ce330dd3b63df9afd716 SHA1 Malicious /usr/bin/ssh,,
+P0218,found in,"“Bb102@jH4$t3hg%6&G1s*2J3gCNwVr*UeI!Dr3hytg^CHGf%ion”. This particular AES key was also found in both 
+Joanap and KorDllbot malware belonging to the previously mentioned MicrosoftCodeSigningPCA certificate cluster.",contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",,
+P0219,created by,"This Excel document was created May 31 by the author 
+Lion, a day before the implant was compiled and hosted",generates,"We’ve noted that the Tarrask malware generates several artifacts upon the creation of a scheduled task, whether using
+the Task Scheduler GUI or the schtasks command line utility. Profiling the use of either of these tools can aid
+investigators in tracking this persistence mechanism.
+The following registry keys are created upon creation of a new task:",,
+P0220,found in,"“Bb102@jH4$t3hg%6&G1s*2J3gCNwVr*UeI!Dr3hytg^CHGf%ion”. This particular AES key was also found in both 
+Joanap and KorDllbot malware belonging to the previously mentioned MicrosoftCodeSigningPCA certificate cluster.",in,creating the service entry directly in the registry. Several other service names and descriptions have been,,
+P0221,includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",contain scripts to conduct,"the open source github repository MS17-010 and contains python scripts to conduct
+EternalBlue, EternalChampion, EternalSynergy, EternalRomance attacks, along with old",,
+P0222,found in,"“Bb102@jH4$t3hg%6&G1s*2J3gCNwVr*UeI!Dr3hytg^CHGf%ion”. This particular AES key was also found in both 
+Joanap and KorDllbot malware belonging to the previously mentioned MicrosoftCodeSigningPCA certificate cluster.",contain scripts to conduct,"the open source github repository MS17-010 and contains python scripts to conduct
+EternalBlue, EternalChampion, EternalSynergy, EternalRomance attacks, along with old",,
+P0223,belongs to,"Analysis of the email headers revealed that the message was sent with the Russian email
+service Yandex, using email account g.mail2017[@]yandex.com.",has ISP,"62.112.10.207
+dash-t001-l001-c017-s001.pixars.org
+WorldStream B.V.",,
+P0224,provided to,"The hearer thread's purpose is to receive instructions from the remote servers and provide
+them to the main thread. Such instructions are commands and/or one or more Lua scripts.",provides,"VPN we mentioned previously. NIC is responsible for 
+providing IT services, such as email and VPN access, to",,
+P0225,linked with,"associated with AbdAllah_Internet which is linked with cybercrime 
+hosting such as thecanadianmeds.com. These are known Russian 
+Business Network routes.",tied to,CPR has tied to Iran.,,
+P0226,provides forum for,"need to establish reporting processes to ensure potential cybersecurity incidents are appropriately 
+reported in all cases. This should provide a forum for key stakeholders e.g. Clinical Operations,",serves,"This code is part of sub_20009871, which continues to serve the frag.np/frag.tcp part.",,
+P0227,runs,"RAON_ASRT runs the Secuinside CTF competition.362 Their parent organization RaonSecure 
+operates a whitehat training program.363 The group also runs the Korea WhiteHat Contest, which",invokes,"bash scripts, PowerShell scripts 
+invoking WMIC commands to custom binaries—all",,
+P0228,is part of,"The shortened URL connected to 'hxxxp://koala (dot) acsocietyy (dot) com/acc/image/20170112001 (dot) jpg.' This file was in fact another piece of PowerShell code modified from
+‘PowerSploit'. That file opens a decoy document and executes an approximately 60kb chunk of position independent shellcode. The shellcode upon further decoding and analysis is",is component of,SideCopy also uses a document copier (Figure 23). This component searches for,,
+P0229,registered with Service Provider,"itrbank[.]ru
+31.31.204[.]161
+Reg.Ru",registered in Country,"itrbank[.]ru
+31.31.204[.]161
+Reg.Ru
+Russia",,
+P0230,masquerades as,"infects computers by masquerading as a proxy for Windows 
+update 
+– uses a fake certificate that looks like a valid Microsoft certificate",Impersonated company/product,"israelnewsagency[.]link 
+NA 
+26/06/2015 
+Israeli News Agancy",,
+P0231,exposes,"Jolly Roger’s patrons. Group-IB exposes financial crime  
+network of online pirates in developing countries",reveals,"Researchers from Trend Micro 
+reveal that the advanced 
+persistent threat group Lazarus",,
+P0232,invokes,"bash scripts, PowerShell scripts 
+invoking WMIC commands to custom binaries—all",executes,"The script then executes 1.bat, which in turn executes syn.exe and proceeds to delete all three files from",,
+P0233,belongs to,"Analysis of the email headers revealed that the message was sent with the Russian email
+service Yandex, using email account g.mail2017[@]yandex.com.",assigned to,"The attackers seem to use a dedicated proxy and Poison Ivy server combination for each target. 
+When a target discovers the IP address of a proxy, this address is reassigned to another target.",,
+P0234,same as,"EventLog Service threads. The default EncryptionDll hardcoded in the driver is the same
+Bsae64.dll, and the core proxy structure remains largely unaltered when compared to",corresponds to,"The previous operation is important because the follow-up malware will override the CLSID
+“{D9144DCD-E998-4ECA-AB6A-DCD83CCBA16D}” to gain persistence in the victims’
+system, performing a COM Hijacking technique. The aforementioned CLSID corresponds to
+the “Enhanced Storage Shell Extension DLL” and is handled by the file “EhStorShell.dll”.",,
+P0235,example of,"individual characters, the names were interrupted with unnecessary characters such as dots, spaces, greater than, less 
+than, and underscore characters. This broke up names such as ChangeServiceConfig2A into “Cha>nge>Ser>vi>",example,"As part of Case 173, international organizations (e.g.,the National Democratic Institute) and domestic groups (e.g. the Egyptian Initiative for",,
+P0236,had access to,"Unit 42 researchers successfully gained control of multiple C2 domains. This disabled the attacker’s access to their
+victims in this campaign, provided further insight into the targets currently victimized in this operation, and enabled",gained access to,"In 2004, in response to the annual U.S. – South Korea joint military exercises, North Korea 
+reportedly gained access to 33 South Korean military wireless communication networks.306 The",,
+P0237,contain scripts to conduct,"the open source github repository MS17-010 and contains python scripts to conduct
+EternalBlue, EternalChampion, EternalSynergy, EternalRomance attacks, along with old",contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",,
+P0238,Impersonated company/product,"israelnewsagency[.]link 
+NA 
+26/06/2015 
+Israeli News Agancy",disguised as,"In instances where LIONTAIL is deployed as an executable, a noteworthy characteristic
+observed in some is the attempt to disguise the executable as Cyvera Console, a
+component of Cortex XDR.",,
+P0239,communicates with,"An analysis of the data collected reveals that this computer was compromised by malware that was 
+in interactive communication with identified control servers. The infected computer connected to",communicates via,"Communications are detailed in the Neuron service section. The Neuron client and 
+service primarily communicate via HTTP requests.",,
+P0240,opens,The malicious binary opens the process object using the OpenProcess routine (0x410 = PROCESS_QUERY_INFORMATION |,starts,explorer.exe starts 5 iexplore processes that subsequently create wpgfilter.dat. Again 2,,
+P0241,used versions of,"We also built rules for statically linked library like OpenSSL, libcurl, ZIP etc. of specific versions, as Lazarus 
+was seen to be pretty conservative in using the same versions over the years. Those rules were named",utilizes,"A fourth stealthy warship emerged in April 2004: a new fast-attack craft (FAC). Now being 
+produced at two or three shipyards, this new FAC utilizes a wave-piercing catamaran (twin) 
+hull design, which improves stability at high speeds even in rough seas. It is based on a",,
+P0242,included in,"The  operators  can  download  specialized  tools  onto  an  infected  system,  adding  any  functionality  they  want  by  including  it  in
+the  encrypted  file  system,  Blasco  said.",comprised of,"1.	 The Lazarus Group is a well-established group that appears to be comprised of various sets of developers and 
+operators for their custom malware.",,
+P0243,contains ports for,"Reading the ﬁrst one’s code, in fact, the “portScan” contains an Integer array listing few of
+the well-known network ports, covering major local network services such as HTTP,",found in,"“Bb102@jH4$t3hg%6&G1s*2J3gCNwVr*UeI!Dr3hytg^CHGf%ion”. This particular AES key was also found in both 
+Joanap and KorDllbot malware belonging to the previously mentioned MicrosoftCodeSigningPCA certificate cluster.",,
+P0244,renamed to,"Other changes in this version are the renaming of the PackageType Config to RDPconfig,",named as,"The next step it to create a new mutex object to avoid running multiple instances. It names the mutex as 
+“Assassin”.",,
+P0245,detected as,"According to CrowdStrike, a third malware component downloaded an IRC RAT from various 
+compromised websites. This RAT is detected by Symantec as Backdoor.Prioxer. Prioxer has been",has file name,"example, “ctlmon.exe,” is indicative of their latest work.
+Carbanak/FIN7 Go Trojan
+File Name:  ctlmon.exe",,
+P0246,uses,"track as Threat Activity Group 26 (TAG-26). We have observed 
+TAG-26 targeting multiple high-value organizations in India using 
+ShadowPad, Poison Ivy, and the RoyalRoad RTF weaponizer.",utilized by,"The LIONTAIL backdoor components are the main implants utilized in the latest Scarred
+Manticore intrusions. Utilizing access from a publicly facing server, the threat actor chains a",,
+P0247,comprised of,"1.	 The Lazarus Group is a well-established group that appears to be comprised of various sets of developers and 
+operators for their custom malware.",is composed of,"necessary to establish its current capabilities.  The Chinese People’s Liberation Army (PLA) 
+is composed of five main service branches, the PLA Ground Force, PLA Navy, PLA Air",,
+P0248,resolves to,C&C server: buy.miraclecz.com (IP: 74.121.191.33),C&C IP,"0AD4892EAD67E65EC3DD4C978FCE7D92
+ZwGuKEMphiZgNT.com
+great-codes.com
+188.138.16.214",,
+P0249,used versions of,"We also built rules for statically linked library like OpenSSL, libcurl, ZIP etc. of specific versions, as Lazarus 
+was seen to be pretty conservative in using the same versions over the years. Those rules were named",used to load,"If slideshow.mp4 is discovered on the initial check, it is used to load in the core API provided by ntdll.dll. This is done to",,
+P0250,contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",consists of,"A suicide script is a method by which a running executable can ensure, upon termination, that its presence is removed 
+from a host system. As running executable are locked by Windows, it is necessary for malware binaries to deploy suicide 
+scripts in order to remove themselves from a victim’s machine. The typical suicide script consists of a Windows batch file",,
+P0251,has ASN,"Palestinian Territory, Occupied Gaza Hadara Technologies Private Shareholding Company, 
+ASN: AS15975",has AS number,"Server Solutions L.L.C. 
+AS46562",,
+P0252,generates,"We’ve noted that the Tarrask malware generates several artifacts upon the creation of a scheduled task, whether using
+the Task Scheduler GUI or the schtasks command line utility. Profiling the use of either of these tools can aid
+investigators in tracking this persistence mechanism.
+The following registry keys are created upon creation of a new task:",drops,The maldoc contains a macro that would drop a malicious obfuscated VBS in a directory on,,
+P0253,drops,The maldoc contains a macro that would drop a malicious obfuscated VBS in a directory on,creates,"The 1.dll module is the final payload, a backdoor that we have dubbed Milestone. Its code is based on the
+leaked source code of Gh0st RAT/Netbot Attacker and is packed with Themida.
+The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+creating the service entry directly in the registry. Several other service names and descriptions have been",,
+P0254,is part of,"The shortened URL connected to 'hxxxp://koala (dot) acsocietyy (dot) com/acc/image/20170112001 (dot) jpg.' This file was in fact another piece of PowerShell code modified from
+‘PowerSploit'. That file opens a decoy document and executes an approximately 60kb chunk of position independent shellcode. The shellcode upon further decoding and analysis is",includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",,
+P0255,contains ports for,"Reading the ﬁrst one’s code, in fact, the “portScan” contains an Integer array listing few of
+the well-known network ports, covering major local network services such as HTTP,",contain scripts to conduct,"the open source github repository MS17-010 and contains python scripts to conduct
+EternalBlue, EternalChampion, EternalSynergy, EternalRomance attacks, along with old",,
+P0256,is a type of,Normally when an official Fix It shim is installed it would be an official update or patch,example of,"individual characters, the names were interrupted with unnecessary characters such as dots, spaces, greater than, less 
+than, and underscore characters. This broke up names such as ChangeServiceConfig2A into “Cha>nge>Ser>vi>",,
+P0257,has domain,"a6da3b63981e345e1c3cd58c6e3dc7fc 
+123904 
+mp3.servemp3.com",绑定IP,"pad.werzo.net 
+185.29.8.39",,
+P0258,created on,"The threat actors commonly created web shells on the intended targets’ publicly accessible
+email and web servers. The threat actors used three different filenames (“global.aspx,",created by,"This Excel document was created May 31 by the author 
+Lion, a day before the implant was compiled and hosted",,
+P0259,contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",in,creating the service entry directly in the registry. Several other service names and descriptions have been,,
+P0260,used in,"We discovered the earliest of the series, SC5k (v1) downloader, in November 2021, when it was used in OilRig’s Outer Space
+campaign, documented in our recent blogpost. In the current blogpost, we focus on all of the SC5k successors that OilRig",used to phish users of platform,"2019. This particular domain, “everification-session-load[.]com”, was used to phish users of several 
+different platforms including Sina and Yahoo!. The base domain was active from July 19, 2018",,
+P0261,SHA-256 hash of,"(iuso.exe)	  cf717a646a015ee72f965488f8df2dd3c36c4714ccc755c295645fe8d150d082",is hash of,"SMB worm tool:
+MD5: f6f48551d7723d87daeef2e840ae008f",,
+P0262,indicates,"ISO 8583 transactions. The first message type, 0100, indicates data corresponding to an authorization message and is used to determine if funds",identifies,"Cisco Secure Malware Analytics (Threat Grid) identifies 
+malicious binaries and builds protection into all Cisco",,
+P0263,C2 server domain,"chad-jessie[.]info
+AV – Win32/Revokery.J
+C2 – chad-jessie[.]info",is C&C of,"C&C, 216.6.0.28, a Syrian IP address belonging to the Syr-
+ian Telecommunications Establishment, and publicly reported
+as a C&C of Syrian malware since February 2012 [45]. The",,
+P0264,holds position,"In early 2011, political and military tensions were high. In February, James Clapper, United States 
+Director of National Intelligence, testified that North Korea likely had undeclared uranium",has,"machine’s recovery. If the CNE operator has administrator-level privileges on the host, the program will over-write portions of up-to the first four physical drives",,
+P0265,has MD5 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be",has SHA1 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be
+SHA1            : 6bc46528da6cd224fa5e58ccd9df5b05c46c673d",,
+P0266,in,creating the service entry directly in the registry. Several other service names and descriptions have been,contain scripts to conduct,"the open source github repository MS17-010 and contains python scripts to conduct
+EternalBlue, EternalChampion, EternalSynergy, EternalRomance attacks, along with old",,
+P0267,is,"timestamp of 9 February 2022 02:38:30 UTC and contains a Program Database (PDB) path reference to
+D:\Development\GOLD-BACKDOOR\Release\FirstBackdoor.pdb, from which was named.",described as,"netname:        NETDIRECT-NET
+descr:          Leaseweb Germany GmbH (previously netdirekt e. K.)",,
+P0268,has hash,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-",has SHA256 hash,"found that the ME_ADAudit.exe sample maintained a consistent SHA256 hash of
+805b92787ca7833eef5e61e2df1310e4b6544955e812e60b5f834f904623fd9f, therefore suggesting that the actor deployed the same customized",,
+P0269,associated IP address,"manhaton.123nat[.]com	  (122.10.112[.]126)",involved in,"Symantec reported another malware to be involved along with the Koredos malware - the stealthy backdoor 
+Prioxer (9). Prioxer made a return in connection with the DarkSeoul (often known as Jokra) attacks in 2013. This",,
+P0270,modified,"The SVR modified the NoLMHash registry using the following reg command: 
+ 
+reg add HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa /v NoLMHash /t 
+REG_DWORD /d ""0"" /f",changed to,Attacker changed DNS Domain entry to 127.0.0.1,,
+P0271,has hash,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-",has SHA-256 hash,"(QQMgr.inf):	  ace7e3535f2f1fe32e693920a9f411eea21682c87a8e6661d3b67330cd221a2a",,
+P0272,contacts,"four samples which all featured similar functionality. On execution, the malware 
+attempts to contact a hard-coded proxy address located within the local network.",connects to,"95.215.46.116, under the name ‘auditd.’ Upon execution, it creates a TCP socket 
+and connects to C2 IP address 95.215.46.116 over TCP/443, creating a reverse",,
+P0273,contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",stored in,"The .NET loader executes the shellcode using the APC injection method. The APIs required for the
+injection are encrypted, base64 encoded and stored in the binary as hardcoded strings. The loader",,
+P0274,is in,Figure 5: VirusTotal Report for Malware fvJcrgR0.exe from Fleaflicker.com Incident,observed in,"The default parameters (3 and 5) for the second-layer encoding scheme used by Trochilus were observed in 
+this batch of samples, where the final payload was encoded inside data.dat by a routine called",,
+P0275,focuses on,"Trooper (also known as KeyBoy) levels its campaigns against 
+Taiwanese, Philippine, and Hong Kong targets, focusing on their 
+government, healthcare, transportation, and high-tech industries.",targets,"This report details a campaign conducted by a likely Chinese state-sponsored 
+threat activity group targeting the Indian power sector. The activity was identified",,
+P0276,alias,"associated with an attacker group identified as “DarkHotel” (Microsoft calls it as ""Dubnium"") [1]. This blog entry will",also known as,"Clarification on Threat Actor UAC-0056
+UAC-0056 has a history of public reporting but is most commonly known as UNC2589",,
+P0277,is part of,"The shortened URL connected to 'hxxxp://koala (dot) acsocietyy (dot) com/acc/image/20170112001 (dot) jpg.' This file was in fact another piece of PowerShell code modified from
+‘PowerSploit'. That file opens a decoy document and executes an approximately 60kb chunk of position independent shellcode. The shellcode upon further decoding and analysis is",comprised of,"1.	 The Lazarus Group is a well-established group that appears to be comprised of various sets of developers and 
+operators for their custom malware.",,
+P0278,exfiltrates cookies from,"According to VT, the ﬁnal run looks like Emotet, a banking trojan who steals credentials, cookies
+and eCoin wallets. Emotet is also able to access to saved credentials of the major browser like
+Chromium, Firefox, Opera, Vivaldi to exﬁltrate cookies, and to send back to command and control",exfiltrates,"information stealer that exfiltrates files of specific extensions from the infected endpoint:
+.doc, .docx, .xls, .rtf, .odt, .txt, .jpg, .jpeg, .pdf, .ps1, .rar, .zip, .7z and .mdb. This is a new",,
+P0279,also known as,"Clarification on Threat Actor UAC-0056
+UAC-0056 has a history of public reporting but is most commonly known as UNC2589",aka,Iranian espionage group Seedworm (aka Muddywater) has been targeting organizations,,
+P0280,invokes,"bash scripts, PowerShell scripts 
+invoking WMIC commands to custom binaries—all",executed with C2,Executed as /tmp/updateserver with C2 at 154.85.32.52:43223,,
+P0281,has IP,"microsofthelpcenter.info
+87.236.215.13",resolves to,C&C server: buy.miraclecz.com (IP: 74.121.191.33),,
+P0282,embeds,"The second VBScript payload is embedded in the loader script as a Base64 string:
+The loader script decodes the base64 string. This is then saved to a ﬁle named ""AdobeUpdateManagementTool.vbs"" into the",contains ports for,"Reading the ﬁrst one’s code, in fact, the “portScan” contains an Integer array listing few of
+the well-known network ports, covering major local network services such as HTTP,",,
+P0283,targeted by,"Documents stolen from a prominent journalist and critic of the Russian government were
+manipulated and then released as a “leak” to discredit domestic and foreign critics of the
+government. We call this technique “tainted leaks.”",targets,"This report details a campaign conducted by a likely Chinese state-sponsored 
+threat activity group targeting the Indian power sector. The activity was identified",,
+P0284,interacts with,"In all versions, the SC5k downloader repeatedly logs into a remote Exchange server using the ExchangeService .NET class in the
+Microsoft.Exchange.WebServices.Data namespace to interact with the EWS API. Once connected, SC5k reads email messages",communicates with,"An analysis of the data collected reveals that this computer was compromised by malware that was 
+in interactive communication with identified control servers. The infected computer connected to",,
+P0285,loaded into,"2.  The exports from the engine component (Install, DeleteF, and Workman) are loaded into a 
+memory structure.",injected into,The decompressed payload is then injected into PowerShell.exe using the Asynchronous Procedure,,
+P0286,has IP,"microsofthelpcenter.info
+87.236.215.13",has IP address,"ns1.kptc.kp 
+175.45.176.15",,
+P0287,C&C IP,"0AD4892EAD67E65EC3DD4C978FCE7D92
+ZwGuKEMphiZgNT.com
+great-codes.com
+188.138.16.214",is pointed to by,"108.171.108.190 is pointed to by may2008.dyndns.info, menu.dyndns.biz, flashsoft.no-ip.biz,",,
+P0288,has IP address,"ns1.kptc.kp 
+175.45.176.15",C&C IP,"0AD4892EAD67E65EC3DD4C978FCE7D92
+ZwGuKEMphiZgNT.com
+great-codes.com
+188.138.16.214",,
+P0289,is composed of,"necessary to establish its current capabilities.  The Chinese People’s Liberation Army (PLA) 
+is composed of five main service branches, the PLA Ground Force, PLA Navy, PLA Air",includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",,
+P0290,SHA-256 hash of,"(iuso.exe)	  cf717a646a015ee72f965488f8df2dd3c36c4714ccc755c295645fe8d150d082",SHA1 Hash of,"2fe816b0e0309786aed9cc9e85798bd77bb89e9d SHA1 Hash of /usr/sbin/auditdb (GS-
+Netcat)",,
+P0291,is in,Figure 5: VirusTotal Report for Malware fvJcrgR0.exe from Fleaflicker.com Incident,contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",,
+P0292,installs,"The installer of Joanap.D (next entry) also actively deletes installed files named signtc.ax, signtm.ax, or signts.ax.",installed,installed by the Kimsuky group using remote control malware. While remote control-type,,
+P0293,has SHA1 hash,"File Name   : ccs.bmp
+File Size       : 82,944 bytes
+MD5             : d406e037f034b89c85758af1a98110be
+SHA1            : 6bc46528da6cd224fa5e58ccd9df5b05c46c673d",SHA1 Hash of,"2fe816b0e0309786aed9cc9e85798bd77bb89e9d SHA1 Hash of /usr/sbin/auditdb (GS-
+Netcat)",,
+P0294,contain scripts to conduct,"the open source github repository MS17-010 and contains python scripts to conduct
+EternalBlue, EternalChampion, EternalSynergy, EternalRomance attacks, along with old",embeds,"The second VBScript payload is embedded in the loader script as a Base64 string:
+The loader script decodes the base64 string. This is then saved to a ﬁle named ""AdobeUpdateManagementTool.vbs"" into the",,
+P0295,observed in,"The default parameters (3 and 5) for the second-layer encoding scheme used by Trochilus were observed in 
+this batch of samples, where the final payload was encoded inside data.dat by a routine called",found in,"“Bb102@jH4$t3hg%6&G1s*2J3gCNwVr*UeI!Dr3hytg^CHGf%ion”. This particular AES key was also found in both 
+Joanap and KorDllbot malware belonging to the previously mentioned MicrosoftCodeSigningPCA certificate cluster.",,
+P0296,manages,ntdsutil.exe – a command line tool for managing Active Directory –,controlled by,"attack by a botnet constructed with the first 
+iteration of BlackEnergy, and controlled by CC 
+servers hosted on Russian state-owned compa­",,
+P0297,included in,"The  operators  can  download  specialized  tools  onto  an  infected  system,  adding  any  functionality  they  want  by  including  it  in
+the  encrypted  file  system,  Blasco  said.",includes,".data section with it. The configuration contains the backdoor’s version, C2 server address and service",,
+P0298,is C&C of,"C&C, 216.6.0.28, a Syrian IP address belonging to the Syr-
+ian Telecommunications Establishment, and publicly reported
+as a C&C of Syrian malware since February 2012 [45]. The",C&C domain,"0AD4892EAD67E65EC3DD4C978FCE7D92
+ZwGuKEMphiZgNT.com",,
+P0299,registered in Country,"itrbank[.]ru
+31.31.204[.]161
+Reg.Ru
+Russia",registered_to_ISP,"77.220.172.204
+petra.cdn.protonvideo.to
+LLC Mnogobyte",,
+P0300,contains,"Upon successfully obtaining the PNG content, the DLL file proceeds to parse the PNG file and decompress
+the hidden GZip content present within the image, as shown below.",contained in,"by the attackers and initially staged on Microsoft OneDrive. Contained in this ZIP file was a single
+Microsoft Word document named Kang Min-chol Edits 2.doc (SHA256 hash:",,

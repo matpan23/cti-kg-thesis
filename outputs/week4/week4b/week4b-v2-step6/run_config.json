@@ -1,0 +1,13 @@
+{
+  "protocol_version": "week4b-v2-step6",
+  "patch_version": "week4b-v2-step6-v1-20261117",
+  "seed": 42,
+  "fused_pairs": 200,
+  "near_nonfused_pairs": 100,
+  "output_dir": "outputs\\week4\\week4b\\week4b-v2-step6",
+  "send_to_annotators_only": [
+    "outputs\\week4\\week4b\\week4b-v2-step6\\annotator_A_package.zip",
+    "outputs\\week4\\week4b\\week4b-v2-step6\\annotator_B_package.zip"
+  ],
+  "never_send_to_annotators": "outputs\\week4\\week4b\\week4b-v2-step6\\private\\step6_system_key_PRIVATE.csv"
+}

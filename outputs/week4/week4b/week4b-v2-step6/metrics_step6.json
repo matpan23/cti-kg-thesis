@@ -1,0 +1,61 @@
+{
+  "protocol_version": "week4b-v2-step6",
+  "patch_version": "week4b-v2-step6-v1-20261117",
+  "complete": true,
+  "seed": 42,
+  "sample": {
+    "total_pairs": 300,
+    "fused_pairs": 200,
+    "near_nonfused_pairs": 100,
+    "orientation_flips": 149
+  },
+  "candidate_pools": {
+    "same_canonical_distinct_norm_key_pairs": 289,
+    "different_canonical_definition_pairs": 79511
+  },
+  "selection": {
+    "fused": "uniform random sample over pairs of distinct head norm_keys assigned to the same validated canonical_id",
+    "near_nonfused": "top cosine-similarity pairs of head definitions assigned to different validated canonical_ids",
+    "representative_raw": "highest-assertion raw predicate with available source evidence for each selected norm_key",
+    "source_evidence": "first non-empty predicate_counts source example for the representative raw predicate",
+    "final_order": "seeded shuffle",
+    "pair_orientation": "seeded random left/right flip"
+  },
+  "definition_similarity": {
+    "fused": {
+      "min": 0.3490649461746216,
+      "median": 0.7205134630203247,
+      "max": 0.9643611907958984
+    },
+    "near_nonfused": {
+      "min": 0.7742022275924683,
+      "p25": 0.7852619886398315,
+      "median": 0.8050942718982697,
+      "p75": 0.8483533412218094,
+      "max": 0.9587364196777344
+    }
+  },
+  "blindness": {
+    "annotator_fields": [
+      "pair_id",
+      "predicate_a",
+      "evidence_a",
+      "predicate_b",
+      "evidence_b",
+      "label",
+      "notes"
+    ],
+    "contains_system_pair_type": false,
+    "contains_norm_keys": false,
+    "contains_canonical_ids": false,
+    "contains_similarity": false,
+    "private_key_separate": true
+  },
+  "inputs": {
+    "definitions": "outputs\\week4\\week4b\\week4b-v2-step3-qa\\definitions_validated.csv",
+    "mapping": "outputs\\week4\\week4b\\week4b-v2-step4-qa\\raw_to_canonical_v2_validated.csv",
+    "predicate_counts": "outputs\\week4\\week4b\\week4b-v2-step0-1\\predicate_counts.csv",
+    "embeddings": "outputs\\week4\\week4b\\week4b-v2-step4\\_checkpoints\\definition_embeddings.npz",
+    "embedding_manifest": "outputs\\week4\\week4b\\week4b-v2-step4\\_checkpoints\\embedding_manifest.json"
+  }
+}

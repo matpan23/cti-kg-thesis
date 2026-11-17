@@ -1,0 +1,24 @@
+WEEK4B V2 — BLIND PREDICATE PAIR ANNOTATION
+
+For each pair, answer only SAME or DIFFERENT.
+
+Question:
+Do the two predicates express the same relation, with the same subject/object
+roles and the same direction, regardless of tense, modality, and uncertainty?
+
+Use the source sentence shown for each predicate as context.
+
+SAME:
+The two predicates express the same semantic relation with compatible argument
+roles and direction.
+
+DIFFERENT:
+Their semantic relation differs, one is broader/narrower rather than equivalent,
+their subject/object roles differ, or their direction differs.
+
+Do not try to infer how the system classified the pair.
+Do not use information from any hidden/private key.
+
+Fill:
+- label: SAME or DIFFERENT
+- notes: optional short explanation
