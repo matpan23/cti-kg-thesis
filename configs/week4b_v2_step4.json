@@ -1,0 +1,27 @@
+{
+  "protocol_version": "week4b-v2-step4",
+  "expected_head_keys": 400,
+  "expected_blocked_self_canonical": [
+    "from",
+    "see",
+    "use to with"
+  ],
+  "top_k_candidates": 5,
+  "temperature": 0.0,
+  "embedding_batch_size": 64,
+  "max_retries": 5,
+  "retry_base_seconds": 2.0,
+  "azure": {
+    "endpoint_env": "AZURE_OPENAI_ENDPOINT",
+    "api_key_env": "AZURE_OPENAI_API_KEY",
+    "chat_deployment_env": "AZURE_OPENAI_DEPLOYMENT",
+    "default_chat_deployment": "gpt-4.1-mini",
+    "embedding_deployment_env_candidates": [
+      "AZURE_OPENAI_EMBEDDING_DEPLOYMENT",
+      "AZURE_OPENAI_EMBEDDING_MODEL"
+    ],
+    "default_embedding_deployment": "",
+    "embedding_endpoint_env": "AZURE_OPENAI_EMBEDDING_ENDPOINT",
+    "embedding_api_key_env": "AZURE_OPENAI_EMBEDDING_API_KEY"
+  }
+}
