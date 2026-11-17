@@ -1,0 +1,25 @@
+{
+  "protocol_version": "week5-posteval-v2",
+  "patch_version": "week5-posteval-v2-v1-20261117",
+  "sensitivity": {
+    "metric": "pooled relation Partial F1",
+    "references": [
+      "ARBITRATED",
+      "A_ONLY",
+      "B_ONLY"
+    ],
+    "official": "ARBITRATED"
+  },
+  "error_analysis": {
+    "seed": 42,
+    "false_positives": 50,
+    "false_negatives": 50,
+    "categories": [
+      "SPAN_WRONG",
+      "PREDICATE_TOO_GENERIC",
+      "HALLUCINATED_RELATION",
+      "MISSING_RELATION",
+      "GOLD_ERROR"
+    ]
+  }
+}
