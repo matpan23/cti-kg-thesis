@@ -1,0 +1,184 @@
+{
+  "protocol_version": "week4b-v2-step3-qa-v1",
+  "seed": 42,
+  "expected_input_keys": 400,
+  "expected_prompt_sha256": "9b5a1d80aab589ed35c5c93df973404d2dea8c08c22684489c5559c922cef4ee",
+  "input_definitions": "outputs/week4/week4b/week4b-v2-step3/definitions.csv",
+  "input_metrics": "outputs/week4/week4b/week4b-v2-step3/metrics_step3.json",
+  "output_dir": "outputs/week4/week4b/week4b-v2-step3-qa",
+  "decisions": {
+    "have asn": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Definition and argument roles are specific and coherent; no repair needed."
+    },
+    "execute": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "REPAIR",
+      "reason": "The original subject role was too narrow; evidence allows software, scripts, processes, exploits, or other executing entities.",
+      "definition": "Indicates that the subject causes a program, script, command, code, or other executable action represented by the object to run or be carried out.",
+      "subject_role": "software, script, process, exploit, or other executing entity",
+      "object_role": "program, script, command, code, or executable action being executed"
+    },
+    "connect to": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Network connection semantics and endpoint roles are sufficiently specific."
+    },
+    "inject into": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Definition clearly captures code/software injection into a process or executable."
+    },
+    "resolve": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "REPAIR",
+      "reason": "The original definition over-specialized resolution as domain-to-IP and assigned overly narrow roles; examples support broader network/name resolution.",
+      "definition": "Indicates a resolution or mapping relation involving a domain, hostname, network identifier, software sample, or network endpoint.",
+      "subject_role": "domain, hostname, software sample, or entity participating in resolution",
+      "object_role": "domain, hostname, IP address, network identifier, or network endpoint"
+    },
+    "have sha256 hash": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Definition and SHA256 value roles are precise."
+    },
+    "deploy": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "The broad definition is supported by heterogeneous deployment examples and does not require repair."
+    },
+    "infect": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Compromise/infection semantics and victim roles are clear."
+    },
+    "store": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "REPAIR",
+      "reason": "The original object role only described storage locations, while evidence also contains stored files, data, credentials, and hash material.",
+      "definition": "Indicates a storage relation in which data, files, values, credentials, or other content are kept by an entity or at a storage location.",
+      "subject_role": "software, process, system, data, file, or entity participating in storage",
+      "object_role": "stored content, value, file, data, credential, or storage location"
+    },
+    "similar to": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Similarity semantics are appropriately generic and suitable for this stage."
+    },
+    "hq": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Headquarters relation and organization/location roles are clear."
+    },
+    "control": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Command/operational control semantics are sufficiently specific."
+    },
+    "inject": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Injection semantics and process target role are clear."
+    },
+    "reference": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Reference/mention semantics are adequate for downstream comparison."
+    },
+    "obtain from": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "REPAIR",
+      "reason": "The original definition treated the subject only as the acquiring agent; evidence also contains artifacts/data obtained from a source. The source role is the stable semantic component.",
+      "definition": "Indicates a source relation in which the subject, or material associated with it, is obtained, acquired, or retrieved from the object source or origin.",
+      "subject_role": "obtaining entity, obtained artifact, data, or information",
+      "object_role": "source entity, server, website, subscriber group, or origin"
+    },
+    "return": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "No clear issue was identified in the sampled definition; left unchanged."
+    },
+    "provide for": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Definition remains somewhat broad but expresses a stable provision/beneficiary relation; left unchanged."
+    },
+    "see": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "BLOCK_SELF_CANONICAL",
+      "reason": "Evidence is dominated by tabular co-occurrence and a cross-reference; a stable semantic relation is not supported. Block fusion to avoid over-merge."
+    },
+    "conduct against": {
+      "review_source": "MANUAL_SAMPLE20+AUTO_VAGUE12",
+      "decision": "REPAIR",
+      "reason": "Definition is sound, but the original object role is semantically incorrect; the object is the target of the operation.",
+      "definition": "Indicates that an actor, group, or organization carries out actions or operations directed against the object target.",
+      "subject_role": "actor, group, or organization conducting the operation",
+      "object_role": "target entity, organization, country, community, or group"
+    },
+    "decode": {
+      "review_source": "MANUAL_SAMPLE20",
+      "decision": "PASS_REVIEWED",
+      "reason": "Decoding semantics and encoded-data object role are clear."
+    },
+    "conduct": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "PASS_REVIEWED",
+      "reason": "Although source sentences are not uniformly explicit, the generated definition captures stable operational-action semantics; no repair applied."
+    },
+    "have value": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "PASS_REVIEWED",
+      "reason": "The relation is intrinsically generic; the definition preserves value/property semantics without inventing a narrower meaning."
+    },
+    "from": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "BLOCK_SELF_CANONICAL",
+      "reason": "Bare preposition with heterogeneous examples; no stable relation semantics. Block fusion to avoid over-merge."
+    },
+    "contact": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "PASS_REVIEWED",
+      "reason": "Communication/contact semantics and target roles are sufficiently stable."
+    },
+    "communicate to": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "PASS_REVIEWED",
+      "reason": "Evidence consistently supports network communication toward C2/network endpoints."
+    },
+    "derive from": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "REPAIR",
+      "reason": "The original definition reversed source/derived roles. In X is derived from Y, X is the derived subject and Y is the source object.",
+      "definition": "Indicates that the subject originates, is obtained, or is conceptually derived from the object source or origin.",
+      "subject_role": "derived entity, data, artifact, or concept",
+      "object_role": "source entity, system, artifact, concept, or origin"
+    },
+    "come from": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "PASS_REVIEWED",
+      "reason": "Origin/source semantics are sufficiently stable; left unchanged."
+    },
+    "breach": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "PASS_REVIEWED",
+      "reason": "Unauthorized access/infiltration semantics and target roles are clear."
+    },
+    "use to with": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "BLOCK_SELF_CANONICAL",
+      "reason": "Malformed/composite normalized key with heterogeneous examples spanning communication, infection, and compromise. Block fusion to avoid over-generalization."
+    },
+    "have attribute": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "PASS_REVIEWED",
+      "reason": "Generic attribute/property relation is semantically coherent and appropriately broad."
+    },
+    "name as": {
+      "review_source": "AUTO_VAGUE12",
+      "decision": "PASS_REVIEWED",
+      "reason": "Naming/designation semantics and roles are clear."
+    }
+  }
+}
