@@ -1,0 +1,21 @@
+{
+  "protocol_version": "week4b-v2-step5",
+  "patch_version": "week4b-v2-step5-v1-20261117",
+  "paths": {
+    "predicate_normalized": "outputs/week4/week4b/week4b-v2-step0-1/predicate_normalized.csv",
+    "canonical_register": "outputs/week4/week4b/week4b-v2-step4-qa/canonical_register_v2_validated.csv",
+    "raw_to_canonical": "outputs/week4/week4b/week4b-v2-step4-qa/raw_to_canonical_v2_validated.csv",
+    "output_dir": "outputs/week4/week4b/week4b-v2-step5"
+  },
+  "coverage_thresholds": [
+    0.8,
+    0.9
+  ],
+  "expected": {
+    "total_assertions": 32079,
+    "raw_mapping_rows": 12690,
+    "raw_predicates": 12690,
+    "normalized_keys": 5916,
+    "canonical_rows": 5770
+  }
+}

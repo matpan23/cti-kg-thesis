@@ -1,0 +1,126 @@
+{
+  "protocol_version": "week4b-v2-step5",
+  "patch_version": "week4b-v2-step5-v1-20261117",
+  "complete": true,
+  "universe": {
+    "total_assertions": 32079,
+    "raw_predicates": 12690,
+    "normalized_keys": 5916,
+    "canonical_ids": 5770,
+    "canonical_scopes": {
+      "HEAD_BLOCKED_SELF_CANONICAL": 3,
+      "HEAD_MERGE_ELIGIBLE": 232,
+      "HEAD_QA_SELF_CANONICAL": 19,
+      "TAIL_SELF_CANONICAL": 5516
+    }
+  },
+  "levels": {
+    "normalization_only": {
+      "level": "normalization_only",
+      "input_distinct_units": 12690,
+      "output_distinct_units": 5916,
+      "compression_ratio": 2.145030426,
+      "distinct_reduction": 6774,
+      "distinct_reduction_pct": 53.380615,
+      "shared_member_unit": "raw_predicates_per_normalized_key",
+      "shared_units_min_2_members": 1747,
+      "assertions_on_shared_units": 24956,
+      "assertion_share_on_shared_units": 0.777954425,
+      "assertion_share_on_shared_units_pct": 77.795443,
+      "cover_80_pct": {
+        "n_units": 1232,
+        "cumulative_assertions": 25665,
+        "cumulative_share": 0.800056111
+      },
+      "cover_90_pct": {
+        "n_units": 2709,
+        "cumulative_assertions": 28872,
+        "cumulative_share": 0.900028056
+      }
+    },
+    "canonicalization_increment": {
+      "level": "canonicalization_increment",
+      "input_distinct_units": 5916,
+      "output_distinct_units": 5770,
+      "compression_ratio": 1.025303293,
+      "distinct_reduction": 146,
+      "distinct_reduction_pct": 2.467884,
+      "shared_member_unit": "normalized_keys_per_canonical_id",
+      "shared_units_min_2_members": 79,
+      "assertions_on_shared_units": 15398,
+      "assertion_share_on_shared_units": 0.480002494,
+      "assertion_share_on_shared_units_pct": 48.000249,
+      "cover_80_pct": {
+        "n_units": 1086,
+        "cumulative_assertions": 25665,
+        "cumulative_share": 0.800056111
+      },
+      "cover_90_pct": {
+        "n_units": 2563,
+        "cumulative_assertions": 28872,
+        "cumulative_share": 0.900028056
+      }
+    },
+    "total_raw_to_canonical": {
+      "level": "total_raw_to_canonical",
+      "input_distinct_units": 12690,
+      "output_distinct_units": 5770,
+      "compression_ratio": 2.199306759,
+      "distinct_reduction": 6920,
+      "distinct_reduction_pct": 54.531127,
+      "shared_member_unit": "raw_predicates_per_canonical_id",
+      "shared_units_min_2_members": 1627,
+      "assertions_on_shared_units": 25678,
+      "assertion_share_on_shared_units": 0.800461361,
+      "assertion_share_on_shared_units_pct": 80.046136,
+      "cover_80_pct": {
+        "n_units": 1086,
+        "cumulative_assertions": 25665,
+        "cumulative_share": 0.800056111
+      },
+      "cover_90_pct": {
+        "n_units": 2563,
+        "cumulative_assertions": 28872,
+        "cumulative_share": 0.900028056
+      }
+    }
+  },
+  "raw_baseline_distribution": {
+    "cover_80_pct": {
+      "n_units": 6275,
+      "cumulative_assertions": 25664,
+      "cumulative_share": 0.800024938
+    },
+    "cover_90_pct": {
+      "n_units": 9483,
+      "cumulative_assertions": 28872,
+      "cumulative_share": 0.900028056
+    }
+  },
+  "quality_checks": {
+    "raw_mapping_rows": 12690,
+    "canonical_register_rows": 5770,
+    "predicate_raw_universe_exact_match": true,
+    "assertion_counts_exact_match": true,
+    "all_mapping_canonical_ids_exist": true,
+    "register_mapping_assertion_totals_exact_match": true,
+    "canonical_identity_field": "canonical_id",
+    "duplicate_canonical_names": {
+      "decrypts": [
+        "C0078",
+        "T_77bd1b53755b"
+      ],
+      "maintains": [
+        "C0157",
+        "T_261a0ce7aa22"
+      ]
+    }
+  },
+  "definitions": {
+    "compression_ratio": "input distinct units / output distinct units",
+    "normalization_shared": "normalized key has >=2 distinct raw predicates",
+    "canonicalization_shared": "canonical ID has >=2 distinct normalized keys",
+    "total_shared": "canonical ID has >=2 distinct raw predicates",
+    "coverage": "minimum number of units, sorted by assertion count descending, whose cumulative assertions reach the threshold"
+  }
+}
