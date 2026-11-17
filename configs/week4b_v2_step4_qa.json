@@ -1,0 +1,173 @@
+{
+  "protocol_version": "week4b-v2-step4-qa-v1",
+  "expected_step4_complete": true,
+  "expected_head_keys": 400,
+  "expected_original_head_canonicals": 235,
+  "expected_original_head_merges": 165,
+  "expected_original_blocked": 3,
+  "input_dir": "outputs/week4/week4b/week4b-v2-step4",
+  "definitions_validated": "outputs/week4/week4b/week4b-v2-step3-qa/definitions_validated.csv",
+  "output_dir": "outputs/week4/week4b/week4b-v2-step4-qa",
+  "decisions": [
+    {
+      "rank": 47,
+      "norm_key": "attack",
+      "expected_canonical_name": "targets",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "attacks",
+      "reason": "Attack is an explicit malicious action; targeting is an intention/direction relation. Related but not equivalent."
+    },
+    {
+      "rank": 66,
+      "norm_key": "store in",
+      "expected_canonical_name": "includes",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "stored_in",
+      "reason": "Storage/placement in a container or location is not equivalent to generic inclusion/containment."
+    },
+    {
+      "rank": 85,
+      "norm_key": "have",
+      "expected_canonical_name": "owns",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "has",
+      "reason": "Have is broader than legal or controlling ownership and must not be collapsed into owns."
+    },
+    {
+      "rank": 91,
+      "norm_key": "member of",
+      "expected_canonical_name": "affiliate_with",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "member_of",
+      "reason": "Membership is a specific organizational relation; affiliation is broader and does not imply membership."
+    },
+    {
+      "rank": 124,
+      "norm_key": "base on",
+      "expected_canonical_name": "variant_of",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "based_on",
+      "reason": "Being based on or derived from a foundation does not necessarily imply being a variant of it."
+    },
+    {
+      "rank": 126,
+      "norm_key": "control",
+      "expected_canonical_name": "operated_by",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "controls",
+      "reason": "Control expresses controller→controlled resource; operated_by is not safely equivalent and may invert semantic roles."
+    },
+    {
+      "rank": 145,
+      "norm_key": "publish",
+      "expected_canonical_name": "reveal_of",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "publishes",
+      "reason": "Publishing makes information publicly available; revealing/disclosing is related but not semantically identical."
+    },
+    {
+      "rank": 161,
+      "norm_key": "enable",
+      "expected_canonical_name": "supports",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "enables",
+      "reason": "Enable causes or allows functionality; support/facilitation is broader and does not entail activation."
+    },
+    {
+      "rank": 187,
+      "norm_key": "drop to",
+      "expected_canonical_name": "located_in",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "drops_to",
+      "reason": "Dropping/placing a file is an action with a destination; located_in is a static location relation."
+    },
+    {
+      "rank": 189,
+      "norm_key": "instal in",
+      "expected_canonical_name": "located_in",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "installed_in",
+      "reason": "Installation in a location is an installation/placement relation, not merely static location."
+    },
+    {
+      "rank": 198,
+      "norm_key": "identify by",
+      "expected_canonical_name": "discovers",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "identified_by",
+      "reason": "Identification/attribution to an identifying source is not equivalent to discovery."
+    },
+    {
+      "rank": 201,
+      "norm_key": "replace with",
+      "expected_canonical_name": "replaces",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "replace_with",
+      "reason": "The Step 3 roles describe entity-being-substituted→replacement; a generic replaces relation can use the opposite semantic orientation."
+    },
+    {
+      "rank": 241,
+      "norm_key": "usage",
+      "expected_canonical_name": "hosts",
+      "decision": "KEEP_MERGE",
+      "new_canonical_name": null,
+      "reason": "The validated definition explicitly models IP/network infrastructure hosting or operating a tool/payload, which is compatible with hosts."
+    },
+    {
+      "rank": 258,
+      "norm_key": "report",
+      "expected_canonical_name": "provide_to",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "reports",
+      "reason": "Reporting is a communication/reporting act and should not be generalized to arbitrary provision."
+    },
+    {
+      "rank": 274,
+      "norm_key": "find",
+      "expected_canonical_name": "observes",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "finds",
+      "reason": "Finding/discovering an item is not equivalent to observing it."
+    },
+    {
+      "rank": 307,
+      "norm_key": "work at",
+      "expected_canonical_name": "affiliate_with",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "works_at",
+      "reason": "Employment/workplace relation is more specific than generic affiliation."
+    },
+    {
+      "rank": 332,
+      "norm_key": "check for",
+      "expected_canonical_name": "discovers",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "checks_for",
+      "reason": "Checking/searching for an item does not entail successful discovery."
+    },
+    {
+      "rank": 345,
+      "norm_key": "phishe",
+      "expected_canonical_name": "targets",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "phishes",
+      "reason": "Phishing is a specific attack technique/action; it is not equivalent to generic targeting."
+    },
+    {
+      "rank": 380,
+      "norm_key": "decode",
+      "expected_canonical_name": "decrypts",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "decodes",
+      "reason": "Decoding includes Base64 and other encodings; decryption is only a subset and is not equivalent."
+    },
+    {
+      "rank": 398,
+      "norm_key": "read",
+      "expected_canonical_name": "retrieves_from",
+      "decision": "SPLIT_SELF_CANONICAL",
+      "new_canonical_name": "reads",
+      "reason": "Reading/accessing data does not necessarily imply a retrieval-from relation."
+    }
+  ]
+}
