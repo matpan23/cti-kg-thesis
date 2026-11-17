@@ -1,0 +1,31 @@
+{
+  "protocol_version": "week5-baselines-v2",
+  "patch_version": "week5-baselines-v2-v1-20261117",
+  "fairness_contract": {
+    "same_report_manifest": true,
+    "same_chunking": {
+      "algorithm": "fixed-size characters, approximate word boundaries",
+      "chunk_size_chars": 4000,
+      "chunk_overlap_chars": 200
+    },
+    "same_azure_chat_deployment": "AZURE_OPENAI_CHAT_DEPLOYMENT",
+    "gold_blind_conversion": true,
+    "same_week5_v2_scorer": true,
+    "same_predicate_map": true
+  },
+  "neo4j_graphrag": {
+    "schema": "FREE",
+    "perform_entity_resolution": false,
+    "package_version": "1.24.0",
+    "requires_scratch_neo4j": true
+  },
+  "llamaindex": {
+    "extractor": "DynamicLLMPathExtractor",
+    "allowed_entity_types": null,
+    "allowed_relation_types": null,
+    "max_triplets_per_chunk": 20,
+    "embed_kg_nodes": false,
+    "core_version": "0.14.25",
+    "azure_llm_version": "0.6.0"
+  }
+}
