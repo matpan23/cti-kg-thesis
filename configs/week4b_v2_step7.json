@@ -1,0 +1,30 @@
+{
+  "protocol_version": "week4b-v2-step7",
+  "patch_version": "week4b-v2-step7-v1-20261117",
+  "thresholds": {
+    "cohens_kappa": 0.7,
+    "fusion_precision": 0.85,
+    "fusion_precision_ci": {
+      "level": 0.95,
+      "method": "Wilson score interval"
+    },
+    "missed_fusion_rate": null
+  },
+  "paths": {
+    "annotator_A_completed": "outputs/week4/week4b/week4b-v2-step7/annotator_A_completed.csv",
+    "annotator_B_completed": "outputs/week4/week4b/week4b-v2-step7/annotator_B_completed.csv",
+    "agreement_dir": "outputs/week4/week4b/week4b-v2-step7/agreement",
+    "private_key": "outputs/week4/week4b/week4b-v2-step6/private/step6_system_key_PRIVATE.csv",
+    "final_dir": "outputs/week4/week4b/week4b-v2-step7/final"
+  },
+  "rules": {
+    "labels": [
+      "SAME",
+      "DIFFERENT"
+    ],
+    "arbitrate_only_disagreements": true,
+    "arbitrate_only_after_kappa": true,
+    "open_private_key_only_after_arbitration": true,
+    "rerun_step4_if_precision_below_threshold": "once, only canonical clusters with validated fusion errors"
+  }
+}
