@@ -139,3 +139,78 @@ outputs/week4/week4a/annotations/week4-relation-semantics-review-132-v1_2/
 outputs/week4/week4a/gold_set_selection_v1/
 outputs/week4/week4a/preflight/
 outputs/week4/week4a/week4-v1_2-relation-r1-coordinator/
+
+# ============================================================
+# Thesis local working artifacts - Week 4
+# ============================================================
+
+# Temporary root files
+/README_ENDPOINT_DIAGNOSTIC.md
+/README_UPSTREAM_ENDPOINT_DIAGNOSTIC.md
+/annotation_pairs.csv
+/struttura_cartelle.txt
+/week4b_v2_step4_targeted_repair_package/
+
+# Week4A - annotator working material
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/reviews/
+
+# Week4A - R1 local packages / coordinator / raw reviews
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/A/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/B/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/arbitration/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/coordinator/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/packages/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/results/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/result/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/results/
+
+# Week4A - repair workspaces
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/week4a_L1_R1_REPAIR60_*/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/week4a_L3_R1_REPAIR60_*/
+
+# Week4A - detailed local freeze material
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/final/*/accepted_mentions/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/final/*/audit/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/final_presence_gold/audit/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/final_presence_gold/src/
+/outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/*/final_presence_gold/gold/G*_R1_FINAL_PRESENCE_GOLD.json
+
+# Week4B - detailed endpoint export
+/outputs/week4/week4b/week4b-v2-endpoint-bridge-v1/assertion_endpoints_frozen.csv
+
+# Week4B - intermediate experimental outputs
+/outputs/week4/week4b/week4b-v2-postrepair-eval/
+/outputs/week4/week4b/week4b-v2-step0-1/
+/outputs/week4/week4b/week4b-v2-step3-qa/
+/outputs/week4/week4b/week4b-v2-step3/
+/outputs/week4/week4b/week4b-v2-step4-repair/
+/outputs/week4/week4b/week4b-v2-step4/
+/outputs/week4/week4b/week4b-v2-step5-postrepair/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-agreement/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-sample/
+/outputs/week4/week4b/week4b-v2-step7/
+
+# CAL2 local annotator/private material
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/calibration/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/calibration2-prep/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/calibration2/*.zip
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/calibration2/annotator_*_CAL2.csv
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/calibration2/CAL2_expected_key_FROZEN.csv
+
+# Original V2 evaluation workspace
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation/
+
+# Evaluation V2.1 local working/private material
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/README.md
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/arbitration/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/coordinator_backup/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/packages/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/private/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/results/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/reviews/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/final/audit/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/final/gold/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/final/private/
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/evaluation_v2_1/final/reviews/
+
+/outputs/week4/week4b/week4b-v2-step7-deterministic-v2/sampling_audit.json
