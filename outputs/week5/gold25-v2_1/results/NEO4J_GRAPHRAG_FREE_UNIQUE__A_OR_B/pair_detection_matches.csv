@@ -1,0 +1,95 @@
+﻿gold_id,prediction_id,report_id,prediction_subject,prediction_predicate,prediction_object,gold_status,orientation,subject_overlap,object_overlap,endpoint_overlap_total,endpoint_iou_sum,predicate_match,predicate_strength,gold_predicate,gold_alt_source,gold_subject,gold_object
+G18::G18-RC0138,BR-ffa8994def7f6325,PZ:a38891fc-d799-4f34-a647-40b0978ee880,CRYPTSP.dll,loaded by,CamScanner 06-12-2024 15.29.pdf.exe,ASSERTED,REVERSED,35,11,46,2.0,IGNORED,0,loads,A,CamScanner 06-12-2024 15.29.pdf.exe,CRYPTSP.dll
+G14::G14-RC0073,BR-1d19e8f76d8b64d4,CM:70d471e53434b7806e3986a2ee97f6d6790b4673,Georgia Institute of Technology,located in,United States,ASSERTED,DIRECT,31,13,44,2.0,IGNORED,0,is located in,A,Georgia Institute of Technology,United States
+G03::G03-RC0005,BR-5c415385051b8bfc,CM:0e7109f06710132f6e6db736a9628fd394412204,Chinese Ministry of State Security,located in,Guangzhou,ASSERTED,DIRECT,34,9,43,2.0,IGNORED,0,has entities in,A,"Chinese
+Ministry of State Security",Guangzhou
+G12::G12-RC0078,BR-232c65161746131b,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,Empire PowerDump,targets,Security Account Manager (SAM),ASSERTED,DIRECT,16,24,40,1.8,IGNORED,0,was used to dump credentials from,A,Empire PowerDump,"Security Account
+Manager"
+G03::G03-RC0090,BR-ea53e2166b0dd041,CM:0e7109f06710132f6e6db736a9628fd394412204,WU Shizhong,director of,MSS Technology/13th Bureau,ASSERTED,DIRECT,11,26,37,2.0,IGNORED,0,was director of,A,WU Shizhong,MSS Technology/13th Bureau
+G12::G12-RC0171,BR-2fdc18407678be44,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,lsadump::lsa /inject,retrieves credentials from,Security Account Manager (SAM) database,ASSERTED,DIRECT,12,24,36,1.215385,IGNORED,0,requests the LSA Server to retrieve credentials from,FINAL,lsadump::lsa,Security Account Manager
+G10::G10-RC0191,BR-edd709c0ffada1d5,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,Cobalt Strike BEACON,hosted by,Noyan Abr Arvan,ASSERTED,DIRECT,20,15,35,2.0,IGNORED,0,is observed on an IP hosted by,FINAL,Cobalt Strike BEACON,Noyan Abr Arvan
+G16::G16-RC2437,BR-7895cb58dd1040d6,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Ivanti Connect Secure,targets,CVE-2023-46805,ASSERTED,DIRECT,21,14,35,2.0,IGNORED,0,is targeted via,A,Ivanti Connect Secure,CVE-2023-46805
+G16::G16-RC2438,BR-15bd9d343310353a,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Ivanti Connect Secure,targets,CVE-2024-21887,ASSERTED,DIRECT,21,14,35,2.0,IGNORED,0,is targeted via,A,Ivanti Connect Secure,CVE-2024-21887
+G01::G01-RC0052,BR-10ceed950c6ce142,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a,RYUK ransomware group,also known as,WIZARD SPIDER,ASSERTED,DIRECT,21,13,34,2.0,IGNORED,0,is also known as,A,RYUK ransomware group,WIZARD SPIDER
+G12::G12-RC0084,BR-494f7b3b780986db,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,McOds.exe,copies,McAfee on-demand scanner,ASSERTED,DIRECT,9,24,33,2.0,IGNORED,0,is a copy of,A,McOds.exe,McAfee on-demand scanner
+G13::G13-RC0032,BR-77ffd8df250ff99c,CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c,MapViewOfFileEx,calls,NtMapViewOfSection,ASSERTED,REVERSED,18,15,33,2.0,IGNORED,0,is invoked by the layer below,A,NtMapViewOfSection,MapViewOfFileEx
+G08::G08-RC2632,BR-bdabaa1684732304,CM:b9edbab15b408d13e9e0847827122b76a311b016,Alert at Think Tank,alerted by,CrowdStrike OverWatch,ASSERTED,REVERSED,22,10,32,1.526316,IGNORED,0,raised an alert at,A,"CrowdStrike 
+OverWatch",Think Tank
+G10::G10-RC0408,BR-9f15b26e3877366a,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,CVE-2026-28318,has vulnerability,SolarWinds Serv-U,ASSERTED,REVERSED,17,14,31,2.0,IGNORED,0,is affected by,A,SolarWinds Serv-U,CVE-2026-28318
+G16::G16-RC0506,BR-66dd8242af0542b6,PZ:132894b0-1d2e-4d30-a156-611bceb17832,CredentialsConfig.lnk,masquerades as,N-able RMM agent,ASSERTED,DIRECT,21,10,31,1.625,IGNORED,0,mimics,A,CredentialsConfig.lnk,N-able RMM
+G16::G16-RC2879,BR-d57253e0acd3335f,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Fortinet FortiOS,affects,CVE-2022-42475,ASSERTED,DIRECT,16,14,30,2.0,IGNORED,0,has advisories covering,A,Fortinet FortiOS,CVE-2022-42475
+G16::G16-RC2886,BR-d2b6542361d6e3c9,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Fortinet FortiOS,affects,CVE-2023-27997,ASSERTED,DIRECT,16,14,30,2.0,IGNORED,0,has advisories covering,A,Fortinet FortiOS,CVE-2023-27997
+G16::G16-RC2892,BR-102d30e054b28c95,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Fortinet FortiOS,affects,CVE-2024-21762,ASSERTED,DIRECT,16,14,30,2.0,IGNORED,0,has advisories covering,A,Fortinet FortiOS,CVE-2024-21762
+G22::G22-RC0029,BR-d676c508d7202c6f,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,hardhat-deploy-utils,ASSERTED,DIRECT,9,20,29,2.0,IGNORED,0,published,A,ethcompat,hardhat-deploy-utils
+G22::G22-RC0223,BR-a6ba99a2cd544d73,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,hardhat-deploy-utils,ASSERTED,DIRECT,9,20,29,2.0,IGNORED,0,published,A,ethcompat,hardhat-deploy-utils
+G16::G16-RC0503,BR-24674d1c8f1acdf4,PZ:132894b0-1d2e-4d30-a156-611bceb17832,ApplianceConfig.lnk,masquerades as,N-able RMM agent,ASSERTED,DIRECT,19,10,29,1.625,IGNORED,0,mimics,A,ApplianceConfig.lnk,N-able RMM
+G03::G03-RC0186,BR-86a2c69e31e0c7c7,CM:0e7109f06710132f6e6db736a9628fd394412204,cpyy,associated with,People’s Liberation Army,ASSERTED,DIRECT,4,24,28,2.0,IGNORED,0,is affiliated with,A,cpyy,People’s Liberation Army
+G12::G12-RC0173,BR-0c3aef12c4eda382,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,lsadump::lsa /inject,retrieves credentials from,Active Directory (AD),ASSERTED,DIRECT,12,16,28,1.361905,IGNORED,0,requests the LSA Server to retrieve credentials from,FINAL,lsadump::lsa,"Active
+Directory"
+G16::G16-RC0550,BR-83528a5f9a1c3d54,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Chrome credential-store collection,has database,Login Data For Account SQLite,ASSERTED,REVERSED,22,6,28,0.935091,IGNORED,0,is credential-store database of,A,Login Data For Account,Chrome
+G10::G10-RC0204,BR-d474f456ef19ab5b,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,Pioneer Kitten,targets,Manufacturing,HEDGED,DIRECT,14,13,27,2.0,IGNORED,0,targets,A,Pioneer Kitten,manufacturing
+G22::G22-RC0030,BR-d4f13d4fe2fcc834,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,web3-deploy-helper,ASSERTED,DIRECT,9,18,27,2.0,IGNORED,0,published,A,ethcompat,web3-deploy-helper
+G22::G22-RC0033,BR-5f8866168fe7e55f,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,ethereum-dev-utils,ASSERTED,DIRECT,9,18,27,2.0,IGNORED,0,published,A,ethcompat,ethereum-dev-utils
+G22::G22-RC0224,BR-0860f574df1d653f,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,web3-deploy-helper,ASSERTED,DIRECT,9,18,27,2.0,IGNORED,0,published,A,ethcompat,web3-deploy-helper
+G22::G22-RC0227,BR-5fcaa10261f90f11,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,ethereum-dev-utils,ASSERTED,DIRECT,9,18,27,2.0,IGNORED,0,published,A,ethcompat,ethereum-dev-utils
+G16::G16-RC0650,BR-d07ba99fd1cd195a,PZ:132894b0-1d2e-4d30-a156-611bceb17832,SAP RFC_REMOTE_FILE,reads,/etc/shadow,ASSERTED,DIRECT,15,11,26,1.789474,IGNORED,0,reads,A,RFC_REMOTE_FILE,/etc/shadow
+G16::G16-RC0663,BR-67efe8cfc2238f81,PZ:132894b0-1d2e-4d30-a156-611bceb17832,SAP RFC_REMOTE_FILE,reads,/etc/passwd,ASSERTED,DIRECT,15,11,26,1.789474,IGNORED,0,reads,A,RFC_REMOTE_FILE,/etc/passwd
+G16::G16-RC0508,BR-58fa672eeb9ebff5,PZ:132894b0-1d2e-4d30-a156-611bceb17832,ServerConfig.lnk,masquerades as,N-able RMM agent,ASSERTED,DIRECT,16,10,26,1.625,IGNORED,0,mimics,A,ServerConfig.lnk,N-able RMM
+G01::G01-RC0050,BR-7b6ce1c0247559b7,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a,RYUK ransomware group,also known as,FIN6,ASSERTED,DIRECT,21,4,25,2.0,IGNORED,0,is also known as,A,RYUK ransomware group,FIN6
+G20::G20-RC0212,BR-78d68c824b0c51b7,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,AutoCAD242.exe,renamed copy of,Toolbox.exe,ASSERTED,DIRECT,14,11,25,2.0,IGNORED,0,is a renamed,A,AutoCAD242.exe,Toolbox.exe
+G22::G22-RC0209,BR-b3d39aa00b7a917a,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,shouldRunPayload(),uses,YouTube,ASSERTED,DIRECT,18,7,25,2.0,IGNORED,0,retrieves content from,A,shouldRunPayload(),YouTube
+G04::G04-RC0019,BR-9e06df1e331cb5bd,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Temp.Conimes,has alias,Goblin Panda,ASSERTED,DIRECT,12,12,24,2.0,IGNORED,0,is also known as,A,Temp.Conimes,Goblin Panda
+G04::G04-RC0025,BR-55ab1d00501d604c,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Temp.Trident,has alias,Dagger Panda,ASSERTED,DIRECT,12,12,24,2.0,IGNORED,0,is also known as,A,Temp.Trident,Dagger Panda
+G05::G05-RC0272,BR-a10615abf0355a7d,CM:16809dc5ccb7ad44158fdfaba10439aa3fdef9f6,Dragonfly 2.0,also known as,Berserk Bear,ASSERTED,DIRECT,12,12,24,2.0,IGNORED,0,is also known as,A,Dragonﬂy 2.0,Berserk Bear
+G10::G10-RC0203,BR-a3dd6d7a92ee62f3,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,Pioneer Kitten,targets,Healthcare,HEDGED,DIRECT,14,10,24,2.0,IGNORED,0,targets,A,Pioneer Kitten,healthcare
+G21::G21-RC0072,BR-b808662d7afc7520,PZ:e79829ca-f26a-4df5-9a1f-614a42498147,Extension.SubRoutine,invokes method,Run2,ASSERTED,DIRECT,20,4,24,2.0,IGNORED,0,has method,A,Extension.SubRoutine,Run2
+G04::G04-RC0022,BR-824665ecf3457358,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Temp.Periscope,has alias,Leviathan,ASSERTED,DIRECT,14,9,23,2.0,IGNORED,0,is also known as,A,Temp.Periscope,Leviathan
+G10::G10-RC0401,BR-f76bd161adedfbf1,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,CVE-2026-7473,has vulnerability,Arista EOS,HEDGED,REVERSED,10,13,23,2.0,IGNORED,0,is potentially exposed to,A,Arista EOS,CVE-2026-7473
+G16::G16-RC2427,BR-782a9f6d695ec4a6,PZ:132894b0-1d2e-4d30-a156-611bceb17832,FortiGate SSL-VPN,targets,CVE-2022-42475,ASSERTED,DIRECT,9,14,23,1.529412,IGNORED,0,is targeted via,A,FortiGate,CVE-2022-42475
+G16::G16-RC2428,BR-24faa7f99ce04133,PZ:132894b0-1d2e-4d30-a156-611bceb17832,FortiGate SSL-VPN,targets,CVE-2023-27997,ASSERTED,DIRECT,9,14,23,1.529412,IGNORED,0,is targeted via,A,FortiGate,CVE-2023-27997
+G16::G16-RC2429,BR-82d068056b0bc212,PZ:132894b0-1d2e-4d30-a156-611bceb17832,FortiGate SSL-VPN,targets,CVE-2024-21762,ASSERTED,DIRECT,9,14,23,1.529412,IGNORED,0,is targeted via,A,FortiGate,CVE-2024-21762
+G04::G04-RC0015,BR-bce96f4e95ddeb8a,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Temp.Tick,has alias,BRONZE BUTLER,ASSERTED,DIRECT,9,13,22,2.0,IGNORED,0,is also known as,A,Temp.Tick,BRONZE BUTLER
+G04::G04-RC0016,BR-508dd701b3d23db3,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Temp.Tick,has alias,RedBaldKnight,ASSERTED,DIRECT,9,13,22,2.0,IGNORED,0,is also known as,A,Temp.Tick,RedBaldKnight
+G16::G16-RC2469,BR-79f2fc1b01debebb,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Zerologon,tests,CVE-2020-1472,ASSERTED,DIRECT,9,13,22,2.0,IGNORED,0,corresponds to,A,Zerologon,CVE-2020-1472
+G20::G20-RC0210,BR-8ba4da4137301a24,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,Genuine.exe,renamed copy of,Toolbox.exe,ASSERTED,DIRECT,11,11,22,2.0,IGNORED,0,is a renamed,A,Genuine.exe,Toolbox.exe
+G20::G20-RC0214,BR-fd137c8075c6226d,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,Updater.exe,renamed copy of,Toolbox.exe,ASSERTED,DIRECT,11,11,22,2.0,IGNORED,0,is a renamed,A,Updater.exe,Toolbox.exe
+G22::G22-RC0031,BR-1437c0fd5a51649f,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,defi-sdk-core,ASSERTED,DIRECT,9,13,22,2.0,IGNORED,0,published,A,ethcompat,defi-sdk-core
+G22::G22-RC0032,BR-0338e0a8a858a5d6,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,ethers-compat,ASSERTED,DIRECT,9,13,22,2.0,IGNORED,0,published,A,ethcompat,ethers-compat
+G22::G22-RC0210,BR-95c74310579e58da,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,cmd.exe,executes,report_logs.bat,ASSERTED,DIRECT,7,15,22,2.0,IGNORED,0,executes,A,cmd.exe,report_logs.bat
+G22::G22-RC0225,BR-f08d33095356a105,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,defi-sdk-core,ASSERTED,DIRECT,9,13,22,2.0,IGNORED,0,published,A,ethcompat,defi-sdk-core
+G22::G22-RC0226,BR-9feafdd817595d70,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,ethcompat,published,ethers-compat,ASSERTED,DIRECT,9,13,22,2.0,IGNORED,0,published,A,ethcompat,ethers-compat
+G10::G10-RC0133,BR-541e7f8542ce1633,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,CyberAv3ngers,member of,IRGC-CEC,ASSERTED,DIRECT,13,8,21,2.0,IGNORED,0,is linked to,A,CyberAv3ngers,IRGC-CEC
+G12::G12-RC0072,BR-754578d1b04471ae,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,Word 2007,launches,rundll32.exe,ASSERTED,DIRECT,9,12,21,2.0,IGNORED,0,launched a malicious script using,A,Word 2007,rundll32.exe
+G14::G14-RC0115,BR-ea89ec8a7d1019bf,CM:70d471e53434b7806e3986a2ee97f6d6790b4673,autorun.exe,deploys,RPHost.dll,ASSERTED,DIRECT,11,10,21,2.0,IGNORED,0,deploys,A,autorun.exe,RPHost.dll
+G16::G16-RC0498,BR-7881e7538fb3835b,PZ:132894b0-1d2e-4d30-a156-611bceb17832,RCIVIL\maturano,uses tool,PsExec,ASSERTED,DIRECT,15,6,21,2.0,IGNORED,0,credentials used for lateral movement with,A,RCIVIL\maturano,PsExec
+G16::G16-RC2440,BR-7ce9cd0eb03a5fa3,PZ:132894b0-1d2e-4d30-a156-611bceb17832,GhostCat,exploits,CVE-2020-1938,ASSERTED,DIRECT,8,13,21,2.0,IGNORED,0,corresponds to,A,GhostCat,CVE-2020-1938
+G16::G16-RC0528,BR-5e2feff80e3d2bc2,PZ:132894b0-1d2e-4d30-a156-611bceb17832,ntlmrelayx.py,part of bundle,mini_imp/,ASSERTED,DIRECT,13,8,21,1.888889,IGNORED,0,is bundled in,A,ntlmrelayx.py,mini_imp
+G16::G16-RC2441,BR-395667cebcdc9704,PZ:132894b0-1d2e-4d30-a156-611bceb17832,GhostCat,exploits,Apache Tomcat AJP connectors,ASSERTED,REVERSED,13,8,21,1.464286,IGNORED,0,is exploited via,A,Apache Tomcat,GhostCat
+G16::G16-RC2911,BR-a737066022692797,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Apache Tomcat AJP connector,patched by,GhostCat patch,ASSERTED,DIRECT,13,8,21,1.05291,IGNORED,0,is named as the product remediated by the patch for,FINAL,Apache Tomcat,GhostCat
+G04::G04-RC0020,BR-387ebc4550061d51,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Temp.Conimes,has alias,Hellsing,ASSERTED,DIRECT,12,8,20,2.0,IGNORED,0,is also known as,A,Temp.Conimes,Hellsing
+G04::G04-RC0023,BR-6a0e4c150e9002b1,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Temp.Periscope,has alias,APT 40,ASSERTED,DIRECT,14,6,20,2.0,IGNORED,0,is also known as,A,Temp.Periscope,APT 40
+G10::G10-RC0201,BR-432149b2320cb8a1,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,Pioneer Kitten,uses chain,Citrix,HEDGED,DIRECT,14,6,20,2.0,IGNORED,0,uses exploit chains of,A,Pioneer Kitten,Citrix
+G10::G10-RC0205,BR-f37aee0bbd06e8ef,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,Pioneer Kitten,uses chain,Ivanti,HEDGED,DIRECT,14,6,20,2.0,IGNORED,0,uses exploit chains of,A,Pioneer Kitten,Ivanti
+G16::G16-RC0590,BR-19a035f38c46885d,PZ:132894b0-1d2e-4d30-a156-611bceb17832,ms17scan.rc,scans subnet,10.39.x.x,ASSERTED,DIRECT,11,9,20,2.0,IGNORED,0,scans,A,ms17scan.rc,10.39.x.x
+G10::G10-RC0411,BR-5e784e6991c4f076,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,Hitachi Energy,produces,RTU500 substation automation,ASSERTED,DIRECT,14,6,20,1.214286,IGNORED,0,makes,A,Hitachi Energy,RTU500
+G16::G16-RC2482,BR-ace73c80698f5ae6,PZ:132894b0-1d2e-4d30-a156-611bceb17832,EternalBlue MS17-010,targets,10.39.x.x subnets,ASSERTED,DIRECT,11,9,20,1.079412,IGNORED,0,is used against,A,EternalBlue,10.39.x.x
+G05::G05-RC0324,BR-b3d4d8a3efa3f690,CM:16809dc5ccb7ad44158fdfaba10439aa3fdef9f6,Cozy Bear,also known as,Hammertoss,ASSERTED,DIRECT,9,10,19,2.0,IGNORED,0,is also known as,A,Cozy Bear,Hammertoss
+G05::G05-RC0326,BR-f950b1c123b626f1,CM:16809dc5ccb7ad44158fdfaba10439aa3fdef9f6,Cozy Bear,also known as,MiniDionis,ASSERTED,DIRECT,9,10,19,2.0,IGNORED,0,is also known as,A,Cozy Bear,MiniDionis
+G12::G12-RC0101,BR-eead96b4e5b54b4a,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,rundll32.exe,downloaded,7za.exe,ASSERTED,DIRECT,12,7,19,2.0,IGNORED,0,downloaded,A,rundll32.exe,7za.exe
+G16::G16-RC2466,BR-bbe0a26a10b875fa,PZ:132894b0-1d2e-4d30-a156-611bceb17832,PwnKit,deploys,CVE-2021-4034,ASSERTED,DIRECT,6,13,19,2.0,IGNORED,0,corresponds to,A,PwnKit,CVE-2021-4034
+G04::G04-RC0026,BR-b11486416ba477cc,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Temp.Trident,has alias,IceFog,ASSERTED,DIRECT,12,6,18,2.0,IGNORED,0,is also known as,A,Temp.Trident,IceFog
+G05::G05-RC0321,BR-70b5b1c6cac65fe6,CM:16809dc5ccb7ad44158fdfaba10439aa3fdef9f6,Cozy Bear,also known as,The Dukes,ASSERTED,DIRECT,9,9,18,2.0,IGNORED,0,is also known as,A,Cozy Bear,The Dukes
+G16::G16-RC0526,BR-237fa7c31030f6d3,PZ:132894b0-1d2e-4d30-a156-611bceb17832,wmiexec.py,part of bundle,mini_imp/,ASSERTED,DIRECT,10,8,18,1.888889,IGNORED,0,is bundled in,A,wmiexec.py,mini_imp
+G05::G05-RC0322,BR-e06a00ae7472efc2,CM:16809dc5ccb7ad44158fdfaba10439aa3fdef9f6,Cozy Bear,also known as,CozyDuke,ASSERTED,DIRECT,9,8,17,2.0,IGNORED,0,is also known as,A,Cozy Bear,CozyDuke
+G16::G16-RC0529,BR-2e8e6fad4d2a1e69,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Impacket psexec.py,part of bundle,mini_imp/,ASSERTED,DIRECT,9,8,17,1.388889,IGNORED,0,is bundled in,A,psexec.py,mini_imp
+G16::G16-RC0549,BR-b0d98dd429e20ac5,PZ:132894b0-1d2e-4d30-a156-611bceb17832,Chrome credential-store collection,has database,Local State,ASSERTED,REVERSED,11,6,17,1.176471,IGNORED,0,is credential-store database of,A,Local State,Chrome
+G04::G04-RC0027,BR-6e52239a95b77966,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Tonto,has alias,Karma Panda,ASSERTED,DIRECT,5,11,16,2.0,IGNORED,0,is also known as,A,Tonto,Karma Panda
+G05::G05-RC0323,BR-8a83e0de18b1ef13,CM:16809dc5ccb7ad44158fdfaba10439aa3fdef9f6,Cozy Bear,also known as,YTTRIUM,ASSERTED,DIRECT,9,7,16,2.0,IGNORED,0,is also known as,A,Cozy Bear,YTTRIUM
+G09::G09-RC0025,BR-3e830df079121f59,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,Hades group,has ties with,APT28,HEDGED,DIRECT,11,5,16,2.0,IGNORED,0,has ties with,PILOT_FINAL,Hades group,APT28
+G11::G11-RC0073,BR-2e6af92ec3844cf2,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,RemoteExec,similar to,Psexec,ASSERTED,DIRECT,10,6,16,2.0,IGNORED,0,is similar to,PILOT_FINAL,RemoteExec,Psexec
+G16::G16-RC2509,BR-331a12d151e24d27,PZ:132894b0-1d2e-4d30-a156-611bceb17832,PostgreSQL,pipelines,Netcat,ASSERTED,DIRECT,10,6,16,2.0,IGNORED,0,is used in a pipeline that sends keys to,FINAL,PostgreSQL,Netcat
+G04::G04-RC0028,BR-67364ced09bfa01d,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Tonto,has alias,CactusPete,ASSERTED,DIRECT,5,10,15,2.0,IGNORED,0,is also known as,A,Tonto,CactusPete
+G04::G04-RC0029,BR-5bc91e97184b1d19,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,Tonto,has alias,LoneRanger,ASSERTED,DIRECT,5,10,15,2.0,IGNORED,0,is also known as,A,Tonto,LoneRanger
+G17::G17-RC0006,BR-dfbbbf5bfaaecdf4,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,psgfilter.dll,registers,3,ASSERTED,DIRECT,13,1,14,1.052632,IGNORED,0,is dropped into,A,psgfilter.dll,C:\Windows\System32
+G09::G09-RC0043,BR-703ca072374a965b,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,Sweed,associated with,Lokibot,ASSERTED,DIRECT,5,7,12,2.0,IGNORED,0,is associated with,PILOT_FINAL,Sweed,Lokibot
+G09::G09-RC0036,BR-c778806c497766a7,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,TA542,associated with,Emotet,ASSERTED,DIRECT,5,6,11,2.0,IGNORED,0,is associated with,PILOT_FINAL,TA542,Emotet

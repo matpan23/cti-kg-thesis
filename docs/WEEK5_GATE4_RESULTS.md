@@ -8,7 +8,7 @@ P / R / F1, official variant A_OR_B.
 |---|---|---|---|---|---|---|---|
 | v5.2 + R1 (frozen graph) | 872 | .305/.381/.339 | .482/.603/.535 | .167/.110/.132 | .045/.029/.035 | .126/.083/**.100** | .028/.018/.022 |
 | v5.2 + R1, dedup | 850 | = | = | .171/.109/.133 | .046/.029/.036 | .128/.082/**.100** | .028/.018/.022 |
-| v6.1 + occurrence split + R1, dedup | 1,201 | .472/.477/.474 | .631/.637/.634 | .239/.215/.227 | .089/.080/.084 | .181/.163/**.171** | .088/.080/.084 |
+| v6.1 + occurrence split + R1, dedup | 1,201 | .458/.491/.474 | .613/.657/.634 | .239/.215/.227 | .089/.080/.084 | .181/.163/**.171** | .088/.080/.084 |
 
 Sensitivity (Rel. Partial F1): v5.2 A_ONLY .088 · B_ONLY .093; v6.1 A_ONLY .158 · B_ONLY .157.
 
@@ -20,4 +20,4 @@ v6.1 endpoint diagnosis (`src/week5_gate4_endpoint_diagnosis.py`): of 1,201 rela
 universe (different evidence units).
 
 Token usage v6.1 Gold run: 1.12M prompt + 0.29M completion tokens (317 chunks).
-Decision on how to proceed after the Gate 4 failure: pending (relatore/ingegnere).
+Decision (engineer, 2026-11-24): Gate 4 reported as not passed, with diagnosis and improvement; no further extractor iterations; v6.1 frozen. Baseline and explanatory metrics: docs/WEEK5_GATE4_EXPLANATORY.md.

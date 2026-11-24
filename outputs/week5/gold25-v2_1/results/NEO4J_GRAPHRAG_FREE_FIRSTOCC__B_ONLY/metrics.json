@@ -1,0 +1,93 @@
+{
+  "version": "week5-evaluation-harness-v2_1",
+  "scope": "FULL_GOLD",
+  "system_name": "NEO4J_GRAPHRAG_FREE_FIRSTOCC",
+  "gold_variant": "B_ONLY",
+  "predicate_map": "/sessions/rcw-015wuhcypufsjafyuxutye3v/mnt/cti-kg-thesis-starter/outputs/week5/gold25-v2_1/predicate_map/raw_to_canonical_v2_1_extended.csv",
+  "counts": {
+    "reports": 25,
+    "gold_entities": 3783,
+    "pred_entities": 2232,
+    "gold_relation_units": 1332,
+    "gold_relation_alternatives": 1343,
+    "pred_relations": 2368,
+    "excluded_event_arguments": 0,
+    "relation_endpoint_failures": 286,
+    "predicates_missing_from_map": 0
+  },
+  "entity_exact": {
+    "status": "ASSESSED",
+    "gold": 3783,
+    "predictions": 2232,
+    "tp": 1003,
+    "fp": 1229,
+    "fn": 2780,
+    "precision": 0.449373,
+    "recall": 0.265133,
+    "f1": 0.3335
+  },
+  "entity_partial": {
+    "status": "ASSESSED",
+    "gold": 3783,
+    "predictions": 2232,
+    "tp": 1238,
+    "fp": 994,
+    "fn": 2545,
+    "precision": 0.554659,
+    "recall": 0.327254,
+    "f1": 0.411638
+  },
+  "pair_detection": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 2368,
+    "tp": 134,
+    "fp": 2234,
+    "fn": 1198,
+    "precision": 0.056588,
+    "recall": 0.100601,
+    "f1": 0.072432
+  },
+  "relation_exact": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 2368,
+    "tp": 48,
+    "fp": 2320,
+    "fn": 1284,
+    "precision": 0.02027,
+    "recall": 0.036036,
+    "f1": 0.025946
+  },
+  "relation_partial": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 2368,
+    "tp": 81,
+    "fp": 2287,
+    "fn": 1251,
+    "precision": 0.034206,
+    "recall": 0.060811,
+    "f1": 0.043784
+  },
+  "relation_strict": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 2368,
+    "tp": 30,
+    "fp": 2338,
+    "fn": 1302,
+    "precision": 0.012669,
+    "recall": 0.022523,
+    "f1": 0.016216
+  },
+  "gate4": {
+    "metric": "pooled_relation_partial_f1",
+    "threshold": 0.75,
+    "status": "NOT_ASSESSED_NOT_OFFICIAL_VARIANT"
+  },
+  "negation": {
+    "gold_negated_units": 4,
+    "partial_matches_on_negated": 0
+  }
+}

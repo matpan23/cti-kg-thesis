@@ -23,14 +23,16 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--chunk-overlap", type=int, default=200)
     p.add_argument("--run-id", default="week5-baseline-neo4j-free-v2")
     p.add_argument("--check-only", action="store_true")
+    p.add_argument("--export-only", action="store_true",
+                   help="Do not call the LLM: re-export relations already written by a previous run of the same run-id.")
     return p.parse_args()
 
 
 def preflight(args: argparse.Namespace) -> dict[str, Any]:
     manifest = load_manifest(args.manifest)
     env_names = [
-        "AZURE_OPENAI_ENDPOINT", "AZURE_OPENAI_API_KEY", "AZURE_OPENAI_API_VERSION",
-        "AZURE_OPENAI_CHAT_DEPLOYMENT", "AZURE_OPENAI_EMBEDDING_DEPLOYMENT",
+        "AZURE_OPENAI_ENDPOINT", "AZURE_OPENAI_API_KEY",
+        "AZURE_OPENAI_CHAT_DEPLOYMENT",
         "NEO4J_URI", "NEO4J_USERNAME", "NEO4J_PASSWORD",
     ]
     missing = required_env(env_names)
@@ -60,17 +62,14 @@ def _record_value(rec: Any, key: str, default: Any = None) -> Any:
 async def run_baseline(args: argparse.Namespace) -> None:
     # Lazy imports so --check-only/testing does not require baseline dependencies.
     import neo4j
-    from neo4j_graphrag.embeddings import AzureOpenAIEmbeddings
     from neo4j_graphrag.experimental.pipeline.kg_builder import SimpleKGPipeline
     from neo4j_graphrag.components.text_splitters.fixed_size_splitter import FixedSizeSplitter
-    from neo4j_graphrag.llm import AzureOpenAILLM
+    from neo4j_graphrag.llm import OpenAILLM
 
     manifest = load_manifest(args.manifest)
     endpoint = os.environ["AZURE_OPENAI_ENDPOINT"]
     api_key = os.environ["AZURE_OPENAI_API_KEY"]
-    api_version = os.environ["AZURE_OPENAI_API_VERSION"]
     chat_deployment = os.environ["AZURE_OPENAI_CHAT_DEPLOYMENT"]
-    embedding_deployment = os.environ["AZURE_OPENAI_EMBEDDING_DEPLOYMENT"]
     database = os.getenv("NEO4J_BASELINE_DATABASE") or os.getenv("NEO4J_DATABASE") or "neo4j"
 
     driver = neo4j.GraphDatabase.driver(
@@ -79,19 +78,25 @@ async def run_baseline(args: argparse.Namespace) -> None:
     )
     driver.verify_connectivity()
 
-    llm = AzureOpenAILLM(
+    # Same access path as the thesis extractor (src/week2_schemafree_extraction_v5_2.py):
+    # OpenAI-compatible Azure v1 endpoint, deployment name as model. The dated api-version
+    # route is rejected by this Azure AI Foundry resource ("API version not supported").
+    llm = OpenAILLM(
         model_name=chat_deployment,
-        azure_endpoint=endpoint,
-        api_version=api_version,
-        api_key=api_key,
         model_params={"temperature": 0},
-    )
-    embedder = AzureOpenAIEmbeddings(
-        model=embedding_deployment,
-        azure_endpoint=endpoint,
-        api_version=api_version,
+        base_url=f"{endpoint.rstrip('/')}/openai/v1/",
         api_key=api_key,
     )
+    # Chunk embeddings are only stored on Chunk nodes by SimpleKGPipeline; they play no role in
+    # entity/relation extraction or in Week 5 scoring. A constant local embedder avoids an extra
+    # Azure dependency (the thesis embedding deployment lives on a separate resource).
+    from neo4j_graphrag.embeddings.base import Embedder
+
+    class ConstantEmbedder(Embedder):
+        def embed_query(self, text: str) -> list[float]:
+            return [0.0] * 8
+
+    embedder = ConstantEmbedder()
     splitter = FixedSizeSplitter(
         chunk_size=args.chunk_size,
         chunk_overlap=args.chunk_overlap,
@@ -113,6 +118,16 @@ async def run_baseline(args: argparse.Namespace) -> None:
     failures = []
     report_stats = []
 
+    # Diagnostics of what the KG builder actually wrote (lexical-graph names differ across versions).
+    diag = {}
+    for q, k in (("MATCH (n:Document) RETURN count(n) AS n", "documents"), ("MATCH (n:Chunk) RETURN count(n) AS n", "chunks"),
+                 ("MATCH (n:__Entity__) RETURN count(n) AS n", "entities"),
+                 ("MATCH ()-[r]->() RETURN type(r) AS t, count(*) AS n ORDER BY n DESC", "relationship_types"),
+                 ("MATCH (d:Document) RETURN keys(d) AS k LIMIT 1", "document_keys")):
+        recs, _, _ = driver.execute_query(q, database_=database)
+        diag[k] = [dict(r) for r in recs]
+    print("NEO4J_DIAGNOSTICS", diag)
+
     try:
         for item in manifest:
             rid = item["report_id"]
@@ -120,7 +135,8 @@ async def run_baseline(args: argparse.Namespace) -> None:
             chunks = split_text_chars(text, args.chunk_size, args.chunk_overlap)
             chunk_by_index = {c.index: c for c in chunks}
 
-            await kg_builder.run_async(
+            if not args.export_only:
+              await kg_builder.run_async(
                 text=text,
                 file_path=item["path"],
                 document_metadata={
@@ -132,8 +148,8 @@ async def run_baseline(args: argparse.Namespace) -> None:
 
             cypher = """
             MATCH (s:__Entity__)-[r]->(o:__Entity__)
-            MATCH (s)-[:PART_OF_CHUNK]->(c:Chunk)<-[:PART_OF_CHUNK]-(o)
-            MATCH (c)-[:PART_OF_DOCUMENT]->(d:Document)
+            MATCH (s)-[:FROM_CHUNK|PART_OF_CHUNK]->(c:Chunk)<-[:FROM_CHUNK|PART_OF_CHUNK]-(o)
+            MATCH (c)-[:FROM_DOCUMENT|PART_OF_DOCUMENT]->(d:Document)
             WHERE d.report_id = $report_id
               AND d.baseline_run_id = $run_id
             RETURN DISTINCT
@@ -208,7 +224,7 @@ async def run_baseline(args: argparse.Namespace) -> None:
         "chunk_overlap_chars": args.chunk_overlap,
         "run_id": args.run_id,
         "chat_deployment": chat_deployment,
-        "embedding_deployment": embedding_deployment,
+        "embedding": "constant local embedder (chunk vectors unused for extraction/scoring)",
         "neo4j_database": database,
         "reports": len(manifest),
         "relations_exported": len(relation_rows),

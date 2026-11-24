@@ -1,0 +1,18 @@
+{
+  "protocol_version": "week5-baselines-v2",
+  "variant": "v2.1-extractor-component-writer-bypassed",
+  "system": "NEO4J_GRAPHRAG_FREE",
+  "component": "LLMEntityRelationExtractor(default ERExtractionTemplate, schema=GraphSchema(node_types=()), create_lexical_graph=False, on_error=IGNORE)",
+  "chunk_size_chars": 4000,
+  "chunk_overlap_chars": 200,
+  "chat_deployment": "cti-gpt41mini-standard",
+  "temperature": 0,
+  "reports": 25,
+  "relations_exported": 2368,
+  "entities_exported": 1525,
+  "localization_failures": 1741,
+  "versions": {
+    "neo4j-graphrag": "1.24.0",
+    "openai": "2.54.0"
+  }
+}

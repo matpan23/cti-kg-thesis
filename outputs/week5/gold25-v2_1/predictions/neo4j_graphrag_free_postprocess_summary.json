@@ -1,0 +1,14 @@
+{
+ "unique": {
+  "relations": 2368,
+  "entities": 1525,
+  "resolved_both": 637
+ },
+ "firstocc": {
+  "relations": 2368,
+  "entities": 2232,
+  "subject_first_occurrence": 1238,
+  "object_first_occurrence": 752,
+  "resolved_both": 1971
+ }
+}
