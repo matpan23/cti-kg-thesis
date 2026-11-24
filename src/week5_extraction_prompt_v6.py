@@ -1,4 +1,4 @@
-"""Week 5 — extraction prompt v6 (the single Gate-4 correction allowed by the plan).
+"""Week 5 — extraction prompt v6.1 (v6 = dev iteration 1, commit 4b95eb1; v6.1 = dev iteration 2) (the single Gate-4 correction allowed by the plan).
 
 Change vs v5.2 (diagnosis in docs/WEEK5_GATE4_V5_2_DIAGNOSIS.md): v5.2 linked many endpoints
 that are not entities under the Week 4 annotation guidelines (57% of predicted relations had
@@ -62,6 +62,15 @@ R5. Hedged statements ("believed to", "likely", "we assess") and explicit negati
 R6. If one pair supports several distinct explicit relations ("developed and deployed"), emit one
     entity_relation per relation.
 R7. Never connect an entity to a concept that failed the entity test; omit such relations.
+    Typical NON-entity endpoints to avoid unless the text gives a concrete name/identifier:
+    "C2 server", "IP address", "the domain", "zip archive", "payload script", "custom backdoors",
+    "organizations", "macros", "registry hive", "configuration file", "the dropper", "the binary".
+    Prefer the concrete named endpoint in the same sentence (e.g. the hash, file name, domain,
+    malware name) over a generic noun phrase.
+R8. Subject and object must be two DIFFERENT entity mentions. Never relate a mention to itself.
+R9. Do not turn document scaffolding into relations: titles, captions, table headers and
+    "File Info / Filename" style labels are not relation evidence by themselves; a row-local
+    relation in an IOC table is allowed only when the row explicitly states it.
 """
 
 SYSTEM_PROMPT_V6 = SYSTEM_PROMPT_V52 + ENTITY_RELATION_POLICY_V6
