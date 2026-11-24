@@ -1,0 +1,9 @@
+{
+ "nodes": 23330,
+ "candidate_pairs": 253907,
+ "embedding_deployment": "text-embedding-3-large",
+ "knn": 20,
+ "cos_min": 0.55,
+ "str_min": 80,
+ "seconds": 570
+}

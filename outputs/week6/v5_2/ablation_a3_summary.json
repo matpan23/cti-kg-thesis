@@ -1,0 +1,47 @@
+{
+ "STRING": {
+  "tau": null,
+  "cap_feasible": true,
+  "TEST_b3_f1": 0.6694,
+  "TEST_false_merge": 0.0003,
+  "TEST_cross_alias_recall": 0.0035,
+  "TEST_xreport_strict": 0.4211,
+  "TEST_trap_violations": 1
+ },
+ "ALIAS_TEXT": {
+  "tau": null,
+  "cap_feasible": true,
+  "TEST_b3_f1": 0.7196,
+  "TEST_false_merge": 0.22,
+  "TEST_cross_alias_recall": 0.1687,
+  "TEST_xreport_strict": 0.4421,
+  "TEST_trap_violations": 1
+ },
+ "EMB": {
+  "tau": 0.9,
+  "cap_feasible": true,
+  "TEST_b3_f1": 0.725,
+  "TEST_false_merge": 0.2153,
+  "TEST_cross_alias_recall": 0.1838,
+  "TEST_xreport_strict": 0.4421,
+  "TEST_trap_violations": 1
+ },
+ "EMB_GRAPH": {
+  "tau": 0.94,
+  "cap_feasible": false,
+  "TEST_b3_f1": 0.7251,
+  "TEST_false_merge": 0.2152,
+  "TEST_cross_alias_recall": 0.1839,
+  "TEST_xreport_strict": 0.4421,
+  "TEST_trap_violations": 1
+ },
+ "EMB_GRAPH_T": {
+  "tau": 0.94,
+  "cap_feasible": false,
+  "TEST_b3_f1": 0.7251,
+  "TEST_false_merge": 0.2152,
+  "TEST_cross_alias_recall": 0.1839,
+  "TEST_xreport_strict": 0.4421,
+  "TEST_trap_violations": 1
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "config": "STRING",
+ "tau_selected_on_DEV": null,
+ "dev_false_merge_cap": 0.0001,
+ "cap_feasible": true,
+ "BETA": 0.2,
+ "MAX_GAP": 3,
+ "DEV": {
+  "labeled_mentions": 2742,
+  "gold_clusters": 164,
+  "predicted_clusters_on_labeled": 408,
+  "pairwise": {
+   "precision": 0.9999,
+   "recall": 0.2553,
+   "f1": 0.4068
+  },
+  "false_merge_rate": 0.0001,
+  "missed_merge_rate": 0.7447,
+  "b3": {
+   "precision": 0.9993,
+   "recall": 0.4246,
+   "f1": 0.596
+  },
+  "muc": {
+   "precision": 0.9996,
+   "recall": 0.905,
+   "f1": 0.9499
+  },
+  "ceaf_e": {
+   "precision": 0.3549,
+   "recall": 0.883,
+   "f1": 0.5063
+  },
+  "ari": 0.3997,
+  "nmi": 0.8665,
+  "purity": 0.9993,
+  "cross_alias_recall": {
+   "pairs": 77160,
+   "merged": 1352,
+   "recall": 0.0175
+  },
+  "cross_report_linking": {
+   "clusters_multi_report": 93,
+   "strict_linked": 30,
+   "strict_rate": 0.3226,
+   "soft_pair_rate": 0.2261
+  },
+  "hard_negatives": {
+   "attested_trap_pairs": 4,
+   "violations": 1
+  }
+ },
+ "TEST": {
+  "labeled_mentions": 1822,
+  "gold_clusters": 157,
+  "predicted_clusters_on_labeled": 318,
+  "pairwise": {
+   "precision": 0.9997,
+   "recall": 0.2749,
+   "f1": 0.4312
+  },
+  "false_merge_rate": 0.0003,
+  "missed_merge_rate": 0.7251,
+  "b3": {
+   "precision": 0.9991,
+   "recall": 0.5033,
+   "f1": 0.6694
+  },
+  "muc": {
+   "precision": 0.9993,
+   "recall": 0.9027,
+   "f1": 0.9486
+  },
+  "ceaf_e": {
+   "precision": 0.4413,
+   "recall": 0.8938,
+   "f1": 0.5909
+  },
+  "ari": 0.4209,
+  "nmi": 0.8849,
+  "purity": 0.9995,
+  "cross_alias_recall": {
+   "pairs": 47172,
+   "merged": 167,
+   "recall": 0.0035
+  },
+  "cross_report_linking": {
+   "clusters_multi_report": 95,
+   "strict_linked": 40,
+   "strict_rate": 0.4211,
+   "soft_pair_rate": 0.2419
+  },
+  "hard_negatives": {
+   "attested_trap_pairs": 3,
+   "violations": 1
+  }
+ },
+ "ALL": {
+  "labeled_mentions": 4564,
+  "gold_clusters": 321,
+  "predicted_clusters_on_labeled": 725,
+  "pairwise": {
+   "precision": 0.9997,
+   "recall": 0.2629,
+   "f1": 0.4163
+  },
+  "false_merge_rate": 0.0003,
+  "missed_merge_rate": 0.7371,
+  "b3": {
+   "precision": 0.9989,
+   "recall": 0.456,
+   "f1": 0.6262
+  },
+  "muc": {
+   "precision": 0.9992,
+   "recall": 0.9041,
+   "f1": 0.9493
+  },
+  "ceaf_e": {
+   "precision": 0.393,
+   "recall": 0.8877,
+   "f1": 0.5448
+  },
+  "ari": 0.4122,
+  "nmi": 0.8896,
+  "purity": 0.9991,
+  "cross_alias_recall": {
+   "pairs": 124332,
+   "merged": 1519,
+   "recall": 0.0122
+  },
+  "cross_report_linking": {
+   "clusters_multi_report": 188,
+   "strict_linked": 70,
+   "strict_rate": 0.3723,
+   "soft_pair_rate": 0.2322
+  },
+  "hard_negatives": {
+   "attested_trap_pairs": 10,
+   "violations": 3
+  }
+ }
+}

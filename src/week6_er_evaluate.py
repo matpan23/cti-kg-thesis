@@ -45,7 +45,7 @@ def hungarian_max(w):
         if i and i <= n and j <= m: total += w[i-1][j-1]
     return total
 
-def evaluate(assign: dict, labels: dict, mentions: dict) -> dict:
+def evaluate(assign: dict, labels: dict, mentions: dict, ceaf_on: bool = True) -> dict:
     ids = [m for m in labels if m in assign]
     G = defaultdict(set); P = defaultdict(set); cell = Counter()
     for m in ids:
@@ -77,7 +77,7 @@ def evaluate(assign: dict, labels: dict, mentions: dict) -> dict:
             row[pidx[p]] = 2 * cell[(p, g)] / (len(G[g]) + len(P[p]))
         rows.append(row)
     # restrict columns to predicted clusters that touch some gold cluster (all do on labeled subset)
-    phi = hungarian_max(rows) if len(gl) * len(pl) <= 4_000_000 else float("nan")
+    phi = hungarian_max(rows) if ceaf_on and len(gl) * len(pl) <= 4_000_000 else float("nan")
     ceaf = {"precision": round(phi / len(pl), 4), "recall": round(phi / len(gl), 4)}
     ceaf["f1"] = round(2*ceaf["precision"]*ceaf["recall"]/(ceaf["precision"]+ceaf["recall"]), 4) if ceaf["precision"] + ceaf["recall"] else 0.0
     # ARI / NMI / purity

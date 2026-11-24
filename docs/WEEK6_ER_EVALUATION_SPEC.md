@@ -72,3 +72,39 @@ reference clusters attested in the corpus are split deterministically: a cluster
   (the feasibility count 4,560 used a slightly smaller punctuation set).
 Coarse entity families used for blocking are derived only from the system's own free-form
 `semantic_type` (keyword rules in `src/week6_er_common.py`), never from the reference lists.
+
+---
+
+## Amendment v1.2 (2026-11-25) — in-text alias stage and false-merge cap
+
+**What changed.**
+1. A new deterministic stage, ALIAS_TEXT (`src/week6_er_text_aliases.py`), was added after the first
+   A3 run. It turns naming statements found in the reports into SAME_AS evidence:
+   (a) layer-1 relations with naming predicates ("also known as", "tracked as", ...; "overlaps with" excluded);
+   (b) surfaces `NAME (ALIAS, ALIAS)` on ACTOR/MALWARE/CAMPAIGN mentions.
+   It is part of every later configuration (EMB, EMB_GRAPH, EMB_GRAPH_T, FULL_LLM).
+2. Filters F1–F3 (system-side only, no reference list):
+   - F1: both names must have a majority system family in {ACTOR, MALWARE, CAMPAIGN};
+   - F2: a parenthetical string that follows >= 3 distinct outer names is an attribution source
+     (vendor/sector), not an alias, and its pairs are dropped;
+   - F3: drop pairs with IoC-like tokens or without letters.
+3. The DEV false-merge cap of a configuration is the DEV false-merge rate of the base it extends:
+   STRING for ALIAS_TEXT, ALIAS_TEXT for EMB / EMB_GRAPH / EMB_GRAPH_T / FULL_LLM.
+   Under v1.1 the cap came from STRING, which made every configuration containing ALIAS_TEXT infeasible by construction.
+
+**Why.** On DEV the unfiltered parenthetical rule produced one cluster of 382 labelled mentions mixing
+Darkhotel, APT28, Winnti, Carbanak, ... joined through "Kaspersky", "Microsoft", "Group-IB", "360"
+(e.g. "Darkhotel (Kaspersky)" names the vendor, not an alias). DEV false-merge dropped from 0.46 to 0.0034 after F1–F3.
+
+**Disclosure.**
+- Before this amendment, one diagnostic counted how many alias relations fell in the same versus a
+  different reference cluster over ALL clusters (128 vs 28), so TEST labels were seen in aggregate.
+- The first ALIAS_TEXT run (unfiltered) was also scored on TEST (B³ F1 .677, false-merge .464).
+- F1–F3 and the cap rule were designed from DEV error inspection only. They were not changed after
+  the TEST scores below were computed.
+
+**TEST errors that remain (post-hoc description, no tuning).** The remaining TEST false merges are
+alias statements that the reports make but the reference lists reject: Lazarus Group ↔ APT37/ScarCruft,
+Naikon ↔ Goblin Panda, Lotus Blossom ↔ OceanLotus. These are vendor-attribution disagreements, not
+extraction errors. One large cluster (Lazarus, 109 mentions) dominates the pairwise false-merge rate,
+so B³ precision is reported alongside it.
