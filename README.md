@@ -1,4 +1,4 @@
-﻿# CTI Knowledge Graph Thesis â€” Starter Repository
+﻿# CTI Knowledge Graph Thesis Starter Repository
 
 This scaffold implements the thesis plan's **Week 0 (environment)** requirements.
 
