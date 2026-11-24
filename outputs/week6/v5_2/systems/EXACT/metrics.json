@@ -1,0 +1,47 @@
+{
+ "system": "EXACT",
+ "tag": "v5_2",
+ "labeled_mentions": 4564,
+ "gold_clusters": 321,
+ "predicted_clusters_on_labeled": 745,
+ "pairwise": {
+  "precision": 1.0,
+  "recall": 0.2542,
+  "f1": 0.4054
+ },
+ "false_merge_rate": 0.0,
+ "missed_merge_rate": 0.7458,
+ "b3": {
+  "precision": 1.0,
+  "recall": 0.4473,
+  "f1": 0.6181
+ },
+ "muc": {
+  "precision": 1.0,
+  "recall": 0.9001,
+  "f1": 0.9474
+ },
+ "ceaf_e": {
+  "precision": 0.3829,
+  "recall": 0.8886,
+  "f1": 0.5352
+ },
+ "ari": 0.4012,
+ "nmi": 0.8871,
+ "purity": 1.0,
+ "cross_alias_recall": {
+  "pairs": 124332,
+  "merged": 0,
+  "recall": 0.0
+ },
+ "cross_report_linking": {
+  "clusters_multi_report": 188,
+  "strict_linked": 70,
+  "strict_rate": 0.3723,
+  "soft_pair_rate": 0.2227
+ },
+ "hard_negatives": {
+  "attested_trap_pairs": 10,
+  "violations": 0
+ }
+}

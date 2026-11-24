@@ -1,0 +1,15 @@
+{
+ "source": "outputs/week2/extraction_full_v5_2_grounding_r1",
+ "mentions": 256960,
+ "distinct_norm": 157629,
+ "ioc_mentions": 51506,
+ "labeled_mentions": 4564,
+ "labeled_clusters": 321,
+ "ioc_kinds": {
+  "HASH": 10033,
+  "DOMAIN": 31491,
+  "IPV4": 6616,
+  "URL": 2852,
+  "CVE": 514
+ }
+}
