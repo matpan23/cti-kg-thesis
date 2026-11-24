@@ -58,3 +58,17 @@ Labels come from public reporting, not ground truth; only threat-actor names in 
 lists are labeled (malware families and campaigns are covered by the IoC guard and qualitative
 analysis only); mentions whose surface is not exactly an alias (e.g. "APT28 (Fancy Bear)") are
 unlabeled, so the labeled subset is biased toward clean name mentions.
+
+---
+## Amendment v1.1 — DEV/TEST split for threshold calibration (2026-11-24, before any resolver output)
+
+Choosing the operating threshold on the same labels used for reporting would overfit. The 321
+reference clusters attested in the corpus are split deterministically: a cluster is **DEV** if
+`int(sha256(reference_cluster_id).hexdigest(), 16) % 2 == 0`, otherwise **TEST**.
+* Threshold sweeps and the over/under-merge curve are reported on ALL labeled mentions and per split.
+* The operating threshold of every system that has one is chosen on **DEV** (maximum B³ F1 subject
+  to false-merge rate ≤ the STRING baseline's); the official numbers in the thesis are on **TEST**.
+* Labeled-mention count on v5.2 after the final normalization: 4,564 mentions, 321 clusters
+  (the feasibility count 4,560 used a slightly smaller punctuation set).
+Coarse entity families used for blocking are derived only from the system's own free-form
+`semantic_type` (keyword rules in `src/week6_er_common.py`), never from the reference lists.

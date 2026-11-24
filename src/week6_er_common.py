@@ -45,3 +45,26 @@ def ioc_kind(n: str):
         if pat.match(r):
             return k, r
     return None
+
+FAMILY_RULES = [
+    ("ACTOR", re.compile(r"\b(actor|group|apt|adversar\w*|gang|crew|intrusion set|hacker\w*|threat)\b")),
+    ("CAMPAIGN", re.compile(r"\b(campaign|operation)\b")),
+    ("MALWARE", re.compile(r"\b(malware|backdoor|rat|trojan|ransomware|loader|implant|dropper|stealer|botnet|worm|virus|wiper|rootkit|spyware|keylogger|tool|framework|exploit kit|family|variant|beacon|webshell|web shell)\b")),
+]
+
+def family_of(semantic_type: str) -> str:
+    t = semantic_type.casefold()
+    for name, pat in FAMILY_RULES:
+        if pat.search(t):
+            return name
+    return "OTHER"
+
+def split_of(cluster_id: str) -> str:
+    import hashlib
+    return "DEV" if int(hashlib.sha256(cluster_id.encode()).hexdigest(), 16) % 2 == 0 else "TEST"
+
+def squash(n: str) -> str:
+    return re.sub(r"[\s\-_.]+", "", n)
+
+def digits(n: str) -> tuple:
+    return tuple(re.findall(r"\d+", n))
