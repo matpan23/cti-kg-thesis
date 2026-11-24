@@ -1,0 +1,22 @@
+{
+  "protocol_version": "week4b-v2-step4-targeted-repair",
+  "patch_version": "week4b-v2-step4-targeted-repair-v1-20261117",
+  "paths": {
+    "canonical_register_validated": "outputs/week4/week4b/week4b-v2-step4-qa/canonical_register_v2_validated.csv",
+    "raw_to_canonical_validated": "outputs/week4/week4b/week4b-v2-step4-qa/raw_to_canonical_v2_validated.csv",
+    "definitions_validated": "outputs/week4/week4b/week4b-v2-step3-qa/definitions_validated.csv",
+    "final_labels_with_system_key": "outputs/week4/week4b/week4b-v2-step7/final/final_labels_with_system_key.csv",
+    "repair_scope_by_canonical": "outputs/week4/week4b/week4b-v2-step7/final/repair_scope_by_canonical.csv",
+    "prepare_output_dir": "outputs/week4/week4b/week4b-v2-step4-repair/prepared",
+    "decision_output_dir": "outputs/week4/week4b/week4b-v2-step4-repair/decisions",
+    "repaired_output_dir": "outputs/week4/week4b/week4b-v2-step4-repair/repaired"
+  },
+  "expected": {"repair_clusters": 45, "erroneous_fused_pairs": 147},
+  "azure": {
+    "endpoint_env": "AZURE_OPENAI_ENDPOINT",
+    "api_key_env": "AZURE_OPENAI_API_KEY",
+    "chat_deployment_env": "AZURE_OPENAI_DEPLOYMENT",
+    "default_chat_deployment": "cti-gpt41mini-standard"
+  },
+  "llm": {"temperature": 0.0, "max_attempts_per_cluster": 3, "retry_seconds": 2.0}
+}

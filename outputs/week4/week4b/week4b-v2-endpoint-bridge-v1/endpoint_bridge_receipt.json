@@ -1,0 +1,30 @@
+{
+  "artifact": "week4b_v2_endpoint_bridge_from_week3_neo4j",
+  "mode": "READ_ONLY",
+  "source": "Week3 frozen Neo4j RelationAssertion layer",
+  "neo4j_uri": "bolt://localhost:7687",
+  "database": "neo4j",
+  "private_keys": {
+    "outputs\\week4\\week4b\\week4b-v2-step7-deterministic-v2\\calibration\\private\\system_key_PRIVATE.csv": {
+      "rows": 24,
+      "distinct_assertion_ids": 47,
+      "sha256": "8e9a0a8d8b2c2aa4dd5d32195eff777e4b5e78e2208abf961b2aea466eb69796"
+    },
+    "outputs\\week4\\week4b\\week4b-v2-step7-deterministic-v2\\evaluation\\private\\system_key_PRIVATE.csv": {
+      "rows": 200,
+      "distinct_assertion_ids": 344,
+      "sha256": "75d5764d3c8c5149353c4ad2fee1caf505c4a3afd8504ba37a4f29909b43e1eb"
+    }
+  },
+  "target_assertion_ids": 378,
+  "found_assertion_ids": 378,
+  "missing_assertion_ids": 0,
+  "empty_subject": 0,
+  "empty_object": 0,
+  "empty_predicate": 0,
+  "empty_evidence": 0,
+  "wrong_assertion_kind": 0,
+  "output_csv": "outputs\\week4\\week4b\\week4b-v2-endpoint-bridge-v1\\assertion_endpoints_frozen.csv",
+  "output_csv_sha256": "4bd011d8e05f4d63395ac8dcd8b64bd0d8b81ee90061e9f9a876183822f4bdbb",
+  "status": "PASS"
+}

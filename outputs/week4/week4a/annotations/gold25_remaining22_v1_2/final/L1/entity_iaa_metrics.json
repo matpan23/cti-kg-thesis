@@ -1,0 +1,74 @@
+{
+  "status": "WEEK4A_REMAINING22_L1_ENTITY_FINALIZED",
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "lot": "L1",
+  "reports": [
+    "G02",
+    "G05",
+    "G08",
+    "G18",
+    "G22",
+    "G23"
+  ],
+  "n_reports": 6,
+  "n_candidates": 1689,
+  "n_agreements": 1507,
+  "n_arbitrated_disagreements": 182,
+  "gold_present": 725,
+  "gold_absent": 964,
+  "pre_arbitration_pooled_cohen_kappa": 0.7807038069610229,
+  "gate_threshold": 0.7,
+  "gate_pass": true,
+  "per_report": [
+    {
+      "gold_id": "G02",
+      "n_candidates": 133,
+      "agreements": 129,
+      "disagreements": 4,
+      "agreement_rate": 0.9699248120300752,
+      "cohen_kappa": 0.939846223428313
+    },
+    {
+      "gold_id": "G05",
+      "n_candidates": 298,
+      "agreements": 280,
+      "disagreements": 18,
+      "agreement_rate": 0.9395973154362416,
+      "cohen_kappa": 0.874096328983194
+    },
+    {
+      "gold_id": "G08",
+      "n_candidates": 177,
+      "agreements": 130,
+      "disagreements": 47,
+      "agreement_rate": 0.7344632768361582,
+      "cohen_kappa": 0.4537395758093112
+    },
+    {
+      "gold_id": "G18",
+      "n_candidates": 269,
+      "agreements": 264,
+      "disagreements": 5,
+      "agreement_rate": 0.9814126394052045,
+      "cohen_kappa": 0.9626233152702516
+    },
+    {
+      "gold_id": "G22",
+      "n_candidates": 803,
+      "agreements": 695,
+      "disagreements": 108,
+      "agreement_rate": 0.8655043586550436,
+      "cohen_kappa": 0.7128914785142025
+    },
+    {
+      "gold_id": "G23",
+      "n_candidates": 9,
+      "agreements": 9,
+      "disagreements": 0,
+      "agreement_rate": 1.0,
+      "cohen_kappa": 1.0
+    }
+  ],
+  "final_entity_inventory_canonical_sha256": "20aa747f420d072178ff18a0972a0118bcf3596ba9ff9ca9ec19ced0f410e1a1",
+  "final_entity_inventory_file_sha256": "1d9de514843e5f173468cd28a8113bc05f3b0631a137d1d4600c96af798bd3fc"
+}

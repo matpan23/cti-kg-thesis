@@ -1,0 +1,54 @@
+{
+  "status": "WEEK4A_L3_R1_FINAL_PRESENCE_FROZEN",
+  "lot": "L3",
+  "source_original_relation_universe_n": 13227,
+  "source_original_pooled_cohen_kappa": 0.4623617740130922,
+  "source_original_gate_status": "FAIL",
+  "repair_v1_kappa": 0.12087912087912092,
+  "repair_v1_gate_status": "FAIL",
+  "repair_v2_kappa": 0.7408207343412527,
+  "repair_v2_gate_status": "PASS",
+  "arbitrated_disagreements": 331,
+  "arbitration_present": 10,
+  "arbitration_absent": 321,
+  "final_present": 158,
+  "final_absent": 13069,
+  "per_report": {
+    "G13": {
+      "n": 37,
+      "PRESENT": 8,
+      "ABSENT": 29,
+      "relation_candidate_universe_sha256": "f36e6bf813a3314c2cdd00d02b6a27911a86a72c8f3b5b6f9eda27b13c1f62c9"
+    },
+    "G14": {
+      "n": 12688,
+      "PRESENT": 64,
+      "ABSENT": 12624,
+      "relation_candidate_universe_sha256": "7bfa6e9efe23b8ea7c9e1335fdfedd315e7b8f8353e74b2d8a15c4d19d700f5e"
+    },
+    "G17": {
+      "n": 196,
+      "PRESENT": 48,
+      "ABSENT": 148,
+      "relation_candidate_universe_sha256": "e406b26ce019f36f1aaaa9c9c9d4251787de3877ac2c6d1e143a79cc01ce96bc"
+    },
+    "G19": {
+      "n": 72,
+      "PRESENT": 16,
+      "ABSENT": 56,
+      "relation_candidate_universe_sha256": "e0b9b0111e3b8f8ae2767b792ccfba0b23eb002b28c1182ed5d924ac532918ee"
+    },
+    "G21": {
+      "n": 234,
+      "PRESENT": 22,
+      "ABSENT": 212,
+      "relation_candidate_universe_sha256": "c2cfb2214e4ad70e46ee840e24a8f35c802f143ab0ced69a3f6e5bbda23c792d"
+    }
+  },
+  "final_relation_presence_canonical_sha256": "13d692fe372fb1308f8561a90bb5c436367924f2d3a69e83986325db3d8c7ea1",
+  "input_sha256": {
+    "ANNOTATORE_A_L3_R1_completed.zip": "584530576febc21f4f045f48273738ff9f633a2f9ca680771aef65d8739749c3",
+    "ANNOTATORE_B_L3_R1_completed.zip": "ad49d4902021c1c62ca853799b1c861548ca9e5a7641dc4711f6423dc0d76ad8",
+    "ARBITRATION_L3_R1_331_ANNOTATED.json": "cf32948b807a3a8e91d96ddd0d6aa6144d433adf00d5791311bd20f712514596"
+  }
+}

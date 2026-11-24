@@ -1,0 +1,57 @@
+{
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "lot": "L2",
+  "stage": "ENTITY_E2_IAA_PREARBITRATION",
+  "n": 1896,
+  "A_PRESENT": 1116,
+  "A_ABSENT": 780,
+  "B_PRESENT": 1102,
+  "B_ABSENT": 794,
+  "agreements": 1762,
+  "disagreements": 134,
+  "raw_agreement": 0.929324894514768,
+  "cohen_kappa": 0.8544599648042236,
+  "gate_threshold": 0.7,
+  "gate_status": "PASS",
+  "arbitration_count": 134,
+  "final_present": 1125,
+  "final_absent": 771,
+  "per_report": {
+    "G03": {
+      "n": 286,
+      "PRESENT": 209,
+      "ABSENT": 77,
+      "arbitrated": 20
+    },
+    "G06": {
+      "n": 102,
+      "PRESENT": 54,
+      "ABSENT": 48,
+      "arbitrated": 7
+    },
+    "G07": {
+      "n": 58,
+      "PRESENT": 21,
+      "ABSENT": 37,
+      "arbitrated": 2
+    },
+    "G10": {
+      "n": 389,
+      "PRESENT": 267,
+      "ABSENT": 122,
+      "arbitrated": 24
+    },
+    "G16": {
+      "n": 921,
+      "PRESENT": 574,
+      "ABSENT": 347,
+      "arbitrated": 81
+    },
+    "G25": {
+      "n": 140,
+      "PRESENT": 0,
+      "ABSENT": 140,
+      "arbitrated": 0
+    }
+  }
+}

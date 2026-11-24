@@ -1,0 +1,82 @@
+DETERMINISTIC NORMALIZATION V2 — BLIND ANNOTATION GUIDELINES
+
+Purpose
+-------
+You are evaluating whether deterministic normalization has incorrectly merged two distinct raw predicate phrases.
+The system metadata (normalized key and system decision) is hidden.
+
+Frozen question
+---------------
+For each pair answer:
+
+"Do the two predicates express the same RELATION SCHEMA, with the same semantic endpoint roles and the same direction,
+regardless of tense, modality, uncertainty, polarity/negation, and concrete argument wording?"
+
+Allowed labels: SAME or DIFFERENT.
+
+Core rule: judge the RELATION SCHEMA, not the concrete nouns
+-------------------------------------------------------------
+"SAME roles" means the same ABSTRACT semantic function of the endpoints.
+It does NOT require the concrete entities, object subtype, file type, protocol, indicator type, document type, etc. to be identical.
+
+Examples:
+- "released alert" vs "releases [a document]" -> SAME
+  Both are publisher/organization -> publication/document.
+- "contains driverkit.bat" vs "contains payload" -> SAME
+  Both are container/file -> contained component.
+- "uses IP address" vs "uses Windows API" -> SAME
+  when the evidence in both cases means agent/software -> operational resource.
+  The concrete resource subtype is not, by itself, a different role.
+- "was found in" vs "is found in" -> SAME
+  when both express entity/artifact -> containing context/location.
+
+When to choose DIFFERENT
+------------------------
+Choose DIFFERENT when the EVIDENCE shows at least one of these:
+1. different relation sense / polysemy;
+2. different abstract subject role;
+3. different abstract object role;
+4. different semantic direction.
+
+Examples:
+- "used the term" vs "used IP address" -> DIFFERENT
+  First is speaker/author -> linguistic expression; second is agent/software -> operational resource.
+- "links attacks to [threat actors]" vs "[group] linked to IRGC" -> DIFFERENT
+  First is event -> attributed actor; second is actor/group -> affiliated/attributed organization.
+- Surface similarity alone never makes a pair SAME if the evidence shows different senses.
+
+Attributes that do NOT make a relation different
+-------------------------------------------------
+Ignore these when deciding SAME/DIFFERENT:
+- tense;
+- auxiliaries;
+- aspect;
+- modality / attempt;
+- uncertainty / hedging;
+- negation / polarity;
+- frequency words;
+- concrete argument names or subtypes, unless they actually change the abstract semantic role.
+
+Direction
+---------
+Direction must match semantically.
+Passive wording does not make a relation different if the underlying semantic direction is the same.
+If the underlying direction is reversed, label DIFFERENT.
+
+Evidence
+--------
+Use BOTH evidence sentences to disambiguate the predicate sense.
+Do not judge only from the predicate surface string.
+
+Conservative ambiguity rule
+----------------------------
+Do NOT choose DIFFERENT merely because the two examples involve different concrete entities.
+Choose DIFFERENT only when you can identify a semantic reason (sense, role, or direction).
+If the evidence is genuinely insufficient to establish equivalence, choose DIFFERENT and briefly note the ambiguity.
+
+Output rules
+------------
+- Fill only `label` with SAME or DIFFERENT.
+- `notes` is optional but useful for difficult cases.
+- Do not modify pair_id, predicate_a, evidence_a, predicate_b, evidence_b.
+- Do not infer or guess the hidden normalized key.

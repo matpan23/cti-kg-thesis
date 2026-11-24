@@ -19,6 +19,9 @@ class Week4bV2Step01Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.nlp = m._load_nlp("en_core_web_sm")
 
+    def test_patch_version(self):
+        self.assertEqual(m.PATCH_VERSION, "week4b-v2-step0-1-v6-20261116")
+
     def test_required_protocol_checks(self):
         checks = m.required_normalization_checks(self.nlp)
         self.assertTrue(checks["pass"], checks)
@@ -44,10 +47,32 @@ class Week4bV2Step01Tests(unittest.TestCase):
         self.assertEqual(r.norm_key, "exploit")
         self.assertEqual(r.modality, "attempted")
 
-    def test_negated(self):
+    def test_negated_do_support(self):
         r = m.normalize_predicate("did not target", self.nlp)
         self.assertEqual(r.polarity, "negated")
         self.assertEqual(r.norm_key, "target")
+
+    def test_snake_case(self):
+        self.assertEqual(m.normalize_predicate("located_in", self.nlp).norm_key, "locate in")
+        self.assertEqual(m.normalize_predicate("associated_with", self.nlp).norm_key, "associate with")
+
+    def test_copula(self):
+        self.assertEqual(m.normalize_predicate("is", self.nlp).norm_key, "be")
+        self.assertEqual(m.normalize_predicate("is a", self.nlp).norm_key, "be")
+        self.assertEqual(m.normalize_predicate("is part of", self.nlp).norm_key, "part of")
+
+    def test_lexical_have_preserves_cti_complement(self):
+        expected = {
+            "has ASN": "have asn",
+            "has MD5 hash": "have md5 hash",
+            "has SHA256 hash": "have sha256 hash",
+            "has IP address": "have ip address",
+            "have IP address": "have ip address",
+            "has updated IP resolution": "have updated ip resolution",
+        }
+        for raw, norm in expected.items():
+            with self.subTest(raw=raw):
+                self.assertEqual(m.normalize_predicate(raw, self.nlp).norm_key, norm)
 
     def test_counts(self):
         rows = [

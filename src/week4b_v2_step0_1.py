@@ -31,13 +31,14 @@ except ImportError as exc:
     ) from exc
 
 
+PATCH_VERSION = "week4b-v2-step0-1-v6-20261116"
+
+
 DEFAULT_OUTPUT_DIR = Path("outputs/week4/week4b/week4b-v2-step0-1")
 DEFAULT_CONFIG = Path("configs/week4b_v2_step0_1.json")
 
-AUXILIARIES = {
-    "is", "are", "was", "were", "be", "been", "being",
-    "has", "have", "had", "will", "do", "does", "did",
-}
+AUXILIARY_DEPS = {"aux", "auxpass"}
+GENERIC_MAIN_LEMMAS = {"be", "have", "do"}
 
 HEDGE_SINGLE = {
     "may", "might", "could", "likely", "possibly", "reportedly",
@@ -146,6 +147,44 @@ def _detect_passive(original_lower: str, doc) -> bool:
     return bool(has_be and has_vbn)
 
 
+def _lemma(token) -> str:
+    value = (token.lemma_ or token.lower_).lower().strip()
+    return token.lower_ if value == "-pron-" else value
+
+
+def _prepositions_after(tokens, head_i: int) -> list[str]:
+    out = []
+    for token in tokens:
+        if token.i <= head_i:
+            continue
+        if token.pos_ in PREP_POS:
+            value = _lemma(token)
+            if value and value not in out:
+                out.append(value)
+    return out
+
+
+def _generic_have_complement_from_text(cleaned: str, head_text: str) -> list[str]:
+    """Preserve lexical HAVE complements directly from the surface string.
+
+    This avoids losing CTI tokens such as MD5, SHA256, IP, ASN, CVE IDs, etc.
+    because of POS/tagging choices made by spaCy.
+    """
+    lower = cleaned.lower()
+    head_lower = head_text.lower()
+    m = re.match(rf"^{re.escape(head_lower)}\b(.*)$", lower)
+    if not m:
+        return []
+
+    tail = normalize_spaces(m.group(1))
+    tail = re.sub(r"^(?:a|an|the)\s+", "", tail)
+    tail = re.sub(r"[^\w./:+-]+", " ", tail, flags=re.UNICODE)
+    tail = normalize_spaces(tail)
+    if not tail:
+        return []
+    return tail.split()
+
+
 def normalize_predicate(predicate_raw: str, nlp) -> NormalizedPredicate:
     original = normalize_spaces(predicate_raw)
     if not original:
@@ -160,49 +199,158 @@ def normalize_predicate(predicate_raw: str, nlp) -> NormalizedPredicate:
             direction="forward",
         )
 
-    original_lower = original.lower()
+    # Treat snake_case as an orthographic variant of whitespace, but preserve
+    # predicate_raw exactly in the exported record.
+    parse_text = normalize_spaces(original.replace("_", " "))
+    original_lower = parse_text.lower()
     cleaned, modality, status, polarity = _strip_markers(original_lower)
 
-    # Parse before removing auxiliaries so passive detection can use syntax/tags.
+    # English do-support is grammatical, not semantic:
+    # "did not target" -> after removing negation -> "did target" -> "target".
+    cleaned = re.sub(r"^(?:do|does|did)\s+(?=\S+)", "", cleaned)
+    cleaned = normalize_spaces(cleaned)
+
     passive_doc = nlp(cleaned or original_lower)
     direction = "inverse" if _detect_passive(original_lower, passive_doc) else "forward"
 
-    words = [w for w in cleaned.split() if w not in AUXILIARIES]
-    cleaned_no_aux = normalize_spaces(" ".join(words))
-    doc = nlp(cleaned_no_aux)
+    doc = nlp(cleaned)
+    tokens = [t for t in doc if not t.is_space and not t.is_punct]
 
-    # Head: first lexical content item. Prefer VERB/AUX, then NOUN/ADJ/PROPN.
-    lexical = [
-        t for t in doc
-        if not t.is_space and not t.is_punct and t.lower_ not in AUXILIARIES
-    ]
-    head = next((t for t in lexical if t.pos_ in {"VERB", "AUX"}), None)
-    if head is None:
-        head = next((t for t in lexical if t.pos_ in {"NOUN", "ADJ", "PROPN"}), None)
-    if head is None and lexical:
-        head = lexical[0]
+    # HAVE: conservative surface-first disambiguation.
+    #
+    # Treat HAVE as grammatical auxiliary only when the tail is essentially
+    # a verbal construction (e.g. "has used", "has been used", "have targeted",
+    # optionally followed only by ADP/PART such as "used by").
+    #
+    # If nominal/content material follows the verbal-looking token, preserve
+    # HAVE and the complete complement:
+    #   has IP address          -> have ip address
+    #   has MD5 hash            -> have md5 hash
+    #   has updated IP resolution -> have updated ip resolution
+    #
+    # This is deliberately conservative: false merges are worse than leaving
+    # two relation phrases separate at deterministic-normalization time.
+    have_match = re.match(r"^(has|have|had)\b", cleaned, flags=re.IGNORECASE)
+    if have_match:
+        tail = normalize_spaces(cleaned[have_match.end():])
+        tail_doc = nlp(tail) if tail else nlp("")
+        tail_tokens = [t for t in tail_doc if not t.is_space and not t.is_punct]
 
-    if head is None:
+        allowed_aux_words = {"been", "being"}
+        lexical_verbs = [
+            t for t in tail_tokens
+            if t.pos_ == "VERB" and t.lower_ not in allowed_aux_words
+        ]
+
+        verbal_only = False
+        if len(lexical_verbs) == 1:
+            v = lexical_verbs[0]
+            # Everything before the lexical verb may only be an auxiliary
+            # chain; everything after may only be a particle/preposition.
+            before_ok = all(
+                (t.lower_ in allowed_aux_words)
+                or t.dep_ in AUXILIARY_DEPS
+                or t.pos_ == "AUX"
+                for t in tail_tokens
+                if t.i < v.i
+            )
+            after_ok = all(
+                t.pos_ in {"ADP", "PART", "AUX"}
+                or t.dep_ in AUXILIARY_DEPS
+                for t in tail_tokens
+                if t.i > v.i
+            )
+            verbal_only = before_ok and after_ok
+
+        if not verbal_only:
+            lemma = "have"
+            prep = ""
+            tail_surface = re.sub(r"^(?:a|an|the)\s+", "", tail)
+            tail_surface = re.sub(r"[^\w./:+-]+", " ", tail_surface, flags=re.UNICODE)
+            tail_surface = normalize_spaces(tail_surface)
+            norm_key = normalize_spaces(
+                " ".join(x for x in ["have", tail_surface] if x)
+            )
+            return NormalizedPredicate(
+                predicate_raw=original,
+                norm_key=norm_key,
+                lemma=lemma,
+                preposition=prep,
+                modality=modality,
+                status=status,
+                polarity=polarity,
+                direction=direction,
+            )
+
+    if not tokens:
         lemma = ""
         prep = ""
         norm_key = ""
     else:
-        lemma = (head.lemma_ or head.lower_).lower().strip()
-        if lemma == "-pron-":
-            lemma = head.lower_
+        # Prefer lexical verbs that are not grammatical auxiliaries.
+        verb_candidates = [
+            t for t in tokens
+            if t.pos_ == "VERB" and t.dep_ not in AUXILIARY_DEPS
+        ]
+        head = next((t for t in verb_candidates if t.dep_ == "ROOT"), None)
+        if head is None and verb_candidates:
+            head = verb_candidates[0]
 
-        # Retain prepositions/particles occurring after the lexical head.
-        preps = []
-        for t in lexical:
-            if t.i <= head.i:
-                continue
-            if t.pos_ in PREP_POS:
-                p = (t.lemma_ or t.lower_).lower().strip()
-                if p and p not in preps:
-                    preps.append(p)
+        root = next((t for t in tokens if t.dep_ == "ROOT"), None)
 
+        if head is None and root is not None and root.pos_ == "AUX":
+            root_lemma = _lemma(root)
+
+            # For copular BE, use an informative complement when present:
+            # "is part of" -> "part of"; "is a" -> "be".
+            if root_lemma == "be":
+                complement = next(
+                    (
+                        t for t in tokens
+                        if t.i > root.i
+                        and t.dep_ not in AUXILIARY_DEPS
+                        and t.pos_ in {"NOUN", "PROPN", "VERB"}
+                    ),
+                    None,
+                )
+                if complement is None:
+                    complement = next(
+                        (
+                            t for t in tokens
+                            if t.i > root.i
+                            and t.dep_ not in AUXILIARY_DEPS
+                            and t.pos_ == "ADJ"
+                        ),
+                        None,
+                    )
+                head = complement if complement is not None else root
+            else:
+                head = root
+
+        if head is None:
+            head = next(
+                (
+                    t for t in tokens
+                    if t.dep_ not in AUXILIARY_DEPS
+                    and t.pos_ in {"NOUN", "PROPN", "ADJ"}
+                ),
+                None,
+            )
+
+        if head is None:
+            head = tokens[0]
+
+        lemma = _lemma(head)
+        preps = _prepositions_after(tokens, head.i)
         prep = " ".join(preps)
-        norm_key = normalize_spaces(" ".join(x for x in [lemma, prep] if x))
+
+        # Lexical HAVE is semantically too generic to discard its complement.
+        # Keep the complement to avoid irreversible deterministic over-merges.
+        if lemma == "have" and head.dep_ not in AUXILIARY_DEPS:
+            complement = _generic_have_complement_from_text(cleaned, head.text)
+            norm_key = normalize_spaces(" ".join([lemma] + complement))
+        else:
+            norm_key = normalize_spaces(" ".join(x for x in [lemma, prep] if x))
 
     return NormalizedPredicate(
         predicate_raw=original,
@@ -217,37 +365,52 @@ def normalize_predicate(predicate_raw: str, nlp) -> NormalizedPredicate:
 
 
 def required_normalization_checks(nlp) -> dict:
-    groups = {
-        "use": ["uses", "used", "has used", "are using", "may have used"],
-        "target": ["targets", "targeted", "target", "Target", "is targeting"],
-    }
+    cases = [
+        ("uses", "use", "asserted", "positive", "forward"),
+        ("used", "use", "asserted", "positive", "forward"),
+        ("has used", "use", "asserted", "positive", "forward"),
+        ("are using", "use", "asserted", "positive", "forward"),
+        ("may have used", "use", "hedged", "positive", "forward"),
+        ("targets", "target", "asserted", "positive", "forward"),
+        ("targeted", "target", "asserted", "positive", "forward"),
+        ("target", "target", "asserted", "positive", "forward"),
+        ("Target", "target", "asserted", "positive", "forward"),
+        ("is targeting", "target", "asserted", "positive", "forward"),
+        ("is hosted on", "host on", "asserted", "positive", "inverse"),
+        ("did not target", "target", "asserted", "negated", "forward"),
+        ("located_in", "locate in", "asserted", "positive", "forward"),
+        ("is", "be", "asserted", "positive", "forward"),
+        ("is a", "be", "asserted", "positive", "forward"),
+        ("is part of", "part of", "asserted", "positive", "forward"),
+        ("has ASN", "have asn", "asserted", "positive", "forward"),
+        ("has MD5 hash", "have md5 hash", "asserted", "positive", "forward"),
+        ("has IP address", "have ip address", "asserted", "positive", "forward"),
+        ("have IP address", "have ip address", "asserted", "positive", "forward"),
+        ("has updated IP resolution", "have updated ip resolution", "asserted", "positive", "forward"),
+    ]
 
-    result = {"groups": {}, "passive": {}, "pass": True}
-
-    for expected, variants in groups.items():
-        rows = [asdict(normalize_predicate(v, nlp)) for v in variants]
-        ok = all(r["norm_key"] == expected for r in rows)
-        if expected == "use":
-            hedged = next(r for r in rows if r["predicate_raw"] == "may have used")
-            ok = ok and hedged["status"] == "hedged"
-        result["groups"][expected] = {
-            "expected_norm_key": expected,
-            "rows": rows,
+    rows = []
+    all_ok = True
+    for raw, expected_key, expected_status, expected_polarity, expected_direction in cases:
+        row = asdict(normalize_predicate(raw, nlp))
+        ok = (
+            row["norm_key"] == expected_key
+            and row["status"] == expected_status
+            and row["polarity"] == expected_polarity
+            and row["direction"] == expected_direction
+        )
+        rows.append({
+            "input": raw,
+            "expected_norm_key": expected_key,
+            "expected_status": expected_status,
+            "expected_polarity": expected_polarity,
+            "expected_direction": expected_direction,
+            "row": row,
             "pass": ok,
-        }
-        result["pass"] = result["pass"] and ok
+        })
+        all_ok = all_ok and ok
 
-    hosted = asdict(normalize_predicate("is hosted on", nlp))
-    hosted_ok = hosted["norm_key"] == "host on" and hosted["direction"] == "inverse"
-    result["passive"] = {
-        "input": "is hosted on",
-        "expected_norm_key": "host on",
-        "expected_direction": "inverse",
-        "row": hosted,
-        "pass": hosted_ok,
-    }
-    result["pass"] = result["pass"] and hosted_ok
-    return result
+    return {"cases": rows, "pass": all_ok}
 
 
 def read_config(path: Path) -> dict:
@@ -414,6 +577,8 @@ def compute_metrics(
         "n_reports": len({r["report_id"] for r in assertion_rows if r["report_id"]}),
         "n_predicate_raw_distinct": raw_distinct,
         "n_norm_keys_distinct": n_norm,
+        "n_empty_norm_key_raw_predicates": sum(1 for r in normalized_rows if not r["norm_key"]),
+        "n_empty_norm_key_assertions": sum(r["n_assertions"] for r in normalized_rows if not r["norm_key"]),
         "deterministic_compression_ratio_raw_to_norm": (
             round(raw_distinct / n_norm, 6) if n_norm else None
         ),
@@ -483,7 +648,11 @@ def main() -> int:
         f"norm keys={metrics['n_norm_keys_distinct']} | "
         f"compression={metrics['deterministic_compression_ratio_raw_to_norm']}"
     )
-    print("MANDATORY CHECKS: use=PASS | target=PASS | is hosted on=PASS")
+    print(f"PATCH_VERSION: {PATCH_VERSION}")
+    print(
+        "MANDATORY CHECKS: morphology=PASS | negation=PASS | passive=PASS | "
+        "snake_case=PASS | copula=PASS | lexical_have=PASS"
+    )
 
     if args.check_only:
         print("CHECK_ONLY: no output files written.")

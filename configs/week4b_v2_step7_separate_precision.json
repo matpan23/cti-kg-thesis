@@ -1,0 +1,15 @@
+{
+  "patch_version": "week4b-v2-step7-separate-precision-v1-20261117",
+  "deterministic_sample": {
+    "n_pairs": 200,
+    "seed": 42,
+    "same_norm_key": true,
+    "same_direction": true,
+    "sampling": "uniform reservoir over all eligible pairwise deterministic fusion decisions"
+  },
+  "precision": {
+    "deterministic": "reported separately with Wilson 95% CI, no new threshold",
+    "semantic": "existing Step6 200 FUSED pairs; original >=0.85 gate retained"
+  },
+  "weighted_metrics": "reuse Step5 metrics_v2.json; no rerun required"
+}

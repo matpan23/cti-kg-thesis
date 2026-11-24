@@ -1,0 +1,22 @@
+{
+  "marker": "WEEK4A_REMAINING22_L1_ENTITY_FROZEN",
+  "lot": "L1",
+  "reports": [
+    "G02",
+    "G05",
+    "G08",
+    "G18",
+    "G22",
+    "G23"
+  ],
+  "n_candidates": 1689,
+  "agreements": 1507,
+  "arbitrated_disagreements": 182,
+  "gold_present": 725,
+  "gold_absent": 964,
+  "pre_arbitration_pooled_cohen_kappa": 0.7807038069610229,
+  "gate_threshold": 0.7,
+  "gate_pass": true,
+  "final_entity_inventory_canonical_sha256": "20aa747f420d072178ff18a0972a0118bcf3596ba9ff9ca9ec19ced0f410e1a1",
+  "final_entity_inventory_file_sha256": "1d9de514843e5f173468cd28a8113bc05f3b0631a137d1d4600c96af798bd3fc"
+}

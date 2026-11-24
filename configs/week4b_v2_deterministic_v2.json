@@ -1,0 +1,40 @@
+{
+  "protocol_version": "week4b-v2-deterministic-precision-v2-20261121",
+  "reason_for_v2": "Run1 inter-model agreement failed systematically (kappa\u22480.046); v2 clarifies abstract semantic roles vs concrete argument subtypes.",
+  "run1": {
+    "status": "FROZEN_DIAGNOSTIC_FAIL",
+    "n_pairs": 200,
+    "seed": 42,
+    "agreement": 66,
+    "disagreement": 134,
+    "cohens_kappa": 0.046128,
+    "exclude_all_run1_pairs_from_v2": true
+  },
+  "calibration": {
+    "n_pairs": 24,
+    "seed": 20261121,
+    "disjoint_from_run1": true,
+    "purpose": "diagnostic alignment check before sending the final 200-pair evaluation",
+    "kappa_reference": 0.7,
+    "note": "Calibration is not a precision estimate and is not included in the final metric."
+  },
+  "evaluation": {
+    "n_pairs": 200,
+    "seed": 20261122,
+    "disjoint_from_run1": true,
+    "disjoint_from_calibration": true,
+    "same_norm_key": true,
+    "same_direction": true,
+    "sampling": "uniform reservoir over eligible pairwise deterministic fusion decisions"
+  },
+  "official_agreement_gate": {
+    "cohens_kappa_min": 0.7,
+    "rule": "If final evaluation kappa < 0.70, do not arbitrate and do not report deterministic precision as validated."
+  },
+  "precision": {
+    "metric": "SAME / 200 after agreement + arbitration",
+    "ci95": "Wilson score interval",
+    "pass_fail_threshold": null,
+    "note": "No post-hoc precision threshold is introduced for deterministic normalization."
+  }
+}

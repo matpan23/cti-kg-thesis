@@ -1,0 +1,93 @@
+{
+  "status": "WEEK4A_L2_R1_FINAL_PRESENCE_FROZEN",
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "lot": "L2",
+  "source_aggregate_relation_freeze_sha256": "88739734852851b428ca10a2494074ff64d78f514bc78fc2472bd26f34f51994",
+  "source_pooled_kappa": 0.8548697947897649,
+  "gate_threshold": 0.7,
+  "gate_status": "PASS",
+  "relation_candidates_total": 4015,
+  "final_present": 459,
+  "final_absent": 3556,
+  "decision_source_counts": {
+    "A_B_AGREEMENT": 3908,
+    "USER_ARBITRATION": 107
+  },
+  "arbitration": {
+    "items": 107,
+    "final_present": 102,
+    "final_absent": 5,
+    "complete": true
+  },
+  "agreed_present_assertion_payloads": {
+    "total": 357,
+    "identical": 8,
+    "variants_preserved_not_canonicalized": 349,
+    "classification_counts": {
+      "PREDICATE_AND_EVIDENCE_DIFF": 208,
+      "EVIDENCE_SPAN_ONLY": 81,
+      "DIRECTION_OR_ENDPOINT_DIFF": 43,
+      "STATUS_DIFF": 12,
+      "ASSERTION_COUNT_DIFF": 1,
+      "IDENTICAL": 8,
+      "PREDICATE_WORDING_ONLY": 4
+    }
+  },
+  "assertion_resolution_counts": {
+    "A_B_VARIANTS_PRESERVED_NOT_CANONICALIZED": 349,
+    "USER_ARBITRATION_CANONICAL": 102,
+    "A_B_IDENTICAL": 8
+  },
+  "per_report": {
+    "G03": {
+      "n": 396,
+      "PRESENT": 130,
+      "ABSENT": 266,
+      "A_B_agreements": 374,
+      "user_arbitrated": 22,
+      "relation_candidate_universe_sha256": "1543cbf692566617b813e8f1916abf6795a95fa09d5b212c05268d70587c6baa"
+    },
+    "G06": {
+      "n": 211,
+      "PRESENT": 10,
+      "ABSENT": 201,
+      "A_B_agreements": 211,
+      "user_arbitrated": 0,
+      "relation_candidate_universe_sha256": "f8515a44fc9fc1090095fb23039b90d5cf68a39fdb64d9bed733b166f7d01687"
+    },
+    "G07": {
+      "n": 10,
+      "PRESENT": 7,
+      "ABSENT": 3,
+      "A_B_agreements": 8,
+      "user_arbitrated": 2,
+      "relation_candidate_universe_sha256": "cf75415b846c5b643975af66653d2f97255f7086cf0e773eaa8a52b60f60091d"
+    },
+    "G10": {
+      "n": 429,
+      "PRESENT": 116,
+      "ABSENT": 313,
+      "A_B_agreements": 399,
+      "user_arbitrated": 30,
+      "relation_candidate_universe_sha256": "4a01cf760dbfb931a635e546ce2f281e9ede83aaea5b5d5618456c298c8fa239"
+    },
+    "G16": {
+      "n": 2969,
+      "PRESENT": 196,
+      "ABSENT": 2773,
+      "A_B_agreements": 2916,
+      "user_arbitrated": 53,
+      "relation_candidate_universe_sha256": "df908380fa5caaefef67db54d7c1a7d5b14c8d472b4be6e9cb9bd35a3d39c7b3"
+    },
+    "G25": {
+      "n": 0,
+      "PRESENT": 0,
+      "ABSENT": 0,
+      "A_B_agreements": 0,
+      "user_arbitrated": 0,
+      "relation_candidate_universe_sha256": "abf7f2a4c36dc537297a2340ccdaea00a71a458c60a0c68ffc9929f651c1ff6d"
+    }
+  },
+  "final_relation_presence_canonical_sha256": "02fd1d663dd6641a49bc0f6d903357c4d267f191b4e3bfacb1c2fbd81f5c651d",
+  "assertion_scope_note": "Relation presence is final/frozen. A single canonical assertion payload exists for arbitrated PRESENT items and A/B-identical agreed PRESENT items. A/B-different assertion payloads for agreed PRESENT items are provenance-preserved and are not silently collapsed."
+}

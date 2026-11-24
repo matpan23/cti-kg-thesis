@@ -1,0 +1,31 @@
+{
+  "marker": "WEEK4A_REMAINING22_L2_ENTITY_FROZEN",
+  "status": "WEEK4A_REMAINING22_L2_ENTITY_FROZEN",
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "reports": [
+    "G03",
+    "G06",
+    "G07",
+    "G10",
+    "G16",
+    "G25"
+  ],
+  "gate_pass": true,
+  "entity_gate_threshold": 0.7,
+  "pre_arbitration_pooled_cohen_kappa": 0.8544599648042236,
+  "n_candidates": 1896,
+  "gold_present": 1125,
+  "gold_absent": 771,
+  "arbitrated_disagreements": 134,
+  "arbitration_present": 83,
+  "arbitration_absent": 51,
+  "final_entity_inventory_canonical_sha256": "6632d19ef5a0fe71f027d2da3b355ec2febbf89fdf952c396884166a82d20c98",
+  "input_sha256": {
+    "annotator_A_E2_completed_zip": "00354e823854ae8a39acfccf746eb683c2f4359bc6053924a9551a6f956c600f",
+    "annotator_B_E2_completed_zip": "95b28f976c78e1f0282ee2043340cc79997864e59d0a308a243bbd9be45527fe",
+    "arbitration_csv": "ff258a224880b5c59525605b76805d6bf6c2544c8d9585a094d186736fca6178"
+  }
+}

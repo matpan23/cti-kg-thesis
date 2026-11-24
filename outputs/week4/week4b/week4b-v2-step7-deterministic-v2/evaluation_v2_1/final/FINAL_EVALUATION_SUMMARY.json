@@ -1,0 +1,146 @@
+{
+  "status": "WEEK4B_DETERMINISTIC_EVALUATION_V2_1_FROZEN",
+  "protocol": "deterministic-normalization-v2.1",
+  "method_basis": "CAL2 V2.1 approved by thesis engineer",
+  "sample_design": "frozen 200 same-norm-key same-direction deterministic-merge candidates",
+  "evaluation_pair_count": 200,
+  "pre_arbitration_iaa": {
+    "annotator_A": {
+      "SAME": 22,
+      "DIFFERENT": 178
+    },
+    "annotator_B": {
+      "SAME": 37,
+      "DIFFERENT": 163
+    },
+    "agreements": 177,
+    "disagreements": 23,
+    "raw_agreement": 0.885,
+    "cohen_kappa": 0.5477782147070391,
+    "note": "IAA is measured before arbitration and is not retroactively changed by adjudication."
+  },
+  "arbitration": {
+    "item_count": 23,
+    "SAME": 8,
+    "DIFFERENT": 15,
+    "complete": true,
+    "sha256": "01171e6d83427d8cbe802b4c178e1330544b23003068749d9cfaaa568445fb0a"
+  },
+  "final_adjudicated": {
+    "SAME": 26,
+    "DIFFERENT": 174,
+    "merge_precision": 0.13,
+    "false_merge_rate": 0.87,
+    "merge_precision_wilson95": [
+      0.0902820227966932,
+      0.18366351872248407
+    ],
+    "false_merge_rate_wilson95": [
+      0.8163364812775159,
+      0.9097179772033067
+    ]
+  },
+  "interpretation": {
+    "SAME": "the deterministic canonicalization merge is semantically valid for the sampled pair",
+    "DIFFERENT": "the deterministic canonicalization merge is a false merge for the sampled pair"
+  },
+  "final_gold_canonical_sha256": "8fea86599aafa5e5c731de634cddd09533aa564541ea78e5197be14d5001c75b",
+  "input_sha256": {
+    "annotation_pairsA.csv": "424f1a2b266ff44ca8b0336c7e60e2905a15c065c68d9f305d391f2e6426d937",
+    "annotation_pairs_completedB.csv": "712f439450b1aa40252371b2cbcd5e4d90023826e6b874b54389bc326b7bdefc",
+    "EVALUATION_V2_1_ARBITRATION_23_COMPLETED.json": "01171e6d83427d8cbe802b4c178e1330544b23003068749d9cfaaa568445fb0a",
+    "system_key_PRIVATE.csv": "75d5764d3c8c5149353c4ad2fee1caf505c4a3afd8504ba37a4f29909b43e1eb"
+  },
+  "largest_norm_keys": [
+    {
+      "norm_key": "use",
+      "n": 97,
+      "SAME": 6,
+      "DIFFERENT": 91,
+      "merge_precision": 0.061855670103092786,
+      "false_merge_rate": 0.9381443298969072,
+      "arbitrated": 13
+    },
+    {
+      "norm_key": "use to",
+      "n": 27,
+      "SAME": 1,
+      "DIFFERENT": 26,
+      "merge_precision": 0.037037037037037035,
+      "false_merge_rate": 0.9629629629629629,
+      "arbitrated": 1
+    },
+    {
+      "norm_key": "include",
+      "n": 7,
+      "SAME": 0,
+      "DIFFERENT": 7,
+      "merge_precision": 0.0,
+      "false_merge_rate": 1.0,
+      "arbitrated": 0
+    },
+    {
+      "norm_key": "contain",
+      "n": 6,
+      "SAME": 5,
+      "DIFFERENT": 1,
+      "merge_precision": 0.8333333333333334,
+      "false_merge_rate": 0.16666666666666666,
+      "arbitrated": 5
+    },
+    {
+      "norm_key": "share with",
+      "n": 5,
+      "SAME": 1,
+      "DIFFERENT": 4,
+      "merge_precision": 0.2,
+      "false_merge_rate": 0.8,
+      "arbitrated": 1
+    },
+    {
+      "norm_key": "target",
+      "n": 5,
+      "SAME": 2,
+      "DIFFERENT": 3,
+      "merge_precision": 0.4,
+      "false_merge_rate": 0.6,
+      "arbitrated": 0
+    },
+    {
+      "norm_key": "send to",
+      "n": 4,
+      "SAME": 2,
+      "DIFFERENT": 2,
+      "merge_precision": 0.5,
+      "false_merge_rate": 0.5,
+      "arbitrated": 0
+    },
+    {
+      "norm_key": "be",
+      "n": 3,
+      "SAME": 0,
+      "DIFFERENT": 3,
+      "merge_precision": 0.0,
+      "false_merge_rate": 1.0,
+      "arbitrated": 0
+    },
+    {
+      "norm_key": "download",
+      "n": 3,
+      "SAME": 0,
+      "DIFFERENT": 3,
+      "merge_precision": 0.0,
+      "false_merge_rate": 1.0,
+      "arbitrated": 0
+    },
+    {
+      "norm_key": "associate with",
+      "n": 2,
+      "SAME": 0,
+      "DIFFERENT": 2,
+      "merge_precision": 0.0,
+      "false_merge_rate": 1.0,
+      "arbitrated": 0
+    }
+  ]
+}

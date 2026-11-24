@@ -1,0 +1,105 @@
+DETERMINISTIC NORMALIZATION V2.1 — CALIBRATION ROUND 2 GUIDELINES
+
+Purpose
+-------
+Evaluate whether two deterministic-normalization outputs represent the same abstract relation schema.
+
+For every pair you are given TWO COMPLETE EXTRACTED ARCS:
+
+  subject_a -> predicate_a -> object_a
+  subject_b -> predicate_b -> object_b
+
+plus one source evidence sentence for each arc.
+
+Frozen question
+---------------
+Do the two arcs express the same RELATION SCHEMA, with the same abstract semantic subject role,
+the same abstract semantic object role, and the same semantic direction, regardless of tense,
+modality, uncertainty, negation/polarity, and concrete endpoint subtype?
+
+Allowed labels: SAME or DIFFERENT.
+
+Authoritative object of judgment
+--------------------------------
+Judge the COMPLETE ARC (subject, predicate, object) in its evidence.
+Do not classify only from the surface predicate string.
+
+The endpoint columns identify which two arguments the extracted relation actually connects.
+Use the evidence only to disambiguate the meaning and roles of those endpoints.
+
+SAME
+----
+Choose SAME when:
+- both arcs express the same underlying relation sense;
+- their subjects play the same abstract semantic role;
+- their objects play the same abstract semantic role;
+- semantic direction is the same.
+
+Concrete endpoint subtype does NOT by itself make two arcs different.
+For example, two resources/tools/infrastructure items may be different concrete kinds while filling
+the same abstract object role.
+
+DIFFERENT
+---------
+Choose DIFFERENT when at least one of the following changes:
+1. relation sense / lexical meaning;
+2. abstract subject role;
+3. abstract object role;
+4. semantic direction.
+
+Important disambiguation rules
+------------------------------
+1. Infinitival PURPOSE complements are content-bearing.
+   In constructions such as "used to VERB", "leveraged to VERB", "designed to VERB",
+   the purpose/action verb is semantically meaningful. Different purposes are not automatically
+   the same relation merely because the surface phrase shares "used"/"leveraged".
+
+2. INSTRUMENT adjuncts do not replace the main relation.
+   In constructions such as "... using X", "... with X", "... via X", determine from the explicit
+   subject/object endpoints whether X is the object of the extracted arc or merely an instrument
+   mentioned inside the evidence. If the two arcs encode different endpoint roles, label DIFFERENT.
+
+3. Shared/owned/named/described content must be judged by the endpoint actually connected.
+   A shared access mechanism and a shared name/description are not the same role merely because
+   both use a surface phrase containing "shared".
+
+4. Concrete subtype is not enough for DIFFERENT.
+   Different malware names, protocols, file types, infrastructure types, credentials, tools, etc.
+   can still be SAME when they fill the same abstract endpoint role.
+
+5. Evidence and endpoints override superficial predicate similarity.
+   Highly similar strings can be DIFFERENT if the complete arcs encode different roles or senses.
+   Different strings can be SAME if the complete arcs encode the same relation schema.
+
+Attributes to ignore for schema equivalence
+-------------------------------------------
+These alone do NOT make two relation schemas different:
+- tense;
+- auxiliaries;
+- aspect;
+- modality or attempt;
+- uncertainty / hedging;
+- negation / polarity;
+- frequency words;
+- concrete names/subtypes of endpoints.
+
+Direction
+---------
+Passive wording is not itself different if the underlying semantic direction is the same.
+If the semantic direction is reversed, choose DIFFERENT.
+
+Ambiguity
+---------
+Use both endpoint triples and both evidence sentences.
+If, after using all supplied information, equivalence cannot be established because the relation sense
+or role structure remains genuinely ambiguous, choose DIFFERENT and explain briefly in notes.
+
+Output
+------
+Fill only:
+- label: SAME or DIFFERENT
+- notes: optional
+
+Do not modify pair_id, subjects, predicates, objects, evidence, or assertion IDs.
+Do not infer the hidden norm_key or system decision.
+Do not compare answers with another annotator.

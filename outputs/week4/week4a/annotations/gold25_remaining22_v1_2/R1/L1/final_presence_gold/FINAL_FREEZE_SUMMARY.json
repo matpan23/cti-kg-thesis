@@ -1,0 +1,73 @@
+{
+  "protocol_id": "week4a-l1-r1-final-presence-gold-v1_1",
+  "status": "L1_R1_RELATION_PRESENCE_FROZEN",
+  "universe_n": 4292,
+  "final_present": 294,
+  "final_absent": 3998,
+  "per_report": {
+    "G02": {
+      "n": 226,
+      "PRESENT": 10,
+      "ABSENT": 216
+    },
+    "G05": {
+      "n": 640,
+      "PRESENT": 107,
+      "ABSENT": 533
+    },
+    "G08": {
+      "n": 2666,
+      "PRESENT": 53,
+      "ABSENT": 2613
+    },
+    "G18": {
+      "n": 188,
+      "PRESENT": 76,
+      "ABSENT": 112
+    },
+    "G22": {
+      "n": 572,
+      "PRESENT": 48,
+      "ABSENT": 524
+    },
+    "G23": {
+      "n": 0,
+      "PRESENT": 0,
+      "ABSENT": 0
+    }
+  },
+  "decision_sources": {
+    "A_B_AGREEMENT": 4061,
+    "USER_ARBITRATION": 231
+  },
+  "original_prearbitration": {
+    "cohen_kappa": 0.689403,
+    "n": 4292,
+    "disagreements": 231
+  },
+  "repair60": {
+    "cohen_kappa": 0.88,
+    "n": 60,
+    "status": "PASS"
+  },
+  "arbitration": {
+    "n": 231,
+    "PRESENT": 2,
+    "ABSENT": 229,
+    "sha256": "62045844e19f8379879e28360607a9208412a9635f9b04abc8fdfba63ad37596"
+  },
+  "agreed_present_assertion_payload": {
+    "agreed_present_total": 292,
+    "exact_json_identical": 65,
+    "variants_preserved": 227,
+    "difference_classes": {
+      "PREDICATE_AND_EVIDENCE_DIFF": 71,
+      "EVIDENCE_SPAN_ONLY": 104,
+      "STATUS_DIFF": 2,
+      "PREDICATE_WORDING_ONLY": 38,
+      "ASSERTION_COUNT_DIFF": 3,
+      "DIRECTION_OR_ENDPOINT_DIFF": 9
+    },
+    "policy": "No arbitrary collapse. Official Week4A gate/arbitration is on PRESENT/ABSENT; both annotator assertion variants are preserved when they differ."
+  }
+}

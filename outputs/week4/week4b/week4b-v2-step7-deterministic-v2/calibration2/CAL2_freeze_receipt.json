@@ -1,0 +1,9 @@
+{
+  "status": "FROZEN_SENDABLE",
+  "n_pairs": 24,
+  "expected_key_sha256": "70a64b2695083408d694b9a508094e1ddb9800728c07207b93f4c4165d2b84a8",
+  "guidelines_sha256": "9c66c22a1c21a81e269c603c5b0c84b5d942d50bf257f6b26e25ba1a44cd558e",
+  "threshold_expected_key_correct": "21/24",
+  "threshold_ab_raw_agreement": "21/24",
+  "kappa": "diagnostic"
+}

@@ -1,0 +1,62 @@
+{
+  "marker": "WEEK4A_REMAINING22_L4_ENTITY_FROZEN",
+  "status": "WEEK4A_REMAINING22_L4_ENTITY_FROZEN",
+  "protocol_id": "week4-schemafree-annotation-v1.2",
+  "gold_set_id": "week4-gold25-v1",
+  "guideline_version": "week4-schemafree-annotation-v1.2",
+  "candidate_universe_version": "week4-iaa-candidate-universe-v1.2",
+  "reports": [
+    "G01",
+    "G04",
+    "G12",
+    "G15",
+    "G20"
+  ],
+  "gate_pass": true,
+  "entity_gate_threshold": 0.7,
+  "pre_arbitration_pooled_cohen_kappa": 0.8541554073229537,
+  "n_candidates": 1569,
+  "gold_present": 692,
+  "gold_absent": 877,
+  "arbitrated_disagreements": 113,
+  "arbitration_present": 52,
+  "arbitration_absent": 61,
+  "final_entity_inventory_canonical_sha256": "669ce611a614a0e02c45b926784aa3b610098840bcd67a42fa25ffbdabe06ffe",
+  "input_sha256": {
+    "E2A(1).zip": "b0746ef1c89d34abd2ee0724d1250f5d15ed6b0cb4e9bb9b6be534cd7a1f6504",
+    "ANNOTATORE_B_L4_E2_COMPLETATO.zip": "a700e85cea6ca2cd8e5a1264e5ec840cc1c4619f8cf319e809b2c178338e2b84",
+    "L4_ENTITY_ARBITRATION_113_ARBITRATED.json": "32289529ecf07edbe222a9d3e63a35ec66de2482265728675b236ad85a782009"
+  },
+  "per_report": {
+    "G01": {
+      "n": 226,
+      "PRESENT": 130,
+      "ABSENT": 96,
+      "arbitrated": 34
+    },
+    "G04": {
+      "n": 267,
+      "PRESENT": 142,
+      "ABSENT": 125,
+      "arbitrated": 8
+    },
+    "G12": {
+      "n": 356,
+      "PRESENT": 131,
+      "ABSENT": 225,
+      "arbitrated": 14
+    },
+    "G15": {
+      "n": 276,
+      "PRESENT": 75,
+      "ABSENT": 201,
+      "arbitrated": 21
+    },
+    "G20": {
+      "n": 444,
+      "PRESENT": 214,
+      "ABSENT": 230,
+      "arbitrated": 36
+    }
+  }
+}

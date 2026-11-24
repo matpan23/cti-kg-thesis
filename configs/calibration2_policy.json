@@ -1,0 +1,18 @@
+{
+  "protocol": "week4b-v2-deterministic-calibration2-v2.1-20261122",
+  "n_pairs": 24,
+  "seed": 20261124,
+  "excluded_universes": [
+    "run1 deterministic 200",
+    "calibration round1 24",
+    "frozen final evaluation 200"
+  ],
+  "endpoint_source": "Week3 frozen Neo4j RelationAssertion layer",
+  "expected_key": "must be frozen before sending CAL2 to either annotator",
+  "alignment_policy": {
+    "expected_key_min_correct": 21,
+    "ab_raw_agreement_min": 21,
+    "cohens_kappa": "report as diagnostic on the 24-item calibration"
+  },
+  "note": "This package PREPARES CAL2 only. It intentionally does not create sendable annotator ZIPs until the expected key is frozen."
+}

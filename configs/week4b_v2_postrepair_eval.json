@@ -1,0 +1,21 @@
+{
+  "protocol_version": "week4b-v2-postrepair-independent-eval",
+  "patch_version": "week4b-v2-postrepair-sample-v2-all-fresh-20261118",
+  "paths": {
+    "definitions": "outputs/week4/week4b/week4b-v2-step3-qa/definitions_validated.csv",
+    "repaired_mapping": "outputs/week4/week4b/week4b-v2-step4-repair/repaired/raw_to_canonical_v2_repaired.csv",
+    "predicate_counts": "outputs/week4/week4b/week4b-v2-step0-1/predicate_counts.csv",
+    "embeddings": "outputs/week4/week4b/week4b-v2-step4/_checkpoints/definition_embeddings.npz",
+    "embedding_manifest": "outputs/week4/week4b/week4b-v2-step4/_checkpoints/embedding_manifest.json",
+    "original_step6_private_key": "outputs/week4/week4b/week4b-v2-step6/private/step6_system_key_PRIVATE.csv",
+    "output_dir": "outputs/week4/week4b/week4b-v2-postrepair-eval/sample"
+  },
+  "sample": {
+    "seed": 43,
+    "expected_fresh_fused_pairs": 38,
+    "near_nonfused_pairs": 100
+  },
+  "expected": {
+    "head_norm_keys": 400
+  }
+}

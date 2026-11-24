@@ -1,0 +1,66 @@
+{
+  "status": "WEEK4A_L4_R1_FINAL_PRESENCE_FROZEN",
+  "lot": "L4",
+  "stage": "R1",
+  "source_relation_universe_n": 1234,
+  "aggregate_relation_freeze_sha256": "297bd487c3b5b2b10c54d5572869b9b7d259ee47fdb6694702796a9e4f4159a5",
+  "source_pooled_cohen_kappa": 0.8330147219919151,
+  "gate_threshold": 0.7,
+  "gate_status": "PASS",
+  "repair_required": false,
+  "arbitrated_disagreements": 63,
+  "arbitration_present": 55,
+  "arbitration_absent": 8,
+  "final_present": 255,
+  "final_absent": 979,
+  "per_report": {
+    "G01": {
+      "n": 396,
+      "PRESENT": 31,
+      "ABSENT": 365,
+      "arbitrated": 2,
+      "relation_candidate_universe_sha256": "109695971e52e17126ca837391e01d8a01b2693b98ec6374ee0cacd169622d45"
+    },
+    "G04": {
+      "n": 127,
+      "PRESENT": 57,
+      "ABSENT": 70,
+      "arbitrated": 11,
+      "relation_candidate_universe_sha256": "9225cc500ebbf029eeb2c30adb6090a6a2bd9b0c1abee3629122067bde47c322"
+    },
+    "G12": {
+      "n": 200,
+      "PRESENT": 66,
+      "ABSENT": 134,
+      "arbitrated": 25,
+      "relation_candidate_universe_sha256": "eb99e1ec3306fce49b2a10c57cb4a8aa332291120ac91409c06ef69b7d764002"
+    },
+    "G15": {
+      "n": 118,
+      "PRESENT": 14,
+      "ABSENT": 104,
+      "arbitrated": 8,
+      "relation_candidate_universe_sha256": "419abec7ec308d3520164eed788e05dd2ac09d0300c1f4f417b6ef21e7f9b0ec"
+    },
+    "G20": {
+      "n": 393,
+      "PRESENT": 87,
+      "ABSENT": 306,
+      "arbitrated": 17,
+      "relation_candidate_universe_sha256": "8bfcbecea97409e7da81ea951a276e3fae7086721cbca3494c8ec33833baf68c"
+    }
+  },
+  "assertion_payload_audit": {
+    "agreed_present_total": 200,
+    "identical_exact": 0,
+    "identical_normalized_only": 0,
+    "variants_preserved_not_canonicalized": 200,
+    "arbitrated_present_canonical": 55
+  },
+  "final_relation_presence_canonical_sha256": "f41670f426d3649e491437860460847750685fe4f877e83a773a1005fb33bb7a",
+  "input_sha256": {
+    "ANNOTATORE_A_L4_R1_COMPLETATO.zip": "bb301986fe45f1d3aed26a9c1232bb174f91cbd7339f709404f9225ed00dc047",
+    "ANNOTATORE_B_L4_R1_COMPLETATO.zip": "a3f819aaf37e755cca9f15eb0930ef20d6e61b12bd0c2f6ac2f7e9947c88363a",
+    "L4_R1_ARBITRATION_63_ARBITRATED.json": "a6c2da7715d5e753afe7186fe2c71261ede792b2c01dc08a08d863e4e3c380b3"
+  }
+}
