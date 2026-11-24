@@ -1,0 +1,146 @@
+\chapter{Background e stato dell'arte}
+\label{chap:background}
+
+Questo capitolo riassume i concetti necessari a comprendere il lavoro e analizza gli approcci più vicini al problema affrontato nella tesi: la frammentazione della Cyber Threat Intelligence, la rappresentazione strutturata della conoscenza e le tecniche per costruire Knowledge Graph a partire da testo non strutturato. Più spazio è dedicato alla canonicalizzazione e all'entity resolution, che sono al centro della soluzione proposta.
+
+\section{Cyber Threat Intelligence e frammentazione della conoscenza}
+\label{sec:cti_background}
+
+La Cyber Threat Intelligence (CTI) comprende informazioni su minacce informatiche esistenti o emergenti e viene usata a supporto delle attività di analisi e difesa. Una parte significativa della CTI pubblicamente disponibile si trova in report tecnici prodotti da vendor, ricercatori e organizzazioni di sicurezza, che possono contenere informazioni su threat actor, malware, campagne, vulnerabilità, infrastrutture, tecniche di attacco e Indicatori di Compromissione (IoC).
+
+
+\noindent
+Gli IoC sono elementi tecnici direttamente osservabili, come indirizzi IP, domini o hash di file, e coprono solo una parte della conoscenza contenuta nei report. Le descrizioni testuali rappresentano anche le relazioni tra le entità coinvolte in una minaccia e danno un contesto più ampio sulle attività osservate \cite{CTINexus}.
+
+
+\noindent
+Proprio perché testuali, però, i report sono difficili da integrare: provengono da fonti diverse e non seguono necessariamente terminologie o criteri di rappresentazione uniformi. Lo studio presentato in \emph{The CTI Echo Chamber} mostra che l'ecosistema della CTI open source è significativamente frammentato e che le informazioni pubblicate dai diversi vendor si sovrappongono spesso in misura limitata \cite{ctiEchoChamber}. Fonti diverse possono quindi fornire viste complementari dello stesso panorama di minacce.
+
+
+\noindent
+La nomenclatura dei threat actor ne è un esempio tipico: ogni vendor adotta una propria tassonomia e può usare nomi diversi per attività ritenute riconducibili alla stessa entità. HiP analizza il problema su larga scala e mostra come la proliferazione degli alias renda complessa l'integrazione automatica della Threat Intelligence proveniente da fonti diverse \cite{Hesperus}. Oltre alle variazioni superficiali di uno stesso nome, occorre stabilire quando denominazioni del tutto diverse indicano davvero la stessa entità. Per queste ragioni bisogna passare dall'analisi dei singoli documenti a una rappresentazione che integri la conoscenza a livello di corpus.
+
+\section{Rappresentazione strutturata della CTI}
+\label{sec:rappresentazione_cti}
+
+Nel dominio della Cyber Threat Intelligence esistono standard e knowledge base pensati per rappresentare le informazioni in forma strutturata; tra i riferimenti principali ci sono STIX 2.1 e MITRE ATT\&CK.
+
+
+\noindent
+Structured Threat Information Expression (STIX) è uno standard OASIS per rappresentare informazioni su cyber threat e cyber observable \cite{STIX21}. Il suo modello è basato su oggetti e relazioni e descrive la conoscenza con una struttura assimilabile a un grafo, in cui gli oggetti sono i nodi e le relazioni gli archi. La specifica distingue, tra gli altri, oggetti di dominio per i concetti di Threat Intelligence, oggetti osservabili per gli artefatti tecnici e oggetti che rappresentano le relazioni tra essi. Più oggetti STIX possono inoltre essere raccolti in un Bundle.
+
+
+\noindent
+MITRE ATT\&CK è invece una knowledge base dei comportamenti osservati degli attaccanti, organizzati principalmente in tattiche, tecniche e sub-technique \cite{MITREATTACK}.
+
+
+\noindent
+In questo lavoro STIX 2.1 e MITRE ATT\&CK non vengono usati come schema imposto durante l'estrazione, ma come riferimenti esterni con cui confrontare la conoscenza prodotta dal sistema ed eventualmente esportarla. La scelta deriva dall'obiettivo della tesi: studiare una rappresentazione in cui la struttura emerga direttamente dal corpus, senza limitare in anticipo l'estrazione alle categorie di un'ontologia esistente.
+
+\section{Knowledge Graph Construction da testo}
+\label{sec:kg_construction}
+
+Un Knowledge Graph rappresenta la conoscenza attraverso entità e relazioni organizzate in una struttura a grafo. Una forma elementare di rappresentazione è la tripla:
+\begin{center}
+\texttt{(soggetto, predicato, oggetto)}
+\end{center}
+in cui soggetto e oggetto sono entità e il predicato descrive la relazione che le collega.
+
+
+\noindent
+Costruire automaticamente un Knowledge Graph da testo significa quindi individuare nel documento gli elementi rilevanti e trasformarli in una rappresentazione strutturata. Gli approcci tradizionali possono usare regole sintattiche, dizionari o modelli supervisionati, ma nel dominio CTI questi metodi possono essere difficili da adattare a nuove terminologie o a ontologie diverse \cite{CTINexus}.
+
+
+\noindent
+I Large Language Models permettono invece di estrarre informazioni tramite prompting e in-context learning, riducendo la necessità di addestrare un modello specifico per ogni nuovo schema. CTINexus segue questo paradigma per estrarre dai report CTI triplette di entità e relazioni e costruire un Cybersecurity Knowledge Graph \cite{CTINexus}; il sistema include anche una fase di entity alignment per ridurre la ridondanza delle entità estratte.
+
+
+\noindent
+Il problema di fondo resta la scelta dello schema. Negli approcci \emph{closed-schema} i tipi di entità e relazioni ammessi vengono definiti prima dell'estrazione: l'output è più facile da controllare, ma il sistema resta vincolato alle categorie previste. Gli approcci di Open Information Extraction, invece, non richiedono un vocabolario completo a priori e possono così rappresentare una maggiore varietà di informazioni. In cambio, forme diverse possono finire per esprimere lo stesso concetto o la stessa relazione, e serve quindi una successiva fase di consolidamento.
+
+\section{Canonicalizzazione ed entity resolution}
+\label{sec:canonicalizzazione_er}
+
+La canonicalizzazione serve a ridurre ridondanze e ambiguità nella conoscenza estratta. In un sistema a schema aperto, ad esempio, predicati come \emph{uses}, \emph{deploys} e \emph{leverages} possono essere generati separatamente pur descrivendo relazioni semanticamente molto vicine, e lo stesso può accadere per i tipi delle entità.
+
+
+\noindent
+Il problema è stato affrontato in diversi lavori sulla costruzione di Open Knowledge Base. CESI canonicalizza noun phrase e relation phrase usando embedding e informazioni aggiuntive ricavate dal contesto e da risorse esterne \cite{CESI}: gli elementi vengono rappresentati in uno spazio vettoriale e poi raggruppati tramite clustering. Gli approcci basati solo su similarità e clustering possono però sovra-generalizzare, unificando elementi vicini nello spazio semantico che rappresentano relazioni diverse.
+
+
+\noindent
+EDC, \emph{Extract, Define, Canonicalize}, affronta il problema dividendo la costruzione del Knowledge Graph in tre fasi \cite{EDC}:
+\begin{enumerate}
+    \item estrazione libera delle informazioni;
+    \item definizione degli elementi dello schema emerso;
+    \item canonicalizzazione dello schema e delle triple.
+\end{enumerate}
+Il framework funziona sia con uno schema target sia senza; nel secondo caso la struttura viene generata dinamicamente a partire dalla conoscenza estratta. Per questo lavoro conta soprattutto che l'estrazione iniziale resti separata dalla successiva organizzazione dello schema.
+
+
+\noindent
+La canonicalizzazione dello schema, però, non risolve l'identità delle entità. L'\emph{entity resolution} ha l'obiettivo di determinare quando due o più mention si riferiscono alla stessa entità del mondo reale, ed è un problema distinto dalla normalizzazione lessicale: due stringhe simili possono indicare entità diverse, e due nomi del tutto diversi possono indicare la stessa entità.
+
+
+\noindent
+Nel dominio CTI il fenomeno è evidente per i threat actor. HiP costruisce cluster di alias combinando tassonomie e mapping provenienti da più fonti e mostra che lo stesso attore può essere identificato con numerose denominazioni diverse \cite{Hesperus}. Anche APT-ClaritySet affronta esplicitamente la normalizzazione degli alias, nella costruzione di un dataset di malware attribuiti a gruppi APT \cite{APT}.
+
+
+\noindent
+In un Knowledge Graph un errore di entity resolution può assumere due forme principali. Si ha un \emph{under-merge} quando due mention della stessa entità restano separate, e il grafo perde una possibile connessione. Si ha un \emph{over-merge} quando due entità diverse vengono fuse per errore. Nel dominio CTI questo secondo caso può essere particolarmente problematico, perché introduce nel grafo collegamenti che le fonti non supportano.
+
+
+\noindent
+Per questo motivo, in questo lavoro canonicalizzazione ed entity resolution sono due fasi distinte: la prima riguarda l'organizzazione dello schema, la seconda l'identità delle entità presenti nel corpus.
+
+\section{Lavori correlati}
+\label{sec:lavori_correlati}
+
+Diversi lavori recenti affrontano parti del problema considerato in questa tesi.
+
+
+\noindent
+CTINexus propone una pipeline basata su Large Language Models per estrarre conoscenza da report CTI e costruire Cybersecurity Knowledge Graph \cite{CTINexus}. Il sistema usa in-context learning, entity alignment e relation prediction, e mostra che gli LLM possono trasformare report testuali in rappresentazioni strutturate. L'approccio resta però legato a un'ontologia fornita al sistema, mentre questo lavoro considera uno scenario in cui lo schema emerge dal corpus.
+
+
+\noindent
+EDC affronta direttamente la Knowledge Graph Construction in assenza di uno schema predefinito \cite{EDC}. Il paradigma \emph{Extract, Define, Canonicalize} che introduce è un riferimento metodologico per la fase di canonicalizzazione sviluppata nella tesi.
+
+
+\noindent
+CESI tratta la canonicalizzazione di Open Knowledge Base con embedding, clustering e side information \cite{CESI}. Il lavoro mostra l'utilità di combinare informazioni semantiche e contestuali, ma anche i limiti degli approcci basati prevalentemente sul clustering.
+
+
+\noindent
+HiP si occupa in modo specifico della nomenclatura dei threat actor, costruendo cluster di alias a partire da tassonomie e mapping di fonti diverse \cite{Hesperus}. Dimostra quantitativamente la frammentazione del naming CTI ed è un riferimento diretto per l'entity resolution cross-vendor. APT-ClaritySet affronta un problema collegato: nella costruzione di dataset di malware APT introduce un processo di alias normalization per riconciliare denominazioni provenienti da fonti diverse \cite{APT}.
+
+
+\noindent
+Un altro filone riguarda l'uso dei Knowledge Graph per il retrieval. McGreivy et al. mostrano, in un dominio diverso dalla cybersecurity, che una rappresentazione a Knowledge Graph permette di recuperare relazioni globali e cross-documento difficili da ottenere con un retrieval basato solo su frammenti testuali \cite{Forest}. Il principio interessa anche questa tesi, che punta a usare il grafo consolidato per correlare informazioni distribuite tra più report.
+
+
+\noindent
+Infine, il SoK di B{\"u}chel et al. analizza sistematicamente gli approcci all'estrazione automatica di Tattiche, Tecniche e Procedure da report CTI \cite{SoKTTP}. Gli autori rilevano che i sistemi sono difficili da confrontare perché usano dataset, ontologie e configurazioni sperimentali diversi, e indicano la necessità di valutazioni riproducibili e di confronti con baseline adeguate.
+
+\section{Research gap}
+\label{sec:research_gap}
+
+I lavori analizzati coprono diverse componenti necessarie a costruire conoscenza strutturata da report CTI: approcci per l'estrazione automatica di entità e relazioni, tecniche per la canonicalizzazione di Knowledge Graph aperti e risorse per riconciliare le nomenclature dei threat actor.
+
+
+\noindent
+Resta aperto il problema di integrare questi elementi in un'unica pipeline in cui:
+\begin{itemize}
+    \item il Knowledge Graph venga costruito direttamente da report CTI non strutturati;
+    \item lo schema non venga completamente imposto prima dell'estrazione;
+    \item la conoscenza estratta mantenga il collegamento con l'evidenza testuale originale;
+    \item l'entity resolution venga applicata esplicitamente tra report differenti;
+    \item le decisioni di consolidamento siano valutate separatamente dalla qualità dell'estrazione;
+    \item il beneficio del consolidamento venga misurato anche rispetto alla capacità di correlare informazioni cross-report.
+\end{itemize}
+È in questo spazio che si colloca il presente lavoro. Più che proporre un nuovo metodo di estrazione basato esclusivamente su un Large Language Model, la tesi studia come la conoscenza estratta liberamente da report diversi possa essere progressivamente organizzata, consolidata e resa utilizzabile in un Knowledge Graph, mantenendo la tracciabilità verso le fonti originarie.
+
+
+\noindent
+Il capitolo successivo formalizza questo problema e descrive la metodologia sperimentale usata per valutarlo.
+\newpage

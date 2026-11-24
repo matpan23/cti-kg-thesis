@@ -1,0 +1,454 @@
+\chapter{Problema di ricerca e metodologia sperimentale}
+\label{chap:metodologia}
+
+Il capitolo precedente ha mostrato che, quando un Knowledge Graph viene costruito da report di Cyber Threat Intelligence provenienti da fonti eterogenee, all'estrazione di entità e relazioni deve seguire una fase di organizzazione e consolidamento; senza di essa, informazioni equivalenti restano rappresentate come elementi indipendenti.
+
+
+\noindent
+Questo capitolo formalizza il problema e descrive la metodologia usata per valutare sperimentalmente la soluzione proposta. La valutazione si concentra sul contributo delle fasi di consolidamento, in particolare la canonicalizzazione dello schema e l'entity resolution cross-report, più che sulla capacità di un Large Language Model di produrre triple a partire dal testo. È organizzata in modo modulare: le componenti della pipeline vengono considerate separatamente, così da distinguere gli errori introdotti durante l'estrazione da quelli dovuti alla canonicalizzazione o alla risoluzione delle entità.
+
+\section{Formalizzazione del problema}
+\label{sec:formalizzazione_problema}
+
+Sia dato un corpus di report di Cyber Threat Intelligence:
+
+\[
+\mathcal{D} = \{d_1,d_2,\ldots,d_n\}
+\]
+
+
+\noindent
+dove ciascun documento $d_i$ contiene informazioni testuali relative a entità, eventi e relazioni del dominio CTI.
+
+
+\noindent
+Da ogni documento il sistema produce un insieme di mention di entità:
+
+\[
+M_i = \{m_1,m_2,\ldots,m_k\}
+\]
+
+
+\noindent
+e un insieme di asserzioni relazionali:
+
+\[
+R_i = \{(m_s,p,m_o)\}
+\]
+
+
+\noindent
+dove $m_s$ e $m_o$ sono rispettivamente le mention associate al soggetto e all'oggetto, mentre $p$ è il predicato estratto dal testo.
+
+
+\noindent
+Poiché l'estrazione avviene senza un vocabolario completo di relazioni definito a priori, predicati semanticamente equivalenti possono comparire in forme diverse; allo stesso modo, mention diverse possono riferirsi alla stessa entità reale. La costruzione del Knowledge Graph richiede quindi due trasformazioni. La prima è la \textbf{canonicalizzazione dello schema}, che associa forme diverse di uno stesso concetto o predicato a una rappresentazione condivisa. La seconda è l'\textbf{entity resolution}, che associa le mention estratte a un insieme di entità canoniche:
+
+\[
+f : M \rightarrow E
+\]
+
+
+\noindent
+dove $M$ è l'insieme complessivo delle mention presenti nel corpus ed $E$ l'insieme delle entità canoniche.
+
+
+\noindent
+La difficoltà principale sta nel determinare correttamente questa funzione quando le mention provengono da report diversi e possono avere denominazioni, contesti e informazioni associate non uniformi. Una fusione troppo conservativa produce \emph{under-merge} e lascia separate mention della stessa entità; una fusione troppo permissiva produce \emph{over-merge} e unifica entità diverse. Nel dominio CTI il secondo errore pesa di più, perché può propagare nel grafo relazioni e attribuzioni che le evidenze originali non supportano.
+
+
+\noindent
+Per questo il sistema tiene l'evidenza estratta dal testo separata dalle successive decisioni di consolidamento e conserva la provenance delle informazioni lungo tutta la pipeline.
+
+\section{Research Questions}
+\label{sec:rq_metodologia}
+
+La valutazione sperimentale segue le Research Questions introdotte nel Capitolo~\ref{chap:introduzione}, a partire dalla domanda generale:
+\begin{quote}
+\textit{In che misura l'induzione dinamica dello schema e un processo di entity resolution provenance-aware migliorano la qualità, la correlazione cross-report e l'utilità di retrieval di un Knowledge Graph di Cyber Threat Intelligence costruito direttamente da testo non strutturato?}
+\end{quote}
+Di seguito ciascuna Research Question viene tradotta in obiettivi sperimentali.
+
+\paragraph{RQ1 -- Estrazione della conoscenza.}
+La prima domanda valuta la capacità del sistema di individuare correttamente entità e relazioni direttamente dai report. L'analisi considera separatamente il riconoscimento delle mention, l'individuazione delle coppie di entità coinvolte in una relazione e la corretta estrazione delle triple.
+
+\paragraph{RQ2 -- Canonicalizzazione dello schema.}
+La seconda domanda valuta se normalizzazione e canonicalizzazione riducano davvero la frammentazione dello schema senza fondere relazioni semanticamente diverse. Oltre al grado di compressione dello schema si considera quindi la correttezza delle fusioni effettuate.
+
+\paragraph{RQ3 -- Entity resolution cross-report.}
+La terza Research Question è il nucleo del lavoro. Si verifica se l'uso progressivo di segnali lessicali, semantici, strutturali e contestuali permetta di riconoscere entità equivalenti tra report diversi meglio di strategie più semplici, distinguendo in particolare tra false merge e missed merge.
+
+\paragraph{RQ4 -- Utilità del Knowledge Graph.}
+La quarta domanda valuta l'effetto del consolidamento sui task downstream: si verifica se il Knowledge Graph consolidato permetta di recuperare più efficacemente informazioni distribuite tra documenti diversi e di identificare collegamenti cross-report che non emergerebbero analizzando i report singolarmente.
+
+\section{Corpus}
+\label{sec:corpus}
+
+Il corpus è composto da report pubblici di Cyber Threat Intelligence provenienti da fonti diverse. I documenti originali vengono mantenuti in forma read-only e sono la sorgente primaria da cui derivano tutte le rappresentazioni successive.
+
+
+\noindent
+Prima di eseguire la pipeline il corpus viene controllato. Per ciascun report vengono raccolti, quando disponibili, almeno il vendor, il titolo e la data di pubblicazione. I duplicati vengono analizzati su due livelli:
+\begin{itemize}
+    \item hash esatto, per individuare file identici;
+    \item confronto dei contenuti, per individuare eventuali near-duplicate derivanti dalla ripubblicazione dello stesso report con differenze di formattazione.
+\end{itemize}
+Un'altra verifica preliminare riguarda la presenza nel corpus di entità potenzialmente condivise tra vendor diversi.
+
+
+\noindent
+In questa fase le liste pubbliche di alias servono solo a misurare quanto il problema cross-report sia presente nei dati e, a seconda della configurazione sperimentale, come risorsa di valutazione esterna. In particolare vengono analizzati:
+\begin{itemize}
+    \item la presenza di cluster di alias rappresentati attraverso più denominazioni;
+    \item il numero di vendor differenti nei quali tali denominazioni compaiono;
+    \item la presenza di coppie lessicalmente simili che appartengono invece a entità differenti.
+\end{itemize}
+Quest'ultima categoria viene usata per costruire casi negativi difficili, utili a valutare il rischio di over-merge.
+
+Il corpus finale è composto da 988 report, ottenuti unendo tre collezioni: APTnotes (258 report), CyberMonitor APT Campaign Collection (635) e una raccolta di report recenti fornita per la tesi (95). La deduplicazione ha rimosso prima i duplicati esatti e poi 52 near-duplicate confermati manualmente, cioè ripubblicazioni dello stesso report con formattazione diversa. Il testo di ciascun report è ricostruito dal documento originale ed è identificato da un hash SHA-256, così che ogni offset successivo faccia riferimento a una rappresentazione immutabile.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Caratteristica} & \textbf{Valore} \\
+\midrule
+Report dopo la deduplicazione & 988 \\
+Publisher distinti (dopo normalizzazione) & 317 \\
+Periodo coperto & 2006--2026 \\
+Lunghezza media / mediana (caratteri) & 30.799 / 19.995 \\
+Chunk prodotti (Capitolo~\ref{chap:architettura}) & 24.570 \\
+Cluster di alias di riferimento attestati nel corpus & 384 \\
+\quad di cui con almeno due alias diversi & 156 \\
+Mediana dei vendor per cluster attestato & 2 \\
+\bottomrule
+\end{tabular}
+\caption{Statistiche descrittive del corpus.}
+\label{tab:corpus}
+\end{table}
+
+\noindent
+La verifica preliminare conferma che il problema affrontato è presente nei dati: 384 cluster di alias di threat actor sono attestati nel corpus tramite corrispondenza esatta dei nomi, 156 con almeno due denominazioni diverse, e la mediana dei vendor distinti per cluster attestato è pari a 2. Poiché la corrispondenza esatta non cattura varianti come \quotes{Poison Ivy} e \quotes{PoisonIvy}, questi valori sono un limite inferiore.
+
+\section{Costruzione del gold set}
+\label{sec:gold_set}
+
+Per valutare l'estrazione serve un insieme di riferimento indipendente dalle predizioni del sistema. Il gold set viene costruito su un sottoinsieme stratificato del corpus: la selezione prevista comprende fino a 25 report, bilanciati rispetto alle fonti, con un sovracampionamento dei documenti che contengono entità rilevanti per la correlazione cross-report. Il sovracampionamento è voluto: uno degli obiettivi principali della tesi è il collegamento tra documenti diversi, e il gold set deve contenere abbastanza casi in cui questo fenomeno si possa osservare.
+
+
+\noindent
+Le linee guida di annotazione non impongono tipi di entità o predicati predefiniti. Gli annotatori stabiliscono se una mention rappresenta un'entità rilevante e se una relazione è effettivamente espressa nel testo, in modo coerente con la natura schema-free dell'estrazione.
+
+\subsection{Generazione dei candidati}
+
+Per ridurre il carico di annotazione, un insieme iniziale di mention candidate viene generato con GLiNER. Essere proposta da GLiNER non basta perché una mention entri nel gold set: ogni candidato viene valutato in modo indipendente dagli annotatori, che possono anche proporre mention assenti dall'insieme iniziale.
+
+
+\noindent
+La versione del modello, le etichette usate e la soglia di selezione vengono registrate nella configurazione dell'esperimento, così che la costruzione del gold set sia riproducibile.
+
+\subsection{Protocollo di annotazione}
+
+L'annotazione coinvolge due modelli linguistici appartenenti, per quanto possibile, a famiglie diverse, e i loro disaccordi vengono poi risolti da un arbitro umano. I ruoli sono:
+\begin{itemize}
+    \item \textbf{Annotatore A}: primo modello linguistico, Claude Opus 5.5 High;
+    \item \textbf{Annotatore B}: secondo modello linguistico, Gemini Hydrogen 4 High;
+    \item \textbf{Arbitro}: revisore umano che interviene esclusivamente sui disaccordi;
+    \item \textbf{Coordinatore}: prepara i pacchetti, valida i file e calcola le metriche di accordo.
+\end{itemize}
+Prima della campagna di annotazione si esegue una fase di calibrazione di 24 item. Per superarla servono almeno 22 risposte corrette su 24 e almeno 3 su 4 per ciascuna famiglia di esempi. La calibrazione viene ripetuta solo se cambia uno degli annotatori.
+
+
+\noindent
+L'annotazione di ciascun report procede nelle fasi seguenti.
+
+\paragraph{E1 -- Entità.}
+
+Ogni annotatore valuta ciascun candidato proposto da GLiNER con una decisione \texttt{PRESENT} o \texttt{ABSENT} e può proporre mention valide non individuate dal modello.
+
+\paragraph{E2 -- Mention aggiunte.}
+
+Le mention aggiuntive proposte dai due annotatori vengono raccolte, rese anonime rispetto alla loro provenienza e deduplicate esclusivamente sulla base dello span esatto. Entrambi gli annotatori valutano poi l'insieme delle nuove mention, senza modificare le decisioni già espresse nella fase E1.
+
+\paragraph{Accordo sulle entità.}
+
+L'accordo viene calcolato sull'universo completo dei candidati, composto dalle mention proposte automaticamente e da quelle aggiunte durante l'annotazione. Come misura di inter-annotator agreement si usa il coefficiente di Cohen $\kappa$, e il gold set è considerato sufficientemente affidabile se:
+
+\[
+\kappa \geq 0.70
+\]
+
+
+\noindent
+L'arbitraggio umano avviene solo dopo il calcolo dell'accordo, così che nessuno dei due annotatori possa modificare le proprie decisioni conoscendo quelle dell'altro.
+
+\paragraph{R1 -- Relazioni.}
+
+Una volta congelato l'inventario delle entità si passa alle relazioni. Per ogni coppia di entità appartenente alla stessa unità di evidenza, gli annotatori indicano se una relazione è presente o assente. Se è presente vengono registrati anche:
+\begin{itemize}
+    \item soggetto;
+    \item predicato;
+    \item oggetto;
+    \item stato dell'asserzione;
+    \item evidenza testuale.
+\end{itemize}
+Lo stato distingue tra relazioni \texttt{ASSERTED}, \texttt{HEDGED} e \texttt{NEGATED}.
+
+
+\noindent
+L'accordo sulle relazioni viene calcolato sulla decisione binaria \texttt{PRESENT}/\texttt{ABSENT}, ancora con Cohen $\kappa$ e soglia minima pari a 0.70. Solo dopo il calcolo dell'accordo vengono arbitrati i disaccordi e congelato il gold set definitivo del report.
+
+\subsection{Pilot e campagna di annotazione}
+
+Prima dell'annotazione completa, il protocollo è stato applicato a un pilot di tre report, identificati come G09, G11 e G24, per verificare la comprensibilità delle linee guida, il formato dei file e il funzionamento della procedura prima di estenderla al resto del gold set.
+
+
+\noindent
+La campagna completa viene eseguita in lotti di 5--6 report, così da monitorare l'accordo sia per singolo lotto sia in modo cumulativo. I risultati quantitativi del pilot e della campagna sono presentati nel Capitolo~\ref{chap:risultati}.
+
+\section{Protocollo di valutazione}
+\label{sec:protocollo_valutazione}
+
+Poiché il sistema non usa uno schema fisso imposto a priori, la valutazione non può basarsi solo sulla conformità a una determinata ontologia. La metodologia è quindi organizzata su tre livelli:
+\begin{enumerate}
+    \item qualità dell'estrazione;
+    \item qualità del consolidamento e dell'entity resolution;
+    \item utilità nei task downstream.
+\end{enumerate}
+A questi si aggiungono metriche operative sul costo e sulle prestazioni della pipeline.
+
+\subsection{Valutazione dell'estrazione}
+
+La prima parte della valutazione confronta le mention e le relazioni prodotte dalla pipeline con quelle del gold set. Per le entità si usano due criteri.
+
+\paragraph{Exact match.}
+
+Una mention è corretta quando gli offset iniziale e finale coincidono con quelli della mention gold.
+
+\paragraph{Partial match.}
+
+Una mention è parzialmente corretta quando il suo span si sovrappone almeno in parte a quello gold.
+
+
+\noindent
+L'abbinamento è uno a uno: ciascuna mention gold può essere associata al massimo a una mention predetta. Per entrambi i criteri si calcolano Precision, Recall e F1-score.
+
+\subsection{Valutazione delle relazioni}
+
+Le relazioni vengono valutate con tre criteri progressivamente più restrittivi.
+
+\paragraph{Exact.}
+
+Gli span di soggetto e oggetto devono coincidere con quelli gold. La direzione viene ignorata e il predicato deve corrispondere dopo normalizzazione.
+
+\paragraph{Partial.}
+
+Sono ammesse sovrapposizioni parziali degli span. I predicati possono essere considerati equivalenti sulla base della normalizzazione o della successiva canonicalizzazione.
+
+\paragraph{Strict.}
+
+Gli span devono coincidere esattamente, la direzione tra soggetto e oggetto deve essere corretta e il predicato deve essere associato allo stesso elemento canonico.
+
+
+\noindent
+Il criterio strict è un adattamento imposto dal gold set di questo lavoro: le entità vengono annotate senza tipi appartenenti a un'ontologia prefissata, quindi non si può usare direttamente un criterio strict basato sulla corrispondenza dei tipi.
+
+
+\noindent
+Si misura inoltre a parte la capacità dell'estrattore di individuare la coppia di entità corretta, indipendentemente dal predicato assegnato (\emph{pair detection}). Poiché il criterio partial richiede, oltre al predicato compatibile, che la coppia sia corretta, la pair detection è anche un limite superiore per il partial. Anche le relazioni negate sono trattate separatamente: una predizione positiva che corrisponde a una relazione marcata come \texttt{NEGATED} viene contabilizzata a parte.
+
+\paragraph{Unità di valutazione e varianti degli annotatori.}
+Per le coppie di entità su cui entrambi gli annotatori hanno indicato una relazione, il gold conserva entrambe le formulazioni (predicato, direzione, evidenza) senza sceglierne una. L'unità di valutazione è quindi la relazione presente tra due entità, con una o più asserzioni alternative: quelle dei due annotatori per le coppie concordi, quella dell'arbitro per le coppie arbitrate. Una predizione è corretta se soddisfa il criterio rispetto ad almeno una delle alternative, e ogni unità conta una sola volta. La regola è stata fissata e versionata prima di calcolare qualsiasi punteggio sulle relazioni; come analisi di sensibilità si riportano anche i risultati ottenuti usando le sole asserzioni dell'annotatore A o del solo B.
+
+\paragraph{Soglia di accettazione.}
+Prima di costruire l'entity resolution sull'output dell'estrazione si richiede un F1 partial sulle relazioni, calcolato sull'intero gold set, di almeno 0{,}75. Se la soglia non è raggiunta, sono ammessi solo interventi sull'estrazione (prompt o chunking), sviluppati su report esterni al gold set e valutati con un'unica esecuzione finale.
+
+\subsection{Provenance}
+
+Poiché il sistema deve mantenere la tracciabilità verso il testo originale, oltre a entità e relazioni vengono misurati:
+\begin{itemize}
+    \item precision e recall degli span di evidenza;
+    \item \emph{unsupported edge rate}, ossia la quota di archi del grafo che non possono essere ricondotti a una specifica evidenza testuale.
+\end{itemize}
+\section{Valutazione della canonicalizzazione}
+\label{sec:valutazione_canonicalizzazione}
+
+La canonicalizzazione viene valutata considerando insieme la riduzione della frammentazione e la correttezza delle fusioni. Contare i predicati prima e dopo la canonicalizzazione non basta, perché una forte riduzione ottenuta fondendo relazioni semanticamente diverse peggiorerebbe il grafo.
+
+
+\noindent
+Si considerano quindi due forme di \emph{compression ratio}: la prima opera sul numero di predicati distinti prima e dopo la canonicalizzazione, la seconda è pesata sulle asserzioni e misura la quota effettiva di archi del grafo associata a predicati canonici condivisi. Si misura anche il numero di predicati canonici necessario per coprire l'80\% e il 90\% delle asserzioni.
+
+
+\noindent
+La qualità delle fusioni viene valutata a parte su un campione di coppie di predicati, che comprende coppie unificate dal sistema e coppie semanticamente vicine rimaste separate. Gli annotatori stabiliscono se le due espressioni rappresentano la stessa relazione con ruoli e direzione invariati. In questo modo si misurano sia le fusioni scorrette sia quelle mancate.
+
+\section{Valutazione dell'entity resolution}
+\label{sec:valutazione_er}
+
+L'entity resolution è la componente centrale della valutazione. In coerenza con la regola di non contaminazione fissata all'inizio del lavoro, le liste pubbliche di alias (MITRE ATT\&CK Groups e Malpedia) non sono mai usate dal resolver e servono solo a costruire il riferimento di valutazione. Una mention estratta dal corpus viene etichettata quando la sua forma superficiale normalizzata coincide con un alias non ambiguo di un cluster di riferimento; l'etichetta è l'identificativo del cluster. Sul grafo costruito nella tesi si ottengono così 4.560 mention etichettate appartenenti a 321 cluster, di cui 118 attestati in più report con almeno due denominazioni diverse. Il riferimento si ottiene senza annotazione manuale ed è interamente riproducibile.
+
+
+\noindent
+Il resolver raggruppa tutte le mention del corpus, ma le metriche sono calcolate sul sottoinsieme etichettato. Le coppie molto simili come stringa ma appartenenti a cluster diversi, individuate durante l'analisi del corpus, costituiscono gli \emph{hard negative}.
+
+
+\noindent
+La valutazione combina più metriche. A livello di coppie si calcolano:
+\begin{itemize}
+    \item Pairwise Precision;
+    \item Pairwise Recall;
+    \item Pairwise F1-score.
+\end{itemize}
+A livello di cluster si usano metriche comuni nei problemi di coreference:
+\begin{itemize}
+    \item B$^3$;
+    \item MUC;
+    \item CEAF.
+\end{itemize}
+A queste si aggiungono cluster purity, Normalized Mutual Information (NMI) e Adjusted Rand Index (ARI).
+
+
+\noindent
+Si distinguono in particolare:
+\begin{itemize}
+    \item \textbf{false-merge rate}, relativo a entità differenti fuse erroneamente;
+    \item \textbf{missed-merge rate}, relativo a mention equivalenti non riconciliate.
+\end{itemize}
+Le due misure vengono riportate separatamente al variare della soglia decisionale.
+
+
+\noindent
+Per l'obiettivo specifico della tesi si introducono anche due misure dedicate. Il \emph{cross-report linking rate} è la quota di cluster di riferimento presenti in almeno due report le cui mention vengono ricondotte alla stessa entità canonica. La \emph{cross-alias recall} è la recall calcolata solo sulle coppie di mention con nomi diversi e provenienti da report diversi: un approccio basato sulla corrispondenza esatta delle stringhe ottiene zero per costruzione, quindi questa misura isola la capacità di scoprire gli alias.
+
+
+\noindent
+Le risorse esterne sugli alias riflettono quanto affermato dal reporting pubblico, non una verità assoluta sull'attribuzione degli attori. Inoltre il riferimento copre i threat actor presenti nelle liste: famiglie di malware e campagne sono valutate tramite la protezione sugli identificatori tecnici e l'analisi qualitativa.
+
+\section{Baseline}
+\label{sec:baseline}
+
+Le prestazioni della pipeline vengono confrontate con strategie progressivamente più complesse.
+
+
+\noindent
+Per l'estrazione viene mantenuta almeno una baseline non generativa, così che il confronto non avvenga solo tra diverse configurazioni di Large Language Models. La scelta risponde anche ai problemi di comparabilità segnalati dal SoK sull'estrazione automatica di TTP da report CTI \cite{SoKTTP}.
+
+
+\noindent
+Per l'entity resolution vengono considerate almeno:
+\begin{itemize}
+    \item corrispondenza esatta delle stringhe;
+    \item matching basato sulla similarità lessicale;
+    \item resolver disponibile nella pipeline Neo4j GraphRAG;
+    \item pipeline proposta completa.
+\end{itemize}
+Oltre a confrontare sistemi completi, queste baseline permettono di stimare quanto ciascun segnale aggiuntivo contribuisca alla qualità finale del consolidamento.
+
+
+\noindent
+Per il retrieval il riferimento è un approccio RAG basato solo su recupero vettoriale, confrontato con il retrieval sul grafo e con una configurazione ibrida.
+\section{Ablation study}
+\label{sec:ablation}
+
+Per isolare il contributo delle principali componenti vengono definiti quattro ablation study.
+\begin{table}[ht]
+\centering
+\begin{tabular}{p{1cm} p{5.5cm} p{7cm}}
+\hline
+\textbf{ID} & \textbf{Confronto} & \textbf{Obiettivo} \\
+\hline
+A1 & Closed schema vs open schema &
+Valutare il costo dell'estrazione schema-free rispetto a uno schema predefinito. \\
+
+A2 & Open senza canonicalizzazione vs canonicalizzazione &
+Misurare il contributo del consolidamento dello schema. \\
+
+A3 & Stringa $\rightarrow$ embedding $\rightarrow$ graph context $\rightarrow$ LLM adjudication &
+Misurare il contributo progressivo dei segnali utilizzati nell'entity resolution. \\
+
+A4 & Modello cloud vs modello open-weight vs GLiNER &
+Valutare la dipendenza delle prestazioni dalla famiglia di modelli utilizzata. \\
+\hline
+\end{tabular}
+\caption{Ablation study previsti nella metodologia sperimentale.}
+\label{tab:ablation}
+\end{table}
+L'ablation A3 è la più importante per la tesi, perché verifica se il miglioramento dell'entity resolution derivi davvero dalle informazioni semantiche e strutturali introdotte o semplicemente da un matching più permissivo.
+\newpage
+
+\section{Valutazione downstream}
+\label{sec:downstream}
+
+L'ultima parte della valutazione misura se il consolidamento del Knowledge Graph porti un beneficio osservabile nei task finali di retrieval e correlazione cross-report.
+
+
+\noindent
+Per il recupero di report correlati si usano:
+\begin{itemize}
+    \item Precision@k;
+    \item Recall@k;
+    \item Mean Average Precision (MAP);
+    \item Mean Reciprocal Rank (MRR).
+\end{itemize}
+Per i task di retrieval si considerano inoltre Recall@k, nDCG ed evidence recall.
+
+
+\noindent
+La valutazione comprende anche query multi-hop, in particolare quelle la cui risposta richiede informazioni distribuite tra report diversi. Il confronto principale è tra:
+\begin{itemize}
+    \item retrieval vettoriale;
+    \item retrieval sul grafo;
+    \item approccio ibrido.
+\end{itemize}
+Il confronto serve a misurare in quali tipologie di query il consolidamento della conoscenza dà un vantaggio, senza presupporre che il Knowledge Graph sia sempre superiore.
+
+\section{Metriche operative e riproducibilità}
+\label{sec:metriche_operative}
+
+Oltre alle metriche di qualità vengono raccolti indicatori sul costo operativo della pipeline:
+\begin{itemize}
+    \item numero di token elaborati per report;
+    \item latenza per report;
+    \item costo di elaborazione;
+    \item percentuale di estrazioni fallite.
+\end{itemize}
+Ogni esperimento è associato a una configurazione versionata e a un seed, così che le esecuzioni siano riproducibili.
+
+
+\noindent
+File intermedi, configurazioni, annotazioni e metriche vengono conservati separatamente dagli input originali, che non vengono modificati durante il processo.
+
+\section{Threats to validity}
+\label{sec:threats_validity}
+
+La metodologia ha alcuni limiti di cui tenere conto nell'interpretare i risultati.
+
+
+\noindent
+Il primo è la dimensione del gold set: la sua costruzione richiede un processo di annotazione articolato e viene quindi applicata solo a un sottoinsieme del corpus.
+
+
+\noindent
+Il secondo riguarda la natura degli annotatori. Il protocollo usa due modelli linguistici e un arbitro umano, quindi il coefficiente di Cohen $\kappa$ misura l'accordo tra i due modelli, non tra due annotatori umani indipendenti. Inoltre non si può garantire del tutto che un Large Language Model non usi conoscenze acquisite durante l'addestramento, anche quando le istruzioni chiedono di basarsi solo sul testo fornito.
+
+
+\noindent
+La generazione iniziale dei candidati tramite GLiNER è un'ulteriore possibile fonte di bias: anche se gli annotatori possono aggiungere mention mancanti, l'universo iniziale dei candidati dipende comunque dal comportamento del modello.
+
+
+\noindent
+Per l'entity resolution, le risorse esterne usate per validare gli alias riportano associazioni pubblicate da vendor e knowledge base, non una ground truth assoluta sull'identità o sull'attribuzione dei threat actor.
+
+
+\noindent
+Infine, il confronto con lavori precedenti va interpretato con cautela. Come osserva il SoK di B{\"u}chel et al., dataset, ontologie e protocolli di valutazione diversi rendono spesso non direttamente confrontabili i risultati numerici riportati in letteratura \cite{SoKTTP}. Per questo la valutazione principale si basa su confronti eseguiti sullo stesso corpus e con lo stesso protocollo sperimentale.
+
+\section{Sintesi della metodologia}
+\label{sec:sintesi_metodologia}
+
+La metodologia valuta separatamente le fasi che trasformano i report CTI in conoscenza consolidata. L'estrazione viene valutata rispetto alle evidenze testuali; la canonicalizzazione considerando insieme la riduzione della frammentazione e la correttezza delle fusioni; l'entity resolution con metriche pairwise e di clustering; il Knowledge Graph risultante rispetto alla capacità di supportare correlazione e retrieval cross-report. In questo modo ogni miglioramento o errore può essere attribuito alla componente che lo produce.
+
+
+\noindent
+Il capitolo successivo descrive l'architettura progettata per implementare questo processo.

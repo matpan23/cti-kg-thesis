@@ -1,0 +1,170 @@
+\documentclass[11pt,oneside]{book}
+\usepackage[english, italian]{babel} 
+\usepackage{microtype}
+\usepackage{threeparttable}
+\usepackage{amsmath}
+\usepackage{pythonhighlight}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{afterpage}
+\usepackage[utf8]{inputenc}
+\usepackage{subfigure}
+\usepackage{booktabs} 
+\usepackage{epsfig}
+\usepackage{amsmath, amssymb}
+\usepackage{setspace}
+\usepackage[linesnumbered,lined,commentsnumbered,italiano]{algorithm2e}
+\usepackage{fancybox}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{graphicx}
+\usepackage{todonotes}
+\usepackage{moreverb}
+\usepackage[labelfont=it,textfont={it}]{caption}
+\usepackage[final,bookmarks,breaklinks,colorlinks,allcolors=black]{hyperref}
+\usepackage{color}
+%\usepackage[block=ragged,backend=biber,natbib=true, sorting=none]{biblatex} 
+% Use the bibtex backend with the authoryear citation style (which resembles APA)
+\usepackage{cite}
+%\addbibresource{bibliography.bib} % The filename of the bibliography
+%\usepackage[autostyle=true]{csquotes} % Required to generate language-dependent quotes in the bibliography
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\definecolor{mygreen}{rgb}{0,0.6,0}
+\definecolor{mygray}{rgb}{0.5,0.5,0.5}
+\definecolor{mymauve}{rgb}{0.58,0,0.82}
+\lstset{ %
+	backgroundcolor=\color{white},   % choose the background color; you must add \usepackage{color} or \usepackage{xcolor}; should come as last argument
+	basicstyle=\footnotesize,        % the size of the fonts that are used for the code
+	breakatwhitespace=false,         % sets if automatic breaks should only happen at whitespace
+	breaklines=true,                 % sets automatic line breaking
+	captionpos=b,                    % sets the caption-position to bottom
+	commentstyle=\color{mygreen},    % comment style
+	deletekeywords={...},            % if you want to delete keywords from the given language
+	escapeinside={\%*}{*)},          % if you want to add LaTeX within your code
+	extendedchars=true,              % lets you use non-ASCII characters; for 8-bits encodings only, does not work with UTF-8
+	frame=single,
+	keepspaces=true,                 % keeps spaces in text, useful for keeping indentation of code (possibly needs columns=flexible)
+	keywordstyle=\color{blue},       % keyword style
+	morekeywords={*,...},            % if you want to add more keywords to the set
+	numbers=left,                    % where to put the line-numbers; possible values are (none, left, right)
+	numberstyle=\tiny\color{mygray}, % the style that is used for the line-numbers
+	rulecolor=\color{black},         % if not set, the frame-color may be changed on line-breaks within not-black text (e.g. comments (green here))
+	showspaces=false,                % show spaces everywhere adding particular underscores; it overrides 'showstringspaces'
+	showstringspaces=false,          % underline spaces within strings only
+	showtabs=false,                  % show tabs within strings adding particular underscores
+	stringstyle=\color{mymauve},     % string literal style
+	tabsize=2,	                   % sets default tabsize to 2 spaces
+	title=\lstname                   % show the filename of files included with \lstinputlisting; also try caption instead of title
+}
+%%%%%%%%%%%%%
+\definecolor{gray}{rgb}{0.4,0.4,0.4}
+\definecolor{darkblue}{rgb}{0.0,0.0,0.6}
+\definecolor{cyan}{rgb}{0.0,0.6,0.6}
+\definecolor{mygreen}{RGB}{69,141,50}
+
+\definecolor{javared}{rgb}{0.6,0,0} % for strings
+\definecolor{javagreen}{rgb}{0.25,0.5,0.35} % comments
+\definecolor{javapurple}{rgb}{0.5,0,0.35} % keywords
+\definecolor{javadocblue}{rgb}{0.25,0.35,0.75} % javadoc
+
+\lstdefinelanguage{FLY}
+{
+  morestring=[b]",
+  morecomment=[l]{//},
+  morecomment=[s]{/}{/},
+  identifierstyle=\color{black},
+  keywordstyle=\color{javapurple},
+  morekeywords={func,var,while, if, then, else,for, in, println, fly ,on,thenall,as,then,require,native}% list your attributes here
+}
+
+\lstset{language=FLY,
+basicstyle=\ttfamily\scriptsize,
+keywordstyle=\color{javapurple}\bfseries,
+stringstyle=\color{javared},
+commentstyle=\color{javagreen},
+morecomment=[s][\color{javadocblue}]{/*}{/},
+numbers=left,
+numberstyle=\tiny\color{black},
+stepnumber=1,
+numbersep=10pt,
+tabsize=4,
+showspaces=false,
+showstringspaces=false}
+%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand\blankpage{
+    \null
+    \thispagestyle{empty}
+    \addtocounter{page}{-1}
+    \newpage
+}
+
+\newcommand{\quotes}[1]{``#1''}
+
+\usepackage[a-2b,mathxmp]{pdfx}[2018/12/22]
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{Thesis Title}
+\author{Author name}
+\date{\today}
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+\selectlanguage{italian}
+\begin{titlepage}
+\begin{center}
+\epsfig{file=Figure/logo_standard.jpg,width=2.5truecm}\\[0.2truecm]
+{\Large Universit\`a degli Studi di Salerno}\\[0.2truecm]
+{\large Dipartimento di Informatica}\\
+\hrulefill
+\vfill
+{\Large Corso di Laurea Magistrale in Sicurezza Informatica}\\
+
+\vfill\vfill
+\begin{spacing}{1.5}
+{\Huge LLM-INFERRED CROSS-REPORT RELATIONSHIPS PER IL THREAT INTELLIGENCE KNOWLEDGE GRAPH}
+\end{spacing}
+\vfill\vfill
+
+
+{\bf Relatore} \hfill {\bf Candidato}\ \ \\
+Prof. Arcangelo Castiglione\hfill Matteo Panza\\
+Ing. Antonio Formato\hfill Matr. 0522502057\\
+
+
+\vfill
+\hrulefill 
+
+Anno Accademico 2025-2026
+
+\end{center}
+\end{titlepage}
+
+\pagenumbering{gobble}
+%\input{Capitolo 1/dedica}
+\input{Capitolo 1/abstract}
+\vfill
+
+\tableofcontents
+\pagestyle{plain}
+
+\pagenumbering{arabic}
+\thispagestyle{empty}
+
+\input{Capitolo 1/capitolo_1}
+\input{Capitolo 2/capitolo_2}
+\input{Capitolo 3/capitolo_3}
+\input{Capitolo 4/Capitolo_4}
+\input{Capitolo 5/Capitolo_5}
+%\input{Capitolo 6/capitolo_6}
+
+
+\bibliographystyle{plain}
+\bibliography{Bibliografia}{}
+
+%\input{Appendix/Appendice}
+%\input{Capitolo 6/ringraziamenti}
+
+\end{document}

@@ -16,7 +16,8 @@ _ap = argparse.ArgumentParser()
 _ap.add_argument("--source-dir", default="outputs/week2/extraction_full_v5_2_grounding_r1")
 _ap.add_argument("--system-name", default="thesis_pipeline_v5_2")
 _ap.add_argument("--dedup", action="store_true",
-                 help="Pipeline post-processing (no Gold use): drop self-relations (same subject/object span) and "
+                 help="Pipeline post-processing (no Gold use): drop self-relations (same subject/object span or same "
+                      "normalized surface) and "
                       "duplicate assertions with identical subject span, object span and lower-cased predicate "
                       "(they arise from the 200-char chunk overlap); keep the first in chunk order.")
 _A = _ap.parse_args()
@@ -85,7 +86,7 @@ def main() -> int:
         seen = set(); kept = []
         for r in sorted(rel_rows, key=lambda x: (x["report_id"], x["chunk_id"], x["assertion_id"])):
             sp = (r["subject_start_char"], r["subject_end_char_exclusive"]); op = (r["object_start_char"], r["object_end_char_exclusive"])
-            if sp == op:
+            if sp == op or " ".join(r["subject_surface"].casefold().split()) == " ".join(r["object_surface"].casefold().split()):
                 removed["self_relation"] += 1; continue
             k = (r["report_id"], sp, op, " ".join(r["predicate"].casefold().split()))
             if k in seen:

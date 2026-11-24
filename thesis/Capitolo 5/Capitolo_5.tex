@@ -1,0 +1,118 @@
+\chapter{Implementazione}
+\label{chap:implementazione}
+
+Questo capitolo descrive come l'architettura del Capitolo~\ref{chap:architettura} è stata realizzata. Per ogni componente si riportano le scelte di implementazione, i parametri e i volumi di dati elaborati; i risultati della valutazione sono presentati nel Capitolo~6.
+
+\section{Ambiente e riproducibilità}
+\label{sec:ambiente}
+
+La pipeline è scritta in Python e il grafo è memorizzato in Neo4j Community, eseguito localmente in un container Docker. I modelli linguistici sono raggiunti tramite Azure OpenAI: l'estrazione usa \texttt{gpt-4.1-mini} con temperatura 0 e seed fissato a 42, mentre gli embedding usano \texttt{text-embedding-3-large}. Le chiamate al modello sono vincolate da \emph{Structured Outputs}: lo schema della risposta è definito con Pydantic e il servizio garantisce che l'output sia JSON conforme a quello schema.
+
+\noindent
+Ogni esperimento ha un file di configurazione versionato e un seed. Gli artefatti congelati, come il testo dei report, i chunk e l'output dell'estrazione, sono identificati da un hash SHA-256 registrato insieme ai risultati, e ogni passo successivo verifica gli hash prima di usarli. Codice, configurazioni, annotazioni e metriche sono conservati in un repository Git.
+
+\section{Corpus}
+\label{sec:impl_corpus}
+
+Il corpus nasce dall'unione di tre collezioni di report pubblici: APTnotes, la CyberMonitor APT Campaign Collection e una raccolta di report recenti. Il testo dei documenti PDF è estratto con PyMuPDF (versione 1.28.2) e ricostruito in una rappresentazione unica, che diventa la sorgente di tutti gli offset successivi.
+
+\noindent
+La deduplicazione avviene in due fasi. La prima elimina i file identici tramite hash esatto. La seconda individua i near-duplicate: ogni documento, normalizzato solo in memoria, è rappresentato da shingle di cinque parole, e per ogni coppia viene calcolata la similarità di Jaccard, con una firma MinHash a 128 permutazioni a supporto. Le coppie con similarità almeno pari a 0{,}60 entrano in una coda di revisione manuale: nessun documento viene eliminato automaticamente. La revisione ha confermato 52 coppie come stesso report, portando il corpus finale a 988 documenti.
+
+\section{Estrazione deterministica degli indicatori}
+\label{sec:impl_ioc}
+
+Prima di qualsiasi modello linguistico, gli Indicatori di Compromissione vengono estratti con \texttt{iocsearcher} (versione 3.1.0), che riconosce anche le forme \emph{defanged} come \texttt{evil[.]com}. Sono stati selezionati 15 tipi di osservabili, tra cui indirizzi IPv4 e IPv6, domini, URL, hash MD5, SHA-1 e SHA-256, chiavi di registro, CVE e identificativi di tecniche ATT\&CK. Sul corpus sono state trovate 112.352 occorrenze, corrispondenti a 65.114 coppie distinte tipo-valore, in 975 report su 988, senza alcun errore di validazione degli offset. Questo passo è deterministico, garantisce la copertura degli indicatori indipendentemente dal comportamento del modello e fornisce la base per la protezione dalle fusioni errate tra identificatori tecnici.
+
+\section{Suddivisione in chunk}
+\label{sec:impl_chunking}
+
+I report vengono divisi in chunk con un algoritmo ricorsivo che cerca il confine migliore in quest'ordine di priorità: pagina, paragrafo, frase, riga, spazio e, solo in ultima istanza, carattere. La lunghezza obiettivo è di 1.500 caratteri, con un minimo di 900, un massimo di 1.800 e una sovrapposizione di 200 caratteri tra chunk consecutivi. Il risultato sono 24.570 chunk, con una lunghezza mediana di 1.482 caratteri.
+
+\noindent
+Ogni chunk conserva gli offset assoluti nel documento e viene verificato come porzione esatta del testo; un controllo di copertura verifica inoltre che i chunk consecutivi non lascino buchi. Tutti i 988 report superano entrambe le verifiche.
+
+\section{Estrazione schema-free}
+\label{sec:impl_estrazione}
+
+\subsection{Rappresentazione dell'input}
+
+Il chunk viene passato al modello come sequenza di \emph{unità di evidenza} numerate (\texttt{U001}, \texttt{U002}, \ldots), che corrispondono alle righe del documento. Il modello non produce mai offset di carattere: indica le unità che contengono una mention e la sua forma superficiale, e il codice calcola gli offset. Questa scelta nasce da una debolezza nota dei modelli generativi, che non garantiscono offset affidabili, ed è ciò che rende verificabile la provenance.
+
+\subsection{Schema dell'output}
+
+Lo schema vincola il formato della risposta e distingue le forme delle asserzioni, ma non impone alcun vocabolario di tipi di entità o di predicati. L'output è composto da quattro liste:
+\begin{itemize}
+    \item \textbf{entità}, con forma superficiale, unità di menzione, tipo semantico in forma libera e unità di evidenza;
+    \item \textbf{eventi}, con il trigger e un tipo di evento libero;
+    \item \textbf{relazioni tra entità}, con soggetto, predicato libero e oggetto;
+    \item \textbf{argomenti di evento}, che collegano un evento a un'entità tramite un ruolo libero.
+\end{itemize}
+Ogni elemento riporta anche un livello di confidenza.
+
+\subsection{Evoluzione del prompt}
+
+Il prompt è stato sviluppato su un insieme di 20 report di sviluppo, distinti da quelli usati per la valutazione, attraverso versioni successive. Le revisioni hanno affrontato problemi osservati ispezionando manualmente l'output: mention troncate dall'impaginazione dei PDF, frammenti di riga usati come entità, relazioni a lunga distanza nelle tabelle di indicatori e confusione tra relazioni ed eventi. La versione 5.2, usata per il corpus completo, tratta in modo esplicito le mention che attraversano più righe e vieta le relazioni costruite sulla sola co-occorrenza.
+
+\subsection{Esecuzione sul corpus}
+
+L'estrazione è stata eseguita su tutti i 24.570 chunk con un runner che salva ogni risultato in un checkpoint e, in caso di interruzione, riprende chiamando il modello solo per i chunk mancanti. Sono state completate 24.536 chiamate, per circa 63 milioni di token di input e 24 milioni di token di output. Un passaggio automatico di recupero sui chunk risultati vuoti è stato valutato e scartato: su un insieme di controllo di chunk legittimamente privi di contenuto, ha introdotto estrazioni spurie in due casi su nove.
+
+\section{Ancoraggio al testo}
+\label{sec:impl_grounding}
+
+Ogni elemento prodotto dal modello viene ancorato al testo da una procedura deterministica, eseguita offline e senza ulteriori chiamate al modello. Una mention è accettata solo se la sua forma superficiale si trova nella finestra di unità indicata, per corrispondenza esatta oppure a meno di spazi e ritorni a capo e delle legature tipografiche dei PDF. Non è ammessa nessuna correzione ortografica, nessuna corrispondenza approssimata e nessuna ricerca nell'intero chunk. Due tolleranze limitate gestiscono i casi più frequenti: la finestra della mention può essere estesa di un'unità adiacente, e lo span di evidenza di un'asserzione può essere esteso di al massimo due unità per includere entrambi gli estremi. Le corrispondenze ambigue vengono scartate.
+
+\noindent
+Su tutto il corpus sono state accettate 256.960 mention di entità, 66.856 eventi, 32.079 relazioni tra entità e 55.771 argomenti di evento. Gli elementi scartati sono 111.314, registrati con il motivo dello scarto. Le relazioni tra entità sono la categoria più colpita: ne sono state scartate 35.429, più di quelle accettate. L'effetto di questo filtro sulla qualità dell'estrazione è discusso nel Capitolo~6.
+
+\section{Caricamento dell'evidence graph}
+\label{sec:impl_neo4j}
+
+Il livello 1 è caricato in Neo4j con identificativi deterministici e vincoli di unicità, in modo che il caricamento possa essere ripetuto senza duplicare i nodi. Il grafo contiene 988 report, 24.570 chunk, 368.902 span di evidenza, 256.960 mention di entità, 66.856 mention di evento e 87.850 asserzioni. Il testo di ogni report è ricostruito dai chunk congelati e verificato con il suo hash prima del caricamento.
+
+\noindent
+La verifica di provenance controlla che ogni asserzione abbia esattamente un chunk di origine, un soggetto, un oggetto e uno span di evidenza che sia una porzione esatta del chunk. Tutte le 87.850 asserzioni superano il controllo.
+
+\section{Canonicalizzazione dei predicati}
+\label{sec:impl_canonicalizzazione}
+
+\subsection{Prima versione: clustering degli embedding}
+
+La prima implementazione seguiva una ricetta diffusa: embedding di tutti i predicati distinti, clustering con HDBSCAN e raffinamento agglomerativo, e un nome per ogni cluster assegnato da un modello linguistico. Il risultato è stato negativo. Su 33.046 forme in ingresso, di cui 12.690 predicati tra entità e 20.356 argomenti di evento, il 71\% è finito nel rumore di HDBSCAN, e dopo la revisione le unità erano ancora 29.654, con un rapporto di compressione di 1{,}11. Persino forme come \emph{targets}, \emph{targeted} e \emph{Target} restavano separate.
+
+\noindent
+Le cause individuate sono quattro: l'assenza di una normalizzazione lessicale prima degli embedding; la difficoltà di HDBSCAN nel trovare zone dense su frasi di due o tre parole; la presenza nel conteggio degli argomenti di evento, che sono sintagmi nominali e non predicati; e l'assegnazione dei nomi a gruppi già formati, alcuni dei quali sovra-generalizzati. Da queste cause è nata la seconda versione.
+
+\subsection{Seconda versione: normalizzazione, definizione, canonicalizzazione}
+
+La seconda versione si limita ai 12.690 predicati tra entità, che compaiono in 32.079 asserzioni, e procede in passi distinti.
+
+\paragraph{Normalizzazione deterministica.}
+Il predicato viene portato in minuscolo, privato degli ausiliari e lemmatizzato con spaCy (\texttt{en\_core\_web\_sm}), conservando la preposizione. Modalità, incertezza, negazione e forma passiva vengono riconosciute ed estratte come attributi. Questo passo riduce i predicati da 12.690 a 5.916 chiavi normalizzate.
+
+\paragraph{Selezione della testa.}
+Le chiavi sono ordinate per numero di asserzioni. L'obiettivo era coprire l'85\% delle asserzioni con al massimo 400 chiavi; la distribuzione ha però una coda così lunga che per l'85\% ne servirebbero 1.824. Con il tetto di 400 chiavi la testa copre il 63{,}5\% delle asserzioni; le restanti 5.516 chiavi restano canoniche di se stesse.
+
+\paragraph{Definizione.}
+Per ogni chiave della testa il modello riceve la chiave e tre frasi di esempio tratte dal corpus e restituisce una definizione in una riga e i ruoli tipici di soggetto e oggetto.
+
+\paragraph{Canonicalizzazione.}
+Procedendo in ordine di frequenza, per ogni chiave si recuperano le cinque definizioni canoniche più vicine nello spazio degli embedding, e il modello decide se agganciare la chiave a una di esse o crearne una nuova. Il prompt vieta di unire chiavi con ruoli o direzione diversi. Dopo un controllo di qualità sulle decisioni, il registro finale contiene 5.770 predicati canonici.
+
+\noindent
+Le metriche di compressione e la correttezza delle fusioni, valutata su campioni annotati, sono presentate nel Capitolo~6.
+
+\section{Strumenti per il gold set}
+\label{sec:impl_gold}
+
+I candidati di entità per l'annotazione sono generati con GLiNER (\texttt{urchade/gliner\_medium-v2.1}), con soglia 0{,}3, applicato su finestre di 1.800 caratteri con 250 di sovrapposizione. Agli annotatori vengono mostrate solo le proposte, senza i tipi e i punteggi del modello, così che la decisione non sia influenzata dalla sua confidenza. Per ogni fase del protocollo, i pacchetti inviati agli annotatori, la validazione dei file restituiti e il calcolo del coefficiente $\kappa$ sono eseguiti da script versionati, che registrano gli hash di ogni input e output.
+
+\section{Valutazione dell'estrazione}
+\label{sec:impl_harness}
+
+Il confronto tra predizioni e gold set è eseguito da uno strumento di valutazione unico, usato allo stesso modo per la pipeline e per le baseline. Le regole di confronto sono state scritte e versionate prima di calcolare qualsiasi risultato sul gold set completo. Lo strumento esporta, oltre alle metriche aggregate e per report, l'elenco di ogni abbinamento e di ogni errore, che è la base dell'analisi degli errori del Capitolo~6.
+
+% TODO (settimane 5-10): estrattore v6, baseline Neo4j GraphRAG e LlamaIndex,
+% entity resolution (stadi 1-7), livello 3 in Neo4j, community detection e retrieval.
+\newpage
