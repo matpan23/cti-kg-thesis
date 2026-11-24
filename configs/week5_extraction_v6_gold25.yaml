@@ -1,0 +1,18 @@
+experiment:
+  id: week5-schemafree-extraction-v6-gold25
+  seed: 42
+  scope: GOLD25_317_SINGLE_OFFICIAL_RUN
+paths:
+  input_chunks: outputs/week5/extraction_v6/gold25_chunks.jsonl
+  output_dir: outputs/week5/extraction_v6/gold25/raw
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: AZURE_OPENAI_DEPLOYMENT
+prompt:
+  version: week5-schemafree-cti-v6-guideline-aligned
+generation:
+  temperature: 0.0
+run:
+  max_workers: 4
+  sdk_max_retries: 2

@@ -1,0 +1,18 @@
+experiment:
+  id: week5-schemafree-extraction-v6-dev_test20
+  seed: 42
+  scope: DEV_TEST20_310_NO_GOLD_OVERLAP
+paths:
+  input_chunks: outputs/week2/extraction_test20_v4/test20_chunks.jsonl
+  output_dir: outputs/week5/extraction_v6/dev_test20/raw
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: AZURE_OPENAI_DEPLOYMENT
+prompt:
+  version: week5-schemafree-cti-v6-guideline-aligned
+generation:
+  temperature: 0.0
+run:
+  max_workers: 4
+  sdk_max_retries: 2
