@@ -32,7 +32,7 @@ Controllo rapido:
 Get-Location
 ```
 
-La struttura principale del progetto Ã¨:
+La struttura principale del progetto è:
 
 ```text
 cti-kg-thesis-starter/

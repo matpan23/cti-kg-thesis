@@ -1,0 +1,46 @@
+{
+  "system": "thesis_pipeline_v5_2",
+  "source_dir": "outputs/week2/extraction_full_v5_2_grounding_r1",
+  "reports": 25,
+  "pred_entities": 4734,
+  "pred_relations": 850,
+  "per_report_relations": {
+    "AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c": 15,
+    "AN:532cc87c0ed43a88186014fba9fe3152bb785c3a": 6,
+    "AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46": 30,
+    "AN:e62338f92ff8ca0d7d6ac031e9a87c46d1a47a66": 3,
+    "CM:0e7109f06710132f6e6db736a9628fd394412204": 36,
+    "CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd": 6,
+    "CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79": 41,
+    "CM:16809dc5ccb7ad44158fdfaba10439aa3fdef9f6": 26,
+    "CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c": 7,
+    "CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87": 7,
+    "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be": 1,
+    "CM:70d471e53434b7806e3986a2ee97f6d6790b4673": 210,
+    "CM:b9edbab15b408d13e9e0847827122b76a311b016": 19,
+    "CM:baeb67b65db49abaa6006edff1ab3c2027f6646a": 18,
+    "CM:ca7fb7c0312305d20e41bff716082169ff5f5a01": 2,
+    "CM:dc4c90680a3172d00bf5ec6c025aab587c55f7b2": 7,
+    "PZ:132894b0-1d2e-4d30-a156-611bceb17832": 96,
+    "PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65": 29,
+    "PZ:a38891fc-d799-4f34-a647-40b0978ee880": 31,
+    "PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97": 32,
+    "PZ:e05baaab-17b0-47eb-9c42-c92587b00edd": 37,
+    "PZ:e79829ca-f26a-4df5-9a1f-614a42498147": 54,
+    "PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325": 137
+  },
+  "endpoint_join_missing": {},
+  "dedup": true,
+  "removed_by_dedup": {
+    "self_relation": 9,
+    "duplicate": 13
+  },
+  "source_sha256": {
+    "entity_mentions.csv": "1e282b3d2252e5b4dece813920a63405bdde1d2c0a059090f25b43e39317a7f0",
+    "entity_relations.csv": "7dca628eaf8b9a47043ed3600722f619585033ed8a1de27fadf6b557b36bad0a"
+  },
+  "output_sha256": {
+    "pred_entities.csv": "604081e26759f5094dfe4a2bce3ea8f36e1ac7a066c6bb1771e1a537e780a261",
+    "pred_relations.csv": "4a1e87778832f07eab5e61febf209b183d7abafee4a9dfd26c66860cdd31c0c9"
+  }
+}

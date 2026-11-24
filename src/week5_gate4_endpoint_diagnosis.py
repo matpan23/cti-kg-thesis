@@ -1,6 +1,6 @@
 """Week 5 diagnosis: classify each predicted relation by whether its endpoints are Gold entities
 and whether the endpoint pair is in the frozen R1 candidate universe (PRESENT/ABSENT)."""
-import csv,glob,collections
+import csv,glob,collections,sys
 from pathlib import Path
 G='outputs/week5/gold25-v2_1/inputs/'
 ents=list(csv.DictReader(open(G+'gold_entities.csv',encoding='utf-8-sig')))
@@ -26,7 +26,7 @@ for r in csv.DictReader(open('outputs/week5/pilot3-evaluation-v1/inputs/gold_rel
     d=r.get('gold_presence')
     uni[(g,frozenset([e1,e2]))]=d
 C=collections.Counter()
-for p in csv.DictReader(open('outputs/week5/gold25-v2_1/predictions/thesis_pipeline_v5_2/pred_relations.csv',encoding='utf-8-sig')):
+for p in csv.DictReader(open(sys.argv[1] if len(sys.argv)>1 else 'outputs/week5/gold25-v2_1/predictions/thesis_pipeline_v5_2/pred_relations.csv',encoding='utf-8-sig')):
     rid=p['report_id']; g=r2g[rid]
     s=hit(rid,int(p['subject_start_char']),int(p['subject_end_char_exclusive']))
     o=hit(rid,int(p['object_start_char']),int(p['object_end_char_exclusive']))

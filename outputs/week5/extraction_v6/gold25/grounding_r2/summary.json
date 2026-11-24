@@ -1,0 +1,61 @@
+{
+  "experiment_id": "week5-v6-1-grounding-r2-gold25",
+  "source_run": "week5-schemafree-extraction-v6-gold25",
+  "azure_calls_made": 0,
+  "chunks_revalidated": 317,
+  "chunk_status_counts": {
+    "VALID_EMPTY": 47,
+    "VALID_WITH_REJECTIONS": 171,
+    "VALID": 99
+  },
+  "accepted": {
+    "entities": 4055,
+    "events": 389,
+    "entity_relations": 1271,
+    "event_arguments": 393
+  },
+  "item_rejections": 746,
+  "rejections_by_kind": {
+    "entity_relation": 460,
+    "entity": 119,
+    "event": 29,
+    "event_argument": 138
+  },
+  "mention_match_modes": {
+    "EXACT": 4309,
+    "WHITESPACE_NORMALIZED": 128,
+    "PDF_LIGATURE_AND_WHITESPACE_NORMALIZED": 7
+  },
+  "mention_window_modes": {
+    "MODEL_WINDOW": 4324,
+    "LOCAL_ADJACENT_EXPANSION_L0_R1": 90,
+    "LOCAL_ADJACENT_EXPANSION_L1_R0": 30
+  },
+  "evidence_resolution_modes": {
+    "MODEL_EVIDENCE": 5609,
+    "LOCAL_ENDPOINT_CLOSURE": 499
+  },
+  "policy": {
+    "exact_match_preferred": true,
+    "whitespace_normalization_allowed": true,
+    "pdf_presentation_ligatures_allowed": [
+      "ﬀ",
+      "ﬁ",
+      "ﬂ",
+      "ﬃ",
+      "ﬄ",
+      "ﬅ",
+      "ﬆ"
+    ],
+    "max_adjacent_mention_expansion_units": 1,
+    "max_assertion_endpoint_closure_extra_units": 2,
+    "fuzzy_matching": false,
+    "spelling_repair": false,
+    "token_insertion_deletion": false,
+    "whole_chunk_search": false,
+    "ambiguous_matches_rejected": true,
+    "noncontiguous_model_mention_windows_rejected": true,
+    "all_offsets_derived_from_immutable_chunk": true
+  },
+  "valid_empty_note": "Raw V5.2 items with proposed=0 remain VALID_EMPTY; offline grounding cannot recover semantic omissions."
+}

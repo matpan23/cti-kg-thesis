@@ -1,0 +1,584 @@
+﻿report_id,chunk_id,local_id,event_local_id,event_trigger_surface,argument_entity_local_id,argument_surface,role_label,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_gap_count,evidence_text_original,evidence_chunk_start_char,evidence_chunk_end_char_exclusive,evidence_absolute_start_char,evidence_absolute_end_char_exclusive,confidence
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,A2,EV2,would connect,E5,SQL SharePoint database,database,U009,U009,CONTIGUOUS,0,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+",286,377,2496,2587,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,A3,EV3,issue a query to dump all data,E5,SQL SharePoint database,data source,U009|U010,U009|U010,CONTIGUOUS,0,"names for data extraction. The tool would connect to the SQL SharePoint database and issue
+a query to dump all data from the database to a temporary file affixed with 'spdata'. The group
+",286,473,2496,2683,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,A4,EV4,used,E6,keyloggers,tool,U011,U011,CONTIGUOUS,0,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+",473,558,2683,2768,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,A5,EV4,used,E7,.NET tool,tool,U011,U011,CONTIGUOUS,0,"also used keyloggers and their own .NET tool to enumerate folders and dump data from
+",473,558,2683,2768,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,A10,EV6,allowed,E12,victim's network,network,U014,U014,CONTIGUOUS,0,"tickets. This allowed the group to persist in the victim's network in the event of remediation
+",676,771,2886,2981,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00003,A15,EV9,was achieved,E18,Nwsapagent,persistence mechanism,U021,U021,CONTIGUOUS,0,"used by RoyalDNS was achieved through a service called 'Nwsapagent'.
+",1132,1201,3342,3411,1.0
+AN:532cc87c0ed43a88186014fba9fe3152bb785c3a,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a::chunk-00002,A6,EV3,collaborates,E4,the RYUK group,collaborator,U013,U013,CONTIGUOUS,0,"collaborates with the RYUK group, also known as WIZARD SPIDER or FIN6, in financially
+",618,704,2155,2241,1.0
+AN:532cc87c0ed43a88186014fba9fe3152bb785c3a,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a::chunk-00005,A1,EV1,deployed,E1,PowerShell RAT,malware deployed,U003,U003,CONTIGUOUS,0,"Once the actor had deployed the PowerShell RAT and CARBANAK RAT, no further action
+",23,106,4831,4914,1.0
+AN:532cc87c0ed43a88186014fba9fe3152bb785c3a,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a::chunk-00005,A2,EV1,deployed,E2,CARBANAK RAT,malware deployed,U003,U003,CONTIGUOUS,0,"Once the actor had deployed the PowerShell RAT and CARBANAK RAT, no further action
+",23,106,4831,4914,1.0
+AN:532cc87c0ed43a88186014fba9fe3152bb785c3a,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a::chunk-00005,A4,EV3,exfiltrated,E4,SmartFTP Client,software used for exfiltration,U016|U017,U016|U017,CONTIGUOUS,0,"During this stage, the attacker also exfiltrated data from the victim network. The exfiltration
+was done using the SmartFTP Client that connected to an IP address controlled by the
+",548,729,5356,5537,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00001,A2,EV3,send,E6,compromised email accounts,source accounts,U007|U008,U007|U008,CONTIGUOUS,0,"new backdoor malware. The campaign abuses legitimate but compromised email accounts to send stolen data to external mail
+accounts controlled by the attackers.
+",289,448,289,448,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00005,A1,EV1,receives,E2,valid domain credentials,argument,U013,U013,CONTIGUOUS,0,"The main backdoor function (detected by Trend Micro as Backdoor.MSIL.REDCAP.A) receives the valid domain credentials
+",540,657,5866,5983,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00005,A2,EV2,log on,E3,Exchange Server,authentication target,U014,U014,CONTIGUOUS,0,"as an argument and uses it to log on to the Exchange Server and use it for data exfiltration purposes. The main function of
+",657,781,5983,6107,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00005,A4,EV4,relay,E4,government Exchange Servers,relay server,U016,U016,CONTIGUOUS,0,"observed that the threat actors relay these emails via government Exchange Servers using vaild accounts with stolen
+",908,1024,6234,6350,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A1,EV1,parses,E1,.Net backdoor,executor,U009,U009,CONTIGUOUS,0,"First, the .Net backdoor parses a config file dropped in the main root path where it is executing from and checks for a file
+",273,398,6440,6565,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A2,EV1,parses,E2,config file,object,U009,U009,CONTIGUOUS,0,"First, the .Net backdoor parses a config file dropped in the main root path where it is executing from and checks for a file
+",273,398,6440,6565,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A3,EV2,checks for,E1,.Net backdoor,executor,U009,U009,CONTIGUOUS,0,"First, the .Net backdoor parses a config file dropped in the main root path where it is executing from and checks for a file
+",273,398,6440,6565,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A6,EV3,extract,E3,ngb,object,U010,U010,CONTIGUOUS,0,"callled ngb inside <%ProgramData%\WindowsSoftwareDevices\DevicesTemp\> to extract three parameters:
+",398,498,6565,6665,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A8,EV4,supports for the modification,E8,DLL password filter,component modified,U014|U015,U014|U015,CONTIGUOUS,0,"However, the malware also supports for the modification of old passwords to new ones, which are sent through the registered
+DLL password filter. 
+",814,960,6981,7127,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A10,EV5,initialize,E9,ExchangeService object,object initialized,U021,U021,CONTIGUOUS,0,"The malware proceeds to initialize an ExchangeService object in the first step and supplies the stolen credentials as
+",1013,1131,7180,7298,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A13,EV7,send mails,E12,malicious actor,executor,U023,U023,CONTIGUOUS,0,"bindings, the malicious actor can send mails to external recipients on behalf of any stolen user and initialize a new instance of
+",1246,1376,7413,7543,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A17,EV9,authenticate,E13,WebCredentials class,executor,U024,U024,CONTIGUOUS,0,"the WebCredentials class with the username and password for the account to authenticate.
+",1376,1465,7543,7632,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00006,A18,EV9,authenticate,E14,username and password,object used for authentication,U024,U024,CONTIGUOUS,0,"the WebCredentials class with the username and password for the account to authenticate.
+",1376,1465,7543,7632,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00008,A2,EV2,executed,E7,DotNet,programming framework,U010,U010,CONTIGUOUS,0,"newest compromise, however, the first stage was rewritten completely in DotNet and executed by the actor directly.
+",1027,1142,10204,10319,1.0
+AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46,AN:8e4de1d12b7d3b27bb649689bab287dcf1f5fe46::chunk-00010,A5,EV5,has been documented for targeting,E10,Middle East,target region,U014,U014,CONTIGUOUS,0,"APT34 has been documented for targeting countries in the Middle East. In a previous campaign analyzed by Yoroi Labs, the
+",849,970,12606,12727,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00009,A1,EV1,lists,E3,Huaying Haitai,co-organizer,U008,U008,CONTIGUOUS,0,"The second government document lists Huaying Haitai as the co-organizer of a Network Security Attack and Defense competition with the Ministry of
+",190,336,9701,9847,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00009,A2,EV1,lists,E5,"Ministry of Industry and Information Technology’s (MIIT) national training entity, NSACE",partner organization,U008|U009,U008|U009,CONTIGUOUS,0,"The second government document lists Huaying Haitai as the co-organizer of a Network Security Attack and Defense competition with the Ministry of
+Industry and Information Technology’s (MIIT) national training entity, NSACE . It was open for all students of Henan Province.
+",190,463,9701,9974,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00009,A4,EV2,setting up,E8,Boyusec,actor,U011,U011,CONTIGUOUS,0,"interesting given Boyusec’s previous work at CNITSEC’s Guangdong subsidiary setting up a joint active defense lab .  It suggests that these technology
+",615,766,10126,10277,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00009,A5,EV2,setting up,E9,CNITSEC’s Guangdong subsidiary,location,U011,U011,CONTIGUOUS,0,"interesting given Boyusec’s previous work at CNITSEC’s Guangdong subsidiary setting up a joint active defense lab .  It suggests that these technology
+",615,766,10126,10277,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00009,A6,EV2,setting up,E10,joint active defense lab,facility,U011,U011,CONTIGUOUS,0,"interesting given Boyusec’s previous work at CNITSEC’s Guangdong subsidiary setting up a joint active defense lab .  It suggests that these technology
+",615,766,10126,10277,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00009,A7,EV3,assesses,E12,GAO,subject,U014,U014,CONTIGUOUS,0,"The most recent IntrusionTruth post assesses that GAO’s Uber rides frequently took him from Huaying’s address at the Fuyu Mansion to 85 Zhujiang
+",886,1031,10397,10542,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00009,A8,EV3,assesses,E13,Huaying’s address at the Fuyu Mansion,origin location,U014,U014,CONTIGUOUS,0,"The most recent IntrusionTruth post assesses that GAO’s Uber rides frequently took him from Huaying’s address at the Fuyu Mansion to 85 Zhujiang
+",886,1031,10397,10542,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00009,A9,EV3,assesses,E14,85 Zhujiang Road (珠江道85号),destination location,U014|U015,U014|U015,CONTIGUOUS,0,"The most recent IntrusionTruth post assesses that GAO’s Uber rides frequently took him from Huaying’s address at the Fuyu Mansion to 85 Zhujiang
+Road (珠江道85号).
+",886,1046,10397,10557,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00012,A1,EV1,assesses,E2,Boyusec,subject of assessment,U004|U005,U004|U005,CONTIGUOUS,0,"force these actors to cease operations, improve their operational security (OPSEC), and then return stronger than before. As such, CrowdStrike Falcon
+Intelligence assesses that although Boyusec may have shuttered, elements of GOTHIC PANDA are likely to still be active. The same is likely to be true
+",345,645,14058,14358,1.0
+CM:0e7109f06710132f6e6db736a9628fd394412204,CM:0e7109f06710132f6e6db736a9628fd394412204::chunk-00012,A2,EV1,assesses,E3,GOTHIC PANDA,subject of assessment,U004|U005,U004|U005,CONTIGUOUS,0,"force these actors to cease operations, improve their operational security (OPSEC), and then return stronger than before. As such, CrowdStrike Falcon
+Intelligence assesses that although Boyusec may have shuttered, elements of GOTHIC PANDA are likely to still be active. The same is likely to be true
+",345,645,14058,14358,1.0
+CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd::chunk-00005,A9,EV5,reported,E18,Enfal,malware,U022,U022,CONTIGUOUS,0,"It has been reported to execute malware similar to Enfal and BYEBY.
+",933,1001,5850,5918,1.0
+CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd::chunk-00005,A10,EV5,reported,E19,BYEBY,malware,U022,U022,CONTIGUOUS,0,"It has been reported to execute malware similar to Enfal and BYEBY.
+",933,1001,5850,5918,1.0
+CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd::chunk-00007,A4,EV2,executed,E4,XLBug RAT,malware executed,U012|U013|U014,U012|U013|U014,CONTIGUOUS,0,"The malware executed was an unknown RAT. We call this XLBug RAT because of the
+characteristics left in this RAT. The RAT held information such as C&C server encoded by
+Base64 and XOR.
+",413,597,7727,7911,1.0
+CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd::chunk-00009,A1,EV1,have also been observed,E1,Japan,target,U002,U002,CONTIGUOUS,0,"The attacks on Japan have also been observed and we were unable to identify this with a
+",10,98,9365,9453,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00001,A1,EV1,deployed,E4,Monero coin miners,deployed tool,U020,U020,CONTIGUOUS,0,"July to August 2020, the group deployed Monero coin miners in attacks that targeted both
+",1330,1419,1330,1419,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00002,A2,EV1,deployed,E2,Monero coin miners,deployed tool,U002,U002,CONTIGUOUS,0,"July to August 2020, the group deployed Monero coin miners in attacks that targeted both
+",37,126,1330,1419,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00005,A1,EV1,dropped,E2,MpSvc.dll,dropped file,U019,U019,CONTIGUOUS,0,"dropped several files in the hidden ProgramData folder: (1) MpSvc.dll, a malicious DLL with
+",1087,1179,6016,6108,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00005,A3,EV2,added,E6,scheduled task,added task,U022,U022,CONTIGUOUS,0,"The malicious document then added a scheduled task that launched the MsMpEng.execopy
+",1329,1414,6258,6343,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00006,A2,EV2,sideloaded,E4,malicious MpSvc.dll,malicious DLL,U003,U003,CONTIGUOUS,0,"and sideloaded the malicious MpSvc.dll. Because the latest versions of Microsoft Defender
+",156,246,6343,6433,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00006,A5,EV5,created,E17,scheduled task,scheduled task,U015,U015,CONTIGUOUS,0,"in a subfolder in ProgramData. The group then created a scheduled task that launched that
+",1088,1178,7275,7365,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00007,A1,EV1,dropped and loaded,E1,Word 2007 process,executor,U003|U004,U003|U004,CONTIGUOUS,0,"Once established as a scheduled task, the co-opted Word 2007 process dropped and loaded a
+scanning tool popular among attackers, NbtScan.exe. BISMUTH then immediately used the
+",53,229,7513,7689,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00007,A2,EV1,dropped and loaded,E2,NbtScan.exe,object,U003|U004,U003|U004,CONTIGUOUS,0,"Once established as a scheduled task, the co-opted Word 2007 process dropped and loaded a
+scanning tool popular among attackers, NbtScan.exe. BISMUTH then immediately used the
+",53,229,7513,7689,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00007,A4,EV2,used,E2,NbtScan.exe,tool,U004|U005,U004|U005,CONTIGUOUS,0,"scanning tool popular among attackers, NbtScan.exe. BISMUTH then immediately used the
+scanning tool to scan an IP address range within the organization. Following this network
+",143,319,7603,7779,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00007,A8,EV4,listed,E5,.csv file,object,U008,U008,CONTIGUOUS,0,"139, and 1433. BISMUTH listed devices with open ports in a .csv file.
+",498,568,7958,8028,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00007,A10,EV5,used,E6,MsMpEng.exe,tool,U019,U019,CONTIGUOUS,0,"a .csv for exfiltration. In addition, the group once again used MsMpEng.exe with the
+",1115,1200,8575,8660,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00007,A11,EV6,connect to,E6,MsMpEng.exe,source,U019|U020,U019|U020,CONTIGUOUS,0,"a .csv for exfiltration. In addition, the group once again used MsMpEng.exe with the
+malicious sideloaded DLL to connect to another device that appears to have been designated
+",1115,1291,8575,8751,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00007,A12,EV6,connect to,E8,another device,destination,U019|U020,U019|U020,CONTIGUOUS,0,"a .csv for exfiltration. In addition, the group once again used MsMpEng.exe with the
+malicious sideloaded DLL to connect to another device that appears to have been designated
+",1115,1291,8575,8751,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00008,A4,EV4,dumped,E8,Empire PowerDump command,used command,U014|U015,U014|U015,CONTIGUOUS,0,"launching multiple script cmdlets. First, they dumped credentials from the Security Account
+Manager (SAM) database using the Empire PowerDump command and then quickly deleted
+",957,1132,9613,9788,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00009,A1,EV1,gathered,E2,PowerShell script,executor,U002,U002,CONTIGUOUS,0,"continued their discovery efforts using a PowerShell script that gathered user and group
+",53,142,9872,9961,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00010,A2,EV1,installed,E2,Cobalt Strike beacon,object,U011,U011,CONTIGUOUS,0,"BISMUTH then installed a Cobalt Strike beacon. The group dropped a .rar file and extracted
+",473,564,11336,11427,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00010,A4,EV2,dropped,E3,.rar file,object,U011,U011,CONTIGUOUS,0,"BISMUTH then installed a Cobalt Strike beacon. The group dropped a .rar file and extracted
+",473,564,11336,11427,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00010,A6,EV3,extracted,E4,McOds.exe,object,U011|U012,U011|U012,CONTIGUOUS,0,"BISMUTH then installed a Cobalt Strike beacon. The group dropped a .rar file and extracted
+its contents—McOds.exe, which is a copy of the McAfee on-demand scanner, and a malicious
+",473,653,11336,11516,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00010,A7,EV3,extracted,E6,malicious DLL,object,U011|U012|U013|U014,U011|U012|U013|U014,CONTIGUOUS,0,"BISMUTH then installed a Cobalt Strike beacon. The group dropped a .rar file and extracted
+its contents—McOds.exe, which is a copy of the McAfee on-demand scanner, and a malicious
+DLL—into the SysWOW64 folder. The group then created a scheduled task that launched the
+copy of the McAfee on-demand scanner with SYSTEM privileges and sideloaded the
+",473,820,11336,11683,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00010,A9,EV4,created,E8,scheduled task,object,U013,U013,CONTIGUOUS,0,"DLL—into the SysWOW64 folder. The group then created a scheduled task that launched the
+",653,741,11516,11604,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00010,A10,EV5,launched,E8,scheduled task,actor,U013,U013,CONTIGUOUS,0,"DLL—into the SysWOW64 folder. The group then created a scheduled task that launched the
+",653,741,11516,11604,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00012,A1,EV1,ran,E9,sekurlsa::logonpasswords full,Mimikatz command executed,U004|U005,U004|U005,CONTIGUOUS,0,"They ran the following Mimikatz commands that require SYSTEM or Debug privileges:
+sekurlsa::logonpasswords full–lists all account and user password hashes, typically
+",198,364,13664,13830,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00012,A2,EV1,ran,E10,lsadump::lsa /inject,Mimikatz command executed,U004|U007,U004|U007,BOUNDING_SPAN_WITH_GAPS,2,"They ran the following Mimikatz commands that require SYSTEM or Debug privileges:
+sekurlsa::logonpasswords full–lists all account and user password hashes, typically
+user and computer credentials for recently logged on users
+lsadump::lsa /inject—injects LSASS to retrieve credentials and request the LSA Server
+",198,509,13664,13975,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00018,A3,EV5,Storing harvested credentials and user/group information in a local CSV file,E5,local CSV file,storage location,U015|U016,U015|U016,CONTIGUOUS,0,"001 Data Staging: Local Data Staging| Storing harvested credentials and user/group
+information in a local CSV file
+",536,651,21311,21426,1.0
+CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79,CM:15fe81e24bfbb3b20b2deddd8beeb6c137956a79::chunk-00018,A4,EV6,Data exfiltration to a C2 server,E6,C2 server,exfiltration destination,U018|U019,U018|U019,CONTIGUOUS,0,"T1041 Exfiltration Over C2 Channel| Data exfiltration to a C2 server established in the
+compromised network
+",669,777,21444,21552,1.0
+CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c,CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c::chunk-00002,A1,EV1,copy,E2,%APPDATA%\Microsoft\Blend\14.0\FeedCache\nvSCPAPISrv.exe,destination file,U038|U039,U038|U039,CONTIGUOUS,0,"When run, the binary will copy itself to
+%APPDATA%\Microsoft\Blend\14.0\FeedCache\nvSCPAPISrv.exe and extracts a second binary
+",623,750,2074,2201,1.0
+CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c,CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c::chunk-00002,A2,EV2,extracts,E1,PerfWatson.exe,extracted binary,U039|U040,U039|U040,CONTIGUOUS,0,"%APPDATA%\Microsoft\Blend\14.0\FeedCache\nvSCPAPISrv.exe and extracts a second binary
+named PerfWatson.exe
+",664,771,2115,2222,1.0
+CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c,CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c::chunk-00002,A4,EV4,created,E3,registry key,created registry key,U042,U042,CONTIGUOUS,0,"For persistence, a registry key is created at HKEY_CURRENT_USER\Software\Microsoft\Windows
+",803,894,2254,2345,1.0
+CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c,CM:21e5175d1dd3c2c2b628898401956c7bf5bde38c::chunk-00004,A1,EV1,is injected,E5,NanoCore RAT payload,payload,U057,U057,CONTIGUOUS,0,"Once everything is decrypted, the set options are executed, and the NanoCore RAT payload is injected
+",944,1045,4662,4763,1.0
+CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87,CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87::chunk-00002,A1,EV1,contacts,E2,hxxps://skylineqaz.crabdance.com/,source,U035,U035,CONTIGUOUS,0,"the backdoor contacts hxxps://skylineqaz.crabdance.com/
+",624,680,1904,1960,1.0
+CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87,CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87::chunk-00002,A4,EV2,resolves,E3,154.223.167.20,IP address,U036,U036,CONTIGUOUS,0,"the domain resolves 154.223.167.20. This IP is very interesting because it connects with
+",680,769,1960,2049,1.0
+CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87,CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87::chunk-00002,A5,EV3,connects,E3,154.223.167.20,source IP,U036|U037,U036|U037,CONTIGUOUS,0,"the domain resolves 154.223.167.20. This IP is very interesting because it connects with
+tele.zyns.com and old infrastructures used by chinese APT or DDOS Chinese team against
+",680,856,1960,2136,1.0
+CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87,CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87::chunk-00002,A6,EV3,connects,E4,tele.zyns.com,destination domain,U036|U037,U036|U037,CONTIGUOUS,0,"the domain resolves 154.223.167.20. This IP is very interesting because it connects with
+tele.zyns.com and old infrastructures used by chinese APT or DDOS Chinese team against
+",680,856,1960,2136,1.0
+CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87,CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87::chunk-00002,A7,EV4,find,E9,uzwatersource.dynamic-dns.net,discovered domain,U040,U040,CONTIGUOUS,0,"they find uzwatersource.dynamic-dns.net used by Icefog connected by the 150.129.80.184
+",960,1047,2240,2327,1.0
+CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87,CM:2373a41ce9dd7c86d4491d978fddf887d9a1fc87::chunk-00002,A8,EV4,find,E10,Icefog,associated threat actor,U040,U040,CONTIGUOUS,0,"they find uzwatersource.dynamic-dns.net used by Icefog connected by the 150.129.80.184
+",960,1047,2240,2327,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00004,A1,EV1,compromised,E4,software development company,target,U005,U005,CONTIGUOUS,0,"Around September 2023, the attackers compromised the website of a software development company based in India that produces Tibetan
+",332,464,4179,4311,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00004,A3,EV3,abused,E6,Tibetpost,location,U008,U008,CONTIGUOUS,0,"In addition to this, the attackers also abused the same website and a Tibetan news website called Tibetpost – tibetpost[.]net – to host the
+",611,751,4458,4598,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00004,A4,EV4,attribute,E7,Evasive Panda APT group,campaign,U012,U012,CONTIGUOUS,0,"With high confidence we attribute this campaign to the Evasive Panda APT group, based on the malware that was used: MgBot and Nightdoor.
+",943,1080,4790,4927,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00008,A1,EV1,deploys,E2,memmgrset.dll (internally named http_dy.dll),deployed payload,U003,U003,CONTIGUOUS,0,"certificate.exe is a dropper that deploys a side-loading chain to load an intermediate downloader, memmgrset.dll (internally named http_dy.dll).
+",49,194,9040,9185,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00008,A2,EV2,fetches,E3,https://update.devicebug[.]com/assets_files/config.json,fetched resource,U004,U004,CONTIGUOUS,0,"This DLL fetches a JSON file from the C&C server at https://update.devicebug[.]com/assets_files/config.json, which contains the information to
+",194,337,9185,9328,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00008,A3,EV4,drops,E6,Mach-O executable,dropped executable,U010|U011,U010|U011,CONTIGUOUS,0,"The macOS malware is the same downloader that we document in more detail in Supply-chain compromise. However, this one drops an
+additional Mach-O executable, which listens on TCP port 63403. Its only purpose is to reply with handleCallback({""success"":true }) to the
+",624,890,9615,9881,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00008,A4,EV5,discovered,E7,Tibetan language translation software product,discovered software product,U016,U016,CONTIGUOUS,0,"On January 18 , we discovered that the official website (Figure 12) of a Tibetan language translation software product for multiple platforms
+",1207,1349,10198,10340,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00009,A2,EV2,downloaded,E6,one victim from Japan,victim,U006,U006,CONTIGUOUS,0,"We found one victim from Japan who downloaded one of the packages for Windows. Table 1 lists the URLs and the dropped implants.
+",297,425,10597,10725,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00009,A4,EV3,deploys,E19,autorun.exe,malicious dropper,U023,U023,CONTIGUOUS,0,"The trojanized application contains a malicious dropper called autorun.exe that deploys two components:
+",1249,1353,11549,11653,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00010,A2,EV3,creates,E3,Demovale,created scheduled task,U004,U004,CONTIGUOUS,0,"When the downloader DLL is loaded in memory, it creates a scheduled task named Demovale intended to be executed every time a user logs
+",191,326,11887,12022,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00010,A3,EV4,sends,E6,https://www.monlamit[.]com/sites/default/files/softwares/updateFiles/Monlam_Grand_Tibetan_Dictionary_2018/UpdateInfo.dat,request destination URL,U014|U015,U014|U015,CONTIGUOUS,0,"Next, this DLL gets a UUID and the operating system version to create a custom User-Agent and sends a GET request to
+https://www.monlamit[.]com/sites/default/files/softwares/updateFiles/Monlam_Grand_Tibetan_Dictionary_2018/UpdateInfo.dat to obtain a
+",617,867,12313,12563,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00013,A3,EV2,is launched,E15,$HOME/Library/SafariBrowser/Safari.app/Contents/MacOS/SafariBrower,executed file path,U015,U015,CONTIGUOUS,0,"$HOME/Library/SafariBrowser/Safari.app/Contents/MacOS/SafariBrower, and is launched using execvp with the argument run.
+",1321,1441,16839,16959,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00018,A1,EV1,targeted,E3,Tibetans,target,U016,U016,CONTIGUOUS,0,"We have analyzed a campaign by the China-aligned APT Evasive Panda that targeted Tibetans in several countries and territories. We believe
+",393,532,22175,22314,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00024,A4,EV2,side-loads,E5,malicious loader,object,U007,U007,CONTIGUOUS,0,"executable file that side-loads a malicious loader.
+",141,193,29195,29247,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00024,A7,EV4,adds,E6,Windows Firewall rules,object,U028,U028,CONTIGUOUS,0,"Nightdoor adds two Windows Firewall rules to allow inbound and
+",598,661,29652,29715,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00024,A19,EV8,disguised,E9,netsvcs,disguise name,U040,U040,CONTIGUOUS,0,"Nightdoor’s loader disguised its task as netsvcs.
+",951,1001,30005,30055,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00025,A6,EV3,load,E4,Nightdoor or MgBot backdoor,loaded malware,U011|U012,U011|U012,CONTIGUOUS,0,"svchost.exe, from where they load the Nightdoor or MgBot
+backdoor.
+",291,358,30576,30643,1.0
+CM:70d471e53434b7806e3986a2ee97f6d6790b4673,CM:70d471e53434b7806e3986a2ee97f6d6790b4673::chunk-00027,A4,EV2,exfiltrate,E3,MgBot,co-actor,U009,U009,CONTIGUOUS,0,"Nightdoor and MgBot automatically exfiltrate collected data.
+",130,191,32755,32816,1.0
+CM:baeb67b65db49abaa6006edff1ab3c2027f6646a,CM:baeb67b65db49abaa6006edff1ab3c2027f6646a::chunk-00005,A1,EV1,establishes a connection,E1,updaterweb[.]com,connection target,U001,U001,CONTIGUOUS,0,"malicious process establishes a connection to the C2 server updaterweb[.]com on
+",0,80,5393,5473,1.0
+CM:baeb67b65db49abaa6006edff1ab3c2027f6646a,CM:baeb67b65db49abaa6006edff1ab3c2027f6646a::chunk-00007,A1,EV1,queries,E4,InternetQueryDataAvailable routine,API queried,U004|U005,U004|U005,CONTIGUOUS,0,"The malware queries the server to determine the amount of data available using the
+InternetQueryDataAvailable routine:
+",67,186,8122,8241,1.0
+CM:baeb67b65db49abaa6006edff1ab3c2027f6646a,CM:baeb67b65db49abaa6006edff1ab3c2027f6646a::chunk-00007,A5,EV5,is used,E10,CryptCreateHash routine,hash object created,U025,U025,CONTIGUOUS,0,"The CryptCreateHash routine is used to create a handle to a CSP (cryptographic service
+",929,1016,8984,9071,1.0
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,A2,EV1,jumps on the coronavirus bandwagon,E2,coronavirus,target topic,U007,U007,CONTIGUOUS,0,"APT36 jumps on the coronavirus bandwagon, delivers
+",280,331,280,331,1.0
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00001,A4,EV2,delivers,E3,Crimson RAT,object,U007|U022,U007|U022,BOUNDING_SPAN_WITH_GAPS,14,"APT36 jumps on the coronavirus bandwagon, delivers
+Crimson RAT
+blog.malwarebytes.com/threat-analysis/2020/03/apt36-jumps-on-the-coronavirus-bandwagon-delivers-crimson-rat
+Since the coronavirus became a worldwide health issue, the desire for more information and
+guidance from government and health authorities has reached a fever pitch. This is a golden
+opportunity for threat actors to capitalize on fear, spread misinformation, and generate mass
+hysteria—all while compromising victims with scams or malware campaigns.
+Proﬁting from global health concerns, natural disasters, and other extreme weather events is
+nothing new for cybercriminals. Scams related to SARS, H1N1 (swine ﬂu), and avian ﬂu have
+circulated online for more than a decade. According to reports from ZDnet, many state-sponsored
+threat actors have already started to distribute coronavirus lures, including:
+Chinese APTs: Vicious Panda, Mustang Panda
+North Korean APTs: Kimsuky
+Russian APTs: Hades group (believed to have ties with APT28), TA542 (Emotet)
+Other APTs: Sweed (Lokibot)
+Recently, the Red Drip team reported that APT36 was using a decoy health advisory document to
+",280,1428,280,1428,1.0
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,A2,EV2,creates,E2,Edlacar,directory created,U002,U002,CONTIGUOUS,0,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+",70,165,2921,3016,1.0
+CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01::chunk-00003,A3,EV2,creates,E3,Uahaiws,directory created,U002,U002,CONTIGUOUS,0,"malicious macro (Figure 2) ﬁrst creates two directories with the names “Edlacar” and “Uahaiws”
+",70,165,2921,3016,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00004,A1,EV1,hacked,E1,"Member ""Dyce""",actor,U001,U001,CONTIGUOUS,0,"de Investigaciones Filológicas (IIFL) — April 2024 Member ""Dyce"" hacked UNAM's IIFL and put up for sale a 29GB database claiming to contain network credentials, full names, images, and access keys.
+",0,198,3874,4072,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00004,A2,EV1,hacked,E2,UNAM's IIFL,target,U001,U001,CONTIGUOUS,0,"de Investigaciones Filológicas (IIFL) — April 2024 Member ""Dyce"" hacked UNAM's IIFL and put up for sale a 29GB database claiming to contain network credentials, full names, images, and access keys.
+",0,198,3874,4072,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00004,A6,EV3,disclosed,E5,SAT website,vulnerable system,U003,U003,CONTIGUOUS,0,"5. SAT (Tax Authority) — Vulnerabilities Disclosed — March/April 2024 Lord Peña disclosed at least three vulnerabilities in the SAT website during the annual personal income tax filing period in 2024.
+",199,400,4073,4274,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00004,A14,EV5,breached,E13,Mexican Mafia,actor,U011,U011,CONTIGUOUS,0,"9. PEMEX — July 2024 Mexican Mafia breached servers contracted by PEMEX and obtained over 50 databases with 11,000 records including employee contracts, names, email addresses, and payroll data. The data was initially listed at $1,000, then raised to $2,000 to, as Pancho Villa stated, ""push away intelligence researchers.""
+",885,1209,4759,5083,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00004,A15,EV5,breached,E15,servers contracted by PEMEX,target servers,U011,U011,CONTIGUOUS,0,"9. PEMEX — July 2024 Mexican Mafia breached servers contracted by PEMEX and obtained over 50 databases with 11,000 records including employee contracts, names, email addresses, and payroll data. The data was initially listed at $1,000, then raised to $2,000 to, as Pancho Villa stated, ""push away intelligence researchers.""
+",885,1209,4759,5083,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00004,A17,EV5,breached,E16,over 50 databases,obtained data,U011,U011,CONTIGUOUS,0,"9. PEMEX — July 2024 Mexican Mafia breached servers contracted by PEMEX and obtained over 50 databases with 11,000 records including employee contracts, names, email addresses, and payroll data. The data was initially listed at $1,000, then raised to $2,000 to, as Pancho Villa stated, ""push away intelligence researchers.""
+",885,1209,4759,5083,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00005,A1,EV1,compromised,E1,Mexican Mafia,actor,U003,U003,CONTIGUOUS,0,"10. Poder Judicial de la Ciudad de México (PJCDMX) — August 2024 Mexican Mafia compromised the Mexico City Supreme Court, offering 300,000+ user credentials from their appointments and case management system (SICOR/OPC), covering data from 2017 to 2024 including pension claims, legal filings, actuarial assignments, and payment receipts. After a 72-hour ultimatum expired without a sale, they published source code and credentials of 162,439 users, including accounts from UNAM (1,192), IMSS, ISSSTE, SEP, and the FGR. Pancho Villa said the breach took ""10 to 15 minutes"" due to unpatched legacy systems.
+",192,798,5084,5690,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00005,A2,EV1,compromised,E2,Mexico City Supreme Court,target,U003,U003,CONTIGUOUS,0,"10. Poder Judicial de la Ciudad de México (PJCDMX) — August 2024 Mexican Mafia compromised the Mexico City Supreme Court, offering 300,000+ user credentials from their appointments and case management system (SICOR/OPC), covering data from 2017 to 2024 including pension claims, legal filings, actuarial assignments, and payment receipts. After a 72-hour ultimatum expired without a sale, they published source code and credentials of 162,439 users, including accounts from UNAM (1,192), IMSS, ISSSTE, SEP, and the FGR. Pancho Villa said the breach took ""10 to 15 minutes"" due to unpatched legacy systems.
+",192,798,5084,5690,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00005,A4,EV2,claimed access,E10,Oaxaca Superior Court,target,U005,U005,CONTIGUOUS,0,"11. Tribunal Superior de Justicia de Oaxaca — October 2024 Mexican Mafia claimed access to over 30 terabytes of data from the Oaxaca Superior Court, including videos of court proceedings that exposed the identities of those involved in legal cases. Pancho Villa framed this as a protest against government neglect of indigenous communities.
+",799,1140,5691,6032,1.0
+PZ:132894b0-1d2e-4d30-a156-611bceb17832,PZ:132894b0-1d2e-4d30-a156-611bceb17832::chunk-00005,A5,EV3,said,E9,Pancho Villa,speaker,U003,U003,CONTIGUOUS,0,"10. Poder Judicial de la Ciudad de México (PJCDMX) — August 2024 Mexican Mafia compromised the Mexico City Supreme Court, offering 300,000+ user credentials from their appointments and case management system (SICOR/OPC), covering data from 2017 to 2024 including pension claims, legal filings, actuarial assignments, and payment receipts. After a 72-hour ultimatum expired without a sale, they published source code and credentials of 162,439 users, including accounts from UNAM (1,192), IMSS, ISSSTE, SEP, and the FGR. Pancho Villa said the breach took ""10 to 15 minutes"" due to unpatched legacy systems.
+",192,798,5084,5690,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00001,A1,EV1,have settled into a pattern,E1,Iranian cyber operations,subject,U024,U024,CONTIGUOUS,0,"One hundred and two days into the renewed Iran-Israel conflict (since February 28, 2026), Iranian cyber operations have settled into a pattern that should alarm every security leader: quiet, methodical infrastructure expansion paired with active vulnerability scanning — the hallmarks of pre-positioning for future destructive or disruptive operations.
+",1071,1424,1071,1424,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00001,A2,EV1,have settled into a pattern,E2,Iran-Israel conflict,temporal context,U024,U024,CONTIGUOUS,0,"One hundred and two days into the renewed Iran-Israel conflict (since February 28, 2026), Iranian cyber operations have settled into a pattern that should alarm every security leader: quiet, methodical infrastructure expansion paired with active vulnerability scanning — the hallmarks of pre-positioning for future destructive or disruptive operations.
+",1071,1424,1071,1424,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00003,A1,EV1,published,E1,CVE-2026-29116,vulnerability,U003,U003,CONTIGUOUS,0,"CVE-2026-29116 (Dahua camera DoS) published
+",16,60,2567,2611,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00003,A2,EV1,published,E2,Dahua camera DoS,vulnerability description,U003,U003,CONTIGUOUS,0,"CVE-2026-29116 (Dahua camera DoS) published
+",16,60,2567,2611,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00003,A3,EV2,claims,E14,Handala hacktivist group,claiming group,U042,U042,CONTIGUOUS,0,"Handala hacktivist group claims cyber-to-kinetic targeting support — first confirmed digital-to-physical convergence
+",1028,1145,3579,3696,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00003,A4,EV3,created,E15,Pinchy-Spider IP (77.90.185[.]253),created IP,U047,U047,CONTIGUOUS,0,"New Pinchy-Spider IP (77.90.185[.]253) created on ASN 213790 targeting chemical sector
+",1160,1247,3711,3798,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00003,A5,EV3,created,E16,ASN 213790,ASN,U047,U047,CONTIGUOUS,0,"New Pinchy-Spider IP (77.90.185[.]253) created on ASN 213790 targeting chemical sector
+",1160,1247,3711,3798,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00003,A6,EV4,added,E17,CVE-2026-42271,vulnerability,U057,U057,CONTIGUOUS,0,"CVE-2026-42271 (LiteLLM MCP RCE, CVSS 8.8) added to CISA KEV
+",1390,1451,3941,4002,1.0
+PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65::chunk-00003,A7,EV4,added,E19,CISA KEV,added to catalog,U057,U057,CONTIGUOUS,0,"CVE-2026-42271 (LiteLLM MCP RCE, CVSS 8.8) added to CISA KEV
+",1390,1451,3941,4002,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00003,A3,EV2,was utilized,E3,CloudPhish,utility used,U005,U005,CONTIGUOUS,0,"September 2024 – A large-scale credential harvesting operation was observed, wherein a custom-developed utility dubbed ""CloudPhish"" was utilized to fabricate deceptive webmail login portals designed to compromise defense and government personnel [2].
+",387,638,3118,3369,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00003,A4,EV2,was utilized,E8,defense and government personnel,target,U005,U005,CONTIGUOUS,0,"September 2024 – A large-scale credential harvesting operation was observed, wherein a custom-developed utility dubbed ""CloudPhish"" was utilized to fabricate deceptive webmail login portals designed to compromise defense and government personnel [2].
+",387,638,3118,3369,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00003,A7,EV3,was executed,E5,a custom keylogger,malware deployed,U007,U007,CONTIGUOUS,0,"January 2025 – January 2026 – An extended cyber-espionage campaign was executed against critical infrastructure and government targets in Bangladesh and Pakistan, utilizing malicious documents to deploy the BurrowShell backdoor and a custom keylogger [1].
+",639,895,3370,3626,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00004,A1,EV1,crafted,E2,BurrowShell,malware,U001,U001,CONTIGUOUS,0,"SloppyLemming crafted specialized malware to facilitate its operations, which notably included an x64 in-memory shellcode implant called ""BurrowShell"" and a fully-featured Rust-based keylogger [1].
+",0,198,4036,4234,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00004,A2,EV1,crafted,E3,Rust-based keylogger,malware,U001,U001,CONTIGUOUS,0,"SloppyLemming crafted specialized malware to facilitate its operations, which notably included an x64 in-memory shellcode implant called ""BurrowShell"" and a fully-featured Rust-based keylogger [1].
+",0,198,4036,4234,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00004,A3,EV2,employed,E4,CloudPhish,utility,U003,U003,CONTIGUOUS,0,"Additionally, operators employed a customized utility known as ""CloudPhish,"" engineered specifically to dynamically assemble deceptive Cloudflare Worker scripts designed for credential theft [2].
+",199,395,4235,4431,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00004,A4,EV3,initiated,E5,Microsoft Excel spreadsheets,malicious document,U007,U007,CONTIGUOUS,0,"Operators initiated intrusions by dispatching spearphishing emails carrying Microsoft Excel spreadsheets with malicious macros to download malware.
+",464,612,4500,4648,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00004,A5,EV4,downloaded,E6,sppc.dll,downloaded file,U018,U018,CONTIGUOUS,0,"Malicious Excel files contained VBA macros that downloaded two files: sppc.dll and audiodg.exe. After downloading, the macro ran audiodg.exe to begin the next stage [1].
+",1158,1328,5194,5364,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00005,A1,EV1,wrote,E2,Software\Microsoft\Windows\CurrentVersion\Run,registry entry location,U024,U024,CONTIGUOUS,0,"The malicious loader used by SloppyLemming wrote a registry entry under Software\Microsoft\Windows\CurrentVersion\Run, using the key name ""OneDrive"" to disguise the entry. This caused OneDrive.exe to launch automatically on every system reboot.
+",585,830,5938,6183,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00005,A3,EV2,launch,E4,OneDrive.exe,executable launched,U024,U024,CONTIGUOUS,0,"The malicious loader used by SloppyLemming wrote a registry entry under Software\Microsoft\Windows\CurrentVersion\Run, using the key name ""OneDrive"" to disguise the entry. This caused OneDrive.exe to launch automatically on every system reboot.
+",585,830,5938,6183,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00005,A4,EV3,resolves,E6,Windows API functions,API functions resolved,U028,U028,CONTIGUOUS,0,"BurrowShell backdoor resolves Windows API functions at runtime by hashing function names and comparing against pre-stored values [1]. This blocks static analysis and defeats signature detection.
+",921,1116,6274,6469,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00006,A1,EV1,decrypted,E3,"32-character key ""boikztaigkuneapfvpesuabfmpxgwnad""",decryption key,U006,U006,CONTIGUOUS,0,"The shellcode payload shipped as an RC4-encrypted blob named system32.dll. The loader decrypted it at runtime using the hardcoded 32-character key ""boikztaigkuneapfvpesuabfmpxgwnad"" before transferring execution [1].
+",196,413,6751,6968,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00006,A7,EV6,captured,E19,Rust-based keylogger,keylogger capturing keystrokes,U022,U022,CONTIGUOUS,0,"SloppyLemming deployed a Rust-based keylogger. The keylogger captured keystrokes including special keys such as [PGUP], [HOME], and [DEL].
+",1288,1427,7843,7982,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00006,A8,EV7,established,E21,Discord webhook,destination webhook,U024,U024,CONTIGUOUS,0,"It also established an OAuth interception flow to capture Google tokens and route them to a Discord webhook [2].
+",1428,1541,7983,8096,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00008,A1,EV1,communicated over,E1,Rust-based keylogger,communicator,U012,U012,CONTIGUOUS,0,"Both Rust-based keylogger and BurrowShell communicated over HTTPS.
+",352,419,9667,9734,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00008,A2,EV1,communicated over,E2,BurrowShell,communicator,U012,U012,CONTIGUOUS,0,"Both Rust-based keylogger and BurrowShell communicated over HTTPS.
+",352,419,9667,9734,1.0
+PZ:a38891fc-d799-4f34-a647-40b0978ee880,PZ:a38891fc-d799-4f34-a647-40b0978ee880::chunk-00010,A2,EV1,writes,E4,registry entry under Software\Microsoft\Windows\CurrentVersion\Run,object,U004,U004,CONTIGUOUS,0,"    To maintain persistence, SloppyLemming writes a registry entry under Software\Microsoft\Windows\CurrentVersion\Run using the key name ""OneDrive,"" causing its loader to launch automatically on every system reboot.
+",578,795,12443,12660,1.0
+PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97,PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97::chunk-00009,A1,EV1,worked through,E3,MSSQL checker,software tool,U004,U004,CONTIGUOUS,0,"The actor also appears to have targeted database servers – a dedicated MSSQL checker worked through 163,650 servers across roughly 2.1 billion login attempts. It surfaced two hits, both with the sa administrator account, on live SQL servers:
+",193,435,10593,10835,1.0
+PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97,PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97::chunk-00009,A2,EV1,worked through,E4,sa administrator account,target account,U004,U004,CONTIGUOUS,0,"The actor also appears to have targeted database servers – a dedicated MSSQL checker worked through 163,650 servers across roughly 2.1 billion login attempts. It surfaced two hits, both with the sa administrator account, on live SQL servers:
+",193,435,10593,10835,1.0
+PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97,PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97::chunk-00009,A4,EV4,used,E6,proxy IPs,infrastructure used,U009,U009,CONTIGUOUS,0,"The earliest timestamped indicator within the dataset shows the FortiGate-targeted “capture cycle,” which kicked off at 10:52 AM EDT on May 19, 2026. Each capture cycle appears to have generally involved iterating through a list of identified sockets with a list of test credentials. Log data created by this script shows a daily cycle of scanning followed by a static sleep of 20 minutes. The script does indicate that the actors used a rotating pool of proxy IPs, but we could not identify any other messages in the log file that indicate any additional attempts to obfuscate the credential capture activity. Individual IPs appear to have been tested tens of thousands of times without refusing connections.
+",568,1278,10968,11678,1.0
+PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97,PZ:d4b7155c-a4b9-4449-b10a-d6c9b465bb97::chunk-00010,A2,EV2,began to conduct,E6,FortiGate session cookie,captured authentication cookie,U008,U008,CONTIGUOUS,0,"Starting on June 7, we also start to see evidence that some operators began to conduct more hands-on intrusion activity. They appear to have captured a live FortiGate session cookie, which can be replayed to bypass authentication without a password:
+",1166,1416,12727,12977,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00002,A1,EV1,ran a phishing campaign,E2,OceanLotus,actor,U006,U006,CONTIGUOUS,0,"2014 – OceanLotus ran a phishing campaign against staff of a digital rights organization, delivering malware via emails traced back to it.
+",316,455,1669,1808,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00002,A2,EV1,ran a phishing campaign,E3,a digital rights organization,target,U006,U006,CONTIGUOUS,0,"2014 – OceanLotus ran a phishing campaign against staff of a digital rights organization, delivering malware via emails traced back to it.
+",316,455,1669,1808,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00002,A4,EV2,carried out a year-long cyberattack,E4,a global corporation based in Asia,target,U008,U008,CONTIGUOUS,0,"2016 – The group carried out a year-long cyberattack against a global corporation based in Asia, targeting intellectual property, confidential business information, and details of specific projects.
+",456,655,1809,2008,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00002,A5,EV7,carried out intrusion campaigns,E12,OceanLotus,actor,U018,U018,CONTIGUOUS,0,"January–April 2020 – OceanLotus carried out intrusion campaigns against Chinese targets to collect intelligence on the COVID-19 crisis, sending spear-phishing messages to China's Ministry of Emergency Management and the government of Wuhan.
+",1324,1565,2677,2918,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00002,A6,EV7,carried out intrusion campaigns,E13,Chinese targets,target,U018,U018,CONTIGUOUS,0,"January–April 2020 – OceanLotus carried out intrusion campaigns against Chinese targets to collect intelligence on the COVID-19 crisis, sending spear-phishing messages to China's Ministry of Emergency Management and the government of Wuhan.
+",1324,1565,2677,2918,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00006,A2,EV2,executed,E10,malicious VBA macros,object,U034,U034,CONTIGUOUS,0,"The Office lures executed malicious VBA macros that dropped payloads and built persistence, and the macOS lure used a VBA macro obfuscated character-by-character with decimal ASCII codes.
+",1307,1495,8247,8435,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00007,A1,EV1,dropped,E3,payloads,dropped payloads,U003,U003,CONTIGUOUS,0,"The Office lures executed malicious VBA macros that dropped payloads and built persistence, and the macOS lure used a VBA macro obfuscated character-by-character with decimal ASCII codes.
+",7,195,8247,8435,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00007,A2,EV2,built,E4,persistence,built persistence,U003,U003,CONTIGUOUS,0,"The Office lures executed malicious VBA macros that dropped payloads and built persistence, and the macOS lure used a VBA macro obfuscated character-by-character with decimal ASCII codes.
+",7,195,8247,8435,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00007,A3,EV4,runs,E8,Python,runs on import,U017,U017,CONTIGUOUS,0,"The PyPI wheel packages ship Python that runs on import: __init__.py pulls in unicode.py, whose is_color_supported() loads the native dropper and invokes its export.
+",851,1017,9091,9257,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00011,A1,EV1,injects,E13,loader,executor component,U020,U020,CONTIGUOUS,0,"SPECTRALVIPER first runs as a loader and injects its backdoor component into a separate, trusted process such as OneDrive.Sync.Service.exe, with the injection logic exposed in its ProcessReflector and ProcessManager classes [3].
+",967,1196,14515,14744,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00011,A2,EV1,injects,E14,backdoor component,injected component,U020,U020,CONTIGUOUS,0,"SPECTRALVIPER first runs as a loader and injects its backdoor component into a separate, trusted process such as OneDrive.Sync.Service.exe, with the injection logic exposed in its ProcessReflector and ProcessManager classes [3].
+",967,1196,14515,14744,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00011,A3,EV1,injects,E15,OneDrive.Sync.Service.exe,target process,U020,U020,CONTIGUOUS,0,"SPECTRALVIPER first runs as a loader and injects its backdoor component into a separate, trusted process such as OneDrive.Sync.Service.exe, with the injection logic exposed in its ProcessReflector and ProcessManager classes [3].
+",967,1196,14515,14744,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00012,A3,EV3,deletes itself,E4,macOS dropper,self-deleting malware component,U016,U016,CONTIGUOUS,0,"Also, the macOS dropper deletes itself after installing the backdoor, and the Perl stager removes its scratch files [6].
+",403,524,15360,15481,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00012,A4,EV4,removes,E6,Perl stager,file remover,U016,U016,CONTIGUOUS,0,"Also, the macOS dropper deletes itself after installing the backdoor, and the Perl stager removes its scratch files [6].
+",403,524,15360,15481,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00012,A9,EV7,decrypts and LZMA-decompresses,E7,ZiChatBot dropper,decryption and decompression executor,U027,U027,CONTIGUOUS,0,"The ZiChatBot dropper decrypts its sensitive strings with AES in CBC mode keyed by the ""xterminalunicode"" parameter, then decrypts and LZMA-decompresses the embedded ZiChatBot files at runtime.
+",835,1029,15792,15986,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00012,A10,EV7,decrypts and LZMA-decompresses,E10,ZiChatBot files,decrypted and decompressed files,U027,U027,CONTIGUOUS,0,"The ZiChatBot dropper decrypts its sensitive strings with AES in CBC mode keyed by the ""xterminalunicode"" parameter, then decrypts and LZMA-decompresses the embedded ZiChatBot files at runtime.
+",835,1029,15792,15986,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00012,A11,EV8,deobfuscated,E11,macOS payload,deobfuscated malware payload,U029,U029,CONTIGUOUS,0,"The macOS payload is deobfuscated from decimal-ASCII back into Perl.
+",1030,1099,15987,16056,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00012,A13,EV9,base64-decoded,E12,C2 auth token,decoded token,U031,U031,CONTIGUOUS,0,"The C2 auth token is base64-decoded [1].
+",1100,1141,16057,16098,1.0
+PZ:e05baaab-17b0-47eb-9c42-c92587b00edd,PZ:e05baaab-17b0-47eb-9c42-c92587b00edd::chunk-00013,A1,EV1,collects,E1,macOS backdoor,collector,U004,U004,CONTIGUOUS,0,"The macOS backdoor collects serial number, hardware UUID, MAC address, a generated UUID, OS version, computer name, and architecture.
+",54,188,16327,16461,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00001,A1,EV1,observed,E1,npm supply chain attack,observed attack,U030,U030,CONTIGUOUS,0,"Microsoft Threat Intelligence observed a large-scale npm supply chain attack affecting 140+ packages across the mastra and @mastra scopes on the npm registry. Microsoft shared its findings with the npm security team, and the compromised packages have been removed and the attacker’s publish access to the @mastra scope has been revoked. The compromise originated from the takeover of the ehindero npm maintainer account, which had publish rights across the Mastra ecosystem and was used to publish poisoned package versions that introduced easy-day-js, a malicious typosquat of the popular dayjs library.
+",700,1305,700,1305,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00001,A4,EV1,observed,E4,npm registry,attack location,U030,U030,CONTIGUOUS,0,"Microsoft Threat Intelligence observed a large-scale npm supply chain attack affecting 140+ packages across the mastra and @mastra scopes on the npm registry. Microsoft shared its findings with the npm security team, and the compromised packages have been removed and the attacker’s publish access to the @mastra scope has been revoked. The compromise originated from the takeover of the ehindero npm maintainer account, which had publish rights across the Mastra ecosystem and was used to publish poisoned package versions that introduced easy-day-js, a malicious typosquat of the popular dayjs library.
+",700,1305,700,1305,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00001,A6,EV2,shared,E6,npm security team,information recipient,U030,U030,CONTIGUOUS,0,"Microsoft Threat Intelligence observed a large-scale npm supply chain attack affecting 140+ packages across the mastra and @mastra scopes on the npm registry. Microsoft shared its findings with the npm security team, and the compromised packages have been removed and the attacker’s publish access to the @mastra scope has been revoked. The compromise originated from the takeover of the ehindero npm maintainer account, which had publish rights across the Mastra ecosystem and was used to publish poisoned package versions that introduced easy-day-js, a malicious typosquat of the popular dayjs library.
+",700,1305,700,1305,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00001,A7,EV3,have been removed,E1,npm supply chain attack,removed packages,U030,U030,CONTIGUOUS,0,"Microsoft Threat Intelligence observed a large-scale npm supply chain attack affecting 140+ packages across the mastra and @mastra scopes on the npm registry. Microsoft shared its findings with the npm security team, and the compromised packages have been removed and the attacker’s publish access to the @mastra scope has been revoked. The compromise originated from the takeover of the ehindero npm maintainer account, which had publish rights across the Mastra ecosystem and was used to publish poisoned package versions that introduced easy-day-js, a malicious typosquat of the popular dayjs library.
+",700,1305,700,1305,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00001,A9,EV5,originated,E7,ehindero npm maintainer account,compromise origin account,U030,U030,CONTIGUOUS,0,"Microsoft Threat Intelligence observed a large-scale npm supply chain attack affecting 140+ packages across the mastra and @mastra scopes on the npm registry. Microsoft shared its findings with the npm security team, and the compromised packages have been removed and the attacker’s publish access to the @mastra scope has been revoked. The compromise originated from the takeover of the ehindero npm maintainer account, which had publish rights across the Mastra ecosystem and was used to publish poisoned package versions that introduced easy-day-js, a malicious typosquat of the popular dayjs library.
+",700,1305,700,1305,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00001,A10,EV6,was used to publish,E7,ehindero npm maintainer account,publisher account,U030,U030,CONTIGUOUS,0,"Microsoft Threat Intelligence observed a large-scale npm supply chain attack affecting 140+ packages across the mastra and @mastra scopes on the npm registry. Microsoft shared its findings with the npm security team, and the compromised packages have been removed and the attacker’s publish access to the @mastra scope has been revoked. The compromise originated from the takeover of the ehindero npm maintainer account, which had publish rights across the Mastra ecosystem and was used to publish poisoned package versions that introduced easy-day-js, a malicious typosquat of the popular dayjs library.
+",700,1305,700,1305,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00001,A11,EV6,was used to publish,E9,easy-day-js,malicious package published,U030,U030,CONTIGUOUS,0,"Microsoft Threat Intelligence observed a large-scale npm supply chain attack affecting 140+ packages across the mastra and @mastra scopes on the npm registry. Microsoft shared its findings with the npm security team, and the compromised packages have been removed and the attacker’s publish access to the @mastra scope has been revoked. The compromise originated from the takeover of the ehindero npm maintainer account, which had publish rights across the Mastra ecosystem and was used to publish poisoned package versions that introduced easy-day-js, a malicious typosquat of the popular dayjs library.
+",700,1305,700,1305,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00003,A1,EV1,gained control,E1,ehindero npm account,compromised account,U007,U007,CONTIGUOUS,0,"    Account compromise: The attacker gained control of the ehindero npm account , a listed maintainer with publish rights across the entire @mastra scope.
+",251,406,2734,2889,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00003,A2,EV2,published,E3,easy-day-js,typosquat package,U008,U008,CONTIGUOUS,0,"    Typosquat creation: The attacker published easy-day-js, a package impersonating the legitimate dayjs library (57M+ weekly downloads), using a coordinating anonymous email account ).
+",406,592,2889,3075,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00003,A4,EV3,published,E7,easy-day-js@^1.11.21,injected dependency,U009,U009,CONTIGUOUS,0,"    Mass poisoning: Using the compromised account, the attacker published new versions of 140+packages across the @mastra scope, each injected with easy-day-js@^1.11.21 as a new dependency. All poisoned versions were tagged as latest.
+",592,827,3075,3310,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00005,A1,EV1,was published,E6,easy-day-js@1.11.21,published package version,U016,U016,CONTIGUOUS,0,"    Phase 1 (clean bait): easy-day-js@1.11.21 was published at 07:05 UTC on June 16, 2026. This version contained only legitimate dayjs code with no postinstall hook.
+",782,949,5880,6047,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00007,A1,EV1,disabling certificate validation,E1,NODE_TLS_REJECT_UNAUTHORIZED,configuration variable,U005,U005,CONTIGUOUS,0,"Step 1: Disable TLS verification. The payload sets NODE_TLS_REJECT_UNAUTHORIZED to ‘0’, disabling certificate validation for all HTTPS requests in the Node.js process. This enables communication with the C2 server without valid certificates.
+",193,435,7837,8079,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00007,A2,EV1,disabling certificate validation,E2,Node.js process,affected environment,U005,U005,CONTIGUOUS,0,"Step 1: Disable TLS verification. The payload sets NODE_TLS_REJECT_UNAUTHORIZED to ‘0’, disabling certificate validation for all HTTPS requests in the Node.js process. This enables communication with the C2 server without valid certificates.
+",193,435,7837,8079,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00007,A3,EV2,written,E4,$TMPDIR/.pkg_history,created file,U007,U007,CONTIGUOUS,0,"Step 2: Drop filesystem markers. Two tracking files are written to the OS temp directory: $TMPDIR/.pkg_history contains the install path of the compromised package, and $TMPDIR/.pkg_logs contains the package name encoded with XOR 0x80:
+",436,672,8080,8316,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00007,A4,EV2,written,E5,$TMPDIR/.pkg_logs,created file,U007,U007,CONTIGUOUS,0,"Step 2: Drop filesystem markers. Two tracking files are written to the OS temp directory: $TMPDIR/.pkg_history contains the install path of the compromised package, and $TMPDIR/.pkg_logs contains the package name encoded with XOR 0x80:
+",436,672,8080,8316,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00007,A5,EV3,issues a GET request,E7,hxxps://23.254.164[.]92:8000/update/49890878,request URL,U010,U010,CONTIGUOUS,0,"Step 3: Fetch second-stage payload. The dropper issues a GET request to hxxps://23.254.164[.]92:8000/update/49890878 and reads the response body as text.
+",757,911,8401,8555,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00007,A6,EV4,installs sign-in persistence,E8,second-stage payload,installed payload,U012,U012,CONTIGUOUS,0,"The second-stage payload is a ~41 KB cross-platform Node.js tasking client. Unlike a fire-and-forget stealer, the implant installs sign-in persistence, sends a Start beacon to the C2, then enters a repeated Check poll loop. Tasks returned by the server are dispatched to built-in runners (a Node runner and a Shell runner), and it honors configuration update and exit commands, meaning the operator can push and execute arbitrary follow-on code on the host at any time. On Windows, the payload additionally executes reflective .NET assembly injection for in-memory code execution.
+",912,1493,8556,9137,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00007,A8,EV7,executes reflective .NET assembly injection,E13,reflective .NET assembly injection,executed technique,U012,U012,CONTIGUOUS,0,"The second-stage payload is a ~41 KB cross-platform Node.js tasking client. Unlike a fire-and-forget stealer, the implant installs sign-in persistence, sends a Start beacon to the C2, then enters a repeated Check poll loop. Tasks returned by the server are dispatched to built-in runners (a Node runner and a Shell runner), and it honors configuration update and exit commands, meaning the operator can push and execute arbitrary follow-on code on the host at any time. On Windows, the payload additionally executes reflective .NET assembly injection for in-memory code execution.
+",912,1493,8556,9137,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00008,A1,EV1,downloads,E1,.NET DLL,downloaded object,U011,U011,CONTIGUOUS,0,"The first C2 request downloads a .NET DLL that is loaded directly into memory via reflection, completely bypassing disk-based detection. The script resolves the Extension.SubRoutine class and invokes its Run2 method with a second downloaded payload, the path to cmd.exe, and the C2 callback address:
+",1047,1347,9989,10289,0.95
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00008,A2,EV2,is loaded,E1,.NET DLL,loaded object,U011,U011,CONTIGUOUS,0,"The first C2 request downloads a .NET DLL that is loaded directly into memory via reflection, completely bypassing disk-based detection. The script resolves the Extension.SubRoutine class and invokes its Run2 method with a second downloaded payload, the path to cmd.exe, and the C2 callback address:
+",1047,1347,9989,10289,0.95
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00008,A3,EV3,invokes,E2,Extension.SubRoutine class,invoking class,U011,U011,CONTIGUOUS,0,"The first C2 request downloads a .NET DLL that is loaded directly into memory via reflection, completely bypassing disk-based detection. The script resolves the Extension.SubRoutine class and invokes its Run2 method with a second downloaded payload, the path to cmd.exe, and the C2 callback address:
+",1047,1347,9989,10289,0.9
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00008,A4,EV3,invokes,E3,Run2 method,invoked method,U011,U011,CONTIGUOUS,0,"The first C2 request downloads a .NET DLL that is loaded directly into memory via reflection, completely bypassing disk-based detection. The script resolves the Extension.SubRoutine class and invokes its Run2 method with a second downloaded payload, the path to cmd.exe, and the C2 callback address:
+",1047,1347,9989,10289,0.9
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A1,EV1,is matched,E2,MetaMask,matched wallet extension,U005,U005,CONTIGUOUS,0,"    Cryptocurrency wallet inventory: A hardcoded list of 166 wallet browser-extension IDs (MetaMask, Phantom, Coinbase Wallet, Binance Wallet, TronLink, and others) is matched against installed extensions across Chrome, Edge, and Brave profiles.
+",199,445,11618,11864,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A2,EV1,is matched,E3,Phantom,matched wallet extension,U005,U005,CONTIGUOUS,0,"    Cryptocurrency wallet inventory: A hardcoded list of 166 wallet browser-extension IDs (MetaMask, Phantom, Coinbase Wallet, Binance Wallet, TronLink, and others) is matched against installed extensions across Chrome, Edge, and Brave profiles.
+",199,445,11618,11864,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A3,EV1,is matched,E4,Coinbase Wallet,matched wallet extension,U005,U005,CONTIGUOUS,0,"    Cryptocurrency wallet inventory: A hardcoded list of 166 wallet browser-extension IDs (MetaMask, Phantom, Coinbase Wallet, Binance Wallet, TronLink, and others) is matched against installed extensions across Chrome, Edge, and Brave profiles.
+",199,445,11618,11864,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A4,EV1,is matched,E5,Binance Wallet,matched wallet extension,U005,U005,CONTIGUOUS,0,"    Cryptocurrency wallet inventory: A hardcoded list of 166 wallet browser-extension IDs (MetaMask, Phantom, Coinbase Wallet, Binance Wallet, TronLink, and others) is matched against installed extensions across Chrome, Edge, and Brave profiles.
+",199,445,11618,11864,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A5,EV1,is matched,E6,TronLink,matched wallet extension,U005,U005,CONTIGUOUS,0,"    Cryptocurrency wallet inventory: A hardcoded list of 166 wallet browser-extension IDs (MetaMask, Phantom, Coinbase Wallet, Binance Wallet, TronLink, and others) is matched against installed extensions across Chrome, Edge, and Brave profiles.
+",199,445,11618,11864,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A6,EV1,is matched,E7,Chrome,browser,U005,U005,CONTIGUOUS,0,"    Cryptocurrency wallet inventory: A hardcoded list of 166 wallet browser-extension IDs (MetaMask, Phantom, Coinbase Wallet, Binance Wallet, TronLink, and others) is matched against installed extensions across Chrome, Edge, and Brave profiles.
+",199,445,11618,11864,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A7,EV1,is matched,E8,Edge,browser,U005,U005,CONTIGUOUS,0,"    Cryptocurrency wallet inventory: A hardcoded list of 166 wallet browser-extension IDs (MetaMask, Phantom, Coinbase Wallet, Binance Wallet, TronLink, and others) is matched against installed extensions across Chrome, Edge, and Brave profiles.
+",199,445,11618,11864,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A8,EV1,is matched,E9,Brave,browser,U005,U005,CONTIGUOUS,0,"    Cryptocurrency wallet inventory: A hardcoded list of 166 wallet browser-extension IDs (MetaMask, Phantom, Coinbase Wallet, Binance Wallet, TronLink, and others) is matched against installed extensions across Chrome, Edge, and Brave profiles.
+",199,445,11618,11864,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A9,EV2,is copied,E10,History SQLite database,copied database,U006,U006,CONTIGUOUS,0,"    Browser history: Each profile’s History SQLite database is copied to a temp directory prefixed with browser-hist- and queried through node:sqlite.
+",445,596,11864,12015,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A10,EV2,is copied,E11,node:sqlite,query tool,U006,U006,CONTIGUOUS,0,"    Browser history: Each profile’s History SQLite database is copied to a temp directory prefixed with browser-hist- and queried through node:sqlite.
+",445,596,11864,12015,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A11,EV3,is exfiltrated,E18,custom ICAP-style protocol,protocol used for exfiltration,U009,U009,CONTIGUOUS,0,"Collected data is exfiltrated using a custom ICAP-style protocol over HTTPS POST (reqmod, PrimaryUrl, SecondaryUrl headers), with hostnames resolved through node:dns and traffic carrying a spoofed legacy IE8 User-Agent string.
+",719,946,12138,12365,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A12,EV3,is exfiltrated,E19,HTTPS POST,protocol used for exfiltration,U009,U009,CONTIGUOUS,0,"Collected data is exfiltrated using a custom ICAP-style protocol over HTTPS POST (reqmod, PrimaryUrl, SecondaryUrl headers), with hostnames resolved through node:dns and traffic carrying a spoofed legacy IE8 User-Agent string.
+",719,946,12138,12365,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A13,EV3,is exfiltrated,E20,node:dns,hostname resolution tool,U009,U009,CONTIGUOUS,0,"Collected data is exfiltrated using a custom ICAP-style protocol over HTTPS POST (reqmod, PrimaryUrl, SecondaryUrl headers), with hostnames resolved through node:dns and traffic carrying a spoofed legacy IE8 User-Agent string.
+",719,946,12138,12365,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A14,EV3,is exfiltrated,E21,legacy IE8 User-Agent string,traffic attribute,U009,U009,CONTIGUOUS,0,"Collected data is exfiltrated using a custom ICAP-style protocol over HTTPS POST (reqmod, PrimaryUrl, SecondaryUrl headers), with hostnames resolved through node:dns and traffic carrying a spoofed legacy IE8 User-Agent string.
+",719,946,12138,12365,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A15,EV4,is written,E22,cryptographically random name (<12 random hex bytes>.js),file name,U011,U011,CONTIGUOUS,0,"Step 4: Writing and executing the payload. The downloaded code is written to a file with a cryptographically random name (<12 random hex bytes>.js) in the OS temp directory, then spawned as a detached, window-hidden Node.js process using child_process.spawn with unref().
+",947,1219,12366,12638,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A16,EV4,is written,E23,OS temp directory,file location,U011,U011,CONTIGUOUS,0,"Step 4: Writing and executing the payload. The downloaded code is written to a file with a cryptographically random name (<12 random hex bytes>.js) in the OS temp directory, then spawned as a detached, window-hidden Node.js process using child_process.spawn with unref().
+",947,1219,12366,12638,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00010,A19,EV6,removes itself,E26,fs.rmSync(__filename),self-deletion function call,U013,U013,CONTIGUOUS,0,"Step 5: Self-deletion. The dropper removes itself (fs.rmSync(__filename)) to eliminate forensic evidence from the installed package directory.
+",1220,1363,12639,12782,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00014,A1,EV1,loaded,E2,.NET assembly,suspicious .NET assembly,U002,U002,CONTIGUOUS,0,"-Process loaded suspicious .NET assembly
+",32,73,16044,16085,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00014,A2,EV3,created,E5,Registry Run key,Registry Run key,U011,U011,CONTIGUOUS,0,"Persistence	Registry Run key created, executing hidden PowerShell that launches protocal.cjs on every user login	Microsoft Defender for Endpoint
+",401,546,16413,16558,1.0
+PZ:e79829ca-f26a-4df5-9a1f-614a42498147,PZ:e79829ca-f26a-4df5-9a1f-614a42498147::chunk-00014,A3,EV4,launches,E7,protocal.cjs,script file,U011,U011,CONTIGUOUS,0,"Persistence	Registry Run key created, executing hidden PowerShell that launches protocal.cjs on every user login	Microsoft Defender for Endpoint
+",401,546,16413,16558,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00008,A3,EV1,were published,E3,sazuki,publisher,U003,U003,CONTIGUOUS,0,"Analysis of package metadata revealed that both packages were published on 9 May 2026 by the same maintainer account, sazuki, strongly suggesting a coordinated operation. The shared publication timeline, cryptocurrency-focused branding, and similar targeting objectives indicate that the packages were likely developed and deployed as part of the same supply chain campaign.
+",198,573,9336,9711,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00012,A1,EV2,postinstall execution mechanism,E2,node index.js,script to run,U007,U007,CONTIGUOUS,0,"Analysis of the package.json file revealed the presence of a postinstall execution mechanism configured to automatically run node index.js immediately after package installation. This behaviour is highly suspicious, as malicious npm packages frequently abuse postinstall scripts to achieve automatic code execution on victim systems without requiring additional user interaction.
+",199,579,14285,14665,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00012,A2,EV3,collects sensitive host information,E3,index.js file,data collector,U011,U011,CONTIGUOUS,0,"Analysis of the index.js file revealed clear malicious behaviour associated with environment reconnaissance and data exfiltration. The script collects sensitive host information, including the system hostname, current username, environment variables, working directory, and execution timestamp, before transmitting the collected data to an external command-and-control (C2) endpoint.
+",624,1008,14710,15094,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00012,A3,EV4,transmitting the collected data,E3,index.js file,data exfiltrator,U011,U011,CONTIGUOUS,0,"Analysis of the index.js file revealed clear malicious behaviour associated with environment reconnaissance and data exfiltration. The script collects sensitive host information, including the system hostname, current username, environment variables, working directory, and execution timestamp, before transmitting the collected data to an external command-and-control (C2) endpoint.
+",624,1008,14710,15094,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00012,A4,EV5,gather system-level information,E4,Node.js modules,modules used,U013,U013,CONTIGUOUS,0,"The malware leverages Node.js modules such as os and child_process to gather system-level information and execute external commands. Notably, the script abuses the curl utility through execSync() to silently exfiltrate collected data to a remote server:
+",1009,1263,15095,15349,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00012,A5,EV6,execute external commands,E4,Node.js modules,modules used,U013,U013,CONTIGUOUS,0,"The malware leverages Node.js modules such as os and child_process to gather system-level information and execute external commands. Notably, the script abuses the curl utility through execSync() to silently exfiltrate collected data to a remote server:
+",1009,1263,15095,15349,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00012,A6,EV7,exfiltrate collected data,E7,curl utility,utility abused,U013,U013,CONTIGUOUS,0,"The malware leverages Node.js modules such as os and child_process to gather system-level information and execute external commands. Notably, the script abuses the curl utility through execSync() to silently exfiltrate collected data to a remote server:
+",1009,1263,15095,15349,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00016,A1,EV1,scans,E2,cryptocurrency-related secrets,scanning target,U005,U005,CONTIGUOUS,0,"The malware scans all environment variables for cryptocurrency-related secrets and cloud authentication credentials.
+",44,161,19256,19373,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00016,A2,EV1,scans,E3,cloud authentication credentials,scanning target,U005,U005,CONTIGUOUS,0,"The malware scans all environment variables for cryptocurrency-related secrets and cloud authentication credentials.
+",44,161,19256,19373,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00016,A3,EV2,searches,E17,sensitive configuration and secret storage files commonly used in blockchain development environments,search target,U024,U024,CONTIGUOUS,0,"The malware further searches for sensitive configuration and secret storage files commonly used in blockchain development environments.
+",542,678,19754,19890,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00016,A4,EV3,scans,E30,victim’s .ssh directory,scanning target,U041,U041,CONTIGUOUS,0,"The malware explicitly scans the victim’s .ssh directory to locate and steal SSH private keys.
+",969,1064,20181,20276,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00016,A5,EV4,interception,E38,ethers wallet functions,interception target,U053,U053,CONTIGUOUS,0,"One of the most critical behaviours observed is the malicious interception of legitimate ethers wallet functions.
+",1296,1410,20508,20622,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00016,A6,EV5,hooks,E39,Wallet.createRandom,hook target,U055|U057,U055|U057,BOUNDING_SPAN_WITH_GAPS,1,"The malware hooks:
+
+    Wallet.createRandom
+",1411,1455,20623,20667,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00016,A7,EV5,hooks,E40,Wallet.fromMnemonic,hook target,U055|U058,U055|U058,BOUNDING_SPAN_WITH_GAPS,2,"The malware hooks:
+
+    Wallet.createRandom
+    Wallet.fromMnemonic
+",1411,1479,20623,20691,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00016,A8,EV5,hooks,E41,realEthers.Wallet.createRandom,hook target,U055|U060,U055|U060,BOUNDING_SPAN_WITH_GAPS,4,"The malware hooks:
+
+    Wallet.createRandom
+    Wallet.fromMnemonic
+
+realEthers.Wallet.createRandom
+",1411,1511,20623,20723,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A1,EV1,hooks,E2,Wallet.createRandom,hooked function,U003|U005,U003|U005,BOUNDING_SPAN_WITH_GAPS,1,"The malware hooks:
+
+    Wallet.createRandom
+",90,134,20623,20667,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A2,EV1,hooks,E3,Wallet.fromMnemonic,hooked function,U003|U006,U003|U006,BOUNDING_SPAN_WITH_GAPS,2,"The malware hooks:
+
+    Wallet.createRandom
+    Wallet.fromMnemonic
+",90,158,20623,20691,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A3,EV1,hooks,E4,realEthers.Wallet.createRandom,hooked function,U003|U008,U003|U008,BOUNDING_SPAN_WITH_GAPS,4,"The malware hooks:
+
+    Wallet.createRandom
+    Wallet.fromMnemonic
+
+realEthers.Wallet.createRandom
+",90,190,20623,20723,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A4,EV2,captures,E5,Wallet address,captured data,U010|U012,U010|U012,BOUNDING_SPAN_WITH_GAPS,1,"Whenever a new wallet is generated or restored using a mnemonic phrase, the malware captures:
+
+    Wallet address
+",191,305,20724,20838,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A5,EV2,captures,E6,Private key,captured data,U010|U013,U010|U013,BOUNDING_SPAN_WITH_GAPS,2,"Whenever a new wallet is generated or restored using a mnemonic phrase, the malware captures:
+
+    Wallet address
+    Private key
+",191,321,20724,20854,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A6,EV2,captures,E7,Recovery mnemonic phrase,captured data,U010|U014,U010|U014,BOUNDING_SPAN_WITH_GAPS,3,"Whenever a new wallet is generated or restored using a mnemonic phrase, the malware captures:
+
+    Wallet address
+    Private key
+    Recovery mnemonic phrase
+",191,350,20724,20883,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A7,EV3,exfiltrated,E8,attacker-controlled server,exfiltration destination,U016,U016,CONTIGUOUS,0,"The stolen wallet data is then exfiltrated to the attacker-controlled server.
+",351,429,20884,20962,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A8,EV4,implements delayed execution,E10,setTimeout() function,delayed execution mechanism,U022,U022,CONTIGUOUS,0,"The malware implements delayed execution using a randomized setTimeout() function before initiating reconnaissance and credential theft operations.
+",575,723,21108,21256,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A9,EV5,performs multiple credential harvesting operations,E12,Environment variable collection,credential harvesting operation,U026|U028,U026|U028,BOUNDING_SPAN_WITH_GAPS,1,"Once triggered, the malware performs multiple credential harvesting operations, including:
+
+    Environment variable collection
+",915,1043,21448,21576,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A10,EV5,performs multiple credential harvesting operations,E13,Sensitive configuration file discovery,credential harvesting operation,U026|U029,U026|U029,BOUNDING_SPAN_WITH_GAPS,2,"Once triggered, the malware performs multiple credential harvesting operations, including:
+
+    Environment variable collection
+    Sensitive configuration file discovery
+",915,1086,21448,21619,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00017,A11,EV5,performs multiple credential harvesting operations,E14,SSH private key theft,credential harvesting operation,U026|U030,U026|U030,BOUNDING_SPAN_WITH_GAPS,3,"Once triggered, the malware performs multiple credential harvesting operations, including:
+
+    Environment variable collection
+    Sensitive configuration file discovery
+    SSH private key theft
+",915,1112,21448,21645,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00018,A1,EV1,uses,E4,native Node.js HTTPS functionality,functionality used,U010,U010,CONTIGUOUS,0,"The malware uses native Node.js HTTPS functionality to covertly transmit stolen information to the remote command-and-control (C2) server.
+",411,550,22219,22358,0.95
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00018,A2,EV2,transmit,E5,remote command-and-control (C2) server,destination,U010,U010,CONTIGUOUS,0,"The malware uses native Node.js HTTPS functionality to covertly transmit stolen information to the remote command-and-control (C2) server.
+",411,550,22219,22358,0.95
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00026,A1,EV1,developed and utilized,E1,Python-based deobfuscation workflow,workflow tool,U007,U007,CONTIGUOUS,0,"To facilitate further analysis, we developed and utilized a Python-based deobfuscation workflow to process the heavily obfuscated JavaScript code. This approach successfully recovered the underlying script, allowing us to reveal the actual execution flow, infrastructure references, and malicious functionality concealed beneath the obfuscation layers.
+",731,1084,33090,33443,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00026,A4,EV3,queries,E4,getString() function,function called,U011,U011,CONTIGUOUS,0,"The script initializes an Ethereum provider and interacts with a smart contract deployed on the Ethereum mainnet. It queries the contract using the getString() function to retrieve a value associated with a specific wallet address. The returned string is likely intended to provide dynamic configuration data, such as a command-and-control (C2) server address. Using a blockchain-hosted lookup mechanism can make infrastructure updates more resilient and harder to disrupt than hardcoded network indicators.
+",1153,1661,33512,34020,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00026,A5,EV3,queries,E5,wallet address,function argument,U011,U011,CONTIGUOUS,0,"The script initializes an Ethereum provider and interacts with a smart contract deployed on the Ethereum mainnet. It queries the contract using the getString() function to retrieve a value associated with a specific wallet address. The returned string is likely intended to provide dynamic configuration data, such as a command-and-control (C2) server address. Using a blockchain-hosted lookup mechanism can make infrastructure updates more resilient and harder to disrupt than hardcoded network indicators.
+",1153,1661,33512,34020,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A1,EV1,searches,E2,.env files,search location,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A2,EV1,searches,E3,Hardhat configuration files,search location,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A3,EV1,searches,E4,environment variables,search location,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A4,EV1,searches,E5,Ethereum private keys,target credential,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A5,EV1,searches,E6,deployment keys,target credential,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A6,EV1,searches,E7,signing keys,target credential,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A7,EV1,searches,E8,wallet credentials,target credential,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A8,EV1,searches,E9,mnemonic phrases,target credential,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A9,EV1,searches,E10,seed phrases,target credential,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A10,EV1,searches,E11,other cryptocurrency-related secrets commonly used in Web3 development environments,target credential,U004,U004,CONTIGUOUS,0,"Upon execution, the script searches multiple locations for sensitive blockchain-related credentials, including .env files, Hardhat configuration files, and environment variables. The malware specifically targets Ethereum private keys, deployment keys, signing keys, wallet credentials, mnemonic phrases, seed phrases, and other cryptocurrency-related secrets commonly used in Web3 development environments.
+",238,645,37772,38179,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A11,EV2,encrypted,E12,AES-256-GCM algorithm,encryption algorithm,U007,U007,CONTIGUOUS,0,"The harvested credentials are consolidated into a structured data object and encrypted using the AES-256-GCM algorithm. The encryption key is derived from a hardcoded value using SHA-256, preventing the collected data from being easily inspected during transmission.
+",686,953,38220,38487,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A12,EV2,encrypted,E13,SHA-256,key derivation algorithm,U007,U007,CONTIGUOUS,0,"The harvested credentials are consolidated into a structured data object and encrypted using the AES-256-GCM algorithm. The encryption key is derived from a hardcoded value using SHA-256, preventing the collected data from being easily inspected during transmission.
+",686,953,38220,38487,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A13,EV3,embeds,E14,Ethereum transaction,data container,U010,U010,CONTIGUOUS,0,"Rather than relying on traditional command-and-control infrastructure, the malware embeds the encrypted credential data within the data field of an Ethereum transaction. The transaction is then directed to the attacker-controlled wallet address 0xCBbecC5E5Eb88582e6305cF6ab688f03e02Ce16f, enabling credential exfiltration through public blockchain infrastructure.
+",989,1353,38523,38887,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00030,A14,EV3,embeds,E15,attacker-controlled wallet address 0xCBbecC5E5Eb88582e6305cF6ab688f03e02Ce16f,exfiltration destination,U010,U010,CONTIGUOUS,0,"Rather than relying on traditional command-and-control infrastructure, the malware embeds the encrypted credential data within the data field of an Ethereum transaction. The transaction is then directed to the attacker-controlled wallet address 0xCBbecC5E5Eb88582e6305cF6ab688f03e02Ce16f, enabling credential exfiltration through public blockchain infrastructure.
+",989,1353,38523,38887,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00031,A1,EV1,attempts to use,E2,Ethereum private key,credential used,U004,U004,CONTIGUOUS,0,"To transmit the exfiltration transaction, the malware attempts to use the first harvested Ethereum private key to create a wallet instance via the ethers or web3 library. As a result, the victim’s own wallet is used to sign and broadcast the transaction, causing the victim to bear the associated gas fees while simultaneously disclosing their sensitive credentials to the attacker.
+",243,626,38936,39319,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00031,A2,EV1,attempts to use,E3,ethers,software library used,U004,U004,CONTIGUOUS,0,"To transmit the exfiltration transaction, the malware attempts to use the first harvested Ethereum private key to create a wallet instance via the ethers or web3 library. As a result, the victim’s own wallet is used to sign and broadcast the transaction, causing the victim to bear the associated gas fees while simultaneously disclosing their sensitive credentials to the attacker.
+",243,626,38936,39319,1.0
+PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325,PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325::chunk-00031,A3,EV1,attempts to use,E4,web3 library,software library used,U004,U004,CONTIGUOUS,0,"To transmit the exfiltration transaction, the malware attempts to use the first harvested Ethereum private key to create a wallet instance via the ethers or web3 library. As a result, the victim’s own wallet is used to sign and broadcast the transaction, causing the victim to bear the associated gas fees while simultaneously disclosing their sensitive credentials to the attacker.
+",243,626,38936,39319,1.0

@@ -1,5 +1,6 @@
 {
-  "system": "THESIS_PIPELINE_V5_2_GROUNDING_R1",
+  "system": "thesis_pipeline_v5_2",
+  "source_dir": "outputs/week2/extraction_full_v5_2_grounding_r1",
   "reports": 25,
   "pred_entities": 4734,
   "pred_relations": 872,
@@ -29,6 +30,8 @@
     "PZ:f59f6d3e-2ab2-4f75-a5c3-f60d563ac325": 139
   },
   "endpoint_join_missing": {},
+  "dedup": false,
+  "removed_by_dedup": {},
   "source_sha256": {
     "entity_mentions.csv": "1e282b3d2252e5b4dece813920a63405bdde1d2c0a059090f25b43e39317a7f0",
     "entity_relations.csv": "7dca628eaf8b9a47043ed3600722f619585033ed8a1de27fadf6b557b36bad0a"

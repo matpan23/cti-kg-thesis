@@ -1,14 +1,16 @@
 {
   "base_rows": 12690,
-  "new_rows": 685,
-  "new_known_norm_key": 366,
-  "new_identity": 319,
+  "new_rows": 945,
+  "new_known_norm_key": 533,
+  "new_identity": 412,
   "sources": [
     "outputs/week5/gold25-v2_1/inputs/gold_relation_alternatives_A_ONLY.csv",
     "outputs/week5/gold25-v2_1/inputs/gold_relation_alternatives_A_OR_B.csv",
     "outputs/week5/gold25-v2_1/inputs/gold_relation_alternatives_B_ONLY.csv",
-    "outputs/week5/gold25-v2_1/predictions/thesis_pipeline_v5_2/pred_relations.csv"
+    "outputs/week5/gold25-v2_1/predictions/thesis_pipeline_v5_2/pred_relations.csv",
+    "outputs/week5/gold25-v2_1/predictions/thesis_pipeline_v5_2_dedup/pred_relations.csv",
+    "outputs/week5/gold25-v2_1/predictions/thesis_pipeline_v6_1_os_dedup/pred_relations.csv"
   ],
   "base_sha256": "59fdf3af48244f097cc1d90be938a708564aebd201b12dce3acdf4c721bfa6a3",
-  "output_sha256": "d2cda4520aac0c51608ce395644dda10326f0fcfdd28de49e1407734a10fde77"
+  "output_sha256": "3a4a21d291844fc81eab9f1686f871f75c8412c4dd1a104aaf47ea9ae6b577c4"
 }
