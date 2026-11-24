@@ -1,0 +1,88 @@
+{
+  "version": "week5-gold25-v2_1",
+  "reports": 25,
+  "gold_entities_present": 3783,
+  "gold_relation_units": 1332,
+  "relation_units_per_report": {
+    "G01": 31,
+    "G02": 10,
+    "G03": 130,
+    "G04": 57,
+    "G05": 107,
+    "G06": 10,
+    "G07": 7,
+    "G08": 53,
+    "G09": 24,
+    "G10": 116,
+    "G11": 57,
+    "G12": 66,
+    "G13": 8,
+    "G14": 64,
+    "G15": 14,
+    "G16": 196,
+    "G17": 48,
+    "G18": 76,
+    "G19": 16,
+    "G20": 87,
+    "G21": 22,
+    "G22": 48,
+    "G24": 85
+  },
+  "decision_source_counts": {
+    "PILOT_SEMANTIC_GOLD": 166,
+    "A_B_AGREEMENT": 997,
+    "USER_ARBITRATION": 169
+  },
+  "variants": {
+    "A_OR_B": {
+      "units": 1332,
+      "units_without_assertion_dropped": 0,
+      "alternative_rows": 2349,
+      "alt_source_counts": {
+        "A": 1006,
+        "B": 1005,
+        "FINAL": 169,
+        "PILOT_FINAL": 169
+      }
+    },
+    "A_ONLY": {
+      "units": 1332,
+      "units_without_assertion_dropped": 0,
+      "alternative_rows": 1344,
+      "alt_source_counts": {
+        "A": 1006,
+        "FINAL": 169,
+        "PILOT_FINAL": 169
+      }
+    },
+    "B_ONLY": {
+      "units": 1332,
+      "units_without_assertion_dropped": 0,
+      "alternative_rows": 1343,
+      "alt_source_counts": {
+        "B": 1005,
+        "FINAL": 169,
+        "PILOT_FINAL": 169
+      }
+    }
+  },
+  "problems": [],
+  "input_sha256": {
+    "outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/L1/final_presence_gold/gold/L1_R1_FINAL_PRESENCE_GOLD.csv": "5e5746aac42c8b3df04c07a879d3610c1348ea7c7b78739cc1c4adebc943f2cc",
+    "outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/L2/final_presence_gold/gold/L2_R1_FINAL_PRESENCE_GOLD.csv": "d0d898a94d647186f99b14dfbb948fc849dba12ebc5495aee3d38bf7b72e40e9",
+    "outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/L3/final_presence_gold/gold/L3_R1_FINAL_PRESENCE_GOLD.csv": "ee192c77edd8f7e2892bff2bf6b25214ab720b44d9b3a66b8887c03065a5311a",
+    "outputs/week4/week4a/annotations/gold25_remaining22_v1_2/R1/L4/final_presence_gold/gold/L4_R1_FINAL_PRESENCE_GOLD.csv": "a450654573a2a8ab071de3ac20d9439c31b2349c3effacd3ec31d5755333cb03",
+    "outputs/week4/week4a/annotations/gold25_remaining22_v1_2/final/L1/entity_inventory_final.csv": "1d9de514843e5f173468cd28a8113bc05f3b0631a137d1d4600c96af798bd3fc",
+    "outputs/week4/week4a/annotations/gold25_remaining22_v1_2/final/L2/entity_inventory_final.csv": "520b90862668ff3aab37761c1d10b3f6b28bc2ce80ce4adccb040f73840b6f2f",
+    "outputs/week4/week4a/annotations/gold25_remaining22_v1_2/final/L3/entity_inventory_final.csv": "7a31a761aee91138ccee3297571f049f192655c5671fb775874ddc3e89afa8db",
+    "outputs/week4/week4a/annotations/gold25_remaining22_v1_2/final/L4/entity_inventory_final.csv": "a1a446a209868a44b1443cdd548b98f7468226a9f1a75fc46c07b4de0d4fb952",
+    "outputs/week5/pilot3-evaluation-v1/inputs/gold_entity_inventory_v1_2.csv": "304b9ef12dadeadc75918c269ad0f45ae9a9fa40ce38a1f47f0d5bba171381d7",
+    "outputs/week5/pilot3-evaluation-v1/inputs/gold_relation_assertions_v1_2.csv": "21914b13c47cbf89c35ce7617cafb54410a3e31544b3b6606e06bb714a1cbec3"
+  },
+  "output_sha256": {
+    "gold_entities.csv": "7537c6320a01004315af4c8be030fa3ad23ad36193b5af65473a1e259ed64fd1",
+    "gold_relation_alternatives_A_ONLY.csv": "94726efd55f120a381a7165bc2f545af3d6e4524f5687449971a5a31c6b82e58",
+    "gold_relation_alternatives_A_OR_B.csv": "35b63baf2f6636fb4b96be0906500fced853098042bbcae4ffabdc4274fae8fb",
+    "gold_relation_alternatives_B_ONLY.csv": "673873b3e0064d7688c10d370ef24f63da0b534b5a842477343c84935bc72bef"
+  }
+}
