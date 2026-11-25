@@ -1,0 +1,171 @@
+{
+ "Q01": {
+  "CORRECT": 0,
+  "INCORRECT": 1,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.0,
+  "precision_unsure_wrong": 0.0
+ },
+ "Q02": {
+  "CORRECT": 10,
+  "INCORRECT": 0,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 1.0,
+  "precision_unsure_wrong": 1.0
+ },
+ "Q03": {
+  "CORRECT": 10,
+  "INCORRECT": 0,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 1.0,
+  "precision_unsure_wrong": 1.0
+ },
+ "Q04": {
+  "CORRECT": 10,
+  "INCORRECT": 0,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 1.0,
+  "precision_unsure_wrong": 1.0
+ },
+ "Q05": {
+  "CORRECT": 2,
+  "INCORRECT": 7,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.222,
+  "precision_unsure_wrong": 0.222
+ },
+ "Q06": {
+  "CORRECT": 7,
+  "INCORRECT": 2,
+  "UNSURE": 1,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.778,
+  "precision_unsure_wrong": 0.7
+ },
+ "Q07": {
+  "CORRECT": 6,
+  "INCORRECT": 3,
+  "UNSURE": 1,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.667,
+  "precision_unsure_wrong": 0.6
+ },
+ "Q08": {
+  "CORRECT": 0,
+  "INCORRECT": 0,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "empty": true,
+  "precision_excl_unsure": null,
+  "precision_unsure_wrong": null
+ },
+ "Q09": {
+  "CORRECT": 7,
+  "INCORRECT": 3,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.7,
+  "precision_unsure_wrong": 0.7
+ },
+ "Q10": {
+  "CORRECT": 4,
+  "INCORRECT": 0,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 1.0,
+  "precision_unsure_wrong": 1.0
+ },
+ "Q11": {
+  "CORRECT": 9,
+  "INCORRECT": 1,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.9,
+  "precision_unsure_wrong": 0.9
+ },
+ "Q12": {
+  "CORRECT": 10,
+  "INCORRECT": 0,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 1.0,
+  "precision_unsure_wrong": 1.0
+ },
+ "Q13": {
+  "CORRECT": 5,
+  "INCORRECT": 1,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.833,
+  "precision_unsure_wrong": 0.833
+ },
+ "Q14": {
+  "CORRECT": 5,
+  "INCORRECT": 4,
+  "UNSURE": 1,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.556,
+  "precision_unsure_wrong": 0.5
+ },
+ "Q15": {
+  "CORRECT": 9,
+  "INCORRECT": 0,
+  "UNSURE": 1,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 1.0,
+  "precision_unsure_wrong": 0.9
+ },
+ "Q16": {
+  "CORRECT": 5,
+  "INCORRECT": 2,
+  "UNSURE": 3,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.714,
+  "precision_unsure_wrong": 0.5
+ },
+ "Q17": {
+  "CORRECT": 0,
+  "INCORRECT": 10,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.0,
+  "precision_unsure_wrong": 0.0
+ },
+ "Q18": {
+  "CORRECT": 5,
+  "INCORRECT": 3,
+  "UNSURE": 2,
+  "single_report_multihop": 0,
+  "precision_excl_unsure": 0.625,
+  "precision_unsure_wrong": 0.5
+ },
+ "Q19": {
+  "CORRECT": 0,
+  "INCORRECT": 0,
+  "UNSURE": 0,
+  "single_report_multihop": 0,
+  "empty": true,
+  "precision_excl_unsure": null,
+  "precision_unsure_wrong": null
+ },
+ "Q20": {
+  "CORRECT": 3,
+  "INCORRECT": 1,
+  "UNSURE": 1,
+  "single_report_multihop": 1,
+  "precision_excl_unsure": 0.75,
+  "precision_unsure_wrong": 0.6
+ },
+ "ALL": {
+  "CORRECT": 107,
+  "INCORRECT": 38,
+  "UNSURE": 10,
+  "precision_excl_unsure": 0.738,
+  "precision_unsure_wrong": 0.69
+ }
+}
