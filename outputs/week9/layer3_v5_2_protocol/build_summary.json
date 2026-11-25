@@ -1,0 +1,34 @@
+{
+ "tag": "v5_2",
+ "policy": "protocol",
+ "cluster_config": "FULL_LLM",
+ "mentions": 256960,
+ "canonical_entities": 154400,
+ "kinds": {
+  "OTHER": 99266,
+  "IOC_DOMAIN": 21041,
+  "MALWARE": 11218,
+  "IOC_HASH": 8915,
+  "ACTOR": 5785,
+  "IOC_IPV4": 4463,
+  "IOC_URL": 2165,
+  "CAMPAIGN": 1328,
+  "IOC_CVE": 219
+ },
+ "multi_report_entities": 12171,
+ "name_groups": 120471,
+ "identity_edges": {
+  "DISTINCT_FROM": 111619,
+  "SAME_AS": 3534
+ },
+ "observed_relations": 29561,
+ "assertions_aggregated": 30827,
+ "cross_report_relations": 37,
+ "assertions_not_aggregated": {
+  "same_canonical_entity (e.g. alias statements)": 1252
+ },
+ "unmapped_predicates": {
+  "distinct": 0,
+  "assertions": 0
+ }
+}
