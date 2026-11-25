@@ -59,3 +59,16 @@ Qualitative inspection (largest communities, top entities by number of reports):
 The actor ground truth depends on the labelled mentions, which differ between versions (574 queries on v6.1,
 538 on v5.2), so it is not comparable across versions. Text still leads on campaigns. On v6.1 entity resolution
 gives no gain over exact names on campaigns, raises MAP on actors (.405 → .418) and lowers P@1. The hybrid is best on actors.
+
+## Leiden communities, v6.1 (protocol layer 3)
+
+36,697 nodes, 254,073 edges; 1,127 communities (418 with ≥ 5 nodes); modularity 0.892.
+Reference-actor cohesion 0.954 (v5.2 0.938); purity of multi-actor communities 0.443 (v5.2 0.372);
+campaign folders in one dominant community 13/24 (v5.2 12/24). Largest community 2,079 nodes (v5.2 3,474).
+
+Largest communities: post-exploitation tooling (Mimikatz, PsExec, web shells, ProcDump, Gh0st RAT) with
+generic "threat actor"; droppers/loaders (BlackEnergy, CoinMiner); Chinese PlugX ecosystem (PlugX, Mustang Panda, APT10,
+Poison Ivy, QuasarRAT); Iran (Charming Kitten, OilRig, MuddyWater, APT33, Shamoon); Korean peninsula (Lazarus, Kimsuky,
+DarkHotel); South Asia (Patchwork, Transparent Tribe, njRAT); Winnti/ShadowPad/APT17; cybercrime (TA505, Dridex,
+TrickBot, Emotet); Russia (APT28/Fancy Bear/Sednit, CozyDuke/MiniDuke/the Dukes); older Chinese APTs (Deep Panda,
+APT1, Naikon, Tonto Team). With v6.1 the generic hub of v5.2 is replaced by a tooling community.

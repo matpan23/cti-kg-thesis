@@ -45,9 +45,11 @@ def main():
            "outputs/week5/extraction_v6/full/grounding_r2/summary.json": "outputs/week5/extraction_v6/full/grounding_r2/summary.json",
            "uri_env: NEO4J_URI": "uri_env: NEO4J_URI_V61", "directory: outputs/week3/evidence_graph_v1": "directory: outputs/week3/evidence_graph_v6_1"}
     for k, v in rep.items(): base = base.replace(k, v)
-    out = []
+    out = []; section = ""
     for line in base.splitlines():
         s = line.strip()
+        if line and not line.startswith(" "): section = s.rstrip(":")
+        if section != "expected": out.append(line); continue
         for key, val in [("grounded_chunks", c["chunk_validation"]), ("upstream_failures", fails), ("entity_mentions", c["entity_mentions"]),
                          ("event_mentions", c["event_mentions"]), ("entity_relations", c["entity_relations"]), ("event_arguments", c["event_arguments"]),
                          ("accepted_items", receipt["accepted_items"]), ("assertions_total", c["entity_relations"] + c["event_arguments"]),

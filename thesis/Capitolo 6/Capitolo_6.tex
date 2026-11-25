@@ -156,7 +156,7 @@ Sulle entità che alimentano l'entity resolution, attori e malware/tool, la v6.1
 \end{itemize}
 
 \paragraph{Sensibilità all'annotatore.}
-Il gold di relazione conserva le formulazioni dei due annotatori. Poiché l'annotatore B usa una famiglia di modelli diversa, c'era il rischio che una delle due formulazioni favorisse il sistema. Il rischio era stato previsto, e la misura dice che non c'è: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
+Il gold di relazione conserva le formulazioni dei due annotatori. Poiché l'annotatore B usa una famiglia di modelli diversa, una delle due formulazioni avrebbe potuto favorire il sistema. La misura esclude questo effetto: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
 
 \paragraph{Analisi secondaria: coppie tra unità diverse e coreferenza.}
 I vincoli di provenienza della pipeline richiedono che entrambi gli estremi di una relazione si trovino nello span di evidenza e che la relazione non attraversi più di due unità di evidenza. Nell'esecuzione v6.1 sul gold, delle 1.731 relazioni proposte dal modello:
@@ -177,7 +177,7 @@ Tre osservazioni aiutano a leggere il mancato superamento del Cancello~4.
 \textbf{L'uso del gold.} Il gold set è stato usato per due valutazioni: quella della v5.2, che ha portato alla diagnosi, e quella della v6.1. La correzione v6.1 è stata però sviluppata su 18 report esterni al gold (310 chunk, nessuna sovrapposizione), senza usare report o etichette del gold. Dopo la diagnosi è stata eseguita una sola esecuzione ufficiale della v6.1, e l'estrattore è stato poi congelato.
 
 \noindent
-\textbf{Dove si concentra l'errore.} Il 45\% delle relazioni v6.1 ha almeno un estremo che non è un'entità del gold, e 259 relazioni collegano entità del gold la cui coppia era stata giudicata \texttt{ABSENT}. L'errore dominante non è il predicato ma la scelta di quali entità collegare.
+\textbf{Dove si concentra l'errore.} Il 45\% delle relazioni v6.1 ha almeno un estremo che non è un'entità del gold, e 259 relazioni collegano entità del gold la cui coppia era stata giudicata \texttt{ABSENT}. Come già indicato dalla Tabella~\ref{tab:predicato}, l'errore si concentra nella scelta delle entità da collegare.
 
 \section{RQ2 -- Canonicalizzazione dello schema}
 \label{sec:ris_rq2}
@@ -308,7 +308,7 @@ Con questi filtri il false merge su DEV scende da 0{,}46 a 0{,}003. La modifica 
 Su TEST il false merge resta 0{,}22. Gli errori residui sono alias che i report dichiarano davvero ma che le liste di riferimento non accettano: Lazarus Group con APT37/ScarCruft, Naikon con Goblin Panda, Lotus Blossom con OceanLotus. Si tratta di disaccordi di attribuzione tra vendor, noti nella comunità CTI, non di errori di estrazione. Il cluster di Lazarus da solo (109 menzioni) domina il false merge a coppie; la B$^3$ precision, che pesa ogni menzione allo stesso modo, è 0{,}941.
 
 \paragraph{Gli indicatori non vengono mai fusi per somiglianza.}
-Un test di regressione verifica su tutte le configurazioni e su tutte le 51.506 menzioni di IoC che le menzioni con lo stesso identificatore siano nello stesso cluster, che identificatori diversi non siano mai uniti e che nessun IoC sia unito a un nome. Il test include casi quasi identici (hash che differiscono in un carattere, indirizzi IP consecutivi, domini simili): zero violazioni.
+Un test di regressione verifica su tutte le configurazioni e su tutte le 51.506 menzioni di IoC che le menzioni con lo stesso identificatore siano nello stesso cluster, che identificatori diversi non siano mai uniti e che nessun IoC sia unito a un nome. Il test, che include anche casi quasi identici (hash che differiscono in un carattere, indirizzi IP consecutivi, domini simili), non ha rilevato violazioni.
 
 \paragraph{La ground truth copre una parte piccola delle decisioni.}
 Il 95\% delle fusioni proposte dagli embedding e dal modello riguarda nomi che non compaiono in MITRE o Malpedia, e che la ground truth derivata dagli alias non può quindi giudicare. Questo spiega perché FULL\_LLM non cambia le metriche, pur avendo deciso 2.404 coppie (513 \texttt{SAME}, 861 \texttt{DIFFERENT}, 1.030 \texttt{UNSURE}). Sulle coppie entrambe etichettate, tutte le 18 decisioni \texttt{SAME} del modello sono corrette.
