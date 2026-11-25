@@ -113,6 +113,84 @@ I candidati di entità per l'annotazione sono generati con GLiNER (\texttt{urcha
 
 Il confronto tra predizioni e gold set è eseguito da uno strumento di valutazione unico, usato allo stesso modo per la pipeline e per le baseline. Le regole di confronto sono state scritte e versionate prima di calcolare qualsiasi risultato sul gold set completo. Lo strumento esporta, oltre alle metriche aggregate e per report, l'elenco di ogni abbinamento e di ogni errore, che è la base dell'analisi degli errori del Capitolo~6.
 
-% TODO (settimane 5-10): estrattore v6, baseline Neo4j GraphRAG e LlamaIndex,
-% entity resolution (stadi 1-7), livello 3 in Neo4j, community detection e retrieval.
+
+\noindent
+Il protocollo è definito nella specifica di valutazione v2.1. La specifica fissa l'unità di relazione, cioè la coppia \texttt{PRESENT} del gold con le formulazioni alternative dei due annotatori, e le regole per abbinare predizioni e gold. Fissa anche il dizionario che porta i predicati liberi alla loro forma normalizzata. I predicati che compaiono solo nelle predizioni vengono aggiunti al dizionario con la stessa normalizzazione deterministica usata per il grafo, senza giudizio manuale, prima di confrontarli con il gold.
+
+\section{Correzione dell'estrattore (v6.1)}
+\label{sec:impl_v61}
+
+La valutazione della v5.2 sul gold set ha mostrato due problemi: troppe mention generiche o ripetute e troppe relazioni scartate in fase di ancoraggio (Capitolo~6). La correzione è stata sviluppata su 18 report esterni al gold set (310 chunk), senza usare report o etichette del gold, ed è composta da tre interventi.
+
+\paragraph{Prompt v6.1.}
+Il prompt v5.2 è stato esteso con due politiche esplicite, allineate alle linee guida di annotazione:
+\begin{itemize}
+    \item \textbf{entità}: una sequenza di cinque domande stabilisce se un'occorrenza è un'entità. Le domande escludono le parti strutturali del documento (titoli, intestazioni, etichette di tabella), riducono i frammenti allo span minimo completo, accettano i referenti concreti e gli identificatori tecnici, ed escludono le classi generiche (\emph{payload}, \emph{the attackers}). L'eccezione è per settori, organizzazioni o aree geografiche che il testo indica esplicitamente come bersaglio;
+    \item \textbf{relazioni}: nove regole chiedono di estrarre una relazione per ogni coppia di entità collegata esplicitamente nella stessa frase. Le regole fissano anche la direzione semantica al posto dell'ordine delle parole, chiedono di mantenere nel predicato le espressioni di incertezza e di negazione, e vietano relazioni verso concetti generici, relazioni di una mention con se stessa e relazioni basate su intestazioni di tabella.
+\end{itemize}
+
+\paragraph{Separazione delle occorrenze.}
+Il modello tende a citare tutte le righe in cui compare un nome, e l'ancoraggio scarta queste mention perché la finestra non è contigua o la corrispondenza è ambigua. Un passo deterministico, eseguito prima dell'ancoraggio invariato, divide queste mention in un'occorrenza per riga e ricollega le relazioni all'occorrenza che si trova nel loro span di evidenza. Sui report di sviluppo le relazioni accettate passano da 444 a 640.
+
+\paragraph{Deduplicazione.}
+All'esportazione vengono rimosse le relazioni di una mention con se stessa e i duplicati creati dalla sovrapposizione di 200 caratteri tra chunk consecutivi.
+
+\noindent
+La versione corretta è stata congelata ed eseguita una sola volta sul gold set. Lo stesso modello, la stessa temperatura e lo stesso seed della v5.2 rendono il confronto diretto.
+
+\paragraph{Riesecuzione sul corpus completo.}
+Per l'entity resolution la v6.1 è stata rieseguita su tutti i 24.570 chunk con la Batch API di Azure OpenAI, che elabora le richieste in modo asincrono a metà prezzo. Il runner congelato non è stato modificato. Uno script costruisce le stesse richieste, con lo stesso prompt, lo stesso schema, la temperatura 0 e il seed 42, le invia a un deployment di tipo \emph{Global Batch} dello stesso modello e della stessa versione, e scrive le risposte nel checkpoint del runner. Il runner riprende dal checkpoint, produce gli stessi file di output e richiama il modello solo per eventuali chunk mancanti. Il deployment accetta al massimo 50 milioni di token in coda, mentre il corpus ne richiede circa 92 milioni di input. Le richieste sono quindi divise in sette file da circa 4.000 chunk, inviati al più due alla volta.
+% TODO: esito della riesecuzione (chunk completati, token, eventuali chunk richiamati).
+
+\section{Baseline di estrazione}
+\label{sec:impl_baseline}
+
+La baseline è Neo4j GraphRAG (versione 1.24.0), configurata come la pipeline: stesso modello, temperatura 0, nessuno schema di tipi o relazioni (modalità libera), chunk di 4.000 caratteri con 200 di sovrapposizione. Si usa il componente di estrazione della libreria (\texttt{LLMEntityRelationExtractor}) con il prompt di default, e il suo output viene letto direttamente invece che dal database. Con Neo4j 2026.07 lo scrittore della libreria registrava le entità ma nessuna relazione, e leggere l'output prima della scrittura dà esattamente ciò che la libreria avrebbe salvato.
+
+\noindent
+I tipi di relazione della baseline (ad esempio \texttt{HAS\_WEBSITE}) vengono trasformati in frasi (\emph{has website}) prima della normalizzazione, così da essere trattati come i predicati della pipeline. La baseline restituisce nomi e non posizioni; per ancorarli al testo si usa la regola ufficiale, cioè l'occorrenza unica nel chunk, e come variante diagnostica la prima occorrenza.
+
+\section{Entity resolution}
+\label{sec:impl_er}
+
+\subsection{Menzioni e ground truth}
+
+L'entity resolution lavora sulle mention del livello 1. Ogni mention porta il report, la data e il fornitore del report, la forma superficiale, quella normalizzata (minuscolo, spazi e punteggiatura uniformati), il tipo semantico libero e il testo di evidenza. Le mention che sono indicatori di compromissione (hash, CVE, IPv4, URL, domini) vengono riconosciute da pattern esatti dopo il \emph{refang} e ricevono un identificatore canonico. Sul grafo v5.2 le mention sono 256.960, di cui 51.506 indicatori.
+
+\noindent
+La ground truth è costruita in modo deterministico dalle liste pubbliche, che restano solo dal lato della valutazione:
+\begin{itemize}
+    \item una mention è etichettata quando la sua forma normalizzata coincide con un alias non ambiguo di MITRE ATT\&CK o Malpedia;
+    \item i cluster di riferimento sono divisi tra sviluppo e test in base alla parità dell'hash SHA-256 dell'identificativo del cluster. La divisione è stata fissata prima di qualsiasi output del resolver.
+\end{itemize}
+
+\subsection{Generazione dei candidati}
+
+I nodi della risoluzione sono le coppie (famiglia, nome normalizzato) delle mention di attori, malware e campagne. La famiglia è ricavata solo dal tipo semantico prodotto dal sistema, con regole a parole chiave, e serve unicamente a limitare i confronti. Le coppie candidate vengono da due fonti:
+\begin{itemize}
+    \item i 20 vicini più prossimi nello spazio degli embedding (\texttt{text-embedding-3-large} su nome e contesti), con similarità coseno almeno 0{,}55;
+    \item la similarità di stringa (\emph{token sort ratio} di RapidFuzz) almeno 80.
+\end{itemize}
+Sul grafo v5.2 risultano 23.330 nodi e 253.907 coppie candidate. Per ogni coppia si calcolano la similarità coseno, la similarità di stringa, l'uguaglianza a meno di spazi e trattini, il conflitto tra numeri, la sovrapposizione dei vicini nel grafo pesata per rarità (indice di Jaccard con pesi IDF), la distanza in anni tra le date dei report e il numero di report condivisi.
+
+\subsection{Decisione}
+
+Le decisioni sono prese da una struttura union-find con vincoli di separazione: due nodi marcati come distinti non possono finire nello stesso cluster, neanche per transitività. La base di partenza è l'identità del nome normalizzato. Gli stadi sono applicati in ordine di affidabilità:
+\begin{enumerate}
+    \item \textbf{vincoli di separazione}: coppie con numeri diversi (\emph{APT28}/\emph{APT29}) e, negli stadi temporali, coppie con più di tre anni di distanza;
+    \item \textbf{stringa}: uguaglianza a meno di spazi e trattini, oppure similarità di stringa almeno 95;
+    \item \textbf{alias dichiarati nel testo}: relazioni del livello 1 con predicati di denominazione (\emph{also known as}, \emph{tracked as}, \emph{dubbed}; esclusi i predicati di sovrapposizione) e forme \emph{NOME (ALIAS, ALIAS)}. Tre filtri, che usano solo informazioni del sistema, scartano i casi in cui la parentesi indica il fornitore che traccia il gruppo e non un alias (Capitolo~6);
+    \item \textbf{similarità}: coseno, più 0{,}2 volte la sovrapposizione dei vicini negli stadi con contesto di grafo, oltre una soglia $\tau$;
+    \item \textbf{arbitraggio del modello}: per le coppie con punteggio entro 0{,}05 dalla soglia, il modello riceve i due nomi, la famiglia e fino a tre frasi di evidenza per ciascuno, e risponde \texttt{SAME}, \texttt{DIFFERENT} o \texttt{UNSURE} con output strutturato. Le risposte \texttt{DIFFERENT} diventano vincoli di separazione.
+\end{enumerate}
+La soglia $\tau$ è scelta tra 0{,}70 e 0{,}94 sulla parte di sviluppo, come la migliore B$^3$ F1 con un false merge non superiore a quello della configurazione di partenza. Gli indicatori sono esclusi da tutti gli stadi: due indicatori finiscono nello stesso cluster solo se hanno lo stesso identificatore canonico. Un test di regressione con identificatori quasi uguali verifica questa proprietà su ogni configurazione.
+
+\subsection{Baseline e campione umano}
+
+I resolver di Neo4j GraphRAG lavorano dentro il database, unendo nodi con la stessa etichetta tramite APOC. Per valutarli con lo stesso strumento sono stati riprodotti offline: si usano le funzioni di similarità della libreria (\emph{WRatio} di RapidFuzz e coseno dei vettori spaCy \texttt{en\_core\_web\_lg}), la sua procedura di consolidamento delle coppie e la soglia di default 0{,}8, con confronti tra tutti i nodi della stessa etichetta.
+
+\noindent
+Le decisioni su nomi assenti dalle liste pubbliche sono stimate con un campione cieco di 100 coppie, stratificato per stadio e estratto con seed fisso. Chi rivede vede solo i nomi e i contesti, in ordine casuale; la decisione del sistema è in un file separato, letto solo dopo la revisione.
+
+% TODO (settimane 9-13): livello 3 in Neo4j, community detection e retrieval.
 \newpage
