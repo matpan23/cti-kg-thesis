@@ -1,0 +1,8 @@
+{
+ "chunks": 24570,
+ "rows": 24570,
+ "dim": 1024,
+ "deployment": "text-embedding-3-large",
+ "tokens_this_run": 9785143,
+ "seconds": 1722
+}

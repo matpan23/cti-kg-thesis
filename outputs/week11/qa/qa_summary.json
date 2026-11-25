@@ -1,0 +1,9 @@
+{
+ "questions": 70,
+ "exact": 20,
+ "local_multihop": 15,
+ "cross_report": 15,
+ "temporal": 10,
+ "global": 10,
+ "seed": 42
+}
