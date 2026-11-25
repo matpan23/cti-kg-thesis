@@ -1,0 +1,31 @@
+{
+ "system": "thesis_pipeline_v6_1_os_dedup",
+ "predicted_relations": 1201,
+ "anaphoric_endpoint": 4,
+ "anaphoric_share": 0.0033,
+ "anaphoric_among_pair_matches": 2,
+ "pair_matches_total": 287,
+ "examples": [
+  [
+   "the RYUK group",
+   2
+  ],
+  [
+   "this server",
+   2
+  ]
+ ],
+ "endpoint_outside_evidence": 0,
+ "endpoint_outside_evidence_share": 0.0,
+ "endpoint_outside_evidence_among_pair_matches": 0,
+ "pair_precision_inside_vs_outside": {
+  "inside": 0.239,
+  "outside": 0.0
+ },
+ "validator_rejections_entity_relation": {
+  "grounding_r2:endpoint_mention_rejected": 157,
+  "grounding_r2:endpoints_span_more_than_2_evidence_units (cross-unit)": 303,
+  "raw:endpoint_mention_rejected": 550,
+  "raw:endpoint_outside_evidence_span (coreference-dependent)": 316
+ }
+}

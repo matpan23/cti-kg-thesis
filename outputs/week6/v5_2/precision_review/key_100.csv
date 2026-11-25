@@ -1,0 +1,101 @@
+item_id,stratum,system_decision,score,a,b
+P001,S1_score_same,SAME_AS,1.0284,ACTOR::low-level criminal actors,ACTOR::multi-tier threat landscape
+P002,S2_llm_same,SAME_AS,0.9123,MALWARE::bloodassistant” (a health care app,MALWARE::dropper malware
+P003,S1_score_same,SAME_AS,1.0485,"MALWARE::darthpusher, henbox","MALWARE::henbox, darthpusher, doubleagent"
+P004,S2_llm_same,SAME_AS,0.9008,MALWARE::anchor’ variant,MALWARE::variant of trickbot using dns
+P005,S1_score_same,SAME_AS,1.0391,ACTOR::fortinet,ACTOR::picus
+P006,S1_score_same,SAME_AS,1.047,MALWARE::tinyp lateral movement tool,MALWARE::windows version of wget
+P007,S2_llm_same,SAME_AS,0.9241,MALWARE::first eo-malware,MALWARE::modern-day malware
+P008,S1_score_same,SAME_AS,1.0758,MALWARE::tshellcodemgr,MALWARE::tshellmgr
+P009,S2_llm_same,SAME_AS,0.9554,ACTOR::ibm x-force,ACTOR::researchers from ibm x-force
+P010,S1_score_same,SAME_AS,1.0641,MALWARE::adbupd,MALWARE::jpin
+P011,S2_llm_same,SAME_AS,0.8915,MALWARE::gafgyt,MALWARE::gafgyt/bashlite malware
+P012,S1_score_same,SAME_AS,1.0231,MALWARE::adig,MALWARE::arpmap
+P013,S1_score_same,SAME_AS,1.057,MALWARE::rmiexec,MALWARE::sdporn
+P014,S1_score_same,SAME_AS,1.0531,ACTOR::atreexp,ACTOR::godkiller
+P015,S1_score_same,SAME_AS,1.0361,MALWARE::hotlane,MALWARE::hotlane (upx unpacked
+P016,S1_score_same,SAME_AS,1.0857,MALWARE::sniff,MALWARE::tftpd
+P017,S2_llm_same,SAME_AS,0.9699,ACTOR::fin10,ACTOR::fin10 (fireeye
+P018,S1_score_same,SAME_AS,1.0352,MALWARE::adls,MALWARE::crp
+P019,S1_score_same,SAME_AS,1.053,MALWARE::log files,MALWARE::sub threads
+P020,S2_llm_same,SAME_AS,0.9213,MALWARE::asdfdoor,"MALWARE::asdfdoor, fbirat, passive backdoor"
+P021,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::bkdr_simbot.bi,MALWARE::bkdr_simbot.jrm
+P022,S2_llm_same,SAME_AS,0.9461,ACTOR::bronze highland,ACTOR::chinese-speaking apt group
+P023,S1_score_same,SAME_AS,1.1228,CAMPAIGN::tcp port forwarding,CAMPAIGN::tcp port forwarding and mapping
+P024,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::troj_taleret.ah,MALWARE::troj_taleret.b
+P025,S2_llm_same,SAME_AS,0.8997,MALWARE::new wsf-based rat,MALWARE::wsf-based rat
+P026,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::sengoku,MALWARE::snark
+P027,S2_llm_same,SAME_AS,0.9135,MALWARE::wce (windows credentials editor,MALWARE::windows credential editor (wce
+P028,S3_llm_different,DISTINCT_FROM,1.0,ACTOR::embassies of various target countries,ACTOR::high ranking defense officials
+P029,S1_score_same,SAME_AS,1.0521,ACTOR::bitpaymer,ACTOR::bitpaymer’s operators
+P030,S1_score_same,SAME_AS,1.0218,MALWARE::prax.a,MALWARE::regin.c
+P031,S1_score_same,SAME_AS,1.0288,MALWARE::ldpinch,MALWARE::pinch credential stealing malware
+P032,S2_llm_same,SAME_AS,0.9306,"MALWARE::riptide aka etumbot, shoco",MALWARE::shoco
+P033,S2_llm_same,SAME_AS,0.9895,MALWARE::claude code,MALWARE::vs code
+P034,S3_llm_different,DISTINCT_FROM,1.0,CAMPAIGN::computer network operations,CAMPAIGN::electronic warfare
+P035,S2_llm_same,SAME_AS,0.9758,CAMPAIGN::connected tv (ctv) related fraud operation,CAMPAIGN::icebucket bot operation
+P036,S3_llm_different,DISTINCT_FROM,1.0,ACTOR::enterprise customers,ACTOR::internet service provider (isp) customers
+P037,S2_llm_same,SAME_AS,0.8932,MALWARE::information stealing tools,MALWARE::screenshot and document stealers
+P038,S3_llm_different,DISTINCT_FROM,1.0,ACTOR::governmental entities,ACTOR::military
+P039,S2_llm_same,SAME_AS,0.9579,MALWARE::poisonivy rat,MALWARE::poisonivy rat (pivy
+P040,S1_score_same,SAME_AS,1.0329,MALWARE::multifunctional rat (remote access trojan) structure,MALWARE::narwhalrat main component
+P041,S1_score_same,SAME_AS,1.1205,ACTOR::airline employees,ACTOR::managers
+P042,S1_score_same,SAME_AS,1.0534,ACTOR::bluetraveller,ACTOR::the taskmasters apt
+P043,S2_llm_same,SAME_AS,0.9167,MALWARE::pupyrat,MALWARE::pupyrat (aka pupy
+P044,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::boaxxe/miuref,MALWARE::kovter
+P045,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::back orifice,MALWARE::winnuke applications
+P046,S2_llm_same,SAME_AS,0.9132,ACTOR::daggerfly,ACTOR::evasive panda
+P047,S1_score_same,SAME_AS,1.0593,MALWARE::installed application inventory,MALWARE::running process list
+P048,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::elysium botnet,MALWARE::pikabot
+P049,S1_score_same,SAME_AS,1.0016,ACTOR::心脏出血,ACTOR::红色代码
+P050,S3_llm_different,DISTINCT_FROM,1.0,ACTOR::charles,"ACTOR::wicked rose,” kungbim, charles and rodag"
+P051,S2_llm_same,SAME_AS,0.9376,ACTOR::muddywatter,ACTOR::the group 'muddywatter
+P052,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::trojan-downloader:w32/cloudduke.a,MALWARE::trojan:w32/cosmicduke.c
+P053,S1_score_same,SAME_AS,1.0018,MALWARE::pam_unix.so - first variant,MALWARE::pam_unix.so - second variant
+P054,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::tclipboardmgr,MALWARE::tprocessmgr
+P055,S1_score_same,SAME_AS,1.1198,ACTOR::iranians abroad,ACTOR::iranians inside of the country
+P056,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::guloader malware dropper,MALWARE::visual basic loaders
+P057,S2_llm_same,SAME_AS,0.9331,MALWARE::ai tool,"MALWARE::automated, multi-stage offensive security tool"
+P058,S1_score_same,SAME_AS,1.1404,MALWARE::snmpcheck,MALWARE::snmpgrab
+P059,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::appleseed,MALWARE::pebbledash
+P060,S1_score_same,SAME_AS,1.0793,MALWARE::anunak malware executable,MALWARE::anunak payload loader
+P061,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::soul modular backdoor,MALWARE::soulsearcher loader
+P062,S1_score_same,SAME_AS,1.0512,MALWARE::landing page indicators,MALWARE::phishing kit artifacts
+P063,S3_llm_different,DISTINCT_FROM,1.0,"MALWARE::broomstick (aka oyster, cleanuploader) backdoor (deception.pro",MALWARE::junkfiction downloader (beazley security labs
+P064,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::特权升级(uac绕过,MALWARE::远程webcam
+P065,S2_llm_same,SAME_AS,0.9775,MALWARE::bkdr_dalgan.ztei-aa,MALWARE::bkdr_dalgan.ztei.a
+P066,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::dll side-loading,MALWARE::spectralviper payload
+P067,S2_llm_same,SAME_AS,0.9049,MALWARE::hermeticwiper,MALWARE::hermeticwizard
+P068,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::dcompotato,MALWARE::yasso
+P069,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::trojan-downloader:w32/cloudduke.a,MALWARE::trojan-psw:w32/cosmicduke.b
+P070,S1_score_same,SAME_AS,1.0106,ACTOR::blacklock,ACTOR::embargo
+P071,S1_score_same,SAME_AS,1.0468,MALWARE::backdoor.win.sysjoker.h,MALWARE::backdoor.wins.sysjoker.ta.p
+P072,S1_score_same,SAME_AS,1.0869,ACTOR::groups of cloud services,ACTOR::local groups
+P073,S2_llm_same,SAME_AS,0.9159,MALWARE::manually operated rat structure,MALWARE::python-based loader structure
+P074,S2_llm_same,SAME_AS,0.9197,ACTOR::etso,ACTOR::etso hacking group
+P075,S2_llm_same,SAME_AS,0.9774,MALWARE::claude code,MALWARE::malicious npm packages
+P076,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::trojan:w32/cosmicduke.i,MALWARE::trojan:w32/onionduke.f
+P077,S3_llm_different,DISTINCT_FROM,1.0,ACTOR::isis advocates,ACTOR::the kurdish minority in iran
+P078,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::ai-generated lures,MALWARE::built-in bec keyword-monitoring engine
+P079,S1_score_same,SAME_AS,1.0558,MALWARE::netcat-ssl,MALWARE::telnet
+P080,S1_score_same,SAME_AS,1.0285,MALWARE::sip_telephone,MALWARE::sneepy
+P081,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::darkcomet rat,MALWARE::shadowtech rat
+P082,S2_llm_same,SAME_AS,0.9361,MALWARE::burrowshell backdoor (an x64 in-memory shellcode implant,MALWARE::x64 in-memory shellcode implant
+P083,S2_llm_same,SAME_AS,0.9763,MALWARE::custom smb session enumeration tool,MALWARE::custom smb session enumeration tool (netsessionenum
+P084,S1_score_same,SAME_AS,1.0432,MALWARE::backdoor.generckd.3312003,MALWARE::netskope detection: backdoor.generckd.3312003
+P085,S1_score_same,SAME_AS,1.0094,MALWARE::dameware,MALWARE::windows telnet server
+P086,S1_score_same,SAME_AS,1.0352,ACTOR::rana sub-group,ACTOR::trojan and malware teams
+P087,S2_llm_same,SAME_AS,0.9248,MALWARE::blackenergy 3 plugins,MALWARE::delivered blackenergy 3 plugins
+P088,S1_score_same,SAME_AS,1.093,MALWARE::process list,MALWARE::program execution
+P089,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::network monitoring software,MALWARE::network monitoring tools
+P090,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::ddos malware,MALWARE::spreaders
+P091,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::powershell scripts,MALWARE::secreetsdump
+P092,S1_score_same,SAME_AS,1.1168,MALWARE::two rats,MALWARE::two tools
+P093,S2_llm_same,SAME_AS,0.959,ACTOR::eshkinkot,ACTOR::eshkinkot – russian national named vladimir a
+P094,S2_llm_same,SAME_AS,0.9009,MALWARE::different variant of sysget malware,MALWARE::sysget/hellobridge
+P095,S1_score_same,SAME_AS,1.0041,MALWARE::alibaba oss staging,MALWARE::rpc task scheduling through \pipe\atsvc
+P096,S1_score_same,SAME_AS,1.0604,MALWARE::drop and execution of hyperbro backdoor on file server system,MALWARE::drop and execution of hyperbro backdoor on intranet server
+P097,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::tool – bash reversed shell,MALWARE::tool – shellcode loader
+P098,S2_llm_same,SAME_AS,0.9081,MALWARE::interlock ransomware,MALWARE::interlockrat
+P099,S1_score_same,SAME_AS,1.0578,MALWARE::get,MALWARE::nfsshell
+P100,S3_llm_different,DISTINCT_FROM,1.0,MALWARE::backdoor:w32/miniduke.a,MALWARE::backdoor:w32/seaduke.a

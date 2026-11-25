@@ -1,0 +1,335 @@
+\chapter{Risultati sperimentali}
+\label{chap:risultati}
+
+Questo capitolo riporta i risultati delle valutazioni descritte nel Capitolo~\ref{chap:metodologia}, nell'ordine delle Research Questions. Prima delle RQ si presenta l'affidabilità del gold set, che è la base di tutte le misure successive. Ogni numero è prodotto da script versionati sugli artefatti congelati; i percorsi sono indicati nel Capitolo~\ref{chap:implementazione}.
+
+\section{Affidabilità del gold set}
+\label{sec:ris_gold}
+
+Il gold set copre 25 report: un pilota di tre report (G09, G11, G24) e quattro lotti da cinque o sei report (L1--L4). Contiene 3.783 entità e 1.332 relazioni presenti. Per ogni lotto, l'accordo è stato calcolato con il $\kappa$ di Cohen prima dell'arbitraggio e non è stato ricalcolato dopo.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Lotto & Candidati & $\kappa$ entità & Disaccordi arbitrati & Entità presenti \\
+\midrule
+Pilota & 448 & 0{,}899 & 22 & 259 \\
+L1 & 1.689 & 0{,}781 & 182 & 725 \\
+L2 & 1.896 & 0{,}855 & 134 & 1.125 \\
+L3 & 1.912 & 0{,}910 & 86 & 982 \\
+L4 & 1.569 & 0{,}854 & 113 & 692 \\
+\midrule
+Totale & 7.514 & & 537 & 3.783 \\
+\bottomrule
+\end{tabular}
+\caption{Accordo tra annotatori sulle entità (fasi E1+E2), prima dell'arbitraggio.}
+\label{tab:iaa_entita}
+\end{table}
+
+\noindent
+Sulle entità la soglia $\kappa \geq 0{,}70$ è superata in tutti i lotti al primo passaggio (Tabella~\ref{tab:iaa_entita}).
+
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Lotto & Coppie candidate & $\kappa$ originale & $\kappa$ dopo riparazione & Relazioni presenti \\
+\midrule
+Pilota & 491 & 0{,}816 & -- & 166 \\
+L1 & 4.292 & 0{,}689 & 0{,}880 (60 item) & 294 \\
+L2 & 4.015 & 0{,}855 & -- & 459 \\
+L3 & 13.227 & 0{,}462 & 0{,}121 $\rightarrow$ 0{,}741 (60 item) & 158 \\
+L4 & 1.234 & 0{,}833 & -- & 255 \\
+\midrule
+Totale & 23.259 & & & 1.332 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Accordo sulla presenza di relazione (fase R1).}
+\label{tab:iaa_relazioni}
+\end{table}
+
+\noindent
+Sulle relazioni due lotti non hanno superato la soglia al primo passaggio (Tabella~\ref{tab:iaa_relazioni}). In entrambi i casi la causa erano le liste e le tabelle strutturate. In L1, 230 disaccordi su 231 avevano la forma A=\texttt{ABSENT}, B=\texttt{PRESENT}, e il $\kappa$ diagnostico era 0{,}52 sulle unità in forma di lista contro 0{,}74 sulle altre. In L3, 12.688 delle 13.227 coppie candidate provenivano da un solo report (G14), composto quasi interamente da tabelle di indicatori.
+
+Il protocollo prevedeva di fermarsi prima dell'arbitraggio. Si sono quindi chiarite le regole per le liste e si è fatto riannotare in modo indipendente un campione cieco di 60 item, composto da 40 vecchi disaccordi e 20 controlli su cui gli annotatori erano già d'accordo. Le decisioni originali non sono state modificate. In L3 la prima riparazione ha dato $\kappa = 0{,}121$ e la seconda, con regole ulteriormente chiarite, $\kappa = 0{,}741$. Solo dopo il superamento della soglia sul campione si è passati all'arbitraggio dei disaccordi originali. Il $\kappa$ di riparazione è misurato su un campione arricchito di casi difficili e non sostituisce il valore originale del lotto, che resta quello riportato in tabella.
+
+\section{RQ1 -- Estrazione}
+\label{sec:ris_rq1}
+
+\subsection{Impostazione}
+
+La valutazione usa la specifica v2.1 (Sezione~\ref{sec:protocollo_valutazione}). L'unità di relazione è la coppia \texttt{PRESENT} del gold, con le formulazioni alternative dei due annotatori; la variante ufficiale accetta l'una o l'altra (\texttt{A\_OR\_B}). Ogni sistema è stato eseguito una sola volta sul gold completo. Il Cancello~4 richiede F1 $\geq 0{,}75$ sul Relation Partial.
+
+Si confrontano quattro configurazioni:
+\begin{itemize}
+    \item la pipeline v5.2, cioè il grafo di produzione congelato;
+    \item la pipeline v6.1, con prompt allineato alle linee guida, separazione delle occorrenze prima del grounding e deduplicazione;
+    \item la baseline Neo4j GraphRAG (componente \texttt{LLMEntityRelationExtractor}, schema vuoto, stesso modello e stessa temperatura), con la regola di localizzazione ufficiale (occorrenza unica nel chunk);
+    \item la stessa baseline con localizzazione alla prima occorrenza, come variante diagnostica.
+\end{itemize}
+
+\noindent
+La baseline restituisce nomi e non offset. Con la regola ufficiale, 1.709 delle sue 2.368 relazioni restano non localizzate e contano come falsi positivi; con la prima occorrenza ne restano 286.
+
+\subsection{Risultati}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lcccccc}
+\toprule
+Sistema & \multicolumn{2}{c}{Entità} & Coppie & \multicolumn{3}{c}{Relazioni} \\
+\cmidrule(lr){2-3}\cmidrule(lr){5-7}
+ & Exact & Partial & & Exact & Partial & Strict \\
+\midrule
+GraphRAG (ufficiale) & 0{,}267 & 0{,}327 & 0{,}049 & 0{,}018 & 0{,}035 & 0{,}011 \\
+GraphRAG (prima occ.) & 0{,}334 & 0{,}412 & 0{,}072 & 0{,}026 & 0{,}048 & 0{,}017 \\
+Pipeline v5.2 & 0{,}339 & 0{,}535 & 0{,}132 & 0{,}035 & 0{,}100 & 0{,}022 \\
+Pipeline v6.1 & 0{,}474 & 0{,}634 & 0{,}227 & 0{,}084 & \textbf{0{,}171} & 0{,}084 \\
+\bottomrule
+\end{tabular}
+\caption{F1 sul gold set completo (25 report), variante \texttt{A\_OR\_B}.}
+\label{tab:gate4}
+\end{table}
+
+\noindent
+Il Cancello~4 non è superato: la configurazione migliore, la v6.1, raggiunge F1 0{,}171 sul Relation Partial contro una soglia di 0{,}75 (Tabella~\ref{tab:gate4}). Entrambe le pipeline della tesi superano la baseline su tutte le metriche di relazione. La v6.1 migliora la v5.2 su ogni colonna.
+
+\paragraph{La v6.1 corregge la sovra-estrazione.}
+Nella v5.2 le entità avevano precisione inferiore al recall (Exact: P 0{,}305, R 0{,}381; Partial: P 0{,}482, R 0{,}603): il modello estraeva molte mention generiche o ripetute. Nella v6.1 precisione e recall sono allineati (Exact: P 0{,}458, R 0{,}491; Partial: P 0{,}613, R 0{,}657).
+
+\paragraph{Il limite principale è l'individuazione delle coppie.}
+Una relazione può essere corretta solo se la coppia di entità è corretta, quindi il Pair Detection fa da tetto al Relation Partial. Per la v6.1 il Pair Detection vale P 0{,}239, R 0{,}215, F1 0{,}227. La Tabella~\ref{tab:predicato} misura la correttezza del predicato sulle sole coppie corrette.
+
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+ & GraphRAG (uff.) & GraphRAG (1ª occ.) & v5.2 & v6.1 \\
+\midrule
+Coppie corrette & 90 & 134 & 146 & 287 \\
+Predicato compatibile (Partial) & 71\% & 66\% & 75\% & 75\% \\
+Stesso predicato normalizzato (Exact) & 40\% & 39\% & 53\% & 60\% \\
+Stesso predicato canonico e direzione (Strict) & 28\% & 28\% & 38\% & 59\% \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Correttezza del predicato condizionata a una coppia corretta.}
+\label{tab:predicato}
+\end{table}
+
+\noindent
+Quando la coppia è giusta, il predicato è compatibile tre volte su quattro, sia per la v5.2 sia per la v6.1. Il margine di miglioramento si trova quindi soprattutto nell'individuazione delle coppie, non nella scelta del predicato.
+
+\paragraph{Risultati per tipo di entità.}
+Per sapere quanto il sistema funzioni sulle entità che servono all'entity resolution, gold e predizioni sono stati tipizzati con le stesse liste pubbliche: gruppi MITRE ATT\&CK e attori Malpedia per \texttt{ACTOR}, software MITRE per \texttt{MALWARE\_TOOL}, e un pattern esatto (hash, IPv4, CVE, URL o dominio, anche in forma defanged) per \texttt{IOC}.
+
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Tipo (n gold) & GraphRAG (uff.) & GraphRAG (1ª occ.) & v5.2 & v6.1 \\
+\midrule
+ACTOR (414) & 0{,}86/0{,}22/0{,}35 & 0{,}76/0{,}33/0{,}46 & 0{,}81/0{,}46/0{,}59 & 0{,}82/0{,}77/0{,}79 \\
+MALWARE\_TOOL (228) & 0{,}89/0{,}21/0{,}34 & 0{,}89/0{,}34/0{,}49 & 0{,}91/0{,}60/0{,}72 & 0{,}88/0{,}75/0{,}81 \\
+IOC (614) & 0{,}90/0{,}19/0{,}32 & 0{,}91/0{,}31/0{,}46 & 0{,}84/0{,}63/0{,}72 & 0{,}83/0{,}64/0{,}72 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Entità per tipo di riferimento, Partial matching (P/R/F1).}
+\label{tab:tipi}
+\end{table}
+
+\noindent
+Sulle entità che alimentano l'entity resolution, attori e malware/tool, la v6.1 raggiunge F1 di circa 0{,}8 con precisione superiore a 0{,}8 (Tabella~\ref{tab:tipi}). Due precisazioni:
+\begin{itemize}
+    \item questi punteggi valgono solo per le entità che compaiono in MITRE o Malpedia; le entità emergenti, che le liste non contengono, non sono coperte da questa misura;
+    \item le liste pubbliche sono usate due volte nella tesi: qui, per tipizzare le entità in valutazione, e nella Sezione~\ref{sec:ris_rq3} come ground truth dell'entity resolution. In entrambi i casi stanno solo dal lato della valutazione e non sono mai input del sistema, in coerenza con la scelta di non contaminazione (opzione~A) descritta nel Capitolo~\ref{chap:metodologia}.
+\end{itemize}
+
+\paragraph{Sensibilità all'annotatore.}
+Il gold di relazione conserva le formulazioni dei due annotatori. Poiché l'annotatore B usa una famiglia di modelli diversa, c'era il rischio che una delle due formulazioni favorisse il sistema. Il rischio era stato previsto, e la misura dice che non c'è: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
+
+\paragraph{Analisi secondaria: coppie tra unità diverse e coreferenza.}
+I vincoli di provenienza della pipeline richiedono che entrambi gli estremi di una relazione si trovino nello span di evidenza e che la relazione non attraversi più di due unità di evidenza. Nell'esecuzione v6.1 sul gold, delle 1.731 relazioni proposte dal modello:
+\begin{itemize}
+    \item 316 (18\%) sono scartate perché un estremo è fuori dallo span di evidenza, cioè la relazione dipende da una coreferenza;
+    \item 303 sono scartate in fase di grounding perché collegano estremi in più di due unità di evidenza.
+\end{itemize}
+Tra le 1.201 relazioni che arrivano alla valutazione, solo 4 hanno come estremo un'espressione anaforica (\emph{the RYUK group}, \emph{this server}), perché il prompt chiede di usare il nome dell'antecedente. Altre 114 collegano entità del gold che si trovano in unità di evidenza diverse; poiché anche l'universo R1 del gold è limitato a coppie interne a un'unità, queste contano necessariamente come falsi positivi. Le relazioni a distanza e quelle che richiedono coreferenza sono quindi in gran parte fuori dal compito misurato: costano recall in estrazione e precisione in valutazione. La risoluzione della coreferenza tra unità di evidenza è indicata come sviluppo futuro (Capitolo~7).
+
+\subsection{Discussione}
+
+Tre osservazioni aiutano a leggere il mancato superamento del Cancello~4.
+
+\noindent
+\textbf{La soglia.} Il valore 0{,}75 era stato fissato prima degli esperimenti, ma non aveva un riferimento in letteratura per l'estrazione schema-free di relazioni a livello di documento, dove i risultati pubblicati sono di norma molto più bassi. La soglia resta quella dichiarata e il risultato è riportato come non superato.
+
+\noindent
+\textbf{L'uso del gold.} Il gold set è stato usato per due valutazioni: quella della v5.2, che ha portato alla diagnosi, e quella della v6.1. La correzione v6.1 è stata però sviluppata su 18 report esterni al gold (310 chunk, nessuna sovrapposizione), senza usare report o etichette del gold. Dopo la diagnosi è stata eseguita una sola esecuzione ufficiale della v6.1, e l'estrattore è stato poi congelato.
+
+\noindent
+\textbf{Dove si concentra l'errore.} Il 45\% delle relazioni v6.1 ha almeno un estremo che non è un'entità del gold, e 259 relazioni collegano entità del gold la cui coppia era stata giudicata \texttt{ABSENT}. L'errore dominante non è il predicato ma la scelta di quali entità collegare.
+
+\section{RQ2 -- Canonicalizzazione dello schema}
+\label{sec:ris_rq2}
+
+La canonicalizzazione è stata misurata sui 12.690 predicati tra entità del grafo v5.2, che compaiono in 32.079 asserzioni (Sezione~\ref{sec:impl_canonicalizzazione}).
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+ & Normalizzazione & Canonicalizzazione & Totale \\
+\midrule
+Unità in ingresso & 12.690 & 5.916 & 12.690 \\
+Unità in uscita & 5.916 & 5.847 & 5.847 \\
+Rapporto di compressione & 2{,}15$\times$ & 1{,}01$\times$ & 2{,}17$\times$ \\
+Asserzioni su unità condivise & 77{,}8\% & 31{,}9\% & 79{,}1\% \\
+\bottomrule
+\end{tabular}
+\caption{Compressione dello schema relazionale (dopo la riparazione).}
+\label{tab:compressione}
+\end{table}
+
+\noindent
+Quasi tutta la compressione viene dalla normalizzazione deterministica (Tabella~\ref{tab:compressione}). La canonicalizzazione semantica unisce solo 69 chiavi normalizzate in più, ma queste riguardano il 32\% delle asserzioni, perché si concentrano sui predicati più frequenti.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Valutazione & Coppie fuse & Precisione (IC 95\%) & $\kappa$ \\
+\midrule
+Canonicalizzazione semantica & 200 & 0{,}265 (0{,}209--0{,}330) & 0{,}896 \\
+\quad dopo la riparazione & 38 & 0{,}474 (0{,}325--0{,}627) & 0{,}791 \\
+Normalizzazione deterministica & 200 & 0{,}130 (0{,}090--0{,}184) & 0{,}548 \\
+\bottomrule
+\end{tabular}
+\caption{Precisione delle fusioni, con intervallo di Wilson al 95\%.}
+\label{tab:precisione_fusioni}
+\end{table}
+
+\noindent
+La precisione delle fusioni è lontana dall'obiettivo di 0{,}85 (Tabella~\ref{tab:precisione_fusioni}).
+
+\noindent
+\textbf{Canonicalizzazione semantica.} Sulle 200 fusioni campionate la precisione era 0{,}265, con un missed-fusion rate del 16\% su 100 coppie vicine non fuse. Come previsto dal protocollo, il passo è stato ripetuto una sola volta, solo sui 45 cluster con errori validati. Dopo la riparazione restavano 38 coppie fuse mai usate nella valutazione precedente: misurate tutte, danno precisione 0{,}474 e missed-fusion rate del 6\%. Il disegno originale con 200 coppie non era più applicabile, perché riusare le coppie già etichettate, che avevano guidato la riparazione, avrebbe falsato la stima.
+
+\noindent
+\textbf{Normalizzazione deterministica.} Le fusioni prodotte dalla sola lemmatizzazione hanno precisione 0{,}13. Il protocollo di annotazione è stato rivisto con due calibrazioni prima del campione finale; l'accordo sul campione finale ($\kappa = 0{,}548$) resta sotto la soglia di 0{,}70 e il risultato va letto con questa cautela. L'errore ha una causa precisa: la chiave \emph{use} da sola copre 97 delle 200 coppie, con precisione 0{,}06. Lo stesso verbo esprime relazioni diverse a seconda degli argomenti (un attore che usa un malware, un malware che usa un protocollo, una campagna che usa una vulnerabilità), e una normalizzazione che guarda solo al predicato non lo può distinguere.
+
+\noindent
+Il risultato indica che la compressione dello schema si ottiene facilmente, ma che una fusione corretta richiede di considerare i tipi degli argomenti. Per questo il grafo conserva sempre il predicato originale accanto a quello canonico, e la valutazione della Sezione~\ref{sec:ris_rq1} usa la compatibilità del predicato e non l'identità canonica.
+
+\section{RQ3 -- Entity resolution cross-report}
+\label{sec:ris_rq3}
+
+\subsection{Impostazione}
+
+L'entity resolution è applicata alle menzioni del grafo v5.2: 256.960 menzioni, di cui 51.506 indicatori di compromissione. La ground truth è derivata dagli alias pubblici (Sezione~\ref{sec:valutazione_er}): una menzione è etichettata quando la sua forma superficiale coincide con un alias non ambiguo di MITRE ATT\&CK o Malpedia. Le menzioni etichettate sono 4.564, in 321 cluster di riferimento, divisi in modo deterministico in DEV (164 cluster, 2.742 menzioni) e TEST (157 cluster, 1.822 menzioni). Le soglie si scelgono su DEV, come la massima B$^3$ F1 tra quelle con un false-merge rate su DEV non superiore a quello della configurazione di partenza; tutte le cifre riportate sono su TEST.
+
+Le configurazioni sono cumulative:
+\begin{itemize}
+    \item \textbf{EXACT}: stesso nome normalizzato; gli IoC sono uniti solo se identici dopo il refang;
+    \item \textbf{STRING}: aggiunge l'uguaglianza a meno di spazi e trattini e la similarità di stringa $\geq 95$, con il divieto di unire nomi con numeri diversi (\emph{APT28}/\emph{APT29});
+    \item \textbf{ALIAS\_TEXT}: aggiunge gli alias dichiarati nei report stessi, da relazioni di denominazione (\emph{also known as}, \emph{tracked as}) e da forme \emph{NOME (ALIAS)};
+    \item \textbf{EMB}: aggiunge la similarità tra embedding di nome e contesti;
+    \item \textbf{EMB\_GRAPH}: aggiunge la sovrapposizione dei vicini nel grafo;
+    \item \textbf{EMB\_GRAPH\_T}: aggiunge il veto temporale (più di tre anni tra le date dei report);
+    \item \textbf{FULL\_LLM}: fa decidere al modello le 2.404 coppie con punteggio vicino alla soglia.
+\end{itemize}
+
+% TODO: aggiungere le righe dei resolver Neo4j GraphRAG (Exact, Fuzzy, SpaCy, soglia di default 0,8).
+\begin{table}[ht]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Config. & $\tau$ & B$^3$ P & B$^3$ R & B$^3$ F1 & CEAF-e & False merge & Cross-alias R \\
+\midrule
+EXACT & -- & 1{,}000 & 0{,}498 & 0{,}665 & 0{,}585 & 0{,}000 & 0{,}000 \\
+STRING & -- & 0{,}999 & 0{,}503 & 0{,}669 & 0{,}591 & 0{,}000 & 0{,}004 \\
+ALIAS\_TEXT & -- & 0{,}941 & 0{,}583 & 0{,}720 & 0{,}620 & 0{,}220 & 0{,}169 \\
+EMB & 0{,}90 & 0{,}941 & 0{,}590 & 0{,}725 & 0{,}627 & 0{,}215 & 0{,}184 \\
+EMB\_GRAPH & 0{,}94$^*$ & 0{,}941 & 0{,}590 & 0{,}725 & 0{,}632 & 0{,}215 & 0{,}184 \\
+EMB\_GRAPH\_T & 0{,}94$^*$ & 0{,}941 & 0{,}590 & 0{,}725 & 0{,}632 & 0{,}215 & 0{,}184 \\
+FULL\_LLM & 0{,}94$^*$ & 0{,}941 & 0{,}588 & 0{,}724 & 0{,}634 & 0{,}215 & 0{,}184 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Entity resolution sul TEST (157 cluster). $^*$ nessuna soglia rispetta il vincolo di false merge su DEV; si riporta la soglia più conservativa.}
+\label{tab:er}
+\end{table}
+
+\subsection{Risultati}
+
+\paragraph{Gli alias dichiarati nei testi portano quasi tutto il guadagno.}
+Il passaggio da STRING ad ALIAS\_TEXT porta la B$^3$ F1 da 0{,}669 a 0{,}720 e il recall cross-alias da 0{,}004 a 0{,}169 (Tabella~\ref{tab:er}). Gli stadi successivi aggiungono meno di un centesimo di F1: per rispettare il vincolo sui false merge la soglia sugli embedding resta molto alta, e le fusioni che produce riguardano quasi tutte nomi che la ground truth non copre (si veda il campione umano più avanti). La Figura~\ref{fig:er_curve} mostra il compromesso: abbassando la soglia, il recall sale di pochi punti mentre i false merge su DEV crescono fino al 70\%.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.85\textwidth]{Figure/er_over_under_merge_dev.pdf}
+\caption{False merge e missed merge su DEV al variare della soglia $\tau$ (da 0{,}70 a 0{,}94).}
+\label{fig:er_curve}
+\end{figure}
+
+\paragraph{Gli errori di false merge sono disaccordi di attribuzione.}
+Su DEV, la prima versione dello stadio ALIAS\_TEXT leggeva come alias anche il nome tra parentesi in espressioni come \emph{Darkhotel (Kaspersky)}, dove la parentesi indica il vendor che traccia il gruppo. Kaspersky, Microsoft, Group-IB e 360 diventavano così ponti tra decine di gruppi, e un solo cluster riuniva Darkhotel, APT28, Winnti e Carbanak. Sono stati quindi aggiunti tre filtri che usano solo informazioni del sistema:
+\begin{itemize}
+    \item entrambi i nomi devono essere tipizzati in maggioranza come attore, malware o campagna;
+    \item una stringa tra parentesi che segue tre o più nomi diversi è trattata come fonte di attribuzione e non come alias;
+    \item si escludono le coppie che contengono indicatori.
+\end{itemize}
+Con questi filtri il false merge su DEV scende da 0{,}46 a 0{,}003. La modifica è documentata come emendamento della specifica, insieme al fatto che una prima esecuzione non filtrata era già stata misurata anche su TEST.
+
+\noindent
+Su TEST il false merge resta 0{,}22. Gli errori residui sono alias che i report dichiarano davvero ma che le liste di riferimento non accettano: Lazarus Group con APT37/ScarCruft, Naikon con Goblin Panda, Lotus Blossom con OceanLotus. Si tratta di disaccordi di attribuzione tra vendor, noti nella comunità CTI, non di errori di estrazione. Il cluster di Lazarus da solo (109 menzioni) domina il false merge a coppie; la B$^3$ precision, che pesa ogni menzione allo stesso modo, è 0{,}941.
+
+\paragraph{Gli indicatori non vengono mai fusi per somiglianza.}
+Un test di regressione verifica su tutte le configurazioni e su tutte le 51.506 menzioni di IoC che le menzioni con lo stesso identificatore siano nello stesso cluster, che identificatori diversi non siano mai uniti e che nessun IoC sia unito a un nome. Il test include casi quasi identici (hash che differiscono in un carattere, indirizzi IP consecutivi, domini simili): zero violazioni.
+
+\paragraph{La ground truth copre una parte piccola delle decisioni.}
+Il 95\% delle fusioni proposte dagli embedding e dal modello riguarda nomi che non compaiono in MITRE o Malpedia, e che la ground truth derivata dagli alias non può quindi giudicare. Questo spiega perché FULL\_LLM non cambia le metriche, pur avendo deciso 2.404 coppie (513 \texttt{SAME}, 861 \texttt{DIFFERENT}, 1.030 \texttt{UNSURE}). Sulle coppie entrambe etichettate, tutte le 18 decisioni \texttt{SAME} del modello sono corrette.
+
+\paragraph{Campione umano sulle decisioni non coperte.}
+Per stimare la qualità delle decisioni che la ground truth non vede, è stato estratto un campione cieco di 100 coppie, stratificato per stadio (seme 42). La revisione umana è stata fatta senza conoscere né lo stadio né la decisione del sistema; ogni coppia mostrava i due nomi e al massimo due contesti per nome.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Strato & n & \texttt{SAME} & \texttt{UNSURE} & Quota \texttt{SAME} (IC 95\%) \\
+\midrule
+Fusioni da embedding & 40 & 5 & 0 & 0{,}125 (0{,}055--0{,}261) \\
+Fusioni decise dal modello (\texttt{SAME}) & 30 & 12 & 4 & 0{,}462 (0{,}288--0{,}645) \\
+Coppie respinte dal modello (\texttt{DIFFERENT}) & 30 & 0 & 0 & 0{,}000 (0{,}000--0{,}114) \\
+\bottomrule
+\end{tabular}
+\caption{Revisione umana cieca delle decisioni su nomi fuori da MITRE e Malpedia. La quota esclude gli \texttt{UNSURE}; contandoli come errori, lo strato del modello scende a 0{,}400.}
+\label{tab:er_campione}
+\end{table}
+
+\noindent
+Il risultato cambia la lettura della Tabella~\ref{tab:er} (Tabella~\ref{tab:er_campione}):
+\begin{itemize}
+    \item le fusioni proposte dagli embedding sono quasi sempre sbagliate, anche se tutte hanno punteggio $\geq 0{,}99$. In 28 dei 35 errori i due nomi compaiono nella stessa frase, tipicamente come elementi della stessa lista (\emph{adbupd, AMTsol, Dipsind and JPIN}). La rappresentazione usata, nome più contesti, è dominata dal contesto condiviso, e anche i vicini nel grafo coincidono. Gli altri errori uniscono un nome a una descrizione generica (\emph{dropper malware});
+    \item il modello è un buon filtro: nessuna delle 30 coppie che ha respinto era in realtà la stessa entità. Le sue fusioni sono corrette in meno della metà dei casi, e molti errori riguardano mention che non sono entità (funzionalità, vittime, descrizioni).
+\end{itemize}
+
+\noindent
+La configurazione scelta dal protocollo su DEV migliora quindi le metriche sulle entità note, ma introduce fusioni sbagliate sulle entità che le liste non coprono, cioè proprio quelle emergenti. Per il livello~3 del grafo si adotta di conseguenza una politica conservativa, coerente con la distinzione tra \texttt{SAME\_AS} e \texttt{POSSIBLY\_SAME\_AS} del Capitolo~\ref{chap:architettura}:
+\begin{itemize}
+    \item solo identità di stringa e alias dichiarati nei testi producono \texttt{SAME\_AS};
+    \item le coppie confermate dal modello diventano \texttt{POSSIBLY\_SAME\_AS};
+    \item la similarità tra embedding serve solo a generare candidati e non decide da sola nessuna fusione.
+\end{itemize}
+
+% TODO: sezione RQ4 (settimane 9-13).
+\newpage

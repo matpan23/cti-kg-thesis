@@ -49,3 +49,30 @@ IOC = full-match pattern (hash, IPv4, CVE, URL/domain incl. defanged).
 
 GraphRAG unique .035/.033/.031 · GraphRAG first occ. .048/.044/.044 · v5.2 .100/.088/.093 ·
 v6.1 .171/.158/.157.
+
+## 6. Secondary diagnostic: cross-unit and coreference-dependent pairs (engineer request #3)
+
+Script: `src/week5_gate4_coref_diagnostic.py` (output `results/THESIS_PIPELINE_V6_1_OS_DEDUP__A_OR_B/coref_diagnostic.json`);
+cross-unit counts on evaluated relations from `src/week5_gate4_endpoint_diagnosis.py`.
+
+Where these pairs go in the v6.1 Gold25 run (1,731 raw entity relations):
+
+| Stage | Entity relations removed | Reason |
+|---|---|---|
+| raw validator | 316 (18.3% of raw) | an endpoint is not inside the relation's evidence span: the relation needs coreference |
+| raw validator | 550 | an endpoint mention was itself rejected (not groundable / ambiguous) |
+| grounding R1 | 303 | endpoints span more than 2 evidence units (cross-unit) |
+| grounding R1 | 157 | endpoint mention rejected |
+
+Among the 1,201 relations that reach the evaluation:
+- 0 have an endpoint outside the evidence span (guaranteed by grounding);
+- 4 have an anaphoric surface as endpoint ("the RYUK group", "this server"). The prompt asks for the
+  antecedent name, so pronouns are rare;
+- 114 link two Gold entities that are in different evidence units, outside the R1 candidate
+  universe. They cannot match by construction and count as false positives.
+
+Reading: provenance constraints (an endpoint must lie in the evidence span; at most 2 evidence units) remove
+the coreference-dependent and long-distance relations before evaluation. The Gold R1 universe is also restricted
+to pairs inside an evidence unit. Cross-unit and coreference relations are therefore mostly outside the
+measured task. They cost recall at extraction time (≈620 removed relations) and 114 FPs at evaluation time.
+Coreference resolution across evidence units is listed as future work.

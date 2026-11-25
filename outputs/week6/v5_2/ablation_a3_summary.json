@@ -43,5 +43,14 @@
   "TEST_cross_alias_recall": 0.1839,
   "TEST_xreport_strict": 0.4421,
   "TEST_trap_violations": 1
+ },
+ "FULL_LLM": {
+  "tau": 0.94,
+  "cap_feasible": false,
+  "TEST_b3_f1": 0.7238,
+  "TEST_false_merge": 0.2153,
+  "TEST_cross_alias_recall": 0.1837,
+  "TEST_xreport_strict": 0.4421,
+  "TEST_trap_violations": 1
  }
 }

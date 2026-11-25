@@ -98,7 +98,7 @@ Le chiavi sono ordinate per numero di asserzioni. L'obiettivo era coprire l'85\%
 Per ogni chiave della testa il modello riceve la chiave e tre frasi di esempio tratte dal corpus e restituisce una definizione in una riga e i ruoli tipici di soggetto e oggetto.
 
 \paragraph{Canonicalizzazione.}
-Procedendo in ordine di frequenza, per ogni chiave si recuperano le cinque definizioni canoniche più vicine nello spazio degli embedding, e il modello decide se agganciare la chiave a una di esse o crearne una nuova. Il prompt vieta di unire chiavi con ruoli o direzione diversi. Dopo un controllo di qualità sulle decisioni, il registro finale contiene 5.770 predicati canonici.
+Procedendo in ordine di frequenza, per ogni chiave si recuperano le cinque definizioni canoniche più vicine nello spazio degli embedding, e il modello decide se agganciare la chiave a una di esse o crearne una nuova. Il prompt vieta di unire chiavi con ruoli o direzione diversi. Dopo un controllo di qualità sulle decisioni il registro contiene 5.770 predicati canonici; la riparazione descritta nel Capitolo~6 lo porta a 5.847.
 
 \noindent
 Le metriche di compressione e la correttezza delle fusioni, valutata su campioni annotati, sono presentate nel Capitolo~6.
