@@ -1,0 +1,138 @@
+{
+ "config": "GRAPHRAG_EXACT",
+ "DEV": {
+  "labeled_mentions": 5997,
+  "gold_clusters": 172,
+  "predicted_clusters_on_labeled": 609,
+  "pairwise": {
+   "precision": 1.0,
+   "recall": 0.2767,
+   "f1": 0.4335
+  },
+  "false_merge_rate": 0.0,
+  "missed_merge_rate": 0.7233,
+  "b3": {
+   "precision": 1.0,
+   "recall": 0.4109,
+   "f1": 0.5825
+  },
+  "muc": {
+   "precision": 1.0,
+   "recall": 0.925,
+   "f1": 0.961
+  },
+  "ceaf_e": {
+   "precision": 0.2433,
+   "recall": 0.8614,
+   "f1": 0.3794
+  },
+  "ari": 0.4263,
+  "nmi": 0.8575,
+  "purity": 1.0,
+  "cross_alias_recall": {
+   "pairs": 329364,
+   "merged": 0,
+   "recall": 0.0
+  },
+  "cross_report_linking": {
+   "clusters_multi_report": 92,
+   "strict_linked": 13,
+   "strict_rate": 0.1413,
+   "soft_pair_rate": 0.2042
+  },
+  "hard_negatives": {
+   "attested_trap_pairs": 4,
+   "violations": 0
+  }
+ },
+ "TEST": {
+  "labeled_mentions": 3871,
+  "gold_clusters": 166,
+  "predicted_clusters_on_labeled": 489,
+  "pairwise": {
+   "precision": 1.0,
+   "recall": 0.2921,
+   "f1": 0.4521
+  },
+  "false_merge_rate": 0.0,
+  "missed_merge_rate": 0.7079,
+  "b3": {
+   "precision": 1.0,
+   "recall": 0.4703,
+   "f1": 0.6397
+  },
+  "muc": {
+   "precision": 1.0,
+   "recall": 0.9128,
+   "f1": 0.9544
+  },
+  "ceaf_e": {
+   "precision": 0.2907,
+   "recall": 0.8564,
+   "f1": 0.4341
+  },
+  "ari": 0.441,
+  "nmi": 0.8701,
+  "purity": 1.0,
+  "cross_alias_recall": {
+   "pairs": 212898,
+   "merged": 0,
+   "recall": 0.0
+  },
+  "cross_report_linking": {
+   "clusters_multi_report": 103,
+   "strict_linked": 24,
+   "strict_rate": 0.233,
+   "soft_pair_rate": 0.2366
+  },
+  "hard_negatives": {
+   "attested_trap_pairs": 3,
+   "violations": 0
+  }
+ },
+ "ALL": {
+  "labeled_mentions": 9868,
+  "gold_clusters": 338,
+  "predicted_clusters_on_labeled": 1098,
+  "pairwise": {
+   "precision": 1.0,
+   "recall": 0.2827,
+   "f1": 0.4408
+  },
+  "false_merge_rate": 0.0,
+  "missed_merge_rate": 0.7173,
+  "b3": {
+   "precision": 1.0,
+   "recall": 0.4342,
+   "f1": 0.6055
+  },
+  "muc": {
+   "precision": 1.0,
+   "recall": 0.9203,
+   "f1": 0.9585
+  },
+  "ceaf_e": {
+   "precision": 0.2644,
+   "recall": 0.8589,
+   "f1": 0.4043
+  },
+  "ari": 0.4365,
+  "nmi": 0.8796,
+  "purity": 1.0,
+  "cross_alias_recall": {
+   "pairs": 542262,
+   "merged": 0,
+   "recall": 0.0
+  },
+  "cross_report_linking": {
+   "clusters_multi_report": 195,
+   "strict_linked": 37,
+   "strict_rate": 0.1897,
+   "soft_pair_rate": 0.2171
+  },
+  "hard_negatives": {
+   "attested_trap_pairs": 12,
+   "violations": 0
+  }
+ }
+}

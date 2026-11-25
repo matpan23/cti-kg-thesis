@@ -1,0 +1,658 @@
+a,b,source,count
+admin@338,team338,relation,1
+admin@338,temper panda,relation,1
+advanced persistent threat,apt,parenthetical,6
+advanced persistent threats,apts,parenthetical,2
+agent injector,isminjector,relation,1
+agonizing serpens,agrius,relation,2
+agonizing serpens,blackshadow,relation,1
+agonizing serpens,dev-0022,relation,1
+agonizing serpens,pink sandstorm,relation,1
+ajax,charming kitten,relation,2
+ajax,flying kitten,relation,1
+ajax security team,flying kitten,relation,1
+anchor panda,apt 14,relation,2
+anchor_dns,new variant,parenthetical,1
+anel,uppercut,relation,1
+anunak,carbanak,parenthetical,1
+anunak,sekur,relation,1
+anunak group,carbanak,relation,1
+anunak group,fin7,relation,1
+apt,mustang panda,relation,1
+apt 1,comment crew,relation,1
+apt 1,comment panda,relation,1
+apt 1,pla unit 61398,relation,1
+apt 1,unit 61398,parenthetical,1
+apt 10,bronze riverside,relation,1
+apt 10,cvnx,relation,1
+apt 10,hogfish,relation,1
+apt 10,menupass,relation,1
+apt 10,potassium,relation,1
+apt 10,red apollo,relation,1
+apt 10,stone panda,relation,2
+apt 12,numbered panda,relation,3
+apt 15,mirage,relation,2
+apt 16,svcmondr,relation,2
+apt 17,deputy dog,relation,1
+apt 18,dynamite panda,relation,2
+apt 19,deep panda,relation,1
+apt 1937cn,goblin panda,relation,1
+apt 2,putter panda,relation,1
+apt 2,unit 61486,parenthetical,1
+apt 23,apt 23 (mandiant,relation,1
+apt 26,turbine panda,relation,1
+apt 27,bronze union,relation,1
+apt 28,fancy bear,relation,2
+apt 28,operation pawnstorm,relation,1
+apt 28,sednit group,relation,1
+apt 28,sofacy,relation,1
+apt 28,sofacy apt,relation,1
+apt 28,sofacy group,relation,1
+apt 28,tsar team,relation,1
+apt 29,cozy bear,relation,2
+apt 29,the dukes,relation,1
+apt 3,buckeye,relation,2
+apt 3,gothic panda,relation,3
+apt 30,naikon,relation,1
+apt 30,override panda,relation,1
+apt 32,ocean lotus,relation,1
+apt 32,oceanlotus,relation,1
+apt 32,sealotus,relation,1
+apt 33,elfin,relation,1
+apt 34,oilrig,relation,1
+apt 37,reaper,relation,2
+apt 39,chafer,relation,1
+apt 4,samurai panda,relation,2
+apt group,apt-c-36,parenthetical,1
+apt group,blind eagle,parenthetical,1
+apt group 28,apt28,relation,1
+apt group 28,sednit,relation,1
+apt group 28,sofacy,relation,1
+apt group blacktech,earth hundun,relation,1
+apt group blacktech,huapi,relation,1
+apt group blacktech,palmerworm,relation,1
+apt group blacktech,red djinn,relation,1
+apt-28,russian hackers,relation,1
+apt-36,transparent tribe,relation,1
+apt-c-00,ocean lotus,relation,1
+apt-c-09,patchwork,relation,1
+apt-c-09,patchwork apt group,relation,1
+apt-c-23,aridviper,relation,1
+apt-c-23,双尾蝎apt组织,relation,1
+apt-c-35,donot team,relation,2
+apt-c-36,blind eagle,parenthetical,2
+apt-c-36,blind eagle,relation,1
+apt-c-36 (360,blind eagle (360,relation,1
+apt1,comment crew,relation,1
+apt1,comment group,relation,2
+apt1,comment panda,relation,1
+apt10,china-based threat actor,relation,1
+apt10,cicada,relation,2
+apt10,cvnx,relation,1
+apt10,hogfish,relation,1
+apt10,menupass,parenthetical,1
+apt10,menupass,relation,2
+apt10,stone panda,relation,2
+apt12,chinese threat actor group,relation,1
+apt15,gref,relation,2
+apt15,ke3chang,relation,1
+apt15,mirage,relation,1
+apt15,playful dragon,relation,1
+apt15,the ke3chang group,relation,1
+apt15,threat actor gref,relation,1
+apt15,vixen panda,relation,1
+apt19,darkhydrus,relation,1
+apt2,pla unit 61486,relation,2
+apt2,putter panda,relation,2
+apt27,bronze union,relation,1
+apt27,chinese actor,relation,1
+apt27,emissary panda,relation,1
+apt27,group-3390,relation,2
+apt27,iron tiger,relation,1
+apt28,fancy bear,parenthetical,1
+apt28,fancy bear,relation,3
+apt28,pawn storm,relation,4
+apt28,sednit,relation,2
+apt28,sednit apt,relation,1
+apt28,sofacy,parenthetical,1
+apt28,sofacy,relation,6
+apt28,sofacy group,relation,1
+apt28,strontium,relation,2
+apt28,threat group-41271,relation,1
+apt28,tsar team,relation,1
+apt28 (known as fancy bear,russian apt groups,relation,1
+apt29,cozy bear,parenthetical,3
+apt29,cozy bear,relation,1
+apt29,nobelium,relation,1
+apt29,russia-linked hacker group cozy bear,relation,1
+apt29,the dukes,parenthetical,1
+apt29,the dukes,relation,3
+apt3,buckeye,parenthetical,1
+apt3,buckeye,relation,1
+apt3,gothic panda,parenthetical,1
+apt3,gothic panda,relation,1
+apt3,pirpi,relation,1
+apt3,tg-0110,relation,1
+apt3,threat group-0110,relation,1
+apt3,ups team,relation,1
+apt31 group,judgment panda,relation,1
+apt31 group,zirconium,relation,1
+apt32,lotus blossom,parenthetical,1
+apt32,ocean lotus,parenthetical,1
+apt32,ocean lotus,relation,1
+apt32,oceanlotus,parenthetical,2
+apt32,oceanlotus,relation,2
+apt32,oceanlotus group,relation,2
+apt32,ratsnif,relation,1
+apt32,sea lotus,parenthetical,1
+apt32,海莲花(oceanlotus,relation,1
+"apt32 (ocean lotus, sea lotus",ocean lotus,relation,1
+apt33,cobalt trinity,relation,2
+apt33,elfin,parenthetical,1
+apt33,elfin,relation,1
+apt33,elfin espionage group,relation,1
+apt34,iranian offensive group apt34 (aka oilrig and helixkitten,relation,1
+apt34,itg13,relation,1
+apt34,oilrig,parenthetical,1
+apt34,oilrig,relation,3
+apt34 group,oilrig,relation,1
+apt34/oilrig,itg13 threat group,relation,2
+apt35,charming kitten,parenthetical,1
+apt35,charming kitten,relation,4
+apt35,imperial kitten,relation,1
+apt35,tortoiseshell,relation,1
+apt36,mythic leopard,relation,1
+apt36,projectm,relation,2
+apt36,transparent tribe,parenthetical,1
+apt36,transparent tribe,relation,4
+apt36,transparent tribe apt,relation,1
+apt37,group a,relation,1
+apt37,group123,relation,1
+apt37,inkysquid,parenthetical,1
+apt37,inkysquid,relation,1
+apt37,konni,parenthetical,1
+apt37,lazarus group,relation,1
+apt37,reaper,parenthetical,2
+apt37,reaper,relation,1
+apt37,red eyes attack group,relation,2
+apt37,scarcruft,relation,1
+apt37 (reaper,north korean actor,relation,1
+apt38,bluenoroff,parenthetical,1
+apt38,lazarus,relation,1
+apt39,chafer,relation,1
+apt39,chafer apt,relation,2
+apt40,china-nexus state sponsored actor,relation,1
+apt40,leviathan,parenthetical,1
+apt41,barium,relation,1
+apt41,blackfly,relation,1
+apt41,blackfly espionage group,relation,1
+apt41,earth baku,relation,1
+apt41,elemental taurus,relation,1
+apt41,grayfly,relation,1
+apt41,wicked panda,relation,1
+apt41,wicked spider (panda,relation,1
+apt41,winnti,parenthetical,2
+apt41,winnti group,relation,3
+apt41,winnti umbrella,relation,1
+apt­c­00,海莲花(oceanlotus,relation,1
+arabic-speaking apt group,gaza cybergang,relation,1
+aridviper,gnatspy,relation,1
+armageddon,shuckworm group,relation,1
+asruex,dubnium,relation,1
+ave maria/warzonerat,warzonerat,relation,1
+axiom,winnti,parenthetical,1
+axiom,winnti group,relation,1
+babar binaries,nbot,relation,1
+babar binaries,tfc,relation,1
+backdoor.apper.14,icefog ng,relation,1
+backdoor:win32/redsip.a!svc,nightdragon malware,relation,1
+banechant,mm core backdoor,relation,1
+bankshot,trojan manuscript,relation,1
+barium,bronze atlas,relation,2
+barium,winnti,parenthetical,1
+barium,winnti group,relation,2
+bebloh,urlzone,relation,1
+bisodown,cpycat,parenthetical,1
+bitter,t-apt-17,relation,2
+bkdr_rarstone.a,rarstone backdoor,parenthetical,1
+black energy (3rd version) trojan,lancafdo,relation,1
+black vine,deep panda,relation,1
+blackfly,winnti group,relation,2
+blackfly espionage group,bronze atlas,relation,1
+blackfly espionage group,winnti group,relation,1
+blackgear,blackgear (trend micro,relation,1
+blacktech,huapi,parenthetical,2
+blacktech,palmerworm,relation,1
+blacktech,palmerworm group,relation,1
+blackwidow,dave-crypted icenova,relation,1
+blackwidow,icenova,parenthetical,1
+bluetraveller,remshell,parenthetical,6
+bokbot,icedid,relation,1
+bondupdater,poisonfrog,relation,1
+bookworm,bookworm (palo alto,relation,1
+boss spider,gold lowell,relation,1
+bot gen studio,cosmicduke,relation,1
+boxcaon,dropbox variant,parenthetical,1
+boxcaon backdoor,the backdoor,relation,1
+brambul,sierrabravo,relation,1
+brebsd-a,rambo backdoor,relation,1
+bronze butler,tick,parenthetical,2
+bronze huntley,tonto team,relation,2
+bronze president,honeymyte,relation,1
+bronze president,mustang panda,relation,1
+bronze president,mustangpanda,relation,1
+bronze president,stately taurus,relation,1
+bronze union,chinese actor,relation,1
+bronze union,emissary panda,parenthetical,1
+bronze union,emissary panda,relation,2
+bronze union,luckymouse,relation,1
+bronze university,earth lusca,relation,1
+broomstick,cleanuploader,relation,1
+broomstick,oyster,relation,1
+"broomstick (aka oyster, cleanuploader) backdoor (deception.pro",supper backdoor,relation,1
+bugat,feodo,relation,1
+burntcigar,launcher,parenthetical,1
+byebyeshell,custom reverse shell,relation,1
+c0d0s0,iexpl0re rat,relation,2
+c0d0s0 team,sunshop group,relation,1
+c:\perflogs\lg.exe,local group,parenthetical,2
+canopy,sloughrat,relation,1
+carbanak,fin7,relation,1
+carbanak1,fin7,relation,1
+casper,lead,parenthetical,2
+casper,lead,relation,1
+chafer apt,itg07,relation,2
+chafer apt,remix kitten,relation,2
+charming kitten,phosphorus,relation,3
+charming kitten,ta453,relation,1
+cheshire cat,flowershop,relation,1
+chinastrats,patchwork,relation,1
+chinastrats,patchwork apt group,relation,1
+chinese actor,iron tiger,relation,1
+chinese actor,lucky mouse,relation,1
+chinese actor,tg-3390,relation,1
+chinese actor,unc215,relation,1
+chinese state sponsored umbrella organization,winnti group,relation,1
+chinese threat actor group,dyncalc/calc team,relation,1
+chinese threat actor group,ixeshe,relation,1
+chinese threat actor group,numbered panda,relation,1
+chinese-speaking apt actor,indigozebra,relation,1
+cicada,cloud hopper,relation,1
+cicada,stone panda,relation,1
+clandestine fox,gothic panda,relation,1
+cleaver,ghambar,parenthetical,1
+cloudduke loader embedding a cloudduke downloader,droppersolution,relation,1
+cluster 4,evilgrab,relation,1
+cluster 4,vidgrab,relation,1
+cobalt dickens,silent librarian,relation,1
+cobalt kitty,oceanlotus group,relation,1
+cobalt trinity,elfin,relation,2
+cobaltkitty,oceanlotus group,relation,1
+cobint/coolpants,recon (cobint) backdoor,relation,1
+codoso,sunshop,relation,2
+comment crew,comment panda,relation,1
+comment crew,pla unit 61398,relation,1
+comment crew,soysauce,relation,1
+comment panda,pla unit 61398,relation,1
+confuserex v1.0.0,net loader,parenthetical,1
+conimes,goblin panda,relation,1
+coreshell/sourface,implant 2,relation,1
+cosmicduke,implant 12,relation,1
+cozy bear,cozyduke,relation,1
+cozy bear,nobelium,relation,1
+cozy bear,the dukes,relation,2
+cozybear,implant 10,relation,1
+cozycar,implant 10,relation,1
+cozyduke,implant 10,relation,1
+crambus,oilrig,relation,1
+crap2p,necurs botnet,relation,1
+crisis,rcs,relation,1
+crouching yeti,dragonfly,relation,1
+crouching yeti,iron liberty threat group,relation,1
+ctg-5326,override panda,relation,1
+cutting kitten,tg-2889,relation,1
+cycldek,goblin panda,relation,1
+cytrox,intellexa,relation,1
+dark caracal,dark caracal (lookout,relation,1
+dark halo,nobelium campaign,relation,1
+dark hotel,tapaoux,relation,1
+dark pink,saaiwc group,relation,1
+darkhotel,tapaoux,relation,1
+darkhydrus group,lazymeerkat,relation,1
+darkseoul,jokra,relation,1
+darkseoul,silent chollima,relation,1
+daserf,muirim,parenthetical,2
+daserf,nioupale,parenthetical,2
+dave-crypted icenova,latrodectus,relation,1
+davinci,rcs,relation,1
+deep panda,kung fu kitten,relation,1
+deep panda,shell crew,relation,1
+destructive malware,wiper,parenthetical,2
+dilljuice stage2,fyantiloader,relation,1
+disttrack,shamoon,parenthetical,1
+disttrack,shamoon,relation,1
+dogcall,redoor,parenthetical,1
+dogcall,redoor,relation,1
+donot team,patchwork group,relation,1
+donot team,sectore02,relation,1
+dormouse,junkfiction downloader,relation,1
+dragonfish,lotus blossom,relation,2
+dragonfish,spring dragon,relation,1
+dragonfly,dragonfly 2.0,relation,1
+dragonfly,energetic bear,parenthetical,1
+dragonfly,energetic bear,relation,1
+dragonfly,iron liberty threat group,relation,1
+dragonok,dragonok (fireeye,relation,1
+drbcontrol,sparklinggoblin,relation,1
+dreambot,ursnif,relation,1
+dreamclick,dreammon,relation,1
+dropping elephant,patchwork,relation,3
+dropping elephant,patchwork apt group,relation,1
+dyncalc,numbered panda,relation,1
+earth dahu,gamaredon,parenthetical,2
+earth smilodon,iron tiger,relation,1
+elderwood,elderwood (symantec,relation,1
+elderwood,sneaky panda,relation,1
+emerald sleet,thallium,relation,1
+emissary panda,group-3390,relation,2
+emissary panda,luckymouse,relation,1
+emissary panda,threat group 3390,parenthetical,2
+emissary panda,threat group 3390,relation,1
+emissarypanda,iron tiger,relation,1
+energetic bear,iron liberty threat group,relation,1
+energetic bear,the dragonfly group,relation,1
+epic,tavdig,relation,1
+epic turla,turla,parenthetical,1
+etumbot,exploz,relation,1
+etumbot,numbered panda,relation,1
+etumbot,specfix,relation,1
+evil corporation,indrik spider,relation,1
+fakem rat,malware sample of the rat terminator,relation,1
+falsified job recruitment,lazarus campaign,relation,1
+family,rollcoast ransomware,parenthetical,1
+fancy bear,sofacy,relation,3
+fancy bear,sofacy group,relation,1
+fancy bear,strontium,relation,1
+fancybear,sofacy,relation,2
+fin6,itg08,relation,1
+fin6,ryuk group,relation,1
+fin6,ryuk ransomware group,relation,1
+fin6,wizard spider,relation,1
+flamer,skywiper,relation,1
+flowcloud,ta410,relation,1
+flying kitten,group 26,relation,1
+flying kitten,saffron rose,relation,1
+forest blizzard,pawn storm,relation,1
+forest blizzard,strontium,parenthetical,1
+formalrite/unitedrake,mscnsp,relation,1
+fox kitten,lemon sandstorm,relation,1
+fox kitten,parisite,relation,1
+fox kitten,pioneer kitten,parenthetical,1
+fox kitten,pioneer kitten,relation,1
+fox kitten,rubidium,relation,1
+fox kitten,unc757,relation,1
+fox kitten campaign,iranian offensive campaign,relation,1
+foxblade,hermeticwiper,relation,1
+funnydream,funnydream backdoor,relation,1
+gamaredon,shuckworm group,relation,1
+gameover zeus,goz,parenthetical,1
+gaza cyber gang,molerats,relation,1
+gaza cybergang,molerats,relation,1
+gaza hackers team,molerats,relation,1
+gds520,mm523 gh0st variant,relation,1
+geumseong121,red eyes attack group,relation,2
+gif89a,soysauce,relation,1
+gmremote sample,trojan/subxe.89e1,relation,1
+goblin panda,hellsing,relation,1
+google hack attack,hydraq,relation,1
+gop,guardians of peace,parenthetical,2
+gop,guardians of peace,relation,1
+gorgon group,subaat,relation,2
+gothic panda,pirpi,relation,1
+gothic panda,tg-0110,relation,1
+gozi,ursnif,relation,1
+gref,ke3chang,relation,1
+gref,mirage,relation,3
+gref,playful dragon,relation,1
+gref,vixen panda,relation,1
+group 123,group a,relation,1
+group 123,red eyes attack group,relation,2
+group 27,seven pointed dagger,relation,1
+group a,reaper,relation,1
+group a,red eyes,relation,1
+group a,ricochet chollima,relation,1
+group a,scarcurf,relation,1
+gulpix,plugx,relation,1
+hades,shai-hulud,parenthetical,1
+hangover threat group,monsoon,relation,1
+hangover threat group,neon,relation,1
+hangover threat group,viceroy tiger,relation,1
+hastalamuerte,zeta88,relation,1
+havex malware,oldrea,relation,1
+heartbeat,karma panda,relation,1
+helix kitten,oilrig group,parenthetical,1
+hellobridge,sysget malware,relation,1
+hellsing,lotus panda,relation,1
+hidden cobra,lazarus,parenthetical,1
+hidden cobra,lazarus,relation,3
+hidden cobra,lazarus / apt38 group,relation,1
+hidden cobra,lazarus attack group,relation,1
+hidden cobra,lazarus group,relation,2
+hidden cobra,zinc,relation,1
+hive0163,interlock,parenthetical,1
+hive0163,interlock ransomware group,relation,1
+honeymyte,mustang panda,relation,1
+honeymyte,red delta,relation,1
+houdini,mohamed benabdellah,relation,2
+htran,huc packet transmit tool,relation,1
+hussarini,sarhust,relation,1
+hydraq,operation aurora,relation,1
+hμnt€r$,tinba,relation,1
+icarus,icarus actor,relation,1
+icenova,latrodectus,relation,1
+icmp traffic signalling implant,pingpong,relation,1
+implant 11,miniduke,relation,1
+implant 9,onionduke,relation,1
+implant described by google,insomnia,relation,1
+inkysquid,scarcruft,relation,1
+iranian espionage group seedworm,muddywater,relation,1
+iron group,rocke,relation,2
+iron liberty,threat group,relation,1
+iron liberty threat group,russian government group,relation,1
+iron liberty threat group,tg-4192,relation,1
+iron lyric threat group,teamspy,relation,2
+iron tiger,luckymouse,relation,1
+itg13,oilrig,relation,1
+ixeshe,numbered panda,relation,1
+joy rat,numbered panda,relation,1
+karba,pioneer,relation,1
+karma panda,tonto team,relation,1
+kaza cybergang (molerats,molerats apt,relation,1
+ke3chang,mirage,relation,2
+ke3chang,threat actor gref,relation,1
+keyboy,trooper,relation,1
+kimsuky,kimsuky (kaspersky,relation,1
+kimsuky,thallium,relation,1
+korplug,plugx,relation,5
+korplug,remote access trojan plugx,relation,1
+kvndm,xxmm,parenthetical,1
+kvndm,xxmm downloader,relation,1
+labyrinth chollima,lazarus group,relation,1
+lazarus,north korean group,relation,1
+lazarus,stardust chollima,parenthetical,1
+lazarus,whois team,relation,1
+lazarus,zinc,relation,1
+lazarus apt,lazarus threat actor,relation,1
+lazarus group apt6,zinc,relation,1
+lebanese cedar,volatile cedar,relation,1
+lebanese cedar apt,volatile cedar,relation,1
+licat,murofet,relation,1
+lightbasin,unc1945,relation,1
+lockback,ta410,relation,1
+lodeinfo,rat,parenthetical,1
+longhorn,the lamberts,relation,1
+lorecdocstealer,outsteel,relation,1
+lotus panda,naikon,relation,1
+lotusblossom,spring dragon,relation,1
+lurk,troj_mdrop.tpb,relation,1
+lurk,troj_mdrop.tpc,relation,1
+lurk,troj~agent-xat,relation,1
+lyceum,oilrig,relation,1
+magic kitten,voyeur,relation,1
+magnesium,team338,relation,1
+main implant code,白加黑 (‘black on white,relation,1
+main module of the ponmocup framework,ponmocup framework,relation,1
+malware,rerol.a,parenthetical,1
+mask,the mask,relation,1
+mclient,victorydll,relation,1
+menupass,red apollo,relation,1
+menupass,stone panda,relation,1
+mexicanmafia,panchovilla,relation,1
+mfc,microsoft foundation classes,parenthetical,1
+mgbot,mgmbot,relation,1
+miasma,shai-hulud,parenthetical,1
+microcin,vicious panda,relation,1
+minzen,xxmm,parenthetical,1
+minzen,xxmm,relation,1
+mirage,playful dragon,relation,2
+mirage,threat actor gref,relation,1
+mirage,vixen panda,relation,2
+molerats,moonlight,relation,1
+monsoon,patchwork apt group,relation,1
+more_eggs jscript backdoor malware,"more_eggs jscript backdoor malware (aka terra loader, spicyomelette",relation,1
+more_eggs jscript backdoor malware,spicyomelette,parenthetical,1
+"more_eggs jscript backdoor malware (aka terra loader, spicyomelette",spicyomelette,relation,1
+"more_eggs jscript backdoor malware (aka terra loader, spicyomelette",terra loader,relation,1
+muddywater,static kitten,relation,3
+mummy spider,ta542,parenthetical,1
+mummy spider,ta542,relation,1
+mustang panda,pkplug,relation,1
+mustang panda,red delta,relation,1
+mustang panda,reddelta,relation,1
+mustang panda,stately taurus,relation,1
+mustang panda,ta416,relation,1
+mustangpanda,reddelta,relation,1
+mythic leopard,transparent tribe,relation,2
+nbot,tfc,relation,1
+ncph group,ncph studio,parenthetical,1
+nemim,pioneer,relation,1
+nemim,tapaoux,relation,1
+netfile,nettraveler,relation,1
+nettraveler,travnet,relation,1
+neverquest,vawtrak,parenthetical,1
+night dragon,night dragon (mcafee,relation,1
+nightdragon malware,trojandropper:win32.redsip.a,relation,1
+north korean threat actor,proofpoint threat research,relation,1
+oceanlotus apt32 ratsnif,ratsnif,relation,1
+oilrig,siamesekitten,relation,1
+opababil,operation ababil,relation,1
+operation buckshot yankee,pentagon operation to counter the attack,relation,1
+operation cleaver,tarh andishan,relation,1
+ouruborus,spyware snake,relation,1
+panda,wicked spider,parenthetical,1
+partialwasher,pw,relation,1
+patchwork,quilted tiger,relation,1
+patchwork apt group,quilted tiger,relation,1
+patchwork apt group,sarit,relation,1
+patchwork apt group,zinc emerson,relation,1
+pawn storm,sofacy,relation,1
+pawn storm,sofacy group,relation,1
+peapod,romcom 4.0,relation,1
+phandoor,troy,parenthetical,1
+phosphorus,ta453,relation,1
+pioneer kitten,unc757,parenthetical,2
+pirate panda,pirate panda (crowdstrike,relation,1
+pivy,poison ivy,parenthetical,1
+pkr_mtsi,tomb crypter,relation,1
+pkr_mtsi,tomb v2,relation,1
+pla military unit cover designator (mucd) 61486,pla unit 61486,relation,1
+pla unit 61398,tg-8223,relation,1
+pla unit 61486,putter panda,relation,2
+pla unit 61486,tg-6952,relation,1
+platinum,twoforone (kaspersky,relation,1
+plugx,shimrat,relation,1
+plugx,sogu,relation,1
+poisonplug,shadowpad,parenthetical,1
+poisonplug,shadowpad rat,relation,1
+ponmocup,virtumonde,relation,1
+ponmocup,vundo,relation,1
+port scanner,version 1,parenthetical,1
+powershell-based prb-backdoor,w2km_dloadr.uhaoeen,relation,1
+process monitor,procmon,relation,1
+promethium,strongpity,parenthetical,1
+promethium,strongpity,relation,2
+putter panda,unit 61486,relation,1
+quasarrat,xrat,parenthetical,1
+quedagh,sandworm apt group,relation,1
+rambo,rambo backdoor,relation,1
+rat,remote access tool,parenthetical,4
+rat,remote access trojan,parenthetical,1
+rats,remote access trojans,parenthetical,1
+rcsession,type 2,relation,1
+reaper,red eyes attack group,relation,2
+reaper,ricochet chollima,relation,2
+red delta,stately taurus,relation,1
+red eyes attack group,ricochet chollima,relation,2
+red eyes attack group,scarcruft,relation,2
+redoor,rokrat,relation,1
+remote manipulator system,rms,parenthetical,4
+ris,russian civilian and military intelligence services,relation,1
+roaming tiger,roaming tiger (eset,relation,1
+romcom,void rabisu,parenthetical,1
+russian apt group,turla,relation,1
+russian apt group commonly referred to as turla,the waterbug attack group,relation,1
+russian hackers,sednit,relation,1
+russian hackers,sofacy,relation,1
+russian hackers,sourface,relation,1
+ryuk group,wizard spider,relation,1
+ryuk ransomware group,wizard spider,relation,1
+saintbear,uac-0056,relation,1
+salmon typhoon,salmon typhoon (sodium,relation,1
+samurai panda,samurai panda (crowdstrike,relation,1
+scote,tophat,relation,1
+scramblecross,sidewalk,relation,1
+sea,syrian electronic army,parenthetical,1
+sednit,sofacy,relation,1
+sednit,sofacy group,relation,1
+shadow network,shadow network (information warfare monitor,relation,1
+shadow-earth-066,uac-0226,relation,1
+shell crew,turbine panda,relation,1
+shiotob,urlzone,relation,1
+silabrat,snappyclient,relation,1
+silent librarian,ta407,relation,1
+sixlittlemonkeys,vicious panda,relation,1
+skinny downloader,skinnyd,parenthetical,1
+sloughrat,wsf-based rat,relation,1
+slserver,sunorcal,relation,1
+snake,turla,parenthetical,1
+snake,turla,relation,2
+snake rootkit,uroburos,relation,1
+snake/turla,uroburos,relation,1
+socksshell,supper,relation,1
+sofacy,sourface,relation,1
+sorefang,sorefang malware,relation,1
+spyware snake,turla,relation,1
+stalker panda,stalker panda (raytheon blackbird technologies,relation,1
+supper,windytwist,relation,1
+ta471,uac-0056,relation,2
+tag-26,threat activity group 26,parenthetical,1
+tavdig,wipbot,relation,2
+telebots,telebots (eset,relation,1
+textshell,tomb crypter,relation,1
+textshell,tomb v2,relation,1
+tg-2889,threat group-2889,parenthetical,1
+tg-3390,threat group 3390,parenthetical,2
+tg-4127,threat group-41271,relation,1
+th-239,unc1945,relation,1
+the attacker,unc2633,relation,1
+the mask,ugly face,relation,1
+threat actor gref,vixen panda,relation,1
+tinba,tinybanker,relation,1
+tinba,zusy,relation,1
+trojan zeus,zbot,relation,1
+turla,uroburos,relation,1
+uac-0056,unc2589,relation,2
+unknown threat actor it tracks under the alias uta0178,uta0178,relation,1
+wce,windows credential editor,parenthetical,4
+wce,windows credentials editor,parenthetical,3
+wicked spider,"winnti group, blackfly, wicked panda",relation,1

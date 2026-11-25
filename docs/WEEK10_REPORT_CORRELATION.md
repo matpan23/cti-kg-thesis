@@ -44,3 +44,18 @@ Qualitative inspection (largest communities, top entities by number of reports):
   JS-sniffers, Empire/Koadic);
 - the two largest communities (3,474 and 2,563 nodes) are hubs of generic mentions ("backdoor", "malware",
   "threat actors", "attackers"), the over-extraction that v6.1 corrects. To be re-measured on v6.1.
+
+## v6.1
+
+| Method | Campaign P@1 | Campaign MRR | Campaign MAP | Actor P@1 | Actor MRR | Actor MAP |
+|---|---|---|---|---|---|---|
+| TEXT_TFIDF | .815 | .872 | .809 | .505 | .627 | .230 |
+| TEXT_BM25 | .815 | .875 | .809 | .512 | .624 | .210 |
+| NAMES_EXACT | .593 | .630 | .569 | .676 | .770 | .405 |
+| KG_CONSERVATIVE | .593 | .630 | .568 | .624 | .737 | .416 |
+| KG_PROTOCOL | .593 | .630 | .570 | .625 | .738 | .418 |
+| HYBRID_RRF | .667 | .733 | .691 | **.690** | **.792** | **.454** |
+
+The actor ground truth depends on the labelled mentions, which differ between versions (574 queries on v6.1,
+538 on v5.2), so it is not comparable across versions. Text still leads on campaigns. On v6.1 entity resolution
+gives no gain over exact names on campaigns, raises MAP on actors (.405 → .418) and lowers P@1. The hybrid is best on actors.

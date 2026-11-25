@@ -1,0 +1,14 @@
+{
+  "status": "WEEK5_FULL_CORPUS_V6_1_GROUNDING_R2_R1_FROZEN",
+  "experiment_id": "week5-v6-1-grounding-r2-full",
+  "source_run": "week5-schemafree-extraction-v6-1-full-batch",
+  "frozen_at": "2026-11-25T12:59:42",
+  "azure_calls_grounding": 0,
+  "corpus_chunks": 24570,
+  "chunks_revalidated": 24554,
+  "upstream_extraction_failures": 16,
+  "accepted_items": 310626,
+  "item_rejections": 58941,
+  "artifact_manifest": "artifact_hashes_sha256.csv",
+  "artifact_manifest_sha256": "76b90dacc9d23861a234015efc6830d2638a5ad55ca64ca51ea242ffbd8e7e37"
+}

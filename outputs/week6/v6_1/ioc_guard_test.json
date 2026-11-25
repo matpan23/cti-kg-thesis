@@ -1,0 +1,57 @@
+{
+ "unit_failures": 0,
+ "ioc_mentions": 57152,
+ "systems": {
+  "ALIAS_TEXT": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "EMB": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "EMB_GRAPH": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "EMB_GRAPH_T": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "EXACT": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "FULL_LLM": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "GRAPHRAG_EXACT": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "GRAPHRAG_FUZZY": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "GRAPHRAG_SPACY": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  },
+  "STRING": {
+   "split_same_id": 0,
+   "merged_different_ids": 0,
+   "ioc_with_name": 0
+  }
+ },
+ "failures": []
+}

@@ -1,0 +1,35 @@
+{
+ "tag": "v6_1",
+ "policy": "conservative",
+ "cluster_config": "ALIAS_TEXT",
+ "mentions": 231058,
+ "canonical_entities": 114521,
+ "kinds": {
+  "OTHER": 60725,
+  "IOC_DOMAIN": 20636,
+  "IOC_HASH": 10856,
+  "MALWARE": 10526,
+  "IOC_IPV4": 4483,
+  "ACTOR": 4406,
+  "IOC_URL": 1743,
+  "CAMPAIGN": 905,
+  "IOC_CVE": 241
+ },
+ "multi_report_entities": 9441,
+ "name_groups": 77796,
+ "identity_edges": {
+  "DISTINCT_FROM": 51338,
+  "SAME_AS": 1567,
+  "POSSIBLY_SAME_AS": 432
+ },
+ "observed_relations": 44466,
+ "assertions_aggregated": 47971,
+ "cross_report_relations": 263,
+ "assertions_not_aggregated": {
+  "same_canonical_entity (e.g. alias statements)": 2542
+ },
+ "unmapped_predicates": {
+  "distinct": 0,
+  "assertions": 0
+ }
+}

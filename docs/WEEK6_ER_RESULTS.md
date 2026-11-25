@@ -4,6 +4,9 @@ TEST (157 reference clusters, 1,822 labelled mentions); tau chosen on DEV.
 
 | Config | tau | B³ P | B³ R | B³ F1 | CEAF-e F1 | false-merge | cross-alias R |
 |---|---|---|---|---|---|---|---|
+| GraphRAG Exact (per label) | – | 1.000 | .420 | .591 | .451 | 0 | 0 |
+| GraphRAG Fuzzy (WRatio ≥ .8) | .80 | .170 | .726 | .276 | .227 | .953 | .607 |
+| GraphRAG SpaCy (lg, cos ≥ .8) | .80 | .944 | .431 | .592 | .452 | .271 | .062 |
 | EXACT | – | 1.000 | .498 | .665 | .585 | 0 | 0 |
 | STRING | – | .999 | .503 | .669 | .591 | .0003 | .004 |
 | ALIAS_TEXT | – | .941 | .583 | .720 | .620 | .220 | .169 |
@@ -34,4 +37,45 @@ Decision for layer 3 (design, consistent with architecture): SAME_AS only from s
 aliases; LLM-confirmed pairs become POSSIBLY_SAME_AS; embedding similarity only generates candidates and never
 merges on its own. The protocol-selected config (EMB) is still reported as the official A3 result.
 
-Pending: Neo4j GraphRAG resolver baselines (`src/week6_er_baseline_graphrag_resolvers.py`, run on Windows).
+GraphRAG resolvers reproduced offline (neo4j-graphrag 1.24.0 similarity functions and _consolidate_sets, per-label all-pairs, default threshold 0.8): `src/week6_er_baseline_graphrag_resolvers.py`; scored with `src/week6_er_score_split.py`.
+
+## Gate 5 (spec §5) — NOT PASSED
+
+TEST cross-report linking (95 multi-report reference clusters): strict = cluster fully linked; soft = share of
+cross-report mention pairs merged.
+
+| System | strict | soft | false-merge |
+|---|---|---|---|
+| GraphRAG Exact | 23 (.242) | .211 | 0 |
+| GraphRAG Fuzzy | 37 (.390) | .673 | .953 |
+| GraphRAG SpaCy | 23 (.242) | .259 | .271 |
+| EXACT | 40 (.421) | .239 | 0 |
+| STRING | 40 (.421) | .242 | .0003 |
+| FULL_LLM | 42 (.442) | .379 | .215 |
+
+The cascade beats the Neo4j resolver clearly. Over EXACT it gains +2/95 strict (not appreciable) and +14 points soft.
+The false-merge condition (≤ STRING) fails on TEST, mostly because of vendor-attribution aliases asserted in
+the text. Plan (week 8): do not rewrite the resolver; the reframing of the contribution is decided with the engineer.
+
+# v6.1 (main result; full-corpus Batch re-extraction, same DEV/TEST split, thresholds recalibrated on DEV)
+
+Mentions 231,058 (57,152 IoC); labelled 9,868 in 338 reference clusters (v5.2: 4,564 / 321). v6.1 extracts minimal
+spans, so more surfaces equal an alias. Candidates: 18,948 nodes, 195,820 pairs. Text aliases: 657 pairs.
+LLM adjudication: 2,500 band pairs → 464 SAME / 947 DIFFERENT / 1,089 UNSURE. IoC guard: 0 violations (57,152 IoC mentions).
+
+| Config | tau | B³ P | B³ R | B³ F1 | CEAF-e F1 | false-merge | cross-alias R | cross-report strict | soft |
+|---|---|---|---|---|---|---|---|---|---|
+| GraphRAG Exact | – | 1.000 | .470 | .640 | .434 | 0 | 0 | 24/103 | .237 |
+| GraphRAG Fuzzy | .80 | .189 | .651 | .293 | .252 | .935 | .485 | 30/103 | .596 |
+| GraphRAG SpaCy | .80 | .956 | .481 | .640 | .443 | .168 | .054 | 24/103 | .277 |
+| EXACT | – | 1.000 | .533 | .696 | .575 | 0 | 0 | 44/103 | .258 |
+| STRING | – | 1.000 | .537 | .698 | .583 | 0 | .002 | 44/103 | .260 |
+| ALIAS_TEXT | – | .953 | .595 | .732 | .622 | .159 | .101 | 49/103 | .333 |
+| EMB | .86 | .951 | .599 | .735 | .628 | .160 | .102 | 51/103 | .334 |
+| EMB_GRAPH | .90 | .949 | .602 | .736 | .634 | .157 | .116 | 51/103 | .344 |
+| EMB_GRAPH_T | .90 | .949 | .602 | .736 | .634 | .157 | .116 | 51/103 | .344 |
+| FULL_LLM | .94 | .951 | .602 | .737 | .635 | .157 | .116 | 51/103 | .344 |
+
+With v6.1 the DEV cap is feasible at every stage. Gate 5: still NOT PASSED (false merge > STRING). Over EXACT the gain is
++7/103 fully linked clusters (v5.2: +2/95). Layer 3 v6.1: 114,521 canonical entities (conservative), 44,466 observed
+relations, 263 supported by more than one report (v5.2: 37).

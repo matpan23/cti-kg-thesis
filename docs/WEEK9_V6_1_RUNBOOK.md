@@ -13,7 +13,7 @@ All commands from the repo root, `.venv` active. [W] = Windows (network/spaCy/Ne
 ## B. Second Neo4j instance (v6.1), same image as v5.2
 6. [W] `docker run -d --name neo4j-v61 -p 7475:7474 -p 7688:7687 -e NEO4J_AUTH=neo4j/<same password> -v neo4j_v61_data:/data neo4j:2026.07.1`
 7. [W] add to `.env`: `NEO4J_URI_V61=bolt://localhost:7688`
-8. [W] `python src/week3_evidence_graph_loader.py --config configs/week3_evidence_graph_v6_1.yaml`
+8. [W] `python src/week9_evidence_graph_loader_nulsafe.py --config configs/week3_evidence_graph_v6_1.yaml` (frozen loader; maps U+2400 back to NUL written by the Python 3.10 grounding wrapper)
 
 ## C. Entity resolution v6.1 (same DEV/TEST split: it depends only on the reference cluster id)
 9.  [C] `python src/week6_er_build_mentions.py --source outputs/week5/extraction_v6/full/grounding_r2 --tag v6_1`
