@@ -24,3 +24,23 @@ Reading:
   similarity can (shared vocabulary, sectors, topics). 3 queries have no entity features at all.
 - Entity resolution helps entity-based ranking (P@1 .556 → .593 on campaigns; MAP .345 → .360 on actors).
 - The hybrid gives the best actor-level correlation and sits between text and entities on campaigns.
+
+## Leiden communities (v5.2, protocol layer 3) — `src/week10_communities.py`
+
+Graph: 40,398 canonical ACTOR/MALWARE/CAMPAIGN/IoC entities; 261,945 edges (OBSERVED_RELATION + same-chunk
+co-occurrence, chunks with ≤ 30 entities). Leiden RBConfiguration, resolution 1.0, seed 42.
+
+- 1,590 communities (529 with ≥ 5 nodes); modularity 0.898.
+- Reference actor cohesion 0.938. Purity of communities holding ≥ 2 reference actors is 0.372, so communities
+  group related actors (ecosystems), not single actors.
+- Campaign folders whose reports share the same dominant community: 12/24.
+
+Qualitative inspection (largest communities, top entities by number of reports):
+- recognisable ecosystems: North Korea (Lazarus, Andariel, DarkSeoul, WannaCry); Russia (APT28/Sofacy/Fancy Bear,
+  APT29/MiniDuke/CosmicDuke); China (Winnti, ShadowPad, APT17, LEAD); Iran (Charming Kitten, APT33, APT34, Shamoon);
+  cybercrime (TrickBot, Dridex, TA505, Emotet, Evil Corp); commodity RATs (njRAT, DarkComet, AsyncRAT, Remcos);
+  Ukraine-focused (Gamaredon/Armageddon);
+- mid-size communities are single campaigns or families (Ghost Dragon/Gh0st RAT/VOHO, APT-C-09/Donot, APT37 NarwhalRAT,
+  JS-sniffers, Empire/Koadic);
+- the two largest communities (3,474 and 2,563 nodes) are hubs of generic mentions ("backdoor", "malware",
+  "threat actors", "attackers"), the over-extraction that v6.1 corrects. To be re-measured on v6.1.

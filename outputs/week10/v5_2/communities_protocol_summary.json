@@ -1,0 +1,40 @@
+{
+ "tag": "v5_2",
+ "policy": "protocol",
+ "nodes": 40398,
+ "edges": 261945,
+ "communities": 1590,
+ "communities_size_ge_5": 529,
+ "largest": [
+  [
+   "C00000",
+   3474
+  ],
+  [
+   "C00001",
+   2563
+  ],
+  [
+   "C00002",
+   1503
+  ],
+  [
+   "C00003",
+   1416
+  ],
+  [
+   "C00004",
+   1150
+  ]
+ ],
+ "modularity": 0.8984,
+ "reference_actor_cohesion": 0.9375,
+ "reference_actor_purity_multi": 0.3716,
+ "reference_actors_seen": 309,
+ "campaign_folders_same_dominant_community": "12/24",
+ "params": {
+  "max_chunk_entities": 30,
+  "resolution": 1.0,
+  "seed": 42
+ }
+}
