@@ -1,0 +1,35 @@
+{
+ "S1_score_same": {
+  "SAME": 5,
+  "DIFFERENT": 35,
+  "UNSURE": 0,
+  "same_rate": 0.125,
+  "wilson95": [
+   0.0546,
+   0.2611
+  ],
+  "same_rate_unsure_as_different": 0.125
+ },
+ "S2_llm_same": {
+  "SAME": 12,
+  "DIFFERENT": 14,
+  "UNSURE": 4,
+  "same_rate": 0.4615,
+  "wilson95": [
+   0.2876,
+   0.6454
+  ],
+  "same_rate_unsure_as_different": 0.4
+ },
+ "S3_llm_different": {
+  "SAME": 0,
+  "DIFFERENT": 30,
+  "UNSURE": 0,
+  "same_rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.1135
+  ],
+  "same_rate_unsure_as_different": 0.0
+ }
+}
