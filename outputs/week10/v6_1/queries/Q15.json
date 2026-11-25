@@ -1,0 +1,117 @@
+{
+ "id": "Q15",
+ "cat": "non_merge",
+ "q": "Quali nomi simili ad APT28/APT29 sono stati tenuti separati, e da quale regola?",
+ "p": {
+  "names": [
+   "apt28",
+   "apt29",
+   "apt-28"
+  ]
+ },
+ "cypher": "MATCH (g:NameGroup {layer3:$l})-[d:DISTINCT_FROM]-(h:NameGroup) WHERE g.name_key IN $names\n  RETURN g.name_key AS name, h.name_key AS kept_distinct_from, d.stage AS rule ORDER BY name, kept_distinct_from LIMIT 20",
+ "ms": 3,
+ "n_rows": 20,
+ "rows": [
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "advanced persistent threat 29 (apt 29",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "advanced persistent threat’ (apt) actor",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt 29",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt 29, cozy bear, the dukes",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt-32",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt2",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt27 group",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt28/2",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt29 (aka the dukes, cozy bear and cozy duke",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt29 (cozy bear",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "apt29 (cozy bear/the dukes",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "cybermercs",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "earth koshchei",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "fancybear",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "forest blizzard",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "german and french campaign members",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "hades group",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "morpho",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "nation-state apt groups",
+   "rule": "guard"
+  },
+  {
+   "name": "apt-28",
+   "kept_distinct_from": "operation pawnstorm",
+   "rule": "guard"
+  }
+ ]
+}

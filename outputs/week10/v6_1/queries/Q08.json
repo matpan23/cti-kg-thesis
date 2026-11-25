@@ -1,0 +1,12 @@
+{
+ "id": "Q08",
+ "cat": "modality",
+ "q": "Quali relazioni su Winnti sono espresse con incertezza (hedged)?",
+ "p": {
+  "name": "winnti"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (c)-[r:OBSERVED_RELATION {layer3:$l}]-(t:CanonicalEntity) WHERE r.n_hedged > 0\n  RETURN startNode(r).name AS subject, r.predicate AS predicate, endNode(r).name AS object, r.n_hedged AS hedged, r.n_assertions AS assertions, r.assertion_ids[..2] AS aids\n  ORDER BY hedged DESC LIMIT 15",
+ "ms": 61,
+ "n_rows": 0,
+ "rows": []
+}

@@ -26,9 +26,25 @@ from week5_evaluation_harness_v2 import lexical_norm
 def l1_id(er_mid):  # <chunk>::E1 -> <chunk>::ENTITY::E1
     chunk, local = er_mid.rsplit("::", 1); return f"{chunk}::ENTITY::{local}"
 
-def date_key(d):  # MM/DD/YYYY -> YYYY-MM-DD ('' if unknown)
+FILE_EXT = {"exe", "dll", "sys", "bat", "cmd", "ps1", "psm1", "vbs", "vbe", "js", "jse", "wsf", "hta", "jar", "scr", "lnk", "msi",
+            "doc", "docx", "docm", "xls", "xlsx", "xlsm", "ppt", "pptx", "rtf", "pdf", "txt", "log", "ini", "cfg", "conf", "dat",
+            "bin", "tmp", "zip", "rar", "7z", "gz", "tar", "iso", "img", "py", "sh", "elf", "so", "ocx", "cpl", "drv", "xml", "json",
+            "html", "htm", "php", "asp", "aspx", "jsp", "db", "sqlite", "pdb", "inf", "reg", "dmp", "pf", "evtx", "lock", "pem", "key", "crt"}
+
+def not_a_domain(norm):
+    """The week-6 IoC pattern accepts any name.ext and strips spaces before matching, so file names (cmd.exe,
+    kernel32.dll) and phrases ("u.s. government") were typed DOMAIN. Their ER is unaffected (exact identity, as
+    EXACT); in layer 3 they are re-typed FILE_NAME when the last label is a file extension or the surface has a space."""
+    n = norm.strip()
+    return " " in n or n.rsplit(".", 1)[-1] in FILE_EXT
+
+def date_key(d):  # MM/DD/YYYY (APTnotes) or YYYY-MM-DD (CyberMonitor, recent reports) -> YYYY-MM-DD ('' if unknown)
+    d = (d or "").strip()
     p = d.split("/")
-    return f"{p[2]}-{p[0].zfill(2)}-{p[1].zfill(2)}" if len(p) == 3 and len(p[2]) == 4 else ""
+    if len(p) == 3 and len(p[2]) == 4: return f"{p[2]}-{p[0].zfill(2)}-{p[1].zfill(2)}"
+    p = d.split("-")
+    if len(p) == 3 and len(p[0]) == 4 and p[0].isdigit(): return f"{p[0]}-{p[1].zfill(2)}-{p[2].zfill(2)}"
+    return ""
 
 def main():
     ap = argparse.ArgumentParser()
@@ -48,7 +64,9 @@ def main():
     canon, cid_of = [], {}
     for k, ms in members.items():
         cid = f"CE::{a.tag}::{k}"; cid_of[k] = cid
-        if k.startswith("IOC::"): kind = "IOC_" + ms[0]["ioc_kind"]
+        if k.startswith("IOC::"):
+            kind = "IOC_" + ms[0]["ioc_kind"]
+            if kind == "IOC_DOMAIN" and not_a_domain(ms[0]["norm"]): kind = "FILE_NAME"
         else:
             fam = Counter(family_of(m["semantic_type"]) for m in ms).most_common(1)[0][0]
             kind = fam
@@ -114,7 +132,7 @@ def main():
           "report_ids": "|".join(sorted(e["reports"])), "assertion_ids": "|".join(e["ids"])} for e in agg.values()]
     write_csv(out / "observed_relations.csv", R, list(R[0]))
     summ = {"tag": a.tag, "policy": a.policy, "cluster_config": cfg, "mentions": len(M), "canonical_entities": len(canon),
-            "kinds": dict(Counter(c["kind"] for c in canon).most_common()), "multi_report_entities": sum(c["n_reports"] > 1 for c in canon),
+            "kinds": dict(Counter(c["kind"] for c in canon).most_common()), "domain_retyped_file_name": sum(c["kind"] == "FILE_NAME" for c in canon), "multi_report_entities": sum(c["n_reports"] > 1 for c in canon),
             "name_groups": len(ng), "identity_edges": dict(Counter(e["type"] for e in E)),
             "observed_relations": len(R), "assertions_aggregated": sum(r["n_assertions"] for r in R),
             "cross_report_relations": sum(r["n_reports"] > 1 for r in R),

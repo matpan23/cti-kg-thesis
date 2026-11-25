@@ -1,0 +1,219 @@
+{
+ "id": "Q20",
+ "cat": "multi_hop_cross_report",
+ "q": "Come sono collegati APT28 e APT29 nel grafo (percorso più breve tra relazioni osservate)?",
+ "p": {
+  "a": "apt28",
+  "b": "apt29"
+ },
+ "cypher": "MATCH (x:CanonicalEntity {layer3:$l}) WHERE $a IN x.aliases MATCH (y:CanonicalEntity {layer3:$l}) WHERE $b IN y.aliases\n  MATCH p = allShortestPaths((x)-[:OBSERVED_RELATION*..4]-(y))\n  WITH p LIMIT 5\n  RETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | r.predicate] AS predicates,\n         [r IN relationships(p) | r.report_ids[0]] AS reports, [r IN relationships(p) | r.assertion_ids[0]] AS aids",
+ "ms": 8,
+ "n_rows": 5,
+ "rows": [
+  {
+   "path": [
+    "APT28",
+    "Ministry of Defense",
+    "CozyDuke"
+   ],
+   "predicates": [
+    "work for",
+    "targets"
+   ],
+   "reports": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f",
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+   ],
+   "aids": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00341::ENTITY_RELATION::R3",
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00341::ENTITY_RELATION::R3",
+     "s": "APT28",
+     "p": "targets officials working for",
+     "o": "Ministry of Defense",
+     "ev": "and the Ministry of Defense. \nAPT28 has demonstrated interest in Eastern European governments and security \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    },
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R1",
+     "s": "Cozy Bear",
+     "p": "targets",
+     "o": "Ministry of Defense",
+     "ev": "accounts of nine individuals in the Ministry of Defense, Ministry of \nForeign Affairs, and the Labour Party. The acts were attributed to \nCozy Bear, whose targets included the Norwegian Radiation \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "path": [
+    "APT28",
+    "JAR-16-20296",
+    "CozyDuke"
+   ],
+   "predicates": [
+    "discuss in",
+    "discuss in"
+   ],
+   "reports": [
+    "AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661",
+    "AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661"
+   ],
+   "aids": [
+    "AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661::chunk-00004::ENTITY_RELATION::R4",
+    "AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661::chunk-00004::ENTITY_RELATION::R5"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661::chunk-00004::ENTITY_RELATION::R4",
+     "s": "APT28",
+     "p": "is discussed in",
+     "o": "JAR-16-20296",
+     "ev": "and private sector entities. JAR-16-20296 remains a useful resource for understanding APT28 \nand APT29 use of the cyber kill chain and exploit targets. Additionally, JAR-16-20296 discusses \n",
+     "pub": "US-CERT",
+     "date": "02/10/2017",
+     "rid": "AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661"
+    },
+    {
+     "assertion_id": "AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661::chunk-00004::ENTITY_RELATION::R5",
+     "s": "APT29",
+     "p": "is discussed in",
+     "o": "JAR-16-20296",
+     "ev": "and private sector entities. JAR-16-20296 remains a useful resource for understanding APT28 \nand APT29 use of the cyber kill chain and exploit targets. Additionally, JAR-16-20296 discusses \n",
+     "pub": "US-CERT",
+     "date": "02/10/2017",
+     "rid": "AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661"
+    }
+   ]
+  },
+  {
+   "path": [
+    "APT28",
+    "FANCY BEAR",
+    "CozyDuke"
+   ],
+   "predicates": [
+    "alias_of",
+    "implicate"
+   ],
+   "reports": [
+    "AN:3bda90269f9a49360befe7f9a00f832c57af89c2",
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+   ],
+   "aids": [
+    "AN:3bda90269f9a49360befe7f9a00f832c57af89c2::chunk-00002::ENTITY_RELATION::R1",
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00057::ENTITY_RELATION::R6"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:3bda90269f9a49360befe7f9a00f832c57af89c2::chunk-00002::ENTITY_RELATION::R1",
+     "s": "Russian hackers",
+     "p": "is also known as",
+     "o": "Sofacy",
+     "ev": "Sofacy, Sednit, Sourface, APT-28, and a host of other \nnames are all used to describe this particularly prolific \nand superbly talented group of Russian hackers, which \n",
+     "pub": "root9b",
+     "date": "05/10/2015",
+     "rid": "AN:3bda90269f9a49360befe7f9a00f832c57af89c2"
+    },
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00057::ENTITY_RELATION::R6",
+     "s": "Cozy Bear",
+     "p": "was implicated alongside",
+     "o": "Sofacy",
+     "ev": "In June 2016, Cozy Bear was implicated alongside the hacker group \nSofacy, APT 28, Fancy Bear, Sednit had only been there a few weeks. \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "path": [
+    "APT28",
+    "FANCY BEAR",
+    "CozyDuke"
+   ],
+   "predicates": [
+    "alias_of",
+    "implicate"
+   ],
+   "reports": [
+    "AN:fb15f1de386ed3102956ff732b50c35ef56548b5",
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+   ],
+   "aids": [
+    "AN:fb15f1de386ed3102956ff732b50c35ef56548b5::chunk-00001::ENTITY_RELATION::R1",
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00057::ENTITY_RELATION::R6"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:fb15f1de386ed3102956ff732b50c35ef56548b5::chunk-00001::ENTITY_RELATION::R1",
+     "s": "Sofacy group",
+     "p": "is also known as",
+     "o": "APT28",
+     "ev": "The Sofacy group, also known as APT28, Pawn Storm, Fancy Bear, and Sednit, continues to add to the variety of\n",
+     "pub": "Palo Alto",
+     "date": "09/26/2016",
+     "rid": "AN:fb15f1de386ed3102956ff732b50c35ef56548b5"
+    },
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00057::ENTITY_RELATION::R6",
+     "s": "Cozy Bear",
+     "p": "was implicated alongside",
+     "o": "Sofacy",
+     "ev": "In June 2016, Cozy Bear was implicated alongside the hacker group \nSofacy, APT 28, Fancy Bear, Sednit had only been there a few weeks. \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "path": [
+    "APT28",
+    "FANCY BEAR",
+    "CozyDuke"
+   ],
+   "predicates": [
+    "employs",
+    "implicate"
+   ],
+   "reports": [
+    "AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42",
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+   ],
+   "aids": [
+    "AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42::chunk-00001::ENTITY_RELATION::R1",
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00057::ENTITY_RELATION::R6"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42::chunk-00001::ENTITY_RELATION::R1",
+     "s": "APT28",
+     "p": "routinely use to host infrastructure",
+     "o": "Sofacy",
+     "ev": "While investigating some of the smaller name servers that APT28/Sofacy routinely use to host their infrastructure, Cylance discovered another prolonged campaign that appeared to\n",
+     "pub": "Cylance",
+     "date": "02/27/2017",
+     "rid": "AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42"
+    },
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00057::ENTITY_RELATION::R6",
+     "s": "Cozy Bear",
+     "p": "was implicated alongside",
+     "o": "Sofacy",
+     "ev": "In June 2016, Cozy Bear was implicated alongside the hacker group \nSofacy, APT 28, Fancy Bear, Sednit had only been there a few weeks. \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "Q09",
+ "cat": "aggregation",
+ "q": "Quali attori sono citati dal maggior numero di report ed editori?",
+ "p": {},
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l, kind:'ACTOR'}) WHERE c.n_reports >= 15\n  MATCH (rep:Report)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(m:EntityMention)-[:RESOLVES_TO]->(c)\n  RETURN c.name AS actor, count(DISTINCT rep) AS reports, count(DISTINCT rep.publisher_raw) AS publishers ORDER BY publishers DESC, reports DESC LIMIT 10",
+ "ms": 24,
+ "n_rows": 10,
+ "rows": [
+  {
+   "actor": "threat actor",
+   "reports": 89,
+   "publishers": 69
+  },
+  {
+   "actor": "attackers",
+   "reports": 59,
+   "publishers": 46
+  },
+  {
+   "actor": "APT28",
+   "reports": 45,
+   "publishers": 41
+  },
+  {
+   "actor": "Lazarus Group",
+   "reports": 49,
+   "publishers": 40
+  },
+  {
+   "actor": "Mustang Panda",
+   "reports": 48,
+   "publishers": 39
+  },
+  {
+   "actor": "Winnti",
+   "reports": 45,
+   "publishers": 36
+  },
+  {
+   "actor": "Lazarus",
+   "reports": 47,
+   "publishers": 35
+  },
+  {
+   "actor": "Emissary Panda",
+   "reports": 36,
+   "publishers": 33
+  },
+  {
+   "actor": "attacker",
+   "reports": 36,
+   "publishers": 30
+  },
+  {
+   "actor": "APT10",
+   "reports": 30,
+   "publishers": 27
+  }
+ ]
+}

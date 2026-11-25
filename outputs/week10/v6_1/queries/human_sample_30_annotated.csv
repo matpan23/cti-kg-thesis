@@ -1,0 +1,91 @@
+﻿item,query,claim,evidence,human_verdict,note
+H01,Q05,Microsoft Office Equation Editor vulnerabilities --includes--> CVE-2017-11882,"[hop/evidence 1] report=CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd publisher=Nao-Sec date=2021-01-04: the Microsoft Office Equation Editor vulnerabilities (CVE-2017-11882, CVE-2018-0798, CVE-
+",,
+H02,Q02,"{""name"": ""plugx"", ""decision"": ""DISTINCT_FROM"", ""other"": ""backdoor.plugx.100"", ""stage"": ""guard"", ""score"": 1.0}",,CORRECT,
+H03,Q13,APT28 --uses--> Zebrocy,"[hop/evidence 1] report=CM:962b31ff9078b4fee4cc8c01a10526e988094227::chunk-00005::ENTITY_RELATION::R1 publisher=360 date=2019-01-09: APT28组织在下半年继续使用其Zebrocy恶意载荷对全球范围的政府、军队、外交领域的目标人员和机构实施网
+间谍活动。
+Zebrocy是APT28专用的攻击工具集，主要目的是用作侦察(收集上传系统信息和截屏)和部署下一阶段的攻击载荷
+",CORRECT,
+H04,Q11,APT28 --alias_of--> FANCY BEAR,"[hop/evidence 1] report=AN:fb15f1de386ed3102956ff732b50c35ef56548b5 publisher=Palo Alto date=09/26/2016: The Sofacy group, also known as APT28, Pawn Storm, Fancy Bear, and Sednit, continues to add to the variety of
+
+[hop/evidence 2] report=CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4 publisher=SWISSCOM date=2019-03-07: •	 the usage of a zero-day exploit as seen with Sofacy, also known as APT28, Pawn Storm  
+or FancyBear. This is probably a champion among all when it comes to the number of 
+",CORRECT,
+H05,Q20,APT28 --employs--> -> FANCY BEAR --implicate--> -> CozyDuke,"[hop/evidence 1] report=AN:0b30c4bd931d88806fcbd98cb740e5b111fc8f42 publisher=Cylance date=02/27/2017: While investigating some of the smaller name servers that APT28/Sofacy routinely use to host their infrastructure, Cylance discovered another prolonged campaign that appeared to
+
+[hop/evidence 2] report=AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f publisher=ThaiCERT date=06/19/2019: In June 2016, Cozy Bear was implicated alongside the hacker group 
+Sofacy, APT 28, Fancy Bear, Sednit had only been there a few weeks. 
+",CORRECT,
+H06,Q04,APT28 --exploits--> Adobe Flash,"[hop/evidence 1] report=AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b publisher=NATO date=08/03/2015: vulnerabilities. For example, in early 2015, APT28 likely exploited two zero-day vul­
+nerabilities in Adobe Flash and Microsoft Windows in an attack against a govern­
+",CORRECT,
+H07,Q15,"{""name"": ""apt-28"", ""kept_distinct_from"": ""apt29 (aka the dukes, cozy bear and cozy duke"", ""rule"": ""guard""}",,CORRECT,
+H08,Q04,APT28 --alias_of--> Pawn Storm,"[hop/evidence 1] report=CM:52f8d3331dd82e32b66f8f430f651af346f22fd0 publisher=Trend Micro date=2024-01-31: Pawn Storm (also known as APT28 and Forest Blizzard) is an advanced
+
+[hop/evidence 2] report=CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5 publisher=RSA date=2016-07-21: * APT28 aka Pawn Storm, Sednit, Sofacy, Fancy Bear, Strontium 
+",CORRECT,
+H09,Q15,"{""name"": ""apt-28"", ""kept_distinct_from"": ""advanced persistent threat 29 (apt 29"", ""rule"": ""guard""}",,CORRECT,
+H10,Q18,Gentlemen --affiliate of--> LockBit --used_for--> CVE-2019-11510,"[hop/evidence 1] report=PZ:173f8365-909f-4d2c-9601-9c9c2f689626 publisher=www.welivesecurity.com date=2026-06-20: Gentlemen profile
+
+Gentlemen emerged in late 2025 as a RaaS operation and quickly grew into one of the most active ransomware gangs observed in Q1 2026. The gang offers a generous 90% share to affiliates. Group-IB disclosed that Gentlemen was founded by hastalamuerte, a disgruntled former Qilin affiliate. PRODAFT tweeted on October 17th, 2025 that Gentlemen operators were previously affiliates of Qilin, Embargo, LockBit, Medusa, and BlackLock. On June 10th, 2026 Brian Krebs shared evidence of hastalamuerte’s true identity.
+
+[hop/evidence 2] report=CM:30d80fc2ff785b0dffdd99d24cec6b35e6555674 publisher=KELA date=2020-11-18: attacked by LockBit using exploit code for a Pulse Secure vulnerability
+(CVE-2019-11510). The clue stems from the fact that the company’s IP address was
+",CORRECT,
+H11,Q17,"{""indicator"": ""bit.ly"", ""kind"": ""IOC_DOMAIN"", ""publishers"": [""Morphisec"", ""Palo Alto Networks, Clearsky"", ""BlueCoat"", ""MalwareBytes"", ""ThaiCERT"", ""Citizen Lab""], ""reports"": 6, ""actors"": [""Red October"", ""APT28"", ""MuddyWater"", ""toolsets"", ""LazyScripter"", ""APT groups""]}",,INCORRECT,
+H12,Q11,Mustang Panda --uses--> Poison Ivy,"[hop/evidence 1] report=CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be publisher=CrowdStrike date=2018-06-15: malware like Poison Ivy or PlugX.
+Recently, Falcon Intelligence observed new activity from MUSTANG PANDA, using a
+
+[hop/evidence 2] report=CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b publisher=ESET date=2022-03-23: Mustang Panda’s campaigns frequently use custom loaders for shared malware including Cobalt Strike, Poison Ivy, and Korplug (also
+",CORRECT,
+H13,Q04,APT28 --alias_of--> FANCY BEAR,"[hop/evidence 1] report=AN:fb15f1de386ed3102956ff732b50c35ef56548b5 publisher=Palo Alto date=09/26/2016: The Sofacy group, also known as APT28, Pawn Storm, Fancy Bear, and Sednit, continues to add to the variety of
+
+[hop/evidence 2] report=CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4 publisher=SWISSCOM date=2019-03-07: •	 the usage of a zero-day exploit as seen with Sofacy, also known as APT28, Pawn Storm  
+or FancyBear. This is probably a champion among all when it comes to the number of 
+",CORRECT,
+H14,Q13,APT28 --is used in attacks by--> CORESHELL,"[hop/evidence 1] report=AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00090::ENTITY_RELATION::R3 publisher=ICIT date=02/08/2016: and OnionDuke. The platform also contains the CORESHELL and CHOPSTICK modules made 
+popular in the Russian state-sponsored APT28 attacks. CORESHELL is a second stage backdoor 
+",INCORRECT,
+H15,Q09,"{""actor"": ""Mustang Panda"", ""reports"": 48, ""publishers"": 39}",,CORRECT,
+H16,Q02,"{""name"": ""remote access trojan plugx"", ""decision"": ""DISTINCT_FROM"", ""other"": ""backdoor backdoor.plugx.28"", ""stage"": ""guard"", ""score"": 1.0}",,CORRECT,
+H17,Q02,"{""name"": ""remote access trojan plugx"", ""decision"": ""DISTINCT_FROM"", ""other"": ""backdoor :win32/plugx .a"", ""stage"": ""guard"", ""score"": 1.0}",,CORRECT,
+H18,Q18,CopyKittens --uses--> Cobalt Strike --exploits_2--> CVE-2017-0199,"[hop/evidence 1] report=CM:05208f1ec08dcce22f2e0a99eaa27310a108d869 publisher=Clearsky, Trend Micro date=2017-07-27: CopyKittens use the free 21-day trial version of Cobalt Strike. Thus, malicious communication generated by 
+
+[hop/evidence 2] report=CM:d0b189531bfd952480d2453dc52fae166f5e2d38 publisher=360 date=2019-02-14: The malicious payload, which got delivered through CVE-2017-0199 exploit, was completely
+generated by using the popular standard attack framework Cobalt Strike. Kaspersky came up
+",CORRECT,
+H19,Q05,ADVOCATE.docx --exploits--> CVE-2017-11882,"[hop/evidence 1] report=CM:8fc0ccc71a8dc6fec2584ed73ffe8fbef5b43e74 publisher=WeiXin date=2020-01-01: ADVOCATE.docx 利⽤远程模板注⼊技术加载含有漏洞的CVE-2017-11882漏洞RTF⽂档，使⽤的
+",CORRECT,
+H20,Q05,Microsoft Equation Editor --includes--> CVE-2017-11882,"[hop/evidence 1] report=CM:969ec8174de828cf9016983138f6b929d2e2b9bd publisher=MalwareBytes date=2020-04-07: related to Microsoft Equation Editor. (CVE-2017-11882, 
+",INCORRECT,
+H21,Q11,Dragonfly --targets--> energy sector,"[hop/evidence 1] report=AN:50b165c213697facb2410591c3ddf772b95fc805 publisher=Netresec date=10/27/2014: ""Energetic Bear"" and ""Crouching Yeti"". Dragonfly is an APT hacker group, who have been reported to
+specifically target organizations in the energy sector as well as companies in other ICS sectors such as
+
+[hop/evidence 2] report=CM:cbcdc4cb1305cfea35df9364e347f2989cc435c9 publisher=Treadstone 71 date=2017-09-06: The Dragonfly group has used at least three infection behaviors against targets in the energy sector. The initial behavior 
+",CORRECT,
+H22,Q14,Description section of its header --signed_with--> TINYP binary (stated as NEGATED in the text),"[hop/evidence 1] report=AN:06c63b54de2848bff9557bc9c49bf75906273fb2 publisher=RSA date=11/30/2017: 3.	The TINYP binary has no value in the Description section of its header.
+4.	The TINYP binary is not signed.
+",CORRECT,
+H23,Q18,Earth Lusca --deploys--> Cobalt Strike --exploits_2--> CVE-2017-0199,"[hop/evidence 1] report=CM:870bca331eac48550c2b19d5e931cf673abe8d9b publisher=Trend Micro date=2022-01-17: Once Earth Lusca successfully exploits and controls the server, the group will start to install Cobalt Strike 
+and perform post-exploitation routines to expand their attack surface. 
+
+[hop/evidence 2] report=CM:d0b189531bfd952480d2453dc52fae166f5e2d38 publisher=360 date=2019-02-14: The malicious payload, which got delivered through CVE-2017-0199 exploit, was completely
+generated by using the popular standard attack framework Cobalt Strike. Kaspersky came up
+",CORRECT,
+H24,Q13,APT28 --is used by--> Zebrocy,"[hop/evidence 1] report=CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54::chunk-00002::ENTITY_RELATION::R4 publisher=Quointelligence date=2020-09-22: Zebrocy is a malware used by APT28 (also known as Sofacy), which was reported by
+",INCORRECT,
+H25,Q05,Equation Editor application --exploits--> CVE-2017-11882,"[hop/evidence 1] report=CM:5f8c3de2c2e101c15d9c8fd9c86ca4cfcaeba07b publisher=CISCO date=2022-05-11: vulnerabilities. Once the victim opens the maldoc, the Equation Editor application is
+automatically launched to run the embedded objects containing the shellcode to exploit
+known vulnerabilities described by CVE-2017-11882, CVE-2018-0798 and CVE-2018-
+",CORRECT,
+H26,Q15,"{""name"": ""apt-28"", ""kept_distinct_from"": ""apt2"", ""rule"": ""guard""}",,CORRECT,
+H27,Q14,C++ --written_in--> boothelp.exe (stated as NEGATED in the text),"[hop/evidence 1] report=CM:a6a5420dfb31ba77269ecf7fec57c2524308f131 publisher=Arbor date=2018-03-08: language to another.  We see this with boothelp.exe, which is written in .NET–
+instead of C++ like the other components. boothelp.exe is a downloader
+",CORRECT,
+H28,Q15,"{""name"": ""apt-28"", ""kept_distinct_from"": ""apt 29, cozy bear, the dukes"", ""rule"": ""guard""}",,CORRECT,
+H29,Q18,Earth Lusca --distributes--> Cobalt Strike --exploits_2--> CVE-2017-0199,"[hop/evidence 1] report=CM:870bca331eac48550c2b19d5e931cf673abe8d9b publisher=Trend Micro date=2022-01-17: We have seen ShadowPad samples dropped by Cobalt Strike infections distributed by Earth Lusca to its 
+
+[hop/evidence 2] report=CM:d0b189531bfd952480d2453dc52fae166f5e2d38 publisher=360 date=2019-02-14: The malicious payload, which got delivered through CVE-2017-0199 exploit, was completely
+generated by using the popular standard attack framework Cobalt Strike. Kaspersky came up
+",CORRECT,
+H30,Q09,"{""actor"": ""Lazarus Group"", ""reports"": 49, ""publishers"": 40}",,CORRECT,

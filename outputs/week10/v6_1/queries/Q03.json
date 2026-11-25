@@ -1,0 +1,233 @@
+{
+ "id": "Q03",
+ "cat": "ioc",
+ "q": "Quali report ed editori citano CVE-2017-11882 e quali attori compaiono negli stessi report?",
+ "p": {
+  "name": "cve-2017-11882"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (rep:Report)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(m:EntityMention)-[:RESOLVES_TO]->(c)\n  OPTIONAL MATCH (rep)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(:EntityMention)-[:RESOLVES_TO]->(a:CanonicalEntity {layer3:$l, kind:'ACTOR'})\n  RETURN rep.report_id AS report, rep.publisher_raw AS publisher, rep.date AS date, rep.title AS title, collect(DISTINCT a.name)[..8] AS actors_in_report\n  ORDER BY date",
+ "ms": 167,
+ "n_rows": 17,
+ "rows": [
+  {
+   "report": "CM:c38fc4d7de7c5546e9395c0399ea02441da355b2",
+   "publisher": "RSA",
+   "date": "2018-02-13",
+   "title": "Lotus Blossom Continues ASEAN Targeting",
+   "actors_in_report": [
+    "OceanLotus",
+    "Palo Alto Unit 42",
+    "Industry researchers",
+    "Association of Southeast Asian Nations (ASEAN) countries"
+   ]
+  },
+  {
+   "report": "CM:af6cf2581e3ae03234ddda2ad04cc1065498279e",
+   "publisher": "Fortinet",
+   "date": "2018-07-08",
+   "title": "Hussarini – Targeted Cyber Attack in the Philippines",
+   "actors_in_report": []
+  },
+  {
+   "report": "CM:ab329ec81cc6bbc20a38b69ae91c1327a390ecd5",
+   "publisher": "Group-IB",
+   "date": "2018-09-04",
+   "title": "Silence: Moving into the darkside",
+   "actors_in_report": [
+    "Carbanak",
+    "APT28",
+    "hackers",
+    "APT28 group",
+    "Buhtrap",
+    "MoneyTaker",
+    "Cobalt",
+    "bank employees"
+   ]
+  },
+  {
+   "report": "CM:4bb6d80c828654e3bff8610397c39d440371cbf3",
+   "publisher": "Marco Ramilli",
+   "date": "2018-10-17",
+   "title": "MartyMcFly Malware: Targeting Naval Industry",
+   "actors_in_report": []
+  },
+  {
+   "report": "CM:d6591e1135863c0b593212b46cd3886c79431371",
+   "publisher": "Hackmageddon",
+   "date": "2019-01-15",
+   "title": "2018: A Year of Cyber Attacks",
+   "actors_in_report": [
+    "Deep Panda",
+    "FIN7",
+    "attackers",
+    "Lazarus Group",
+    "Emissary Panda",
+    "APT28",
+    "FANCY BEAR",
+    "APT10"
+   ]
+  },
+  {
+   "report": "CM:b8827637dc77db1c5fbe8b5f83ca0e517cfe6742",
+   "publisher": "Anomali",
+   "date": "2019-02-05",
+   "title": "Analyzing Digital Quartermasters in Asia – Do Chinese and Indian APTs Have a Shared Supply Chain?",
+   "actors_in_report": [
+    "Mustang Panda",
+    "Icefog",
+    "Sidewinder APT",
+    "APT40",
+    "Naikon",
+    "Panda",
+    "Sidewinder",
+    "Dagger Panda"
+   ]
+  },
+  {
+   "report": "CM:ebffba8a872949b48dfccc012ab5ddb43e72ec32",
+   "publisher": "ThreatRecon",
+   "date": "2019-04-30",
+   "title": "SectorB06 using Mongolian language in lure document",
+   "actors_in_report": [
+    "SectorB06"
+   ]
+  },
+  {
+   "report": "CM:1d2a2587e69517b4af1af2aca67f3048e624583c",
+   "publisher": "Bitdefender",
+   "date": "2019-06-04",
+   "title": "An APT Blueprint: Gaining New Visibility into Financial Threats",
+   "actors_in_report": [
+    "Carbanak",
+    "attackers",
+    "attacker",
+    "criminal group",
+    "Carbanak group",
+    "Advanced Persistent Threat (APT)",
+    "Carbanak cyber-criminal gang",
+    "APT-style cybercriminal group"
+   ]
+  },
+  {
+   "report": "CM:b2d41d9df27085f0362d6ce402bd438191e44611",
+   "publisher": "Anomali",
+   "date": "2019-07-03",
+   "title": "Multiple Chinese Threat Groups Exploiting CVE-2018-0798 Equation Editor Vulnerability Since Late 2018",
+   "actors_in_report": [
+    "Emissary Panda",
+    "Chinese cyber espionage actors",
+    "Naikon",
+    "Rancor",
+    "Rancor group",
+    "Chinese threat groups",
+    "multiple Chinese threat actors",
+    "multiple Chinese threat groups"
+   ]
+  },
+  {
+   "report": "CM:bb4b9c2d558621a3feee2b00f4edcec0448646ed",
+   "publisher": "Group-IB",
+   "date": "2019-08-21",
+   "title": "Silence 2.0",
+   "actors_in_report": [
+    "APT groups",
+    "TA505",
+    "Silence",
+    "TA505 group",
+    "Silence 2.0",
+    "six Ukrainian citizens",
+    "malicious email campaign",
+    "Silence criminal group"
+   ]
+  },
+  {
+   "report": "CM:29d8473954434c405b838e895f2adfd734dd215b",
+   "publisher": "Marco Ramilli",
+   "date": "2019-10-28",
+   "title": "SWEED Targeting Precision Engineering Companies in Italy",
+   "actors_in_report": [
+    "SWEED"
+   ]
+  },
+  {
+   "report": "CM:8fc0ccc71a8dc6fec2584ed73ffe8fbef5b43e74",
+   "publisher": "WeiXin",
+   "date": "2020-01-01",
+   "title": "Pakistan Sidewinder APT Attack",
+   "actors_in_report": [
+    "Sidewinder",
+    "sidewinder(响尾蛇)组织",
+    "响尾蛇(SideWinder) APT组织"
+   ]
+  },
+  {
+   "report": "CM:969ec8174de828cf9016983138f6b929d2e2b9bd",
+   "publisher": "MalwareBytes",
+   "date": "2020-04-07",
+   "title": "APTs and COVID-19: How advanced persistent threats use the coronavirus as a lure",
+   "actors_in_report": [
+    "Winnti",
+    "Lazarus Group",
+    "Mustang Panda",
+    "Emissary Panda",
+    "APT36",
+    "Kimsuky",
+    "North Korean actors",
+    "OceanLotus"
+   ]
+  },
+  {
+   "report": "CM:d0acc76ee3510cbde8145e5c7d83e42f8b863123",
+   "publisher": "Palo Alto",
+   "date": "2020-05-11",
+   "title": "Updated BackConfig Malware Targeting Government and Military Organizations in South Asia",
+   "actors_in_report": [
+    "threat actor",
+    "Patchwork",
+    "Hangover group",
+    "The Hangover group (aka Neon, Viceroy Tiger, MONSOON)",
+    "Hangover actors",
+    "Naya Housing campaign"
+   ]
+  },
+  {
+   "report": "CM:0a1374273e78f5de1ee2df446cdfad6326cc09ff",
+   "publisher": "Seqrite",
+   "date": "2020-08-10",
+   "title": "Gorgon APT targeting MSME sector in India",
+   "actors_in_report": [
+    "Gorgon Group",
+    "Gorgon APT"
+   ]
+  },
+  {
+   "report": "CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd",
+   "publisher": "Nao-Sec",
+   "date": "2021-01-04",
+   "title": "Royal Road! Re:Dive",
+   "actors_in_report": [
+    "Mustang Panda",
+    "APT10",
+    "Icefog",
+    "APT40",
+    "Naikon",
+    "FlowCloud",
+    "Ghost Dragon",
+    "BRONZE BUTLER"
+   ]
+  },
+  {
+   "report": "CM:5f8c3de2c2e101c15d9c8fd9c86ca4cfcaeba07b",
+   "publisher": "CISCO",
+   "date": "2022-05-11",
+   "title": "Bitter APT adds Bangladesh to their targets",
+   "actors_in_report": [
+    "BITTER",
+    "Bitter APT group",
+    "T-APT-17",
+    "South Asian threat actor",
+    "BITTER APT"
+   ]
+  }
+ ]
+}

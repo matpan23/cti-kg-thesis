@@ -1,0 +1,71 @@
+{
+ "id": "Q12",
+ "cat": "aggregation",
+ "q": "Quali CVE sono citate dal maggior numero di editori?",
+ "p": {},
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l, kind:'IOC_CVE'}) WHERE c.n_reports >= 3\n  MATCH (rep:Report)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(m:EntityMention)-[:RESOLVES_TO]->(c)\n  RETURN c.name AS cve, count(DISTINCT rep) AS reports, count(DISTINCT rep.publisher_raw) AS publishers, min(CASE WHEN rep.date CONTAINS '/' THEN right(rep.date, 4) ELSE left(rep.date, 4) END) AS first_year\n  ORDER BY publishers DESC, reports DESC LIMIT 10",
+ "ms": 100,
+ "n_rows": 10,
+ "rows": [
+  {
+   "cve": "CVE-2012-0158",
+   "reports": 28,
+   "publishers": 24,
+   "first_year": "2013"
+  },
+  {
+   "cve": "CVE-2017-11882",
+   "reports": 17,
+   "publishers": 14,
+   "first_year": "2018"
+  },
+  {
+   "cve": "CVE-2017-0199",
+   "reports": 10,
+   "publishers": 9,
+   "first_year": "2017"
+  },
+  {
+   "cve": "CVE-2018-0802",
+   "reports": 10,
+   "publishers": 9,
+   "first_year": "2018"
+  },
+  {
+   "cve": "CVE-2018-0798",
+   "reports": 7,
+   "publishers": 7,
+   "first_year": "2019"
+  },
+  {
+   "cve": "CVE-2014-4114",
+   "reports": 7,
+   "publishers": 6,
+   "first_year": "2014"
+  },
+  {
+   "cve": "CVE-2014-1761",
+   "reports": 6,
+   "publishers": 6,
+   "first_year": "2014"
+  },
+  {
+   "cve": "CVE-2015-5119",
+   "reports": 5,
+   "publishers": 5,
+   "first_year": "2015"
+  },
+  {
+   "cve": "CVE-2010-3333",
+   "reports": 5,
+   "publishers": 5,
+   "first_year": "2013"
+  },
+  {
+   "cve": "CVE-2016-4117",
+   "reports": 5,
+   "publishers": 5,
+   "first_year": "2017"
+  }
+ ]
+}

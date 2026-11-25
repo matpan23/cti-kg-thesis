@@ -1,0 +1,188 @@
+{
+ "id": "Q02",
+ "cat": "identity",
+ "q": "Quali decisioni di identità riguardano PlugX (fusioni possibili e separazioni attive)?",
+ "p": {
+  "name": "plugx"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases\n  MATCH (g:NameGroup {layer3:$l})-[:PART_OF]->(c)\n  MATCH (g)-[d:SAME_AS|POSSIBLY_SAME_AS|DISTINCT_FROM]-(h:NameGroup)\n  RETURN g.name_key AS name, type(d) AS decision, h.name_key AS other, d.stage AS stage, d.score AS score\n  ORDER BY decision, other LIMIT 25",
+ "ms": 243,
+ "n_rows": 25,
+ "rows": [
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "/49890878",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "arcomrat8",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor :win32/plugx .a",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor backdoor.plugx.28",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.100",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.100",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.26",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.26 loader",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.27",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.27",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.28",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.47",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.47",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.48",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.93",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.94",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.94",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.95",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.96",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.96",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "remote access trojan plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.97",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor.plugx.97",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "gulpix",
+   "decision": "DISTINCT_FROM",
+   "other": "backdoor/win32. gulpix",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "campaign id of “test222",
+   "stage": "guard",
+   "score": 1.0
+  },
+  {
+   "name": "plugx",
+   "decision": "DISTINCT_FROM",
+   "other": "darkcomet6,7",
+   "stage": "guard",
+   "score": 1.0
+  }
+ ]
+}

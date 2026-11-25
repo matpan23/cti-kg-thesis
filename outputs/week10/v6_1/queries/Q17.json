@@ -1,0 +1,243 @@
+{
+ "id": "Q17",
+ "cat": "multi_hop_cross_report",
+ "q": "Quali indicatori (domini, IP, hash) compaiono in report di editori diversi, e quali attori nominano quei report?",
+ "p": {},
+ "cypher": "MATCH (i:CanonicalEntity {layer3:$l}) WHERE i.kind IN ['IOC_DOMAIN','IOC_IPV4','IOC_HASH','IOC_URL'] AND i.n_reports >= 2\n  MATCH (rep:Report)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(:EntityMention)-[:RESOLVES_TO]->(i)\n  WITH i, collect(DISTINCT rep.publisher_raw) AS publishers, collect(DISTINCT rep.report_id) AS rids WHERE size(publishers) >= 2\n  MATCH (r2:Report)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(:EntityMention)-[:RESOLVES_TO]->(a:CanonicalEntity {layer3:$l, kind:'ACTOR'})\n  WHERE r2.report_id IN rids AND a.n_reports >= 2\n  RETURN i.name AS indicator, i.kind AS kind, publishers, size(rids) AS reports, collect(DISTINCT a.name)[..6] AS actors\n  ORDER BY size(publishers) DESC, reports DESC LIMIT 10",
+ "ms": 746,
+ "n_rows": 10,
+ "rows": [
+  {
+   "indicator": "Agent.BTZ",
+   "kind": "IOC_DOMAIN",
+   "publishers": [
+    "GDATA",
+    "Crysys",
+    "GData",
+    "Gdata",
+    "US-CERT",
+    "ICIT",
+    "CIRCL",
+    "Washington Post",
+    "Reuters",
+    "ThaiCERT",
+    "GovCERT.ch",
+    "BAE",
+    "Wired"
+   ],
+   "reports": 14,
+   "actors": [
+    "APT campaign",
+    "TeamSpy",
+    "DarkHotel",
+    "Animal Farm",
+    "Shadow Brokers",
+    "Darkhotel APT"
+   ]
+  },
+  {
+   "indicator": "Mail.ru",
+   "kind": "IOC_DOMAIN",
+   "publishers": [
+    "GROUP-IB",
+    "Citizen Lab",
+    "Kaspersky",
+    "Bellingcat",
+    "Lookout",
+    "Fireeye",
+    "Group-IB",
+    "malwarebytes",
+    "NATO",
+    "F-Secure"
+   ],
+   "reports": 10,
+   "actors": [
+    "TA428",
+    "Chinese APT",
+    "Chinese group",
+    "TA428 group",
+    "TaskMasters",
+    "Chinese hacker group"
+   ]
+  },
+  {
+   "indicator": "www.google.com",
+   "kind": "IOC_DOMAIN",
+   "publishers": [
+    "Citizen Lab",
+    "Circl",
+    "FoxIT",
+    "CIRCL",
+    "Netresec",
+    "Command Five Pty Ltd",
+    "Bluecoat",
+    "CrySyS, BME",
+    "cisa",
+    "Novetta"
+   ],
+   "reports": 10,
+   "actors": [
+    "ISIS",
+    "Gaza Cybergang",
+    "Panda",
+    "actor",
+    "Chinese group",
+    "APT20"
+   ]
+  },
+  {
+   "indicator": "127.0.0.1",
+   "kind": "IOC_IPV4",
+   "publishers": [
+    "Ahnlab",
+    "Palo Alto Networks",
+    "PTSecurity",
+    "Mandiant",
+    "Dell",
+    "Positive Technologies",
+    "Norman",
+    "Bluecoat",
+    "Malware.lu, itrust"
+   ],
+   "reports": 9,
+   "actors": [
+    "attacker",
+    "Winnti",
+    "actor",
+    "the actor",
+    "Tonto Team",
+    "threat actor"
+   ]
+  },
+  {
+   "indicator": "8.8.8.8",
+   "kind": "IOC_IPV4",
+   "publishers": [
+    "IBM",
+    "CMU SEI",
+    "Arbor",
+    "Sophos",
+    "BlackBerry",
+    "Checkpoint",
+    "microsoft",
+    "Arbor Networks",
+    "Command Five Pty Ltd"
+   ],
+   "reports": 9,
+   "actors": [
+    "FIN6",
+    "LizardSquad",
+    "MT4",
+    "adversary",
+    "Bookworm",
+    "threat actor group"
+   ]
+  },
+  {
+   "indicator": "google.com",
+   "kind": "IOC_DOMAIN",
+   "publishers": [
+    "www.rapid7.com",
+    "Kaspersky",
+    "Fortinet",
+    "BlackBerry",
+    "Certfa",
+    "ThreatConnect",
+    "Clearsky",
+    "Netresec"
+   ],
+   "reports": 8,
+   "actors": [
+    "Patchwork",
+    "Chinese-speaking threat actor",
+    "HAFNIUM",
+    "APT actors",
+    "threat actor",
+    "Gamaredon Group"
+   ]
+  },
+  {
+   "indicator": "NTDS.dit",
+   "kind": "IOC_DOMAIN",
+   "publishers": [
+    "socradar.io",
+    "NCCgroup",
+    "JPCERT",
+    "US-CERT",
+    "Dell",
+    "PaloAlto"
+   ],
+   "reports": 6,
+   "actors": [
+    "Fox Kitten",
+    "Chimera APT Group",
+    "Chimera",
+    "this threat actor",
+    "a threat group",
+    "the adversary"
+   ]
+  },
+  {
+   "indicator": "REG.RU",
+   "kind": "IOC_DOMAIN",
+   "publishers": [
+    "www.trendmicro.com",
+    "Group-IB",
+    "Recorded Future",
+    "Palo Alto",
+    "ThreatConnect",
+    "microsoft"
+   ],
+   "reports": 6,
+   "actors": [
+    "Gamaredon",
+    "UAC-0010",
+    "Shuckworm",
+    "BlueAlpha",
+    "Primitive Bear",
+    "ACTINIUM"
+   ]
+  },
+  {
+   "indicator": "bit.ly",
+   "kind": "IOC_DOMAIN",
+   "publishers": [
+    "Morphisec",
+    "Palo Alto Networks, Clearsky",
+    "BlueCoat",
+    "MalwareBytes",
+    "ThaiCERT",
+    "Citizen Lab"
+   ],
+   "reports": 6,
+   "actors": [
+    "Red October",
+    "APT28",
+    "MuddyWater",
+    "toolsets",
+    "LazyScripter",
+    "APT groups"
+   ]
+  },
+  {
+   "indicator": "microsoft.com",
+   "kind": "IOC_DOMAIN",
+   "publishers": [
+    "Zscaler",
+    "Cylance",
+    "Google",
+    "Clearsky, Trend Micro",
+    "CIRCL"
+   ],
+   "reports": 5,
+   "actors": [
+    "Operation Cleaver",
+    "Iranian Cyber Army",
+    "Charming Kitten",
+    "Iranian actors",
+    "Salman Ghazikhani",
+    "Bahman Mohebbi"
+   ]
+  }
+ ]
+}

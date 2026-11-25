@@ -1,0 +1,42 @@
+{
+ "id": "Q01",
+ "cat": "lookup",
+ "q": "Con quali nomi è chiamato APT28 nel corpus e da quanti editori/report?",
+ "p": {
+  "name": "apt28"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (rep:Report)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(m:EntityMention)-[:RESOLVES_TO]->(c)\n  RETURN c.name AS entity, c.aliases AS aliases, count(DISTINCT rep) AS reports, count(DISTINCT rep.publisher_raw) AS publishers,\n         collect(DISTINCT rep.publisher_raw)[..15] AS publisher_sample",
+ "ms": 155,
+ "n_rows": 1,
+ "rows": [
+  {
+   "entity": "APT28",
+   "aliases": [
+    "apt group 28",
+    "apt-28",
+    "apt28",
+    "russian hackers",
+    "sednit apt"
+   ],
+   "reports": 45,
+   "publishers": 41,
+   "publisher_sample": [
+    "US-CERT",
+    "www.trendmicro.com",
+    "www.anomali.com",
+    "RSA",
+    "SentinelOne",
+    "Quointelligence",
+    "Hackmageddon",
+    "BlackBerry",
+    "Treadstone 71",
+    "Microsoft",
+    "MalwareBytes",
+    "Medium",
+    "SWISSCOM",
+    "Mandiant",
+    "Group-IB"
+   ]
+  }
+ ]
+}

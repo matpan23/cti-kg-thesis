@@ -1,0 +1,361 @@
+{
+ "id": "Q07",
+ "cat": "one_hop",
+ "q": "Quali attori sono collegati a PlugX e con quale relazione?",
+ "p": {
+  "name": "plugx"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (a:CanonicalEntity {kind:'ACTOR'})-[r:OBSERVED_RELATION {layer3:$l}]-(c)\n  RETURN a.name AS actor, r.predicate AS predicate, startNode(r) = a AS actor_is_subject, r.n_reports AS reports, r.assertion_ids[..2] AS aids\n  ORDER BY reports DESC, actor LIMIT 15",
+ "ms": 22,
+ "n_rows": 15,
+ "rows": [
+  {
+   "actor": "Mustang Panda",
+   "predicate": "uses",
+   "actor_is_subject": true,
+   "reports": 5,
+   "aids": [
+    "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00015::ENTITY_RELATION::R12",
+    "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be::chunk-00001::ENTITY_RELATION::R7"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00015::ENTITY_RELATION::R12",
+     "s": "BRONZE PRESIDENT",
+     "p": "uses",
+     "o": "PlugX",
+     "ev": "BRONZE PRESIDENT has demonstrated intent to steal data from organizations using tools such\nas Cobalt Strike, PlugX, ORat, and RCSession. The concurrent use of so many tools during a\n",
+     "pub": "Dell",
+     "date": "2019-12-29",
+     "rid": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e"
+    },
+    {
+     "assertion_id": "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be::chunk-00001::ENTITY_RELATION::R7",
+     "s": "MUSTANG PANDA",
+     "p": "uses malware",
+     "o": "PlugX",
+     "ev": "malware like Poison Ivy or PlugX.\nRecently, Falcon Intelligence observed new activity from MUSTANG PANDA, using a\n",
+     "pub": "CrowdStrike",
+     "date": "2018-06-15",
+     "rid": "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be"
+    }
+   ]
+  },
+  {
+   "actor": "Mustang Panda",
+   "predicate": "deploys",
+   "actor_is_subject": true,
+   "reports": 3,
+   "aids": [
+    "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00006::ENTITY_RELATION::R1",
+    "CM:314c39ce253f68d062df9f0d9d641527da672101::chunk-00003::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00006::ENTITY_RELATION::R1",
+     "s": "BRONZE PRESIDENT",
+     "p": "installs",
+     "o": "PlugX",
+     "ev": "network protocols. BRONZE PRESIDENT installs PlugX using DLL side-loading. In June\n",
+     "pub": "Dell",
+     "date": "2019-12-29",
+     "rid": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e"
+    },
+    {
+     "assertion_id": "CM:314c39ce253f68d062df9f0d9d641527da672101::chunk-00003::ENTITY_RELATION::R4",
+     "s": "Mustang Panda",
+     "p": "deploys",
+     "o": "PlugX",
+     "ev": "Mustang Panda typically sends phishing emails with malicious document attachments as an initial infection vector. These documents are\nusually designed to mimic those of the targeted country or organization, or even current world affairs applicable to that region.\nOnce threat actors gain a foothold within a target organization, they typically deploy one of a variety of payloads such as Cobalt Strike,\nPoison Ivy, or PlugX, the latter of which is used most extensively.\n",
+     "pub": "BlackBerry",
+     "date": "2022-10-06",
+     "rid": "CM:314c39ce253f68d062df9f0d9d641527da672101"
+    }
+   ]
+  },
+  {
+   "actor": "APT 10",
+   "predicate": "uses",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "CM:bf6386b0b06d481f5a8ae83e4147602a801a722a::chunk-00002::ENTITY_RELATION::R21"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:bf6386b0b06d481f5a8ae83e4147602a801a722a::chunk-00002::ENTITY_RELATION::R21",
+     "s": "APT 10",
+     "p": "uses",
+     "o": "PlugX",
+     "ev": "technologies. APT 10 has over 1,300 unique domains registered to this CNE campaign\nand is known to use the QuasarRAT, PlugX, and RedLeaves malware among many\n",
+     "pub": "Medium",
+     "date": "2019-01-07",
+     "rid": "CM:bf6386b0b06d481f5a8ae83e4147602a801a722a"
+    }
+   ]
+  },
+  {
+   "actor": "APT10",
+   "predicate": "shift to",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d::chunk-00025::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d::chunk-00025::ENTITY_RELATION::R2",
+     "s": "APT10",
+     "p": "shifted to",
+     "o": "PlugX",
+     "ev": "This section details changes made to APT10 tools, techniques \nand procedures (TTPs) post-2014, following its shift from \nPoison Ivy to PlugX. These TTPs have been identified as part \n",
+     "pub": "PWC",
+     "date": "04/03/2017",
+     "rid": "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d"
+    }
+   ]
+  },
+  {
+   "actor": "APT10",
+   "predicate": "uses",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d::chunk-00007::ENTITY_RELATION::R2",
+    "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d::chunk-00028::ENTITY_RELATION::R7"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d::chunk-00007::ENTITY_RELATION::R2",
+     "s": "APT10",
+     "p": "conducted retooling operation using",
+     "o": "PlugX",
+     "ev": "APT10 withdrew from direct targeting using Poison Ivy in \n2013 and conducted its first known retooling operation, \nupgrading its capabilities and replatforming to use PlugX. It is \n",
+     "pub": "PWC",
+     "date": "04/03/2017",
+     "rid": "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d"
+    },
+    {
+     "assertion_id": "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d::chunk-00028::ENTITY_RELATION::R7",
+     "s": "APT10",
+     "p": "uses",
+     "o": "PlugX",
+     "ev": "an outbound connection using PlugX until it realised that the \nhost had no internet access, at which point the malware and \nall supporting files were deleted. APT10 achieves persistence \n",
+     "pub": "PWC",
+     "date": "04/03/2017",
+     "rid": "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d"
+    }
+   ]
+  },
+  {
+   "actor": "APT10",
+   "predicate": "attributed_to",
+   "actor_is_subject": false,
+   "reports": 1,
+   "aids": [
+    "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d::chunk-00020::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d::chunk-00020::ENTITY_RELATION::R1",
+     "s": "APT10",
+     "p": "is attributed to",
+     "o": "PlugX",
+     "ev": "the far right are the older APT10 domains referenced in \nprevious reporting.\nFigure 11: Infrastructure graph linking early PlugX domains to recent ChChes domains\n",
+     "pub": "PWC",
+     "date": "04/03/2017",
+     "rid": "AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d"
+    }
+   ]
+  },
+  {
+   "actor": "AURORA PANDA",
+   "predicate": "have been observed using",
+   "actor_is_subject": false,
+   "reports": 1,
+   "aids": [
+    "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29::chunk-00027::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29::chunk-00027::ENTITY_RELATION::R4",
+     "s": "AURORA PANDA",
+     "p": "has been observed using",
+     "o": "PlugX",
+     "ev": "months of 2014 CrowdStrike has investigated several instances of PlugX \nactivity consistent with the HURRICANE PANDA and PALE PANDA \nadversaries. Other China-based adversaries observed using PlugX in their \noperations include AURORA PANDA, NIGHTSHADE PANDA, PREDATOR \n",
+     "pub": "CrowdStrike",
+     "date": "2015-02-10",
+     "rid": "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29"
+    }
+   ]
+  },
+  {
+   "actor": "Asian APT groups",
+   "predicate": "popular among",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "CM:ab3211cc642317a62c5330b640f24f08c3efb090::chunk-00271::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:ab3211cc642317a62c5330b640f24f08c3efb090::chunk-00271::ENTITY_RELATION::R3",
+     "s": "Asian APT groups",
+     "p": "popular among",
+     "o": "PlugX",
+     "ev": "The backdoor known as PlugX, which is popular among Asian APT groups, also uses the HTTP protocol to \n",
+     "pub": "Kaspersky",
+     "date": "2023-11-09",
+     "rid": "CM:ab3211cc642317a62c5330b640f24f08c3efb090"
+    }
+   ]
+  },
+  {
+   "actor": "China-based adversaries",
+   "predicate": "uses",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29::chunk-00009::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29::chunk-00009::ENTITY_RELATION::R1",
+     "s": "China-based adversaries",
+     "p": "uses",
+     "o": "PlugX",
+     "ev": "PlugX was by far the most used malware variant for targeted activity \nduring 2014. It proliferated greatly amongst China-based targeted intrusion \nadversaries and now appears to be the tool of choice for many. The \nmalware has been around for years and has been used by multiple Chinese \nactors for quite some time; however, the frequency of PlugX use during \n2014 revealed just how prominent it is. \nPlugX is used by both more advanced China-based adversaries such as \nAURORA PANDA and adversaries of a lower level of sophistication such \nas GOBLIN PANDA. The reason for its prevalence is not clear. It is possible \nthat there is a central malware dissemination channel supplying many \nChinese adversaries and this is why so many groups are now using it. It is \nalso possible that groups not using it in the past were more recently able  \nto obtain it via the underground or public malware repositories. \n",
+     "pub": "CrowdStrike",
+     "date": "2015-02-10",
+     "rid": "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29"
+    }
+   ]
+  },
+  {
+   "actor": "Chinese APT group Mustang Panda",
+   "predicate": "uses",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "CM:314c39ce253f68d062df9f0d9d641527da672101::chunk-00005::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:314c39ce253f68d062df9f0d9d641527da672101::chunk-00005::ENTITY_RELATION::R1",
+     "s": "Chinese APT group Mustang Panda",
+     "p": "uses",
+     "o": "PlugX",
+     "ev": "PlugX is a remote access tool (RAT) used by several threat groups. It is the malware of choice for the Chinese APT group Mustang Panda.\n",
+     "pub": "BlackBerry",
+     "date": "2022-10-06",
+     "rid": "CM:314c39ce253f68d062df9f0d9d641527da672101"
+    }
+   ]
+  },
+  {
+   "actor": "Chinese threat actors",
+   "predicate": "linked_to",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "CM:a850834f5ff8253d70a709a3d18b3cbfc05ce27c::chunk-00007::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:a850834f5ff8253d70a709a3d18b3cbfc05ce27c::chunk-00007::ENTITY_RELATION::R3",
+     "s": "PlugX",
+     "p": "is linked to",
+     "o": "Chinese threat actors",
+     "ev": "(210.121.164.186 or 27.255.71.200). PlugX is another ubiquitous\nRAT commonly linked to Chinese threat actors.\n",
+     "pub": "Cyint",
+     "date": "2015-08-08",
+     "rid": "CM:a850834f5ff8253d70a709a3d18b3cbfc05ce27c"
+    }
+   ]
+  },
+  {
+   "actor": "Emissary Panda",
+   "predicate": "uses",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "CM:449c50fa76fa2545a649262dfe8fff05b2fcedf3::chunk-00009::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:449c50fa76fa2545a649262dfe8fff05b2fcedf3::chunk-00009::ENTITY_RELATION::R4",
+     "s": "APT27",
+     "p": "does not use",
+     "o": "PlugX",
+     "ev": "typically considered to be unique to APT27, rather than a commonly shared tool \nsuch as PlugX. This could indicate that APT27 is responsible for the campaign, or \n",
+     "pub": "Medium",
+     "date": "2021-01-04",
+     "rid": "CM:449c50fa76fa2545a649262dfe8fff05b2fcedf3"
+    }
+   ]
+  },
+  {
+   "actor": "Emissary Panda",
+   "predicate": "set of",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "CM:d44d93c12fce2403517bf53705dfd78dbb61ae51::chunk-00002::ENTITY_RELATION::R5"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:d44d93c12fce2403517bf53705dfd78dbb61ae51::chunk-00002::ENTITY_RELATION::R5",
+     "s": "PlugX",
+     "p": "is part of tool set of",
+     "o": "LuckyMouse",
+     "ev": "was used to drop several implants, including PlugX, Tmanger and HyperBro, known to be\na part of the LuckyMouse tool set.\n",
+     "pub": "SEKOIA.IO",
+     "date": "2022-08-12",
+     "rid": "CM:d44d93c12fce2403517bf53705dfd78dbb61ae51"
+    }
+   ]
+  },
+  {
+   "actor": "Emissary Panda",
+   "predicate": "uses",
+   "actor_is_subject": true,
+   "reports": 1,
+   "aids": [
+    "CM:f6800cab68f7c1b95614a48cacd45ec079c32bd9::chunk-00021::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:f6800cab68f7c1b95614a48cacd45ec079c32bd9::chunk-00021::ENTITY_RELATION::R2",
+     "s": "Chinese actor",
+     "p": "uses",
+     "o": "PlugX",
+     "ev": "what we observe here as well. PlugX, Winnti and some other custom tools all point to a\ngroup that had access to the same tools. Whether we put name ‘X’ or ‘Y’ on the adversary,\nwe strongly believe that we are dealing with a Chinese actor whose long-term objectives\n",
+     "pub": "McAfee",
+     "date": "2021-09-14",
+     "rid": "CM:f6800cab68f7c1b95614a48cacd45ec079c32bd9"
+    }
+   ]
+  },
+  {
+   "actor": "HURRICANE PANDA",
+   "predicate": "have been observed using",
+   "actor_is_subject": false,
+   "reports": 1,
+   "aids": [
+    "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29::chunk-00027::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29::chunk-00027::ENTITY_RELATION::R2",
+     "s": "HURRICANE PANDA",
+     "p": "has been observed using",
+     "o": "PlugX",
+     "ev": "months of 2014 CrowdStrike has investigated several instances of PlugX \nactivity consistent with the HURRICANE PANDA and PALE PANDA \n",
+     "pub": "CrowdStrike",
+     "date": "2015-02-10",
+     "rid": "CM:86f4a308b99a2a9cb335dc06457dd09399c05a29"
+    }
+   ]
+  }
+ ]
+}

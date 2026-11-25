@@ -1,0 +1,211 @@
+{
+ "id": "Q05",
+ "cat": "one_hop",
+ "q": "Chi sfrutta CVE-2017-11882?",
+ "p": {
+  "name": "cve-2017-11882"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (a:CanonicalEntity)-[r:OBSERVED_RELATION {layer3:$l}]->(c)\n  RETURN a.name AS who, a.kind AS kind, r.predicate AS predicate, r.n_assertions AS assertions, r.n_reports AS reports, r.assertion_ids[..2] AS aids\n  ORDER BY assertions DESC LIMIT 15",
+ "ms": 95,
+ "n_rows": 9,
+ "rows": [
+  {
+   "who": "payload",
+   "kind": "OTHER",
+   "predicate": "exploits",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:4bb6d80c828654e3bff8610397c39d440371cbf3::chunk-00003::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:4bb6d80c828654e3bff8610397c39d440371cbf3::chunk-00003::ENTITY_RELATION::R3",
+     "s": "Payload",
+     "p": "exploits",
+     "o": "CVE-2017-11882",
+     "ev": "It’s not hard to see what the payload does (CVE-2017-11882 ), but if you run it on a dynamic\nengine you would probably have more chances to prove it. The Payload exploits CVE-2017-\n",
+     "pub": "Marco Ramilli",
+     "date": "2018-10-17",
+     "rid": "CM:4bb6d80c828654e3bff8610397c39d440371cbf3"
+    }
+   ]
+  },
+  {
+   "who": "RTF file",
+   "kind": "OTHER",
+   "predicate": "exploits",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:b8827637dc77db1c5fbe8b5f83ca0e517cfe6742::chunk-00005::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:b8827637dc77db1c5fbe8b5f83ca0e517cfe6742::chunk-00005::ENTITY_RELATION::R1",
+     "s": "RTF file",
+     "p": "exploits",
+     "o": "CVE-2017-11882",
+     "ev": "successful exploitation of CVE-2017-11882 in which the opened RTF file downloads and executes HTA files on the victim’s machine . Primarily\n",
+     "pub": "Anomali",
+     "date": "2019-02-05",
+     "rid": "CM:b8827637dc77db1c5fbe8b5f83ca0e517cfe6742"
+    }
+   ]
+  },
+  {
+   "who": "weaponized document",
+   "kind": "OTHER",
+   "predicate": "leverage",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:d6591e1135863c0b593212b46cd3886c79431371::chunk-00244::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:d6591e1135863c0b593212b46cd3886c79431371::chunk-00244::ENTITY_RELATION::R4",
+     "s": "weaponized document",
+     "p": "leverages",
+     "o": "CVE-2017-11882",
+     "ev": "weaponized document leveraging \nthe CVE-2017-0199 and \nCVE-2017-11882 exploits.\n",
+     "pub": "Hackmageddon",
+     "date": "2019-01-15",
+     "rid": "CM:d6591e1135863c0b593212b46cd3886c79431371"
+    }
+   ]
+  },
+  {
+   "who": "Microsoft Ofﬁce’s Equation Editor",
+   "kind": "OTHER",
+   "predicate": "have vulnerability",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:ebffba8a872949b48dfccc012ab5ddb43e72ec32::chunk-00001::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:ebffba8a872949b48dfccc012ab5ddb43e72ec32::chunk-00001::ENTITY_RELATION::R2",
+     "s": "Microsoft Ofﬁce’s Equation Editor",
+     "p": "has vulnerability",
+     "o": "CVE-2017-11882",
+     "ev": "have been exploiting vulnerabilities in Microsoft Ofﬁce’s Equation Editor [1] which\nMicrosoft removed in January 2018 [2], which in this case seems to be a highly\nobfuscated version of CVE-2017-11882. The malware we analyzed in this case are sent\n",
+     "pub": "ThreatRecon",
+     "date": "2019-04-30",
+     "rid": "CM:ebffba8a872949b48dfccc012ab5ddb43e72ec32"
+    }
+   ]
+  },
+  {
+   "who": "Equation Editor application",
+   "kind": "OTHER",
+   "predicate": "exploits",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:5f8c3de2c2e101c15d9c8fd9c86ca4cfcaeba07b::chunk-00002::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:5f8c3de2c2e101c15d9c8fd9c86ca4cfcaeba07b::chunk-00002::ENTITY_RELATION::R1",
+     "s": "Equation Editor application",
+     "p": "exploits",
+     "o": "CVE-2017-11882",
+     "ev": "vulnerabilities. Once the victim opens the maldoc, the Equation Editor application is\nautomatically launched to run the embedded objects containing the shellcode to exploit\nknown vulnerabilities described by CVE-2017-11882, CVE-2018-0798 and CVE-2018-\n",
+     "pub": "CISCO",
+     "date": "2022-05-11",
+     "rid": "CM:5f8c3de2c2e101c15d9c8fd9c86ca4cfcaeba07b"
+    }
+   ]
+  },
+  {
+   "who": "MS Word document",
+   "kind": "OTHER",
+   "predicate": "exploits",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:c38fc4d7de7c5546e9395c0399ea02441da355b2::chunk-00001::ENTITY_RELATION::R6"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:c38fc4d7de7c5546e9395c0399ea02441da355b2::chunk-00001::ENTITY_RELATION::R6",
+     "s": "MS Word document",
+     "p": "exploits",
+     "o": "CVE-2017-11882",
+     "ev": "Upon opening of the MS Word document, our embedded file exploits CVE-2017-11882 to drop a\n",
+     "pub": "RSA",
+     "date": "2018-02-13",
+     "rid": "CM:c38fc4d7de7c5546e9395c0399ea02441da355b2"
+    }
+   ]
+  },
+  {
+   "who": "ADVOCATE.docx",
+   "kind": "FILE_NAME",
+   "predicate": "exploits",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:8fc0ccc71a8dc6fec2584ed73ffe8fbef5b43e74::chunk-00001::ENTITY_RELATION::R8"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:8fc0ccc71a8dc6fec2584ed73ffe8fbef5b43e74::chunk-00001::ENTITY_RELATION::R8",
+     "s": "ADVOCATE.docx",
+     "p": "exploits",
+     "o": "CVE-2017-11882",
+     "ev": "ADVOCATE.docx 利⽤远程模板注⼊技术加载含有漏洞的CVE-2017-11882漏洞RTF⽂档，使⽤的\n",
+     "pub": "WeiXin",
+     "date": "2020-01-01",
+     "rid": "CM:8fc0ccc71a8dc6fec2584ed73ffe8fbef5b43e74"
+    }
+   ]
+  },
+  {
+   "who": "Microsoft Office Equation Editor vulnerabilities",
+   "kind": "OTHER",
+   "predicate": "includes",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd::chunk-00001::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd::chunk-00001::ENTITY_RELATION::R3",
+     "s": "Microsoft Office Equation Editor vulnerabilities",
+     "p": "includes",
+     "o": "CVE-2017-11882",
+     "ev": "the Microsoft Office Equation Editor vulnerabilities (CVE-2017-11882, CVE-2018-0798, CVE-\n",
+     "pub": "Nao-Sec",
+     "date": "2021-01-04",
+     "rid": "CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd"
+    }
+   ]
+  },
+  {
+   "who": "Microsoft Equation Editor",
+   "kind": "OTHER",
+   "predicate": "includes",
+   "assertions": 1,
+   "reports": 1,
+   "aids": [
+    "CM:969ec8174de828cf9016983138f6b929d2e2b9bd::chunk-00018::ENTITY_RELATION::R8"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:969ec8174de828cf9016983138f6b929d2e2b9bd::chunk-00018::ENTITY_RELATION::R8",
+     "s": "Microsoft Equation Editor",
+     "p": "includes",
+     "o": "CVE-2017-11882",
+     "ev": "related to Microsoft Equation Editor. (CVE-2017-11882, \n",
+     "pub": "MalwareBytes",
+     "date": "2020-04-07",
+     "rid": "CM:969ec8174de828cf9016983138f6b929d2e2b9bd"
+    }
+   ]
+  }
+ ]
+}

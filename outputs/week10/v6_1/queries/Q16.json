@@ -1,0 +1,421 @@
+{
+ "id": "Q16",
+ "cat": "multi_hop_cross_report",
+ "q": "Quali malware sono usati da più attori diversi, secondo report diversi?",
+ "p": {},
+ "cypher": "MATCH (a:CanonicalEntity {layer3:$l, kind:'ACTOR'})-[r:OBSERVED_RELATION {layer3:$l}]->(m:CanonicalEntity {kind:'MALWARE'})\n  WHERE r.polarity='positive' AND m.n_reports >= 3\n  WITH m, collect(DISTINCT a.name) AS actors, collect(r.report_ids) AS rs, collect(r.assertion_ids[0]) AS aids\n  WITH m, actors, aids, reduce(s=[], x IN rs | s + [y IN x WHERE NOT y IN s]) AS reports\n  WHERE size(actors) >= 2 AND size(reports) >= 2\n  RETURN m.name AS malware, actors[..8] AS actors, size(reports) AS reports, aids[..3] AS aids ORDER BY size(actors) DESC, reports DESC LIMIT 10",
+ "ms": 18,
+ "n_rows": 10,
+ "rows": [
+  {
+   "malware": "PlugX",
+   "actors": [
+    "Winnti",
+    "Velvet Ant",
+    "Emissary Panda",
+    "unknown 5",
+    "unknown 9",
+    "whg",
+    "APT 10",
+    "Mustang Panda"
+   ],
+   "reports": 21,
+   "aids": [
+    "CM:df2b0c38d578d431b4b112be019a28af408c96dd::chunk-00056::ENTITY_RELATION::R3",
+    "CM:df2b0c38d578d431b4b112be019a28af408c96dd::chunk-00060::ENTITY_RELATION::R13",
+    "CM:f7ece8e2fcdf3adeaa01c3c4ce3254dab3bbc13f::chunk-00004::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:df2b0c38d578d431b4b112be019a28af408c96dd::chunk-00056::ENTITY_RELATION::R3",
+     "s": "Winnti",
+     "p": "uses",
+     "o": "PlugX",
+     "ev": "Winnti uses PlugX in its attacks\n",
+     "pub": "Positive",
+     "date": "2021-01-14",
+     "rid": "CM:df2b0c38d578d431b4b112be019a28af408c96dd"
+    },
+    {
+     "assertion_id": "CM:df2b0c38d578d431b4b112be019a28af408c96dd::chunk-00060::ENTITY_RELATION::R13",
+     "s": "Winnti",
+     "p": "uses for updating the C2 address in",
+     "o": "PlugX",
+     "ev": "Winnti uses Google Docs for updating the C2 address in PlugX\n",
+     "pub": "Positive",
+     "date": "2021-01-14",
+     "rid": "CM:df2b0c38d578d431b4b112be019a28af408c96dd"
+    }
+   ]
+  },
+  {
+   "malware": "Cobalt Strike",
+   "actors": [
+    "INC ransomware actors",
+    "Winnti",
+    "Molerats组织",
+    "the group",
+    "FIN7",
+    "Earth Lusca",
+    "SVR actors",
+    "attackers"
+   ],
+   "reports": 17,
+   "aids": [
+    "PZ:242cfff6-c690-4e2e-9490-9891e6288dc2::chunk-00011::ENTITY_RELATION::R1",
+    "CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81::chunk-00004::ENTITY_RELATION::R10",
+    "CM:df2b0c38d578d431b4b112be019a28af408c96dd::chunk-00056::ENTITY_RELATION::R5"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "PZ:242cfff6-c690-4e2e-9490-9891e6288dc2::chunk-00011::ENTITY_RELATION::R1",
+     "s": "INC ransomware actors",
+     "p": "used",
+     "o": "Cobalt Strike",
+     "ev": "We have observed a mix of red team and commercially available remote access tools. Across different incidents, Cobalt Strike, AnyDesk, ScreenConnect, and TeamViewer were used by INC ransomware actors. These tools are known to be used by many ransomware groups as they blend into legitimate IT activity in logs and provide reliable command-and-control (C2) server.\n",
+     "pub": "www.acronis.com",
+     "date": "2026-06-17",
+     "rid": "PZ:242cfff6-c690-4e2e-9490-9891e6288dc2"
+    },
+    {
+     "assertion_id": "CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81::chunk-00004::ENTITY_RELATION::R10",
+     "s": "BRONZE ATLAS",
+     "p": "loads",
+     "o": "Cobalt Strike",
+     "ev": "vulnerable to DLL hijacking. CTU researchers observed BRONZE ATLAS using this\ntechnique in 2021 to load other payloads via this filename, including Cobalt Strike.\n",
+     "pub": "Dell",
+     "date": "2022-02-15",
+     "rid": "CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81"
+    }
+   ]
+  },
+  {
+   "malware": "Mimikatz",
+   "actors": [
+    "SVR",
+    "ETSO Attack Group",
+    "IRON LIBERTY",
+    "BRONZE BUTLER",
+    "Asian APT groups",
+    "Lazarus Group",
+    "Earth Lusca",
+    "TaskMasters"
+   ],
+   "reports": 17,
+   "aids": [
+    "AN:443181071d70821ccd4f78533f8b6b9947dc4b46::chunk-00011::ENTITY_RELATION::R6",
+    "CM:dc92b79b353eb0e47e71216f3fa1f0c6167e29e7::chunk-00009::ENTITY_RELATION::R3",
+    "CM:e4772882fe35af3650068b0665a2d12c24999e51::chunk-00010::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:443181071d70821ccd4f78533f8b6b9947dc4b46::chunk-00011::ENTITY_RELATION::R6",
+     "s": "SVR",
+     "p": "executed",
+     "o": "Mimikatz",
+     "ev": "executables that are likely to be detected (i.e. Mimikatz) were executed in memory [T1003.001]. \nIn several cases SVR attempted to hide their backdoors via: \n",
+     "pub": "CISA",
+     "date": "12/13/2023",
+     "rid": "AN:443181071d70821ccd4f78533f8b6b9947dc4b46"
+    },
+    {
+     "assertion_id": "CM:dc92b79b353eb0e47e71216f3fa1f0c6167e29e7::chunk-00009::ENTITY_RELATION::R3",
+     "s": "ETSO Attack Group",
+     "p": "used",
+     "o": "mimikatz",
+     "ev": "The ETSO Attack Group used tools such as gsecdump, which was already disclosed before, WCE (Windows \nCredentials Editor), and mimikatz; or, alternatively, they may have used DLL (wceaux.dll, sekurlsa.dll), which \n",
+     "pub": "Ahnlab",
+     "date": "2013-12-20",
+     "rid": "CM:dc92b79b353eb0e47e71216f3fa1f0c6167e29e7"
+    }
+   ]
+  },
+  {
+   "malware": "malware",
+   "actors": [
+    "threat actor",
+    "OilRig",
+    "adversaries",
+    "attackers",
+    "group of hackers",
+    "Russians",
+    "security researchers",
+    "Libyan Scorpions hacking group"
+   ],
+   "reports": 10,
+   "aids": [
+    "PZ:02f5f913-ea51-4894-aeb5-8051c2d51bdb::chunk-00023::ENTITY_RELATION::R5",
+    "CM:baedafd5738f76de4cf76381afc917cb0facd962::chunk-00010::ENTITY_RELATION::R6",
+    "CM:cbcdc4cb1305cfea35df9364e347f2989cc435c9::chunk-00012::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "PZ:02f5f913-ea51-4894-aeb5-8051c2d51bdb::chunk-00023::ENTITY_RELATION::R5",
+     "s": "threat actor",
+     "p": "designed",
+     "o": "malware",
+     "ev": "This path is disguised to appear as a legitimate Internet Explorer configuration file. Through this structure, the threat actor likely designed the malware to retain previous operational settings and C2 infrastructure information even after a system reboot.\n",
+     "pub": "www.genians.co.kr",
+     "date": "2026-06-16",
+     "rid": "PZ:02f5f913-ea51-4894-aeb5-8051c2d51bdb"
+    },
+    {
+     "assertion_id": "CM:baedafd5738f76de4cf76381afc917cb0facd962::chunk-00010::ENTITY_RELATION::R6",
+     "s": "Siamesekitten",
+     "p": "communicates with",
+     "o": "malware",
+     "ev": "Siamesekitten uses DNS \nTunneling to communicate \nwith the malware \n",
+     "pub": "ClearSky",
+     "date": "2021-08-17",
+     "rid": "CM:baedafd5738f76de4cf76381afc917cb0facd962"
+    }
+   ]
+  },
+  {
+   "malware": "Poison Ivy",
+   "actors": [
+    "APT10",
+    "APT20",
+    "Gaza Cybergang",
+    "Mustang Panda",
+    "TA428 threat actors",
+    "DragonOK",
+    "TAG-26",
+    "Threat Activity Group 26 (TAG-26)"
+   ],
+   "reports": 9,
+   "aids": [
+    "AN:31cb2f45b6a0cf0234088a2c05a9e69bfe444d4b::chunk-00008::ENTITY_RELATION::R1",
+    "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596::chunk-00016::ENTITY_RELATION::R3",
+    "CM:d0b189531bfd952480d2453dc52fae166f5e2d38::chunk-00002::ENTITY_RELATION::R7"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:31cb2f45b6a0cf0234088a2c05a9e69bfe444d4b::chunk-00008::ENTITY_RELATION::R1",
+     "s": "PoisonIvy",
+     "p": "has been associated with",
+     "o": "APT10",
+     "ev": "was through the deployment of the PoisonIvy RAT (PIVY). This infamous RAT has been\nassociated with many different Chinese threat actors, including APT10, APT1, and\n",
+     "pub": "Cybereason",
+     "date": "06/25/2019",
+     "rid": "AN:31cb2f45b6a0cf0234088a2c05a9e69bfe444d4b"
+    },
+    {
+     "assertion_id": "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596::chunk-00016::ENTITY_RELATION::R3",
+     "s": "APT20",
+     "p": "uses",
+     "o": "Poison Ivy",
+     "ev": "APT20 \nc101d289d36558c6fbe388d32bd32ab4  79f71f327a38c2226d36a21172d2922b \nPoison Ivy \n",
+     "pub": "ShadowServer",
+     "date": "2015-08-10",
+     "rid": "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596"
+    }
+   ]
+  },
+  {
+   "malware": "Gh0st RAT",
+   "actors": [
+    "attacker(s)",
+    "Chinese-speaking actors",
+    "Iron Tiger APT",
+    "Chinese APT groups",
+    "East-Asian attackers",
+    "Hidden Lynx",
+    "Winnti",
+    "Higaisa"
+   ],
+   "reports": 8,
+   "aids": [
+    "AN:28dd92f598e7d8987d8236767856c70be4f7e85f::chunk-00054::ENTITY_RELATION::R1",
+    "CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00005::ENTITY_RELATION::R1",
+    "CM:67d5b56d384ebc3eff678ca4a3544fcbcfd48e6e::chunk-00002::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:28dd92f598e7d8987d8236767856c70be4f7e85f::chunk-00054::ENTITY_RELATION::R1",
+     "s": "attacker(s)",
+     "p": "uses",
+     "o": "gh0st RAT",
+     "ev": "During the course of the investigation, we infected a honey pot computer with the attacker(s)’ \nmalware. We instructed our infected computer to download the attacker(s)’ version of gh0st RAT \n",
+     "pub": "Information Warfare Monitor",
+     "date": "03/29/2009",
+     "rid": "AN:28dd92f598e7d8987d8236767856c70be4f7e85f"
+    },
+    {
+     "assertion_id": "CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00005::ENTITY_RELATION::R1",
+     "s": "Chinese-speaking actors",
+     "p": "uses",
+     "o": "Gh0st RAT",
+     "ev": "There are several variants of Gh0st RAT in the\nthreat landscape, and it remains a preferred tool for many Chinese-speaking actors,\n",
+     "pub": "CISCO",
+     "date": "2023-11-30",
+     "rid": "CM:746840e505e79254363b985feb4398670af1a6dd"
+    }
+   ]
+  },
+  {
+   "malware": "web shells",
+   "actors": [
+    "Scarred Manticore",
+    "UTA0178",
+    "attacker",
+    "MuddyWater APT",
+    "FIN13",
+    "UNC2596",
+    "Agrius",
+    "attackers"
+   ],
+   "reports": 7,
+   "aids": [
+    "AN:18c0a89c955b06ef112a48590e14879c919c72b4::chunk-00017::ENTITY_RELATION::R1",
+    "CM:e71c1c4cd3ade02e4291bb9547aa9efbd4ce1a92::chunk-00011::ENTITY_RELATION::R1",
+    "CM:e71c1c4cd3ade02e4291bb9547aa9efbd4ce1a92::chunk-00008::ENTITY_RELATION::R6"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:18c0a89c955b06ef112a48590e14879c919c72b4::chunk-00017::ENTITY_RELATION::R1",
+     "s": "Scarred Manticore",
+     "p": "deploys",
+     "o": "Web shells",
+     "ev": "Web shells\nScarred Manticore deploys multiple web shells, including those\n",
+     "pub": "Checkpoint",
+     "date": "10/31/2023",
+     "rid": "AN:18c0a89c955b06ef112a48590e14879c919c72b4"
+    },
+    {
+     "assertion_id": "CM:e71c1c4cd3ade02e4291bb9547aa9efbd4ce1a92::chunk-00011::ENTITY_RELATION::R1",
+     "s": "UTA0178",
+     "p": "planted",
+     "o": "webshells",
+     "ev": "UTA0178 planted webshells on external-facing web servers in order to grant persistence to the\n",
+     "pub": "Volexity",
+     "date": "2024-01-10",
+     "rid": "CM:e71c1c4cd3ade02e4291bb9547aa9efbd4ce1a92"
+    }
+   ]
+  },
+  {
+   "malware": "Emotet",
+   "actors": [
+    "Mummy Spider",
+    "Lazarus",
+    "TA542 (Mummy Spider)",
+    "TA505",
+    "Russian-speaking actors",
+    "DEV-0193 cluster (Trickbot)",
+    "TA545",
+    "Evil Corp"
+   ],
+   "reports": 6,
+   "aids": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00424::ENTITY_RELATION::R1",
+    "CM:e31ec8645ecd065f317e9b6ac0f0e83849c1ecc9::chunk-00005::ENTITY_RELATION::R3",
+    "CM:969ec8174de828cf9016983138f6b929d2e2b9bd::chunk-00016::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00424::ENTITY_RELATION::R1",
+     "s": "Mummy Spider",
+     "p": "advertised",
+     "o": "Emotet",
+     "ev": "Mummy Spider advertised Emotet on underground forums until 2015, at which time \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    },
+    {
+     "assertion_id": "CM:e31ec8645ecd065f317e9b6ac0f0e83849c1ecc9::chunk-00005::ENTITY_RELATION::R3",
+     "s": "Lazarus",
+     "p": "cohabit with",
+     "o": "Emotet",
+     "ev": "“Researchers reported that they saw previous Lazarus infections cohabit with\nEmotet and TrickBot, which can also be observed during a forensic mission.”\n",
+     "pub": "Intel471",
+     "date": "2020-09-16",
+     "rid": "CM:e31ec8645ecd065f317e9b6ac0f0e83849c1ecc9"
+    }
+   ]
+  },
+  {
+   "malware": "ShadowPad",
+   "actors": [
+    "TAG-26",
+    "Tonto Team",
+    "CTU researchers",
+    "PLA-affiliated threat groups",
+    "Winnti",
+    "Chinese nationals",
+    "MSS-affiliated threat groups",
+    "BRONZE BUTLER"
+   ],
+   "reports": 3,
+   "aids": [
+    "AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f::chunk-00005::ENTITY_RELATION::R3",
+    "CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81::chunk-00012::ENTITY_RELATION::R1",
+    "CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81::chunk-00013::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f::chunk-00005::ENTITY_RELATION::R3",
+     "s": "Threat Activity Group 26",
+     "p": "uses",
+     "o": "ShadowPad",
+     "ev": "operational technology (OT) vendor using ShadowPad, which \naligns with activity described in recent Dragos reporting. We \nattribute this particular activity to a separate activity group we \ntrack as Threat Activity Group 26 (TAG-26). We have observed \n",
+     "pub": "recordedfuture",
+     "date": "04/06/2022",
+     "rid": "AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f"
+    },
+    {
+     "assertion_id": "CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81::chunk-00012::ENTITY_RELATION::R1",
+     "s": "ShadowPad",
+     "p": "is linked to",
+     "o": "BRONZE HUNTLEY",
+     "ev": "Northern Theater Command: CTU researchers linked ShadowPad activity to\nBRONZE HUNTLEY and BRONZE BUTLER, which are reportedly located in the\nNorthern Theater Command. These threat groups deployed ShadowPad against\n",
+     "pub": "Dell",
+     "date": "2022-02-15",
+     "rid": "CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81"
+    }
+   ]
+  },
+  {
+   "malware": "RoyalRoad",
+   "actors": [
+    "TA413",
+    "Higaisa",
+    "Tonto Team",
+    "Chinese threat actors",
+    "BRONZE BUTLER",
+    "TA428",
+    "Naikon",
+    "Rancor"
+   ],
+   "reports": 3,
+   "aids": [
+    "CM:6a688916cf8672f92df48613cd092add20cb383d::chunk-00018::ENTITY_RELATION::R2",
+    "CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd::chunk-00005::ENTITY_RELATION::R1",
+    "AN:c02efad2fd7ed95d44749a8f72d57ecb46f9b9af::chunk-00001::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:6a688916cf8672f92df48613cd092add20cb383d::chunk-00018::ENTITY_RELATION::R2",
+     "s": "TA413",
+     "p": "uses",
+     "o": "Royal Road",
+     "ev": "mileage from previously disclosed tools like Scanbox and Royal Road by varying the method of their introduction to the victim\nenvironment. Apart from the custom toolsets observed in Exile Rat, Sepulcher, and other now dated implants, TA413 appears to be\n",
+     "pub": "Proofpoint",
+     "date": "2021-02-25",
+     "rid": "CM:6a688916cf8672f92df48613cd092add20cb383d"
+    },
+    {
+     "assertion_id": "CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd::chunk-00005::ENTITY_RELATION::R1",
+     "s": "Higaisa",
+     "p": "attacked on",
+     "o": "Royal Road",
+     "ev": "We observed an attack by Higaisa on Royal Road in March 2020.\n",
+     "pub": "Nao-Sec",
+     "date": "2021-01-04",
+     "rid": "CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd"
+    }
+   ]
+  }
+ ]
+}

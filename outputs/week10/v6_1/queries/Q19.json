@@ -1,0 +1,12 @@
+{
+ "id": "Q19",
+ "cat": "multi_hop_cross_report",
+ "q": "Per chi sfrutta CVE-2017-11882: quali altri malware usano questi attori, secondo altri report?",
+ "p": {
+  "name": "cve-2017-11882"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (a:CanonicalEntity {kind:'ACTOR'})-[r1:OBSERVED_RELATION {layer3:$l}]->(c)\n  MATCH (a)-[r2:OBSERVED_RELATION {layer3:$l}]->(m:CanonicalEntity {kind:'MALWARE'})\n  WHERE r2.polarity='positive' AND none(x IN r2.report_ids WHERE x IN r1.report_ids)\n  RETURN a.name AS actor, r1.predicate AS p1, m.name AS malware, r2.predicate AS p2, r1.report_ids[..2] AS reports_hop1,\n         r2.report_ids[..2] AS reports_hop2, [r1.assertion_ids[0], r2.assertion_ids[0]] AS aids\n  ORDER BY actor, malware LIMIT 15",
+ "ms": 101,
+ "n_rows": 0,
+ "rows": []
+}

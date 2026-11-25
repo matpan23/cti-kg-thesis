@@ -1,0 +1,49 @@
+{
+ "id": "Q10",
+ "cat": "temporal",
+ "q": "In quali anni compaiono i report su Emotet?",
+ "p": {
+  "name": "emotet"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (rep:Report)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(m:EntityMention)-[:RESOLVES_TO]->(c)\n  RETURN CASE WHEN rep.date CONTAINS '/' THEN right(rep.date, 4) ELSE left(rep.date, 4) END AS year, count(DISTINCT rep) AS reports, collect(DISTINCT rep.publisher_raw) AS publishers ORDER BY year",
+ "ms": 255,
+ "n_rows": 4,
+ "rows": [
+  {
+   "year": "2019",
+   "reports": 4,
+   "publishers": [
+    "Marco Ramilli",
+    "Hackmageddon",
+    "Cyberason",
+    "ThaiCERT"
+   ]
+  },
+  {
+   "year": "2020",
+   "reports": 7,
+   "publishers": [
+    "Intel471",
+    "MalwareBytes",
+    "Macnia Networks, TeamT5",
+    "lexfo",
+    "AGARI",
+    "CERT-FR"
+   ]
+  },
+  {
+   "year": "2023",
+   "reports": 1,
+   "publishers": [
+    "Intrinsec"
+   ]
+  },
+  {
+   "year": "2026",
+   "reports": 1,
+   "publishers": [
+    "www.ibm.com"
+   ]
+  }
+ ]
+}

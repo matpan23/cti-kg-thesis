@@ -1,0 +1,142 @@
+{
+ "Q01": {
+  "mode": "alias",
+  "rows_returned": 1,
+  "rows_judged": 1,
+  "rows_correct": 0,
+  "precision": 0.0
+ },
+ "Q02": {
+  "mode": "identity",
+  "rows_returned": 25,
+  "rows_judged": 10,
+  "rows_correct": 0,
+  "precision": 0.0
+ },
+ "Q03": {
+  "mode": "construct",
+  "rows_returned": 17,
+  "rows_judged": 10,
+  "rows_correct": 10,
+  "precision": 1.0
+ },
+ "Q04": {
+  "mode": "relation",
+  "rows_returned": 15,
+  "rows_judged": 10,
+  "rows_correct": 10,
+  "precision": 1.0
+ },
+ "Q05": {
+  "mode": "relation",
+  "rows_returned": 9,
+  "rows_judged": 9,
+  "rows_correct": 8,
+  "precision": 0.889
+ },
+ "Q06": {
+  "mode": "relation",
+  "rows_returned": 15,
+  "rows_judged": 10,
+  "rows_correct": 4,
+  "precision": 0.4
+ },
+ "Q07": {
+  "mode": "relation",
+  "rows_returned": 15,
+  "rows_judged": 10,
+  "rows_correct": 9,
+  "precision": 0.9
+ },
+ "Q08": {
+  "mode": "relation",
+  "rows_returned": 0,
+  "rows_judged": 0,
+  "rows_correct": 0,
+  "precision": null
+ },
+ "Q09": {
+  "mode": "actor",
+  "rows_returned": 10,
+  "rows_judged": 10,
+  "rows_correct": 7,
+  "precision": 0.7
+ },
+ "Q10": {
+  "mode": "construct",
+  "rows_returned": 4,
+  "rows_judged": 4,
+  "rows_correct": 4,
+  "precision": 1.0
+ },
+ "Q11": {
+  "mode": "relation",
+  "rows_returned": 12,
+  "rows_judged": 10,
+  "rows_correct": 7,
+  "precision": 0.7
+ },
+ "Q12": {
+  "mode": "construct",
+  "rows_returned": 10,
+  "rows_judged": 10,
+  "rows_correct": 10,
+  "precision": 1.0
+ },
+ "Q13": {
+  "mode": "relation",
+  "rows_returned": 6,
+  "rows_judged": 6,
+  "rows_correct": 5,
+  "precision": 0.833
+ },
+ "Q14": {
+  "mode": "relation",
+  "rows_returned": 15,
+  "rows_judged": 10,
+  "rows_correct": 9,
+  "precision": 0.9
+ },
+ "Q15": {
+  "mode": "identity",
+  "rows_returned": 20,
+  "rows_judged": 10,
+  "rows_correct": 10,
+  "precision": 1.0
+ },
+ "Q16": {
+  "mode": "multihop",
+  "rows_returned": 10,
+  "rows_judged": 10,
+  "rows_correct": 0,
+  "precision": 0.0
+ },
+ "Q17": {
+  "mode": "indicator",
+  "rows_returned": 10,
+  "rows_judged": 10,
+  "rows_correct": 1,
+  "precision": 0.1
+ },
+ "Q18": {
+  "mode": "multihop",
+  "rows_returned": 15,
+  "rows_judged": 10,
+  "rows_correct": 10,
+  "precision": 1.0
+ },
+ "Q19": {
+  "mode": "multihop",
+  "rows_returned": 0,
+  "rows_judged": 0,
+  "rows_correct": 0,
+  "precision": null
+ },
+ "Q20": {
+  "mode": "multihop",
+  "rows_returned": 5,
+  "rows_judged": 5,
+  "rows_correct": 1,
+  "precision": 0.2
+ }
+}

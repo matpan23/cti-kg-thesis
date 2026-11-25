@@ -1,0 +1,61 @@
+{
+ "id": "Q13",
+ "cat": "provenance",
+ "q": "Da quali frasi, report ed editori deriva la relazione tra APT28 e i malware che usa?",
+ "p": {
+  "name": "apt28"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (c)-[r:OBSERVED_RELATION {layer3:$l}]->(t:CanonicalEntity {kind:'MALWARE'}) WHERE r.polarity='positive'\n  WITH t, r ORDER BY r.n_assertions DESC LIMIT 5\n  UNWIND r.assertion_ids AS aid MATCH (x:RelationAssertion {assertion_id:aid}) MATCH (rep:Report {report_id:x.report_id})\n  RETURN t.name AS malware, x.predicate AS predicate, x.evidence_text_original AS evidence, rep.publisher_raw AS publisher, rep.date AS date, aid AS assertion_id\n  LIMIT 15",
+ "ms": 28,
+ "n_rows": 6,
+ "rows": [
+  {
+   "malware": "Zebrocy",
+   "predicate": "uses",
+   "evidence": "APT28组织在下半年继续使用其Zebrocy恶意载荷对全球范围的政府、军队、外交领域的目标人员和机构实施网\n间谍活动。\nZebrocy是APT28专用的攻击工具集，主要目的是用作侦察(收集上传系统信息和截屏)和部署下一阶段的攻击载荷\n",
+   "publisher": "360",
+   "date": "2019-01-09",
+   "assertion_id": "CM:962b31ff9078b4fee4cc8c01a10526e988094227::chunk-00005::ENTITY_RELATION::R1"
+  },
+  {
+   "malware": "Zebrocy",
+   "predicate": "is used by",
+   "evidence": "Zebrocy is a malware used by APT28 (also known as Sofacy), which was reported by\n",
+   "publisher": "Quointelligence",
+   "date": "2020-09-22",
+   "assertion_id": "CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54::chunk-00002::ENTITY_RELATION::R4"
+  },
+  {
+   "malware": "Chopstick RAT",
+   "predicate": "uses",
+   "evidence": "the “missing piece”: the Chopstick RAT that the original IR team was not capable of identify. \nWe know, from experience, that APT28 uses Chopstick RAT for most interesting targets.\n",
+   "publisher": "RSA",
+   "date": "2015-11-04",
+   "assertion_id": "CM:4911b137926b6b17044141527980cdb9e4a9cb13::chunk-00011::ENTITY_RELATION::R1"
+  },
+  {
+   "malware": "REGEORG",
+   "predicate": "used REGEORG version matching NSA report",
+   "evidence": "VPNs, UNC3524 primarily used compromised internet facing devices. One interesting aspect of UNC3524’s use of REGEORG was that it matched\nidentically with the version publicly reported by the NSA as used by APT28. At the time of writing, Mandiant cannot conclusively link UNC3524 to\n",
+   "publisher": "Mandiant",
+   "date": "2022-05-02",
+   "assertion_id": "CM:67f46c74653725c4e385c800f438eb8fd8805d05::chunk-00016::ENTITY_RELATION::R3"
+  },
+  {
+   "malware": "multiple variants of malware and exploitation techniques",
+   "predicate": "is attributed to",
+   "evidence": "the weaponized documents and the multiple variants of malware and exploitation techniques employed. Finally, \nwe detail the infrastructure used and discuss the attribution comparisons with known actor groups such as APT28 \n",
+   "publisher": "MalwareBytes",
+   "date": "2021-02-24",
+   "assertion_id": "CM:830252fd24ee5a302d2ac6d9dc1e6842e3efbed1::chunk-00003::ENTITY_RELATION::R1"
+  },
+  {
+   "malware": "CORESHELL",
+   "predicate": "is used in attacks by",
+   "evidence": "and OnionDuke. The platform also contains the CORESHELL and CHOPSTICK modules made \npopular in the Russian state-sponsored APT28 attacks. CORESHELL is a second stage backdoor \n",
+   "publisher": "ICIT",
+   "date": "02/08/2016",
+   "assertion_id": "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00090::ENTITY_RELATION::R3"
+  }
+ ]
+}

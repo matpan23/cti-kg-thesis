@@ -1,0 +1,395 @@
+{
+ "id": "Q11",
+ "cat": "aggregation",
+ "q": "Quali fatti (relazioni) sono confermati da più report?",
+ "p": {},
+ "cypher": "MATCH (a:CanonicalEntity)-[r:OBSERVED_RELATION {layer3:$l}]->(b:CanonicalEntity)\n  WHERE r.n_reports >= 3 AND a.kind <> 'OTHER' AND r.polarity='positive'\n  RETURN a.name AS subject, r.predicate AS predicate, b.name AS object, r.n_reports AS reports, r.assertion_ids[..2] AS aids\n  ORDER BY reports DESC, subject LIMIT 15",
+ "ms": 73,
+ "n_rows": 12,
+ "rows": [
+  {
+   "subject": "FANCY BEAR",
+   "predicate": "alias_of",
+   "object": "APT28",
+   "reports": 6,
+   "aids": [
+    "AN:3bda90269f9a49360befe7f9a00f832c57af89c2::chunk-00002::ENTITY_RELATION::R1",
+    "AN:798348eb3a5019929eab49cafd36e67617970b78::chunk-00001::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:3bda90269f9a49360befe7f9a00f832c57af89c2::chunk-00002::ENTITY_RELATION::R1",
+     "s": "Russian hackers",
+     "p": "is also known as",
+     "o": "Sofacy",
+     "ev": "Sofacy, Sednit, Sourface, APT-28, and a host of other \nnames are all used to describe this particularly prolific \nand superbly talented group of Russian hackers, which \n",
+     "pub": "root9b",
+     "date": "05/10/2015",
+     "rid": "AN:3bda90269f9a49360befe7f9a00f832c57af89c2"
+    },
+    {
+     "assertion_id": "AN:798348eb3a5019929eab49cafd36e67617970b78::chunk-00001::ENTITY_RELATION::R3",
+     "s": "APT28",
+     "p": "is also known as",
+     "o": "Fancy Bear",
+     "ev": "Threat Actor APT28 (a.k.a. Fancy Bear), yet again targeting the World Anti-Doping Agency (WADA) . In September 2016, WADA\n",
+     "pub": "tr1adx",
+     "date": "01/14/2017",
+     "rid": "AN:798348eb3a5019929eab49cafd36e67617970b78"
+    }
+   ]
+  },
+  {
+   "subject": "Mustang Panda",
+   "predicate": "uses",
+   "object": "PlugX",
+   "reports": 5,
+   "aids": [
+    "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00015::ENTITY_RELATION::R12",
+    "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be::chunk-00001::ENTITY_RELATION::R7"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00015::ENTITY_RELATION::R12",
+     "s": "BRONZE PRESIDENT",
+     "p": "uses",
+     "o": "PlugX",
+     "ev": "BRONZE PRESIDENT has demonstrated intent to steal data from organizations using tools such\nas Cobalt Strike, PlugX, ORat, and RCSession. The concurrent use of so many tools during a\n",
+     "pub": "Dell",
+     "date": "2019-12-29",
+     "rid": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e"
+    },
+    {
+     "assertion_id": "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be::chunk-00001::ENTITY_RELATION::R7",
+     "s": "MUSTANG PANDA",
+     "p": "uses malware",
+     "o": "PlugX",
+     "ev": "malware like Poison Ivy or PlugX.\nRecently, Falcon Intelligence observed new activity from MUSTANG PANDA, using a\n",
+     "pub": "CrowdStrike",
+     "date": "2018-06-15",
+     "rid": "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be"
+    }
+   ]
+  },
+  {
+   "subject": "APT28",
+   "predicate": "alias_of",
+   "object": "FANCY BEAR",
+   "reports": 4,
+   "aids": [
+    "AN:fb15f1de386ed3102956ff732b50c35ef56548b5::chunk-00001::ENTITY_RELATION::R1",
+    "CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4::chunk-00011::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:fb15f1de386ed3102956ff732b50c35ef56548b5::chunk-00001::ENTITY_RELATION::R1",
+     "s": "Sofacy group",
+     "p": "is also known as",
+     "o": "APT28",
+     "ev": "The Sofacy group, also known as APT28, Pawn Storm, Fancy Bear, and Sednit, continues to add to the variety of\n",
+     "pub": "Palo Alto",
+     "date": "09/26/2016",
+     "rid": "AN:fb15f1de386ed3102956ff732b50c35ef56548b5"
+    },
+    {
+     "assertion_id": "CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4::chunk-00011::ENTITY_RELATION::R1",
+     "s": "Sofacy",
+     "p": "is also known as",
+     "o": "APT28",
+     "ev": "•\t the usage of a zero-day exploit as seen with Sofacy, also known as APT28, Pawn Storm  \nor FancyBear. This is probably a champion among all when it comes to the number of \n",
+     "pub": "SWISSCOM",
+     "date": "2019-03-07",
+     "rid": "CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4"
+    }
+   ]
+  },
+  {
+   "subject": "BITTER",
+   "predicate": "targets",
+   "object": "Pakistan",
+   "reports": 3,
+   "aids": [
+    "AN:385ba37be4d0617780a137a81d6593554f0ecc98::chunk-00001::ENTITY_RELATION::R1",
+    "AN:385ba37be4d0617780a137a81d6593554f0ecc98::chunk-00007::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:385ba37be4d0617780a137a81d6593554f0ecc98::chunk-00001::ENTITY_RELATION::R1",
+     "s": "BITTER",
+     "p": "targets",
+     "o": "Pakistan",
+     "ev": "Forcepoint Security Labs™ recently encountered a strain of attacks that appear to target\nPakistani nationals. We named the attack \"BITTER\" based on the network communication\n",
+     "pub": "Forcepoint",
+     "date": "10/26/2016",
+     "rid": "AN:385ba37be4d0617780a137a81d6593554f0ecc98"
+    },
+    {
+     "assertion_id": "AN:385ba37be4d0617780a137a81d6593554f0ecc98::chunk-00007::ENTITY_RELATION::R1",
+     "s": "BITTER",
+     "p": "targets",
+     "o": "Pakistan",
+     "ev": "have seen are consistent with Pakistan being the target of this group. There may be other\ntargets that have not been discovered yet or BITTER may be a branch of a larger\n",
+     "pub": "Forcepoint",
+     "date": "10/26/2016",
+     "rid": "AN:385ba37be4d0617780a137a81d6593554f0ecc98"
+    }
+   ]
+  },
+  {
+   "subject": "Dragonfly",
+   "predicate": "targets",
+   "object": "energy sector",
+   "reports": 3,
+   "aids": [
+    "AN:50b165c213697facb2410591c3ddf772b95fc805::chunk-00001::ENTITY_RELATION::R4",
+    "CM:cbcdc4cb1305cfea35df9364e347f2989cc435c9::chunk-00042::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:50b165c213697facb2410591c3ddf772b95fc805::chunk-00001::ENTITY_RELATION::R4",
+     "s": "Dragonfly",
+     "p": "specifically target",
+     "o": "energy sector",
+     "ev": "\"Energetic Bear\" and \"Crouching Yeti\". Dragonfly is an APT hacker group, who have been reported to\nspecifically target organizations in the energy sector as well as companies in other ICS sectors such as\n",
+     "pub": "Netresec",
+     "date": "10/27/2014",
+     "rid": "AN:50b165c213697facb2410591c3ddf772b95fc805"
+    },
+    {
+     "assertion_id": "CM:cbcdc4cb1305cfea35df9364e347f2989cc435c9::chunk-00042::ENTITY_RELATION::R2",
+     "s": "The Dragonfly group",
+     "p": "targeted",
+     "o": "energy sector",
+     "ev": "The Dragonfly group has used at least three infection behaviors against targets in the energy sector. The initial behavior \n",
+     "pub": "Treadstone 71",
+     "date": "2017-09-06",
+     "rid": "CM:cbcdc4cb1305cfea35df9364e347f2989cc435c9"
+    }
+   ]
+  },
+  {
+   "subject": "Emissary Panda",
+   "predicate": "uses",
+   "object": "HYPERBRO",
+   "reports": 3,
+   "aids": [
+    "AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00004::ENTITY_RELATION::R3",
+    "AN:c17307c0c37e409e7fc8a7b163b82670f3fce9b2::chunk-00002::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00004::ENTITY_RELATION::R3",
+     "s": "BRONZE UNION",
+     "p": "uses",
+     "o": "HyperBro",
+     "ev": "In addition to publicly available tools, BRONZE UNION has also used proprietary remote access tools such as SysUpdate\nand HyperBro since 2016. Despite self-developed tools generally benefitting from lower detection rates than publicly\n",
+     "pub": "Dell Secureworks",
+     "date": "02/27/2019",
+     "rid": "AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1"
+    },
+    {
+     "assertion_id": "AN:c17307c0c37e409e7fc8a7b163b82670f3fce9b2::chunk-00002::ENTITY_RELATION::R1",
+     "s": "APT27",
+     "p": "uses",
+     "o": "HYPERBRO",
+     "ev": "Die Cyberspionagegruppierung APT27 ist seit mindestens 2010 aktiv. Gegenwärtig beobachtet das \nBfV eine Zunahme von Angriffen gegen deutsche Ziele durch die Gruppierung unter Verwendung \nder HYPERBRO-Schadsoftware.\n",
+     "pub": "BfV",
+     "date": "01/26/2022",
+     "rid": "AN:c17307c0c37e409e7fc8a7b163b82670f3fce9b2"
+    }
+   ]
+  },
+  {
+   "subject": "Group 123",
+   "predicate": "alias_of",
+   "object": "Lazarus Group",
+   "reports": 3,
+   "aids": [
+    "CM:149418e27ac9b1965b9ab713c26dc4671a207e70::chunk-00005::ENTITY_RELATION::R2",
+    "CM:5e759d952b6255cad781503243d2dc75cba479f9::chunk-00012::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:149418e27ac9b1965b9ab713c26dc4671a207e70::chunk-00005::ENTITY_RELATION::R2",
+     "s": "Red Eyes attack group",
+     "p": "is also known as",
+     "o": "Group 123",
+     "ev": "Red Eyes attack group is also known as Geumseong121, Group 123, ScarCruft, APT37, Reaper, and \n",
+     "pub": "Ahnlab",
+     "date": "2018-05-03",
+     "rid": "CM:149418e27ac9b1965b9ab713c26dc4671a207e70"
+    },
+    {
+     "assertion_id": "CM:5e759d952b6255cad781503243d2dc75cba479f9::chunk-00012::ENTITY_RELATION::R2",
+     "s": "Group A",
+     "p": "is also known as",
+     "o": "Group 123",
+     "ev": "Group A - Red Eyes \nGroup A is also known as Red Eyes, Group 123, ScarCurf, APT37, Reaper, and Ricochet Chollima. From the \n",
+     "pub": "Ahnlab",
+     "date": "2018-03-23",
+     "rid": "CM:5e759d952b6255cad781503243d2dc75cba479f9"
+    }
+   ]
+  },
+  {
+   "subject": "Lazarus Group",
+   "predicate": "targets",
+   "object": "South Korea",
+   "reports": 3,
+   "aids": [
+    "AN:29d015e736a3012277f84f1b1bedc9bcac060648::chunk-00025::ENTITY_RELATION::R6",
+    "AN:7873f4b161d89a40f97a4b4104f212f4d556459a::chunk-00027::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:29d015e736a3012277f84f1b1bedc9bcac060648::chunk-00025::ENTITY_RELATION::R6",
+     "s": "Lazarus Group",
+     "p": "has targeted",
+     "o": "South Korea",
+     "ev": "According to previous public research and reporting, the Lazarus Group has targeted a number of industry verticals over \nthe years, including government, military, financial, media and entertainment, and critical infrastructure. These victims \nhave largely been limited to South Korea and the United States. Based on three months of telemetry gathered from initial \n",
+     "pub": "Novetta",
+     "date": "02/24/2016",
+     "rid": "AN:29d015e736a3012277f84f1b1bedc9bcac060648"
+    },
+    {
+     "assertion_id": "AN:7873f4b161d89a40f97a4b4104f212f4d556459a::chunk-00027::ENTITY_RELATION::R1",
+     "s": "Konni",
+     "p": "targeting",
+     "o": "South Korea",
+     "ev": "Konni ran several finance-themed campaigns targeting \nSouth Korea. The compromise chain consisted of \n",
+     "pub": "ESET",
+     "date": "10/26/2023",
+     "rid": "AN:7873f4b161d89a40f97a4b4104f212f4d556459a"
+    }
+   ]
+  },
+  {
+   "subject": "Mustang Panda",
+   "predicate": "uses",
+   "object": "Cobalt Strike",
+   "reports": 3,
+   "aids": [
+    "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00005::ENTITY_RELATION::R1",
+    "CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b::chunk-00004::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00005::ENTITY_RELATION::R1",
+     "s": "BRONZE PRESIDENT",
+     "p": "uses",
+     "o": "Cobalt Strike",
+     "ev": "CTU researchers and Secureworks incident responders have observed BRONZE PRESIDENT\nusing the following tools, along with several custom batch scripts for locating and archiving\nspeciﬁc ﬁle types:\nCobalt Strike — This popular and commercially available penetration tool gains shell\naccess to an infected system. It allows threat actors to execute additional tools and perform\npost-intrusion actions on compromised systems. Cobalt Strike appears to be one of\nBRONZE PRESIDENT's preferred remote access tools. During one intrusion, the threat\nactors installed it on over 70% of accessible hosts. The group's Cobalt Strike installation\ntypically uses a payload named svchost.exe in an attempt to disguise Cobalt Strike activity\n",
+     "pub": "Dell",
+     "date": "2019-12-29",
+     "rid": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e"
+    },
+    {
+     "assertion_id": "CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b::chunk-00004::ENTITY_RELATION::R2",
+     "s": "Mustang Panda",
+     "p": "uses",
+     "o": "Cobalt Strike",
+     "ev": "Mustang Panda’s campaigns frequently use custom loaders for shared malware including Cobalt Strike, Poison Ivy, and Korplug (also\n",
+     "pub": "ESET",
+     "date": "2022-03-23",
+     "rid": "CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b"
+    }
+   ]
+  },
+  {
+   "subject": "Mustang Panda",
+   "predicate": "uses",
+   "object": "Poison Ivy",
+   "reports": 3,
+   "aids": [
+    "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be::chunk-00001::ENTITY_RELATION::R6",
+    "CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b::chunk-00004::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be::chunk-00001::ENTITY_RELATION::R6",
+     "s": "MUSTANG PANDA",
+     "p": "uses malware",
+     "o": "Poison Ivy",
+     "ev": "malware like Poison Ivy or PlugX.\nRecently, Falcon Intelligence observed new activity from MUSTANG PANDA, using a\n",
+     "pub": "CrowdStrike",
+     "date": "2018-06-15",
+     "rid": "CM:411a7ffe8c11fbe9edd49575bcf4e94270e3b7be"
+    },
+    {
+     "assertion_id": "CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b::chunk-00004::ENTITY_RELATION::R3",
+     "s": "Mustang Panda",
+     "p": "uses",
+     "o": "Poison Ivy",
+     "ev": "Mustang Panda’s campaigns frequently use custom loaders for shared malware including Cobalt Strike, Poison Ivy, and Korplug (also\n",
+     "pub": "ESET",
+     "date": "2022-03-23",
+     "rid": "CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b"
+    }
+   ]
+  },
+  {
+   "subject": "Mustang Panda",
+   "predicate": "deploys",
+   "object": "PlugX",
+   "reports": 3,
+   "aids": [
+    "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00006::ENTITY_RELATION::R1",
+    "CM:314c39ce253f68d062df9f0d9d641527da672101::chunk-00003::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00006::ENTITY_RELATION::R1",
+     "s": "BRONZE PRESIDENT",
+     "p": "installs",
+     "o": "PlugX",
+     "ev": "network protocols. BRONZE PRESIDENT installs PlugX using DLL side-loading. In June\n",
+     "pub": "Dell",
+     "date": "2019-12-29",
+     "rid": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e"
+    },
+    {
+     "assertion_id": "CM:314c39ce253f68d062df9f0d9d641527da672101::chunk-00003::ENTITY_RELATION::R4",
+     "s": "Mustang Panda",
+     "p": "deploys",
+     "o": "PlugX",
+     "ev": "Mustang Panda typically sends phishing emails with malicious document attachments as an initial infection vector. These documents are\nusually designed to mimic those of the targeted country or organization, or even current world affairs applicable to that region.\nOnce threat actors gain a foothold within a target organization, they typically deploy one of a variety of payloads such as Cobalt Strike,\nPoison Ivy, or PlugX, the latter of which is used most extensively.\n",
+     "pub": "BlackBerry",
+     "date": "2022-10-06",
+     "rid": "CM:314c39ce253f68d062df9f0d9d641527da672101"
+    }
+   ]
+  },
+  {
+   "subject": "Sednit",
+   "predicate": "alias_of",
+   "object": "APT28",
+   "reports": 3,
+   "aids": [
+    "AN:3bda90269f9a49360befe7f9a00f832c57af89c2::chunk-00002::ENTITY_RELATION::R2",
+    "CM:4911b137926b6b17044141527980cdb9e4a9cb13::chunk-00001::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:3bda90269f9a49360befe7f9a00f832c57af89c2::chunk-00002::ENTITY_RELATION::R2",
+     "s": "Russian hackers",
+     "p": "is also known as",
+     "o": "Sednit",
+     "ev": "Sofacy, Sednit, Sourface, APT-28, and a host of other \nnames are all used to describe this particularly prolific \nand superbly talented group of Russian hackers, which \n",
+     "pub": "root9b",
+     "date": "05/10/2015",
+     "rid": "AN:3bda90269f9a49360befe7f9a00f832c57af89c2"
+    },
+    {
+     "assertion_id": "CM:4911b137926b6b17044141527980cdb9e4a9cb13::chunk-00001::ENTITY_RELATION::R2",
+     "s": "APT Group 28",
+     "p": "is also known as",
+     "o": "Sednit",
+     "ev": "The attack has been attributed to APT Group 28, also known as “Sofacy” or \n“Sednit”. I will call it “APT28” from now on.\n",
+     "pub": "RSA",
+     "date": "2015-11-04",
+     "rid": "CM:4911b137926b6b17044141527980cdb9e4a9cb13"
+    }
+   ]
+  }
+ ]
+}

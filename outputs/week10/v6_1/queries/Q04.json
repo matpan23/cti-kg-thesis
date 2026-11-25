@@ -1,0 +1,423 @@
+{
+ "id": "Q04",
+ "cat": "one_hop_cross_report_view",
+ "q": "Vista unificata su APT28: cosa fa e verso chi, con gli editori che sostengono ogni fatto",
+ "p": {
+  "name": "apt28"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (c)-[r:OBSERVED_RELATION {layer3:$l}]->(t:CanonicalEntity) WHERE r.polarity='positive'\n  UNWIND r.report_ids AS rid MATCH (rep:Report {report_id:rid})\n  RETURN t.name AS target, t.kind AS kind, r.predicate AS predicate, count(DISTINCT rep) AS reports,\n         collect(DISTINCT rep.publisher_raw) AS publishers, r.assertion_ids[..2] AS aids\n  ORDER BY reports DESC, target LIMIT 15",
+ "ms": 119,
+ "n_rows": 15,
+ "rows": [
+  {
+   "target": "FANCY BEAR",
+   "kind": "ACTOR",
+   "predicate": "alias_of",
+   "reports": 4,
+   "publishers": [
+    "Palo Alto",
+    "SWISSCOM",
+    "SentinelOne",
+    "RSA"
+   ],
+   "aids": [
+    "AN:fb15f1de386ed3102956ff732b50c35ef56548b5::chunk-00001::ENTITY_RELATION::R1",
+    "CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4::chunk-00011::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:fb15f1de386ed3102956ff732b50c35ef56548b5::chunk-00001::ENTITY_RELATION::R1",
+     "s": "Sofacy group",
+     "p": "is also known as",
+     "o": "APT28",
+     "ev": "The Sofacy group, also known as APT28, Pawn Storm, Fancy Bear, and Sednit, continues to add to the variety of\n",
+     "pub": "Palo Alto",
+     "date": "09/26/2016",
+     "rid": "AN:fb15f1de386ed3102956ff732b50c35ef56548b5"
+    },
+    {
+     "assertion_id": "CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4::chunk-00011::ENTITY_RELATION::R1",
+     "s": "Sofacy",
+     "p": "is also known as",
+     "o": "APT28",
+     "ev": "•\t the usage of a zero-day exploit as seen with Sofacy, also known as APT28, Pawn Storm  \nor FancyBear. This is probably a champion among all when it comes to the number of \n",
+     "pub": "SWISSCOM",
+     "date": "2019-03-07",
+     "rid": "CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4"
+    }
+   ]
+  },
+  {
+   "target": "NATO",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 2,
+   "publishers": [
+    "Booz Allen",
+    "Quointelligence"
+   ],
+   "aids": [
+    "AN:6a6ad533b71fd64fc9dd4948e920a0992f637302::chunk-00129::ENTITY_RELATION::R1",
+    "CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54::chunk-00008::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:6a6ad533b71fd64fc9dd4948e920a0992f637302::chunk-00129::ENTITY_RELATION::R1",
+     "s": "Russian hackers",
+     "p": "target",
+     "o": "NATO",
+     "ev": "Jim Finkle, “Russian hackers target NATO, Ukraine and others: iSight,” Reuters, October 14, 2014, accessed July 14, 2016, \n",
+     "pub": "Booz Allen",
+     "date": "11/03/2016",
+     "rid": "AN:6a6ad533b71fd64fc9dd4948e920a0992f637302"
+    },
+    {
+     "assertion_id": "CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54::chunk-00008::ENTITY_RELATION::R2",
+     "s": "NATO",
+     "p": "has been targeted by",
+     "o": "APT28",
+     "ev": "OSCE and NATO are both organizations that have been targeted (directly or\nindirectly) by APT28 in the past.\n",
+     "pub": "Quointelligence",
+     "date": "2020-09-22",
+     "rid": "CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54"
+    }
+   ]
+  },
+  {
+   "target": "Pawn Storm",
+   "kind": "ACTOR",
+   "predicate": "alias_of",
+   "reports": 2,
+   "publishers": [
+    "Trend Micro",
+    "RSA"
+   ],
+   "aids": [
+    "CM:52f8d3331dd82e32b66f8f430f651af346f22fd0::chunk-00001::ENTITY_RELATION::R1",
+    "CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5::chunk-00004::ENTITY_RELATION::R5"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:52f8d3331dd82e32b66f8f430f651af346f22fd0::chunk-00001::ENTITY_RELATION::R1",
+     "s": "Pawn Storm",
+     "p": "is also known as",
+     "o": "APT28",
+     "ev": "Pawn Storm (also known as APT28 and Forest Blizzard) is an advanced\n",
+     "pub": "Trend Micro",
+     "date": "2024-01-31",
+     "rid": "CM:52f8d3331dd82e32b66f8f430f651af346f22fd0"
+    },
+    {
+     "assertion_id": "CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5::chunk-00004::ENTITY_RELATION::R5",
+     "s": "Pawn Storm",
+     "p": "is also known as",
+     "o": "APT28",
+     "ev": "* APT28 aka Pawn Storm, Sednit, Sofacy, Fancy Bear, Strontium \n",
+     "pub": "RSA",
+     "date": "2016-07-21",
+     "rid": "CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5"
+    }
+   ]
+  },
+  {
+   "target": "Zebrocy",
+   "kind": "MALWARE",
+   "predicate": "uses",
+   "reports": 2,
+   "publishers": [
+    "360",
+    "Quointelligence"
+   ],
+   "aids": [
+    "CM:962b31ff9078b4fee4cc8c01a10526e988094227::chunk-00005::ENTITY_RELATION::R1",
+    "CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54::chunk-00002::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:962b31ff9078b4fee4cc8c01a10526e988094227::chunk-00005::ENTITY_RELATION::R1",
+     "s": "APT28",
+     "p": "uses",
+     "o": "Zebrocy",
+     "ev": "APT28组织在下半年继续使用其Zebrocy恶意载荷对全球范围的政府、军队、外交领域的目标人员和机构实施网\n间谍活动。\nZebrocy是APT28专用的攻击工具集，主要目的是用作侦察(收集上传系统信息和截屏)和部署下一阶段的攻击载荷\n",
+     "pub": "360",
+     "date": "2019-01-09",
+     "rid": "CM:962b31ff9078b4fee4cc8c01a10526e988094227"
+    },
+    {
+     "assertion_id": "CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54::chunk-00002::ENTITY_RELATION::R4",
+     "s": "Zebrocy",
+     "p": "is used by",
+     "o": "APT28",
+     "ev": "Zebrocy is a malware used by APT28 (also known as Sofacy), which was reported by\n",
+     "pub": "Quointelligence",
+     "date": "2020-09-22",
+     "rid": "CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54"
+    }
+   ]
+  },
+  {
+   "target": "80.255.12[.]237",
+   "kind": "IOC_IPV4",
+   "predicate": "attributed_to",
+   "reports": 1,
+   "publishers": [
+    "Citizen Lab"
+   ],
+   "aids": [
+    "AN:1721fa3665b069612d0f360fd1dcff628c0a26b1::chunk-00041::ENTITY_RELATION::R5"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:1721fa3665b069612d0f360fd1dcff628c0a26b1::chunk-00041::ENTITY_RELATION::R5",
+     "s": "80.255.12[.]237",
+     "p": "is attributed to",
+     "o": "APT28",
+     "ev": "During the campaign in March 2016, this domain was hosted at IP address 80.255.12[.]237\nPublications from numerous private industry groups attribute 89.32.40[.]238 and\n80.255.12[.]237 (as well as related domains) to APT28. While we are able to point out that\n",
+     "pub": "Citizen Lab",
+     "date": "05/25/2017",
+     "rid": "AN:1721fa3665b069612d0f360fd1dcff628c0a26b1"
+    }
+   ]
+  },
+  {
+   "target": "89.32.40[.]238",
+   "kind": "IOC_IPV4",
+   "predicate": "attributed_to",
+   "reports": 1,
+   "publishers": [
+    "Citizen Lab"
+   ],
+   "aids": [
+    "AN:1721fa3665b069612d0f360fd1dcff628c0a26b1::chunk-00041::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:1721fa3665b069612d0f360fd1dcff628c0a26b1::chunk-00041::ENTITY_RELATION::R4",
+     "s": "89.32.40[.]238",
+     "p": "is attributed to",
+     "o": "APT28",
+     "ev": "Publications from numerous private industry groups attribute 89.32.40[.]238 and\n80.255.12[.]237 (as well as related domains) to APT28. While we are able to point out that\n",
+     "pub": "Citizen Lab",
+     "date": "05/25/2017",
+     "rid": "AN:1721fa3665b069612d0f360fd1dcff628c0a26b1"
+    }
+   ]
+  },
+  {
+   "target": "Adobe Flash",
+   "kind": "OTHER",
+   "predicate": "exploits",
+   "reports": 1,
+   "publishers": [
+    "NATO"
+   ],
+   "aids": [
+    "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b::chunk-00140::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b::chunk-00140::ENTITY_RELATION::R1",
+     "s": "APT28",
+     "p": "exploited",
+     "o": "Adobe Flash",
+     "ev": "vulnerabilities. For example, in early 2015, APT28 likely exploited two zero-day vul­\nnerabilities in Adobe Flash and Microsoft Windows in an attack against a govern­\n",
+     "pub": "NATO",
+     "date": "08/03/2015",
+     "rid": "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b"
+    }
+   ]
+  },
+  {
+   "target": "Aspen Institute Germany",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "publishers": [
+    "ThaiCERT"
+   ],
+   "aids": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00352::ENTITY_RELATION::R6"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00352::ENTITY_RELATION::R6",
+     "s": "APT28",
+     "p": "targeted employees of",
+     "o": "Aspen Institute Germany",
+     "ev": "phishing attacks from APT28, aimed at employees of the German \nMarshall Fund, Aspen Institute Germany, and the German Council on \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "target": "CORESHELL",
+   "kind": "MALWARE",
+   "predicate": "use in by",
+   "reports": 1,
+   "publishers": [
+    "ICIT"
+   ],
+   "aids": [
+    "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00090::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00090::ENTITY_RELATION::R3",
+     "s": "CORESHELL",
+     "p": "is used in attacks by",
+     "o": "APT28",
+     "ev": "and OnionDuke. The platform also contains the CORESHELL and CHOPSTICK modules made \npopular in the Russian state-sponsored APT28 attacks. CORESHELL is a second stage backdoor \n",
+     "pub": "ICIT",
+     "date": "02/08/2016",
+     "rid": "AN:6cc38d03649b53205ea47fad7672a39480be93ab"
+    }
+   ]
+  },
+  {
+   "target": "CVE-2023-38831 vulnerability",
+   "kind": "OTHER",
+   "predicate": "exploits",
+   "reports": 1,
+   "publishers": [
+    "HKUK"
+   ],
+   "aids": [
+    "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54::chunk-00008::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54::chunk-00008::ENTITY_RELATION::R2",
+     "s": "Sednit APT",
+     "p": "exploits",
+     "o": "CVE-2023-38831 vulnerability",
+     "ev": "attributed to Sednit APT exploiting the CVE-2023-38831 vulnerability in\n",
+     "pub": "HKUK",
+     "date": "2023-11-14",
+     "rid": "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54"
+    }
+   ]
+  },
+  {
+   "target": "Cannon",
+   "kind": "MALWARE",
+   "predicate": "uses",
+   "reports": 1,
+   "publishers": [
+    "360"
+   ],
+   "aids": [
+    "CM:962b31ff9078b4fee4cc8c01a10526e988094227::chunk-00005::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:962b31ff9078b4fee4cc8c01a10526e988094227::chunk-00005::ENTITY_RELATION::R2",
+     "s": "APT28",
+     "p": "uses",
+     "o": "Cannon",
+     "ev": "击恶意代码Cannon[64]，其使用邮件协议作为C2的通信方式。\nAPT28组织下半年的主要攻击活动如下：\n",
+     "pub": "360",
+     "date": "2019-01-09",
+     "rid": "CM:962b31ff9078b4fee4cc8c01a10526e988094227"
+    }
+   ]
+  },
+  {
+   "target": "Central Election Commission",
+   "kind": "OTHER",
+   "predicate": "compromises",
+   "reports": 1,
+   "publishers": [
+    "NATO"
+   ],
+   "aids": [
+    "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b::chunk-00161::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b::chunk-00161::ENTITY_RELATION::R3",
+     "s": "Russian hackers",
+     "p": "compromised",
+     "o": "Central Election Commission",
+     "ev": "dential election, Ukraine’s Security Service (SBU) discovered malware in the systems \nof the Central Election Commission designed to compromise data collected on the \nresults of the election, revealing how close Russian hackers had come to sabotaging \n",
+     "pub": "NATO",
+     "date": "08/03/2015",
+     "rid": "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b"
+    }
+   ]
+  },
+  {
+   "target": "Chechen Web sites",
+   "kind": "OTHER",
+   "predicate": "use_against",
+   "reports": 1,
+   "publishers": [
+    "Georgia Gov"
+   ],
+   "aids": [
+    "AN:2fbd7813367fad45e7fd1922381a05e27b0e9673::chunk-00059::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:2fbd7813367fad45e7fd1922381a05e27b0e9673::chunk-00059::ENTITY_RELATION::R1",
+     "s": "Russian hackers",
+     "p": "used offensive hacking against",
+     "o": "Chechen Web sites",
+     "ev": "Moscow has a track record of offensive hacking into Chechen Web sites. The \nresearchers provide this account of incidents in 2002, when Russian hackers \nused cyber warfare in to supplement the ongoing military conflict with \n",
+     "pub": "Georgia Gov",
+     "date": "11/11/2008",
+     "rid": "AN:2fbd7813367fad45e7fd1922381a05e27b0e9673"
+    }
+   ]
+  },
+  {
+   "target": "Chopstick RAT",
+   "kind": "MALWARE",
+   "predicate": "uses",
+   "reports": 1,
+   "publishers": [
+    "RSA"
+   ],
+   "aids": [
+    "CM:4911b137926b6b17044141527980cdb9e4a9cb13::chunk-00011::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:4911b137926b6b17044141527980cdb9e4a9cb13::chunk-00011::ENTITY_RELATION::R1",
+     "s": "APT28",
+     "p": "uses",
+     "o": "Chopstick RAT",
+     "ev": "the “missing piece”: the Chopstick RAT that the original IR team was not capable of identify. \nWe know, from experience, that APT28 uses Chopstick RAT for most interesting targets.\n",
+     "pub": "RSA",
+     "date": "2015-11-04",
+     "rid": "CM:4911b137926b6b17044141527980cdb9e4a9cb13"
+    }
+   ]
+  },
+  {
+   "target": "Claire McCaskill",
+   "kind": "OTHER",
+   "predicate": "attacks",
+   "reports": 1,
+   "publishers": [
+    "360"
+   ],
+   "aids": [
+    "CM:962b31ff9078b4fee4cc8c01a10526e988094227::chunk-00005::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:962b31ff9078b4fee4cc8c01a10526e988094227::chunk-00005::ENTITY_RELATION::R3",
+     "s": "APT28",
+     "p": "attacks",
+     "o": "Claire  McCaskill",
+     "ev": "APT28组织对美国民主党参议员\nClaire  McCaskill及其工作人员在\n2018年的竞选连任进行攻击的准备\n尝试[65]\n",
+     "pub": "360",
+     "date": "2019-01-09",
+     "rid": "CM:962b31ff9078b4fee4cc8c01a10526e988094227"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "Q06",
+ "cat": "one_hop",
+ "q": "Chi o cosa prende di mira APT29?",
+ "p": {
+  "name": "apt29"
+ },
+ "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (c)-[r:OBSERVED_RELATION {layer3:$l}]->(t:CanonicalEntity)\n  WHERE r.polarity='positive' AND toLower(r.predicate) CONTAINS 'target'\n  RETURN t.name AS target, t.kind AS kind, r.predicate AS predicate, r.n_reports AS reports, r.assertion_ids[..2] AS aids\n  ORDER BY reports DESC, target LIMIT 15",
+ "ms": 103,
+ "n_rows": 15,
+ "rows": [
+  {
+   "target": "Azerbaijan",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54::chunk-00001::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54::chunk-00001::ENTITY_RELATION::R2",
+     "s": "APT29",
+     "p": "targeted",
+     "o": "Azerbaijan",
+     "ev": "In this report, we unveil a sophisticated cyberattack orchestrated by APT29, an\nadvanced persistent threat group linked to Russia's Foreign Intelligence Service (SVR).\nThe targets of this attack spanned multiple European nations, including Azerbaijan,\n",
+     "pub": "HKUK",
+     "date": "2023-11-14",
+     "rid": "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54"
+    }
+   ]
+  },
+  {
+   "target": "IT service providers",
+   "kind": "OTHER",
+   "predicate": "have historically targeted",
+   "reports": 1,
+   "aids": [
+    "CM:714b97855b6bca61266ae5a43f01443c5ab49570::chunk-00002::ENTITY_RELATION::R9"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:714b97855b6bca61266ae5a43f01443c5ab49570::chunk-00002::ENTITY_RELATION::R9",
+     "s": "NOBELIUM",
+     "p": "has historically targeted",
+     "o": "IT\nservice providers",
+     "ev": "NOBELIUM has historically targeted government organizations, non-government organizations (NGOs), think tanks, military, IT\nservice providers, health technology and research, and telecommunications providers. With this latest attack, NOBELIUM attempted to\n",
+     "pub": "Microsoft",
+     "date": "2021-05-27",
+     "rid": "CM:714b97855b6bca61266ae5a43f01443c5ab49570"
+    }
+   ]
+  },
+  {
+   "target": "Labour Party",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R3",
+     "s": "Cozy Bear",
+     "p": "targets",
+     "o": "Labour Party",
+     "ev": "Foreign Affairs, and the Labour Party. The acts were attributed to \nCozy Bear, whose targets included the Norwegian Radiation \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "target": "Ministry of Defense",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R1",
+     "s": "Cozy Bear",
+     "p": "targets",
+     "o": "Ministry of Defense",
+     "ev": "accounts of nine individuals in the Ministry of Defense, Ministry of \nForeign Affairs, and the Labour Party. The acts were attributed to \nCozy Bear, whose targets included the Norwegian Radiation \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "target": "Ministry of Foreign Affairs",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R2",
+     "s": "Cozy Bear",
+     "p": "targets",
+     "o": "Ministry of \nForeign Affairs",
+     "ev": "accounts of nine individuals in the Ministry of Defense, Ministry of \nForeign Affairs, and the Labour Party. The acts were attributed to \nCozy Bear, whose targets included the Norwegian Radiation \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "target": "NV.html",
+   "kind": "FILE_NAME",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "CM:158c584a037e8a315ce4089356c213174c46baf4::chunk-00005::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:158c584a037e8a315ce4089356c213174c46baf4::chunk-00005::ENTITY_RELATION::R1",
+     "s": "NOBELIUM",
+     "p": "targets",
+     "o": "NV.html",
+     "ev": "to targets of NOBELIUM by way of an attachment to spear-phishing emails.\nThe HTML <body> section of NV.html contains four notable components:\n",
+     "pub": "Microsoft",
+     "date": "2021-05-28",
+     "rid": "CM:158c584a037e8a315ce4089356c213174c46baf4"
+    }
+   ]
+  },
+  {
+   "target": "Norwegian Radiation Protection Authority",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R4",
+     "s": "Cozy Bear",
+     "p": "targets",
+     "o": "Norwegian Radiation \nProtection Authority",
+     "ev": "Cozy Bear, whose targets included the Norwegian Radiation \nProtection Authority, PST section chief Arne Christian Haugstøyl, and \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "target": "PST section chief Arne Christian Haugstøyl",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R5"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f::chunk-00058::ENTITY_RELATION::R5",
+     "s": "Cozy Bear",
+     "p": "targets",
+     "o": "PST section chief Arne Christian Haugstøyl",
+     "ev": "Cozy Bear, whose targets included the Norwegian Radiation \nProtection Authority, PST section chief Arne Christian Haugstøyl, and \n",
+     "pub": "ThaiCERT",
+     "date": "06/19/2019",
+     "rid": "AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f"
+    }
+   ]
+  },
+  {
+   "target": "Russian state interests",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b::chunk-00136::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b::chunk-00136::ENTITY_RELATION::R1",
+     "s": "APT29",
+     "p": "targets",
+     "o": "Russian State Interests",
+     "ev": "3.1 APT29’s Targets: Consistent with Russian State Interests \nAPT29 typically targets entities to steal information that is closely linked to Rus­\nsian geopolitical interests and priorities. The group’s recent operations suggest it \nis particularly focused on targets of intelligence value that are related to the Rus­\n",
+     "pub": "NATO",
+     "date": "08/03/2015",
+     "rid": "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b"
+    }
+   ]
+  },
+  {
+   "target": "SangFor devices",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "CM:c37c39a715b7dabb3b71b2bcb720b4b1d6b55381::chunk-00005::ENTITY_RELATION::R5"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:c37c39a715b7dabb3b71b2bcb720b4b1d6b55381::chunk-00005::ENTITY_RELATION::R5",
+     "s": "APT29",
+     "p": "targets",
+     "o": "SangFor devices",
+     "ev": "It is likely that SoreFang targets SangFor devices. Industry reporting indicates that \nother actors, reportedly including ‘DarkHotel’, have also targeted SangFor devices. \nTherefore, not all SangFor exploitation activity relates to targeting by APT29.  \n",
+     "pub": "NCSC",
+     "date": "2020-07-16",
+     "rid": "CM:c37c39a715b7dabb3b71b2bcb720b4b1d6b55381"
+    }
+   ]
+  },
+  {
+   "target": "State Department",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3::chunk-00003::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3::chunk-00003::ENTITY_RELATION::R4",
+     "s": "COZY BEAR",
+     "p": "targeted",
+     "o": "State Department",
+     "ev": "COZY BEAR (also referred to in some industry reports as CozyDuke or\nAPT 29) is the adversary group that last year successfully infiltrated\nthe unclassified networks of the White House, State Department, and\nUS Joint Chiefs of Staff. In addition to the US government, they have\n",
+     "pub": "Dell",
+     "date": "2016-06-16",
+     "rid": "CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3"
+    }
+   ]
+  },
+  {
+   "target": "US Joint Chiefs of Staff",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3::chunk-00003::ENTITY_RELATION::R5"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3::chunk-00003::ENTITY_RELATION::R5",
+     "s": "COZY BEAR",
+     "p": "targeted",
+     "o": "US Joint Chiefs of Staff",
+     "ev": "COZY BEAR (also referred to in some industry reports as CozyDuke or\nAPT 29) is the adversary group that last year successfully infiltrated\nthe unclassified networks of the White House, State Department, and\nUS Joint Chiefs of Staff. In addition to the US government, they have\n",
+     "pub": "Dell",
+     "date": "2016-06-16",
+     "rid": "CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3"
+    }
+   ]
+  },
+  {
+   "target": "embassies",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54::chunk-00002::ENTITY_RELATION::R2",
+    "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54::chunk-00009::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54::chunk-00002::ENTITY_RELATION::R2",
+     "s": "APT29",
+     "p": "targeted",
+     "o": "embassies",
+     "ev": "At the outset of September 2023, the infamous APT29, affiliated with Russia's SVR,\nembarked on a sweeping cyber offensive that cast a wide net, targeting embassies,\n",
+     "pub": "HKUK",
+     "date": "2023-11-14",
+     "rid": "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54"
+    },
+    {
+     "assertion_id": "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54::chunk-00009::ENTITY_RELATION::R2",
+     "s": "APT29",
+     "p": "targets",
+     "o": "embassies",
+     "ev": "orchestrated by APT29, a threat group associated with Russia's intelligence\napparatus. Their targeted attack against embassies, particularly in Azerbaijan,\n",
+     "pub": "HKUK",
+     "date": "2023-11-14",
+     "rid": "CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54"
+    }
+   ]
+  },
+  {
+   "target": "government and diplomatic entities",
+   "kind": "OTHER",
+   "predicate": "targets",
+   "reports": 1,
+   "aids": [
+    "CM:158c584a037e8a315ce4089356c213174c46baf4::chunk-00003::ENTITY_RELATION::R9",
+    "CM:158c584a037e8a315ce4089356c213174c46baf4::chunk-00004::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:158c584a037e8a315ce4089356c213174c46baf4::chunk-00003::ENTITY_RELATION::R9",
+     "s": "NOBELIUM",
+     "p": "targets",
+     "o": "government and diplomatic entities",
+     "ev": "Despite growing community visibility since the exposure of the SolarWinds attack in late 2020, NOBELIUM has continued to target\ngovernment and diplomatic entities across the globe. ",
+     "pub": "Microsoft",
+     "date": "2021-05-28",
+     "rid": "CM:158c584a037e8a315ce4089356c213174c46baf4"
+    },
+    {
+     "assertion_id": "CM:158c584a037e8a315ce4089356c213174c46baf4::chunk-00004::ENTITY_RELATION::R1",
+     "s": "NOBELIUM",
+     "p": "targets",
+     "o": "government and diplomatic entities",
+     "ev": "Despite growing community visibility since the exposure of the SolarWinds attack in late 2020, NOBELIUM has continued to target\ngovernment and diplomatic entities across the globe. We anticipate that as these operations progress, NOBELIUM will continue to\n",
+     "pub": "Microsoft",
+     "date": "2021-05-28",
+     "rid": "CM:158c584a037e8a315ce4089356c213174c46baf4"
+    }
+   ]
+  },
+  {
+   "target": "health technology and research",
+   "kind": "OTHER",
+   "predicate": "have historically targeted",
+   "reports": 1,
+   "aids": [
+    "CM:714b97855b6bca61266ae5a43f01443c5ab49570::chunk-00002::ENTITY_RELATION::R10"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:714b97855b6bca61266ae5a43f01443c5ab49570::chunk-00002::ENTITY_RELATION::R10",
+     "s": "NOBELIUM",
+     "p": "has historically targeted",
+     "o": "health technology and research",
+     "ev": "NOBELIUM has historically targeted government organizations, non-government organizations (NGOs), think tanks, military, IT\nservice providers, health technology and research, and telecommunications providers. With this latest attack, NOBELIUM attempted to\n",
+     "pub": "Microsoft",
+     "date": "2021-05-27",
+     "rid": "CM:714b97855b6bca61266ae5a43f01443c5ab49570"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "Q14",
+ "cat": "negation",
+ "q": "Quali relazioni sono negate esplicitamente nei report?",
+ "p": {},
+ "cypher": "MATCH (a:CanonicalEntity)-[r:OBSERVED_RELATION {layer3:$l}]->(b:CanonicalEntity) WHERE r.polarity='negated'\n  RETURN a.name AS subject, r.predicate AS predicate, b.name AS object, r.n_reports AS reports, r.assertion_ids[..2] AS aids\n  ORDER BY reports DESC LIMIT 15",
+ "ms": 67,
+ "n_rows": 15,
+ "rows": [
+  {
+   "subject": "Deep Panda",
+   "predicate": "responsible_for",
+   "object": "United States Office of Personnel Management",
+   "reports": 1,
+   "aids": [
+    "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00031::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00031::ENTITY_RELATION::R2",
+     "s": "Deep Panda",
+     "p": "was not responsible for",
+     "o": "United States Office \nof Personnel Management",
+     "ev": "that Deep Panda was concurrently engaged in cyber-attacks against the United States Office \nof Personnel Management, the Anthem healthcare network, United Airlines, and other \nentities. In December 2015, the Chinese government announced that it had arrested the \nactors behind the OPM breach and that Deep Panda was not responsible. Many in the \n",
+     "pub": "ICIT",
+     "date": "02/08/2016",
+     "rid": "AN:6cc38d03649b53205ea47fad7672a39480be93ab"
+    }
+   ]
+  },
+  {
+   "subject": "Description section of its header",
+   "predicate": "signed_with",
+   "object": "TINYP binary",
+   "reports": 1,
+   "aids": [
+    "AN:06c63b54de2848bff9557bc9c49bf75906273fb2::chunk-00080::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:06c63b54de2848bff9557bc9c49bf75906273fb2::chunk-00080::ENTITY_RELATION::R2",
+     "s": "TINYP binary",
+     "p": "is not signed",
+     "o": "Description section of its header",
+     "ev": "3.\tThe TINYP binary has no value in the Description section of its header.\n4.\tThe TINYP binary is not signed.\n",
+     "pub": "RSA",
+     "date": "11/30/2017",
+     "rid": "AN:06c63b54de2848bff9557bc9c49bf75906273fb2"
+    }
+   ]
+  },
+  {
+   "subject": "Emissary Panda",
+   "predicate": "share as",
+   "object": "UPS/APT3",
+   "reports": 1,
+   "aids": [
+    "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596::chunk-00010::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596::chunk-00010::ENTITY_RELATION::R3",
+     "s": "Chinese actors",
+     "p": "do not share the same exploit supply chain as",
+     "o": "UPS/APT3",
+     "ev": "However, it is informative to gather definitive evidence that Chinese actors such as \nWekby/APT18 and UPS/APT3 do not share the same exploit supply chain. This finding \n",
+     "pub": "ShadowServer",
+     "date": "2015-08-10",
+     "rid": "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596"
+    }
+   ]
+  },
+  {
+   "subject": "Emissary Panda",
+   "predicate": "share by",
+   "object": "HYPERBRO",
+   "reports": 1,
+   "aids": [
+    "CM:e93fbf3bc680023e383c1179424f054b94a7e86f::chunk-00011::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:e93fbf3bc680023e383c1179424f054b94a7e86f::chunk-00011::ENTITY_RELATION::R2",
+     "s": "HyperBro",
+     "p": "is not shared by",
+     "o": "Iron Tiger",
+     "ev": "rshellmalware family to Iron Tiger.\nDespite the fact that same state-sponsored threat actors tend to share their malware\ntools (such as gh0st, PlugX, and Shadowpad), this is not the case for HyperBro as far as\n",
+     "pub": "Trend Micro",
+     "date": "2022-08-12",
+     "rid": "CM:e93fbf3bc680023e383c1179424f054b94a7e86f"
+    }
+   ]
+  },
+  {
+   "subject": "Emissary Panda",
+   "predicate": "uses",
+   "object": "PlugX",
+   "reports": 1,
+   "aids": [
+    "CM:449c50fa76fa2545a649262dfe8fff05b2fcedf3::chunk-00009::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:449c50fa76fa2545a649262dfe8fff05b2fcedf3::chunk-00009::ENTITY_RELATION::R4",
+     "s": "APT27",
+     "p": "does not use",
+     "o": "PlugX",
+     "ev": "typically considered to be unique to APT27, rather than a commonly shared tool \nsuch as PlugX. This could indicate that APT27 is responsible for the campaign, or \n",
+     "pub": "Medium",
+     "date": "2021-01-04",
+     "rid": "CM:449c50fa76fa2545a649262dfe8fff05b2fcedf3"
+    }
+   ]
+  },
+  {
+   "subject": "FANCY BEAR",
+   "predicate": "share as",
+   "object": "HT_Exploit generator",
+   "reports": 1,
+   "aids": [
+    "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596::chunk-00010::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596::chunk-00010::ENTITY_RELATION::R2",
+     "s": "Sofacy",
+     "p": "does not share the same exploit supply chain as",
+     "o": "HT_Exploit generator",
+     "ev": "It is not a surprise that Sofacy, a cyber espionage operator believed to be based in Russia, does \nnot share the same exploit supply chain as the actors using the HT_Exploit generator ­ many of \n",
+     "pub": "ShadowServer",
+     "date": "2015-08-10",
+     "rid": "CM:e92d19e7054c2d384d2afac5027e9fae5ea51596"
+    }
+   ]
+  },
+  {
+   "subject": "FANCY BEAR",
+   "predicate": "exfiltrates",
+   "object": "Russian cyber-criminal groups",
+   "reports": 1,
+   "aids": [
+    "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00075::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00075::ENTITY_RELATION::R1",
+     "s": "APT 28",
+     "p": "does not exfiltrate financial information from",
+     "o": "Russian cyber-criminal groups",
+     "ev": "Unlike Russian cyber-criminal groups, APT 28 does not exfiltrate financial information \nfrom targets and it does not sell the information that it gathers for profit. Instead, APT 28 \n",
+     "pub": "ICIT",
+     "date": "02/08/2016",
+     "rid": "AN:6cc38d03649b53205ea47fad7672a39480be93ab"
+    }
+   ]
+  },
+  {
+   "subject": "C++",
+   "predicate": "written_in",
+   "object": "boothelp.exe",
+   "reports": 1,
+   "aids": [
+    "CM:a6a5420dfb31ba77269ecf7fec57c2524308f131::chunk-00011::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:a6a5420dfb31ba77269ecf7fec57c2524308f131::chunk-00011::ENTITY_RELATION::R3",
+     "s": "boothelp.exe",
+     "p": "is not written in",
+     "o": "C++",
+     "ev": "language to another.  We see this with boothelp.exe, which is written in .NET–\ninstead of C++ like the other components. boothelp.exe is a downloader\n",
+     "pub": "Arbor",
+     "date": "2018-03-08",
+     "rid": "CM:a6a5420dfb31ba77269ecf7fec57c2524308f131"
+    }
+   ]
+  },
+  {
+   "subject": "Russia",
+   "predicate": "opt to of",
+   "object": "NATO",
+   "reports": 1,
+   "aids": [
+    "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b::chunk-00067::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b::chunk-00067::ENTITY_RELATION::R2",
+     "s": "Russia",
+     "p": "opted to pick a course of action not to defeat",
+     "o": "NATO",
+     "ev": "Russia opted to pick a course \nof action not to defeat NATO, \nbut NATO’s strategy. \n",
+     "pub": "NATO",
+     "date": "08/03/2015",
+     "rid": "AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b"
+    }
+   ]
+  },
+  {
+   "subject": "the group",
+   "predicate": "uses",
+   "object": "Empire PowerShell framework",
+   "reports": 1,
+   "aids": [
+    "CM:b31245aa28777ce928ce0325c7a77db3a42edc1a::chunk-00021::ENTITY_RELATION::R14"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:b31245aa28777ce928ce0325c7a77db3a42edc1a::chunk-00021::ENTITY_RELATION::R14",
+     "s": "the group",
+     "p": "no longer uses",
+     "o": "Empire PowerShell framework",
+     "ev": "movement activity, using a custom loader, Note that in 2020 the group has completely\nswitched to using CobaltStrike and is no longer using the Empire PowerShell framework\n",
+     "pub": "NCCGroup",
+     "date": "2020-06-23",
+     "rid": "CM:b31245aa28777ce928ce0325c7a77db3a42edc1a"
+    }
+   ]
+  },
+  {
+   "subject": "Indian government",
+   "predicate": "sponsor by",
+   "object": "private syndicates of threat actors",
+   "reports": 1,
+   "aids": [
+    "AN:e2631efe178d16691329f27a853a41a48387bfc4::chunk-00004::ENTITY_RELATION::R2"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:e2631efe178d16691329f27a853a41a48387bfc4::chunk-00004::ENTITY_RELATION::R2",
+     "s": "private syndicates of threat actors",
+     "p": "is not state-sponsored by",
+     "o": "Indian government",
+     "ev": "cious code itself.  All indications point to private syndicates of threat actors \nfollowing their own motivations, with no direct evidence of state-sponsorship \nby the Indian government or by any other nation. \n",
+     "pub": "Norman",
+     "date": "05/20/2013",
+     "rid": "AN:e2631efe178d16691329f27a853a41a48387bfc4"
+    }
+   ]
+  },
+  {
+   "subject": "lsass.exe process",
+   "predicate": "design to into",
+   "object": "ntuser.cat",
+   "reports": 1,
+   "aids": [
+    "CM:ae100f502bae1c22ccbaafc930363da92fee7af6::chunk-00012::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:ae100f502bae1c22ccbaafc930363da92fee7af6::chunk-00012::ENTITY_RELATION::R4",
+     "s": "“NTUSER.cat”",
+     "p": "is not designed to be loaded into",
+     "o": "lsass.exe process",
+     "ev": "to be loaded into the lsass.exe process.  \n“NTUSER.cat” uses the same software libraries as “LSSVC.dll” and also reads configuration information from the \n",
+     "pub": "F-Secure",
+     "date": "2020-08-18",
+     "rid": "CM:ae100f502bae1c22ccbaafc930363da92fee7af6"
+    }
+   ]
+  },
+  {
+   "subject": "svchost.exe process",
+   "predicate": "have as parent process",
+   "object": "wininit.exe",
+   "reports": 1,
+   "aids": [
+    "CM:75e144bb2f67929f91e7565ad9a75464d2fba7f7::chunk-00020::ENTITY_RELATION::R1"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:75e144bb2f67929f91e7565ad9a75464d2fba7f7::chunk-00020::ENTITY_RELATION::R1",
+     "s": "svchost.exe process",
+     "p": "does not have as parent process",
+     "o": "wininit.exe",
+     "ev": "A svchost.exe process that does not have wininit.exe as parent process \n",
+     "pub": "Accenture",
+     "date": "2018-08-02",
+     "rid": "CM:75e144bb2f67929f91e7565ad9a75464d2fba7f7"
+    }
+   ]
+  },
+  {
+   "subject": "WannaCry",
+   "predicate": "implement alongside",
+   "object": "NotPetya",
+   "reports": 1,
+   "aids": [
+    "AN:c7ab93fca304e61cca180f7e2e43f2071a85c749::chunk-00016::ENTITY_RELATION::R4"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "AN:c7ab93fca304e61cca180f7e2e43f2071a85c749::chunk-00016::ENTITY_RELATION::R4",
+     "s": "WannaCry",
+     "p": "was not the only ransomware type to implement worm-like functionality alongside",
+     "o": "NotPetya",
+     "ev": "Furthermore, WannaCry was not the only ransomware type to \nimplement worm-like functionality, with additional malware NotPetya \n",
+     "pub": "Dragos",
+     "date": "03/01/2018",
+     "rid": "AN:c7ab93fca304e61cca180f7e2e43f2071a85c749"
+    }
+   ]
+  },
+  {
+   "subject": "Microsoft",
+   "predicate": "signed_by",
+   "object": "EldoS RawDisk driver",
+   "reports": 1,
+   "aids": [
+    "CM:a93d869bc0d4893c042f91e40e777d72db92a77e::chunk-00006::ENTITY_RELATION::R3"
+   ],
+   "_evidence": [
+    {
+     "assertion_id": "CM:a93d869bc0d4893c042f91e40e777d72db92a77e::chunk-00006::ENTITY_RELATION::R3",
+     "s": "EldoS \nRawDisk driver",
+     "p": "is not signed by",
+     "o": "Microsoft",
+     "ev": "have been signed by Microsoft to run on the device. Since ZeroCleare relies on the EldoS \nRawDisk driver, which is not a signed driver and would therefore not run by default, the \n",
+     "pub": "IBM",
+     "date": "2019-12-04",
+     "rid": "CM:a93d869bc0d4893c042f91e40e777d72db92a77e"
+    }
+   ]
+  }
+ ]
+}
