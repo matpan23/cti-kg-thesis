@@ -72,7 +72,10 @@ Si confrontano quattro configurazioni:
 \end{itemize}
 
 \noindent
-La baseline restituisce nomi e non offset. Con la regola ufficiale, 1.709 delle sue 2.368 relazioni restano non localizzate e contano come falsi positivi; con la prima occorrenza ne restano 286.
+La baseline restituisce nomi e non posizioni nel testo, mentre lo strumento di valutazione confronta span. Per localizzarla senza modificarne l'output si usa la stessa regola applicata alla pipeline: un nome viene ancorato solo se compare una volta sola nel chunk da cui è stato estratto. Con questa regola, 1.709 delle 2.368 relazioni della baseline restano non localizzate e contano come falsi positivi. La regola penalizza in particolare la baseline, perché la pipeline restituisce le posizioni direttamente; per questo si riporta anche una seconda variante, che ancora il nome alla prima occorrenza nel chunk. Questa variante è un limite superiore ottimistico per la baseline (lascia non localizzate 286 relazioni) e serve a mostrare che il confronto non dipende dalla regola di localizzazione: anche con la variante più favorevole la baseline resta molto sotto la pipeline.
+
+\noindent
+L'output della baseline è stato letto direttamente dal componente di estrazione, senza passare dal database. Con la versione di Neo4j usata (2026.07), lo scrittore della libreria registrava le 2.216 entità ma nessuna relazione. Leggere l'output del componente prima della scrittura dà esattamente le entità e le relazioni che la libreria avrebbe salvato, ed evita che un errore di scrittura venga contato come errore di estrazione.
 
 \subsection{Risultati}
 
@@ -245,7 +248,6 @@ Le configurazioni sono cumulative:
     \item \textbf{FULL\_LLM}: fa decidere al modello le 2.404 coppie con punteggio vicino alla soglia.
 \end{itemize}
 
-% TODO: aggiungere le righe dei resolver Neo4j GraphRAG (Exact, Fuzzy, SpaCy, soglia di default 0,8).
 \begin{table}[ht]
 \centering
 \small
@@ -253,6 +255,10 @@ Le configurazioni sono cumulative:
 \begin{tabular}{lccccccc}
 \toprule
 Config. & $\tau$ & B$^3$ P & B$^3$ R & B$^3$ F1 & CEAF-e & False merge & Cross-alias R \\
+\midrule
+GraphRAG Exact & -- & 1{,}000 & 0{,}420 & 0{,}591 & 0{,}451 & 0{,}000 & 0{,}000 \\
+GraphRAG Fuzzy & 0{,}80 & 0{,}170 & 0{,}726 & 0{,}276 & 0{,}227 & 0{,}953 & 0{,}607 \\
+GraphRAG SpaCy & 0{,}80 & 0{,}944 & 0{,}431 & 0{,}592 & 0{,}452 & 0{,}271 & 0{,}062 \\
 \midrule
 EXACT & -- & 1{,}000 & 0{,}498 & 0{,}665 & 0{,}585 & 0{,}000 & 0{,}000 \\
 STRING & -- & 0{,}999 & 0{,}503 & 0{,}669 & 0{,}591 & 0{,}000 & 0{,}004 \\
@@ -269,6 +275,15 @@ FULL\_LLM & 0{,}94$^*$ & 0{,}941 & 0{,}588 & 0{,}724 & 0{,}634 & 0{,}215 & 0{,}1
 \end{table}
 
 \subsection{Risultati}
+
+\paragraph{Baseline: i resolver di Neo4j GraphRAG.}
+La libreria offre tre resolver, che lavorano dentro Neo4j unendo i nodi con la stessa etichetta: identità del nome (Exact), similarità di stringa WRatio di RapidFuzz (Fuzzy) e similarità coseno dei vettori spaCy \texttt{en\_core\_web\_lg} (SpaCy), entrambe con la soglia di default 0{,}8. Sono stati riprodotti offline sullo stesso grafo, usando le funzioni di similarità della libreria e la sua procedura di consolidamento, così da valutarli con lo stesso strumento (Tabella~\ref{tab:er}).
+\begin{itemize}
+    \item Exact è più debole del nostro EXACT (B$^3$ F1 0{,}591 contro 0{,}665), perché tiene separati nodi con lo stesso nome ma tipi diversi: in un grafo schema-free lo stesso gruppo è a volte \emph{threat actor} e a volte \emph{APT group}.
+    \item Fuzzy unisce quasi tutto: il WRatio confronta anche sottostringhe, e nomi brevi come \emph{apt} risultano simili a decine di altri. Il recall cross-alias sale a 0{,}607, ma con un false merge del 95\%.
+    \item SpaCy usa vettori di parola generici, senza conoscenza dei nomi CTI, e aggiunge false merge senza recuperare alias.
+\end{itemize}
+La cascata della tesi supera tutte e tre le baseline sulla B$^3$ F1, con una precisione paragonabile a quella di SpaCy ma un recall più alto di 16 punti.
 
 \paragraph{Gli alias dichiarati nei testi portano quasi tutto il guadagno.}
 Il passaggio da STRING ad ALIAS\_TEXT porta la B$^3$ F1 da 0{,}669 a 0{,}720 e il recall cross-alias da 0{,}004 a 0{,}169 (Tabella~\ref{tab:er}). Gli stadi successivi aggiungono meno di un centesimo di F1: per rispettare il vincolo sui false merge la soglia sugli embedding resta molto alta, e le fusioni che produce riguardano quasi tutte nomi che la ground truth non copre (si veda il campione umano più avanti). La Figura~\ref{fig:er_curve} mostra il compromesso: abbassando la soglia, il recall sale di pochi punti mentre i false merge su DEV crescono fino al 70\%.
@@ -330,6 +345,37 @@ La configurazione scelta dal protocollo su DEV migliora quindi le metriche sulle
     \item le coppie confermate dal modello diventano \texttt{POSSIBLY\_SAME\_AS};
     \item la similarità tra embedding serve solo a generare candidati e non decide da sola nessuna fusione.
 \end{itemize}
+
+\subsection{Cancello 5}
+
+Il Cancello~5 richiedeva che la cascata completa superasse sia l'exact match sia il resolver di Neo4j GraphRAG sul collegamento cross-report, senza un false merge superiore a quello di STRING.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lccc}
+\toprule
+Sistema & Cluster collegati (su 95) & Coppie cross-report unite & False merge \\
+\midrule
+GraphRAG Exact & 23 (0{,}242) & 0{,}211 & 0{,}000 \\
+GraphRAG Fuzzy & 37 (0{,}390) & 0{,}673 & 0{,}953 \\
+GraphRAG SpaCy & 23 (0{,}242) & 0{,}259 & 0{,}271 \\
+EXACT & 40 (0{,}421) & 0{,}239 & 0{,}000 \\
+STRING & 40 (0{,}421) & 0{,}242 & 0{,}000 \\
+FULL\_LLM & 42 (0{,}442) & 0{,}379 & 0{,}215 \\
+\bottomrule
+\end{tabular}
+\caption{Collegamento cross-report sul TEST: cluster di riferimento presenti in più report che il sistema riunisce interamente, e quota di coppie di menzioni di report diversi unite correttamente.}
+\label{tab:gate5}
+\end{table}
+
+\noindent
+Il Cancello~5 non è superato (Tabella~\ref{tab:gate5}).
+\begin{itemize}
+    \item Rispetto al resolver di Neo4j GraphRAG la cascata collega quasi il doppio dei cluster (42 contro 23 di Exact e SpaCy); Fuzzy ottiene più coppie solo perché unisce quasi tutto.
+    \item Rispetto all'exact match della tesi il guadagno sui cluster interamente collegati è di due su 95, non apprezzabile; sulle coppie cross-report unite è di 14 punti.
+    \item Il false merge della cascata sul TEST (0{,}215) è molto superiore a quello di STRING. Come si è visto, è dovuto ad alias che i report dichiarano ma che le liste di riferimento non accettano.
+\end{itemize}
+% TODO: decisione del relatore sulla riformulazione del contributo (piano, settimana 8).
 
 % TODO: sezione RQ4 (settimane 9-13).
 \newpage
