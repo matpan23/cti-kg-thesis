@@ -79,3 +79,21 @@ LLM adjudication: 2,500 band pairs → 464 SAME / 947 DIFFERENT / 1,089 UNSURE. 
 With v6.1 the DEV cap is feasible at every stage. Gate 5: still NOT PASSED (false merge > STRING). Over EXACT the gain is
 +7/103 fully linked clusters (v5.2: +2/95). Layer 3 v6.1: 114,521 canonical entities (conservative), 44,466 observed
 relations, 263 supported by more than one report (v5.2: 37).
+
+## False merges split by origin (v6.1 TEST, engineer request) — `src/week6_er_false_merge_split.py`
+
+Pairwise false merges (two TEST mentions of different reference clusters in one predicted cluster), attributed to the
+cheapest configuration that already makes them.
+
+| Config | False-merge pairs | String identity | In-text alias (rejected by MITRE/Malpedia) | Rest (embedding, graph, LLM) |
+|---|---|---|---|---|
+| ALIAS_TEXT (= conservative SAME_AS, "exact + alias") | 24,147 | 8 | 24,139 (100%) | 0 |
+| EMB_GRAPH | 24,300 | 8 | 24,139 (99.3%) | 153 (0.6%) |
+| FULL_LLM (official) | 24,278 | 8 | 24,139 (99.4%) | 131 (0.5%) |
+
+Largest disagreements (pairs): APT38 ↔ APT37 18,907; APT38 ↔ Opal Sleet 2,590; Naikon ↔ Goblin Panda 1,768;
+APT37 ↔ Opal Sleet 730; Magic Hound ↔ CURIUM 133; APT30 ↔ Lotus Blossom 11. They come from alias statements in the
+reports, sometimes chained by transitivity through the union-find.
+
+Conservative rule (layer 3): its SAME_AS is exactly ALIAS_TEXT. TEST false-merge rate 0.159 (B³ P .953, R .595, F1 .732).
+Decided after the blind human sample on v5.2, kept separate from the official result (FULL_LLM).

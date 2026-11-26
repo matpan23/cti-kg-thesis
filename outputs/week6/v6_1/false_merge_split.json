@@ -1,0 +1,167 @@
+{
+ "ALIAS_TEXT": {
+  "false_merge_pairs": 24147,
+  "string": 8,
+  "in_text_alias": 24139,
+  "rest": 0,
+  "share": {
+   "string": 0.0,
+   "in_text_alias": 1.0,
+   "rest": 0.0
+  },
+  "top_alias_disagreements": [
+   [
+    [
+     "REF-0027",
+     "REF-0058"
+    ],
+    18907
+   ],
+   [
+    [
+     "REF-0027",
+     "REF-0598"
+    ],
+    2590
+   ],
+   [
+    [
+     "REF-0016",
+     "REF-0408"
+    ],
+    1768
+   ],
+   [
+    [
+     "REF-0058",
+     "REF-0598"
+    ],
+    730
+   ],
+   [
+    [
+     "REF-0050",
+     "REF-0127"
+    ],
+    133
+   ],
+   [
+    [
+     "REF-0013",
+     "REF-0026"
+    ],
+    11
+   ]
+  ]
+ },
+ "EMB_GRAPH": {
+  "false_merge_pairs": 24300,
+  "string": 8,
+  "in_text_alias": 24139,
+  "rest": 153,
+  "share": {
+   "string": 0.0,
+   "in_text_alias": 0.993,
+   "rest": 0.006
+  },
+  "top_alias_disagreements": [
+   [
+    [
+     "REF-0027",
+     "REF-0058"
+    ],
+    18907
+   ],
+   [
+    [
+     "REF-0027",
+     "REF-0598"
+    ],
+    2590
+   ],
+   [
+    [
+     "REF-0016",
+     "REF-0408"
+    ],
+    1768
+   ],
+   [
+    [
+     "REF-0058",
+     "REF-0598"
+    ],
+    730
+   ],
+   [
+    [
+     "REF-0050",
+     "REF-0127"
+    ],
+    133
+   ],
+   [
+    [
+     "REF-0013",
+     "REF-0026"
+    ],
+    11
+   ]
+  ]
+ },
+ "FULL_LLM": {
+  "false_merge_pairs": 24278,
+  "string": 8,
+  "in_text_alias": 24139,
+  "rest": 131,
+  "share": {
+   "string": 0.0,
+   "in_text_alias": 0.994,
+   "rest": 0.005
+  },
+  "top_alias_disagreements": [
+   [
+    [
+     "REF-0027",
+     "REF-0058"
+    ],
+    18907
+   ],
+   [
+    [
+     "REF-0027",
+     "REF-0598"
+    ],
+    2590
+   ],
+   [
+    [
+     "REF-0016",
+     "REF-0408"
+    ],
+    1768
+   ],
+   [
+    [
+     "REF-0058",
+     "REF-0598"
+    ],
+    730
+   ],
+   [
+    [
+     "REF-0050",
+     "REF-0127"
+    ],
+    133
+   ],
+   [
+    [
+     "REF-0013",
+     "REF-0026"
+    ],
+    11
+   ]
+  ]
+ }
+}

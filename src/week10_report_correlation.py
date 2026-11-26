@@ -97,7 +97,8 @@ def evaluate(rank, gt, ks=(1, 5, 10)):
         res["R@10"] += sum(1 for i in hits if i < 10) / len(rel)
         res["MRR"] += 1 / (hits[0] + 1) if hits else 0.0
         res["MAP"] += sum((j + 1) / (i + 1) for j, i in enumerate(hits)) / len(rel)
-        rows.append({"query": q, "n_relevant": len(rel), "first_hit_rank": hits[0] + 1 if hits else ""})
+        rows.append({"query": q, "n_relevant": len(rel), "first_hit_rank": hits[0] + 1 if hits else "",
+                     "ap": round(sum((j + 1) / (i + 1) for j, i in enumerate(hits)) / len(rel), 6)})
     return {k: round(v / n, 4) for k, v in res.items()} | {"queries": n}, rows
 
 def rrf(*ranks, k=60):
@@ -107,6 +108,24 @@ def rrf(*ranks, k=60):
             for i, (r, _) in enumerate(rk(q)): acc[r] += 1 / (k + i + 1)
         return sorted(acc.items(), key=lambda x: (-x[1], x[0]))
     return rank
+
+def bootstrap_ci(per, ground_truth="CAMPAIGN_FOLDER", n=2000, seed=42):
+    """95% percentile CI over queries for P@1, MRR, MAP per method, and paired differences vs TEXT_BM25."""
+    import random
+    by = defaultdict(dict)
+    for r in per:
+        if r["ground_truth"] == ground_truth:
+            fh = r["first_hit_rank"]
+            by[r["method"]][r["query"]] = (1.0 if fh == 1 else 0.0, 1 / fh if fh else 0.0, r["ap"])
+    qs = sorted(next(iter(by.values()))); rng = random.Random(seed); out = {}
+    samples = [[qs[rng.randrange(len(qs))] for _ in qs] for _ in range(n)]
+    ci = lambda v: [round(sorted(v)[int(0.025 * n)], 3), round(sorted(v)[int(0.975 * n) - 1], 3)]
+    for m, d in by.items():
+        out[m] = {name: ci([sum(d[q][i] for q in s) / len(s) for s in samples]) for i, name in enumerate(("P@1", "MRR", "MAP"))}
+        if m != "TEXT_BM25" and "TEXT_BM25" in by:
+            b = by["TEXT_BM25"]
+            out[m]["diff_vs_TEXT_BM25"] = {name: ci([sum(d[q][i] - b[q][i] for q in s) / len(s) for s in samples]) for i, name in enumerate(("P@1", "MRR", "MAP"))}
+    return out
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--tag", default="v5_2"); ap.add_argument("--methods", default="TEXT_TFIDF,TEXT_BM25,NAMES_EXACT,KG_CONSERVATIVE,KG_PROTOCOL,HYBRID_RRF"); a = ap.parse_args()
@@ -133,8 +152,9 @@ def main():
             res[meth][g], rows = evaluate(rank, gt)
             per += [{"method": meth, "ground_truth": g, **r} for r in rows]
         print(meth, json.dumps(res[meth]), flush=True)
+    res["ci95_campaign_folder"] = bootstrap_ci(per)
     (out / "report_correlation_metrics.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
-    write_csv(out / "report_correlation_per_query.csv", per, ["method", "ground_truth", "query", "n_relevant", "first_hit_rank"])
+    write_csv(out / "report_correlation_per_query.csv", per, ["method", "ground_truth", "query", "n_relevant", "first_hit_rank", "ap"])
 
 if __name__ == "__main__":
     main()

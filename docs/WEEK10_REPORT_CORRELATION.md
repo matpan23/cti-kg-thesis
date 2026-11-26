@@ -72,3 +72,17 @@ Poison Ivy, QuasarRAT); Iran (Charming Kitten, OilRig, MuddyWater, APT33, Shamoo
 DarkHotel); South Asia (Patchwork, Transparent Tribe, njRAT); Winnti/ShadowPad/APT17; cybercrime (TA505, Dridex,
 TrickBot, Emotet); Russia (APT28/Fancy Bear/Sednit, CozyDuke/MiniDuke/the Dukes); older Chinese APTs (Deep Panda,
 APT1, Naikon, Tonto Team). With v6.1 the generic hub of v5.2 is replaced by a tooling community.
+
+## 95% bootstrap CIs, campaign ground truth (v6.1; 54 queries, 2,000 resamples, seed 42)
+
+| Method | P@1 | MRR | MAP | P@1 − BM25 | MAP − BM25 |
+|---|---|---|---|---|---|
+| TEXT_BM25 | .815 [.704, .907] | .875 [.799, .944] | .809 [.731, .885] | – | – |
+| TEXT_TFIDF | .815 [.704, .907] | .872 [.794, .944] | .809 [.729, .889] | [−.056, +.056] | [−.027, +.027] |
+| NAMES_EXACT | .593 [.463, .722] | .630 [.503, .751] | .569 [.452, .679] | [−.352, −.093] | [−.346, −.136] |
+| KG_PROTOCOL | .593 [.463, .722] | .630 [.503, .751] | .570 [.454, .681] | [−.352, −.093] | [−.345, −.134] |
+| HYBRID_RRF | .667 [.537, .778] | .733 [.628, .831] | .691 [.588, .788] | [−.259, −.037] | [−.206, −.036] |
+
+On the primary (campaign) ground truth text retrieval is significantly better than entity-based and hybrid ranking
+(all CIs of the difference exclude 0). The graph's advantage appears only on the secondary actor ground truth,
+which favours name-based methods.
