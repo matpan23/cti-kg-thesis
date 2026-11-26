@@ -92,3 +92,28 @@ direction normalised for C1/C2. Report distinct facts, facts supported by ≥ 2 
 **Interpretation rule (fixed now).** A higher agreement under C2 counts as evidence that layer 2 helps only together
 with Measure 2: an equality obtained through a fusion is as reliable as that fusion's precision.
 Negative results are reported as such. No configuration is tuned on the Gold.
+
+---
+
+## 7. Amendment A4 (2026-11-26, committed before the run)
+
+**Question.** How much do the results depend on the model family? (A4: cloud vs open-weight vs GLiNER.)
+
+**Systems.**
+- **Cloud (reference, already frozen):** v6.1 on gpt-4.1-mini, Gold25 run of week 5.
+- **Open-weight:** Llama-3.3-70B-Instruct (Azure AI Foundry, Global Standard, deployment `Llama-3.3-70B-Instruct`).
+  Same frozen v6.1 system prompt and user message, same 317 Gold25 chunks and evidence units, temperature 0,
+  seed 42. The only difference is how the output format is enforced. The Azure structured-output (`parse`) path
+  is not available for this model, so the JSON Schema of the same Pydantic model is appended to the system prompt,
+  JSON mode is requested, and the output is validated with the same Pydantic class. One repair retry is allowed
+  per chunk, quoting the validation error. Chunks still invalid count as failed, and their items as missing.
+  Same downstream: occurrence split R2 + grounding R1, export with `--dedup`, harness v2.1. Predicates absent from
+  the map are added with the frozen deterministic rule (`week9_extend_predicate_map_full.py`, separate output file;
+  the Gold25 map is not modified).
+- **GLiNER (entities only):** the frozen GLiNER proposals that formed the entity candidate universe of the Gold
+  (`urchade/gliner_medium-v2.1`, threshold 0.3; candidates `MC*`, 7,458; human additions `HM*` excluded).
+  Limit stated in advance: the Gold spans are these proposals, so GLiNER is favoured on span boundaries. Its
+  entity scores are an upper bound for GLiNER, not a fair comparison.
+
+**Metrics.** Entity Exact/Partial, Pair Detection, Relation Exact/Partial/Strict (A_OR_B), per-type entity
+scores, predicate compatibility given a correct pair, failure rate, tokens, cost. Single official run, no tuning.

@@ -1,0 +1,13 @@
+experiment:
+  id: week11-a4-llama33-grounding-r2-gold25
+  source_run: week11-a4-llama33-70b-gold25
+paths:
+  raw_extractions: outputs/week11/a4/llama33/r2/raw_chunk_extractions_r2.jsonl
+  challenge_chunks: outputs/week5/extraction_v6/gold25_chunks.jsonl
+  output_dir: outputs/week11/a4/llama33/grounding_r2
+grounding:
+  max_adjacent_mention_expansion_units: 1
+  max_assertion_endpoint_closure_extra_units: 2
+frozen_scale_policy:
+  automatic_valid_empty_recovery: false
+  R2_indiscriminate_second_pass: false

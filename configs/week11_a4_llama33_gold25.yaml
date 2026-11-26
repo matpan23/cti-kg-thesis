@@ -1,0 +1,18 @@
+experiment:
+  id: week11-a4-llama33-70b-gold25
+  seed: 42
+  scope: A4_OPEN_WEIGHT_GOLD25_317
+paths:
+  input_chunks: outputs/week5/extraction_v6/gold25_chunks.jsonl
+  output_dir: outputs/week11/a4/llama33/raw
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: OPEN_WEIGHT_DEPLOYMENT_NAME
+prompt:
+  version: week5-schemafree-cti-v6-1-guideline-aligned
+generation:
+  temperature: 0.0
+run:
+  max_workers: 2
+  sdk_max_retries: 8
