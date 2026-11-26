@@ -59,3 +59,36 @@ v5.2 + grounding R1, SHA-256 verified; 872 entity relations, endpoint offsets by
 Before this file was committed, the coordinator ran the v2.1 harness once without the extended
 map to check coverage. That run produced only Entity and Pair Detection scores (both independent
 of the alternative-assertion rule's predicate content); no Exact/Partial/Strict score existed.
+
+---
+
+## 6. Amendment A2 (2026-11-26, written and committed before any A2 number is computed)
+
+**Question.** Does the predicate layer (layer 2) help: is a relation recognised more often as the same fact once
+predicates are normalised and canonicalised, and at which cost in wrong fusions?
+
+**Configurations** (the three of the plan, week 11):
+- **C0 — no canonicalisation**: predicate = raw string after `lexical_norm` (case, whitespace, outer punctuation);
+- **C1 — deterministic normalisation only**: Week 4b v2 Step-1 `norm_key` + direction attribute;
+- **C2 — normalisation + canonicalisation (EDC)**: canonical id of the frozen post-repair registry + direction.
+All mappings come from the frozen extended predicate map (`raw_to_canonical_v2_1_extended.csv`), no new LLM call.
+
+**Measure 1 — relation agreement with the Gold (Gold25, all 25 reports, official variant A_OR_B).**
+Endpoint rule held fixed at the Pair Detection rule (both endpoints overlap, one-to-one greedy matching as the
+harness). A prediction matches a gold unit under Ck if, for at least one gold alternative, the predicates are equal
+under Ck **and the direction is consistent**: C0 requires the DIRECT orientation; C1 and C2 require DIRECT when
+the two direction attributes agree and REVERSED when they differ. Systems: thesis pipeline **v6.1** (main) and v5.2.
+Report P/R/F1 per configuration, and the paired bootstrap 95% CI (1,000 resamples of the 25 reports, seed 42) of
+the F1 differences C1−C0 and C2−C1.
+
+**Measure 2 — schema compression and fusion correctness (corpus v5.2, frozen Week 4b numbers, no new run).**
+Distinct units, compression ratio, assertion share on shared units; fusion precision with Wilson 95% CI:
+C1 = the 200 deterministic pairs (final adjudicated set, κ reported as is), C2 increment = the 38 post-repair pairs.
+
+**Measure 3 — cross-report aggregation in the graph (corpus v6.1, layer 3 conservative entities).**
+For each Ck, aggregate the v6.1 entity relations by (subject entity, predicate key, object entity), with inverse
+direction normalised for C1/C2. Report distinct facts, facts supported by ≥ 2 reports, and distinct relation types.
+
+**Interpretation rule (fixed now).** A higher agreement under C2 counts as evidence that layer 2 helps only together
+with Measure 2: an equality obtained through a fusion is as reliable as that fusion's precision.
+Negative results are reported as such. No configuration is tuned on the Gold.
