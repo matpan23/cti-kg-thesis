@@ -1,0 +1,33 @@
+{
+ "s1": {
+  "head_keys": 400,
+  "canonical_types": 209,
+  "shared_keys_with_full": 353,
+  "pairwise_precision_vs_full": 0.841,
+  "pairwise_recall_vs_full": 0.782,
+  "pairwise_f1": 0.811,
+  "ari_vs_full": 0.8095
+ },
+ "s2": {
+  "head_keys": 400,
+  "canonical_types": 212,
+  "shared_keys_with_full": 349,
+  "pairwise_precision_vs_full": 0.906,
+  "pairwise_recall_vs_full": 0.767,
+  "pairwise_f1": 0.83,
+  "ari_vs_full": 0.8292
+ },
+ "s3": {
+  "head_keys": 400,
+  "canonical_types": 203,
+  "shared_keys_with_full": 355,
+  "pairwise_precision_vs_full": 0.764,
+  "pairwise_recall_vs_full": 0.834,
+  "pairwise_f1": 0.797,
+  "ari_vs_full": 0.7956
+ },
+ "full": {
+  "head_keys": 400,
+  "canonical_types": 201
+ }
+}

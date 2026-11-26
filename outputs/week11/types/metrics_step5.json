@@ -1,0 +1,268 @@
+{
+ "mentions": 231058,
+ "raw_types": 23708,
+ "norm_keys": 18461,
+ "head_keys": 400,
+ "head_canonical_types": 201,
+ "head_mentions_share": 0.7352,
+ "units_total": 18262,
+ "L1_raw_to_key": {
+  "compression": 1.284,
+  "mentions_on_shared_key": 0.8591,
+  "units_for_80pct": 844,
+  "units_for_90pct": 3393
+ },
+ "L2_key_to_canonical_head": {
+  "compression": 1.99,
+  "head_mentions_on_shared_canonical": 0.869,
+  "canonical_with_2plus_keys": 74
+ },
+ "L3_raw_to_canonical": {
+  "compression": 1.298,
+  "mentions_on_shared_unit": 0.8626,
+  "units_for_80pct": 645,
+  "units_for_90pct": 3194
+ },
+ "top_canonical_types": [
+  {
+   "canonical_id": "T0001",
+   "name": "domain_name",
+   "mentions": 16760,
+   "keys": "domain name | domain | internet domain | c c domain | internet domain name"
+  },
+  {
+   "canonical_id": "T0005",
+   "name": "threat_actor",
+   "mentions": 12998,
+   "keys": "threat actor | threat group | threat actor group | cyber threat actor | cybercriminal group | cyber threat actor group | hacker group | actor | cyber threat group | group | state actor | attack group "
+  },
+  {
+   "canonical_id": "T0002",
+   "name": "organization",
+   "mentions": 12933,
+   "keys": "organization | company | government organization | security company | security vendor | cybersecurity company | security organization"
+  },
+  {
+   "canonical_id": "T0003",
+   "name": "malware",
+   "mentions": 10803,
+   "keys": "malware | malicious software | malicious code"
+  },
+  {
+   "canonical_id": "T0004",
+   "name": "country",
+   "mentions": 9016,
+   "keys": "country | geopolitical entity | targeted country | geopolitical location | nation state | nation | target country"
+  },
+  {
+   "canonical_id": "T0008",
+   "name": "ip_address",
+   "mentions": 6681,
+   "keys": "ip address | ipv4 address | ipv4address"
+  },
+  {
+   "canonical_id": "T0007",
+   "name": "file_name",
+   "mentions": 5152,
+   "keys": "file name | filename"
+  },
+  {
+   "canonical_id": "T0006",
+   "name": "sha256_hash",
+   "mentions": 4949,
+   "keys": "sha256 hash | sha 256 hash"
+  },
+  {
+   "canonical_id": "T0009",
+   "name": "malware_name",
+   "mentions": 3751,
+   "keys": "malware name | malware detection name | malware alia | malware or tool name"
+  },
+  {
+   "canonical_id": "T0019",
+   "name": "tool",
+   "mentions": 3676,
+   "keys": "tool | software tool | malware tool | malware or tool | attack tool | tool name"
+  },
+  {
+   "canonical_id": "T0010",
+   "name": "sha1_hash",
+   "mentions": 3303,
+   "keys": "sha1 hash | sha 1 hash"
+  },
+  {
+   "canonical_id": "T0025",
+   "name": "location",
+   "mentions": 3215,
+   "keys": "location | geographic location | geographic region | region | geography | address"
+  },
+  {
+   "canonical_id": "T0018",
+   "name": "malware_component",
+   "mentions": 3160,
+   "keys": "malware component | malware payload | malware implant | malware module | payload | malware loader | implant | malicious software component | loader"
+  },
+  {
+   "canonical_id": "T0026",
+   "name": "software",
+   "mentions": 2660,
+   "keys": "software | software product | software application | application | web browser | browser | utility"
+  },
+  {
+   "canonical_id": "T0011",
+   "name": "url",
+   "mentions": 2644,
+   "keys": "url"
+  },
+  {
+   "canonical_id": "T0014",
+   "name": "file",
+   "mentions": 2435,
+   "keys": "file | dll file"
+  },
+  {
+   "canonical_id": "T0013",
+   "name": "person",
+   "mentions": 2416,
+   "keys": "person | individual | person name"
+  },
+  {
+   "canonical_id": "T0020",
+   "name": "hash",
+   "mentions": 2370,
+   "keys": "hash | file hash"
+  },
+  {
+   "canonical_id": "T0012",
+   "name": "file_path",
+   "mentions": 2354,
+   "keys": "file path | file system path"
+  },
+  {
+   "canonical_id": "T0015",
+   "name": "executable_file",
+   "mentions": 2323,
+   "keys": "executable file | executable | windows executable | software executable"
+  },
+  {
+   "canonical_id": "T0022",
+   "name": "target_sector",
+   "mentions": 2298,
+   "keys": "target sector | industry sector | sector | targeted sector | victim sector"
+  },
+  {
+   "canonical_id": "T0017",
+   "name": "md5_hash",
+   "mentions": 2055,
+   "keys": "md5 hash | md5 file hash"
+  },
+  {
+   "canonical_id": "T0023",
+   "name": "command_and_control_server",
+   "mentions": 1995,
+   "keys": "command and control server | c2 domain | command and control domain | command and control infrastructure | c2 server | c2 server domain | malware command and control server"
+  },
+  {
+   "canonical_id": "T0016",
+   "name": "malware_family",
+   "mentions": 1973,
+   "keys": "malware family"
+  },
+  {
+   "canonical_id": "T0021",
+   "name": "software_component",
+   "mentions": 1780,
+   "keys": "software component | software module | module"
+  },
+  {
+   "canonical_id": "T0044",
+   "name": "campaign",
+   "mentions": 1537,
+   "keys": "campaign | cyber threat campaign | operation | cyber operation | malware campaign | cyber attack campaign | cyber campaign | cyber espionage campaign | attack campaign"
+  },
+  {
+   "canonical_id": "T0036",
+   "name": "target_organization",
+   "mentions": 1443,
+   "keys": "target organization | targeted organization | victim organization | target organization type | target organization class"
+  },
+  {
+   "canonical_id": "T0034",
+   "name": "function",
+   "mentions": 1411,
+   "keys": "function | window api function | api function | function name | software function | method"
+  },
+  {
+   "canonical_id": "T0024",
+   "name": "email_address",
+   "mentions": 1208,
+   "keys": "email address"
+  },
+  {
+   "canonical_id": "T0027",
+   "name": "process",
+   "mentions": 1171,
+   "keys": "process | software process | window process | system process | executable process"
+  },
+  {
+   "canonical_id": "T0038",
+   "name": "malicious_file",
+   "mentions": 1076,
+   "keys": "malicious file | malware file | malicious dll | malicious dll file"
+  },
+  {
+   "canonical_id": "T0078",
+   "name": "malware_backdoor",
+   "mentions": 1030,
+   "keys": "malware backdoor | backdoor | remote access trojan | backdoor malware | webshell | web shell | remote access tool"
+  },
+  {
+   "canonical_id": "T0031",
+   "name": "infrastructure",
+   "mentions": 976,
+   "keys": "infrastructure | network infrastructure | infrastructure component | network resource"
+  },
+  {
+   "canonical_id": "T0028",
+   "name": "malware_variant",
+   "mentions": 849,
+   "keys": "malware variant | malware version"
+  },
+  {
+   "canonical_id": "T0047",
+   "name": "technique",
+   "mentions": 839,
+   "keys": "technique | attack technique | persistence mechanism | attack method"
+  },
+  {
+   "canonical_id": "T0042",
+   "name": "target_group",
+   "mentions": 816,
+   "keys": "target group | targeted group | user group | victim group | target organization group"
+  },
+  {
+   "canonical_id": "T0033",
+   "name": "file_type",
+   "mentions": 813,
+   "keys": "file type | file format"
+  },
+  {
+   "canonical_id": "T0039",
+   "name": "vulnerability_identifier",
+   "mentions": 775,
+   "keys": "vulnerability identifier | cve identifier | software vulnerability identifier"
+  },
+  {
+   "canonical_id": "T0032",
+   "name": "operating_system",
+   "mentions": 719,
+   "keys": "operating system | operating system platform"
+  },
+  {
+   "canonical_id": "T0046",
+   "name": "registry_key",
+   "mentions": 703,
+   "keys": "registry key | windows registry key"
+  }
+ ]
+}

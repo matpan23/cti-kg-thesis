@@ -1,0 +1,27 @@
+{
+ "s1": {
+  "total_mentions": 254497,
+  "head_keys": 400,
+  "head_coverage": 0.749,
+  "cap_binding": true,
+  "distinct_keys": 13429,
+  "distinct_reports_in_sample": 625
+ },
+ "s2": {
+  "total_mentions": 226185,
+  "head_keys": 400,
+  "head_coverage": 0.744,
+  "cap_binding": true,
+  "distinct_keys": 12668,
+  "distinct_reports_in_sample": 609
+ },
+ "s3": {
+  "total_mentions": 221010,
+  "head_keys": 400,
+  "head_coverage": 0.736,
+  "cap_binding": true,
+  "distinct_keys": 12625,
+  "distinct_reports_in_sample": 611
+ },
+ "extra_keys_to_define": 118
+}

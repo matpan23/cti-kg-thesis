@@ -1,0 +1,16 @@
+{
+ "verified_types": 36,
+ "verified_mentions": 136056,
+ "stix_aligned_types": 0.972,
+ "stix_aligned_mentions": 0.99,
+ "attack_aligned_types": 0.278,
+ "attack_aligned_mentions": 0.299,
+ "either_aligned_types": 0.972,
+ "llm_human_agreement_stix": 0.889,
+ "llm_human_agreement_attack": 0.833,
+ "unaligned_types": [
+  "function"
+ ],
+ "reference": "AutoSchemaKG 92%",
+ "note": "empty human cell = human confirmed the LLM mapping"
+}

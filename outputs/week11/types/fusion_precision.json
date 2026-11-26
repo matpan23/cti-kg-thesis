@@ -1,0 +1,17 @@
+{
+ "fusion_precision": 0.33,
+ "fusion_precision_wilson95": [
+  0.246,
+  0.427
+ ],
+ "n_fused": 100,
+ "missed_fusion_rate_near_nonfused": 0.18,
+ "missed_fusion_wilson95": [
+  0.098,
+  0.308
+ ],
+ "n_near": 50,
+ "target": 0.85,
+ "meets_target": false,
+ "annotator": "single human (Matteo), no kappa"
+}
