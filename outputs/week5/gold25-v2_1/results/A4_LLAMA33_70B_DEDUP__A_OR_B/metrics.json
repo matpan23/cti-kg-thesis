@@ -1,0 +1,93 @@
+{
+  "version": "week5-evaluation-harness-v2_1",
+  "scope": "FULL_GOLD",
+  "system_name": "A4_LLAMA33_70B_DEDUP",
+  "gold_variant": "A_OR_B",
+  "predicate_map": "../outputs/week9/predicate_map/raw_to_canonical_a4_llama33_full.csv",
+  "counts": {
+    "reports": 25,
+    "gold_entities": 3783,
+    "pred_entities": 4317,
+    "gold_relation_units": 1332,
+    "gold_relation_alternatives": 2349,
+    "pred_relations": 1279,
+    "excluded_event_arguments": 0,
+    "relation_endpoint_failures": 0,
+    "predicates_missing_from_map": 0
+  },
+  "entity_exact": {
+    "status": "ASSESSED",
+    "gold": 3783,
+    "predictions": 4317,
+    "tp": 2087,
+    "fp": 2230,
+    "fn": 1696,
+    "precision": 0.483438,
+    "recall": 0.551679,
+    "f1": 0.515309
+  },
+  "entity_partial": {
+    "status": "ASSESSED",
+    "gold": 3783,
+    "predictions": 4317,
+    "tp": 2459,
+    "fp": 1858,
+    "fn": 1324,
+    "precision": 0.569609,
+    "recall": 0.650013,
+    "f1": 0.60716
+  },
+  "pair_detection": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 1279,
+    "tp": 262,
+    "fp": 1017,
+    "fn": 1070,
+    "precision": 0.204848,
+    "recall": 0.196697,
+    "f1": 0.200689
+  },
+  "relation_exact": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 1279,
+    "tp": 100,
+    "fp": 1179,
+    "fn": 1232,
+    "precision": 0.078186,
+    "recall": 0.075075,
+    "f1": 0.076599
+  },
+  "relation_partial": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 1279,
+    "tp": 170,
+    "fp": 1109,
+    "fn": 1162,
+    "precision": 0.132916,
+    "recall": 0.127628,
+    "f1": 0.130218
+  },
+  "relation_strict": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 1279,
+    "tp": 75,
+    "fp": 1204,
+    "fn": 1257,
+    "precision": 0.05864,
+    "recall": 0.056306,
+    "f1": 0.057449
+  },
+  "gate4": {
+    "metric": "pooled_relation_partial_f1",
+    "threshold": 0.75,
+    "status": "FAIL"
+  },
+  "negation": {
+    "gold_negated_units": 5,
+    "partial_matches_on_negated": 1
+  }
+}

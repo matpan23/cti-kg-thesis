@@ -1,0 +1,63 @@
+{
+ "a": "THESIS_PIPELINE_V6_1_OS_DEDUP",
+ "b": "A4_LLAMA33_70B_DEDUP",
+ "reports": 25,
+ "draws": 2000,
+ "seed": 42,
+ "metrics": {
+  "entity_exact": {
+   "f1_a": 0.474,
+   "f1_b": 0.515,
+   "diff_a_minus_b": -0.041,
+   "ci95": [
+    -0.106,
+    0.024
+   ]
+  },
+  "entity_partial": {
+   "f1_a": 0.634,
+   "f1_b": 0.607,
+   "diff_a_minus_b": 0.027,
+   "ci95": [
+    -0.008,
+    0.063
+   ]
+  },
+  "relation_pair": {
+   "f1_a": 0.227,
+   "f1_b": 0.201,
+   "diff_a_minus_b": 0.026,
+   "ci95": [
+    -0.023,
+    0.104
+   ]
+  },
+  "relation_exact": {
+   "f1_a": 0.084,
+   "f1_b": 0.077,
+   "diff_a_minus_b": 0.008,
+   "ci95": [
+    -0.032,
+    0.057
+   ]
+  },
+  "relation_partial": {
+   "f1_a": 0.171,
+   "f1_b": 0.13,
+   "diff_a_minus_b": 0.041,
+   "ci95": [
+    -0.002,
+    0.108
+   ]
+  },
+  "relation_strict": {
+   "f1_a": 0.084,
+   "f1_b": 0.057,
+   "diff_a_minus_b": 0.026,
+   "ci95": [
+    -0.007,
+    0.076
+   ]
+  }
+ }
+}
