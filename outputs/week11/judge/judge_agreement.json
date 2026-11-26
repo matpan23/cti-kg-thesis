@@ -1,0 +1,84 @@
+{
+ "judge": "Llama-3.3-70B-Instruct",
+ "overall": {
+  "n": 131,
+  "agreement_3class": 0.557,
+  "kappa_3class": 0.06,
+  "kappa_binary": 0.044,
+  "kappa_binary_ci95": [
+   -0.128,
+   0.221
+  ],
+  "confusion_human_x_judge": {
+   "CORRECT": {
+    "CORRECT": 59,
+    "INCORRECT": 25,
+    "UNSURE": 0
+   },
+   "INCORRECT": {
+    "CORRECT": 23,
+    "INCORRECT": 14,
+    "UNSURE": 0
+   },
+   "UNSURE": {
+    "CORRECT": 8,
+    "INCORRECT": 2,
+    "UNSURE": 0
+   }
+  }
+ },
+ "per_mode": {
+  "actor": {
+   "n": 10,
+   "agreement_3class": 1.0
+  },
+  "alias": {
+   "n": 1,
+   "agreement_3class": 1.0
+  },
+  "identity": {
+   "n": 20,
+   "agreement_3class": 0.35
+  },
+  "indicator": {
+   "n": 10,
+   "agreement_3class": 0.2
+  },
+  "multihop": {
+   "n": 25,
+   "agreement_3class": 0.28
+  },
+  "relation": {
+   "n": 65,
+   "agreement_3class": 0.708
+  }
+ },
+ "gpt41mini_same_rows": {
+  "n": 131,
+  "agreement_3class": 0.641,
+  "kappa_3class": 0.309,
+  "kappa_binary": 0.296,
+  "kappa_binary_ci95": [
+   0.126,
+   0.46
+  ],
+  "confusion_human_x_judge": {
+   "CORRECT": {
+    "CORRECT": 61,
+    "INCORRECT": 15,
+    "UNSURE": 8
+   },
+   "INCORRECT": {
+    "CORRECT": 15,
+    "INCORRECT": 19,
+    "UNSURE": 3
+   },
+   "UNSURE": {
+    "CORRECT": 5,
+    "INCORRECT": 1,
+    "UNSURE": 4
+   }
+  }
+ },
+ "decision": "FAIL (grading stays human)"
+}

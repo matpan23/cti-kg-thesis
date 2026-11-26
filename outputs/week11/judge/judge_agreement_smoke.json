@@ -1,0 +1,69 @@
+{
+ "judge": "Llama-3.3-70B-Instruct",
+ "overall": {
+  "n": 3,
+  "agreement_3class": 0.333,
+  "kappa_3class": 0.0,
+  "kappa_binary": 0.0,
+  "kappa_binary_ci95": [
+   0.0,
+   0.0
+  ],
+  "confusion_human_x_judge": {
+   "CORRECT": {
+    "CORRECT": 0,
+    "INCORRECT": 2,
+    "UNSURE": 0
+   },
+   "INCORRECT": {
+    "CORRECT": 0,
+    "INCORRECT": 1,
+    "UNSURE": 0
+   },
+   "UNSURE": {
+    "CORRECT": 0,
+    "INCORRECT": 0,
+    "UNSURE": 0
+   }
+  }
+ },
+ "per_mode": {
+  "alias": {
+   "n": 1,
+   "agreement_3class": 1.0
+  },
+  "identity": {
+   "n": 2,
+   "agreement_3class": 0.0
+  }
+ },
+ "gpt41mini_same_rows": {
+  "n": 3,
+  "agreement_3class": 0.333,
+  "kappa_3class": 0.0,
+  "kappa_binary": 0.0,
+  "kappa_binary_ci95": [
+   0.0,
+   0.0
+  ],
+  "confusion_human_x_judge": {
+   "CORRECT": {
+    "CORRECT": 0,
+    "INCORRECT": 2,
+    "UNSURE": 0
+   },
+   "INCORRECT": {
+    "CORRECT": 0,
+    "INCORRECT": 1,
+    "UNSURE": 0
+   },
+   "UNSURE": {
+    "CORRECT": 0,
+    "INCORRECT": 0,
+    "UNSURE": 0
+   }
+  }
+ },
+ "decision": "FAIL (grading stays human)",
+ "note": "smoke run, not the official result"
+}
