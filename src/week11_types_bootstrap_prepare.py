@@ -5,7 +5,26 @@ Usage: python src/week11_types_bootstrap_prepare.py
 from __future__ import annotations
 import json, random
 from collections import Counter, defaultdict
-from week11_types_common import OUT, rcsv, wcsv, head_of
+from week11_types_common import OUT, MENTIONS, rcsv, wcsv, head_of
+
+def fill_missing_examples(extra):
+    """Keys outside the full top-1200: take 3 examples (distinct reports and surfaces) straight from the mentions,
+    with the same format and rule as week11_types_step01_2.py."""
+    miss = {k for k, v in extra.items() if v is None}
+    if not miss: return
+    raw2key = {r["type_raw"]: r["norm_key"] for r in rcsv(OUT / "type_normalized.csv")}
+    cov = {r["norm_key"]: r for r in rcsv(OUT / "coverage_by_norm_key.csv")}
+    exs = defaultdict(list)
+    for r in rcsv(MENTIONS):
+        k = raw2key.get(" ".join(str(r["semantic_type"]).split()))
+        if k in miss and len(exs[k]) < 3 and all(e["report_id"] != r["report_id"] and e["surface"].casefold() != r["surface_form"].casefold() for e in exs[k]):
+            exs[k].append({"report_id": r["report_id"], "surface": r["surface_form"], "evidence": " ".join(r["evidence_text_original"].split())[:300],
+                           "type_raw": " ".join(str(r["semantic_type"]).split())})
+    for k in miss:
+        c = cov[k]
+        extra[k] = {"rank": c["rank"], "norm_key": k, "n_mentions": c["n_mentions"], "n_reports": c["n_reports"],
+                    "raw_types_top": "", "examples_json": json.dumps(exs[k], ensure_ascii=False)}
+    print("examples taken from mentions for", len(miss), "keys outside the top 1200", flush=True)
 
 def main():
     pr = rcsv(OUT / "per_report_counts.csv"); by = defaultdict(list)
@@ -19,10 +38,9 @@ def main():
         order, head, m = head_of(cnt)
         wcsv(OUT / f"boot_s{s}/order.csv", [{"rank": i + 1, "norm_key": k, "n_mentions": cnt[k]} for i, k in enumerate(head)])
         for k in head:
-            if k not in defined:
-                if k not in ex: raise SystemExit(f"no examples for {k!r} (outside top 1200)")
-                extra[k] = ex[k]
+            if k not in defined: extra[k] = ex.get(k)
         summ[f"s{s}"] = {**m, "distinct_reports_in_sample": len(set(sample))}
+    fill_missing_examples(extra)
     wcsv(OUT / "extra_keys.csv", list(extra.values()) or [], list(next(iter(ex.values())).keys()))
     summ["extra_keys_to_define"] = len(extra)
     (OUT / "bootstrap_prepare.json").write_text(json.dumps(summ, indent=1), encoding="utf-8"); print(json.dumps(summ, indent=1))
