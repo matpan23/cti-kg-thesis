@@ -760,4 +760,33 @@ La famiglia del modello conta poco per questa pipeline (Tabella~\ref{tab:a4}).
     \item GLiNER da solo non è un'alternativa: la precisione delle sue proposte è 0{,}50, cioè metà di quello che propone non è un'entità secondo gli annotatori, e non estrae relazioni.
 \end{itemize}
 
+\section{Metriche operative}
+\label{sec:ris_operative}
+
+La Tabella~\ref{tab:operative} riporta il costo delle esecuzioni di estrazione. I token sono quelli restituiti dal servizio. Il costo è calcolato con i listini pubblici in dollari per milione di token, da considerare indicativi: gpt-4.1-mini a 0{,}40 in ingresso e 1{,}60 in uscita in modalità standard, la metà con la Batch API; Llama-3.3-70B a 0{,}71 sia in ingresso sia in uscita. La latenza è la somma dei tempi di risposta dei chunk di un report, misurata nelle esecuzioni sul gold con due richieste in parallelo; la Batch API non ha una latenza per richiesta confrontabile, perché restituisce i risultati entro 24 ore.
+
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Esecuzione & Token in / out per report & Costo per report & Latenza per report & Chunk falliti o senza output valido & Chunk vuoti \\
+\midrule
+v6.1, corpus completo (988 report, Batch) & 89.642 / 16.664 & 0{,}031 \$ & -- & 0{,}7\% & 21{,}4\% \\
+v6.1, gold (25 report) & 44.627 / 11.737 & 0{,}037 \$ & 107 s & 0{,}3\% & 14{,}8\% \\
+A1 schema chiuso, gold & 54.175 / 7.218 & 0{,}033 \$ & 69 s & 3{,}8\% & 27{,}8\% \\
+A4 Llama-3.3-70B, gold & 50.984 / 21.648 & 0{,}052 \$ & 385 s & 0{,}0\% & 0{,}6\% \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Metriche operative dell'estrazione. Per il corpus completo i chunk falliti sono i 16 bloccati dal filtro dei contenuti più i 154 senza nessun elemento valido dopo l'ancoraggio, su 24.570.}
+\label{tab:operative}
+\end{table}
+
+\noindent
+L'estrazione dell'intero corpus è costata circa 31 dollari con la Batch API, cioè circa tre centesimi per report; con il deployment standard il costo sarebbe stato il doppio. I report del corpus completo sono in media più lunghi di quelli del gold (25 chunk contro 13), per cui il numero di token per report è più alto, ma la Batch API compensa la differenza. Lo schema chiuso risponde più in fretta e con meno token in uscita, perché non produce eventi e scarta più materiale; Llama-3.3-70B è il più lento, circa tre volte e mezzo la latenza di gpt-4.1-mini, e produce risposte quasi due volte più lunghe, anche perché lo schema JSON è nel prompt. La quota di chunk vuoti non indica di per sé un errore: molti chunk contengono solo intestazioni, tabelle di indicatori già estratte in modo deterministico o testo senza entità.
+
+\noindent
+Le altre fasi costano poco rispetto all'estrazione. L'entity resolution sul grafo v6.1 calcola gli embedding di 18.948 nodi e fa decidere al modello 2.500 coppie; la canonicalizzazione dei tipi richiede circa 2.300 chiamate brevi tra definizioni (518), decisioni (400 nel run completo e 400 per ciascun campione bootstrap) e corrispondenze con STIX e ATT\&CK (201); il recupero sul set di domande e la correlazione tra report non chiamano il modello.
+
 \newpage

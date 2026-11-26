@@ -1,0 +1,72 @@
+\chapter{Conclusioni}
+\label{chap:conclusioni}
+
+Questo capitolo riprende le Research Questions alla luce dei risultati del Capitolo~\ref{chap:risultati}, riassume che cosa il lavoro ha mostrato, ne discute i limiti e indica le direzioni di sviluppo che i risultati rendono più promettenti.
+
+\section{Risposte alle Research Questions}
+\label{sec:risposte_rq}
+
+\paragraph{RQ1 -- Estrazione.}
+Un'estrazione a schema aperto con ancoraggio obbligatorio al testo produce entità e relazioni verificabili, ma con un'accuratezza lontana dalla soglia fissata all'inizio. La pipeline v6.1 raggiunge F1 0{,}634 sulle entità (Partial) e 0{,}171 sulle relazioni (Relation Partial), contro una soglia di 0{,}75: il Cancello~4 non è superato. Rispetto alla baseline di Neo4j GraphRAG, eseguita con lo stesso modello, la pipeline è migliore su tutte le metriche di relazione, anche quando la baseline viene localizzata nel modo più favorevole. Sulle entità che servono all'entity resolution, attori e malware, la F1 è vicina a 0{,}8. Il limite principale è l'individuazione delle coppie da collegare: quando la coppia è giusta, il predicato è corretto tre volte su quattro. Le ablation mostrano che il risultato dipende poco dalla famiglia del modello (A4: nessuna differenza significativa tra gpt-4.1-mini e Llama-3.3-70B) e che, rispetto a uno schema chiuso basato su STIX, lo schema aperto trova le coppie altrettanto bene e conserva molto più significato nei predicati, con Relation Partial e Strict significativamente più alte (A1). Lo schema chiuso è invece un filtro migliore sulle entità.
+
+\paragraph{RQ2 -- Canonicalizzazione.}
+La canonicalizzazione riduce molto la frammentazione, ma le fusioni corrette sono poche. Sui predicati quasi tutta la compressione viene dalla normalizzazione deterministica, che è anche l'unico passo con un effetto misurabile sull'accordo con il gold e sull'aggregazione dei fatti tra report (ablation A2). La canonicalizzazione semantica con il modello aggiunge poco e ha precisione 0{,}47. Sui tipi di entità il modello produce categorie ampie anziché sinonimi (precisione delle fusioni 0{,}33). Lo schema indotto è però stabile al variare del sottoinsieme di report e corrisponde quasi interamente agli oggetti di STIX~2.1 (97\% dei tipi più frequenti). L'induzione dello schema serve quindi a scoprire le categorie. Per riconoscere i sinonimi una fusione deve considerare gli argomenti e il livello della gerarchia, cosa che né la lemmatizzazione né il confronto tra definizioni fanno da soli.
+
+\paragraph{RQ3 -- Entity resolution.}
+La cascata supera i resolver di Neo4j GraphRAG (B$^3$ F1 0{,}737 contro 0{,}640) e collega interamente più del doppio dei cluster presenti in più report (51 contro 24), ma non supera l'exact match senza aumentare i false merge: il Cancello~5 non è superato. Quasi tutto il guadagno viene dagli alias che i report stessi dichiarano; similarità tra embedding, contesto di grafo, veto temporale e arbitraggio del modello aggiungono meno di un centesimo di F1. Il 99\% dei false merge è dovuto ad alias dichiarati nei report ma rifiutati dalle liste di riferimento, cioè a disaccordi di attribuzione tra vendor. Sulle entità che le liste non coprono, un campione umano mostra che le fusioni proposte dagli embedding sono quasi sempre sbagliate e che il modello è un buon filtro ma conferma male. Per questo il grafo adotta una politica conservativa, in cui solo identità di stringa e alias dichiarati producono \texttt{SAME\_AS}.
+
+\paragraph{RQ4 -- Utilità del grafo.}
+Il grafo è utile soprattutto in combinazione con il testo. Nella correlazione tra report sulla ground truth delle campagne, il recupero testuale (BM25) è significativamente migliore del grafo e dell'ibrido; il grafo prevale solo sulla ground truth degli attori, che favorisce i nomi. Nel recupero dell'evidenza per rispondere a domande, la fusione tra recupero vettoriale e grafo raddoppia l'evidenza trovata sulle domande multi-hop (Recall@10 da 0{,}27 a 0{,}50) e migliora le domande sulle campagne; il grafo da solo è nettamente migliore sulle domande centrate su un attore. Le community ricostruiscono ecosistemi riconoscibili di attori e strumenti. Le 20 query di prova sono corrette nel 74\% delle righe, ma il Cancello~6, che chiedeva risposte corrette a tutte, non è superato: gli errori vengono da menzioni generiche, direzione delle relazioni, portata delle negazioni e tipizzazione degli indicatori.
+
+\noindent
+Tornando alla domanda principale, l'induzione dinamica dello schema e un'entity resolution che conserva la provenienza producono un grafo verificabile, che aggrega fatti confermati da più fonti e migliora il recupero quando è combinato con il testo. Il miglioramento sulla qualità delle singole estrazioni e sulla risoluzione delle entità rispetto a metodi semplici è invece limitato, e viene in gran parte da segnali espliciti nei testi (alias dichiarati, forme normalizzate) più che da similarità apprese.
+
+\section{Contributi}
+\label{sec:contributi_finali}
+
+Rispetto agli obiettivi del Capitolo~\ref{chap:introduzione}, il lavoro ha prodotto:
+\begin{itemize}
+    \item una pipeline completa a quattro livelli, dal testo dei report al grafo canonico, in cui ogni fatto del grafo è collegato alle frasi e ai report che lo sostengono, e le decisioni di identità sono tipizzate e reversibili;
+    \item un gold set di 25 report con 3.783 entità e 1.332 relazioni, annotato da due modelli di famiglie diverse con arbitraggio umano e accordo misurato per lotto, e una specifica di valutazione versionata con emendamenti scritti prima di ogni esperimento;
+    \item un benchmark di entity resolution cross-report per la CTI, con ground truth derivata dagli alias pubblici, divisione deterministica tra sviluppo e test, test di regressione sugli indicatori e un'analisi dei false merge che li riconduce ai disaccordi di attribuzione tra vendor;
+    \item un insieme di risultati negativi documentati, riportati come tali: la canonicalizzazione semantica di predicati e tipi, le fusioni da embedding e i giudici LLM, di entrambe le famiglie, che non superano la validazione rispetto alla valutazione umana.
+\end{itemize}
+
+\section{Limiti}
+\label{sec:limiti}
+
+\paragraph{Dimensione e natura del gold set.}
+Le misure di estrazione e le ablation A1 e A4 si basano su 25 report. Gli intervalli di confidenza sono quindi ampi, e diverse differenze, per esempio tra i due modelli, non sono distinguibili. Gli annotatori sono due modelli linguistici con un arbitro umano: il $\kappa$ misura l'accordo tra modelli, e due lotti hanno richiesto una riparazione delle regole prima di superare la soglia. Le entità candidate vengono da GLiNER, e questo condiziona l'universo delle entità valutate.
+
+\paragraph{Ground truth dell'entity resolution.}
+Le liste di MITRE ATT\&CK e Malpedia riportano le associazioni accettate da alcune fonti, non una verità sull'identità degli attori. Una parte dei false merge misurati sono alias che altri vendor considerano validi. La ground truth copre inoltre solo le entità note: sulle entità emergenti, che sono lo scopo dell'entity resolution, si dispone solo di un campione umano di 100 coppie, estratto dalla v5.2.
+
+\paragraph{Valutazioni con un solo annotatore umano.}
+La precisione delle fusioni tra tipi, l'allineamento con STIX e ATT\&CK, il Cancello~6 e il campione dell'entity resolution sono stati valutati da una sola persona, senza un secondo annotatore e quindi senza $\kappa$. I giudici LLM avrebbero potuto sostituire o affiancare la valutazione umana, ma nessuno ha superato la validazione.
+
+\paragraph{Ground truth del recupero.}
+Le domande temporali e globali e la ground truth secondaria della correlazione sono costruite dalla presenza degli alias pubblici nel testo, e favoriscono il recupero basato sui nomi. Le risposte attese delle 20 query del Cancello~6 non erano scritte prima a partire dai report, per cui quella misura è di precisione e non di recall. La generazione e la valutazione delle risposte finali non sono state misurate.
+
+\paragraph{Esecuzioni singole e uso ripetuto del gold.}
+Ogni sistema è stato eseguito una sola volta per configurazione, con temperatura 0 e seed fisso, senza misurare la variabilità tra esecuzioni. Il gold è stato usato due volte per l'estrattore (diagnosi sulla v5.2 e valutazione della v6.1), anche se la correzione è stata sviluppata su report esterni al gold.
+
+\paragraph{Ambito.}
+Il corpus contiene 988 report in inglese di tre collezioni pubbliche. Tipi di evento e ruoli degli argomenti, la risoluzione della coreferenza tra unità di evidenza e le relazioni inferite non sono stati valutati.
+
+\section{Sviluppi futuri}
+\label{sec:sviluppi_futuri}
+
+Dai risultati emergono sei direzioni di sviluppo.
+\begin{itemize}
+    \item \textbf{Individuazione delle coppie e coreferenza.} Il limite principale dell'estrazione è la scelta delle entità da collegare, e una parte delle relazioni richiede di risolvere riferimenti tra frasi. Un passo di coreferenza che conservi la provenienza, e un gold che includa le relazioni tra unità di evidenza diverse, sono il miglioramento più diretto.
+    \item \textbf{Canonicalizzazione consapevole degli argomenti.} Le fusioni sbagliate tra predicati nascono da verbi che cambiano significato con il tipo degli argomenti, come \emph{use}. Canonicalizzare la tripla (tipo del soggetto, predicato, tipo dell'oggetto) invece del solo predicato affronterebbe la causa.
+    \item \textbf{Tipi a due livelli.} Dato che la canonicalizzazione dei tipi produce categorie stabili e allineate a STIX, uno schema esplicito a due livelli, con la categoria e il tipo fine conservato come attributo, trasformerebbe in una proprietà dello schema il raggruppamento per categoria che oggi è misurato come errore di fusione.
+    \item \textbf{Attribuzione come informazione.} Gli alias contesi tra vendor potrebbero essere rappresentati esplicitamente nel grafo: un arco di identità con la fonte che lo afferma permetterebbe di interrogare il grafo secondo il punto di vista di ciascun vendor.
+    \item \textbf{Tipizzazione degli indicatori.} Una lista di servizi e indirizzi generici (DNS pubblici, localhost, grandi piattaforme) da escludere o etichettare eliminerebbe la causa di errore della query sugli indicatori condivisi.
+    \item \textbf{Valutazione.} Un secondo annotatore umano sulle misure oggi a singolo annotatore, risposte attese scritte dai report per le query, e un giudice validato su un campione più ampio permetterebbero di valutare anche le risposte finali, oltre al recupero dell'evidenza.
+\end{itemize}
+
+\section{Considerazioni finali}
+\label{sec:considerazioni_finali}
+
+Il lavoro mostra che un Knowledge Graph di CTI si può costruire direttamente dal testo, senza fissare uno schema in anticipo, a un costo contenuto: l'intero corpus è stato estratto per circa 31 dollari, e ogni fatto del grafo risultante è verificabile. Dove il sistema funziona, usa segnali espliciti: gli alias che i report dichiarano, le forme normalizzate, l'evidenza testuale. I segnali impliciti, cioè la similarità tra embedding e il giudizio del modello senza vincoli, producono fusioni che le misure sulle entità note non vedono e che un controllo umano rivela come in gran parte sbagliate. In un dominio in cui una fusione errata può attribuire un attacco all'attore sbagliato, questa asimmetria conta più degli altri risultati: un grafo conservativo, che distingue ciò che è osservato da ciò che è solo possibile, è più utile di un grafo più compatto ma meno affidabile.
