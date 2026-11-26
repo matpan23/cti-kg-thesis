@@ -140,7 +140,8 @@ La versione corretta è stata congelata ed eseguita una sola volta sul gold set.
 
 \paragraph{Riesecuzione sul corpus completo.}
 Per l'entity resolution la v6.1 è stata rieseguita su tutti i 24.570 chunk con la Batch API di Azure OpenAI, che elabora le richieste in modo asincrono a metà prezzo. Il runner congelato non è stato modificato. Uno script costruisce le stesse richieste, con lo stesso prompt, lo stesso schema, la temperatura 0 e il seed 42, le invia a un deployment di tipo \emph{Global Batch} dello stesso modello e della stessa versione, e scrive le risposte nel checkpoint del runner. Il runner riprende dal checkpoint, produce gli stessi file di output e richiama il modello solo per eventuali chunk mancanti. Il deployment accetta al massimo 50 milioni di token in coda, mentre il corpus ne richiede circa 92 milioni di input. Le richieste sono quindi divise in sette file da circa 4.000 chunk, inviati al più due alla volta.
-% TODO: esito della riesecuzione (chunk completati, token, eventuali chunk richiamati).
+\noindent
+La riesecuzione ha completato tutti i 24.570 chunk, con circa 88,6 milioni di token in ingresso e 16,5 milioni in uscita. 16 chunk sono stati bloccati dal filtro dei contenuti del servizio e contano come falliti. I chunk senza nessun elemento valido erano 539 prima della separazione delle occorrenze e scendono a 154 dopo l'ancoraggio. Il risultato finale contiene 231.058 mention e 50.513 relazioni tra entità ancorate al testo. L'output è stato congelato con un manifest che registra le impronte dei file e caricato in una seconda istanza di Neo4j, separata da quella della v5.2. Durante il caricamento è emerso che alcuni testi contengono il carattere nullo, che nei file intermedi era stato sostituito con il simbolo visibile U+2400: il caricatore lo riconverte prima di confrontare l'evidenza con il testo del report, senza modificare i file congelati.
 
 \section{Baseline di estrazione}
 \label{sec:impl_baseline}
@@ -155,7 +156,7 @@ I tipi di relazione della baseline (ad esempio \texttt{HAS\_WEBSITE}) vengono tr
 
 \subsection{Menzioni e ground truth}
 
-L'entity resolution lavora sulle mention del livello 1. Ogni mention porta il report, la data e il fornitore del report, la forma superficiale, quella normalizzata (minuscolo, spazi e punteggiatura uniformati), il tipo semantico libero e il testo di evidenza. Le mention che sono indicatori di compromissione (hash, CVE, IPv4, URL, domini) vengono riconosciute da pattern esatti dopo il \emph{refang} e ricevono un identificatore canonico. Sul grafo v5.2 le mention sono 256.960, di cui 51.506 indicatori.
+L'entity resolution lavora sulle mention del livello 1. Ogni mention porta il report, la data e il fornitore del report, la forma superficiale, quella normalizzata (minuscolo, spazi e punteggiatura uniformati), il tipo semantico libero e il testo di evidenza. Le mention che sono indicatori di compromissione (hash, CVE, IPv4, URL, domini) vengono riconosciute da pattern esatti dopo il \emph{refang} e ricevono un identificatore canonico. Sul grafo v5.2 le mention sono 256.960, di cui 51.506 indicatori; sul grafo v6.1 sono 231.058, di cui 57.152 indicatori.
 
 \noindent
 La ground truth è costruita in modo deterministico dalle liste pubbliche, che restano solo dal lato della valutazione:
@@ -171,7 +172,7 @@ I nodi della risoluzione sono le coppie (famiglia, nome normalizzato) delle ment
     \item i 20 vicini più prossimi nello spazio degli embedding (\texttt{text-embedding-3-large} su nome e contesti), con similarità coseno almeno 0{,}55;
     \item la similarità di stringa (\emph{token sort ratio} di RapidFuzz) almeno 80.
 \end{itemize}
-Sul grafo v5.2 risultano 23.330 nodi e 253.907 coppie candidate. Per ogni coppia si calcolano la similarità coseno, la similarità di stringa, l'uguaglianza a meno di spazi e trattini, il conflitto tra numeri, la sovrapposizione dei vicini nel grafo pesata per rarità (indice di Jaccard con pesi IDF), la distanza in anni tra le date dei report e il numero di report condivisi.
+Sul grafo v5.2 risultano 23.330 nodi e 253.907 coppie candidate, sul grafo v6.1 18.948 nodi e 195.820 coppie. Per ogni coppia si calcolano la similarità coseno, la similarità di stringa, l'uguaglianza a meno di spazi e trattini, il conflitto tra numeri, la sovrapposizione dei vicini nel grafo pesata per rarità (indice di Jaccard con pesi IDF), la distanza in anni tra le date dei report e il numero di report condivisi.
 
 \subsection{Decisione}
 
@@ -192,5 +193,44 @@ I resolver di Neo4j GraphRAG lavorano dentro il database, unendo nodi con la ste
 \noindent
 Le decisioni su nomi assenti dalle liste pubbliche sono stimate con un campione cieco di 100 coppie, stratificato per stadio e estratto con seed fisso. Chi rivede vede solo i nomi e i contesti, in ordine casuale; la decisione del sistema è in un file separato, letto solo dopo la revisione.
 
-% TODO (settimane 9-13): livello 3 in Neo4j, community detection e retrieval.
+\section{Livello 3 in Neo4j}
+\label{sec:impl_livello3}
+
+Il livello~3 è costruito sopra il livello~1 senza modificarlo, a partire dalle decisioni dell'entity resolution e dalla mappa dei predicati. Uno script produce sei file, poi caricati in Neo4j e verificati con un controllo che confronta i conteggi del database con quelli dei file:
+\begin{itemize}
+    \item \textbf{entità canoniche}, una per cluster, con nome rappresentativo, tipo e numero di report;
+    \item \textbf{archi \texttt{RESOLVES\_TO}} da ogni mention alla sua entità canonica;
+    \item \textbf{gruppi di nomi}, che raccolgono le forme superficiali diverse di un'entità;
+    \item \textbf{archi di identità} \texttt{SAME\_AS}, \texttt{POSSIBLY\_SAME\_AS} e \texttt{DISTINCT\_FROM}, con lo stadio e il punteggio che li hanno prodotti;
+    \item \textbf{relazioni osservate} (\texttt{OBSERVED\_RELATION}), che aggregano le asserzioni con lo stesso soggetto canonico, lo stesso predicato canonico e lo stesso oggetto canonico, e conservano gli identificativi delle asserzioni, dei report e degli editori che le sostengono.
+\end{itemize}
+Le politiche disponibili sono due: quella del protocollo, che usa le decisioni di FULL\_LLM, e quella conservativa, in cui solo identità di stringa e alias dichiarati nel testo producono \texttt{SAME\_AS} (Capitolo~6). Sul grafo v6.1 la politica conservativa produce 114.521 entità canoniche, 9.441 delle quali compaiono in più report, 1.567 archi \texttt{SAME\_AS}, 432 \texttt{POSSIBLY\_SAME\_AS} e 51.338 \texttt{DISTINCT\_FROM}, e 44.466 relazioni osservate, di cui 263 sostenute da più di un report.
+
+\noindent
+Due dettagli di costruzione hanno effetto sulle query. Le date dei report compaiono in due formati (giorno/mese/anno e ISO), e vengono normalizzate in una chiave unica. I nomi di file come \emph{cmd.exe}, che il riconoscimento deterministico degli indicatori classifica come domini, vengono ritipizzati come nomi di file (6.400 entità) in base all'estensione; la modifica non tocca l'entity resolution, perché queste mention erano unite solo per identità esatta. La mappa dei predicati usata nella valutazione (Sezione~\ref{sec:impl_harness}) copre i predicati del gold; per il corpus completo è stata estesa con la stessa regola deterministica (una chiave normalizzata già nota riceve il suo predicato canonico, altrimenti diventa canonica di sé stessa), in un file separato che non modifica quello del gold.
+
+\section{Livello 4: correlazione, community e query}
+\label{sec:impl_livello4}
+
+\paragraph{Correlazione tra report.}
+Uno script deterministico, senza chiamate al modello, ordina per ogni report interrogato gli altri 987. TF-IDF e BM25 lavorano sul testo dei report; i metodi basati su entità usano le entità canoniche di tipo attore, malware, campagna e indicatore, pesate per rarità; la combinazione ibrida usa Reciprocal Rank Fusion con $k=60$. Le metriche sono calcolate per query e gli intervalli di confidenza con un bootstrap sulle query (2.000 ricampionamenti, seme 42).
+
+\paragraph{Community.}
+Il grafo per Leiden contiene le entità canoniche di tipo attore, malware, campagna e indicatore; gli archi sono le relazioni osservate e la co-occorrenza nello stesso chunk, limitata ai chunk con al più 30 entità per non creare archi da tabelle di indicatori. Si usano \texttt{igraph} e \texttt{leidenalg} con la funzione di qualità RBConfiguration, risoluzione 1 e seme 42.
+
+\paragraph{Query del Cancello~6.}
+Le 20 query sono scritte in Cypher in un unico script, fissato prima dell'esecuzione. Ogni riga restituita porta con sé l'evidenza del livello~1 (soggetto, predicato e oggetto come estratti, frase, editore e data), così che la valutazione umana possa verificarla senza tornare al grafo. Da queste righe viene generato il foglio di valutazione.
+
+\section{Ablation, giudice e tipi di entità}
+\label{sec:impl_ablation}
+
+Le ablation A1 e A4 riusano senza modifiche il runner congelato della v6.1 e ne sostituiscono una sola funzione:
+\begin{itemize}
+    \item per A1, lo schema dell'output e il prompt di sistema, con classi che ereditano quelle congelate e restringono a vocabolari chiusi i soli campi del tipo di entità e dell'etichetta di relazione;
+    \item per A4, la chiamata al modello: Llama-3.3-70B-Instruct riceve lo schema JSON nel prompt, risponde in modalità JSON e la risposta è validata con la stessa classe Pydantic, con un tentativo di riparazione.
+\end{itemize}
+Il resto della catena (separazione delle occorrenze, ancoraggio, esportazione, valutazione) è lo stesso della v6.1. Le differenze tra sistemi sono stimate con un bootstrap appaiato sui 25 report del gold. Il giudice di famiglia diversa usa lo stesso deployment di Llama e riceve esattamente ciò che vedeva il valutatore umano nel foglio del Cancello~6.
+
+\noindent
+La canonicalizzazione dei tipi di entità segue gli stessi passi di quella dei predicati, con script dedicati: normalizzazione con spaCy, testa della distribuzione, definizioni e decisioni con output strutturato, embedding delle definizioni con \texttt{text-embedding-3-large} a 1.024 dimensioni. Tutti i passi che chiamano il modello sono riprendibili da checkpoint. La stabilità è misurata ripetendo testa e canonicalizzazione su tre campioni bootstrap dei report, con le definizioni congelate dal run completo.
 \newpage

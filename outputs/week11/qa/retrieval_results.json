@@ -1,0 +1,147 @@
+{
+ "per_category": {
+  "exact": {
+   "GRAPH:MRR": 0.167,
+   "GRAPH:R@10": 0.25,
+   "GRAPH:R@5": 0.2,
+   "HYBRID:MRR": 0.207,
+   "HYBRID:R@10": 0.4,
+   "HYBRID:R@5": 0.275,
+   "VECTOR:MRR": 0.12,
+   "VECTOR:R@10": 0.25,
+   "VECTOR:R@5": 0.15
+  },
+  "local_multihop": {
+   "GRAPH:MRR": 0.13,
+   "GRAPH:R@10": 0.233,
+   "GRAPH:R@5": 0.167,
+   "GRAPH:all@10": 0.2,
+   "HYBRID:MRR": 0.243,
+   "HYBRID:R@10": 0.5,
+   "HYBRID:R@5": 0.267,
+   "HYBRID:all@10": 0.4,
+   "VECTOR:MRR": 0.135,
+   "VECTOR:R@10": 0.267,
+   "VECTOR:R@5": 0.233,
+   "VECTOR:all@10": 0.2
+  },
+  "cross_report": {
+   "GRAPH:MAP": 0.65,
+   "GRAPH:P@10": 0.1,
+   "GRAPH:nDCG@10": 0.706,
+   "HYBRID:MAP": 0.728,
+   "HYBRID:P@10": 0.093,
+   "HYBRID:nDCG@10": 0.741,
+   "VECTOR:MAP": 0.655,
+   "VECTOR:P@10": 0.087,
+   "VECTOR:nDCG@10": 0.676
+  },
+  "global": {
+   "GRAPH:MAP": 0.622,
+   "GRAPH:P@10": 0.7,
+   "GRAPH:nDCG@10": 0.78,
+   "HYBRID:MAP": 0.467,
+   "HYBRID:P@10": 0.49,
+   "HYBRID:nDCG@10": 0.62,
+   "VECTOR:MAP": 0.235,
+   "VECTOR:P@10": 0.28,
+   "VECTOR:nDCG@10": 0.428
+  },
+  "temporal": {
+   "GRAPH:MAP": 0.783,
+   "GRAPH:P@10": 0.22,
+   "GRAPH:nDCG@10": 0.832,
+   "HYBRID:MAP": 0.682,
+   "HYBRID:P@10": 0.23,
+   "HYBRID:nDCG@10": 0.77,
+   "VECTOR:MAP": 0.444,
+   "VECTOR:P@10": 0.16,
+   "VECTOR:nDCG@10": 0.549
+  }
+ },
+ "bootstrap": {
+  "exact:GRAPH-VECTOR:R@10": {
+   "diff": 0.0,
+   "ci95": [
+    -0.25,
+    0.25
+   ],
+   "n": 20
+  },
+  "exact:HYBRID-VECTOR:R@10": {
+   "diff": 0.15,
+   "ci95": [
+    -0.05,
+    0.35
+   ],
+   "n": 20
+  },
+  "local_multihop:GRAPH-VECTOR:R@10": {
+   "diff": -0.033,
+   "ci95": [
+    -0.4,
+    0.3
+   ],
+   "n": 15
+  },
+  "local_multihop:HYBRID-VECTOR:R@10": {
+   "diff": 0.233,
+   "ci95": [
+    0.067,
+    0.467
+   ],
+   "n": 15
+  },
+  "cross_report:GRAPH-VECTOR:nDCG@10": {
+   "diff": 0.03,
+   "ci95": [
+    -0.185,
+    0.248
+   ],
+   "n": 15
+  },
+  "cross_report:HYBRID-VECTOR:nDCG@10": {
+   "diff": 0.065,
+   "ci95": [
+    0.005,
+    0.144
+   ],
+   "n": 15
+  },
+  "global:GRAPH-VECTOR:nDCG@10": {
+   "diff": 0.352,
+   "ci95": [
+    0.192,
+    0.483
+   ],
+   "n": 10
+  },
+  "global:HYBRID-VECTOR:nDCG@10": {
+   "diff": 0.193,
+   "ci95": [
+    0.117,
+    0.266
+   ],
+   "n": 10
+  },
+  "temporal:GRAPH-VECTOR:nDCG@10": {
+   "diff": 0.283,
+   "ci95": [
+    0.136,
+    0.421
+   ],
+   "n": 10
+  },
+  "temporal:HYBRID-VECTOR:nDCG@10": {
+   "diff": 0.221,
+   "ci95": [
+    0.108,
+    0.326
+   ],
+   "n": 10
+  }
+ },
+ "linking": {
+  "questions_with_no_linked_entity": 3
+ }
+}

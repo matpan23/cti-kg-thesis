@@ -1,0 +1,211 @@
+id,category,system,R@5,R@10,MRR,linked_keys,n_linked_entities,returned,P@10,MAP,all@10,nDCG@10
+EX01,exact,VECTOR,0.0,0.0,0.0222,execute,1,1000,,,,
+EX01,exact,GRAPH,0.0,0.0,0.0,execute,1,1,,,,
+EX01,exact,HYBRID,0.0,0.0,0.0217,execute,1,1001,,,,
+EX02,exact,VECTOR,0.0,0.0,0.0,symantec,1,1000,,,,
+EX02,exact,GRAPH,0.0,0.0,0.0192,symantec,1,805,,,,
+EX02,exact,HYBRID,0.0,0.0,0.0083,symantec,1,1697,,,,
+EX03,exact,VECTOR,0.0,0.0,0.0,karkoff,1,1000,,,,
+EX03,exact,GRAPH,0.0,0.0,0.0,karkoff,1,92,,,,
+EX03,exact,HYBRID,0.0,0.0,0.0,karkoff,1,1082,,,,
+EX04,exact,VECTOR,0.0,0.0,0.0625,snake,1,1000,,,,
+EX04,exact,GRAPH,0.0,0.0,0.0087,snake,1,1000,,,,
+EX04,exact,HYBRID,0.0,0.0,0.0526,snake,1,1857,,,,
+EX05,exact,VECTOR,0.0,0.0,0.0,state-owned enterprises,1,1000,,,,
+EX05,exact,GRAPH,0.0,0.0,0.0,state-owned enterprises,1,2,,,,
+EX05,exact,HYBRID,0.0,0.0,0.0,state-owned enterprises,1,1002,,,,
+EX06,exact,VECTOR,0.0,1.0,0.1667,,0,1000,,,,
+EX06,exact,GRAPH,0.0,0.0,0.0,,0,0,,,,
+EX06,exact,HYBRID,0.0,1.0,0.1667,,0,1000,,,,
+EX07,exact,VECTOR,0.0,0.0,0.0,energy,1,1000,,,,
+EX07,exact,GRAPH,0.0,0.0,0.0,energy,1,205,,,,
+EX07,exact,HYBRID,0.0,0.0,0.0,energy,1,1165,,,,
+EX08,exact,VECTOR,1.0,1.0,1.0,easy-day-js@1.11.22 | add,2,1000,,,,
+EX08,exact,GRAPH,0.0,1.0,0.1667,easy-day-js@1.11.22 | add,2,20,,,,
+EX08,exact,HYBRID,1.0,1.0,0.5,easy-day-js@1.11.22 | add,2,1006,,,,
+EX09,exact,VECTOR,1.0,1.0,0.3333,mustang panda | malicious documents | site | host,4,1000,,,,
+EX09,exact,GRAPH,0.0,0.0,0.0025,mustang panda | malicious documents | site | host,4,1000,,,,
+EX09,exact,HYBRID,0.0,0.0,0.0526,mustang panda | malicious documents | site | host,4,1840,,,,
+EX10,exact,VECTOR,0.0,0.0,0.0,destination | c:\users\<user>\appdata\roaming,2,1000,,,,
+EX10,exact,GRAPH,1.0,1.0,0.5,destination | c:\users\<user>\appdata\roaming,2,2,,,,
+EX10,exact,HYBRID,1.0,1.0,0.25,destination | c:\users\<user>\appdata\roaming,2,1002,,,,
+EX11,exact,VECTOR,0.0,0.0,0.0625,oceanlotus,1,1000,,,,
+EX11,exact,GRAPH,0.0,0.0,0.05,oceanlotus,1,1000,,,,
+EX11,exact,HYBRID,0.0,1.0,0.125,oceanlotus,1,1789,,,,
+EX12,exact,VECTOR,0.0,0.0,0.0025,ntcreatesection,1,1000,,,,
+EX12,exact,GRAPH,0.0,0.0,0.0,ntcreatesection,1,250,,,,
+EX12,exact,HYBRID,0.0,0.0,0.0015,ntcreatesection,1,1235,,,,
+EX13,exact,VECTOR,0.0,0.0,0.0833,shamoon,1,1000,,,,
+EX13,exact,GRAPH,0.0,0.0,0.0323,shamoon,1,264,,,,
+EX13,exact,HYBRID,0.0,0.0,0.0909,shamoon,1,1180,,,,
+EX14,exact,VECTOR,1.0,1.0,0.5,software | component | entity,3,1000,,,,
+EX14,exact,GRAPH,0.0,0.0,0.0,software | component | entity,3,8,,,,
+EX14,exact,HYBRID,0.5,1.0,0.3333,software | component | entity,3,1008,,,,
+EX15,exact,VECTOR,0.0,0.0,0.0027,code | redleaves,2,1000,,,,
+EX15,exact,GRAPH,0.0,0.0,0.0105,code | redleaves,2,141,,,,
+EX15,exact,HYBRID,0.0,0.0,0.0093,code | redleaves,2,1121,,,,
+EX16,exact,VECTOR,0.0,1.0,0.125,openfortivpn | connect,2,1000,,,,
+EX16,exact,GRAPH,1.0,1.0,1.0,openfortivpn | connect,2,8,,,,
+EX16,exact,HYBRID,1.0,1.0,1.0,openfortivpn | connect,2,1007,,,,
+EX17,exact,VECTOR,0.0,0.0,0.0192,poisonous panda | target,2,1000,,,,
+EX17,exact,GRAPH,1.0,1.0,0.5,poisonous panda | target,2,87,,,,
+EX17,exact,HYBRID,1.0,1.0,1.0,poisonous panda | target,2,1082,,,,
+EX18,exact,VECTOR,0.0,0.0,0.0018,beacon,1,1000,,,,
+EX18,exact,GRAPH,0.0,0.0,0.0455,beacon,1,396,,,,
+EX18,exact,HYBRID,0.0,0.0,0.0323,beacon,1,1331,,,,
+EX19,exact,VECTOR,0.0,0.0,0.0164,powershell rat | connect,2,1000,,,,
+EX19,exact,GRAPH,1.0,1.0,1.0,powershell rat | connect,2,11,,,,
+EX19,exact,HYBRID,1.0,1.0,0.5,powershell rat | connect,2,1008,,,,
+EX20,exact,VECTOR,0.0,0.0,0.0,vulnerability,1,1000,,,,
+EX20,exact,GRAPH,0.0,0.0,0.0,vulnerability,1,1,,,,
+EX20,exact,HYBRID,0.0,0.0,0.0,vulnerability,1,1001,,,,
+LM01,local_multihop,VECTOR,1.0,1.0,0.2,cozy bear,1,1000,,,1.0,
+LM01,local_multihop,GRAPH,0.0,0.0,0.0143,cozy bear,1,882,,,0.0,
+LM01,local_multihop,HYBRID,0.0,1.0,0.1,cozy bear,1,1696,,,1.0,
+LM02,local_multihop,VECTOR,0.0,0.5,0.1429,pawn storm | and,2,1000,,,0.0,
+LM02,local_multihop,GRAPH,0.0,0.0,0.0476,pawn storm | and,2,859,,,0.0,
+LM02,local_multihop,HYBRID,0.0,0.5,0.1111,pawn storm | and,2,1679,,,0.0,
+LM03,local_multihop,VECTOR,1.0,1.0,1.0,account | zhang | who,3,1000,,,1.0,
+LM03,local_multihop,GRAPH,0.0,0.0,0.0,account | zhang | who,3,20,,,0.0,
+LM03,local_multihop,HYBRID,0.0,1.0,0.1667,account | zhang | who,3,1013,,,1.0,
+LM04,local_multihop,VECTOR,0.0,0.0,0.0154,huaying haitai | entity | training | entity,3,1000,,,0.0,
+LM04,local_multihop,GRAPH,1.0,1.0,0.3333,huaying haitai | entity | training | entity,3,127,,,1.0,
+LM04,local_multihop,HYBRID,1.0,1.0,0.3333,huaying haitai | entity | training | entity,3,1084,,,1.0,
+LM05,local_multihop,VECTOR,0.0,0.0,0.0164,dragonfly,1,1000,,,0.0,
+LM05,local_multihop,GRAPH,0.0,0.0,0.0435,dragonfly,1,911,,,0.0,
+LM05,local_multihop,HYBRID,0.0,0.0,0.0833,dragonfly,1,1838,,,0.0,
+LM06,local_multihop,VECTOR,0.0,0.0,0.0149,__init__.py,1,1000,,,0.0,
+LM06,local_multihop,GRAPH,1.0,1.0,1.0,__init__.py,1,3,,,1.0,
+LM06,local_multihop,HYBRID,1.0,1.0,0.3333,__init__.py,1,1000,,,1.0,
+LM07,local_multihop,VECTOR,0.0,0.0,0.0045,tonto | attack | organizations,3,1000,,,0.0,
+LM07,local_multihop,GRAPH,0.0,1.0,0.1429,tonto | attack | organizations,3,231,,,1.0,
+LM07,local_multihop,HYBRID,1.0,1.0,1.0,tonto | attack | organizations,3,1209,,,1.0,
+LM08,local_multihop,VECTOR,0.0,0.0,0.0056,dyce | hacked | group | campaign,4,1000,,,0.0,
+LM08,local_multihop,GRAPH,0.5,0.5,0.25,dyce | hacked | group | campaign,4,22,,,0.0,
+LM08,local_multihop,HYBRID,0.5,0.5,1.0,dyce | hacked | group | campaign,4,1020,,,0.0,
+LM09,local_multihop,VECTOR,0.5,0.5,0.25,fancy bear | and,2,1000,,,0.0,
+LM09,local_multihop,GRAPH,0.0,0.0,0.0714,fancy bear | and,2,1000,,,0.0,
+LM09,local_multihop,HYBRID,0.5,0.5,0.3333,fancy bear | and,2,1749,,,0.0,
+LM10,local_multihop,VECTOR,0.0,0.0,0.0041,the dukes | other | name | and | other | name,4,1000,,,0.0,
+LM10,local_multihop,GRAPH,0.0,0.0,0.0133,the dukes | other | name | and | other | name,4,606,,,0.0,
+LM10,local_multihop,HYBRID,0.0,0.0,0.0086,the dukes | other | name | and | other | name,4,1446,,,0.0,
+LM11,local_multihop,VECTOR,0.0,0.0,0.001,credentials,1,1000,,,0.0,
+LM11,local_multihop,GRAPH,0.0,0.0,0.0,credentials,1,139,,,0.0,
+LM11,local_multihop,HYBRID,0.0,0.0,0.0009,credentials,1,1117,,,0.0,
+LM12,local_multihop,VECTOR,0.0,0.0,0.0161,snake,1,1000,,,0.0,
+LM12,local_multihop,GRAPH,0.0,0.0,0.0087,snake,1,1000,,,0.0,
+LM12,local_multihop,HYBRID,0.0,0.0,0.0192,snake,1,1908,,,0.0,
+LM13,local_multihop,VECTOR,0.0,0.0,0.0041,the dukes | other | name | and | other | name,4,1000,,,0.0,
+LM13,local_multihop,GRAPH,0.0,0.0,0.0133,the dukes | other | name | and | other | name,4,606,,,0.0,
+LM13,local_multihop,HYBRID,0.0,0.0,0.0086,the dukes | other | name | and | other | name,4,1446,,,0.0,
+LM14,local_multihop,VECTOR,1.0,1.0,0.3333,cozy bear,1,1000,,,1.0,
+LM14,local_multihop,GRAPH,0.0,0.0,0.0143,cozy bear,1,882,,,0.0,
+LM14,local_multihop,HYBRID,0.0,1.0,0.1429,cozy bear,1,1699,,,1.0,
+LM15,local_multihop,VECTOR,0.0,0.0,0.0109,mimikatz | command | lsa | server | credentials,5,1000,,,0.0,
+LM15,local_multihop,GRAPH,0.0,0.0,0.0015,mimikatz | command | lsa | server | credentials,5,1000,,,0.0,
+LM15,local_multihop,HYBRID,0.0,0.0,0.0061,mimikatz | command | lsa | server | credentials,5,1795,,,0.0,
+CR01,cross_report,VECTOR,,,,organizations in russia | lazarus group | other | campaign | report | attacks,27,987,0.1,1.0,,1.0
+CR01,cross_report,GRAPH,,,,organizations in russia | lazarus group | other | campaign | report | attacks,27,59,0.1,0.5,,0.6309
+CR01,cross_report,HYBRID,,,,organizations in russia | lazarus group | other | campaign | report | attacks,27,987,0.1,1.0,,1.0
+CR02,cross_report,VECTOR,,,,the middle east | other | campaign | report | molerats | new | attack,39,987,0.1,1.0,,1.0
+CR02,cross_report,GRAPH,,,,the middle east | other | campaign | report | molerats | new | attack,39,307,0.1,1.0,,1.0
+CR02,cross_report,HYBRID,,,,the middle east | other | campaign | report | molerats | new | attack,39,987,0.1,1.0,,1.0
+CR03,cross_report,VECTOR,,,,power grid | other | campaign | report | intelligence | games,8,987,0.1,1.0,,1.0
+CR03,cross_report,GRAPH,,,,power grid | other | campaign | report | intelligence | games,8,24,0.1,1.0,,1.0
+CR03,cross_report,HYBRID,,,,power grid | other | campaign | report | intelligence | games,8,987,0.1,1.0,,1.0
+CR04,cross_report,VECTOR,,,,other | campaign | report | dridex | atombombing,37,987,0.2,0.6667,,0.8316
+CR04,cross_report,GRAPH,,,,other | campaign | report | dridex | atombombing,37,129,0.2,0.5,,0.6509
+CR04,cross_report,HYBRID,,,,other | campaign | report | dridex | atombombing,37,987,0.2,1.0,,1.0
+CR05,cross_report,VECTOR,,,,european energy companies | other | campaign | report | state-sponsored | scada | malware,213,987,0.1,0.2521,,0.3869
+CR05,cross_report,GRAPH,,,,european energy companies | other | campaign | report | state-sponsored | scada | malware,213,98,0.1,0.5,,0.6131
+CR05,cross_report,HYBRID,,,,european energy companies | other | campaign | report | state-sponsored | scada | malware,213,987,0.1,0.502,,0.6131
+CR06,cross_report,VECTOR,,,,entities in the middle east | cyberespionage campaign | other | campaign | report | diplomatic | chinese | tool | target | africa,46,987,0.1,1.0,,1.0
+CR06,cross_report,GRAPH,,,,entities in the middle east | cyberespionage campaign | other | campaign | report | diplomatic | chinese | tool | target | africa,46,92,0.1,1.0,,1.0
+CR06,cross_report,HYBRID,,,,entities in the middle east | cyberespionage campaign | other | campaign | report | diplomatic | chinese | tool | target | africa,46,987,0.1,1.0,,1.0
+CR07,cross_report,VECTOR,,,,activity groups | other | campaign | report | webinar | ics,0,987,0.1,1.0,,1.0
+CR07,cross_report,GRAPH,,,,activity groups | other | campaign | report | webinar | ics,0,0,0.0,0.0,,0.0
+CR07,cross_report,HYBRID,,,,activity groups | other | campaign | report | webinar | ics,0,987,0.1,1.0,,1.0
+CR08,cross_report,VECTOR,,,,operation dust storm | other | campaign | report,402,987,0.0,0.0023,,0.0
+CR08,cross_report,GRAPH,,,,operation dust storm | other | campaign | report,402,528,0.1,0.3333,,0.5
+CR08,cross_report,HYBRID,,,,operation dust storm | other | campaign | report,402,987,0.0,0.0294,,0.0
+CR09,cross_report,VECTOR,,,,security services | chinese apt | other | campaign | report | data | chinese | company | i-soon | campaigns,48,987,0.1,1.0,,1.0
+CR09,cross_report,GRAPH,,,,security services | chinese apt | other | campaign | report | data | chinese | company | i-soon | campaigns,48,268,0.1,1.0,,1.0
+CR09,cross_report,HYBRID,,,,security services | chinese apt | other | campaign | report | data | chinese | company | i-soon | campaigns,48,987,0.1,1.0,,1.0
+CR10,cross_report,VECTOR,,,,other | campaign | report | apt41,84,987,0.0,0.0526,,0.0
+CR10,cross_report,GRAPH,,,,other | campaign | report | apt41,84,275,0.1,1.0,,1.0
+CR10,cross_report,HYBRID,,,,other | campaign | report | apt41,84,987,0.1,0.3333,,0.5
+CR11,cross_report,VECTOR,,,,anchor malware | other | campaign | report | anchor | trickbot | discovery,138,987,0.0,0.0037,,0.0
+CR11,cross_report,GRAPH,,,,anchor malware | other | campaign | report | anchor | trickbot | discovery,138,606,0.1,0.3333,,0.5
+CR11,cross_report,HYBRID,,,,anchor malware | other | campaign | report | anchor | trickbot | discovery,138,987,0.0,0.0455,,0.0
+CR12,cross_report,VECTOR,,,,cyber attacks | other | campaign | report | 2018,38,987,0.1,1.0,,1.0
+CR12,cross_report,GRAPH,,,,cyber attacks | other | campaign | report | 2018,38,87,0.1,1.0,,1.0
+CR12,cross_report,HYBRID,,,,cyber attacks | other | campaign | report | 2018,38,987,0.1,1.0,,1.0
+CR13,cross_report,VECTOR,,,,modern asian apt groups | other | campaign | report | techniques | and,1664,987,0.0,0.0078,,0.0
+CR13,cross_report,GRAPH,,,,modern asian apt groups | other | campaign | report | techniques | and,1664,894,0.0,0.0014,,0.0
+CR13,cross_report,HYBRID,,,,modern asian apt groups | other | campaign | report | techniques | and,1664,987,0.0,0.0038,,0.0
+CR14,cross_report,VECTOR,,,,deep panda web shells | other | campaign | report,15,987,0.2,0.8333,,0.9197
+CR14,cross_report,GRAPH,,,,deep panda web shells | other | campaign | report,15,180,0.2,0.5833,,0.6934
+CR14,cross_report,HYBRID,,,,deep panda web shells | other | campaign | report,15,987,0.2,1.0,,1.0
+CR15,cross_report,VECTOR,,,,other | campaign | report | strings | emdivi,5,987,0.1,1.0,,1.0
+CR15,cross_report,GRAPH,,,,other | campaign | report | strings | emdivi,5,12,0.1,1.0,,1.0
+CR15,cross_report,HYBRID,,,,other | campaign | report | strings | emdivi,5,987,0.1,1.0,,1.0
+GL01,global,VECTOR,,,,sea turtle,1,988,0.2,0.1904,,0.359
+GL01,global,GRAPH,,,,sea turtle,1,20,0.3,0.1917,,0.4226
+GL01,global,HYBRID,,,,sea turtle,1,988,0.3,0.2464,,0.4537
+GL02,global,VECTOR,,,,ke3chang,1,988,0.5,0.3027,,0.6137
+GL02,global,GRAPH,,,,ke3chang,1,153,1.0,0.6435,,1.0
+GL02,global,HYBRID,,,,ke3chang,1,988,1.0,0.5617,,1.0
+GL03,global,VECTOR,,,,,0,988,0.1,0.1607,,0.2201
+GL03,global,GRAPH,,,,,0,0,0.0,0.0,,0.0
+GL03,global,HYBRID,,,,,0,988,0.1,0.1607,,0.2201
+GL04,global,VECTOR,,,,ajax security team,1,988,0.1,0.0909,,0.2201
+GL04,global,GRAPH,,,,ajax security team,1,354,0.7,0.5561,,0.7382
+GL04,global,HYBRID,,,,ajax security team,1,988,0.5,0.4033,,0.6086
+GL05,global,VECTOR,,,,menupass,1,988,0.3,0.1563,,0.469
+GL05,global,GRAPH,,,,menupass,1,438,1.0,0.6705,,1.0
+GL05,global,HYBRID,,,,menupass,1,988,0.7,0.4473,,0.7574
+GL06,global,VECTOR,,,,indrik spider,1,988,0.1,0.1179,,0.2201
+GL06,global,GRAPH,,,,indrik spider,1,44,0.8,0.9174,,0.8643
+GL06,global,HYBRID,,,,indrik spider,1,988,0.3,0.4134,,0.3882
+GL07,global,VECTOR,,,,patchwork,1,988,0.5,0.2743,,0.63
+GL07,global,GRAPH,,,,patchwork,1,229,1.0,0.6217,,1.0
+GL07,global,HYBRID,,,,patchwork,1,988,0.8,0.5356,,0.8643
+GL08,global,VECTOR,,,,windshift,1,988,0.4,0.5074,,0.6968
+GL08,global,GRAPH,,,,windshift,1,52,0.6,1.0,,1.0
+GL08,global,HYBRID,,,,windshift,1,988,0.4,0.8193,,0.7751
+GL09,global,VECTOR,,,,blacktech,1,988,0.3,0.2788,,0.4374
+GL09,global,GRAPH,,,,blacktech,1,363,0.8,0.7963,,0.8701
+GL09,global,HYBRID,,,,blacktech,1,988,0.4,0.4819,,0.5424
+GL10,global,VECTOR,,,,apt39,1,988,0.3,0.2716,,0.4104
+GL10,global,GRAPH,,,,apt39,1,34,0.8,0.8184,,0.9063
+GL10,global,HYBRID,,,,apt39,1,988,0.4,0.601,,0.5918
+TE01,temporal,VECTOR,,,,magic hound | 2017,2,75,0.1,0.2738,,0.3869
+TE01,temporal,GRAPH,,,,magic hound | 2017,2,6,0.2,1.0,,1.0
+TE01,temporal,HYBRID,,,,magic hound | 2017,2,75,0.2,0.7,,0.8503
+TE02,temporal,VECTOR,,,,2016 | infy,2,71,0.2,0.5317,,0.6367
+TE02,temporal,GRAPH,,,,2016 | infy,2,13,0.4,0.9167,,0.9709
+TE02,temporal,HYBRID,,,,2016 | infy,2,71,0.4,0.7183,,0.8843
+TE03,temporal,VECTOR,,,,transparent tribe,1,117,0.1,0.5139,,0.6131
+TE03,temporal,GRAPH,,,,transparent tribe,1,21,0.2,1.0,,1.0
+TE03,temporal,HYBRID,,,,transparent tribe,1,117,0.1,0.5625,,0.6131
+TE04,temporal,VECTOR,,,,ta428,1,105,0.1,0.3454,,0.3904
+TE04,temporal,GRAPH,,,,ta428,1,5,0.3,0.75,,0.8319
+TE04,temporal,HYBRID,,,,ta428,1,105,0.3,0.6101,,0.7366
+TE05,temporal,VECTOR,,,,hafnium,1,78,0.3,0.7667,,0.901
+TE05,temporal,GRAPH,,,,hafnium,1,14,0.3,1.0,,1.0
+TE05,temporal,HYBRID,,,,hafnium,1,78,0.3,0.9167,,0.9675
+TE06,temporal,VECTOR,,,,gamaredon group | 2018,2,69,0.1,0.0815,,0.1357
+TE06,temporal,GRAPH,,,,gamaredon group | 2018,2,0,0.0,0.0,,0.0
+TE06,temporal,HYBRID,,,,gamaredon group | 2018,2,69,0.1,0.0815,,0.1357
+TE07,temporal,VECTOR,,,,promethium,1,117,0.2,1.0,,1.0
+TE07,temporal,GRAPH,,,,promethium,1,25,0.2,1.0,,1.0
+TE07,temporal,HYBRID,,,,promethium,1,117,0.2,1.0,,1.0
+TE08,temporal,VECTOR,,,,sidewinder,1,78,0.1,0.2647,,0.3869
+TE08,temporal,GRAPH,,,,sidewinder,1,10,0.2,0.75,,0.8772
+TE08,temporal,HYBRID,,,,sidewinder,1,78,0.2,0.6429,,0.8175
+TE09,temporal,VECTOR,,,,vicious panda | 2020,2,138,0.2,0.4348,,0.6173
+TE09,temporal,GRAPH,,,,vicious panda | 2020,2,2,0.2,0.6667,,0.7654
+TE09,temporal,HYBRID,,,,vicious panda | 2020,2,138,0.3,1.0,,1.0
+TE10,temporal,VECTOR,,,,apt-c-36,1,117,0.2,0.2262,,0.4228
+TE10,temporal,GRAPH,,,,apt-c-36,1,45,0.2,0.75,,0.8772
+TE10,temporal,HYBRID,,,,apt-c-36,1,117,0.2,0.5833,,0.6934
