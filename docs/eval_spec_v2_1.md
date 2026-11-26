@@ -179,3 +179,47 @@ canonical, and penalised on Exact, because Gold predicates are free-form. Its re
 negated and hedged relations and on entities outside STIX. A1 supports the schema-free design only if the
 open − closed difference on Pair and Partial F1 is ≥ 0 with a CI that does not lie entirely below 0. A closed
 schema that wins is reported as such. Single official run, no tuning.
+
+---
+
+## 10. Amendment T — emergent entity types (2026-11-26, committed before any type result)
+
+**Question.** Which entity types emerge from the schema-free v6.1 extraction, how stable is the induced type set,
+and how well does it align with external CTI vocabularies? (Plan week 9, items 1–3; engineer's point 5.)
+
+**Input.** The free-form `semantic_type` of all 231,058 grounded entity mentions of the v6.1 full corpus
+(`outputs/week5/extraction_v6/full/grounding_r2/entity_mentions.csv`). Nothing from the Gold is used.
+
+**Method — the 4b v2 method applied to types** (`src/week11_types_*.py`, outputs `outputs/week11/types/`):
+1. *Deterministic normalisation:* casefold; `_ - /` → space; punctuation removed; nouns lemmatised with spaCy
+   `en_core_web_sm` (plural → singular); order kept. Empty result → identity key `raw::<type>`.
+2. *Head:* norm keys sorted by mentions; head = keys covering 85% of mentions, cap 400 (if binding, declared,
+   with the coverage reached). The tail stays self-canonical.
+3. *Define:* gpt-4.1-mini, temperature 0, structured output: one-sentence definition of the kind of referent,
+   grounded on the key and 3 real mentions (surface + evidence sentence, distinct reports where possible).
+4. *Canonicalise:* in frequency order; text-embedding-3-large (1024 d) of the definitions; top-5 existing
+   canonical types by cosine; LLM MERGE/CREATE. MERGE only if both keys denote the same class of referent;
+   broader/narrower (e.g. ransomware vs malware), related or co-occurring types are CREATE. Over-merge is the worse
+   error; when uncertain, CREATE.
+5. *Metrics:* compression (raw → key → canonical), share of mentions on a shared unit, units covering 80/90%.
+
+**Fusion precision.** Blind sample (seed 42) of 100 fused key pairs (distinct keys under the same canonical,
+uniform) + 50 nearby non-fused pairs (highest definition cosine, different canonicals), shuffled, each with 2
+example mentions per key. One human annotator (Matteo), label SAME/DIFFERENT ("same class of referent").
+Fusion precision with Wilson 95% CI; target ≥ 0.85 as in 4b v2. Below target it is reported as such (no rerun).
+Single annotator: no κ, declared as a limit.
+
+**Stability (3 bootstrap subsets).** Reports resampled with replacement (same size, seeds 1, 2, 3); per subset:
+counts → head (same rule) → canonicalisation in that subset's frequency order. Definitions are frozen from the
+full run (keys absent from the full head are defined once with the same prompt). Reported: number of head keys and
+canonical types per subset; pairwise co-assignment agreement with the full run on shared keys (pairwise
+precision/recall/F1 of "same canonical" and adjusted Rand index). Descriptive, no threshold.
+
+**Alignment with STIX 2.1 / ATT&CK (as a measuring stick, not a schema).** Each head canonical type is mapped by
+gpt-4.1-mini to one STIX 2.1 object type (the 26 types of §9, or NONE) and one ATT&CK object class (Group,
+Software, Campaign, Technique, Tactic, Mitigation, Data Source, Asset, or NONE). The human checks every mapping of
+the canonical types that cover 80% of head mentions (at most 60) and corrects it; only these verified mappings
+enter the alignment rate (by type and by mention). LLM-human agreement on them is reported. Reference figure:
+AutoSchemaKG reports 92% alignment; no threshold.
+
+**Out of scope, declared:** event types and event-argument roles (time).
