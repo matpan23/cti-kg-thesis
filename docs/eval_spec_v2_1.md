@@ -117,3 +117,26 @@ Negative results are reported as such. No configuration is tuned on the Gold.
 
 **Metrics.** Entity Exact/Partial, Pair Detection, Relation Exact/Partial/Strict (A_OR_B), per-type entity
 scores, predicate compatibility given a correct pair, failure rate, tokens, cost. Single official run, no tuning.
+
+---
+
+## 8. Amendment J (2026-11-26, committed before any judge number is computed)
+
+**Question.** Can an LLM judge from a family different from the extractor (gpt-4.1-mini) replace the human
+reviewer for row-level grading of graph answers? The same-family judge failed (κ = 0.08 on 30 rows; §Gate 6 results).
+
+**Judge.** Llama-3.3-70B-Instruct (same Azure deployment as A4), temperature 0, seed 42, JSON mode, output
+`{"verdict": CORRECT|INCORRECT|UNSURE, "reason": str}`, one repair retry. The judge sees exactly what the human saw
+in the Gate 6 sheet (`human_full_gate6_annotated.csv`): question, graph answer, evidence; plus the rubric of the
+query's mode, frozen from `week10_gate6_judge.py` (relation, multihop, alias, identity, actor, indicator).
+`construct` rows are not judged.
+
+**Validation set.** All human-graded rows of Gate 6 v6.1 (131 rows, 15 queries). Human verdicts are the reference;
+no prompt change after seeing any agreement number.
+
+**Measures.** Raw agreement and Cohen's κ on three classes; κ on the binary collapse (CORRECT vs not CORRECT);
+confusion matrix; per-mode agreement; bootstrap 95% CI of the binary κ (rows resampled, 2,000 draws, seed 42).
+The same measures are computed for the old gpt-4.1-mini verdicts on the same rows, for comparison.
+
+**Decision rule (fixed now).** The judge may be used in later experiments (QA set) only if the binary κ ≥ 0.60
+and the lower CI bound ≥ 0.40. Otherwise it is reported as failed and grading stays human.

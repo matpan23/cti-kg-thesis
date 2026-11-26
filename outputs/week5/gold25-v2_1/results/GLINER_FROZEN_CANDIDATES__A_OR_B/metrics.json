@@ -1,0 +1,93 @@
+{
+  "version": "week5-evaluation-harness-v2_1",
+  "scope": "FULL_GOLD",
+  "system_name": "GLINER_FROZEN_CANDIDATES",
+  "gold_variant": "A_OR_B",
+  "predicate_map": "/sessions/rcw-015wuhcypufsjafyuxutye3v/mnt/cti-kg-thesis-starter/outputs/week5/gold25-v2_1/predicate_map/raw_to_canonical_v2_1_extended.csv",
+  "counts": {
+    "reports": 25,
+    "gold_entities": 3783,
+    "pred_entities": 7458,
+    "gold_relation_units": 1332,
+    "gold_relation_alternatives": 2349,
+    "pred_relations": 0,
+    "excluded_event_arguments": 0,
+    "relation_endpoint_failures": 0,
+    "predicates_missing_from_map": 0
+  },
+  "entity_exact": {
+    "status": "ASSESSED",
+    "gold": 3783,
+    "predictions": 7458,
+    "tp": 3733,
+    "fp": 3725,
+    "fn": 50,
+    "precision": 0.500536,
+    "recall": 0.986783,
+    "f1": 0.664176
+  },
+  "entity_partial": {
+    "status": "ASSESSED",
+    "gold": 3783,
+    "predictions": 7458,
+    "tp": 3747,
+    "fp": 3711,
+    "fn": 36,
+    "precision": 0.502414,
+    "recall": 0.990484,
+    "f1": 0.666667
+  },
+  "pair_detection": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1332,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "relation_exact": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1332,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "relation_partial": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1332,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "relation_strict": {
+    "status": "ASSESSED",
+    "gold": 1332,
+    "predictions": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1332,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "gate4": {
+    "metric": "pooled_relation_partial_f1",
+    "threshold": 0.75,
+    "status": "FAIL"
+  },
+  "negation": {
+    "gold_negated_units": 5,
+    "partial_matches_on_negated": 0
+  }
+}
