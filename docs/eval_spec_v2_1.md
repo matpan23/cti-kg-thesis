@@ -223,3 +223,37 @@ enter the alignment rate (by type and by mention). LLM-human agreement on them i
 AutoSchemaKG reports 92% alignment; no threshold.
 
 **Out of scope, declared:** event types and event-argument roles (time).
+
+---
+
+## 11. Amendment Q — retrieval comparison on the QA set (2026-11-26, committed before any QA number)
+
+**Question.** Does the graph help retrieve the evidence needed to answer questions, compared with vector RAG?
+(Plan week 11, item 2; engineer's point 6.)
+
+**Questions and expected answers (fixed before querying any system).** The 70 questions of
+`outputs/week11/qa/qa_set_final.jsonl` (seed 42), built by `src/week11_build_qa.py` from sources independent of the
+graph: exact (20) and local multi-hop (15) from human-annotated Gold25 relations (relevant = chunks holding the gold
+evidence span; multi-hop needs both); cross-report (15) from CyberMonitor campaign folders (relevant = the other reports
+of the folder); temporal (10) and global (10) from a text oracle on non-ambiguous MITRE/Malpedia aliases (relevant =
+reports whose text contains an alias of the actor, in the given year for temporal). The text oracle favours lexical
+matching; declared. Questions are the natural-language rewrites (`question_nl`), embedded once.
+
+**Systems (no LLM call, deterministic; `src/week11_qa_retrieval.py`).** Corpus: the 24,570 chunks of the v6.1 graph.
+- **VECTOR:** cosine between question and chunk embeddings (text-embedding-3-large, 1024 d); report score = best chunk.
+- **GRAPH:** entity linking of the question on the name groups of layer 3 v6.1 (conservative), longest match, keys of
+  ≥ 3 characters; each linked canonical entity weighted by idf over reports. Chunk score = Σ idf of linked entities
+  whose mentions resolve in the chunk + 0.5 × Σ idf of their one-hop neighbours (observed relations) in the chunk.
+  Report score = same sums over the report.
+- **HYBRID:** Reciprocal Rank Fusion of VECTOR and GRAPH (k = 60).
+- Cross-report questions name a query report: all systems start from that report (VECTOR: mean of its chunk
+  embeddings; GRAPH: its canonical entities, idf-weighted); the query report is excluded. Temporal questions: the year
+  filter on report dates is applied to all systems.
+
+**Metrics.** Chunk level (exact, multi-hop): Recall@5, Recall@10, MRR, and for multi-hop the share of questions with
+all relevant chunks in the top 10. Report level (cross-report, temporal, global): nDCG@10, P@10, MAP. Macro average per
+category. Paired bootstrap over questions (2,000 draws, seed 42) for HYBRID − VECTOR and GRAPH − VECTOR on Recall@10
+(chunk level) and nDCG@10 (report level).
+
+**Out of scope, declared.** Answer generation and answer grading: no LLM judge passed validation (§8), and retrieval
+of the evidence is the part the graph is meant to improve. Single run, no tuning; negative results reported as such.
