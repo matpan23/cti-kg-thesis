@@ -1,0 +1,18 @@
+experiment:
+  id: week11-a1-closed-schema-stix21-gold25
+  seed: 42
+  scope: A1_CLOSED_SCHEMA_GOLD25_317
+paths:
+  input_chunks: outputs/week5/extraction_v6/gold25_chunks.jsonl
+  output_dir: outputs/week11/a1/closed_r1/raw
+azure:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  api_key_env: AZURE_OPENAI_API_KEY
+  deployment_env: AZURE_OPENAI_DEPLOYMENT
+prompt:
+  version: week11-a1-closed-stix21-on-v6-1
+generation:
+  temperature: 0.0
+run:
+  max_workers: 2
+  sdk_max_retries: 8

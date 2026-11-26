@@ -140,3 +140,42 @@ The same measures are computed for the old gpt-4.1-mini verdicts on the same row
 
 **Decision rule (fixed now).** The judge may be used in later experiments (QA set) only if the binary κ ≥ 0.60
 and the lower CI bound ≥ 0.40. Otherwise it is reported as failed and grading stays human.
+
+---
+
+## 9. Amendment A1 (2026-11-26, committed before the run)
+
+**Question.** How much does the schema-free design cost compared with a closed schema? (A1: closed vs open.)
+
+**Systems.**
+- **Open (reference, already frozen):** v6.1 on gpt-4.1-mini, Gold25 run of week 5.
+- **Closed:** the same model deployment, chunks, evidence units, runner, temperature 0 and seed 42. Only two things
+  change. (1) The output schema: `semantic_type` becomes a closed list of 26 STIX 2.1 object types (SDO + the
+  relevant SCO), `relation_label` a closed list of 34 STIX 2.1 relationship types (written with spaces instead of
+  hyphens), enforced by structured output; events and event arguments are not emitted, since STIX has no event
+  object. (2) A closed-schema block appended to the frozen v6.1 prompt replaces the free-form instructions: the
+  entity test (Q1–Q5), relation rules R1–R3 and R6–R9 and the grounding contract are unchanged; hedges are dropped
+  from the label; negated relations are not emitted; no alias relationship exists, so "related to" is the only
+  option for alias statements. Entities that fit no STIX type are not extracted.
+  Code: `src/week11_a1_closed_schema.py`; configs `configs/week11_a1_closed_gold25.yaml` and
+  `configs/week11_a1_closed_grounding_r2.yaml`. A 3-chunk smoke run is part of the same official run (resumed
+  by checkpoint, as in A4).
+  *Correction before the official run (2026-11-26):* a first 3-chunk smoke (`outputs/week11/a1/closed/`, discarded)
+  used shortened field descriptions instead of the frozen ones. Since field descriptions reach the model through the
+  structured-output schema, the closed classes now inherit the frozen v5.2 classes and override only `semantic_type`
+  and `relation_label`. The official run writes to `outputs/week11/a1/closed_r1/` and its smoke starts from zero.
+  The discarded smoke was not evaluated against the Gold.
+- Same downstream as v6.1: occurrence split R2 + grounding R1, export with `--dedup`, harness v2.1.
+  Closed labels absent from the predicate map are added with the frozen deterministic rule
+  (`week9_extend_predicate_map_full.py`, separate output file; the Gold25 map is not modified).
+
+**Metrics.** Entity Exact/Partial, Pair Detection, Relation Exact/Partial/Strict (A_OR_B); per-type entity scores;
+share of Gold relations whose predicate has no STIX equivalent (alias, negated); tokens and cost.
+Paired bootstrap over reports (2,000 draws, seed 42) for the open − closed difference in relation F1
+(Pair, Partial, Strict).
+
+**Expectations stated in advance.** The closed schema is favoured on Strict, because its labels are few and
+canonical, and penalised on Exact, because Gold predicates are free-form. Its recall should drop on alias,
+negated and hedged relations and on entities outside STIX. A1 supports the schema-free design only if the
+open − closed difference on Pair and Partial F1 is ≥ 0 with a CI that does not lie entirely below 0. A closed
+schema that wins is reported as such. Single official run, no tuning.
