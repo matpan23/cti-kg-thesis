@@ -332,7 +332,7 @@ Le prestazioni della pipeline vengono confrontate con strategie progressivamente
 
 
 \noindent
-Per l'estrazione viene mantenuta almeno una baseline non generativa, così che il confronto non avvenga solo tra diverse configurazioni di Large Language Models. La scelta risponde anche ai problemi di comparabilità segnalati dal SoK sull'estrazione automatica di TTP da report CTI \cite{SoKTTP}.
+Per l'estrazione si usano due riferimenti: l'estrattore di Neo4j GraphRAG in modalità libera, con lo stesso modello della pipeline, e GLiNER come baseline non generativa per le entità, così che il confronto non avvenga solo tra diverse configurazioni di Large Language Models. Per le relazioni non è stata adottata una baseline non generativa. La scelta risponde anche ai problemi di comparabilità segnalati dal SoK sull'estrazione automatica di TTP da report CTI \cite{SoKTTP}.
 
 
 \noindent

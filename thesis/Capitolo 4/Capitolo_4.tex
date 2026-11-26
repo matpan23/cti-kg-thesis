@@ -122,7 +122,7 @@ Le decisioni sull'identità sono archi tipizzati tra mention o gruppi di mention
 Ogni decisione porta il punteggio, lo stadio della procedura che l'ha prodotta e la versione della configurazione. Registrare esplicitamente anche le non fusioni permette di misurare separatamente i due tipi di errore descritti nel Capitolo~\ref{chap:metodologia}.
 
 \noindent
-Le relazioni tra entità canoniche sono di due tipi distinti. Una \texttt{OBSERVED\_RELATION} aggrega asserzioni presenti nel testo e conserva l'elenco delle evidenze che la sostengono; una \texttt{INFERRED\_RELATION} è prodotta da un'eventuale inferenza e non corrisponde a nessuna frase. Tenere separati i due tipi consente di riportare ogni metrica con e senza archi inferiti, e di garantire che ogni relazione osservata sia riconducibile al testo.
+Le relazioni tra entità canoniche sono di due tipi distinti. Una \texttt{OBSERVED\_RELATION} aggrega asserzioni presenti nel testo e conserva l'elenco delle evidenze che la sostengono; una \texttt{INFERRED\_RELATION} è prodotta da un'eventuale inferenza e non corrisponde a nessuna frase. Tenere separati i due tipi consente di riportare ogni metrica con e senza archi inferiti, e di garantire che ogni relazione osservata sia riconducibile al testo. Nella versione realizzata in questa tesi non vengono prodotte relazioni inferite: il tipo è previsto dall'architettura, ma tutte le misure riguardano solo relazioni osservate.
 
 \subsection{La procedura di entity resolution}
 \label{subsec:cascade}
@@ -134,7 +134,7 @@ L'entity resolution cross-report è organizzata come una sequenza di stadi, cias
     \item \textbf{similarità semantica}: embedding del nome insieme al contesto testuale della mention, cioè la frase di evidenza che la contiene;
     \item \textbf{contesto nel grafo}: sovrapposizione di vicini, strumenti, vittime e infrastrutture;
     \item \textbf{compatibilità temporale}: esclusione di fusioni tra entità attive in periodi incompatibili;
-    \item \textbf{adjudication con modello linguistico}: solo sui candidati migliori, con le evidenze testuali affiancate; il giudice può anche separare gruppi formati dagli stadi precedenti;
+    \item \textbf{adjudication con modello linguistico}: solo sui candidati vicini alla soglia, con le evidenze testuali affiancate; le risposte negative diventano vincoli di separazione, che impediscono la fusione anche per transitività;
     \item \textbf{scrittura delle decisioni} come archi tipizzati e versionati.
 \end{enumerate}
 
@@ -144,7 +144,7 @@ Una regola di protezione si applica a tutti gli stadi: due identificatori tecnic
 \section{Livello 4: discovery e retrieval}
 \label{sec:livello4}
 
-L'ultimo livello sfrutta il grafo consolidato. Un algoritmo di community detection (Leiden) individua gruppi densamente connessi di entità, che possono corrispondere a campagne o famiglie di attori. Il grafo supporta inoltre la ricerca di report correlati a un report dato, interrogazioni esatte in Cypher e un retrieval ibrido che combina indici vettoriali e testuali con l'espansione sul grafo. Poiché ogni relazione osservata conserva le proprie evidenze, ogni risposta può essere accompagnata dalle frasi e dai report che la sostengono.
+L'ultimo livello sfrutta il grafo consolidato. Un algoritmo di community detection (Leiden) individua gruppi densamente connessi di entità, che possono corrispondere a campagne o famiglie di attori. Il grafo supporta inoltre la ricerca di report correlati a un report dato, interrogazioni esatte in Cypher e un retrieval ibrido che combina la similarità vettoriale sul testo con l'espansione sul grafo. Poiché ogni relazione osservata conserva le proprie evidenze, ogni risposta può essere accompagnata dalle frasi e dai report che la sostengono.
 
 \section{Flusso complessivo}
 \label{sec:flusso}
