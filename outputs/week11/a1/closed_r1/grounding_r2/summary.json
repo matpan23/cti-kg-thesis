@@ -1,0 +1,59 @@
+{
+  "experiment_id": "week11-a1-closed-grounding-r2-gold25",
+  "source_run": "week11-a1-closed-schema-stix21-gold25",
+  "azure_calls_made": 0,
+  "chunks_revalidated": 317,
+  "chunk_status_counts": {
+    "VALID_EMPTY": 88,
+    "VALID_WITH_REJECTIONS": 143,
+    "VALID": 86
+  },
+  "accepted": {
+    "entities": 2895,
+    "events": 0,
+    "entity_relations": 806,
+    "event_arguments": 0
+  },
+  "item_rejections": 592,
+  "rejections_by_kind": {
+    "entity_relation": 479,
+    "entity": 113
+  },
+  "mention_match_modes": {
+    "EXACT": 2852,
+    "WHITESPACE_NORMALIZED": 40,
+    "PDF_LIGATURE_AND_WHITESPACE_NORMALIZED": 3
+  },
+  "mention_window_modes": {
+    "MODEL_WINDOW": 2834,
+    "LOCAL_ADJACENT_EXPANSION_L0_R1": 52,
+    "LOCAL_ADJACENT_EXPANSION_L1_R0": 9
+  },
+  "evidence_resolution_modes": {
+    "MODEL_EVIDENCE": 3360,
+    "LOCAL_ENDPOINT_CLOSURE": 341
+  },
+  "policy": {
+    "exact_match_preferred": true,
+    "whitespace_normalization_allowed": true,
+    "pdf_presentation_ligatures_allowed": [
+      "ﬀ",
+      "ﬁ",
+      "ﬂ",
+      "ﬃ",
+      "ﬄ",
+      "ﬅ",
+      "ﬆ"
+    ],
+    "max_adjacent_mention_expansion_units": 1,
+    "max_assertion_endpoint_closure_extra_units": 2,
+    "fuzzy_matching": false,
+    "spelling_repair": false,
+    "token_insertion_deletion": false,
+    "whole_chunk_search": false,
+    "ambiguous_matches_rejected": true,
+    "noncontiguous_model_mention_windows_rejected": true,
+    "all_offsets_derived_from_immutable_chunk": true
+  },
+  "valid_empty_note": "Raw V5.2 items with proposed=0 remain VALID_EMPTY; offline grounding cannot recover semantic omissions."
+}

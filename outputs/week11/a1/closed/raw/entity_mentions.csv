@@ -1,0 +1,13 @@
+﻿report_id,chunk_id,local_id,surface_form,surface_text_original,semantic_type,mention_unit_ids_model,mention_unit_ids_resolved,mention_match_mode,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_gap_count,evidence_text_original,chunk_start_char,chunk_end_char_exclusive,absolute_start_char,absolute_end_char_exclusive,confidence
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,E5,Ke3chang,Ke3chang,intrusion-set,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.
+",469,477,469,477,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,E6,Mirage,Mirage,intrusion-set,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.
+",479,485,479,485,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,E7,Vixen Panda,Vixen Panda,intrusion-set,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.
+",487,498,487,498,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,E8,GREF,GREF,intrusion-set,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.
+",499,503,499,503,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,E9,Playful Dragon,Playful Dragon,intrusion-set,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"APT15 is also known as, Ke3chang, Mirage, Vixen Panda GREF and Playful Dragon.
+",508,522,508,522,1.0
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,E10,UK government departments,UK government departments,identity,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"believe APT15 was targeting information related to UK government departments and military
+",663,688,663,688,1.0

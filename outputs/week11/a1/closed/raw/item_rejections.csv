@@ -1,0 +1,11 @@
+﻿report_id,chunk_id,item_kind,local_id,reason
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,entity,E1,mention_unit_ids is not contiguous
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,entity,E2,mention_unit_ids is not contiguous
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,entity,E3,mention_unit_ids is not contiguous
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,entity,E4,mention_unit_ids is not contiguous
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,entity,E11,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,entity_relation,R1,subject entity 'E1' was not accepted
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,entity_relation,R2,subject entity 'E1' was not accepted
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00001,entity_relation,R3,subject entity 'E1' was not accepted
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,entity,E1,mention_unit_ids is not contiguous
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00002,entity_relation,R1,subject entity 'E1' was not accepted

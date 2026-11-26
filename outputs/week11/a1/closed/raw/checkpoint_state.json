@@ -1,0 +1,10 @@
+{
+  "status": "ALL_CHUNKS_COMPLETED_IN_MEMORY_AND_CHECKPOINT",
+  "chunks_total": 3,
+  "checkpoint_loaded_at_process_start": 0,
+  "api_calls_this_process": 3,
+  "results_available": 3,
+  "usable": 2,
+  "invalid_or_failed": 1,
+  "checkpoint_path": "outputs\\week11\\a1\\closed\\raw\\checkpoint_results.jsonl"
+}

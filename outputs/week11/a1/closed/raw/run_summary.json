@@ -1,0 +1,59 @@
+{
+  "experiment_id": "week11-a1-closed-schema-stix21-gold25",
+  "seed": 42,
+  "prompt_version": "week11-a1-closed-stix21-on-v6-1",
+  "prompt_sha256": "861752e8b6f1bada68ec39156637088637da6f6d1ac3a4cc1b193ed5616233af",
+  "deployment": "cti-gpt41mini-standard",
+  "run_scope": "A1_CLOSED_SCHEMA_GOLD25_317",
+  "max_chunks_argument": 3,
+  "max_workers": 2,
+  "chunks_attempted": 3,
+  "api_calls_completed": 3,
+  "chunk_status_counts": {
+    "VALID_EMPTY": 1,
+    "VALID_WITH_REJECTIONS": 1,
+    "INVALID": 1
+  },
+  "usable_chunks": 2,
+  "invalid_or_failed_chunks": 1,
+  "proposed": {
+    "entities": 12,
+    "events": 0,
+    "entity_relations": 4,
+    "event_arguments": 0
+  },
+  "accepted": {
+    "entities": 6,
+    "events": 0,
+    "entity_relations": 0,
+    "event_arguments": 0
+  },
+  "item_rejections": 10,
+  "rejections_by_kind": {
+    "entity": 6,
+    "entity_relation": 4
+  },
+  "mention_match_modes": {
+    "EXACT_WITHIN_MENTION_WINDOW": 6
+  },
+  "usage": {
+    "prompt_tokens": 12423,
+    "completion_tokens": 824,
+    "total_tokens": 13247
+  },
+  "v5_2_changes": {
+    "multiline_mentions_supported": true,
+    "mention_windows_must_be_contiguous": true,
+    "whitespace_only_surface_normalization": true,
+    "line_fragments_discouraged": true,
+    "entity_relation_event_argument_separation_preserved": true,
+    "long_distance_repeated_table_relations_discouraged": true
+  },
+  "grounding_policy": {
+    "fuzzy_matching": false,
+    "lexical_repair": false,
+    "spelling_repair": false,
+    "whitespace_only_normalization_within_model_cited_mention_window": true,
+    "all_offsets_derived_from_immutable_chunk": true
+  }
+}
