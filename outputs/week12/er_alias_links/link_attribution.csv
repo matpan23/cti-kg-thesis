@@ -1,0 +1,11 @@
+cluster,alias_a,alias_b,n_reports,test_false_merge_pairs_separated,ref_clusters_in_cluster
+N::a group,apt37,lazarus group,1,21497,REF-0027|REF-0058|REF-0598
+N::a group,group a,red eyes,1,3497,REF-0027|REF-0058|REF-0598
+N::a group,apt37,konni,1,3320,REF-0027|REF-0058|REF-0598
+N::gobelin panda,goblin panda,hellsing,1,1768,REF-0016|REF-0408
+N::gobelin panda,hellsing,lotus panda,1,1768,REF-0016|REF-0408
+N::gobelin panda,lotus panda,naikon,1,1768,REF-0016|REF-0408
+N::a group,labyrinth chollima,lazarus group,1,498,REF-0027|REF-0058|REF-0598
+N::gobelin panda,cycldek,goblin panda,1,156,REF-0016|REF-0408
+N::apt 35,apt35,tortoiseshell,1,133,REF-0050|REF-0127
+N::gobelin panda,conimes,goblin panda,1,104,REF-0016|REF-0408

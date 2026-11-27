@@ -1,0 +1,629 @@
+a,b,n_reports,reports
+admin@338,team338,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+admin@338,temper panda,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+advanced persistent threat,apt,5,AN:725568c41fa9f1d7e8a2226e71e5b2a39fd08121|AN:9a7a1d3f7719c02dced8633ac0bf43d6e9ec7a1b|CM:a6a5420dfb31ba77269ecf7fec57c2524308f131|CM:bab9bb00d8257cc19a6053d24e649884cebcec3a|CM:ee64c5385df7e65c33cbb7de8f802e279ab0a8c9
+advanced persistent threats,apts,2,CM:1d2a2587e69517b4af1af2aca67f3048e624583c|CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4
+agent injector,isminjector,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+agonizing serpens,agrius,1,CM:0b57681534b8f5cb21ca7bc51e5658350c44c2bb
+agonizing serpens,blackshadow,1,CM:0b57681534b8f5cb21ca7bc51e5658350c44c2bb
+agonizing serpens,dev-0022,1,CM:0b57681534b8f5cb21ca7bc51e5658350c44c2bb
+agonizing serpens,pink sandstorm,1,CM:0b57681534b8f5cb21ca7bc51e5658350c44c2bb
+ajax,charming kitten,2,AN:ed60cfb74a60a22fba34b7d85fec2e4b5ca72024|CM:9773d73d8f5fa7731c250b8c5a120c7d2f122737
+ajax,flying kitten,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+ajax security team,flying kitten,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+anchor panda,apt 14,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+anchor_dns,new variant,1,CM:fed1378dbf09119779790de36b53cffcc6bfae5b
+anel,uppercut,1,CM:e8da32324db0d8ffd0eefdaf2b3e68ed75920bd4
+anunak,carbanak,1,CM:ab329ec81cc6bbc20a38b69ae91c1327a390ecd5
+anunak,sekur,1,AN:54fb362a0c807a40c4d0a0bc35bde59ed84f0f98
+anunak group,carbanak,1,CM:b31245aa28777ce928ce0325c7a77db3a42edc1a
+anunak group,fin7,1,CM:b31245aa28777ce928ce0325c7a77db3a42edc1a
+apt,mustang panda,1,CM:9f57b345740588ac3769383ddc70ab3fe8abea8c
+apt 1,comment crew,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 1,comment panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 1,pla unit 61398,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 1,unit 61398,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 10,bronze riverside,1,CM:3f653faebd179cd80f6cf9900894d675d733f1eb
+apt 10,cvnx,1,CM:bf6386b0b06d481f5a8ae83e4147602a801a722a
+apt 10,hogfish,1,CM:bf6386b0b06d481f5a8ae83e4147602a801a722a
+apt 10,menupass,1,CM:bf6386b0b06d481f5a8ae83e4147602a801a722a
+apt 10,potassium,1,CM:bf6386b0b06d481f5a8ae83e4147602a801a722a
+apt 10,red apollo,1,CM:bf6386b0b06d481f5a8ae83e4147602a801a722a
+apt 10,stone panda,2,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:bf6386b0b06d481f5a8ae83e4147602a801a722a
+apt 12,numbered panda,2,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 15,mirage,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 16,svcmondr,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 17,deputy dog,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 18,dynamite panda,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 19,deep panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 1937cn,goblin panda,1,CM:40aa0ef5a5f3a7318de9208871684cfa5f188c70
+apt 2,putter panda,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 2,unit 61486,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 23,apt 23 (mandiant,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 26,turbine panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+apt 27,bronze union,1,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1
+apt 28,fancy bear,2,AN:6cc38d03649b53205ea47fad7672a39480be93ab|CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3
+apt 28,operation pawnstorm,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+apt 28,sednit group,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+apt 28,sofacy,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 28,sofacy apt,1,CM:3a8b95623bfbca0404372fe5d4a9fa89dbfa3aa8
+apt 28,sofacy group,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+apt 28,tsar team,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+apt 29,cozy bear,2,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3
+apt 29,the dukes,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 3,buckeye,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 3,gothic panda,2,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt 30,naikon,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+apt 30,override panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+apt 32,ocean lotus,1,CM:0acc6bd7228fe5a1b059de2ba51e76cbe9717fc4
+apt 32,oceanlotus,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 32,sealotus,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 33,elfin,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 34,oilrig,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 37,reaper,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 39,chafer,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt 4,samurai panda,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt group,apt-c-36,1,CM:e92cedebb135ec0a3c3eb63be47e1b1ac7684868
+apt group,blind eagle,1,CM:e92cedebb135ec0a3c3eb63be47e1b1ac7684868
+apt group 28,apt28,1,CM:4911b137926b6b17044141527980cdb9e4a9cb13
+apt group 28,sednit,1,CM:4911b137926b6b17044141527980cdb9e4a9cb13
+apt group 28,sofacy,1,CM:4911b137926b6b17044141527980cdb9e4a9cb13
+apt group blacktech,earth hundun,1,CM:011d85f9602c8af14d9cf5bb0721633c1702f8bc
+apt group blacktech,huapi,1,CM:011d85f9602c8af14d9cf5bb0721633c1702f8bc
+apt group blacktech,palmerworm,1,CM:011d85f9602c8af14d9cf5bb0721633c1702f8bc
+apt group blacktech,red djinn,1,CM:011d85f9602c8af14d9cf5bb0721633c1702f8bc
+apt-28,russian hackers,1,AN:3bda90269f9a49360befe7f9a00f832c57af89c2
+apt-36,transparent tribe,1,CM:4890934ae6fa2e26959574d125ffeb519784672d
+apt-c-00,ocean lotus,1,CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f
+apt-c-09,patchwork,1,CM:969ec8174de828cf9016983138f6b929d2e2b9bd
+apt-c-09,patchwork apt group,1,CM:9dfed529039907f4bb300d0281839de2de0a0058
+apt-c-23,aridviper,1,CM:75609cca39e6bd39390f11e23753c951fd5f0f7e
+apt-c-23,双尾蝎apt组织,1,CM:44034bcbd317f83aba6172387eae7fb102e0926b
+apt-c-35,donot team,2,CM:688771ff7a16425f001508bbb46242248d74545e|CM:ea7913a00bfc6a4a9e71a5a3c2f251f67fe8c423
+apt-c-36,blind eagle,2,AN:5e1d8f90ff100844c70bc6c663ffe26771881cd7|AN:669282e93ad3ee2f09ca00538a9e9f9d474dcb9b
+apt-c-36 (360,blind eagle (360,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt1,comment crew,1,AN:1bf64f3fe87c916e250e3c9058d7de553e1cbbd2
+apt1,comment group,1,AN:31d750b3565b65c43533a87bf7aa72c41258f9a0
+apt1,comment panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+apt10,china-based threat actor,1,AN:4082ecd0d6b73061fc12d099d0b1b257b3d6a71d
+apt10,cicada,1,CM:757fa642dccef50a0d9c00f12de89e57d136b796
+apt10,cvnx,1,CM:06cd0e5cf1092f8950dd6736f684ad5d4c9c4d63
+apt10,hogfish,1,CM:ca851ce01b6f9c123af07bd5c41d267b5f0c49ce
+apt10,menupass,3,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:06cd0e5cf1092f8950dd6736f684ad5d4c9c4d63|CM:65d6629d404ee56e787d34e1220ebb9fc59e3733
+apt10,stone panda,2,CM:06cd0e5cf1092f8950dd6736f684ad5d4c9c4d63|CM:a1b1ab94940c4ef9fc2694b8f65bed6de440e4f7
+apt12,chinese threat actor group,1,CM:51bb16ba51be3c144ac9e09a68732cbe0bb785d5
+apt15,gref,2,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c|CM:072401ca621f892b99161ba98326a82ece2a24da
+apt15,ke3chang,1,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c
+apt15,mirage,1,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c
+apt15,playful dragon,1,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c
+apt15,the ke3chang group,1,CM:b2960938fa9e99613d211c440e2ee48c55c5648f
+apt15,threat actor gref,1,CM:072401ca621f892b99161ba98326a82ece2a24da
+apt15,vixen panda,1,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c
+apt19,darkhydrus,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt2,pla unit 61486,2,AN:6cc38d03649b53205ea47fad7672a39480be93ab|CM:172d40de660b80ca939daaacc2fafc6222768e71
+apt2,putter panda,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+apt27,bronze union,1,CM:36aa13f198fbad89f10281c4f5fe9ce7e41ec495
+apt27,chinese actor,1,AN:957289a738576160892bcaca22df777d63d586ed
+apt27,emissary panda,1,CM:449c50fa76fa2545a649262dfe8fff05b2fcedf3
+apt27,group-3390,1,CM:11ceeb439a68322cf4e558528e7c1c1c07650b26
+apt27,iron tiger,1,CM:01d5f589f56547de69752f135d32c6723a4b3055
+apt28,fancy bear,3,AN:798348eb3a5019929eab49cafd36e67617970b78|CM:ee64c5385df7e65c33cbb7de8f802e279ab0a8c9|CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5
+apt28,pawn storm,3,AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b|CM:52f8d3331dd82e32b66f8f430f651af346f22fd0|CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5
+apt28,sednit,1,CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5
+apt28,sednit apt,1,CM:29c8ce1f0edb05ef632bc1b9d4f39f1d6d382a54
+apt28,sofacy,6,AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b|CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4|CM:e08daeb493b2dd368eaf56261dc50d1a320c1a54|CM:ee00fbe1a7e991856e9ef3da7601dc010aacdeba|CM:ee64c5385df7e65c33cbb7de8f802e279ab0a8c9|CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5
+apt28,sofacy group,1,AN:fb15f1de386ed3102956ff732b50c35ef56548b5
+apt28,strontium,1,CM:f47efbaa0ca27a61c1eb8801e50393ff2fc991a5
+apt28,threat group-41271,1,AN:4b340fd7ca63937db459345ebbf915a9dd5cfe01
+apt28,tsar team,1,AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b
+apt28 (known as fancy bear,russian apt groups,1,CM:426093a99e7a45aa88da697cd1503fb3a5fd745d
+apt29,cozy bear,3,AN:a16e7cba15ff41a224278d6cb7037e65d8cf6e8b|CM:edb8c33bf3b3cf5cf4ae6236d90fc3b6ea5210c1|CM:ee64c5385df7e65c33cbb7de8f802e279ab0a8c9
+apt29,nobelium,1,AN:dd9bef5bda6d31741d435529fc2193c89bdf4a19
+apt29,russia-linked hacker group cozy bear,1,CM:d6591e1135863c0b593212b46cd3886c79431371
+apt29,the dukes,3,AN:a16e7cba15ff41a224278d6cb7037e65d8cf6e8b|AN:d1e4a9dc8b5bd3aaa06b40d5fe8fcefb5328e157|CM:ee64c5385df7e65c33cbb7de8f802e279ab0a8c9
+apt3,buckeye,2,CM:12c62600afe97d1309bc920524391e9ab9f4b01e|CM:98742dcad26eb4051bba977be4fe8bd6c6b140b1
+apt3,gothic panda,2,CM:0e7109f06710132f6e6db736a9628fd394412204|CM:12c62600afe97d1309bc920524391e9ab9f4b01e
+apt3,pirpi,1,CM:12c62600afe97d1309bc920524391e9ab9f4b01e
+apt3,tg-0110,1,CM:12c62600afe97d1309bc920524391e9ab9f4b01e
+apt3,threat group-0110,1,CM:12c62600afe97d1309bc920524391e9ab9f4b01e
+apt3,ups team,1,CM:12c62600afe97d1309bc920524391e9ab9f4b01e
+apt31 group,judgment panda,1,CM:836d38706da0649008cfec7363adb8afdd865e65
+apt31 group,zirconium,1,CM:836d38706da0649008cfec7363adb8afdd865e65
+apt32,lotus blossom,1,CM:a98b3a495b906d5e966dd4afa536b736030aaa35
+apt32,ocean lotus,2,CM:969ec8174de828cf9016983138f6b929d2e2b9bd|CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f
+apt32,oceanlotus,3,CM:34ca92f2cf9d17f44a084b1dfd89861416010109|PZ:a326b09d-0089-48cc-a4e2-8db08b5ecb54|PZ:e05baaab-17b0-47eb-9c42-c92587b00edd
+apt32,oceanlotus group,2,CM:3b2d947a0db2be931e548b29e8f0604494cc4766|CM:ac7434961a98d0994f352e917c30b1bf118cbb7f
+apt32,ratsnif,1,CM:ac7434961a98d0994f352e917c30b1bf118cbb7f
+apt32,sea lotus,1,CM:969ec8174de828cf9016983138f6b929d2e2b9bd
+apt32,海莲花(oceanlotus,1,CM:251139b66d8a6e68a38000d1e05befd26bf535ca
+"apt32 (ocean lotus, sea lotus",ocean lotus,1,CM:969ec8174de828cf9016983138f6b929d2e2b9bd
+apt33,cobalt trinity,1,CM:588b19b571321e82e811aaf1179803da45f8c6cf
+apt33,elfin,2,CM:3d4b6ef9ea3d3d64c174b6eaf85434ffa4af8d61|CM:73bf0529f33594669d849df43de2d78a38eab8cc
+apt33,elfin espionage group,1,CM:6feab33a7a268f5e3b6facf38d46d0db42cfb664
+apt34,iranian offensive group apt34 (aka oilrig and helixkitten,1,CM:73bf0529f33594669d849df43de2d78a38eab8cc
+apt34,itg13,1,CM:a93d869bc0d4893c042f91e40e777d72db92a77e
+apt34,oilrig,3,AN:1c9fb3d84f4702a0ae479b9e8f5c61ed27547d74|CM:358418d6665af6173055b08fad48e56540c50190|CM:9df38c6e2d7d8347a0e922df462f20049f16a797
+apt34 group,oilrig,1,CM:73bf0529f33594669d849df43de2d78a38eab8cc
+apt34/oilrig,itg13 threat group,1,CM:a93d869bc0d4893c042f91e40e777d72db92a77e
+apt35,charming kitten,5,AN:ed60cfb74a60a22fba34b7d85fec2e4b5ca72024|CM:2e84ade1e1bea56ea53967234f083557877053c8|CM:3d4b6ef9ea3d3d64c174b6eaf85434ffa4af8d61|CM:9773d73d8f5fa7731c250b8c5a120c7d2f122737|CM:c6737d903675ae6e4ae9531ee6dab7b1a0cd3126
+apt35,imperial kitten,1,CM:c6737d903675ae6e4ae9531ee6dab7b1a0cd3126
+apt35,tortoiseshell,1,CM:c6737d903675ae6e4ae9531ee6dab7b1a0cd3126
+apt36,mythic leopard,1,CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658
+apt36,projectm,2,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01|CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658
+apt36,transparent tribe,5,AN:0c0ff45c3ade035d3827a8850ac0cc6c3b067446|AN:2f44839afed1c12fd6e2e7f0fa8dd38dd632b065|CM:ca7fb7c0312305d20e41bff716082169ff5f5a01|CM:ec6a5ea95cca0fdb10be0bfbd44c95b2e2ad12a4|CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658
+apt36,transparent tribe apt,1,AN:2f44839afed1c12fd6e2e7f0fa8dd38dd632b065
+apt37,group a,1,CM:5e759d952b6255cad781503243d2dc75cba479f9
+apt37,group123,1,CM:bdd99082714507efe1e61cb50369f0bcdf2f729f
+apt37,inkysquid,1,AN:c807a583c68a2ca537c680e17ed6a20c9d3f0491
+apt37,konni,1,CM:969ec8174de828cf9016983138f6b929d2e2b9bd
+apt37,lazarus group,1,CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7
+apt37,reaper,3,CM:5e759d952b6255cad781503243d2dc75cba479f9|CM:8a127514c633f3298d1eedc3ee1d7d439648950e|CM:bdd99082714507efe1e61cb50369f0bcdf2f729f
+apt37,red eyes attack group,1,CM:149418e27ac9b1965b9ab713c26dc4671a207e70
+apt37,scarcruft,1,CM:bdd99082714507efe1e61cb50369f0bcdf2f729f
+apt37 (reaper,north korean actor,1,CM:5e759d952b6255cad781503243d2dc75cba479f9
+apt38,bluenoroff,1,CM:8a127514c633f3298d1eedc3ee1d7d439648950e
+apt38,lazarus,1,CM:e68c113ca98d90157913ad4c7d6820d0935616d3
+apt39,chafer,1,CM:73bf0529f33594669d849df43de2d78a38eab8cc
+apt39,chafer apt,1,CM:bab9bb00d8257cc19a6053d24e649884cebcec3a
+apt40,china-nexus state sponsored actor,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+apt40,leviathan,1,CM:36aa13f198fbad89f10281c4f5fe9ce7e41ec495
+apt41,barium,1,CM:fa1a699f09e9631b4bb88974ac2535b4972e59a9
+apt41,blackfly,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+apt41,blackfly espionage group,1,AN:4267c0947c6c196ac1f13f4ae440231f1828a67e
+apt41,earth baku,1,AN:f5ba5f8240569e08da4796deb95b89ee1340d03d
+apt41,elemental taurus,1,CM:0f30d9850748930f83877ab469803999ec2d39c4
+apt41,grayfly,1,AN:4267c0947c6c196ac1f13f4ae440231f1828a67e
+apt41,wicked panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+apt41,wicked spider (panda,1,CM:fa1a699f09e9631b4bb88974ac2535b4972e59a9
+apt41,winnti,2,CM:964d1402954f35daa80c32477d96673bd3e8d9e3|CM:df2b0c38d578d431b4b112be019a28af408c96dd
+apt41,winnti group,2,CM:1936abcedd5c269851436ed6e042df7db8b618e1|CM:df2b0c38d578d431b4b112be019a28af408c96dd
+apt41,winnti umbrella,1,CM:fa1a699f09e9631b4bb88974ac2535b4972e59a9
+apt­c­00,海莲花(oceanlotus,1,CM:251139b66d8a6e68a38000d1e05befd26bf535ca
+arabic-speaking apt group,gaza cybergang,1,CM:b2c9a2d88fe19485808d261e58a2fca4dbbf27ed
+aridviper,gnatspy,1,CM:75609cca39e6bd39390f11e23753c951fd5f0f7e
+armageddon,shuckworm group,1,CM:70b68051e0086125427abed0851380433dc93108
+asruex,dubnium,1,AN:0ddd9b23aaa773615e7d6392969d40b332e0c85f
+ave maria/warzonerat,warzonerat,1,AN:2dd9a2380a1145b88d521cc1cd413d7716958810
+axiom,winnti,1,CM:964d1402954f35daa80c32477d96673bd3e8d9e3
+axiom,winnti group,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+babar binaries,nbot,1,AN:c8f384ae75119626032d4b42f34e883269dbf2a4
+babar binaries,tfc,1,AN:c8f384ae75119626032d4b42f34e883269dbf2a4
+backdoor.apper.14,icefog ng,1,CM:7ff8651fcdf8d0213257d3bf05b729b9c11d34b1
+backdoor:win32/redsip.a!svc,nightdragon malware,1,AN:f8b1d371008a2108bb7ded054b7b0b7cdc4d5295
+banechant,mm core backdoor,1,AN:b62c407ee38c26946eff590f87a8ea186865a9a9
+bankshot,trojan manuscript,1,AN:f6ebca71a6ed6d77b662d8f855d6db90194102d1
+barium,bronze atlas,2,CM:3f653faebd179cd80f6cf9900894d675d733f1eb|CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81
+barium,winnti,1,CM:964d1402954f35daa80c32477d96673bd3e8d9e3
+barium,winnti group,1,CM:1936abcedd5c269851436ed6e042df7db8b618e1
+bebloh,urlzone,1,CM:80a3f2c1c1f9dec104874cb59b14207f35e806bc
+bisodown,cpycat,1,CM:e1ba4c5db4982f4aac36cea2429be505196f7ff9
+bitter,t-apt-17,1,CM:5f8c3de2c2e101c15d9c8fd9c86ca4cfcaeba07b
+bkdr_rarstone.a,rarstone backdoor,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+black energy (3rd version) trojan,lancafdo,1,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6
+black vine,deep panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+blackfly,winnti group,1,CM:1936abcedd5c269851436ed6e042df7db8b618e1
+blackfly espionage group,bronze atlas,1,AN:4267c0947c6c196ac1f13f4ae440231f1828a67e
+blackfly espionage group,winnti group,1,AN:4267c0947c6c196ac1f13f4ae440231f1828a67e
+blackgear,blackgear (trend micro,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+blacktech,huapi,1,CM:b74baf46be77a5cf227622de8617e50b80573388
+blacktech,palmerworm,1,CM:57e8d714b5d438ce9e92de0b265e73d7e9f44956
+blacktech,palmerworm group,1,CM:57e8d714b5d438ce9e92de0b265e73d7e9f44956
+blackwidow,dave-crypted icenova,1,PZ:7621e067-4772-469b-970e-84cead94860d
+blackwidow,icenova,1,PZ:7621e067-4772-469b-970e-84cead94860d
+bluetraveller,remshell,1,CM:f75539e7eea8d63a92a7c27b1bc5ba7f36cb73c7
+bokbot,icedid,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+bondupdater,poisonfrog,1,CM:9df38c6e2d7d8347a0e922df462f20049f16a797
+bookworm,bookworm (palo alto,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+boss spider,gold lowell,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+bot gen studio,cosmicduke,1,AN:c02195e501548fc9b8e2e13673a7e12e1af9e207
+boxcaon,dropbox variant,1,CM:1e0588628d0a59185f79dcd422a3c0b9e0ec4a19
+boxcaon backdoor,the backdoor,1,CM:1e0588628d0a59185f79dcd422a3c0b9e0ec4a19
+brambul,sierrabravo,1,CM:b2c6738adde90a2abbbb24a07102e46bc8f26b2e
+brebsd-a,rambo backdoor,1,CM:6eaba42a64f8c2e1868e6edf441fffe082a4959d
+bronze butler,tick,2,CM:a34f8a68f18d5f0fab426f07d5c837e63e7b8ffc|CM:b74baf46be77a5cf227622de8617e50b80573388
+bronze huntley,tonto team,1,CM:3f653faebd179cd80f6cf9900894d675d733f1eb
+bronze president,honeymyte,1,CM:20abcd71b5293e4c97768dd337b4260a88efcc7c
+bronze president,mustang panda,1,CM:20abcd71b5293e4c97768dd337b4260a88efcc7c
+bronze president,mustangpanda,1,CM:9f57b345740588ac3769383ddc70ab3fe8abea8c
+bronze president,stately taurus,1,CM:9fbf156a308c10d4b47639022bb54fbbbcab33d7
+bronze union,chinese actor,1,AN:957289a738576160892bcaca22df777d63d586ed
+bronze union,emissary panda,2,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1|CM:36aa13f198fbad89f10281c4f5fe9ce7e41ec495
+bronze union,luckymouse,1,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1
+bronze university,earth lusca,1,CM:f0c6e1af701bfce2c62c66ae7e5845455f64ca81
+broomstick,cleanuploader,1,PZ:7621e067-4772-469b-970e-84cead94860d
+broomstick,oyster,1,PZ:7621e067-4772-469b-970e-84cead94860d
+"broomstick (aka oyster, cleanuploader) backdoor (deception.pro",supper backdoor,1,PZ:7621e067-4772-469b-970e-84cead94860d
+bugat,feodo,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+burntcigar,launcher,1,CM:5c61980e67a35be135305a23a49801e89fa14780
+byebyeshell,custom reverse shell,1,CM:2ca545418f9fefe1c4dd96feeeff256adbb97e6f
+c0d0s0,iexpl0re rat,1,AN:e7c914466713e7e74fcc1338398a1340464e63bc
+c0d0s0 team,sunshop group,1,AN:5ba6ec70bf70a31f8d61d408be83d3a999d9beee
+c:\perflogs\lg.exe,local group,1,CM:11ceeb439a68322cf4e558528e7c1c1c07650b26
+canopy,sloughrat,1,AN:367ba69c8a0502752e921709a50e98b72a8903da
+carbanak,fin7,1,CM:bb99d7c51232dc5abfdad6c5771ce784405d95d7
+carbanak1,fin7,1,AN:06c63b54de2848bff9557bc9c49bf75906273fb2
+casper,lead,1,CM:36aa13f198fbad89f10281c4f5fe9ce7e41ec495
+chafer apt,itg07,1,CM:bab9bb00d8257cc19a6053d24e649884cebcec3a
+chafer apt,remix kitten,1,CM:bab9bb00d8257cc19a6053d24e649884cebcec3a
+charming kitten,phosphorus,3,AN:ed60cfb74a60a22fba34b7d85fec2e4b5ca72024|CM:2e84ade1e1bea56ea53967234f083557877053c8|CM:426093a99e7a45aa88da697cd1503fb3a5fd745d
+charming kitten,ta453,1,CM:6da3d044daff6bb24ef18b3e013b1f17c3548dbf
+cheshire cat,flowershop,1,CM:d103eb6b97caa34ba67ed9ed9eb588acb7409e1e
+chinastrats,patchwork,1,CM:969ec8174de828cf9016983138f6b929d2e2b9bd
+chinastrats,patchwork apt group,1,CM:9dfed529039907f4bb300d0281839de2de0a0058
+chinese actor,iron tiger,1,AN:957289a738576160892bcaca22df777d63d586ed
+chinese actor,lucky mouse,1,AN:957289a738576160892bcaca22df777d63d586ed
+chinese actor,tg-3390,1,AN:957289a738576160892bcaca22df777d63d586ed
+chinese actor,unc215,1,AN:957289a738576160892bcaca22df777d63d586ed
+chinese state sponsored umbrella organization,winnti group,1,CM:1936abcedd5c269851436ed6e042df7db8b618e1
+chinese threat actor group,dyncalc/calc team,1,CM:51bb16ba51be3c144ac9e09a68732cbe0bb785d5
+chinese threat actor group,ixeshe,1,CM:51bb16ba51be3c144ac9e09a68732cbe0bb785d5
+chinese threat actor group,numbered panda,1,CM:51bb16ba51be3c144ac9e09a68732cbe0bb785d5
+chinese-speaking apt actor,indigozebra,1,CM:1e0588628d0a59185f79dcd422a3c0b9e0ec4a19
+cicada,cloud hopper,1,CM:757fa642dccef50a0d9c00f12de89e57d136b796
+cicada,stone panda,1,CM:757fa642dccef50a0d9c00f12de89e57d136b796
+clandestine fox,gothic panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+cleaver,ghambar,1,CM:12503011cfce27ed282658baa893fa8791d27965
+cloudduke loader embedding a cloudduke downloader,droppersolution,1,AN:8ee4f88f4734adc592190027018a461471e8204a
+cluster 4,evilgrab,1,CM:c73cbb8fa22e16920e3cbf51226f3fd8010d38bb
+cluster 4,vidgrab,1,CM:c73cbb8fa22e16920e3cbf51226f3fd8010d38bb
+cobalt dickens,silent librarian,1,CM:8406efff010535b5b3970c90f1c66c48cd42a334
+cobalt kitty,oceanlotus group,1,CM:3b2d947a0db2be931e548b29e8f0604494cc4766
+cobalt trinity,elfin,1,CM:588b19b571321e82e811aaf1179803da45f8c6cf
+cobaltkitty,oceanlotus group,1,CM:ac7434961a98d0994f352e917c30b1bf118cbb7f
+cobint/coolpants,recon (cobint) backdoor,1,CM:b6d1d7e93428e9ee1d8ce9ca8d21cad84c983077
+codoso,sunshop,1,CM:c73cbb8fa22e16920e3cbf51226f3fd8010d38bb
+comment crew,comment panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+comment crew,pla unit 61398,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+comment crew,soysauce,1,AN:fd81d98729029a483e0c5c69d908ab96014edbe5
+comment panda,pla unit 61398,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+confuserex v1.0.0,net loader,1,CM:42da0553f984992fca55238adb710a7a8c081816
+conimes,goblin panda,1,CM:b8827637dc77db1c5fbe8b5f83ca0e517cfe6742
+coreshell/sourface,implant 2,1,AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661
+cosmicduke,implant 12,1,AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661
+cozy bear,cozyduke,1,CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3
+cozy bear,nobelium,1,AN:dd9bef5bda6d31741d435529fc2193c89bdf4a19
+cozy bear,the dukes,1,AN:d1e4a9dc8b5bd3aaa06b40d5fe8fcefb5328e157
+cozybear,implant 10,1,AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661
+cozycar,implant 10,1,AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661
+cozyduke,implant 10,1,AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661
+crambus,oilrig,1,AN:1c9fb3d84f4702a0ae479b9e8f5c61ed27547d74
+crap2p,necurs botnet,1,CM:d26eee9aaf68c944c7b606a24e527a22d8f044e9
+crisis,rcs,1,AN:2cfbb7b89a5e220b21bbf64161dc880c1b644017
+crouching yeti,dragonfly,1,AN:50b165c213697facb2410591c3ddf772b95fc805
+crouching yeti,iron liberty threat group,1,CM:e4772882fe35af3650068b0665a2d12c24999e51
+ctg-5326,override panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+cutting kitten,tg-2889,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+cycldek,goblin panda,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+cytrox,intellexa,1,CM:95f848ff414c5e2288448815427b9f0019449ab9
+dark caracal,dark caracal (lookout,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+dark halo,nobelium campaign,1,AN:609414f31b49c22b7d212df8686ab2a5d1daa9d6
+dark hotel,tapaoux,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+dark pink,saaiwc group,1,AN:e5c9ee752a09cc290bd5bd6c40b9c14241586ff7
+darkhotel,tapaoux,1,CM:b2c6738adde90a2abbbb24a07102e46bc8f26b2e
+darkhydrus group,lazymeerkat,1,CM:d1eece026635773310f0aa00e05898db7853dab0
+darkseoul,jokra,1,AN:5ec7109b992643aabb83ba6187230e3033699875
+darkseoul,silent chollima,1,AN:5ec7109b992643aabb83ba6187230e3033699875
+daserf,muirim,1,CM:e1ba4c5db4982f4aac36cea2429be505196f7ff9
+daserf,nioupale,1,CM:e1ba4c5db4982f4aac36cea2429be505196f7ff9
+dave-crypted icenova,latrodectus,1,PZ:7621e067-4772-469b-970e-84cead94860d
+davinci,rcs,1,AN:2cfbb7b89a5e220b21bbf64161dc880c1b644017
+deep panda,kung fu kitten,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+deep panda,shell crew,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+destructive malware,wiper,1,AN:29d015e736a3012277f84f1b1bedc9bcac060648
+dilljuice stage2,fyantiloader,1,CM:42da0553f984992fca55238adb710a7a8c081816
+disttrack,shamoon,2,AN:f03931c7214e71f4bfcc6a5008acb3f4bb1cb0e3|CM:bf6386b0b06d481f5a8ae83e4147602a801a722a
+dogcall,redoor,1,CM:149418e27ac9b1965b9ab713c26dc4671a207e70
+donot team,patchwork group,1,CM:a6a5420dfb31ba77269ecf7fec57c2524308f131
+donot team,sectore02,1,CM:688771ff7a16425f001508bbb46242248d74545e
+dormouse,junkfiction downloader,1,PZ:7621e067-4772-469b-970e-84cead94860d
+dragonfish,lotus blossom,1,CM:70fae1539b2e714ac6876d64dacbead9671fc003
+dragonfish,spring dragon,1,CM:70fae1539b2e714ac6876d64dacbead9671fc003
+dragonfly,dragonfly 2.0,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+dragonfly,energetic bear,2,AN:50b165c213697facb2410591c3ddf772b95fc805|CM:29e1e27c9564c0a7b52481295a83b1b8482393dc
+dragonfly,iron liberty threat group,1,CM:e4772882fe35af3650068b0665a2d12c24999e51
+dragonok,dragonok (fireeye,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+drbcontrol,sparklinggoblin,1,CM:0acf53ba83aaabb027f6e37905690e36bf7ef6e4
+dreambot,ursnif,1,CM:f6199ae7db7a2adfc28fa8b751fec7a88639fca2
+dreamclick,dreammon,1,CM:86f4a308b99a2a9cb335dc06457dd09399c05a29
+dropping elephant,patchwork,3,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:969ec8174de828cf9016983138f6b929d2e2b9bd|CM:c58320595990b936d91523bd64c8b40fe6869d5d
+dropping elephant,patchwork apt group,1,CM:9dfed529039907f4bb300d0281839de2de0a0058
+dyncalc,numbered panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+earth dahu,gamaredon,1,PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad
+earth smilodon,iron tiger,1,CM:01d5f589f56547de69752f135d32c6723a4b3055
+elderwood,elderwood (symantec,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+elderwood,sneaky panda,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+emerald sleet,thallium,1,CM:cceea736c1701121075cdfe16c219533a338954c
+emissary panda,group-3390,1,CM:11ceeb439a68322cf4e558528e7c1c1c07650b26
+emissary panda,luckymouse,1,AN:957289a738576160892bcaca22df777d63d586ed
+emissary panda,threat group 3390,2,AN:5879f7a783531da3de5dc49323b224193d33a9bc|AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+emissarypanda,iron tiger,1,CM:01d5f589f56547de69752f135d32c6723a4b3055
+energetic bear,iron liberty threat group,1,CM:e4772882fe35af3650068b0665a2d12c24999e51
+energetic bear,the dragonfly group,1,CM:cbcdc4cb1305cfea35df9364e347f2989cc435c9
+epic,tavdig,1,AN:dbee63b0f8cd29139b4d12b867e3a80de139c0df
+epic turla,turla,1,CM:d103eb6b97caa34ba67ed9ed9eb588acb7409e1e
+etumbot,exploz,1,CM:51bb16ba51be3c144ac9e09a68732cbe0bb785d5
+etumbot,numbered panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+etumbot,specfix,1,CM:51bb16ba51be3c144ac9e09a68732cbe0bb785d5
+evil corporation,indrik spider,1,CM:135a6f7d72166abc72a0fc691651c47eb0ed1b5e
+fakem rat,malware sample of the rat terminator,1,AN:26353a7703ce0b186450134a5321ac37d1405380
+falsified job recruitment,lazarus campaign,1,CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7
+family,rollcoast ransomware,1,CM:060d5bead69abda2843568e023e2da9b79f30728
+fancy bear,sofacy,3,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:86f4a308b99a2a9cb335dc06457dd09399c05a29|CM:fece91ff2b729e25f30229b2c9fb43e4a4089dc3
+fancy bear,sofacy group,1,AN:fb15f1de386ed3102956ff732b50c35ef56548b5
+fancy bear,strontium,1,AN:d093215af4ce896149f0fc7a42eacad89f58ac3c
+fancybear,sofacy,2,CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4|CM:ee00fbe1a7e991856e9ef3da7601dc010aacdeba
+fin6,itg08,1,CM:f7e0afcb7fd22d35bb6ca3bd665f830c2991b713
+fin6,ryuk group,1,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a
+fin6,ryuk ransomware group,1,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a
+fin6,wizard spider,1,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a
+flamer,skywiper,1,AN:6e4df95a65ad848c8192c7c76ed35d622764cab3
+flowcloud,ta410,1,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd
+flying kitten,group 26,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+flying kitten,saffron rose,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+forest blizzard,pawn storm,1,CM:52f8d3331dd82e32b66f8f430f651af346f22fd0
+forest blizzard,strontium,1,CM:cceea736c1701121075cdfe16c219533a338954c
+formalrite/unitedrake,mscnsp,1,CM:d103eb6b97caa34ba67ed9ed9eb588acb7409e1e
+fox kitten,lemon sandstorm,1,PZ:03472f7e-6076-434d-8ae7-7b4bd79442bd
+fox kitten,parisite,1,PZ:03472f7e-6076-434d-8ae7-7b4bd79442bd
+fox kitten,pioneer kitten,2,PZ:03472f7e-6076-434d-8ae7-7b4bd79442bd|PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65
+fox kitten,rubidium,1,PZ:03472f7e-6076-434d-8ae7-7b4bd79442bd
+fox kitten,unc757,1,PZ:03472f7e-6076-434d-8ae7-7b4bd79442bd
+fox kitten campaign,iranian offensive campaign,1,CM:73bf0529f33594669d849df43de2d78a38eab8cc
+foxblade,hermeticwiper,1,AN:afd4c1685181d626ba8169f95ba50c655dd8d33d
+funnydream,funnydream backdoor,1,CM:04f2e7dae2a99039549957795de625810f0e2698
+gamaredon,shuckworm group,1,CM:70b68051e0086125427abed0851380433dc93108
+gameover zeus,goz,1,CM:86f4a308b99a2a9cb335dc06457dd09399c05a29
+gaza cyber gang,molerats,1,CM:b2c9a2d88fe19485808d261e58a2fca4dbbf27ed
+gaza cybergang,molerats,1,CM:fa03024e3a1093b0ed371ab0694131ede49c5f32
+gaza hackers team,molerats,1,CM:d0b189531bfd952480d2453dc52fae166f5e2d38
+gds520,mm523 gh0st variant,1,CM:e820638a0c4690636ebac596e0bbc040308aa040
+geumseong121,red eyes attack group,1,CM:149418e27ac9b1965b9ab713c26dc4671a207e70
+gif89a,soysauce,1,AN:fd81d98729029a483e0c5c69d908ab96014edbe5
+gmremote sample,trojan/subxe.89e1,1,CM:6b624d6d80b412a10260344f244ed93e3718e003
+goblin panda,hellsing,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+google hack attack,hydraq,1,AN:6eb3094ecab54a8b80932f4bec263696f849ca77
+gop,guardians of peace,1,AN:29d015e736a3012277f84f1b1bedc9bcac060648
+gorgon group,subaat,1,CM:0a1374273e78f5de1ee2df446cdfad6326cc09ff
+gothic panda,pirpi,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+gothic panda,tg-0110,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+gozi,ursnif,1,CM:f6199ae7db7a2adfc28fa8b751fec7a88639fca2
+gref,ke3chang,1,CM:072401ca621f892b99161ba98326a82ece2a24da
+gref,mirage,2,CM:072401ca621f892b99161ba98326a82ece2a24da|CM:172d40de660b80ca939daaacc2fafc6222768e71
+gref,playful dragon,1,CM:072401ca621f892b99161ba98326a82ece2a24da
+gref,vixen panda,1,CM:072401ca621f892b99161ba98326a82ece2a24da
+group 123,group a,1,CM:5e759d952b6255cad781503243d2dc75cba479f9
+group 123,red eyes attack group,1,CM:149418e27ac9b1965b9ab713c26dc4671a207e70
+group 27,seven pointed dagger,1,AN:37584381a0a0c2d566b8ce13965ffa7226cdaa71
+group a,reaper,1,CM:5e759d952b6255cad781503243d2dc75cba479f9
+group a,red eyes,1,CM:5e759d952b6255cad781503243d2dc75cba479f9
+group a,ricochet chollima,1,CM:5e759d952b6255cad781503243d2dc75cba479f9
+group a,scarcurf,1,CM:5e759d952b6255cad781503243d2dc75cba479f9
+gulpix,plugx,1,CM:c2858ffd02ad542ed014c93de03d1dda17a65ca9
+hades,shai-hulud,1,PZ:5747129f-5394-4baa-a938-4724d46df03f
+hangover threat group,monsoon,1,CM:d0acc76ee3510cbde8145e5c7d83e42f8b863123
+hangover threat group,neon,1,CM:d0acc76ee3510cbde8145e5c7d83e42f8b863123
+hangover threat group,viceroy tiger,1,CM:d0acc76ee3510cbde8145e5c7d83e42f8b863123
+hastalamuerte,zeta88,1,PZ:173f8365-909f-4d2c-9601-9c9c2f689626
+havex malware,oldrea,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+heartbeat,karma panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+helix kitten,oilrig group,1,CM:d6591e1135863c0b593212b46cd3886c79431371
+hellobridge,sysget malware,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+hellsing,lotus panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+hidden cobra,lazarus,4,AN:d110dd857cf8a4cc6d9d0f529e799e96fcf6121f|CM:43107b5d8f5782f17154718c9ba4de0487bcfc8e|CM:8b90e283d66e6e3222641f09269ad28eda4127bf|CM:e68c113ca98d90157913ad4c7d6820d0935616d3
+hidden cobra,lazarus / apt38 group,1,CM:d043d2ce37e8e5a249f59e30eb2608801a3a3f30
+hidden cobra,lazarus attack group,1,CM:0aca0b66d032d240ffcc074bc43e57cefb835967
+hidden cobra,lazarus group,2,CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7|CM:e89c63fb8f2b2e868b4e3159ae6a70671399e48e
+hidden cobra,zinc,1,AN:c7ab93fca304e61cca180f7e2e43f2071a85c749
+hive0163,interlock,1,PZ:7621e067-4772-469b-970e-84cead94860d
+hive0163,interlock ransomware group,1,PZ:7621e067-4772-469b-970e-84cead94860d
+honeymyte,mustang panda,1,CM:20abcd71b5293e4c97768dd337b4260a88efcc7c
+honeymyte,red delta,1,CM:20abcd71b5293e4c97768dd337b4260a88efcc7c
+houdini,mohamed benabdellah,2,CM:0640ebb4e8649c9ae93cb0bba624deb30bbebc8e|CM:b6aec94a79b7af64566cf734ef2a703c3d670e1c
+htran,huc packet transmit tool,1,CM:51bb16ba51be3c144ac9e09a68732cbe0bb785d5
+hussarini,sarhust,1,CM:af6cf2581e3ae03234ddda2ad04cc1065498279e
+hydraq,operation aurora,1,AN:6eb3094ecab54a8b80932f4bec263696f849ca77
+hμnt€r$,tinba,1,CM:ba23484ae4d43db724584427b5628802e827dd1c
+icarus,icarus actor,1,PZ:22de815e-7c4c-4e9f-a390-cf9c1e650d91
+icenova,latrodectus,1,PZ:7621e067-4772-469b-970e-84cead94860d
+icmp traffic signalling implant,pingpong,1,CM:98fe112857885dc84909b66d652305b9ff09952d
+implant 11,miniduke,1,AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661
+implant 9,onionduke,1,AN:7f8c3d1d34755bd52f850bad0bc2dc1db6783661
+implant described by google,insomnia,1,CM:1df98e647d64ef01bdc29e2530e611effe5e895b
+inkysquid,scarcruft,1,AN:c807a583c68a2ca537c680e17ed6a20c9d3f0491
+iranian espionage group seedworm,muddywater,1,AN:247bc49a579b858eb7c50a9a6cb23ab022c8e1d2
+iron group,rocke,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+iron liberty,threat group,1,CM:e4772882fe35af3650068b0665a2d12c24999e51
+iron liberty threat group,russian government group,1,CM:e4772882fe35af3650068b0665a2d12c24999e51
+iron liberty threat group,tg-4192,1,CM:e4772882fe35af3650068b0665a2d12c24999e51
+iron lyric threat group,teamspy,1,CM:e4772882fe35af3650068b0665a2d12c24999e51
+iron tiger,luckymouse,1,CM:01d5f589f56547de69752f135d32c6723a4b3055
+itg13,oilrig,1,CM:a93d869bc0d4893c042f91e40e777d72db92a77e
+ixeshe,numbered panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+joy rat,numbered panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+karba,pioneer,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+karma panda,tonto team,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+kaza cybergang (molerats,molerats apt,1,CM:d0b189531bfd952480d2453dc52fae166f5e2d38
+ke3chang,mirage,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+ke3chang,threat actor gref,1,CM:072401ca621f892b99161ba98326a82ece2a24da
+keyboy,trooper,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+kimsuky,kimsuky (kaspersky,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+kimsuky,thallium,1,AN:fdf53fac0af9cced76179fb1b9df0ce009952e36
+korplug,plugx,3,CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b|CM:a850834f5ff8253d70a709a3d18b3cbfc05ce27c|CM:c2858ffd02ad542ed014c93de03d1dda17a65ca9
+korplug,remote access trojan plugx,1,CM:9035c1a0e8ec5b4eb632c0feb39a86600dce7d26
+kvndm,xxmm,1,CM:e1ba4c5db4982f4aac36cea2429be505196f7ff9
+kvndm,xxmm downloader,1,CM:ca5db110c6eff4afde63016823a546599e49dba6
+labyrinth chollima,lazarus group,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+lazarus,north korean group,1,CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7
+lazarus,stardust chollima,1,CM:8b90e283d66e6e3222641f09269ad28eda4127bf
+lazarus,whois team,1,CM:e68c113ca98d90157913ad4c7d6820d0935616d3
+lazarus,zinc,1,CM:e68c113ca98d90157913ad4c7d6820d0935616d3
+lazarus apt,lazarus threat actor,1,AN:e2b266f4afeaf7b3f608df75ab62abdc23f7941f
+lazarus group apt6,zinc,1,AN:c7ab93fca304e61cca180f7e2e43f2071a85c749
+lebanese cedar,volatile cedar,1,CM:f379aa885d52567de38ad7ffe6be90aca2140f56
+lebanese cedar apt,volatile cedar,1,CM:f379aa885d52567de38ad7ffe6be90aca2140f56
+licat,murofet,1,CM:135a6f7d72166abc72a0fc691651c47eb0ed1b5e
+lightbasin,unc1945,1,CM:98fe112857885dc84909b66d652305b9ff09952d
+lockback,ta410,1,CM:14665d7d4810b9592c7da1d219d6d44f35aac6dd
+lodeinfo,rat,1,CM:a34f8a68f18d5f0fab426f07d5c837e63e7b8ffc
+longhorn,the lamberts,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+lorecdocstealer,outsteel,1,AN:d883d94dd0cc7257751177e42a32bd5a85796b03
+lotus panda,naikon,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+lotusblossom,spring dragon,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+lurk,troj_mdrop.tpb,1,CM:61c047476369c5069e39f3d06825d847d924d216
+lurk,troj_mdrop.tpc,1,CM:61c047476369c5069e39f3d06825d847d924d216
+lurk,troj~agent-xat,1,CM:61c047476369c5069e39f3d06825d847d924d216
+lyceum,oilrig,1,AN:1c9fb3d84f4702a0ae479b9e8f5c61ed27547d74
+magic kitten,voyeur,1,CM:4f9469a732dd8c2d32c8a2b017e9378e95e40611
+magnesium,team338,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+main implant code,白加黑 (‘black on white,1,AN:9b66a35bea35d963d1ff07cab2a3914b38e24257
+main module of the ponmocup framework,ponmocup framework,1,CM:c27c1daaa60de3381a7cb11975bef88fa05c2449
+malware,rerol.a,1,AN:d5a6d2366c4973f06e95bb1201747d0175321952
+mask,the mask,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+mclient,victorydll,1,CM:06d0aec6c9a8aa4ef0a72f17d82006471f34d427
+menupass,red apollo,1,CM:65d6629d404ee56e787d34e1220ebb9fc59e3733
+menupass,stone panda,1,CM:65d6629d404ee56e787d34e1220ebb9fc59e3733
+mexicanmafia,panchovilla,1,PZ:132894b0-1d2e-4d30-a156-611bceb17832
+mfc,microsoft foundation classes,1,AN:e7c914466713e7e74fcc1338398a1340464e63bc
+mgbot,mgmbot,1,AN:e7c914466713e7e74fcc1338398a1340464e63bc
+miasma,shai-hulud,1,PZ:5747129f-5394-4baa-a938-4724d46df03f
+microcin,vicious panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+minzen,xxmm,2,CM:ca5db110c6eff4afde63016823a546599e49dba6|CM:e1ba4c5db4982f4aac36cea2429be505196f7ff9
+mirage,playful dragon,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+mirage,threat actor gref,1,CM:072401ca621f892b99161ba98326a82ece2a24da
+mirage,vixen panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+molerats,moonlight,1,CM:b2c9a2d88fe19485808d261e58a2fca4dbbf27ed
+monsoon,patchwork apt group,1,CM:9dfed529039907f4bb300d0281839de2de0a0058
+more_eggs jscript backdoor malware,"more_eggs jscript backdoor malware (aka terra loader, spicyomelette",1,CM:f7e0afcb7fd22d35bb6ca3bd665f830c2991b713
+more_eggs jscript backdoor malware,spicyomelette,1,CM:f7e0afcb7fd22d35bb6ca3bd665f830c2991b713
+"more_eggs jscript backdoor malware (aka terra loader, spicyomelette",spicyomelette,1,CM:f7e0afcb7fd22d35bb6ca3bd665f830c2991b713
+"more_eggs jscript backdoor malware (aka terra loader, spicyomelette",terra loader,1,CM:f7e0afcb7fd22d35bb6ca3bd665f830c2991b713
+muddywater,static kitten,2,AN:367ba69c8a0502752e921709a50e98b72a8903da|CM:e58ce98ef061a0c2dd538e2fe1cc6dc9df402285
+mummy spider,ta542,2,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:969ec8174de828cf9016983138f6b929d2e2b9bd
+mustang panda,pkplug,1,CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b
+mustang panda,red delta,1,CM:20abcd71b5293e4c97768dd337b4260a88efcc7c
+mustang panda,reddelta,1,CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b
+mustang panda,stately taurus,1,CM:9fbf156a308c10d4b47639022bb54fbbbcab33d7
+mustang panda,ta416,1,CM:551dbf96ed7bedc5778b2bd0f0e873c14a7e842b
+mustangpanda,reddelta,1,CM:9f57b345740588ac3769383ddc70ab3fe8abea8c
+mythic leopard,transparent tribe,2,AN:0c0ff45c3ade035d3827a8850ac0cc6c3b067446|CM:ec6a5ea95cca0fdb10be0bfbd44c95b2e2ad12a4
+nbot,tfc,1,AN:c8f384ae75119626032d4b42f34e883269dbf2a4
+ncph group,ncph studio,1,AN:e802d6f06085f22242a66b06c785315e1c63c070
+nemim,pioneer,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+nemim,tapaoux,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+netfile,nettraveler,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+nettraveler,travnet,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+neverquest,vawtrak,1,CM:135a6f7d72166abc72a0fc691651c47eb0ed1b5e
+night dragon,night dragon (mcafee,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+nightdragon malware,trojandropper:win32.redsip.a,1,AN:f8b1d371008a2108bb7ded054b7b0b7cdc4d5295
+north korean threat actor,proofpoint threat research,1,PZ:02136b14-7d54-4055-b10f-a9d1b2d4f17a
+oceanlotus apt32 ratsnif,ratsnif,1,CM:ac7434961a98d0994f352e917c30b1bf118cbb7f
+oilrig,siamesekitten,1,AN:1c9fb3d84f4702a0ae479b9e8f5c61ed27547d74
+opababil,operation ababil,1,CM:86f4a308b99a2a9cb335dc06457dd09399c05a29
+operation buckshot yankee,pentagon operation to counter the attack,1,AN:9b22d8de05493cd184246d30a4691005e9a30b94
+operation cleaver,tarh andishan,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+ouruborus,spyware snake,1,AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b
+panda,wicked spider,1,CM:fa1a699f09e9631b4bb88974ac2535b4972e59a9
+partialwasher,pw,1,CM:0b57681534b8f5cb21ca7bc51e5658350c44c2bb
+patchwork,quilted tiger,1,CM:969ec8174de828cf9016983138f6b929d2e2b9bd
+patchwork apt group,quilted tiger,1,CM:9dfed529039907f4bb300d0281839de2de0a0058
+patchwork apt group,sarit,1,CM:9dfed529039907f4bb300d0281839de2de0a0058
+patchwork apt group,zinc emerson,1,CM:9dfed529039907f4bb300d0281839de2de0a0058
+pawn storm,sofacy,1,CM:ad73a0c600d6ad86f41a78f57fd76aa2d62192f4
+pawn storm,sofacy group,1,AN:fb15f1de386ed3102956ff732b50c35ef56548b5
+peapod,romcom 4.0,1,CM:dcee2773b27c942311cd132eaa8b0c7151ff1042
+phandoor,troy,1,CM:8a127514c633f3298d1eedc3ee1d7d439648950e
+phosphorus,ta453,1,CM:6da3d044daff6bb24ef18b3e013b1f17c3548dbf
+pioneer kitten,unc757,1,PZ:6ba4ab65-d1c9-4282-8e53-82f0e078fe65
+pirate panda,pirate panda (crowdstrike,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+pivy,poison ivy,1,CM:a850834f5ff8253d70a709a3d18b3cbfc05ce27c
+pkr_mtsi,tomb crypter,1,PZ:7621e067-4772-469b-970e-84cead94860d
+pkr_mtsi,tomb v2,1,PZ:7621e067-4772-469b-970e-84cead94860d
+pla military unit cover designator (mucd) 61486,pla unit 61486,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+pla unit 61398,tg-8223,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+pla unit 61486,putter panda,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+pla unit 61486,tg-6952,1,CM:172d40de660b80ca939daaacc2fafc6222768e71
+platinum,twoforone (kaspersky,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+plugx,shimrat,1,AN:ffa66796bd7c7f077c31285e6563ccb522b7e9b1
+plugx,sogu,1,CM:a850834f5ff8253d70a709a3d18b3cbfc05ce27c
+poisonplug,shadowpad,1,CM:a34f8a68f18d5f0fab426f07d5c837e63e7b8ffc
+poisonplug,shadowpad rat,1,CM:b74baf46be77a5cf227622de8617e50b80573388
+ponmocup,virtumonde,1,CM:c27c1daaa60de3381a7cb11975bef88fa05c2449
+ponmocup,vundo,1,CM:c27c1daaa60de3381a7cb11975bef88fa05c2449
+port scanner,version 1,1,CM:f40128c46ba46871e88e231615d3f220c133324f
+powershell-based prb-backdoor,w2km_dloadr.uhaoeen,1,CM:d6591e1135863c0b593212b46cd3886c79431371
+process monitor,procmon,1,AN:50be553c398b512ddd9741a0ab0350dccd600a3b
+promethium,strongpity,2,CM:29cc78207bc8dd6dddcd9d7a0cb70ba9fd44ac64|CM:d7d64b499ca32d365e725759c7954e2402245243
+putter panda,unit 61486,1,CM:86f4a308b99a2a9cb335dc06457dd09399c05a29
+quasarrat,xrat,1,CM:42da0553f984992fca55238adb710a7a8c081816
+quedagh,sandworm apt group,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+rambo,rambo backdoor,1,CM:6eaba42a64f8c2e1868e6edf441fffe082a4959d
+rat,remote access tool,2,AN:dbee63b0f8cd29139b4d12b867e3a80de139c0df|CM:f379aa885d52567de38ad7ffe6be90aca2140f56
+rat,remote access trojan,1,CM:523ae1be152df2a4d1de51ee2b3e7f23cad62628
+rats,remote access trojans,1,AN:29d015e736a3012277f84f1b1bedc9bcac060648
+rcsession,type 2,1,CM:01d5f589f56547de69752f135d32c6723a4b3055
+reaper,red eyes attack group,1,CM:149418e27ac9b1965b9ab713c26dc4671a207e70
+reaper,ricochet chollima,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+red delta,stately taurus,1,CM:9fbf156a308c10d4b47639022bb54fbbbcab33d7
+red eyes attack group,ricochet chollima,1,CM:149418e27ac9b1965b9ab713c26dc4671a207e70
+red eyes attack group,scarcruft,1,CM:149418e27ac9b1965b9ab713c26dc4671a207e70
+redoor,rokrat,1,CM:149418e27ac9b1965b9ab713c26dc4671a207e70
+remote manipulator system,rms,3,CM:70b68051e0086125427abed0851380433dc93108|CM:caac870b8cbd272994634d3816596b7cffaf3a65|CM:ee64c5385df7e65c33cbb7de8f802e279ab0a8c9
+ris,russian civilian and military intelligence services,1,AN:6c167fbcf1f24da37ded712e81f46cb82acdc3c0
+roaming tiger,roaming tiger (eset,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+romcom,void rabisu,1,PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad
+russian apt group,turla,1,AN:43b8a4716abedd6f8b2c9e2cda5b038407a0cfb4
+russian apt group commonly referred to as turla,the waterbug attack group,1,AN:43b8a4716abedd6f8b2c9e2cda5b038407a0cfb4
+russian hackers,sednit,1,AN:3bda90269f9a49360befe7f9a00f832c57af89c2
+russian hackers,sofacy,1,AN:3bda90269f9a49360befe7f9a00f832c57af89c2
+russian hackers,sourface,1,AN:3bda90269f9a49360befe7f9a00f832c57af89c2
+ryuk group,wizard spider,1,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a
+ryuk ransomware group,wizard spider,1,AN:532cc87c0ed43a88186014fba9fe3152bb785c3a
+saintbear,uac-0056,1,AN:000215f424ffd26d7d1b06832490fec8a501e8eb
+salmon typhoon,salmon typhoon (sodium,1,CM:cceea736c1701121075cdfe16c219533a338954c
+samurai panda,samurai panda (crowdstrike,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+scote,tophat,1,CM:d6591e1135863c0b593212b46cd3886c79431371
+scramblecross,sidewalk,1,CM:5430c0dc9b0469443f1725e7e8a42febadb0b31b
+sea,syrian electronic army,1,CM:3939d4a4048e0ad0e4416e32763c8f69dc83af56
+sednit,sofacy,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+sednit,sofacy group,1,AN:fb15f1de386ed3102956ff732b50c35ef56548b5
+shadow network,shadow network (information warfare monitor,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+shadow-earth-066,uac-0226,1,PZ:d3260f33-7a4f-4c23-bc1e-944a6da321ad
+shell crew,turbine panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+shiotob,urlzone,1,CM:80a3f2c1c1f9dec104874cb59b14207f35e806bc
+silabrat,snappyclient,1,PZ:63f014e9-8e16-4485-b454-50292a765b0f
+silent librarian,ta407,1,CM:8406efff010535b5b3970c90f1c66c48cd42a334
+sixlittlemonkeys,vicious panda,1,CM:ab3211cc642317a62c5330b640f24f08c3efb090
+skinny downloader,skinnyd,1,CM:964d1402954f35daa80c32477d96673bd3e8d9e3
+sloughrat,wsf-based rat,1,AN:367ba69c8a0502752e921709a50e98b72a8903da
+slserver,sunorcal,1,CM:83c44bc6c5c139084cb2e734de308eb26a3c357e
+snake,turla,2,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f|CM:ee64c5385df7e65c33cbb7de8f802e279ab0a8c9
+snake rootkit,uroburos,1,AN:dbee63b0f8cd29139b4d12b867e3a80de139c0df
+snake/turla,uroburos,1,AN:6df16b7ff93a44fcbec3b656645631b864175bcf
+socksshell,supper,1,PZ:7621e067-4772-469b-970e-84cead94860d
+sofacy,sourface,1,AN:6cc38d03649b53205ea47fad7672a39480be93ab
+sorefang,sorefang malware,1,CM:c37c39a715b7dabb3b71b2bcb720b4b1d6b55381
+spyware snake,turla,1,AN:d45c5b2614aedcd2eafcd7bd20ab7568f001be5b
+stalker panda,stalker panda (raytheon blackbird technologies,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+supper,windytwist,1,PZ:7621e067-4772-469b-970e-84cead94860d
+ta471,uac-0056,1,AN:000215f424ffd26d7d1b06832490fec8a501e8eb
+tag-26,threat activity group 26,1,AN:0b1b32b1d1f2cf93f41966c2eb607df4845a1c5f
+tavdig,wipbot,2,AN:6df16b7ff93a44fcbec3b656645631b864175bcf|AN:dbee63b0f8cd29139b4d12b867e3a80de139c0df
+telebots,telebots (eset,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+textshell,tomb crypter,1,PZ:7621e067-4772-469b-970e-84cead94860d
+textshell,tomb v2,1,PZ:7621e067-4772-469b-970e-84cead94860d
+tg-2889,threat group-2889,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+tg-3390,threat group 3390,1,AN:5879f7a783531da3de5dc49323b224193d33a9bc
+tg-4127,threat group-41271,1,AN:4b340fd7ca63937db459345ebbf915a9dd5cfe01
+th-239,unc1945,1,CM:ec83db1b099ad2e211b9633f66ebed82f8bb93e5
+the attacker,unc2633,1,CM:50ca1906cdc6559901f61b79f22ed57f47937e04
+the mask,ugly face,1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f
+threat actor gref,vixen panda,1,CM:072401ca621f892b99161ba98326a82ece2a24da
+tinba,tinybanker,1,CM:ba23484ae4d43db724584427b5628802e827dd1c
+tinba,zusy,1,CM:ba23484ae4d43db724584427b5628802e827dd1c
+trojan zeus,zbot,1,CM:135a6f7d72166abc72a0fc691651c47eb0ed1b5e
+turla,uroburos,1,CM:96173322b936132aa4cdc0328e4a247d40ae5152
+uac-0056,unc2589,1,AN:000215f424ffd26d7d1b06832490fec8a501e8eb
+unknown threat actor it tracks under the alias uta0178,uta0178,1,CM:e71c1c4cd3ade02e4291bb9547aa9efbd4ce1a92
+wce,windows credential editor,4,AN:e8e651ded2d19cb62556e14a2e79eec1e897c55d|CM:ca5db110c6eff4afde63016823a546599e49dba6|CM:dc92b79b353eb0e47e71216f3fa1f0c6167e29e7|CM:eab03ae476c002161e00411d136b311a6b434745
+wce,windows credentials editor,3,CM:a7d161c9d48d00ad93a8e6ad2a907e35619d59f5|CM:dc92b79b353eb0e47e71216f3fa1f0c6167e29e7|CM:e1ba4c5db4982f4aac36cea2429be505196f7ff9
+wicked spider,"winnti group, blackfly, wicked panda",1,AN:bb2713205e66ebc71b31c97af9406ec6387fdb8f

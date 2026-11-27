@@ -1,72 +1,222 @@
-\chapter{Conclusioni}
-\label{chap:conclusioni}
+\chapter{Entity resolution cross-report}
+\label{chap:er}
+\label{sec:ris_rq3}
 
-Questo capitolo riprende le Research Questions alla luce dei risultati del Capitolo~\ref{chap:risultati}, riassume che cosa il lavoro ha mostrato, ne discute i limiti e indica le direzioni di sviluppo che i risultati rendono più promettenti.
+Questo capitolo risponde alla RQ3. L'entity resolution è presentata come un benchmark con analisi comparativa: si confronta la cascata progettata nel Capitolo~\ref{chap:architettura} con l'exact match e con i resolver di Neo4j GraphRAG, si misura il contributo di ciascuno stadio e si analizzano gli errori, sia sulle entità coperte dalle liste pubbliche sia, con un campione umano, su quelle che le liste non coprono.
 
-\section{Risposte alle Research Questions}
-\label{sec:risposte_rq}
+\section{Ground truth, divisione sviluppo/test e configurazioni}
+\label{sec:er_impostazione}
 
-\paragraph{RQ1 -- Estrazione.}
-Un'estrazione a schema aperto con ancoraggio obbligatorio al testo produce entità e relazioni verificabili, ma con un'accuratezza lontana dalla soglia fissata all'inizio. La pipeline v6.1 raggiunge F1 0{,}634 sulle entità (Partial) e 0{,}171 sulle relazioni (Relation Partial), contro una soglia di 0{,}75: il Cancello~4 non è superato. Rispetto alla baseline di Neo4j GraphRAG, eseguita con lo stesso modello, la pipeline è migliore su tutte le metriche di relazione, anche quando la baseline viene localizzata nel modo più favorevole. Sulle entità che servono all'entity resolution, attori e malware, la F1 è vicina a 0{,}8. Il limite principale è l'individuazione delle coppie da collegare: quando la coppia è giusta, il predicato è corretto tre volte su quattro. Le ablation mostrano che il risultato dipende poco dalla famiglia del modello (A4: nessuna differenza significativa tra gpt-4.1-mini e Llama-3.3-70B) e che, rispetto a uno schema chiuso basato su STIX, lo schema aperto trova le coppie altrettanto bene e conserva molto più significato nei predicati, con Relation Partial e Strict significativamente più alte (A1). Lo schema chiuso è invece un filtro migliore sulle entità.
+Il risultato principale è misurato sul grafo v6.1, ottenuto riestraendo l'intero corpus con il prompt v6.1: 231.058 menzioni, di cui 57.152 indicatori di compromissione. La ground truth è derivata dagli alias pubblici (Sezione~\ref{sec:valutazione_er}): una menzione è etichettata quando la sua forma superficiale coincide con un alias non ambiguo di MITRE ATT\&CK o Malpedia. Le menzioni etichettate sono 9.868, in 338 cluster di riferimento, divisi in modo deterministico in DEV (172 cluster, 5.997 menzioni) e TEST (166 cluster, 3.871 menzioni). La divisione dipende solo dall'identificativo del cluster ed è la stessa usata sulla v5.2. Le soglie si scelgono su DEV, come la massima B$^3$ F1 tra quelle con un false-merge rate su DEV non superiore a quello della configurazione di partenza; tutte le cifre riportate sono su TEST. Lo sviluppo della cascata e la diagnosi degli errori sono stati fatti sulla v5.2 (256.960 menzioni, 4.564 etichettate in 321 cluster), i cui risultati si riportano dove servono al confronto.
 
-\paragraph{RQ2 -- Canonicalizzazione.}
-La canonicalizzazione riduce molto la frammentazione, ma le fusioni corrette sono poche. Sui predicati quasi tutta la compressione viene dalla normalizzazione deterministica, che è anche l'unico passo con un effetto misurabile sull'accordo con il gold e sull'aggregazione dei fatti tra report (ablation A2). La canonicalizzazione semantica con il modello aggiunge poco e ha precisione 0{,}47. Sui tipi di entità il modello produce categorie ampie anziché sinonimi (precisione delle fusioni 0{,}33). Lo schema indotto è però stabile al variare del sottoinsieme di report e corrisponde quasi interamente agli oggetti di STIX~2.1 (97\% dei tipi più frequenti). L'induzione dello schema serve quindi a scoprire le categorie. Per riconoscere i sinonimi una fusione deve considerare gli argomenti e il livello della gerarchia, cosa che né la lemmatizzazione né il confronto tra definizioni fanno da soli.
+Le configurazioni sono cumulative:
+\begin{itemize}
+    \item \textbf{EXACT}: stesso nome normalizzato; gli IoC sono uniti solo se identici dopo il refang;
+    \item \textbf{STRING}: aggiunge l'uguaglianza a meno di spazi e trattini e la similarità di stringa $\geq 95$, con il divieto di unire nomi con numeri diversi (\emph{APT28}/\emph{APT29});
+    \item \textbf{ALIAS\_TEXT}: aggiunge gli alias dichiarati nei report stessi, da relazioni di denominazione (\emph{also known as}, \emph{tracked as}) e da forme \emph{NOME (ALIAS)};
+    \item \textbf{EMB}: aggiunge la similarità tra embedding di nome e contesti;
+    \item \textbf{EMB\_GRAPH}: aggiunge la sovrapposizione dei vicini nel grafo;
+    \item \textbf{EMB\_GRAPH\_T}: aggiunge il veto temporale (più di tre anni tra le date dei report);
+    \item \textbf{FULL\_LLM}: fa decidere al modello le coppie con punteggio vicino alla soglia (2.500 sulla v6.1: 464 \texttt{SAME}, 947 \texttt{DIFFERENT}, 1.089 \texttt{UNSURE}).
+\end{itemize}
 
-\paragraph{RQ3 -- Entity resolution.}
-La cascata supera i resolver di Neo4j GraphRAG (B$^3$ F1 0{,}737 contro 0{,}640) e collega interamente più del doppio dei cluster presenti in più report (51 contro 24), ma non supera l'exact match senza aumentare i false merge: il Cancello~5 non è superato. Quasi tutto il guadagno viene dagli alias che i report stessi dichiarano; similarità tra embedding, contesto di grafo, veto temporale e arbitraggio del modello aggiungono meno di un centesimo di F1. Il 99\% dei false merge è dovuto ad alias dichiarati nei report ma rifiutati dalle liste di riferimento, cioè a disaccordi di attribuzione tra vendor. Sulle entità che le liste non coprono, un campione umano mostra che le fusioni proposte dagli embedding sono quasi sempre sbagliate e che il modello è un buon filtro ma conferma male. Per questo il grafo adotta una politica conservativa, in cui solo identità di stringa e alias dichiarati producono \texttt{SAME\_AS}.
+\begin{table}[ht]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Config. & $\tau$ & B$^3$ P & B$^3$ R & B$^3$ F1 & CEAF-e & False merge & Cross-alias R \\
+\midrule
+GraphRAG Exact & -- & 1{,}000 & 0{,}470 & 0{,}640 & 0{,}434 & 0{,}000 & 0{,}000 \\
+GraphRAG Fuzzy & 0{,}80 & 0{,}189 & 0{,}651 & 0{,}293 & 0{,}252 & 0{,}935 & 0{,}485 \\
+GraphRAG SpaCy & 0{,}80 & 0{,}956 & 0{,}481 & 0{,}640 & 0{,}443 & 0{,}168 & 0{,}054 \\
+\midrule
+EXACT & -- & 1{,}000 & 0{,}533 & 0{,}696 & 0{,}575 & 0{,}000 & 0{,}000 \\
+STRING & -- & 1{,}000 & 0{,}537 & 0{,}698 & 0{,}583 & 0{,}000 & 0{,}002 \\
+ALIAS\_TEXT & -- & 0{,}953 & 0{,}595 & 0{,}732 & 0{,}622 & 0{,}159 & 0{,}101 \\
+EMB & 0{,}86 & 0{,}951 & 0{,}599 & 0{,}735 & 0{,}628 & 0{,}160 & 0{,}102 \\
+EMB\_GRAPH & 0{,}90 & 0{,}949 & 0{,}602 & 0{,}736 & 0{,}634 & 0{,}157 & 0{,}116 \\
+EMB\_GRAPH\_T & 0{,}90 & 0{,}949 & 0{,}602 & 0{,}736 & 0{,}634 & 0{,}157 & 0{,}116 \\
+FULL\_LLM & 0{,}94 & 0{,}951 & 0{,}602 & \textbf{0{,}737} & 0{,}635 & 0{,}157 & 0{,}116 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Entity resolution sul TEST della v6.1 (166 cluster, 3.871 menzioni). Sulla v5.2 FULL\_LLM raggiungeva B$^3$ F1 0{,}724 con false merge 0{,}215.}
+\label{tab:er}
+\end{table}
 
-\paragraph{RQ4 -- Utilità del grafo.}
-Il grafo è utile soprattutto in combinazione con il testo. Nella correlazione tra report sulla ground truth delle campagne, il recupero testuale (BM25) è significativamente migliore del grafo e dell'ibrido; il grafo prevale solo sulla ground truth degli attori, che favorisce i nomi. Nel recupero dell'evidenza per rispondere a domande, la fusione tra recupero vettoriale e grafo raddoppia l'evidenza trovata sulle domande multi-hop (Recall@10 da 0{,}27 a 0{,}50) e migliora le domande sulle campagne; il grafo da solo è nettamente migliore sulle domande centrate su un attore. Le community ricostruiscono ecosistemi riconoscibili di attori e strumenti. Le 20 query di prova sono corrette nel 74\% delle righe, ma il Cancello~6, che chiedeva risposte corrette a tutte, non è superato: gli errori vengono da menzioni generiche, direzione delle relazioni, portata delle negazioni e tipizzazione degli indicatori.
+\section{Confronto con i resolver di Neo4j GraphRAG}
+\label{sec:er_graphrag}
+La libreria offre tre resolver, che lavorano dentro Neo4j unendo i nodi con la stessa etichetta: identità del nome (Exact), similarità di stringa WRatio di RapidFuzz (Fuzzy) e similarità coseno dei vettori spaCy \texttt{en\_core\_web\_lg} (SpaCy), entrambe con la soglia di default 0{,}8. Sono stati riprodotti offline sullo stesso grafo, usando le funzioni di similarità della libreria e la sua procedura di consolidamento, così da valutarli con lo stesso strumento (Tabella~\ref{tab:er}).
+\begin{itemize}
+    \item Exact è più debole del nostro EXACT (B$^3$ F1 0{,}640 contro 0{,}696), perché tiene separati nodi con lo stesso nome ma tipi diversi: in un grafo schema-free lo stesso gruppo è a volte \emph{threat actor} e a volte \emph{APT group}.
+    \item Fuzzy unisce quasi tutto: il WRatio confronta anche sottostringhe, e nomi brevi come \emph{apt} risultano simili a decine di altri. Il recall cross-alias sale a 0{,}485, ma con un false merge del 94\%.
+    \item SpaCy usa vettori di parola generici, senza conoscenza dei nomi CTI, e aggiunge false merge recuperando pochissimi alias.
+\end{itemize}
+La cascata supera tutte e tre le baseline sulla B$^3$ F1 (0{,}737 contro 0{,}640), con precisione paragonabile a quella di SpaCy e recall più alto di 12 punti.
+
+\section{Ablation della cascata: gli alias dichiarati nei testi}
+\label{sec:er_ablation}
+Il passaggio da STRING ad ALIAS\_TEXT porta la B$^3$ F1 da 0{,}698 a 0{,}732 e il recall cross-alias da 0{,}002 a 0{,}101 (Tabella~\ref{tab:er}). Gli stadi successivi aggiungono in tutto 0{,}005 di F1: per rispettare il vincolo sui false merge la soglia sugli embedding resta alta, e le fusioni che produce riguardano quasi tutte nomi che la ground truth non copre (si veda il campione umano più avanti). La Figura~\ref{fig:er_curve} mostra il compromesso: abbassando la soglia da 0{,}86 a 0{,}70, il missed merge su DEV scende solo da 0{,}33 a 0{,}30, mentre il false merge sale da 0{,}003 a 0{,}68.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.85\textwidth]{Figure/er_over_under_merge_dev_v61.pdf}
+\caption{False merge e missed merge su DEV (v6.1) al variare della soglia $\tau$ (da 0{,}70 a 0{,}94).}
+\label{fig:er_curve}
+\end{figure}
+
+\section{Analisi dei false merge}
+\label{sec:er_false_merge}
+
+\paragraph{Filtri sulle parentesi dei vendor.}
+Sulla v5.2, la prima versione dello stadio ALIAS\_TEXT leggeva come alias anche il nome tra parentesi in espressioni come \emph{Darkhotel (Kaspersky)}, dove la parentesi indica il vendor che traccia il gruppo. Kaspersky, Microsoft, Group-IB e 360 diventavano così ponti tra decine di gruppi, e un solo cluster riuniva Darkhotel, APT28, Winnti e Carbanak. Sono stati quindi aggiunti, usando solo DEV, tre filtri che usano solo informazioni del sistema:
+\begin{itemize}
+    \item entrambi i nomi devono essere tipizzati in maggioranza come attore, malware o campagna;
+    \item una stringa tra parentesi che segue tre o più nomi diversi è trattata come fonte di attribuzione e non come alias;
+    \item si escludono le coppie che contengono indicatori.
+\end{itemize}
+Con questi filtri il false merge su DEV della v5.2 scende da 0{,}46 a 0{,}003. La modifica è documentata come emendamento della specifica, insieme al fatto che una prima esecuzione non filtrata era già stata misurata anche su TEST. Sulla v6.1 i filtri sono applicati senza modifiche.
 
 \noindent
-Tornando alla domanda principale, l'induzione dinamica dello schema e un'entity resolution che conserva la provenienza producono un grafo verificabile, che aggrega fatti confermati da più fonti e migliora il recupero quando è combinato con il testo. Il miglioramento sulla qualità delle singole estrazioni e sulla risoluzione delle entità rispetto a metodi semplici è invece limitato, e viene in gran parte da segnali espliciti nei testi (alias dichiarati, forme normalizzate) più che da similarità apprese.
+Sul TEST della v6.1 il false merge resta 0{,}157. La Tabella~\ref{tab:fm_split} attribuisce ogni coppia sbagliata alla configurazione più economica che la produce già.
 
-\section{Contributi}
-\label{sec:contributi_finali}
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Configurazione & Coppie sbagliate & Identità di stringa & Alias nel testo & Resto \\
+\midrule
+ALIAS\_TEXT & 24.147 & 8 & 24.139 (100\%) & 0 \\
+EMB\_GRAPH & 24.300 & 8 & 24.139 (99{,}3\%) & 153 (0{,}6\%) \\
+FULL\_LLM & 24.278 & 8 & 24.139 (99{,}4\%) & 131 (0{,}5\%) \\
+\bottomrule
+\end{tabular}%
+}
+\caption{False merge sul TEST v6.1 divisi per origine: coppie di menzioni di cluster di riferimento diversi finite nello stesso cluster predetto. ``Alias nel testo'': unioni sostenute da un alias dichiarato in un report ma rifiutato da MITRE/Malpedia; ``Resto'': embedding, grafo e modello.}
+\label{tab:fm_split}
+\end{table}
 
-Rispetto agli obiettivi del Capitolo~\ref{chap:introduzione}, il lavoro ha prodotto:
+\noindent
+Il 99\% dei false merge nasce da alias che i report dichiarano davvero ma che le liste di riferimento non accettano (Tabella~\ref{tab:fm_split}). Il caso più grande è APT38 con APT37 (18.907 coppie), seguito da APT38 con Opal Sleet, Naikon con Goblin Panda e Magic Hound con CURIUM, a volte collegati per transitività. Si tratta di disaccordi di attribuzione tra vendor, noti nella comunità CTI, non di errori di estrazione. Gli stadi basati su embedding, grafo e modello aggiungono meno dell'1\% degli errori.
+\paragraph{Pochi legami, amplificati dalla chiusura transitiva.}
+I false merge a coppie sopravvalutano il peso di una singola affermazione. Le coppie crescono con il prodotto delle dimensioni dei cluster uniti, e l'unione è transitiva: un alias che collega due nomi unisce interi cluster, con tutte le menzioni che contengono. Per misurarlo, su ciascun cluster predetto che mescola cluster di riferimento diversi si è rimosso un legame di alias alla volta, contando le coppie sbagliate che la rimozione separa. L'analisi è stata fatta dopo la lettura dei risultati su TEST ed è quindi a posteriori.
+
+\noindent
+Le 24.147 coppie sbagliate di ALIAS\_TEXT sul TEST stanno in 4 cluster predetti. Dei 463 legami di alias applicati in tutto il corpus, solo 10 separano coppie sbagliate se rimossi, e ognuno è affermato da un solo report. Il legame tra APT37 e Lazarus Group da solo separa 21.497 coppie, l'89\% del totale. Gli altri formano catene di alias attraverso nomi intermedi: \emph{Group A} -- \emph{Red Eyes} -- APT37 -- Lazarus Group, oppure Goblin Panda -- Hellsing -- Lotus Panda -- Naikon. Il false merge a coppie misura quindi soprattutto la dimensione dei cluster che poche affermazioni collegano; la B$^3$ precision, che pesa ogni menzione allo stesso modo, resta 0{,}953.
+
+\paragraph{Analisi esplorativa: alias confermati da più report.}
+Se un singolo report basta a produrre migliaia di false merge, una regola naturale è accettare un alias solo quando lo affermano almeno $k$ report diversi. Dei 628 legami di alias estratti dai testi, 569 (91\%) compaiono in un solo report, 39 in due e 20 in tre o più. La variante è stata misurata con la stessa procedura, scegliendo $k$ su DEV e leggendo il risultato su TEST; anche questa analisi è a posteriori.
+
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{crcccccc}
+\toprule
+ & & \multicolumn{3}{c}{DEV} & \multicolumn{3}{c}{TEST} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+$k$ (report per alias) & Legami usati & B$^3$ F1 & False merge & Cross-alias R & B$^3$ F1 & False merge & Cross-alias R \\
+\midrule
+1 (ALIAS\_TEXT ufficiale) & 628 & \textbf{0{,}834} & 0{,}003 & 0{,}528 & 0{,}732 & 0{,}159 & 0{,}101 \\
+2 & 59 & 0{,}719 & 0{,}000 & 0{,}237 & \textbf{0{,}756} & 0{,}000 & 0{,}362 \\
+3 & 20 & 0{,}662 & 0{,}000 & 0{,}053 & 0{,}707 & 0{,}000 & 0{,}050 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Alias accettati solo se affermati da almeno $k$ report (analisi a posteriori). La selezione su DEV sceglie $k=1$.}
+\label{tab:er_k}
+\end{table}
+
+\noindent
+Il protocollo non avrebbe scelto questa regola: su DEV gli alias affermati da un solo report sono quasi tutti corretti, e richiederne due fa perdere molto recall (Tabella~\ref{tab:er_k}). Su TEST, invece, $k=2$ elimina tutti i false merge e porta la B$^3$ F1 da 0{,}732 a 0{,}756. Sale anche il recall cross-alias, da 0{,}101 a 0{,}362, plausibilmente perché i grandi cluster sbagliati di $k=1$ bloccano, attraverso i vincoli di separazione che valgono per l'intero cluster, alcune fusioni corrette. Il disaccordo tra DEV e TEST mostra che le affermazioni di alias contese sono poche e concentrate in pochi gruppi, e che una soglia scelta su una parte dei dati non le intercetta. Il numero di report che affermano un alias è quindi un'informazione da conservare nel grafo, come peso dell'arco di identità, piuttosto che una soglia fissa.
+
+
+\section{Indicatori di compromissione}
+\label{sec:er_ioc}
+
+Un test di regressione verifica su tutte le configurazioni e su tutte le 57.152 menzioni di IoC della v6.1 che le menzioni con lo stesso identificatore siano nello stesso cluster, che identificatori diversi non siano mai uniti e che nessun IoC sia unito a un nome. Il test, che include anche casi quasi identici (hash che differiscono in un carattere, indirizzi IP consecutivi, domini simili), non ha rilevato violazioni, né sulla v5.2 né sulla v6.1.
+
+\section{Campione umano sulle entità non coperte}
+\label{sec:er_campione}
+
+\paragraph{La ground truth copre una parte piccola delle decisioni.}
+Sulla v5.2, il 95\% delle fusioni proposte dagli embedding e dal modello riguardava nomi che non compaiono in MITRE o Malpedia, e che la ground truth derivata dagli alias non può quindi giudicare. Questo spiega perché FULL\_LLM cambia così poco le metriche, pur decidendo migliaia di coppie.
+
+\paragraph{Il campione.}
+Per stimare la qualità di queste decisioni è stato estratto dal grafo v5.2 un campione cieco di 100 coppie, stratificato per stadio (seme 42). La revisione umana è stata fatta senza conoscere né lo stadio né la decisione del sistema; ogni coppia mostrava i due nomi e al massimo due contesti per nome.
+
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Strato & n & \texttt{SAME} & \texttt{UNSURE} & Quota \texttt{SAME} (IC 95\%) \\
+\midrule
+Fusioni da embedding & 40 & 5 & 0 & 0{,}125 (0{,}055--0{,}261) \\
+Fusioni decise dal modello (\texttt{SAME}) & 30 & 12 & 4 & 0{,}462 (0{,}288--0{,}645) \\
+Coppie respinte dal modello (\texttt{DIFFERENT}) & 30 & 0 & 0 & 0{,}000 (0{,}000--0{,}114) \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Revisione umana cieca delle decisioni su nomi fuori da MITRE e Malpedia (grafo v5.2). La quota esclude gli \texttt{UNSURE}; contandoli come errori, lo strato del modello scende a 0{,}400.}
+\label{tab:er_campione}
+\end{table}
+
+\noindent
+Il risultato cambia la lettura della Tabella~\ref{tab:er} (Tabella~\ref{tab:er_campione}):
 \begin{itemize}
-    \item una pipeline completa a quattro livelli, dal testo dei report al grafo canonico, in cui ogni fatto del grafo è collegato alle frasi e ai report che lo sostengono, e le decisioni di identità sono tipizzate e reversibili;
-    \item un gold set di 25 report con 3.783 entità e 1.332 relazioni, annotato da due modelli di famiglie diverse con arbitraggio umano e accordo misurato per lotto, e una specifica di valutazione versionata con emendamenti scritti prima di ogni esperimento;
-    \item un benchmark di entity resolution cross-report per la CTI, con ground truth derivata dagli alias pubblici, divisione deterministica tra sviluppo e test, test di regressione sugli indicatori e un'analisi dei false merge che li riconduce ai disaccordi di attribuzione tra vendor;
-    \item un insieme di risultati negativi documentati, riportati come tali: la canonicalizzazione semantica di predicati e tipi, le fusioni da embedding e i giudici LLM, di entrambe le famiglie, che non superano la validazione rispetto alla valutazione umana.
+    \item le fusioni proposte dagli embedding sono quasi sempre sbagliate, anche se tutte hanno punteggio $\geq 0{,}99$. In 28 dei 35 errori i due nomi compaiono nella stessa frase, tipicamente come elementi della stessa lista (\emph{adbupd, AMTsol, Dipsind and JPIN}). La rappresentazione usata, nome più contesti, è dominata dal contesto condiviso, e anche i vicini nel grafo coincidono. Gli altri errori uniscono un nome a una descrizione generica (\emph{dropper malware});
+    \item il modello è un buon filtro: nessuna delle 30 coppie che ha respinto era in realtà la stessa entità. Le sue fusioni sono corrette in meno della metà dei casi, e molti errori riguardano menzioni che non sono entità (funzionalità, vittime, descrizioni).
 \end{itemize}
 
-\section{Limiti}
-\label{sec:limiti}
+\noindent
+\section{Regola prudente per il livello 3}
+\label{sec:er_regola}
 
-\paragraph{Dimensione e natura del gold set.}
-Le misure di estrazione e le ablation A1 e A4 si basano su 25 report. Gli intervalli di confidenza sono quindi ampi, e diverse differenze, per esempio tra i due modelli, non sono distinguibili. Gli annotatori sono due modelli linguistici con un arbitro umano: il $\kappa$ misura l'accordo tra modelli, e due lotti hanno richiesto una riparazione delle regole prima di superare la soglia. Le entità candidate vengono da GLiNER, e questo condiziona l'universo delle entità valutate.
-
-\paragraph{Ground truth dell'entity resolution.}
-Le liste di MITRE ATT\&CK e Malpedia riportano le associazioni accettate da alcune fonti, non una verità sull'identità degli attori. Una parte dei false merge misurati sono alias che altri vendor considerano validi. La ground truth copre inoltre solo le entità note: sulle entità emergenti, che sono lo scopo dell'entity resolution, si dispone solo di un campione umano di 100 coppie, estratto dalla v5.2.
-
-\paragraph{Valutazioni con un solo annotatore umano.}
-La precisione delle fusioni tra tipi, l'allineamento con STIX e ATT\&CK, il Cancello~6 e il campione dell'entity resolution sono stati valutati da una sola persona, senza un secondo annotatore e quindi senza $\kappa$. I giudici LLM avrebbero potuto sostituire o affiancare la valutazione umana, ma nessuno ha superato la validazione.
-
-\paragraph{Ground truth del recupero.}
-Le domande temporali e globali e la ground truth secondaria della correlazione sono costruite dalla presenza degli alias pubblici nel testo, e favoriscono il recupero basato sui nomi. Le risposte attese delle 20 query del Cancello~6 non erano scritte prima a partire dai report, per cui quella misura è di precisione e non di recall. La generazione e la valutazione delle risposte finali non sono state misurate.
-
-\paragraph{Esecuzioni singole e uso ripetuto del gold.}
-Ogni sistema è stato eseguito una sola volta per configurazione, con temperatura 0 e seed fisso, senza misurare la variabilità tra esecuzioni. Il gold è stato usato due volte per l'estrattore (diagnosi sulla v5.2 e valutazione della v6.1), anche se la correzione è stata sviluppata su report esterni al gold.
-
-\paragraph{Ambito.}
-Il corpus contiene 988 report in inglese di tre collezioni pubbliche. Tipi di evento e ruoli degli argomenti, la risoluzione della coreferenza tra unità di evidenza e le relazioni inferite non sono stati valutati.
-
-\section{Sviluppi futuri}
-\label{sec:sviluppi_futuri}
-
-Dai risultati emergono sei direzioni di sviluppo.
+La configurazione scelta dal protocollo su DEV migliora quindi le metriche sulle entità note, ma introduce fusioni sbagliate sulle entità che le liste non coprono, cioè proprio quelle emergenti. Dopo questo campione, come decisione di progetto separata dal risultato ufficiale, il livello~3 del grafo adotta una politica conservativa, coerente con la distinzione tra \texttt{SAME\_AS} e \texttt{POSSIBLY\_SAME\_AS} del Capitolo~\ref{chap:architettura}:
 \begin{itemize}
-    \item \textbf{Individuazione delle coppie e coreferenza.} Il limite principale dell'estrazione è la scelta delle entità da collegare, e una parte delle relazioni richiede di risolvere riferimenti tra frasi. Un passo di coreferenza che conservi la provenienza, e un gold che includa le relazioni tra unità di evidenza diverse, sono il miglioramento più diretto.
-    \item \textbf{Canonicalizzazione consapevole degli argomenti.} Le fusioni sbagliate tra predicati nascono da verbi che cambiano significato con il tipo degli argomenti, come \emph{use}. Canonicalizzare la tripla (tipo del soggetto, predicato, tipo dell'oggetto) invece del solo predicato affronterebbe la causa.
-    \item \textbf{Tipi a due livelli.} Dato che la canonicalizzazione dei tipi produce categorie stabili e allineate a STIX, uno schema esplicito a due livelli, con la categoria e il tipo fine conservato come attributo, trasformerebbe in una proprietà dello schema il raggruppamento per categoria che oggi è misurato come errore di fusione.
-    \item \textbf{Attribuzione come informazione.} Gli alias contesi tra vendor potrebbero essere rappresentati esplicitamente nel grafo: un arco di identità con la fonte che lo afferma permetterebbe di interrogare il grafo secondo il punto di vista di ciascun vendor.
-    \item \textbf{Tipizzazione degli indicatori.} Una lista di servizi e indirizzi generici (DNS pubblici, localhost, grandi piattaforme) da escludere o etichettare eliminerebbe la causa di errore della query sugli indicatori condivisi.
-    \item \textbf{Valutazione.} Un secondo annotatore umano sulle misure oggi a singolo annotatore, risposte attese scritte dai report per le query, e un giudice validato su un campione più ampio permetterebbero di valutare anche le risposte finali, oltre al recupero dell'evidenza.
+    \item solo identità di stringa e alias dichiarati nei testi producono \texttt{SAME\_AS};
+    \item le coppie confermate dal modello diventano \texttt{POSSIBLY\_SAME\_AS};
+    \item la similarità tra embedding serve solo a generare candidati e non decide da sola nessuna fusione.
+\end{itemize}
+Il \texttt{SAME\_AS} della politica conservativa coincide con ALIAS\_TEXT: sul TEST v6.1 ha false merge 0{,}159 e B$^3$ F1 0{,}732, praticamente come FULL\_LLM. Sul grafo v6.1 completo la politica produce 114.521 entità canoniche e 44.466 relazioni osservate, di cui 263 sostenute da più di un report (37 sulla v5.2).
+
+\section{Cancello 5 e lettura del contributo}
+\label{sec:er_gate5}
+
+Il Cancello~5 richiedeva che la cascata completa superasse sia l'exact match sia il resolver di Neo4j GraphRAG sul collegamento cross-report, senza un false merge superiore a quello di STRING.
+
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Sistema & Cluster collegati (su 103) & Coppie cross-report unite & False merge \\
+\midrule
+GraphRAG Exact & 24 (0{,}233) & 0{,}237 & 0{,}000 \\
+GraphRAG Fuzzy & 30 (0{,}291) & 0{,}596 & 0{,}935 \\
+GraphRAG SpaCy & 24 (0{,}233) & 0{,}277 & 0{,}168 \\
+EXACT & 44 (0{,}427) & 0{,}258 & 0{,}000 \\
+STRING & 44 (0{,}427) & 0{,}260 & 0{,}000 \\
+ALIAS\_TEXT & 49 (0{,}476) & 0{,}333 & 0{,}159 \\
+FULL\_LLM & 51 (0{,}495) & 0{,}344 & 0{,}157 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Collegamento cross-report sul TEST v6.1: cluster di riferimento presenti in più report che il sistema riunisce interamente, e quota di coppie di menzioni di report diversi unite correttamente.}
+\label{tab:gate5}
+\end{table}
+
+\noindent
+Il Cancello~5 non è superato (Tabella~\ref{tab:gate5}).
+\begin{itemize}
+    \item Rispetto al resolver di Neo4j GraphRAG la cascata collega più del doppio dei cluster (51 contro 24 di Exact e SpaCy); Fuzzy ottiene più coppie solo perché unisce quasi tutto.
+    \item Rispetto all'exact match della tesi il guadagno è di 7 cluster su 103 (sulla v5.2 era di 2 su 95) e di 9 punti sulle coppie cross-report unite.
+    \item Il false merge della cascata (0{,}157) è molto superiore a quello di STRING. Come mostra la Tabella~\ref{tab:fm_split}, è dovuto quasi interamente ad alias che i report dichiarano ma che le liste di riferimento non accettano.
 \end{itemize}
 
-\section{Considerazioni finali}
-\label{sec:considerazioni_finali}
-
-Il lavoro mostra che un Knowledge Graph di CTI si può costruire direttamente dal testo, senza fissare uno schema in anticipo, a un costo contenuto: l'intero corpus è stato estratto per circa 31 dollari, e ogni fatto del grafo risultante è verificabile. Dove il sistema funziona, usa segnali espliciti: gli alias che i report dichiarano, le forme normalizzate, l'evidenza testuale. I segnali impliciti, cioè la similarità tra embedding e il giudizio del modello senza vincoli, producono fusioni che le misure sulle entità note non vedono e che un controllo umano rivela come in gran parte sbagliate. In un dominio in cui una fusione errata può attribuire un attacco all'attore sbagliato, questa asimmetria conta più degli altri risultati: un grafo conservativo, che distingue ciò che è osservato da ciò che è solo possibile, è più utile di un grafo più compatto ma meno affidabile.
+\noindent
+Si è quindi deciso di non presentare l'entity resolution come un metodo che supera lo stato dell'arte, ma come un benchmark con analisi comparativa. Il contributo si regge su quattro risultati: la cascata batte i resolver di Neo4j GraphRAG (B$^3$ F1 0{,}737 contro 0{,}640, 51 cluster collegati contro 24); l'ablation A3 mostra che il guadagno viene quasi tutto dagli alias scritti nei report; il campione umano mostra che le fusioni da embedding sono corrette solo nel 12,5\% dei casi e che il modello è un buon filtro ma conferma male; quasi tutti i false merge sono alias dei vendor rifiutati da MITRE e Malpedia.
+\newpage

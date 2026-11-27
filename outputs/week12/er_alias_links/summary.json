@@ -1,0 +1,96 @@
+{
+ "alias_pairs": 628,
+ "alias_pairs_by_support": {
+  "1": 569,
+  "3": 20,
+  "2": 39
+ },
+ "applied_alias_links": 463,
+ "impure_test_clusters": 4,
+ "test_false_merge_pairs": 24147,
+ "bridge_links_with_false_merges": 10,
+ "pairs_attributed_to_bridges": 34509,
+ "top_links": [
+  {
+   "cluster": "N::a group",
+   "alias_a": "apt37",
+   "alias_b": "lazarus group",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 21497,
+   "ref_clusters_in_cluster": "REF-0027|REF-0058|REF-0598"
+  },
+  {
+   "cluster": "N::a group",
+   "alias_a": "group a",
+   "alias_b": "red eyes",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 3497,
+   "ref_clusters_in_cluster": "REF-0027|REF-0058|REF-0598"
+  },
+  {
+   "cluster": "N::a group",
+   "alias_a": "apt37",
+   "alias_b": "konni",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 3320,
+   "ref_clusters_in_cluster": "REF-0027|REF-0058|REF-0598"
+  },
+  {
+   "cluster": "N::gobelin panda",
+   "alias_a": "goblin panda",
+   "alias_b": "hellsing",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 1768,
+   "ref_clusters_in_cluster": "REF-0016|REF-0408"
+  },
+  {
+   "cluster": "N::gobelin panda",
+   "alias_a": "hellsing",
+   "alias_b": "lotus panda",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 1768,
+   "ref_clusters_in_cluster": "REF-0016|REF-0408"
+  },
+  {
+   "cluster": "N::gobelin panda",
+   "alias_a": "lotus panda",
+   "alias_b": "naikon",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 1768,
+   "ref_clusters_in_cluster": "REF-0016|REF-0408"
+  },
+  {
+   "cluster": "N::a group",
+   "alias_a": "labyrinth chollima",
+   "alias_b": "lazarus group",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 498,
+   "ref_clusters_in_cluster": "REF-0027|REF-0058|REF-0598"
+  },
+  {
+   "cluster": "N::gobelin panda",
+   "alias_a": "cycldek",
+   "alias_b": "goblin panda",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 156,
+   "ref_clusters_in_cluster": "REF-0016|REF-0408"
+  },
+  {
+   "cluster": "N::apt 35",
+   "alias_a": "apt35",
+   "alias_b": "tortoiseshell",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 133,
+   "ref_clusters_in_cluster": "REF-0050|REF-0127"
+  },
+  {
+   "cluster": "N::gobelin panda",
+   "alias_a": "conimes",
+   "alias_b": "goblin panda",
+   "n_reports": 1,
+   "test_false_merge_pairs_separated": 104,
+   "ref_clusters_in_cluster": "REF-0016|REF-0408"
+  }
+ ],
+ "k_selected_on_DEV": 1
+}

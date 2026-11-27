@@ -444,6 +444,9 @@ Per l'entity resolution, le risorse esterne usate per validare gli alias riporta
 \noindent
 Infine, il confronto con lavori precedenti va interpretato con cautela. Come osserva il SoK di B{\"u}chel et al., dataset, ontologie e protocolli di valutazione diversi rendono spesso non direttamente confrontabili i risultati numerici riportati in letteratura \cite{SoKTTP}. Per questo la valutazione principale si basa su confronti eseguiti sullo stesso corpus e con lo stesso protocollo sperimentale.
 
+\noindent
+Per le 20 query del Cancello~6 le query sono state fissate prima dell'esecuzione, ma le risposte attese non sono state scritte a partire dai report prima di interrogare il grafo. Scriverle dopo non le renderebbe indipendenti, perché gli output del sistema erano già noti. La misura del Cancello~6 è quindi una precisione rispetto all'evidenza allegata a ogni risposta, valutata a mano, e non dice nulla sul recall: una query vuota o con poche righe può dipendere da ciò che il grafo non contiene.
+
 \section{Sintesi della metodologia}
 \label{sec:sintesi_metodologia}
 

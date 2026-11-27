@@ -1,7 +1,7 @@
 \chapter{Implementazione}
 \label{chap:implementazione}
 
-Questo capitolo descrive come l'architettura del Capitolo~\ref{chap:architettura} è stata realizzata. Per ogni componente si riportano le scelte di implementazione, i parametri e i volumi di dati elaborati; i risultati della valutazione sono presentati nel Capitolo~6.
+Questo capitolo descrive come l'architettura del Capitolo~\ref{chap:architettura} è stata realizzata. Per ogni componente si riportano le scelte di implementazione, i parametri e i volumi di dati elaborati; i risultati della valutazione sono presentati nei Capitoli~\ref{chap:risultati} e~\ref{chap:er}.
 
 \section{Ambiente e riproducibilità}
 \label{sec:ambiente}
@@ -64,7 +64,7 @@ L'estrazione è stata eseguita su tutti i 24.570 chunk con un runner che salva o
 Ogni elemento prodotto dal modello viene ancorato al testo da una procedura deterministica, eseguita offline e senza ulteriori chiamate al modello. Una mention è accettata solo se la sua forma superficiale si trova nella finestra di unità indicata, per corrispondenza esatta oppure a meno di spazi e ritorni a capo e delle legature tipografiche dei PDF. Non è ammessa nessuna correzione ortografica, nessuna corrispondenza approssimata e nessuna ricerca nell'intero chunk. Due tolleranze limitate gestiscono i casi più frequenti: la finestra della mention può essere estesa di un'unità adiacente, e lo span di evidenza di un'asserzione può essere esteso di al massimo due unità per includere entrambi gli estremi. Le corrispondenze ambigue vengono scartate.
 
 \noindent
-Su tutto il corpus sono state accettate 256.960 mention di entità, 66.856 eventi, 32.079 relazioni tra entità e 55.771 argomenti di evento. Gli elementi scartati sono 111.314, registrati con il motivo dello scarto. Le relazioni tra entità sono la categoria più colpita: ne sono state scartate 35.429, più di quelle accettate. L'effetto di questo filtro sulla qualità dell'estrazione è discusso nel Capitolo~6.
+Su tutto il corpus sono state accettate 256.960 mention di entità, 66.856 eventi, 32.079 relazioni tra entità e 55.771 argomenti di evento. Gli elementi scartati sono 111.314, registrati con il motivo dello scarto. Le relazioni tra entità sono la categoria più colpita: ne sono state scartate 35.429, più di quelle accettate. L'effetto di questo filtro sulla qualità dell'estrazione è discusso nel Capitolo~\ref{chap:risultati}.
 
 \section{Caricamento dell'evidence graph}
 \label{sec:impl_neo4j}
@@ -98,10 +98,10 @@ Le chiavi sono ordinate per numero di asserzioni. L'obiettivo era coprire l'85\%
 Per ogni chiave della testa il modello riceve la chiave e tre frasi di esempio tratte dal corpus e restituisce una definizione in una riga e i ruoli tipici di soggetto e oggetto.
 
 \paragraph{Canonicalizzazione.}
-Procedendo in ordine di frequenza, per ogni chiave si recuperano le cinque definizioni canoniche più vicine nello spazio degli embedding, e il modello decide se agganciare la chiave a una di esse o crearne una nuova. Il prompt vieta di unire chiavi con ruoli o direzione diversi. Dopo un controllo di qualità sulle decisioni il registro contiene 5.770 predicati canonici; la riparazione descritta nel Capitolo~6 lo porta a 5.847.
+Procedendo in ordine di frequenza, per ogni chiave si recuperano le cinque definizioni canoniche più vicine nello spazio degli embedding, e il modello decide se agganciare la chiave a una di esse o crearne una nuova. Il prompt vieta di unire chiavi con ruoli o direzione diversi. Dopo un controllo di qualità sulle decisioni il registro contiene 5.770 predicati canonici; la riparazione descritta nel Capitolo~\ref{chap:risultati} lo porta a 5.847.
 
 \noindent
-Le metriche di compressione e la correttezza delle fusioni, valutata su campioni annotati, sono presentate nel Capitolo~6.
+Le metriche di compressione e la correttezza delle fusioni, valutata su campioni annotati, sono presentate nel Capitolo~\ref{chap:risultati}.
 
 \section{Strumenti per il gold set}
 \label{sec:impl_gold}
@@ -111,7 +111,7 @@ I candidati di entità per l'annotazione sono generati con GLiNER (\texttt{urcha
 \section{Valutazione dell'estrazione}
 \label{sec:impl_harness}
 
-Il confronto tra predizioni e gold set è eseguito da uno strumento di valutazione unico, usato allo stesso modo per la pipeline e per le baseline. Le regole di confronto sono state scritte e versionate prima di calcolare qualsiasi risultato sul gold set completo. Lo strumento esporta, oltre alle metriche aggregate e per report, l'elenco di ogni abbinamento e di ogni errore, che è la base dell'analisi degli errori del Capitolo~6.
+Il confronto tra predizioni e gold set è eseguito da uno strumento di valutazione unico, usato allo stesso modo per la pipeline e per le baseline. Le regole di confronto sono state scritte e versionate prima di calcolare qualsiasi risultato sul gold set completo. Lo strumento esporta, oltre alle metriche aggregate e per report, l'elenco di ogni abbinamento e di ogni errore, che è la base dell'analisi degli errori del Capitolo~\ref{chap:risultati}.
 
 
 \noindent
@@ -120,7 +120,7 @@ Il protocollo è definito nella specifica di valutazione v2.1. La specifica fiss
 \section{Correzione dell'estrattore (v6.1)}
 \label{sec:impl_v61}
 
-La valutazione della v5.2 sul gold set ha mostrato due problemi: troppe mention generiche o ripetute e troppe relazioni scartate in fase di ancoraggio (Capitolo~6). La correzione è stata sviluppata su 18 report esterni al gold set (310 chunk), senza usare report o etichette del gold, ed è composta da tre interventi.
+La valutazione della v5.2 sul gold set ha mostrato due problemi: troppe mention generiche o ripetute e troppe relazioni scartate in fase di ancoraggio (Capitolo~\ref{chap:risultati}). La correzione è stata sviluppata su 18 report esterni al gold set (310 chunk), senza usare report o etichette del gold, ed è composta da tre interventi.
 
 \paragraph{Prompt v6.1.}
 Il prompt v5.2 è stato esteso con due politiche esplicite, allineate alle linee guida di annotazione:
@@ -180,7 +180,7 @@ Le decisioni sono prese da una struttura union-find con vincoli di separazione: 
 \begin{enumerate}
     \item \textbf{vincoli di separazione}: coppie con numeri diversi (\emph{APT28}/\emph{APT29}) e, negli stadi temporali, coppie con più di tre anni di distanza;
     \item \textbf{stringa}: uguaglianza a meno di spazi e trattini, oppure similarità di stringa almeno 95;
-    \item \textbf{alias dichiarati nel testo}: relazioni del livello 1 con predicati di denominazione (\emph{also known as}, \emph{tracked as}, \emph{dubbed}; esclusi i predicati di sovrapposizione) e forme \emph{NOME (ALIAS, ALIAS)}. Tre filtri, che usano solo informazioni del sistema, scartano i casi in cui la parentesi indica il fornitore che traccia il gruppo e non un alias (Capitolo~6);
+    \item \textbf{alias dichiarati nel testo}: relazioni del livello 1 con predicati di denominazione (\emph{also known as}, \emph{tracked as}, \emph{dubbed}; esclusi i predicati di sovrapposizione) e forme \emph{NOME (ALIAS, ALIAS)}. Tre filtri, che usano solo informazioni del sistema, scartano i casi in cui la parentesi indica il fornitore che traccia il gruppo e non un alias (Capitolo~\ref{chap:er});
     \item \textbf{similarità}: coseno, più 0{,}2 volte la sovrapposizione dei vicini negli stadi con contesto di grafo, oltre una soglia $\tau$;
     \item \textbf{arbitraggio del modello}: per le coppie con punteggio entro 0{,}05 dalla soglia, il modello riceve i due nomi, la famiglia e fino a tre frasi di evidenza per ciascuno, e risponde \texttt{SAME}, \texttt{DIFFERENT} o \texttt{UNSURE} con output strutturato. Le risposte \texttt{DIFFERENT} diventano vincoli di separazione.
 \end{enumerate}
@@ -204,7 +204,7 @@ Il livello~3 è costruito sopra il livello~1 senza modificarlo, a partire dalle 
     \item \textbf{archi di identità} \texttt{SAME\_AS}, \texttt{POSSIBLY\_SAME\_AS} e \texttt{DISTINCT\_FROM}, con lo stadio e il punteggio che li hanno prodotti;
     \item \textbf{relazioni osservate} (\texttt{OBSERVED\_RELATION}), che aggregano le asserzioni con lo stesso soggetto canonico, lo stesso predicato canonico e lo stesso oggetto canonico, e conservano gli identificativi delle asserzioni, dei report e degli editori che le sostengono.
 \end{itemize}
-Le politiche disponibili sono due: quella del protocollo, che usa le decisioni di FULL\_LLM, e quella conservativa, in cui solo identità di stringa e alias dichiarati nel testo producono \texttt{SAME\_AS} (Capitolo~6). Sul grafo v6.1 la politica conservativa produce 114.521 entità canoniche, 9.441 delle quali compaiono in più report, 1.567 archi \texttt{SAME\_AS}, 432 \texttt{POSSIBLY\_SAME\_AS} e 51.338 \texttt{DISTINCT\_FROM}, e 44.466 relazioni osservate, di cui 263 sostenute da più di un report.
+Le politiche disponibili sono due: quella del protocollo, che usa le decisioni di FULL\_LLM, e quella conservativa, in cui solo identità di stringa e alias dichiarati nel testo producono \texttt{SAME\_AS} (Capitolo~\ref{chap:er}). Sul grafo v6.1 la politica conservativa produce 114.521 entità canoniche, 9.441 delle quali compaiono in più report, 1.567 archi \texttt{SAME\_AS}, 432 \texttt{POSSIBLY\_SAME\_AS} e 51.338 \texttt{DISTINCT\_FROM}, e 44.466 relazioni osservate, di cui 263 sostenute da più di un report.
 
 \noindent
 Due dettagli di costruzione hanno effetto sulle query. Le date dei report compaiono in due formati (giorno/mese/anno e ISO), e vengono normalizzate in una chiave unica. I nomi di file come \emph{cmd.exe}, che il riconoscimento deterministico degli indicatori classifica come domini, vengono ritipizzati come nomi di file (6.400 entità) in base all'estensione; la modifica non tocca l'entity resolution, perché queste mention erano unite solo per identità esatta. La mappa dei predicati usata nella valutazione (Sezione~\ref{sec:impl_harness}) copre i predicati del gold; per il corpus completo è stata estesa con la stessa regola deterministica (una chiave normalizzata già nota riceve il suo predicato canonico, altrimenti diventa canonica di sé stessa), in un file separato che non modifica quello del gold.

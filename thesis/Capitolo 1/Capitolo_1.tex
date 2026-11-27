@@ -82,7 +82,7 @@ Il sistema deve estrarre conoscenza senza dipendere del tutto da un'ontologia im
 
 
 \noindent
-Il contributo centrale riguarda l'entity resolution cross-documento, cioè il riconoscimento di mention che si riferiscono alla stessa entità pur provenendo da report diversi e, eventualmente, con denominazioni diverse.
+Il contributo centrale riguarda l'entity resolution cross-documento, cioè il riconoscimento di mention che si riferiscono alla stessa entità pur provenendo da report diversi e, eventualmente, con denominazioni diverse. È studiata come benchmark: si misura quanto ciascun segnale contribuisce e dove nascono gli errori, sia sulle entità note sia su quelle che le liste pubbliche non coprono.
 
 
 \noindent
@@ -128,23 +128,23 @@ Ciascuna Research Question riguarda una fase diversa del problema, così che la 
 \section{Contributi del lavoro}
 \label{sec:contributi}
 
-Il lavoro mira a quattro contributi principali.
+Il lavoro porta quattro contributi. Il filo che li lega è la misura: per ogni componente i criteri di successo sono fissati prima degli esperimenti, e la tesi riporta che cosa funziona e che cosa non funziona in un grafo CTI costruito dal testo, invece di presentare un sistema che supera tutte le soglie.
 
 
 \noindent
-Il primo è una pipeline di Knowledge Graph Construction per il dominio CTI in cui la struttura non è fissata del tutto in fase di estrazione e viene organizzata e consolidata progressivamente a partire dal contenuto del corpus.
+Il primo è una pipeline di Knowledge Graph Construction a quattro livelli per il dominio CTI, in cui la struttura non è fissata in fase di estrazione ma emerge dal corpus. Le informazioni estratte restano separate dalle decisioni di consolidamento, ogni fatto del grafo è collegato alle frasi e ai report che lo sostengono, e le decisioni di identità sono tipizzate e reversibili.
 
 
 \noindent
-Il secondo è la preservazione della provenance: le informazioni estratte restano separate dalle successive decisioni di consolidamento, e per ciascuna è possibile ricostruire l'evidenza su cui si basa.
+Il secondo, centrale per la tesi, è un benchmark di entity resolution cross-documento per la CTI: una ground truth derivata dagli alias pubblici e usata solo in valutazione, una divisione deterministica tra sviluppo e test, il confronto con i resolver di Neo4j GraphRAG, un campione umano sulle entità che le liste non coprono e un'analisi dei false merge che li riconduce ai disaccordi di attribuzione tra vendor.
 
 
 \noindent
-Il terzo, centrale per la tesi, è lo studio dell'entity resolution cross-documento nel dominio CTI, con l'obiettivo di valutare un processo che riconosca entità equivalenti tra report diversi restando abbastanza conservativo da limitare le fusioni errate.
+Il terzo è la metodologia di valutazione: un gold set di 25 report annotato da due modelli di famiglie diverse con arbitro umano, una specifica di valutazione versionata con emendamenti scritti prima di ogni esperimento, baseline e quattro ablation study.
 
 
 \noindent
-Il quarto è la metodologia sperimentale: le componenti della pipeline vengono valutate separatamente con un gold set dedicato, baseline, metriche specifiche e ablation study.
+Il quarto è l'insieme dei risultati, compresi quelli negativi. Funzionano gli alias dichiarati nei testi, la normalizzazione dei predicati tra asserzioni con gli stessi estremi, e il grafo come indice delle entità e delle loro affermazioni, utile sulle domande centrate sulle entità e, insieme al testo, nel recupero dell'evidenza. Non funzionano, alle condizioni misurate, la canonicalizzazione semantica di predicati e tipi, le fusioni basate sugli embedding, i giudici LLM come sostituti della valutazione umana e il grafo come strumento per trovare documenti correlati.
 
 
 \noindent
@@ -152,12 +152,12 @@ Una valutazione esplicita serve in particolare nel dominio CTI, dove, come osser
 
 
 \noindent
-Questi contributi sono gli obiettivi del lavoro e verranno ripresi alla luce dei risultati sperimentali.
+I contributi sono ripresi nel Capitolo~\ref{chap:conclusioni} alla luce dei risultati sperimentali.
 
 \section{Struttura della tesi}
 \label{sec:struttura_tesi}
 
-Il resto della tesi è organizzato in sei capitoli.
+Il resto della tesi è organizzato in sette capitoli.
 
 \vspace{0.4cm}
 
@@ -182,10 +182,15 @@ Il \textbf{Capitolo~5} presenta l'implementazione della pipeline, dalla preparaz
 \vspace{0.4cm}
 
 \noindent
-Il \textbf{Capitolo~6} presenta la valutazione sperimentale e discute i risultati rispetto alle Research Questions definite in questo capitolo.
+Il \textbf{Capitolo~6} presenta i risultati sperimentali: l'affidabilità del gold set, i criteri fissati prima delle misure con il loro esito, l'estrazione (RQ1), la canonicalizzazione dello schema (RQ2), l'utilità del grafo (RQ4), le ablation e le metriche operative.
 
 \vspace{0.4cm}
 
 \noindent
-Il \textbf{Capitolo~7} riassume i principali risultati del lavoro, ne discute i limiti e indica le possibili direzioni di sviluppo futuro.
+Il \textbf{Capitolo~7} è dedicato all'entity resolution cross-report (RQ3), presentata come benchmark con analisi comparativa: ground truth, confronto con i resolver di Neo4j GraphRAG, ablation della cascata, campione umano, analisi dei false merge e regola prudente adottata per il grafo.
+
+\vspace{0.4cm}
+
+\noindent
+Il \textbf{Capitolo~8} riassume i risultati rispetto alle Research Questions, ne discute i limiti e indica le direzioni di sviluppo futuro.
 \newpage
