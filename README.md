@@ -78,6 +78,16 @@ Each later experiment has an amendment committed **before** its results:
 Configurations for each run are in `configs/` (e.g. `week5_extraction_v6_gold25.yaml`, `week11_a4_llama33_gold25.yaml`,
 `week11_a1_closed_gold25.yaml`).
 
+## Large artefacts (thesis freeze)
+
+Files that produce thesis numbers but are too large for Git (full-corpus extractions, chunks, entity-resolution data,
+layer-3 CSVs, embeddings) are distributed as `.tar.gz` assets of the GitHub Release `thesis-freeze-2026-12-01`, built by
+`src/week12_freeze.py`. `docs/FREEZE_MANIFEST.csv` lists the SHA-256 of every archived file and `docs/FREEZE_SUMMARY.json`
+the SHA-256 of every archive. To restore: download the assets, check their hashes, extract them at the repository root.
+Excluded on purpose (regenerable or duplicated): Batch request files (`week5_extraction_v6_batch.py prepare` rebuilds them)
+and runner checkpoints (duplicates of `raw_chunk_extractions.jsonl`). Note: chunks and evidence columns contain text
+of the source reports; check the reuse terms of each collection before making the repository or the Release public.
+
 ## Reading the results honestly
 
 Gates 4, 5 and 6 of the work plan are **not passed**, and several components give negative results (semantic
