@@ -56,7 +56,7 @@ I Large Language Models permettono invece di estrarre informazioni tramite promp
 
 
 \noindent
-Il problema di fondo resta la scelta dello schema. Negli approcci \emph{closed-schema} i tipi di entità e relazioni ammessi vengono definiti prima dell'estrazione: l'output è più facile da controllare, ma il sistema resta vincolato alle categorie previste. Gli approcci di Open Information Extraction, invece, non richiedono un vocabolario completo a priori e possono così rappresentare una maggiore varietà di informazioni. In cambio, forme diverse possono finire per esprimere lo stesso concetto o la stessa relazione, e serve quindi una successiva fase di consolidamento.
+Resta poi la scelta dello schema. Negli approcci \emph{closed-schema} i tipi di entità e relazioni ammessi vengono definiti prima dell'estrazione: l'output è più facile da controllare, ma il sistema resta vincolato alle categorie previste. Gli approcci di Open Information Extraction, invece, non richiedono un vocabolario completo a priori e possono così rappresentare una maggiore varietà di informazioni. In cambio, forme diverse possono finire per esprimere lo stesso concetto o la stessa relazione, e serve quindi una successiva fase di consolidamento.
 
 \section{Canonicalizzazione ed entity resolution}
 \label{sec:canonicalizzazione_er}
@@ -138,7 +138,7 @@ Resta aperto il problema di integrare questi elementi in un'unica pipeline in cu
     \item le decisioni di consolidamento siano valutate separatamente dalla qualità dell'estrazione;
     \item il beneficio del consolidamento venga misurato anche rispetto alla capacità di correlare informazioni cross-report.
 \end{itemize}
-È in questo spazio che si colloca il presente lavoro. Più che proporre un nuovo metodo di estrazione basato esclusivamente su un Large Language Model, la tesi studia come la conoscenza estratta liberamente da report diversi possa essere progressivamente organizzata, consolidata e resa utilizzabile in un Knowledge Graph, mantenendo la tracciabilità verso le fonti originarie.
+La tesi lavora in questo spazio: studia come la conoscenza estratta liberamente da report diversi possa essere progressivamente organizzata, consolidata e resa utilizzabile in un Knowledge Graph, mantenendo la tracciabilità verso le fonti originarie.
 
 
 \noindent

@@ -1,0 +1,196 @@
+\chapter{Introduzione}
+\label{chap:introduzione}
+
+La Cyber Threat Intelligence (CTI) è una componente importante dell'analisi e della difesa dalle minacce informatiche. Vendor di sicurezza, CERT, gruppi di ricerca e altre organizzazioni pubblicano di continuo report su threat actor, campagne, malware, vulnerabilità, infrastrutture, tecniche di attacco e Indicatori di Compromissione (IoC).
+
+
+\noindent
+Buona parte di questa conoscenza è disponibile solo come testo non strutturato, prodotto da fonti diverse che adottano terminologie, criteri di analisi e convenzioni di naming non sempre uniformi. Per questo, anche quando due documenti descrivono attività correlate, il legame tra le informazioni che contengono può non essere evidente.
+
+
+\noindent
+Studi recenti mostrano che l'ecosistema della CTI open source è molto frammentato e che le informazioni pubblicate dai diversi vendor si sovrappongono spesso in misura limitata \cite{ctiEchoChamber}. Il problema riguarda soprattutto i threat actor: organizzazioni diverse possono usare nomi diversi per attività che ritengono riconducibili alla stessa entità \cite{Hesperus}.
+
+
+\noindent
+Questa frammentazione rende difficile analizzare automaticamente la conoscenza a livello di corpus. Anche una pipeline che estrae correttamente entità e relazioni da ogni singolo report può produrre una rappresentazione complessiva ridondante e disconnessa, se non riconosce gli elementi equivalenti presenti in documenti diversi.
+
+
+\noindent
+Questo lavoro costruisce un Knowledge Graph di Cyber Threat Intelligence direttamente a partire da report testuali. In fase di estrazione non viene imposta un'ontologia definita a priori in ogni dettaglio: la struttura della conoscenza emerge dal corpus e viene poi consolidata attraverso canonicalizzazione ed entity resolution. Particolare attenzione è dedicata alla correlazione cross-report e alla conservazione della provenienza delle informazioni, così che ogni decisione presa dal sistema possa essere ricondotta alle evidenze testuali da cui deriva.
+
+\section{Contesto e motivazione}
+\label{sec:contesto_motivazione}
+
+I report CTI sono una fonte ricca di informazioni sulle minacce informatiche. Oltre agli indicatori tecnici, possono descrivere il comportamento degli attaccanti, i malware utilizzati, le vulnerabilità sfruttate, le organizzazioni colpite e le relazioni tra le diverse componenti di una campagna.
+
+
+\noindent
+La letteratura recente si è occupata dell'estrazione automatica di questa conoscenza e della sua trasformazione in rappresentazioni strutturate. CTINexus, ad esempio, usa Large Language Models per estrarre entità e relazioni da report CTI e costruire Cybersecurity Knowledge Graph \cite{CTINexus}.
+
+
+\noindent
+Le fonti, però, offrono punti di vista diversi sullo stesso panorama di minacce. Secondo l'analisi presentata in \emph{The CTI Echo Chamber}, vendor diversi osservano attori e informazioni diversi, e la sovrapposizione tra le fonti è spesso limitata \cite{ctiEchoChamber}. Per una conoscenza completa può quindi servire integrare più report e più fonti, e a quel punto occorre stabilire quando elementi descritti in documenti diversi rappresentano la stessa entità o sono comunque correlati.
+
+
+\noindent
+Il caso più evidente è quello dei threat actor: in assenza di una nomenclatura universale si sono moltiplicati tassonomie proprietarie e alias. HiP mostra che il problema del naming nasce dal modo stesso in cui la Cyber Threat Intelligence viene prodotta, e che per combinare correttamente informazioni provenienti da fonti diverse occorre riconciliare tassonomie diverse \cite{Hesperus}.
+
+
+\noindent
+Il problema affrontato dalla tesi nasce quindi da due esigenze:
+\begin{itemize}
+    \item trasformare report testuali non strutturati in una rappresentazione strutturata della conoscenza;
+    \item consolidare tale conoscenza a livello di corpus, riconoscendo elementi equivalenti e collegamenti tra report differenti.
+\end{itemize}
+
+\section{Problema affrontato}
+\label{sec:problema_affrontato}
+
+Costruire automaticamente un Knowledge Graph a partire da report CTI comporta difficoltà su tre livelli.
+
+
+\noindent
+Il primo è l'estrazione delle informazioni dal linguaggio naturale, dove entità e relazioni possono comparire con formulazioni diverse e con livelli di dettaglio variabili.
+
+
+\noindent
+Il secondo è la frammentazione dello schema. Se l'estrazione non segue un vocabolario rigido, concetti semanticamente equivalenti possono finire rappresentati con tipi o predicati diversi. Questa flessibilità evita di limitare a priori l'informazione estraibile, ma richiede una successiva fase di canonicalizzazione.
+
+
+\noindent
+Il terzo è l'identità delle entità. Due mention presenti in report diversi possono avere nomi del tutto differenti e riferirsi comunque alla stessa entità; al contrario, una forte somiglianza lessicale o contestuale non implica che due mention siano equivalenti. Il problema, quindi, non si riduce a una normalizzazione delle stringhe. Nel dominio CTI, inoltre, una fusione errata può introdurre nel grafo associazioni che le fonti originali non supportano.
+
+
+\noindent
+Per questo motivo il lavoro tratta separatamente:
+\begin{itemize}
+    \item l'evidenza estratta dai documenti;
+    \item la normalizzazione dello schema;
+    \item le decisioni relative all'identità delle entità.
+\end{itemize}
+La provenienza delle informazioni viene mantenuta lungo tutto il processo, così da poter ricostruire l'origine delle relazioni presenti nel Knowledge Graph e distinguere ciò che è stato osservato direttamente nel testo da ciò che deriva dalle successive operazioni di consolidamento.
+
+\section{Obiettivo della tesi}
+\label{sec:obiettivo_tesi}
+
+L'obiettivo generale della tesi è progettare, implementare e valutare una pipeline che costruisca un Knowledge Graph di Cyber Threat Intelligence a partire da report testuali non strutturati.
+
+
+\noindent
+Il sistema deve estrarre conoscenza senza dipendere del tutto da un'ontologia imposta a priori, e ridurre poi tramite canonicalizzazione la frammentazione prodotta dall'estrazione. Deve inoltre preservare la provenienza delle informazioni, mantenendo il collegamento tra la conoscenza rappresentata nel grafo e le relative evidenze testuali.
+
+
+\noindent
+Il contributo centrale riguarda l'entity resolution cross-documento, cioè il riconoscimento di mention che si riferiscono alla stessa entità pur provenendo da report diversi e, eventualmente, con denominazioni diverse.
+
+
+\noindent
+In sintesi, il processo studiato è il seguente:
+\begin{center}
+\texttt{Report CTI}
+$\rightarrow$
+\texttt{Estrazione}
+$\rightarrow$
+\texttt{Consolidamento}
+$\rightarrow$
+\texttt{Knowledge Graph}
+$\rightarrow$
+\texttt{Correlazione cross-report}
+\end{center}
+Oltre a verificare se sia possibile estrarre automaticamente entità e relazioni dai report, la tesi valuta soprattutto se il consolidamento della conoscenza permetta di costruire una rappresentazione più coerente e utile a livello di corpus.
+
+\section{Domande di ricerca}
+\label{sec:research_questions}
+
+La domanda di ricerca principale è la seguente:
+\begin{quote}
+\textit{In che misura l'induzione dinamica dello schema e un processo di entity resolution provenance-aware migliorano la qualità, la correlazione cross-report e l'utilità di retrieval di un Knowledge Graph di Cyber Threat Intelligence costruito direttamente da testo non strutturato?}
+\end{quote}
+Da questa domanda derivano quattro Research Questions.
+
+\paragraph{RQ1 -- Estrazione della conoscenza.}
+Quanto efficacemente un approccio a schema aperto riesce a estrarre entità e relazioni rilevanti dai report CTI preservando il collegamento con l'evidenza originale?
+
+\paragraph{RQ2 -- Canonicalizzazione dello schema.}
+In che misura la canonicalizzazione dei tipi e dei predicati emersi dal corpus consente di ridurre ridondanza e frammentazione senza introdurre associazioni semanticamente scorrette?
+
+\paragraph{RQ3 -- Entity resolution cross-report.}
+In che misura un processo di entity resolution che combina differenti segnali consente di riconoscere la stessa entità attraverso report differenti rispetto ad approcci più semplici?
+
+\paragraph{RQ4 -- Utilità del Knowledge Graph.}
+In che misura il Knowledge Graph consolidato migliora la capacità di individuare collegamenti tra report e recuperare conoscenza distribuita nel corpus?
+
+
+\noindent
+Ciascuna Research Question riguarda una fase diversa del problema, così che la qualità finale del grafo non venga valutata come un unico risultato aggregato.
+
+\section{Contributi del lavoro}
+\label{sec:contributi}
+
+Il lavoro mira a quattro contributi principali.
+
+
+\noindent
+Il primo è una pipeline di Knowledge Graph Construction per il dominio CTI in cui la struttura non è fissata del tutto in fase di estrazione e viene organizzata e consolidata progressivamente a partire dal contenuto del corpus.
+
+
+\noindent
+Il secondo è la preservazione della provenance: le informazioni estratte restano separate dalle successive decisioni di consolidamento, e per ciascuna è possibile ricostruire l'evidenza su cui si basa.
+
+
+\noindent
+Il terzo, centrale per la tesi, è lo studio dell'entity resolution cross-documento nel dominio CTI, con l'obiettivo di valutare un processo che riconosca entità equivalenti tra report diversi restando abbastanza conservativo da limitare le fusioni errate.
+
+
+\noindent
+Il quarto è la metodologia sperimentale: le componenti della pipeline vengono valutate separatamente con un gold set dedicato, baseline, metriche specifiche e ablation study.
+
+
+\noindent
+Una valutazione esplicita serve in particolare nel dominio CTI, dove, come osserva il SoK di B{\"u}chel et al., i lavori sull'estrazione automatica di informazioni dai report CTI sono spesso difficili da confrontare perché usano dataset, ontologie e configurazioni sperimentali differenti \cite{SoKTTP}.
+
+
+\noindent
+Questi contributi sono gli obiettivi del lavoro e verranno ripresi alla luce dei risultati sperimentali.
+
+\section{Struttura della tesi}
+\label{sec:struttura_tesi}
+
+Il resto della tesi è organizzato in sette capitoli.
+
+\vspace{0.4cm}
+
+\noindent
+Il \textbf{Capitolo~2} riassume il background necessario a comprendere il lavoro e analizza i principali approcci della letteratura, in particolare sulla rappresentazione strutturata della CTI, sulla costruzione automatica di Knowledge Graph, sulla canonicalizzazione e sull'entity resolution. Il capitolo si chiude individuando il research gap affrontato dalla tesi.
+
+\vspace{0.4cm}
+
+\noindent
+Il \textbf{Capitolo~3} formalizza il problema di ricerca e descrive la metodologia sperimentale: il corpus, la procedura di costruzione del gold set, le baseline, le metriche di valutazione e gli ablation study usati per rispondere alle Research Questions.
+
+\vspace{0.4cm}
+
+\noindent
+Il \textbf{Capitolo~4} descrive l'architettura del sistema e le principali scelte progettuali, soffermandosi sulla separazione tra evidenza, schema emergente, conoscenza canonica e meccanismi di correlazione.
+
+\vspace{0.4cm}
+
+\noindent
+Il \textbf{Capitolo~5} presenta l'implementazione della pipeline, dalla preparazione dei report alla costruzione del Knowledge Graph, comprese le componenti di estrazione, canonicalizzazione ed entity resolution.
+
+\vspace{0.4cm}
+
+\noindent
+Il \textbf{Capitolo~6} presenta i risultati sperimentali: l'affidabilità del gold set, i criteri fissati prima delle misure con il loro esito, l'estrazione (RQ1), la canonicalizzazione dello schema (RQ2), l'utilità del grafo (RQ4), le ablation e le metriche operative.
+
+\vspace{0.4cm}
+
+\noindent
+Il \textbf{Capitolo~7} è dedicato all'entity resolution cross-report (RQ3), presentata come benchmark con analisi comparativa: ground truth, confronto con i resolver di Neo4j GraphRAG, ablation della cascata, campione umano, analisi dei false merge e regola prudente adottata per il grafo.
+
+\vspace{0.4cm}
+
+\noindent
+Il \textbf{Capitolo~8} riassume i risultati rispetto alle Research Questions, ne discute i limiti e indica le direzioni di sviluppo futuro.
+\newpage

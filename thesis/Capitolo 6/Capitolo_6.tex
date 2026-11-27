@@ -6,7 +6,7 @@ Questo capitolo riporta i risultati delle valutazioni descritte nel Capitolo~\re
 \section{Criteri fissati prima dei risultati}
 \label{sec:ris_criteri}
 
-Prima di ogni misura il piano di lavoro e la specifica di valutazione hanno fissato una soglia o una regola di decisione. La Tabella~\ref{tab:criteri} li riporta tutti, in ordine cronologico, con il risultato ottenuto. Molti criteri non sono superati. Si sceglie di riportarli insieme e in apertura perché il contributo della tesi è proprio la misura di che cosa funziona e che cosa non funziona in un grafo CTI costruito dal testo, non un sistema che supera tutte le soglie.
+Prima di ogni misura il piano di lavoro e la specifica di valutazione hanno fissato una soglia o una regola di decisione. La Tabella~\ref{tab:criteri} li riporta tutti, in ordine cronologico, con il risultato ottenuto. Molti criteri non sono superati. La tabella li raccoglie in apertura perché il contributo della tesi sta nel misurare che cosa funziona e che cosa non funziona in un grafo CTI costruito dal testo.
 
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -302,7 +302,7 @@ La normalizzazione ha un effetto misurabile, la canonicalizzazione semantica qua
 La precisione bassa della Tabella~\ref{tab:precisione_fusioni} e l'effetto positivo della Tabella~\ref{tab:a2} non si contraddicono. Quando i due estremi della relazione coincidono, unire due varianti dello stesso predicato è quasi sempre corretto. Quando invece si uniscono asserzioni qualsiasi del corpus, lo stesso verbo può esprimere relazioni diverse a seconda degli argomenti. Il valore del livello~2 viene quindi quasi tutto dalla normalizzazione deterministica, mentre la canonicalizzazione semantica, a questa scala, è un risultato negativo.
 
 \noindent
-Ne segue un'indicazione di progetto. La normalizzazione va applicata per consolidare le asserzioni che riguardano la stessa coppia di entità, dove le sue fusioni sono affidabili, e non per costruire un vocabolario globale dei tipi di relazione, dove sbaglia quasi sempre. Il rapporto di compressione, da solo, non misura la qualità dello schema: nel grafo v6.1 la normalizzazione riduce i tipi di relazione da 16.685 a 7.702, ma le fusioni che produce tra asserzioni qualsiasi, misurate a campione, sono sbagliate nell'87\% dei casi.
+Per il progetto, la normalizzazione va quindi applicata per consolidare le asserzioni che riguardano la stessa coppia di entità, dove le sue fusioni sono affidabili, e non per costruire un vocabolario globale dei tipi di relazione, dove sbaglia quasi sempre. Il rapporto di compressione, da solo, non misura la qualità dello schema: nel grafo v6.1 la normalizzazione riduce i tipi di relazione da 16.685 a 7.702, ma le fusioni che produce tra asserzioni qualsiasi, misurate a campione, sono sbagliate nell'87\% dei casi.
 
 \subsection{Tipi di entità}
 \label{subsec:ris_tipi}
@@ -555,14 +555,14 @@ Nessuno dei due giudici supera la soglia (Tabella~\ref{tab:giudici}). La validaz
 \subsection{Sintesi della RQ4}
 \label{subsec:sintesi_rq4}
 
-Le quattro misure danno una risposta precisa alla RQ4. Il grafo non serve a trovare documenti correlati: sulla ground truth indipendente delle campagne il recupero testuale è significativamente migliore, e anche l'ibrido resta sotto il testo. Il suo valore emerge sulle domande centrate sulle entità, quelle a cui un indice di documenti non risponde direttamente:
+Il grafo non serve a trovare documenti correlati: sulla ground truth indipendente delle campagne il recupero testuale è significativamente migliore, e anche l'ibrido resta sotto il testo. Il suo valore emerge sulle domande centrate sulle entità, quelle a cui un indice di documenti non risponde direttamente:
 \begin{itemize}
     \item la vista unificata su un attore, con l'editore di ogni fatto (Q04, precisione 1{,}00);
     \item le decisioni di identità e di non-fusione, con la loro motivazione (Q02 e Q15, precisione 1{,}00);
     \item i fatti confermati da più report indipendenti (Q11, precisione 0{,}90);
     \item il recupero dei report che parlano di un attore, anche in un anno dato (+0{,}28 e +0{,}35 di nDCG@10 rispetto al recupero vettoriale).
 \end{itemize}
-Sull'evidenza locale, come nelle domande multi-hop all'interno di un report, il grafo da solo non supera il recupero vettoriale, mentre la loro fusione raddoppia l'evidenza recuperata. Il grafo va quindi letto come un indice delle entità e delle loro affermazioni con provenienza, complementare a un indice dei documenti, non come un sostituto del recupero testuale.
+Sull'evidenza locale, come nelle domande multi-hop all'interno di un report, il grafo da solo non supera il recupero vettoriale, mentre la loro fusione raddoppia l'evidenza recuperata. Il grafo va quindi letto come un indice delle entità e delle loro affermazioni con provenienza, complementare a un indice dei documenti.
 
 \section{Ablation e dipendenza dal modello}
 \label{sec:ris_ablation}
