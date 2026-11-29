@@ -1,7 +1,7 @@
 \chapter{Risultati sperimentali}
 \label{chap:risultati}
 
-Questo capitolo riporta i risultati delle valutazioni descritte nel Capitolo~\ref{chap:metodologia} per RQ1, RQ2 e RQ4, le ablation e le metriche operative; l'entity resolution cross-report (RQ3) ha un capitolo dedicato, il Capitolo~\ref{chap:er}. Prima delle RQ si presenta l'affidabilità del gold set, che è la base di tutte le misure successive. Ogni numero è prodotto da script versionati sugli artefatti congelati; i percorsi sono indicati nel Capitolo~\ref{chap:implementazione}.
+Questo capitolo riporta i risultati delle valutazioni descritte nel Capitolo~\ref{chap:metodologia} per RQ1, RQ2 e RQ4, le ablation e le metriche operative; l'entity resolution cross-report (RQ3) ha un capitolo dedicato, il Capitolo~\ref{chap:er}. Prima delle RQ si presenta l'affidabilità del gold set, che è la base di tutte le misure successive. Ogni numero è prodotto da script versionati sugli artefatti congelati; gli script e i file prodotti sono elencati nel README del repository.
 
 \section{Criteri fissati prima dei risultati}
 \label{sec:ris_criteri}
@@ -32,7 +32,7 @@ Cancello 4 & Relation Partial F1 $\geq 0{,}75$ & 0{,}171 (v6.1) & Non superato &
 Vincolo sui false merge in DEV & false merge su DEV non superiore alla configurazione di partenza & v6.1: rispettato a ogni stadio; v5.2: non rispettabile negli stadi con contesto di grafo e modello & Superato (v6.1) & Le soglie di similarità restano alte, e gli stadi dopo gli alias aggiungono poco. \\
 Cancello 5 & cascata migliore di exact match e Neo4j GraphRAG sul collegamento cross-report, false merge non superiore a STRING & 51 cluster collegati contro 44 e 24; false merge 0{,}157 contro 0{,}000 & Non superato & Batte entrambi sul collegamento; i false merge sono alias contesi tra vendor. \\
 Precisione delle fusioni tra tipi di entità & $\geq 0{,}85$ & 0{,}33 & Non superato & Il modello fonde lungo la gerarchia: i tipi canonici sono categorie. \\
-Cancello 6 & risposte corrette a tutte le 20 query & precisione 0{,}74 sulle righe restituite & Non superato & Il grafo è utile sulle domande centrate sulle entità. \\
+Cancello 6 & risposte corrette a tutte le 20 query & precisione 0{,}74 sulle righe valutate & Non superato & Il grafo è utile sulle domande centrate sulle entità. \\
 Validazione del giudice LLM & $\kappa \geq 0{,}60$ con limite inferiore $\geq 0{,}40$ & gpt-4.1-mini 0{,}30; Llama-3.3-70B 0{,}04 & Non superato & La valutazione resta umana. \\
 Ablation A1, regola di decisione & aperto $-$ chiuso $\geq 0$ su Coppie e Partial, intervallo non tutto sotto zero & $+0{,}026$ e $+0{,}122$ & Superato & Lo schema aperto non perde sulle relazioni. \\
 Ablation A1, aspettativa & lo schema chiuso è favorito sullo Strict & Strict 0{,}017 contro 0{,}084 & Smentita & Le etichette STIX non coincidono con i predicati del gold. \\
@@ -42,7 +42,7 @@ Ablation A1, aspettativa & lo schema chiuso è favorito sullo Strict & Strict 0{
 \section{Affidabilità del gold set}
 \label{sec:ris_gold}
 
-Il gold set copre 25 report: un pilota di tre report (G09, G11, G24) e quattro lotti da cinque o sei report (L1--L4). Contiene 3.783 entità e 1.332 relazioni presenti. Per ogni lotto, l'accordo è stato calcolato con il $\kappa$ di Cohen prima dell'arbitraggio e non è stato ricalcolato dopo.
+Il gold set copre 25 report: un pilota di tre report (G09, G11, G24) e quattro lotti da cinque o sei report (L1--L4). Contiene 3.783 entità e 1.332 relazioni presenti. Per ogni lotto, l'accordo è stato calcolato con il $\kappa$ di Cohen~\cite{Cohen1960} prima dell'arbitraggio e non è stato ricalcolato dopo.
 
 \begin{table}[ht]
 \centering
@@ -188,11 +188,14 @@ IOC (614) & 0{,}90/0{,}19/0{,}32 & 0{,}91/0{,}31/0{,}46 & 0{,}84/0{,}63/0{,}72 &
 Sulle entità che alimentano l'entity resolution, attori e malware/tool, la v6.1 raggiunge F1 di circa 0{,}8 con precisione superiore a 0{,}8 (Tabella~\ref{tab:tipi}). Due precisazioni:
 \begin{itemize}
     \item questi punteggi valgono solo per le entità che compaiono in MITRE o Malpedia; le entità emergenti, che le liste non contengono, non sono coperte da questa misura;
-    \item le liste pubbliche sono usate due volte nella tesi: qui, per tipizzare le entità in valutazione, e nel Capitolo~\ref{chap:er} come ground truth dell'entity resolution. In entrambi i casi stanno solo dal lato della valutazione e non sono mai input del sistema, in coerenza con la scelta di non contaminazione (opzione~A) descritta nel Capitolo~\ref{chap:metodologia}.
+    \item le liste pubbliche sono usate due volte nella tesi: qui, per tipizzare le entità in valutazione, e nel Capitolo~\ref{chap:er} come ground truth dell'entity resolution. In entrambi i casi stanno solo dal lato della valutazione e non sono mai input del sistema, in coerenza con la scelta di non contaminazione descritta nel Capitolo~\ref{chap:metodologia}.
 \end{itemize}
 
 \paragraph{Sensibilità all'annotatore.}
-Il gold di relazione conserva le formulazioni dei due annotatori. Poiché l'annotatore B usa una famiglia di modelli diversa, una delle due formulazioni avrebbe potuto favorire il sistema. La misura esclude questo effetto: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
+Il gold di relazione conserva le formulazioni dei due annotatori, che sono modelli di due famiglie diverse tra loro e diverse da quella dell'estrattore. Scegliere le formulazioni dell'uno o dell'altro avrebbe potuto cambiare il risultato. La misura esclude questo effetto: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
+
+\paragraph{Provenienza.}
+Tutte le asserzioni caricate nel grafo superano la verifica della Sezione~\ref{sec:impl_neo4j}: ognuna ha un chunk di origine, i due estremi e uno span di evidenza che è una porzione esatta del testo del report. L'\emph{unsupported edge rate} è quindi nullo per costruzione, perché l'ancoraggio scarta ciò che non riesce a verificare. Il costo di questa garanzia ricade sul recall, come mostra l'analisi seguente.
 
 \paragraph{Analisi secondaria: coppie tra unità diverse e coreferenza.}
 I vincoli di provenienza della pipeline richiedono che entrambi gli estremi di una relazione si trovino nello span di evidenza e che la relazione non attraversi più di due unità di evidenza. Nell'esecuzione v6.1 sul gold, delle 1.731 relazioni proposte dal modello:
@@ -258,7 +261,7 @@ Normalizzazione deterministica & 200 & 0{,}130 (0{,}090--0{,}184) & 0{,}548 \\
 \bottomrule
 \end{tabular}%
 }
-\caption{Precisione delle fusioni, con intervallo di Wilson al 95\%.}
+\caption{Precisione delle fusioni, con intervallo di Wilson~\cite{Wilson1927} al 95\%.}
 \label{tab:precisione_fusioni}
 \end{table}
 
@@ -296,7 +299,7 @@ Tipi di relazione distinti & 16.685 & 7.702 & 7.567 \\
 \end{table}
 
 \noindent
-La normalizzazione ha un effetto misurabile, la canonicalizzazione semantica quasi nullo (Tabella~\ref{tab:a2}). Con un bootstrap appaiato sui 25 report, la differenza C1$-$C0 è $+0{,}026$ (IC 95\% $[+0{,}015; +0{,}035]$), mentre C2$-$C1 è $+0{,}002$ ($[0{,}000; +0{,}005]$). Le corrispondenze aggiunte da C1 sono quasi tutte varianti di forma dello stesso fatto (\emph{loaded}/\emph{loads}, \emph{is used by}/\emph{was used by}). Nel grafo, la normalizzazione aumenta del 32\% i fatti confermati da più report e dimezza i tipi di relazione.
+La normalizzazione ha un effetto misurabile, la canonicalizzazione semantica quasi nullo (Tabella~\ref{tab:a2}). Con un bootstrap appaiato~\cite{Efron1993} sui 25 report, la differenza C1$-$C0 è $+0{,}026$ (IC 95\% $[+0{,}015; +0{,}035]$), mentre C2$-$C1 è $+0{,}002$ ($[0{,}000; +0{,}005]$). Le corrispondenze aggiunte da C1 sono quasi tutte varianti di forma dello stesso fatto (\emph{loaded}/\emph{loads}, \emph{is used by}/\emph{was used by}). Nel grafo, la normalizzazione aumenta del 32\% i fatti confermati da più report e dimezza i tipi di relazione.
 
 \noindent
 La precisione bassa della Tabella~\ref{tab:precisione_fusioni} e l'effetto positivo della Tabella~\ref{tab:a2} non si contraddicono. Quando i due estremi della relazione coincidono, unire due varianti dello stesso predicato è quasi sempre corretto. Quando invece si uniscono asserzioni qualsiasi del corpus, lo stesso verbo può esprimere relazioni diverse a seconda degli argomenti. Il valore del livello~2 viene quindi quasi tutto dalla normalizzazione deterministica, mentre la canonicalizzazione semantica, a questa scala, è un risultato negativo.
@@ -346,7 +349,7 @@ Precisione delle fusioni & 100 & 0{,}33 & 0{,}25--0{,}43 \\
 Fusioni mancate (coppie vicine non fuse) & 50 & 0{,}18 & 0{,}10--0{,}31 \\
 \midrule
 Tipi canonici nei tre campioni bootstrap & 3 & 209 / 212 / 203 & (completo: 201) \\
-Rand index aggiustato rispetto al completo & 3 & 0{,}81 / 0{,}83 / 0{,}80 & -- \\
+Rand index aggiustato~\cite{Hubert1985} rispetto al completo & 3 & 0{,}81 / 0{,}83 / 0{,}80 & -- \\
 \midrule
 Tipi allineati a STIX 2.1 (36 tipi verificati) & 36 & 97\% (99\% delle menzioni) & -- \\
 Tipi allineati ad ATT\&CK & 36 & 28\% (30\% delle menzioni) & -- \\
@@ -362,7 +365,7 @@ I risultati sono contrastanti (Tabella~\ref{tab:tipi_qualita}).
 \begin{itemize}
     \item \textbf{Le fusioni non sono sinonimi.} La precisione è 0{,}33, lontana dall'obiettivo di 0{,}85. Nonostante il divieto esplicito, il modello ha unito soprattutto lungo la gerarchia: \emph{software} con \emph{application} e \emph{browser}, \emph{malware component} con \emph{loader}, \emph{payload} e \emph{implant}, \emph{threat actor} con \emph{threat group} e \emph{state actor}, \emph{c2 server} con \emph{c2 domain}. Le fusioni mancate sono invece veri sinonimi lasciati separati (\emph{dll file} e \emph{dynamic link library}). La misura ha un solo annotatore e quindi nessun $\kappa$.
     \item \textbf{Lo schema è stabile.} Ricampionando i report tre volte, con la stessa procedura, il numero di tipi oscilla tra 203 e 212 e circa l'80\% delle assegnazioni coincide con il run completo. A restare stabile è però la partizione in categorie ampie, quindi la stabilità non dice nulla sulla correttezza delle fusioni.
-    \item \textbf{Lo schema converge su STIX.} I 36 tipi che coprono l'80\% delle menzioni in testa sono stati mappati dal modello su STIX 2.1 e ATT\&CK e verificati a mano (accordo con il modello 0{,}89 e 0{,}83). Tutti tranne uno (\emph{function}) hanno un corrispondente STIX, sopra il 92\% riportato da AutoSchemaKG; ATT\&CK copre solo attori, software e campagne, e non è pensato come ontologia di entità. L'allineamento è favorito dal fatto che le categorie sono ampie. I tipi della coda, che non entrano nella misura, si allineano meno: sui 201 tipi canonici, senza verifica umana, il modello ne mappa su STIX il 76\%.
+    \item \textbf{Lo schema converge su STIX.} I 36 tipi che coprono l'80\% delle menzioni in testa sono stati mappati dal modello su STIX 2.1 e ATT\&CK e verificati a mano (accordo con il modello 0{,}89 e 0{,}83). Tutti tranne uno (\emph{function}) hanno un corrispondente STIX, sopra il 92--95\% di allineamento riportato da AutoSchemaKG~\cite{AutoSchemaKG}, misurato però con un protocollo diverso; ATT\&CK copre solo attori, software e campagne, e non è pensato come ontologia di entità. L'allineamento è favorito dal fatto che le categorie sono ampie. I tipi della coda, che non entrano nella misura, si allineano meno: sui 201 tipi canonici, senza verifica umana, il modello ne mappa su STIX il 76\%.
 \end{itemize}
 
 \noindent
@@ -378,10 +381,10 @@ La RQ4 è misurata in quattro modi: la correlazione tra report, le community del
 
 Il compito è: dato un report, ordinare gli altri 987 del corpus per rilevanza. I metodi non sono supervisionati:
 \begin{itemize}
-    \item \textbf{TF-IDF} e \textbf{BM25} sul testo dei report;
+    \item \textbf{TF-IDF} e \textbf{BM25}~\cite{BM25} sul testo dei report;
     \item \textbf{nomi esatti}: report che condividono nomi di attori, malware, campagne o IoC, senza entity resolution;
     \item \textbf{grafo}: report che condividono entità canoniche del livello~3, con la politica conservativa o con quella del protocollo;
-    \item \textbf{ibrido}: fusione dei ranking BM25 e grafo con Reciprocal Rank Fusion ($k=60$).
+    \item \textbf{ibrido}: fusione dei ranking BM25 e grafo con Reciprocal Rank Fusion~\cite{RRF} ($k=60$).
 \end{itemize}
 Si usano due ground truth, entrambe fissate prima delle misure. La principale è indipendente dal sistema e dalle liste di alias: due report sono correlati se la fonte li colloca nella stessa cartella di campagna (24 cartelle, 54 report interrogati). La secondaria considera correlati i report che menzionano lo stesso attore MITRE/Malpedia (574 report interrogati); poiché usa le stesse liste dell'entity resolution, favorisce i metodi basati sui nomi.
 
@@ -415,7 +418,7 @@ Il vantaggio del grafo compare solo sulla ground truth degli attori, dove l'ibri
 
 \subsection{Community}
 
-Sul grafo delle entità canoniche di tipo attore, malware, campagna e IoC (36.697 nodi, 254.073 archi tra relazioni osservate e co-occorrenze nello stesso chunk) l'algoritmo di Leiden (seme 42) trova 1.127 community, 418 con almeno cinque nodi, con modularità 0{,}892.
+Sul grafo delle entità canoniche di tipo attore, malware, campagna e IoC (36.697 nodi, 254.073 archi tra relazioni osservate e co-occorrenze nello stesso chunk) l'algoritmo di Leiden~\cite{Leiden} (seme 42) trova 1.127 community, 418 con almeno cinque nodi, con modularità 0{,}892.
 \begin{itemize}
     \item Le community raggruppano ecosistemi riconoscibili più che singoli attori: Corea del Nord (Lazarus, Kimsuky, DarkHotel), Iran (Charming Kitten, OilRig, MuddyWater, APT33), Russia (APT28/Fancy Bear/Sednit, i Duke), l'ecosistema di PlugX (Mustang Panda, APT10, Poison Ivy), la criminalità informatica (TA505, Dridex, TrickBot, Emotet), l'Asia meridionale (Patchwork, Transparent Tribe).
     \item La coesione degli attori di riferimento è 0{,}954: le menzioni dello stesso attore cadono quasi sempre nella stessa community. La purezza delle community con almeno due attori di riferimento è 0{,}44.
@@ -517,7 +520,7 @@ Totale (155 righe, comprese 24 corrette per costruzione) & & & \textbf{0{,}74} \
 \end{table}
 
 \noindent
-Il Cancello~6 non è superato nella forma in cui era scritto, che richiedeva risposte corrette a tutte le 20 query (Tabella~\ref{tab:gate6}). 16 query restituiscono risposte e 13 di queste hanno precisione almeno 0{,}6. Delle cinque query multi-hop tra report diversi, tre danno risposte verificate con precisione tra 0{,}63 e 0{,}75, una non ha risposte corrette (Q17) e una è vuota (Q19). Le cause degli errori sono sei:
+Il Cancello~6 non è superato nella forma in cui era scritto, che richiedeva risposte corrette a tutte le 20 query (Tabella~\ref{tab:gate6}). 18 query restituiscono risposte: delle 15 valutate a mano, 11 hanno precisione almeno 0{,}6, e le altre 3 sono corrette per costruzione. Delle cinque query multi-hop tra report diversi, tre danno risposte verificate con precisione tra 0{,}63 e 0{,}75, una non ha risposte corrette (Q17) e una è vuota (Q19). Le cause degli errori sono sei:
 \begin{enumerate}
     \item menzioni generiche trattate come entità (\emph{payload}, \emph{RTF file}, \emph{threat actor}): Q05, Q09, Q16;
     \item direzione sbagliata in frasi passive o possessive: Q07;
@@ -599,7 +602,7 @@ Il risultato è diviso tra entità e relazioni (Tabella~\ref{tab:a1}).
 \begin{itemize}
     \item \textbf{Entità.} Lo schema chiuso è un filtro migliore: precisione Exact 0{,}61 contro 0{,}46, con un recall più basso, perché le entità che non hanno un tipo STIX non vengono estratte. La F1 Exact è significativamente più alta, la Partial è uguale.
     \item \textbf{Coppie.} Lo schema chiuso trova meno coppie corrette (213 contro 287) con precisione più alta; la differenza di F1 non è significativa.
-    \item \textbf{Predicati.} Data una coppia corretta, il predicato è compatibile con il gold nel 24\% dei casi per lo schema chiuso e nel 76\% per quello aperto. Una parte della differenza è perdita di significato: gli alias diventano \emph{related to} (29 casi), \emph{is sha256 hash of} diventa \emph{variant of}, \emph{published} diventa \emph{uses}. Un'altra parte dipende dalla valutazione: la mappa dei predicati congelata non equipara, per esempio, \emph{has deployed} a \emph{uses}, perché il gold ha un vocabolario aperto. Le due cause non sono state separate.
+    \item \textbf{Predicati.} Data una coppia corretta, il predicato è compatibile con il gold nel 24\% dei casi per lo schema chiuso e nel 75\% per quello aperto, come nella Tabella~\ref{tab:predicato}. Una parte della differenza è perdita di significato: gli alias diventano \emph{related to} (29 casi), \emph{is sha256 hash of} diventa \emph{variant of}, \emph{published} diventa \emph{uses}. Un'altra parte dipende dalla valutazione: la mappa dei predicati congelata non equipara, per esempio, \emph{has deployed} a \emph{uses}, perché il gold ha un vocabolario aperto. Le due cause non sono state separate.
     \item \textbf{Cosa STIX non esprime.} Tra le alternative di relazione del gold circa il 12,6\% esprime un alias, il 3,7\% è incerta e lo 0,3\% è negata.
 \end{itemize}
 La regola di decisione fissata in anticipo (differenza aperto $-$ chiuso su Coppie e Partial non negativa, con intervallo non interamente sotto lo zero) è soddisfatta. Era stato invece previsto che lo schema chiuso fosse avvantaggiato sul criterio Strict, che confronta predicati canonici: la previsione è smentita (0{,}017 contro 0{,}084). Lo schema chiuso ha anche più chunk scartati (12 non validi e 88 vuoti, contro 1 e 47).

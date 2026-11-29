@@ -117,7 +117,7 @@ Report dopo la deduplicazione & 988 \\
 Publisher distinti (dopo normalizzazione) & 317 \\
 Periodo coperto & 2006--2026 \\
 Lunghezza media / mediana (caratteri) & 30.799 / 19.995 \\
-Chunk prodotti (Capitolo~\ref{chap:architettura}) & 24.570 \\
+Chunk prodotti (Sezione~\ref{sec:impl_chunking}) & 24.570 \\
 Cluster di alias di riferimento attestati nel corpus & 384 \\
 \quad di cui con almeno due alias diversi & 156 \\
 Mediana dei vendor per cluster attestato & 2 \\
@@ -172,10 +172,10 @@ Le mention aggiuntive proposte dai due annotatori vengono raccolte, rese anonime
 
 \paragraph{Accordo sulle entità.}
 
-L'accordo viene calcolato sull'universo completo dei candidati, composto dalle mention proposte automaticamente e da quelle aggiunte durante l'annotazione. Come misura di inter-annotator agreement si usa il coefficiente di Cohen $\kappa$, e il gold set è considerato sufficientemente affidabile se:
+L'accordo viene calcolato sull'universo completo dei candidati, composto dalle mention proposte automaticamente e da quelle aggiunte durante l'annotazione. Come misura di inter-annotator agreement si usa il coefficiente di Cohen $\kappa$~\cite{Cohen1960}, e il gold set è considerato sufficientemente affidabile se:
 
 \[
-\kappa \geq 0.70
+\kappa \geq 0{,}70
 \]
 
 
@@ -196,7 +196,7 @@ Lo stato distingue tra relazioni \texttt{ASSERTED}, \texttt{HEDGED} e \texttt{NE
 
 
 \noindent
-L'accordo sulle relazioni viene calcolato sulla decisione binaria \texttt{PRESENT}/\texttt{ABSENT}, ancora con Cohen $\kappa$ e soglia minima pari a 0.70. Solo dopo il calcolo dell'accordo vengono arbitrati i disaccordi e congelato il gold set definitivo del report.
+L'accordo sulle relazioni viene calcolato sulla decisione binaria \texttt{PRESENT}/\texttt{ABSENT}, ancora con Cohen $\kappa$ e soglia minima pari a 0{,}70. Solo dopo il calcolo dell'accordo vengono arbitrati i disaccordi e congelato il gold set definitivo del report.
 
 \subsection{Pilot e campagna di annotazione}
 
@@ -216,6 +216,9 @@ Poiché il sistema non usa uno schema fisso imposto a priori, la valutazione non
     \item utilità nei task downstream.
 \end{enumerate}
 A questi si aggiungono metriche operative sul costo e sulle prestazioni della pipeline.
+
+\paragraph{Cancelli.}
+Prima di ogni fase il piano di lavoro fissa un criterio di successo, chiamato \emph{cancello}: una soglia o una regola di decisione che il risultato deve rispettare. Nella tesi ricorrono quattro cancelli: il Cancello~3 richiede un accordo $\kappa \geq 0{,}70$ tra gli annotatori del gold (Sezione~\ref{sec:gold_set}); il Cancello~4 una soglia sull'estrazione delle relazioni (Sezione~\ref{subsec:valutazione_relazioni_soglia}); il Cancello~5 che l'entity resolution superi le baseline sul collegamento tra report senza aumentare le fusioni errate (Sezione~\ref{sec:valutazione_er}); il Cancello~6 risposte corrette alle 20 query di prova (Sezione~\ref{sec:downstream}). Quando un cancello non è superato, la soglia non viene modificata a posteriori e il risultato è riportato come non superato. La Tabella~\ref{tab:criteri} raccoglie tutti i criteri con il loro esito.
 
 \subsection{Valutazione dell'estrazione}
 
@@ -260,16 +263,12 @@ Si misura inoltre a parte la capacità dell'estrattore di individuare la coppia 
 \paragraph{Unità di valutazione e varianti degli annotatori.}
 Per le coppie di entità su cui entrambi gli annotatori hanno indicato una relazione, il gold conserva entrambe le formulazioni (predicato, direzione, evidenza) senza sceglierne una. L'unità di valutazione è quindi la relazione presente tra due entità, con una o più asserzioni alternative: quelle dei due annotatori per le coppie concordi, quella dell'arbitro per le coppie arbitrate. Una predizione è corretta se soddisfa il criterio rispetto ad almeno una delle alternative, e ogni unità conta una sola volta. La regola è stata fissata e versionata prima di calcolare qualsiasi punteggio sulle relazioni; come analisi di sensibilità si riportano anche i risultati ottenuti usando le sole asserzioni dell'annotatore A o del solo B.
 
-\paragraph{Soglia di accettazione.}
+\paragraph{Soglia di accettazione (Cancello~4).}\label{subsec:valutazione_relazioni_soglia}
 Prima di costruire l'entity resolution sull'output dell'estrazione si richiede un F1 partial sulle relazioni, calcolato sull'intero gold set, di almeno 0{,}75. Se la soglia non è raggiunta, sono ammessi solo interventi sull'estrazione (prompt o chunking), sviluppati su report esterni al gold set e valutati con un'unica esecuzione finale.
 
 \subsection{Provenance}
 
-Poiché il sistema deve mantenere la tracciabilità verso il testo originale, oltre a entità e relazioni vengono misurati:
-\begin{itemize}
-    \item precision e recall degli span di evidenza;
-    \item \emph{unsupported edge rate}, ossia la quota di archi del grafo che non possono essere ricondotti a una specifica evidenza testuale.
-\end{itemize}
+Poiché il sistema deve mantenere la tracciabilità verso il testo originale, si verifica che ogni asserzione del grafo sia collegata a uno span di evidenza che è una porzione esatta del testo del report. La misura è l'\emph{unsupported edge rate}, ossia la quota di archi del grafo che non possono essere ricondotti a una specifica evidenza testuale, e deve essere nulla. La precisione e il recall degli span di evidenza rispetto al gold non sono misurati separatamente.
 \section{Valutazione della canonicalizzazione}
 \label{sec:valutazione_canonicalizzazione}
 
@@ -277,7 +276,7 @@ La canonicalizzazione viene valutata considerando insieme la riduzione della fra
 
 
 \noindent
-Si considerano quindi due forme di \emph{compression ratio}: la prima opera sul numero di predicati distinti prima e dopo la canonicalizzazione, la seconda è pesata sulle asserzioni e misura la quota effettiva di archi del grafo associata a predicati canonici condivisi. Si misura anche il numero di predicati canonici necessario per coprire l'80\% e il 90\% delle asserzioni.
+Si considerano quindi due forme di \emph{compression ratio}: la prima opera sul numero di predicati distinti prima e dopo la canonicalizzazione, la seconda è pesata sulle asserzioni e misura la quota effettiva di archi del grafo associata a predicati canonici condivisi. Si misura anche quante chiavi servono per coprire una quota fissata delle asserzioni, che indica quanto è lunga la coda della distribuzione.
 
 
 \noindent
@@ -286,7 +285,7 @@ La qualità delle fusioni viene valutata a parte su un campione di coppie di pre
 \section{Valutazione dell'entity resolution}
 \label{sec:valutazione_er}
 
-L'entity resolution è la componente centrale della valutazione. In coerenza con la regola di non contaminazione fissata all'inizio del lavoro, le liste pubbliche di alias (MITRE ATT\&CK Groups e Malpedia) non sono mai usate dal resolver e servono solo a costruire il riferimento di valutazione. Una mention estratta dal corpus viene etichettata quando la sua forma superficiale normalizzata coincide con un alias non ambiguo di un cluster di riferimento; l'etichetta è l'identificativo del cluster. Sul grafo costruito nella tesi si ottengono così 4.560 mention etichettate appartenenti a 321 cluster, di cui 118 attestati in più report con almeno due denominazioni diverse. Il riferimento si ottiene senza annotazione manuale ed è interamente riproducibile.
+L'entity resolution è la componente centrale della valutazione. In coerenza con la regola di non contaminazione fissata all'inizio del lavoro, le liste pubbliche di alias (MITRE ATT\&CK Groups e Malpedia) non sono mai usate dal resolver e servono solo a costruire il riferimento di valutazione. Una mention estratta dal corpus viene etichettata quando la sua forma superficiale normalizzata coincide con un alias non ambiguo di un cluster di riferimento; l'etichetta è l'identificativo del cluster. Sul grafo v6.1, su cui si misura il risultato principale, si ottengono così 9.868 mention etichettate appartenenti a 338 cluster, di cui 124 attestati in più report con almeno due denominazioni diverse (sulla v5.2: 4.564 mention in 321 cluster). Il riferimento si ottiene senza annotazione manuale ed è interamente riproducibile.
 
 
 \noindent
@@ -294,19 +293,7 @@ Il resolver raggruppa tutte le mention del corpus, ma le metriche sono calcolate
 
 
 \noindent
-La valutazione combina più metriche. A livello di coppie si calcolano:
-\begin{itemize}
-    \item Pairwise Precision;
-    \item Pairwise Recall;
-    \item Pairwise F1-score.
-\end{itemize}
-A livello di cluster si usano metriche comuni nei problemi di coreference:
-\begin{itemize}
-    \item B$^3$;
-    \item MUC;
-    \item CEAF.
-\end{itemize}
-A queste si aggiungono cluster purity, Normalized Mutual Information (NMI) e Adjusted Rand Index (ARI).
+La valutazione usa due metriche comuni nei problemi di coreference, calcolate a livello di cluster: B$^3$~\cite{Bagga1998}, con precision, recall e F1, e CEAF-e~\cite{Luo2005}.
 
 
 \noindent
@@ -319,7 +306,7 @@ Le due misure vengono riportate separatamente al variare della soglia decisional
 
 
 \noindent
-Per l'obiettivo specifico della tesi si introducono anche due misure dedicate. Il \emph{cross-report linking rate} è la quota di cluster di riferimento presenti in almeno due report le cui mention vengono ricondotte alla stessa entità canonica. La \emph{cross-alias recall} è la recall calcolata solo sulle coppie di mention con nomi diversi e provenienti da report diversi: un approccio basato sulla corrispondenza esatta delle stringhe ottiene zero per costruzione, quindi questa misura isola la capacità di scoprire gli alias.
+Per l'obiettivo specifico della tesi si introducono anche due misure dedicate, sulle quali si misura il Cancello~5 (Capitolo~\ref{chap:er}). Il \emph{cross-report linking rate} è la quota di cluster di riferimento presenti in almeno due report le cui mention vengono ricondotte alla stessa entità canonica. La \emph{cross-alias recall} è la recall calcolata solo sulle coppie di mention con nomi diversi e provenienti da report diversi: un approccio basato sulla corrispondenza esatta delle stringhe ottiene zero per costruzione, quindi questa misura isola la capacità di scoprire gli alias.
 
 
 \noindent
@@ -386,12 +373,11 @@ L'ultima parte della valutazione misura se il consolidamento del Knowledge Graph
 \noindent
 Per il recupero di report correlati si usano:
 \begin{itemize}
-    \item Precision@k;
-    \item Recall@k;
+    \item Precision@1;
     \item Mean Average Precision (MAP);
     \item Mean Reciprocal Rank (MRR).
 \end{itemize}
-Per i task di retrieval si considerano inoltre Recall@k, nDCG ed evidence recall.
+Per il recupero dell'evidenza su un set di domande si usano Recall@10, MRR, nDCG@10 e MAP, oltre alla quota di domande multi-hop per cui tutta l'evidenza compare nei primi dieci risultati.
 
 
 \noindent
@@ -401,7 +387,7 @@ La valutazione comprende anche query multi-hop, in particolare quelle la cui ris
     \item retrieval sul grafo;
     \item approccio ibrido.
 \end{itemize}
-Il confronto serve a misurare in quali tipologie di query il consolidamento della conoscenza dà un vantaggio, senza presupporre che il Knowledge Graph sia sempre superiore.
+Il confronto serve a misurare in quali tipologie di query il consolidamento della conoscenza dà un vantaggio, senza presupporre che il Knowledge Graph sia sempre superiore. Infine, 20 query di prova in Cypher, fissate prima dell'esecuzione, verificano a mano le risposte del grafo rispetto all'evidenza allegata (Cancello~6).
 
 \section{Metriche operative e riproducibilità}
 \label{sec:metriche_operative}

@@ -14,15 +14,15 @@ Ogni esperimento ha un file di configurazione versionato e un seed. Gli artefatt
 \section{Corpus}
 \label{sec:impl_corpus}
 
-Il corpus nasce dall'unione di tre collezioni di report pubblici: APTnotes, la CyberMonitor APT Campaign Collection e una raccolta di report recenti. Il testo dei documenti PDF è estratto con PyMuPDF (versione 1.28.2) e ricostruito in una rappresentazione unica, che diventa la sorgente di tutti gli offset successivi.
+Il corpus nasce dall'unione di tre collezioni di report pubblici: APTnotes, la CyberMonitor APT Campaign Collection e una raccolta di report recenti. Il testo dei documenti PDF è estratto con PyMuPDF~\cite{PyMuPDF} (versione 1.28.2) e ricostruito in una rappresentazione unica, che diventa la sorgente di tutti gli offset successivi.
 
 \noindent
-La deduplicazione avviene in due fasi. La prima elimina i file identici tramite hash esatto. La seconda individua i near-duplicate: ogni documento, normalizzato solo in memoria, è rappresentato da shingle di cinque parole, e per ogni coppia viene calcolata la similarità di Jaccard, con una firma MinHash a 128 permutazioni a supporto. Le coppie con similarità almeno pari a 0{,}60 entrano in una coda di revisione manuale: nessun documento viene eliminato automaticamente. La revisione ha confermato 52 coppie come stesso report, portando il corpus finale a 988 documenti.
+La deduplicazione avviene in due fasi. La prima elimina i file identici tramite hash esatto. La seconda individua i near-duplicate: ogni documento, normalizzato solo in memoria, è rappresentato da shingle di cinque parole, e per ogni coppia viene calcolata la similarità di Jaccard, con una firma MinHash~\cite{Broder1997} a 128 permutazioni a supporto. Le coppie con similarità almeno pari a 0{,}60 entrano in una coda di revisione manuale: nessun documento viene eliminato automaticamente. La revisione ha confermato 52 coppie come stesso report, portando il corpus finale a 988 documenti.
 
 \section{Estrazione deterministica degli indicatori}
 \label{sec:impl_ioc}
 
-Prima di qualsiasi modello linguistico, gli Indicatori di Compromissione vengono estratti con \texttt{iocsearcher} (versione 3.1.0), che riconosce anche le forme \emph{defanged} come \texttt{evil[.]com}. Sono stati selezionati 15 tipi di osservabili, tra cui indirizzi IPv4 e IPv6, domini, URL, hash MD5, SHA-1 e SHA-256, chiavi di registro, CVE e identificativi di tecniche ATT\&CK. Sul corpus sono state trovate 112.352 occorrenze, corrispondenti a 65.114 coppie distinte tipo-valore, in 975 report su 988, senza alcun errore di validazione degli offset. Questo passo è deterministico, garantisce la copertura degli indicatori indipendentemente dal comportamento del modello e fornisce la base per la protezione dalle fusioni errate tra identificatori tecnici.
+Prima di qualsiasi modello linguistico, gli Indicatori di Compromissione vengono estratti con \texttt{iocsearcher}~\cite{GoodFATR} (versione 3.1.0), che riconosce anche le forme \emph{defanged} come \texttt{evil[.]com}. Sono stati selezionati 15 tipi di osservabili, tra cui indirizzi IPv4 e IPv6, domini, URL, hash MD5, SHA-1 e SHA-256, chiavi di registro, CVE e identificativi di tecniche ATT\&CK. Sul corpus sono state trovate 112.352 occorrenze, corrispondenti a 65.114 coppie distinte tipo-valore, in 975 report su 988, senza alcun errore di validazione degli offset. Questo passo è deterministico, garantisce la copertura degli indicatori indipendentemente dal comportamento del modello e fornisce la base per la protezione dalle fusioni errate tra identificatori tecnici.
 
 \section{Suddivisione in chunk}
 \label{sec:impl_chunking}
@@ -79,7 +79,7 @@ La verifica di provenance controlla che ogni asserzione abbia esattamente un chu
 
 \subsection{Prima versione: clustering degli embedding}
 
-La prima implementazione seguiva una ricetta diffusa: embedding di tutti i predicati distinti, clustering con HDBSCAN e raffinamento agglomerativo, e un nome per ogni cluster assegnato da un modello linguistico. Il risultato è stato negativo. Su 33.046 forme in ingresso, di cui 12.690 predicati tra entità e 20.356 argomenti di evento, il 71\% è finito nel rumore di HDBSCAN, e dopo la revisione le unità erano ancora 29.654, con un rapporto di compressione di 1{,}11. Persino forme come \emph{targets}, \emph{targeted} e \emph{Target} restavano separate.
+La prima implementazione seguiva una ricetta diffusa: embedding di tutti i predicati distinti, clustering con HDBSCAN~\cite{HDBSCAN} e raffinamento agglomerativo, e un nome per ogni cluster assegnato da un modello linguistico. Il risultato è stato negativo. Su 33.046 forme in ingresso, di cui 12.690 predicati tra entità e 20.356 argomenti di evento, il 71\% è finito nel rumore di HDBSCAN, e dopo la revisione le unità erano ancora 29.654, con un rapporto di compressione di 1{,}11. Persino forme come \emph{targets}, \emph{targeted} e \emph{Target} restavano separate.
 
 \noindent
 Le cause individuate sono quattro: l'assenza di una normalizzazione lessicale prima degli embedding; la difficoltà di HDBSCAN nel trovare zone dense su frasi di due o tre parole; la presenza nel conteggio degli argomenti di evento, che sono sintagmi nominali e non predicati; e l'assegnazione dei nomi a gruppi già formati, alcuni dei quali sovra-generalizzati. Da queste cause è nata la seconda versione.
@@ -89,7 +89,7 @@ Le cause individuate sono quattro: l'assenza di una normalizzazione lessicale pr
 La seconda versione si limita ai 12.690 predicati tra entità, che compaiono in 32.079 asserzioni, e procede in passi distinti.
 
 \paragraph{Normalizzazione deterministica.}
-Il predicato viene portato in minuscolo, privato degli ausiliari e lemmatizzato con spaCy (\texttt{en\_core\_web\_sm}), conservando la preposizione. Modalità, incertezza, negazione e forma passiva vengono riconosciute ed estratte come attributi. Questo passo riduce i predicati da 12.690 a 5.916 chiavi normalizzate.
+Il predicato viene portato in minuscolo, privato degli ausiliari e lemmatizzato con spaCy~\cite{spaCy} (\texttt{en\_core\_web\_sm}), conservando la preposizione. Modalità, incertezza, negazione e forma passiva vengono riconosciute ed estratte come attributi. Questo passo riduce i predicati da 12.690 a 5.916 chiavi normalizzate.
 
 \paragraph{Selezione della testa.}
 Le chiavi sono ordinate per numero di asserzioni. L'obiettivo era coprire l'85\% delle asserzioni con al massimo 400 chiavi; la distribuzione ha però una coda così lunga che per l'85\% ne servirebbero 1.824. Con il tetto di 400 chiavi la testa copre il 63{,}5\% delle asserzioni; le restanti 5.516 chiavi restano canoniche di se stesse.
@@ -106,7 +106,7 @@ Le metriche di compressione e la correttezza delle fusioni, valutata su campioni
 \section{Strumenti per il gold set}
 \label{sec:impl_gold}
 
-I candidati di entità per l'annotazione sono generati con GLiNER (\texttt{urchade/gliner\_medium-v2.1}), con soglia 0{,}3, applicato su finestre di 1.800 caratteri con 250 di sovrapposizione. Agli annotatori vengono mostrate solo le proposte, senza i tipi e i punteggi del modello, così che la decisione non sia influenzata dalla sua confidenza. Per ogni fase del protocollo, i pacchetti inviati agli annotatori, la validazione dei file restituiti e il calcolo del coefficiente $\kappa$ sono eseguiti da script versionati, che registrano gli hash di ogni input e output.
+I candidati di entità per l'annotazione sono generati con GLiNER~\cite{GLiNER} (\texttt{urchade/gliner\_medium-v2.1}), con soglia 0{,}3, applicato su finestre di 1.800 caratteri con 250 di sovrapposizione. Agli annotatori vengono mostrate solo le proposte, senza i tipi e i punteggi del modello, così che la decisione non sia influenzata dalla sua confidenza. Per ogni fase del protocollo, i pacchetti inviati agli annotatori, la validazione dei file restituiti e il calcolo del coefficiente $\kappa$ sono eseguiti da script versionati, che registrano gli hash di ogni input e output.
 
 \section{Valutazione dell'estrazione}
 \label{sec:impl_harness}
@@ -146,7 +146,7 @@ La riesecuzione ha completato tutti i 24.570 chunk, con circa 88,6 milioni di to
 \section{Baseline di estrazione}
 \label{sec:impl_baseline}
 
-La baseline è Neo4j GraphRAG (versione 1.24.0), configurata come la pipeline: stesso modello, temperatura 0, nessuno schema di tipi o relazioni (modalità libera), chunk di 4.000 caratteri con 200 di sovrapposizione. Si usa il componente di estrazione della libreria (\texttt{LLMEntityRelationExtractor}) con il prompt di default, e il suo output viene letto direttamente invece che dal database. Con Neo4j 2026.07 lo scrittore della libreria registrava le entità ma nessuna relazione, e leggere l'output prima della scrittura dà esattamente ciò che la libreria avrebbe salvato.
+La baseline è Neo4j GraphRAG~\cite{Neo4jGraphRAG} (versione 1.24.0), configurata come la pipeline: stesso modello, temperatura 0, nessuno schema di tipi o relazioni (modalità libera), chunk di 4.000 caratteri con 200 di sovrapposizione. Si usa il componente di estrazione della libreria (\texttt{LLMEntityRelationExtractor}) con il prompt di default, e il suo output viene letto direttamente invece che dal database. Con Neo4j 2026.07 lo scrittore della libreria registrava le entità ma nessuna relazione, e leggere l'output prima della scrittura dà esattamente ciò che la libreria avrebbe salvato.
 
 \noindent
 I tipi di relazione della baseline (ad esempio \texttt{HAS\_WEBSITE}) vengono trasformati in frasi (\emph{has website}) prima della normalizzazione, così da essere trattati come i predicati della pipeline. La baseline restituisce nomi e non posizioni; per ancorarli al testo si usa la regola ufficiale, cioè l'occorrenza unica nel chunk, e come variante diagnostica la prima occorrenza.
@@ -161,7 +161,7 @@ L'entity resolution lavora sulle mention del livello 1. Ogni mention porta il re
 \noindent
 La ground truth è costruita in modo deterministico dalle liste pubbliche, che restano solo dal lato della valutazione:
 \begin{itemize}
-    \item una mention è etichettata quando la sua forma normalizzata coincide con un alias non ambiguo di MITRE ATT\&CK o Malpedia;
+    \item una mention è etichettata quando la sua forma normalizzata coincide con un alias non ambiguo di MITRE ATT\&CK~\cite{MITREATTACK} o Malpedia~\cite{Malpedia};
     \item i cluster di riferimento sono divisi tra sviluppo e test in base alla parità dell'hash SHA-256 dell'identificativo del cluster. La divisione è stata fissata prima di qualsiasi output del resolver.
 \end{itemize}
 
@@ -170,7 +170,7 @@ La ground truth è costruita in modo deterministico dalle liste pubbliche, che r
 I nodi della risoluzione sono le coppie (famiglia, nome normalizzato) delle mention di attori, malware e campagne. La famiglia è ricavata solo dal tipo semantico prodotto dal sistema, con regole a parole chiave, e serve unicamente a limitare i confronti. Le coppie candidate vengono da due fonti:
 \begin{itemize}
     \item i 20 vicini più prossimi nello spazio degli embedding (\texttt{text-embedding-3-large} su nome e contesti), con similarità coseno almeno 0{,}55;
-    \item la similarità di stringa (\emph{token sort ratio} di RapidFuzz) almeno 80.
+    \item la similarità di stringa (\emph{token sort ratio} di RapidFuzz~\cite{RapidFuzz}) almeno 80.
 \end{itemize}
 Sul grafo v5.2 risultano 23.330 nodi e 253.907 coppie candidate, sul grafo v6.1 18.948 nodi e 195.820 coppie. Per ogni coppia si calcolano la similarità coseno, la similarità di stringa, l'uguaglianza a meno di spazi e trattini, il conflitto tra numeri, la sovrapposizione dei vicini nel grafo pesata per rarità (indice di Jaccard con pesi IDF), la distanza in anni tra le date dei report e il numero di report condivisi.
 
@@ -213,10 +213,10 @@ Due dettagli di costruzione hanno effetto sulle query. Le date dei report compai
 \label{sec:impl_livello4}
 
 \paragraph{Correlazione tra report.}
-Uno script deterministico, senza chiamate al modello, ordina per ogni report interrogato gli altri 987. TF-IDF e BM25 lavorano sul testo dei report; i metodi basati su entità usano le entità canoniche di tipo attore, malware, campagna e indicatore, pesate per rarità; la combinazione ibrida usa Reciprocal Rank Fusion con $k=60$. Le metriche sono calcolate per query e gli intervalli di confidenza con un bootstrap sulle query (2.000 ricampionamenti, seme 42).
+Uno script deterministico, senza chiamate al modello, ordina per ogni report interrogato gli altri 987. TF-IDF e BM25~\cite{BM25} lavorano sul testo dei report; i metodi basati su entità usano le entità canoniche di tipo attore, malware, campagna e indicatore, pesate per rarità; la combinazione ibrida usa Reciprocal Rank Fusion~\cite{RRF} con $k=60$. Le metriche sono calcolate per query e gli intervalli di confidenza con un bootstrap sulle query (2.000 ricampionamenti, seme 42).
 
 \paragraph{Community.}
-Il grafo per Leiden contiene le entità canoniche di tipo attore, malware, campagna e indicatore; gli archi sono le relazioni osservate e la co-occorrenza nello stesso chunk, limitata ai chunk con al più 30 entità per non creare archi da tabelle di indicatori. Si usano \texttt{igraph} e \texttt{leidenalg} con la funzione di qualità RBConfiguration, risoluzione 1 e seme 42.
+Il grafo per Leiden contiene le entità canoniche di tipo attore, malware, campagna e indicatore; gli archi sono le relazioni osservate e la co-occorrenza nello stesso chunk, limitata ai chunk con al più 30 entità per non creare archi da tabelle di indicatori. Si usano \texttt{igraph} e \texttt{leidenalg}, che implementa l'algoritmo di Leiden~\cite{Leiden}, con la funzione di qualità RBConfiguration, risoluzione 1 e seme 42.
 
 \paragraph{Query del Cancello~6.}
 Le 20 query sono scritte in Cypher in un unico script, fissato prima dell'esecuzione. Ogni riga restituita porta con sé l'evidenza del livello~1 (soggetto, predicato e oggetto come estratti, frase, editore e data), così che la valutazione umana possa verificarla senza tornare al grafo. Da queste righe viene generato il foglio di valutazione.
@@ -227,7 +227,7 @@ Le 20 query sono scritte in Cypher in un unico script, fissato prima dell'esecuz
 Le ablation A1 e A4 riusano senza modifiche il runner congelato della v6.1 e ne sostituiscono una sola funzione:
 \begin{itemize}
     \item per A1, lo schema dell'output e il prompt di sistema, con classi che ereditano quelle congelate e restringono a vocabolari chiusi i soli campi del tipo di entità e dell'etichetta di relazione;
-    \item per A4, la chiamata al modello: Llama-3.3-70B-Instruct riceve lo schema JSON nel prompt, risponde in modalità JSON e la risposta è validata con la stessa classe Pydantic, con un tentativo di riparazione.
+    \item per A4, la chiamata al modello: Llama-3.3-70B-Instruct~\cite{Llama3} riceve lo schema JSON nel prompt, risponde in modalità JSON e la risposta è validata con la stessa classe Pydantic, con un tentativo di riparazione.
 \end{itemize}
 Il resto della catena (separazione delle occorrenze, ancoraggio, esportazione, valutazione) è lo stesso della v6.1. Le differenze tra sistemi sono stimate con un bootstrap appaiato sui 25 report del gold. Il giudice di famiglia diversa usa lo stesso deployment di Llama e riceve esattamente ciò che vedeva il valutatore umano nel foglio del Cancello~6.
 

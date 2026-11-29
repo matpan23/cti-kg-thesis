@@ -7,7 +7,7 @@ Questo capitolo risponde alla RQ3. L'entity resolution è presentata come un ben
 \section{Ground truth, divisione sviluppo/test e configurazioni}
 \label{sec:er_impostazione}
 
-Il risultato principale è misurato sul grafo v6.1, ottenuto riestraendo l'intero corpus con il prompt v6.1: 231.058 menzioni, di cui 57.152 indicatori di compromissione. La ground truth è derivata dagli alias pubblici (Sezione~\ref{sec:valutazione_er}): una menzione è etichettata quando la sua forma superficiale coincide con un alias non ambiguo di MITRE ATT\&CK o Malpedia. Le menzioni etichettate sono 9.868, in 338 cluster di riferimento, divisi in modo deterministico in DEV (172 cluster, 5.997 menzioni) e TEST (166 cluster, 3.871 menzioni). La divisione dipende solo dall'identificativo del cluster ed è la stessa usata sulla v5.2. Le soglie si scelgono su DEV, come la massima B$^3$ F1 tra quelle con un false-merge rate su DEV non superiore a quello della configurazione di partenza; tutte le cifre riportate sono su TEST. Lo sviluppo della cascata e la diagnosi degli errori sono stati fatti sulla v5.2 (256.960 menzioni, 4.564 etichettate in 321 cluster), i cui risultati si riportano dove servono al confronto.
+Il risultato principale è misurato sul grafo v6.1, ottenuto riestraendo l'intero corpus con il prompt v6.1: 231.058 menzioni, di cui 57.152 indicatori di compromissione. La ground truth è derivata dagli alias pubblici (Sezione~\ref{sec:valutazione_er}): una menzione è etichettata quando la sua forma superficiale coincide con un alias non ambiguo di MITRE ATT\&CK~\cite{MITREATTACK} o Malpedia~\cite{Malpedia}. Le menzioni etichettate sono 9.868, in 338 cluster di riferimento, divisi in modo deterministico in DEV (172 cluster, 5.997 menzioni) e TEST (166 cluster, 3.871 menzioni). La divisione dipende solo dall'identificativo del cluster ed è la stessa usata sulla v5.2. Le soglie si scelgono su DEV, come la massima B$^3$~\cite{Bagga1998} F1 tra quelle con un false-merge rate su DEV non superiore a quello della configurazione di partenza; tutte le cifre riportate sono su TEST. Lo sviluppo della cascata e la diagnosi degli errori sono stati fatti sulla v5.2 (256.960 menzioni, 4.564 etichettate in 321 cluster), i cui risultati si riportano dove servono al confronto.
 
 Le configurazioni sono cumulative:
 \begin{itemize}
@@ -42,13 +42,13 @@ FULL\_LLM & 0{,}94 & 0{,}951 & 0{,}602 & \textbf{0{,}737} & 0{,}635 & 0{,}157 & 
 \bottomrule
 \end{tabular}%
 }
-\caption{Entity resolution sul TEST della v6.1 (166 cluster, 3.871 menzioni). Sulla v5.2 FULL\_LLM raggiungeva B$^3$ F1 0{,}724 con false merge 0{,}215.}
+\caption{Entity resolution sul TEST della v6.1 (166 cluster, 3.871 menzioni). Sulla v5.2 FULL\_LLM raggiungeva B$^3$ F1 0{,}724 con false merge 0{,}215. CEAF-e come in~\cite{Luo2005}.}
 \label{tab:er}
 \end{table}
 
 \section{Confronto con i resolver di Neo4j GraphRAG}
 \label{sec:er_graphrag}
-La libreria offre tre resolver, che lavorano dentro Neo4j unendo i nodi con la stessa etichetta: identità del nome (Exact), similarità di stringa WRatio di RapidFuzz (Fuzzy) e similarità coseno dei vettori spaCy \texttt{en\_core\_web\_lg} (SpaCy), entrambe con la soglia di default 0{,}8. Sono stati riprodotti offline sullo stesso grafo, usando le funzioni di similarità della libreria e la sua procedura di consolidamento, così da valutarli con lo stesso strumento (Tabella~\ref{tab:er}).
+La libreria~\cite{Neo4jGraphRAG} offre tre resolver, che lavorano dentro Neo4j unendo i nodi con la stessa etichetta: identità del nome (Exact), similarità di stringa WRatio di RapidFuzz (Fuzzy) e similarità coseno dei vettori spaCy \texttt{en\_core\_web\_lg} (SpaCy), entrambe con la soglia di default 0{,}8. Sono stati riprodotti offline sullo stesso grafo, usando le funzioni di similarità della libreria e la sua procedura di consolidamento, così da valutarli con lo stesso strumento (Tabella~\ref{tab:er}).
 \begin{itemize}
     \item Exact è più debole del nostro EXACT (B$^3$ F1 0{,}640 contro 0{,}696), perché tiene separati nodi con lo stesso nome ma tipi diversi: in un grafo schema-free lo stesso gruppo è a volte \emph{threat actor} e a volte \emph{APT group}.
     \item Fuzzy unisce quasi tutto: il WRatio confronta anche sottostringhe, e nomi brevi come \emph{apt} risultano simili a decine di altri. Il recall cross-alias sale a 0{,}485, ma con un false merge del 94\%.
@@ -100,7 +100,7 @@ FULL\_LLM & 24.278 & 8 & 24.139 (99{,}4\%) & 131 (0{,}5\%) \\
 \end{table}
 
 \noindent
-Il 99\% dei false merge nasce da alias che i report dichiarano davvero ma che le liste di riferimento non accettano (Tabella~\ref{tab:fm_split}). Il caso più grande è APT38 con APT37 (18.907 coppie), seguito da APT38 con Opal Sleet, Naikon con Goblin Panda e Magic Hound con CURIUM, a volte collegati per transitività. Si tratta di disaccordi di attribuzione tra vendor, noti nella comunità CTI, non di errori di estrazione. Gli stadi basati su embedding, grafo e modello aggiungono meno dell'1\% degli errori.
+Il 99\% dei false merge nasce da alias che i report dichiarano davvero ma che le liste di riferimento non accettano (Tabella~\ref{tab:fm_split}). Il caso più grande è APT38, il cluster di riferimento che comprende anche Lazarus Group, Hidden Cobra e BlueNoroff, con APT37 (18.907 coppie), seguito da APT38 con Opal Sleet, Naikon con Goblin Panda e Magic Hound con CURIUM, a volte collegati per transitività. Si tratta di disaccordi di attribuzione tra vendor, noti nella comunità CTI, non di errori di estrazione. Gli stadi basati su embedding, grafo e modello aggiungono meno dell'1\% degli errori.
 \paragraph{Pochi legami, amplificati dalla chiusura transitiva.}
 I false merge a coppie sopravvalutano il peso di una singola affermazione. Le coppie crescono con il prodotto delle dimensioni dei cluster uniti, e l'unione è transitiva: un alias che collega due nomi unisce interi cluster, con tutte le menzioni che contengono. Per misurarlo, su ciascun cluster predetto che mescola cluster di riferimento diversi si è rimosso un legame di alias alla volta, contando le coppie sbagliate che la rimozione separa. L'analisi è stata fatta dopo la lettura dei risultati su TEST ed è quindi a posteriori.
 

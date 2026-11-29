@@ -57,7 +57,7 @@ I numeri riportati in lavori diversi non sono direttamente confrontabili, perch�
 Il criterio Strict confronta i predicati canonici e in generale favorisce i sistemi che usano uno schema predefinito. Nell'ablation A1 il vantaggio atteso non si è osservato, perché le etichette STIX non coincidono con i predicati liberi del gold; il criterio resta comunque poco adatto a misurare un estrattore a schema aperto.
 
 \paragraph{Annotatori modello.}
-Gli annotatori del gold sono modelli linguistici: non si può garantire che non usino conoscenze acquisite nell'addestramento, anche quando le istruzioni chiedono di basarsi solo sul testo. Nel pilota l'annotatore B apparteneva alla stessa famiglia dell'estrattore. L'analisi di sensibilità del Capitolo~\ref{chap:risultati} non mostra un vantaggio misurabile: il Relation Partial della v6.1 vale 0{,}158 con le sole formulazioni di A e 0{,}157 con quelle di B.
+Gli annotatori del gold sono modelli linguistici: non si può garantire che non usino conoscenze acquisite nell'addestramento, anche quando le istruzioni chiedono di basarsi solo sul testo. Nessuno dei due appartiene alla famiglia dell'estrattore, e l'analisi di sensibilità del Capitolo~\ref{chap:risultati} non mostra differenze tra le loro formulazioni: il Relation Partial della v6.1 vale 0{,}158 con le sole formulazioni di A e 0{,}157 con quelle di B.
 
 \paragraph{Risultati negativi della canonicalizzazione.}
 La prima versione della canonicalizzazione dei predicati, basata sul clustering degli embedding, ha dato un risultato negativo: il 71\% delle forme è finito nel rumore del clustering e la compressione si è fermata a 1{,}11. Da quel risultato è nata la seconda versione, che a sua volta ha una precisione delle fusioni sotto l'obiettivo.
@@ -66,7 +66,7 @@ La prima versione della canonicalizzazione dei predicati, basata sul clustering 
 L'analisi dei false merge per legame di alias e la variante con alias confermati da più report sono state fatte dopo la lettura dei risultati su TEST, e sono dichiarate come esplorative. Le cifre di costo usano listini pubblici e sono indicative.
 
 \paragraph{Ambito.}
-Il corpus contiene 988 report in inglese di tre collezioni pubbliche. Tipi di evento e ruoli degli argomenti, la risoluzione della coreferenza tra unità di evidenza e le relazioni inferite non sono stati valutati.
+Il corpus contiene 988 report di tre collezioni pubbliche, in gran parte in inglese: circa 30 contengono testo in cinese, elaborato dalla pipeline senza un trattamento dedicato e senza una valutazione separata. Tipi di evento e ruoli degli argomenti, la risoluzione della coreferenza tra unità di evidenza e le relazioni inferite non sono stati valutati.
 
 \section{Sviluppi futuri}
 \label{sec:sviluppi_futuri}

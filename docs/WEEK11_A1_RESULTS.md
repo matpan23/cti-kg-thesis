@@ -36,7 +36,8 @@ closed schema to be favoured on Strict; it is not (0.017 vs 0.084). Reported as 
 - **Pairs.** The closed schema finds fewer related pairs (213 vs 287 correct pairs) with higher precision; F1
   difference not significant.
 - **Predicates.** Given a correct pair, the predicate is compatible with the Gold in 52/213 cases (24%) for the
-  closed schema vs 217/287 (76%) for the open one. Two causes, not separable without a human check:
+  closed schema vs 217/287 (76%) for the open one (the frozen Gate 4 explanatory metrics give 216/287 = 75% for
+  the same v6.1 run; the thesis reports 75%). Two causes, not separable without a human check:
   1. *Loss of meaning*: 34 coarse labels flatten the text (alias statements become "related to": 29 of the 161
      incompatible pairs; "is sha256 hash of", "is a vulnerability of" -> "variant of"; "published" -> "uses").
   2. *Evaluation vocabulary*: the frozen map compares labels with the Gold's free-form predicates and does not

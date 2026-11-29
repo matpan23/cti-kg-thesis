@@ -33,8 +33,9 @@ predicates in Q13 (2, fixed in the human sheet), Q16 rubric needing per-actor ev
 | **Q20** path APT28 ↔ APT29 | multi-hop | 5 | 3 | 1 | 1 | 0.75 (one path within a single report) |
 | **All** | | | 107 | 38 | 10 | **0.74** (0.69 with UNSURE as wrong) |
 
-Gate 6: **NOT PASSED** as worded ("answers all 20 correctly"). 16/20 queries return answers, and 13 of these have
-precision ≥ 0.6. Of the 5 multi-hop cross-report queries, 4 return verified cross-report answers (Q16, Q18, Q20 with
+Gate 6: **NOT PASSED** as worded ("answers all 20 correctly"). 18/20 queries return answers (Q08, Q19 empty); of the 15
+hand-graded ones 11 have precision ≥ 0.6, and the other 3 (Q03, Q10, Q12) are correct by construction.
+(Corrected 2026-11-28: the earlier text said "16/20 ... 13 of these".) Of the 5 multi-hop cross-report queries, 4 return verified cross-report answers (Q16, Q18, Q20 with
 precision 0.63–0.75; Q17 none correct) and 1 is empty (Q19).
 
 Error causes (for the thesis):
