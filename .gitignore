@@ -220,3 +220,20 @@ outputs/week4/week4a/week4-v1_2-relation-r1-coordinator/
 
 # Thesis backups made before each revision (kept locally, not versioned)
 thesis/**/*_backup_*
+# LaTeX build outputs (local compile with TeXstudio/MiKTeX)
+thesis/*.aux
+thesis/*.bbl
+thesis/*.blg
+thesis/*.out
+thesis/*.toc
+thesis/*.log
+thesis/*.lof
+thesis/*.lot
+thesis/*.synctex.gz
+thesis/*.fls
+thesis/*.fdb_latexmk
+thesis/pdfa.xmpi
+thesis/main.pdf
+thesis/**/*.aux
+# superseded drafts kept locally (not part of the thesis results)
+src/_superseded_local/

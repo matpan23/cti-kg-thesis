@@ -81,7 +81,7 @@ Configurations for each run are in `configs/` (e.g. `week5_extraction_v6_gold25.
 ## Large artefacts (thesis freeze)
 
 Files that produce thesis numbers but are too large for Git (full-corpus extractions, chunks, entity-resolution data,
-layer-3 CSVs, embeddings) are distributed as `.tar.gz` assets of the GitHub Release `thesis-freeze-2026-12-01`, built by
+layer-3 CSVs, embeddings) are distributed as `.tar.gz` assets of the GitHub Release `thesis-freeze-2026-11-30`, built by
 `src/week12_freeze.py`. `docs/FREEZE_MANIFEST.csv` lists the SHA-256 of every archived file and `docs/FREEZE_SUMMARY.json`
 the SHA-256 of every archive. To restore: download the assets, check their hashes, extract them at the repository root.
 Excluded on purpose (regenerable or duplicated): Batch request files (`week5_extraction_v6_batch.py prepare` rebuilds them)

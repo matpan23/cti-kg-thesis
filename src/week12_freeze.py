@@ -1,4 +1,4 @@
-"""Week 12 — freeze of the thesis artefacts (run once, on Monday 1 Dec, after the last change to outputs/).
+"""Week 12 — freeze of the thesis artefacts (run once, on 30 Nov, after the last change to outputs/).
 
 Git stays the registry for everything small. Large artefacts that produce thesis numbers but cannot live in Git
 (> 50 MB, or folders ignored since week 2) are packed into .tar.gz archives to attach to a GitHub Release; a manifest
@@ -18,7 +18,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TAG = "thesis-freeze-2026-12-01"
+TAG = "thesis-freeze-2026-11-30"
 REL = ROOT / "release" / TAG
 BIG = 50 * 1024 * 1024
 ARCHIVE_ROOTS = {
@@ -31,7 +31,8 @@ ARCHIVE_ROOTS = {
                              "outputs/week11/types/definition_embeddings.npz"],
 }
 EXCLUDE = ["*/checkpoint_results*.jsonl", "outputs/week5/extraction_v6/full/batch/requests_??.jsonl",
-           "outputs/_preview*", "outputs/_preview*/*", "*_backup_20??-??-??.tex", "release/*"]
+           "outputs/_preview*", "outputs/_preview*/*", "*_backup_20??-??-??.tex", "release/*",
+           "outputs/week12/second_annotator/*", "outputs/week12/preview/*"]  # blind package keys stay out until the second annotator has returned
 
 def git(*args):
     env = dict(os.environ, GIT_OPTIONAL_LOCKS="0")

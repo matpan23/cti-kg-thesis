@@ -6,15 +6,17 @@
  "canonical_entities": 114521,
  "kinds": {
   "OTHER": 60725,
-  "IOC_DOMAIN": 20636,
+  "IOC_DOMAIN": 14236,
   "IOC_HASH": 10856,
   "MALWARE": 10526,
+  "FILE_NAME": 6400,
   "IOC_IPV4": 4483,
   "ACTOR": 4406,
   "IOC_URL": 1743,
   "CAMPAIGN": 905,
   "IOC_CVE": 241
  },
+ "domain_retyped_file_name": 6400,
  "multi_report_entities": 9441,
  "name_groups": 77796,
  "identity_edges": {
