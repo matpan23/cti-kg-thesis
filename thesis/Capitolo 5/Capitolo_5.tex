@@ -9,7 +9,7 @@ Questo capitolo descrive come l'architettura del Capitolo~\ref{chap:architettura
 La pipeline è scritta in Python e il grafo è memorizzato in Neo4j Community, eseguito localmente in un container Docker. I modelli linguistici sono raggiunti tramite Azure OpenAI: l'estrazione usa \texttt{gpt-4.1-mini} con temperatura 0 e seed fissato a 42, mentre gli embedding usano \texttt{text-embedding-3-large}. Le chiamate al modello sono vincolate da \emph{Structured Outputs}: lo schema della risposta è definito con Pydantic e il servizio garantisce che l'output sia JSON conforme a quello schema.
 
 \noindent
-Ogni esperimento ha un file di configurazione versionato e un seed. Gli artefatti congelati, come il testo dei report, i chunk e l'output dell'estrazione, sono identificati da un hash SHA-256 registrato insieme ai risultati, e ogni passo successivo verifica gli hash prima di usarli. Codice, configurazioni, annotazioni e metriche sono conservati in un repository Git.
+Ogni esperimento ha un file di configurazione versionato e un seed. Gli artefatti congelati, come il testo dei report, i chunk e l'output dell'estrazione, sono identificati da un hash SHA-256 registrato insieme ai risultati, e ogni passo successivo verifica gli hash prima di usarli. Codice, configurazioni, annotazioni e metriche sono conservati in un repository Git, pubblicato insieme al gold set e ai testi dei report all'indirizzo \url{https://github.com/matpan23/cti-kg-thesis}. Il tag \texttt{thesis-freeze-2026-12-01} identifica la versione da cui sono prodotti tutti i numeri della tesi.
 
 \section{Corpus}
 \label{sec:impl_corpus}
@@ -37,7 +37,7 @@ Ogni chunk conserva gli offset assoluti nel documento e viene verificato come po
 
 \subsection{Rappresentazione dell'input}
 
-Il chunk viene passato al modello come sequenza di \emph{unità di evidenza} numerate (\texttt{U001}, \texttt{U002}, \ldots), che corrispondono alle righe del documento. Il modello non produce mai offset di carattere: indica le unità che contengono una mention e la sua forma superficiale, e il codice calcola gli offset. Questa scelta nasce da una debolezza nota dei modelli generativi, che non garantiscono offset affidabili, ed è ciò che rende verificabile la provenance.
+Il chunk viene passato al modello come sequenza di \emph{unità di evidenza} numerate (\texttt{U001}, \texttt{U002}, \ldots), che corrispondono alle righe del documento. Il modello non produce mai offset di carattere: indica le unità che contengono una menzione e la sua forma superficiale, e il codice calcola gli offset. Questa scelta nasce da una debolezza nota dei modelli generativi, che non garantiscono offset affidabili, ed è ciò che rende verificabile la provenienza.
 
 \subsection{Schema dell'output}
 
@@ -52,7 +52,7 @@ Ogni elemento riporta anche un livello di confidenza.
 
 \subsection{Evoluzione del prompt}
 
-Il prompt è stato sviluppato su un insieme di 20 report di sviluppo, distinti da quelli usati per la valutazione, attraverso versioni successive. Le revisioni hanno affrontato problemi osservati ispezionando manualmente l'output: mention troncate dall'impaginazione dei PDF, frammenti di riga usati come entità, relazioni a lunga distanza nelle tabelle di indicatori e confusione tra relazioni ed eventi. La versione 5.2, usata per il corpus completo, tratta in modo esplicito le mention che attraversano più righe e vieta le relazioni costruite sulla sola co-occorrenza.
+Il prompt è stato sviluppato su un insieme di 20 report di sviluppo, distinti da quelli usati per la valutazione, attraverso versioni successive. Le revisioni hanno affrontato problemi osservati ispezionando manualmente l'output: menzioni troncate dall'impaginazione dei PDF, frammenti di riga usati come entità, relazioni a lunga distanza nelle tabelle di indicatori e confusione tra relazioni ed eventi. La versione 5.2, usata per il corpus completo, tratta in modo esplicito le menzioni che attraversano più righe e vieta le relazioni costruite sulla sola co-occorrenza.
 
 \subsection{Esecuzione sul corpus}
 
@@ -61,18 +61,18 @@ L'estrazione è stata eseguita su tutti i 24.570 chunk con un runner che salva o
 \section{Ancoraggio al testo}
 \label{sec:impl_grounding}
 
-Ogni elemento prodotto dal modello viene ancorato al testo da una procedura deterministica, eseguita offline e senza ulteriori chiamate al modello. Una mention è accettata solo se la sua forma superficiale si trova nella finestra di unità indicata, per corrispondenza esatta oppure a meno di spazi e ritorni a capo e delle legature tipografiche dei PDF. Non è ammessa nessuna correzione ortografica, nessuna corrispondenza approssimata e nessuna ricerca nell'intero chunk. Due tolleranze limitate gestiscono i casi più frequenti: la finestra della mention può essere estesa di un'unità adiacente, e lo span di evidenza di un'asserzione può essere esteso di al massimo due unità per includere entrambi gli estremi. Le corrispondenze ambigue vengono scartate.
+Ogni elemento prodotto dal modello viene ancorato al testo da una procedura deterministica, eseguita offline e senza ulteriori chiamate al modello. Una menzione è accettata solo se la sua forma superficiale si trova nella finestra di unità indicata, per corrispondenza esatta oppure a meno di spazi e ritorni a capo e delle legature tipografiche dei PDF. Non è ammessa nessuna correzione ortografica, nessuna corrispondenza approssimata e nessuna ricerca nell'intero chunk. Due tolleranze limitate gestiscono i casi più frequenti: la finestra della menzione può essere estesa di un'unità adiacente, e lo span di evidenza di un'asserzione può essere esteso di al massimo due unità per includere entrambi gli estremi. Le corrispondenze ambigue vengono scartate.
 
 \noindent
-Su tutto il corpus sono state accettate 256.960 mention di entità, 66.856 eventi, 32.079 relazioni tra entità e 55.771 argomenti di evento. Gli elementi scartati sono 111.314, registrati con il motivo dello scarto. Le relazioni tra entità sono la categoria più colpita: ne sono state scartate 35.429, più di quelle accettate. L'effetto di questo filtro sulla qualità dell'estrazione è discusso nel Capitolo~\ref{chap:risultati}.
+Su tutto il corpus sono state accettate 256.960 menzioni di entità, 66.856 eventi, 32.079 relazioni tra entità e 55.771 argomenti di evento. Gli elementi scartati sono 111.314, registrati con il motivo dello scarto. Le relazioni tra entità sono la categoria più colpita: ne sono state scartate 35.429, più di quelle accettate. L'effetto di questo filtro sulla qualità dell'estrazione è discusso nel Capitolo~\ref{chap:risultati}.
 
 \section{Caricamento dell'evidence graph}
 \label{sec:impl_neo4j}
 
-Il livello 1 è caricato in Neo4j con identificativi deterministici e vincoli di unicità, in modo che il caricamento possa essere ripetuto senza duplicare i nodi. Il grafo contiene 988 report, 24.570 chunk, 368.902 span di evidenza, 256.960 mention di entità, 66.856 mention di evento e 87.850 asserzioni. Il testo di ogni report è ricostruito dai chunk congelati e verificato con il suo hash prima del caricamento.
+Il livello 1 è caricato in Neo4j con identificativi deterministici e vincoli di unicità, in modo che il caricamento possa essere ripetuto senza duplicare i nodi. Il grafo contiene 988 report, 24.570 chunk, 368.902 span di evidenza, 256.960 menzioni di entità, 66.856 menzioni di evento e 87.850 asserzioni. Il testo di ogni report è ricostruito dai chunk congelati e verificato con il suo hash prima del caricamento.
 
 \noindent
-La verifica di provenance controlla che ogni asserzione abbia esattamente un chunk di origine, un soggetto, un oggetto e uno span di evidenza che sia una porzione esatta del chunk. Tutte le 87.850 asserzioni superano il controllo.
+La verifica di provenienza controlla che ogni asserzione abbia esattamente un chunk di origine, un soggetto, un oggetto e uno span di evidenza che sia una porzione esatta del chunk. Tutte le 87.850 asserzioni superano il controllo.
 
 \section{Canonicalizzazione dei predicati}
 \label{sec:impl_canonicalizzazione}
@@ -120,20 +120,20 @@ Il protocollo è definito nella specifica di valutazione v2.1. La specifica fiss
 \section{Correzione dell'estrattore (v6.1)}
 \label{sec:impl_v61}
 
-La valutazione della v5.2 sul gold set ha mostrato due problemi: troppe mention generiche o ripetute e troppe relazioni scartate in fase di ancoraggio (Capitolo~\ref{chap:risultati}). La correzione è stata sviluppata su 18 report esterni al gold set (310 chunk), senza usare report o etichette del gold, ed è composta da tre interventi.
+La valutazione della v5.2 sul gold set ha mostrato due problemi: troppe menzioni generiche o ripetute e troppe relazioni scartate in fase di ancoraggio (Capitolo~\ref{chap:risultati}). La correzione è stata sviluppata su 18 report esterni al gold set (310 chunk), senza usare report o etichette del gold, ed è composta da tre interventi.
 
 \paragraph{Prompt v6.1.}
 Il prompt v5.2 è stato esteso con due politiche esplicite, allineate alle linee guida di annotazione:
 \begin{itemize}
     \item \textbf{entità}: una sequenza di cinque domande stabilisce se un'occorrenza è un'entità. Le domande escludono le parti strutturali del documento (titoli, intestazioni, etichette di tabella), riducono i frammenti allo span minimo completo, accettano i referenti concreti e gli identificatori tecnici, ed escludono le classi generiche (\emph{payload}, \emph{the attackers}). L'eccezione è per settori, organizzazioni o aree geografiche che il testo indica esplicitamente come bersaglio;
-    \item \textbf{relazioni}: nove regole chiedono di estrarre una relazione per ogni coppia di entità collegata esplicitamente nella stessa frase. Le regole fissano anche la direzione semantica al posto dell'ordine delle parole, chiedono di mantenere nel predicato le espressioni di incertezza e di negazione, e vietano relazioni verso concetti generici, relazioni di una mention con se stessa e relazioni basate su intestazioni di tabella.
+    \item \textbf{relazioni}: nove regole chiedono di estrarre una relazione per ogni coppia di entità collegata esplicitamente nella stessa frase. Le regole fissano anche la direzione semantica al posto dell'ordine delle parole, chiedono di mantenere nel predicato le espressioni di incertezza e di negazione, e vietano relazioni verso concetti generici, relazioni di una menzione con se stessa e relazioni basate su intestazioni di tabella.
 \end{itemize}
 
 \paragraph{Separazione delle occorrenze.}
-Il modello tende a citare tutte le righe in cui compare un nome, e l'ancoraggio scarta queste mention perché la finestra non è contigua o la corrispondenza è ambigua. Un passo deterministico, eseguito prima dell'ancoraggio invariato, divide queste mention in un'occorrenza per riga e ricollega le relazioni all'occorrenza che si trova nel loro span di evidenza. Sui report di sviluppo le relazioni accettate passano da 444 a 640.
+Il modello tende a citare tutte le righe in cui compare un nome, e l'ancoraggio scarta queste menzioni perché la finestra non è contigua o la corrispondenza è ambigua. Un passo deterministico, eseguito prima dell'ancoraggio invariato, divide queste menzioni in un'occorrenza per riga e ricollega le relazioni all'occorrenza che si trova nel loro span di evidenza. Sui report di sviluppo le relazioni accettate passano da 444 a 640.
 
 \paragraph{Deduplicazione.}
-All'esportazione vengono rimosse le relazioni di una mention con se stessa e i duplicati creati dalla sovrapposizione di 200 caratteri tra chunk consecutivi.
+All'esportazione vengono rimosse le relazioni di una menzione con se stessa e i duplicati creati dalla sovrapposizione di 200 caratteri tra chunk consecutivi.
 
 \noindent
 La versione corretta è stata congelata ed eseguita una sola volta sul gold set. Lo stesso modello, la stessa temperatura e lo stesso seed della v5.2 rendono il confronto diretto.
@@ -141,7 +141,7 @@ La versione corretta è stata congelata ed eseguita una sola volta sul gold set.
 \paragraph{Riesecuzione sul corpus completo.}
 Per l'entity resolution la v6.1 è stata rieseguita su tutti i 24.570 chunk con la Batch API di Azure OpenAI, che elabora le richieste in modo asincrono a metà prezzo. Il runner congelato non è stato modificato. Uno script costruisce le stesse richieste, con lo stesso prompt, lo stesso schema, la temperatura 0 e il seed 42, le invia a un deployment di tipo \emph{Global Batch} dello stesso modello e della stessa versione, e scrive le risposte nel checkpoint del runner. Il runner riprende dal checkpoint, produce gli stessi file di output e richiama il modello solo per eventuali chunk mancanti. Il deployment accetta al massimo 50 milioni di token in coda, mentre il corpus ne richiede circa 92 milioni di input. Le richieste sono quindi divise in sette file da circa 4.000 chunk, inviati al più due alla volta.
 \noindent
-La riesecuzione ha completato tutti i 24.570 chunk, con circa 88,6 milioni di token in ingresso e 16,5 milioni in uscita. 16 chunk sono stati bloccati dal filtro dei contenuti del servizio e contano come falliti. I chunk senza nessun elemento valido erano 539 prima della separazione delle occorrenze e scendono a 154 dopo l'ancoraggio. Il risultato finale contiene 231.058 mention e 50.513 relazioni tra entità ancorate al testo. L'output è stato congelato con un manifest che registra le impronte dei file e caricato in una seconda istanza di Neo4j, separata da quella della v5.2. Durante il caricamento è emerso che alcuni testi contengono il carattere nullo, che nei file intermedi era stato sostituito con il simbolo visibile U+2400: il caricatore lo riconverte prima di confrontare l'evidenza con il testo del report, senza modificare i file congelati.
+La riesecuzione ha completato tutti i 24.570 chunk, con circa 88,6 milioni di token in ingresso e 16,5 milioni in uscita. 16 chunk sono stati bloccati dal filtro dei contenuti del servizio e contano come falliti. I chunk senza nessun elemento valido erano 539 prima della separazione delle occorrenze e scendono a 154 dopo l'ancoraggio. Il risultato finale contiene 231.058 menzioni e 50.513 relazioni tra entità ancorate al testo. L'output è stato congelato con un manifest che registra le impronte dei file e caricato in una seconda istanza di Neo4j, separata da quella della v5.2. Durante il caricamento è emerso che alcuni testi contengono il carattere nullo, che nei file intermedi era stato sostituito con il simbolo visibile U+2400: il caricatore lo riconverte prima di confrontare l'evidenza con il testo del report, senza modificare i file congelati.
 
 \section{Baseline di estrazione}
 \label{sec:impl_baseline}
@@ -156,18 +156,18 @@ I tipi di relazione della baseline (ad esempio \texttt{HAS\_WEBSITE}) vengono tr
 
 \subsection{Menzioni e ground truth}
 
-L'entity resolution lavora sulle mention del livello 1. Ogni mention porta il report, la data e il fornitore del report, la forma superficiale, quella normalizzata (minuscolo, spazi e punteggiatura uniformati), il tipo semantico libero e il testo di evidenza. Le mention che sono indicatori di compromissione (hash, CVE, IPv4, URL, domini) vengono riconosciute da pattern esatti dopo il \emph{refang} e ricevono un identificatore canonico. Sul grafo v5.2 le mention sono 256.960, di cui 51.506 indicatori; sul grafo v6.1 sono 231.058, di cui 57.152 indicatori.
+L'entity resolution lavora sulle menzioni del livello 1. Ogni menzione porta il report, la data e il fornitore del report, la forma superficiale, quella normalizzata (minuscolo, spazi e punteggiatura uniformati), il tipo semantico libero e il testo di evidenza. Le menzioni che sono indicatori di compromissione (hash, CVE, IPv4, URL, domini) vengono riconosciute da pattern esatti dopo il \emph{refang} e ricevono un identificatore canonico. Sul grafo v5.2 le menzioni sono 256.960, di cui 51.506 indicatori; sul grafo v6.1 sono 231.058, di cui 57.152 indicatori.
 
 \noindent
 La ground truth è costruita in modo deterministico dalle liste pubbliche, che restano solo dal lato della valutazione:
 \begin{itemize}
-    \item una mention è etichettata quando la sua forma normalizzata coincide con un alias non ambiguo di MITRE ATT\&CK~\cite{MITREATTACK} o Malpedia~\cite{Malpedia};
+    \item una menzione è etichettata quando la sua forma normalizzata coincide con un alias non ambiguo di MITRE ATT\&CK~\cite{MITREATTACK} o Malpedia~\cite{Malpedia};
     \item i cluster di riferimento sono divisi tra sviluppo e test in base alla parità dell'hash SHA-256 dell'identificativo del cluster. La divisione è stata fissata prima di qualsiasi output del resolver.
 \end{itemize}
 
 \subsection{Generazione dei candidati}
 
-I nodi della risoluzione sono le coppie (famiglia, nome normalizzato) delle mention di attori, malware e campagne. La famiglia è ricavata solo dal tipo semantico prodotto dal sistema, con regole a parole chiave, e serve unicamente a limitare i confronti. Le coppie candidate vengono da due fonti:
+I nodi della risoluzione sono le coppie (famiglia, nome normalizzato) delle menzioni di attori, malware e campagne. La famiglia è ricavata solo dal tipo semantico prodotto dal sistema, con regole a parole chiave, e serve unicamente a limitare i confronti. Le coppie candidate vengono da due fonti:
 \begin{itemize}
     \item i 20 vicini più prossimi nello spazio degli embedding (\texttt{text-embedding-3-large} su nome e contesti), con similarità coseno almeno 0{,}55;
     \item la similarità di stringa (\emph{token sort ratio} di RapidFuzz~\cite{RapidFuzz}) almeno 80.
@@ -199,7 +199,7 @@ Le decisioni su nomi assenti dalle liste pubbliche sono stimate con un campione 
 Il livello~3 è costruito sopra il livello~1 senza modificarlo, a partire dalle decisioni dell'entity resolution e dalla mappa dei predicati. Uno script produce sei file, poi caricati in Neo4j e verificati con un controllo che confronta i conteggi del database con quelli dei file:
 \begin{itemize}
     \item \textbf{entità canoniche}, una per cluster, con nome rappresentativo, tipo e numero di report;
-    \item \textbf{archi \texttt{RESOLVES\_TO}} da ogni mention alla sua entità canonica;
+    \item \textbf{archi \texttt{RESOLVES\_TO}} da ogni menzione alla sua entità canonica;
     \item \textbf{gruppi di nomi}, che raccolgono le forme superficiali diverse di un'entità;
     \item \textbf{archi di identità} \texttt{SAME\_AS}, \texttt{POSSIBLY\_SAME\_AS} e \texttt{DISTINCT\_FROM}, con lo stadio e il punteggio che li hanno prodotti;
     \item \textbf{relazioni osservate} (\texttt{OBSERVED\_RELATION}), che aggregano le asserzioni con lo stesso soggetto canonico, lo stesso predicato canonico e lo stesso oggetto canonico, e conservano gli identificativi delle asserzioni, dei report e degli editori che le sostengono.
@@ -207,7 +207,7 @@ Il livello~3 è costruito sopra il livello~1 senza modificarlo, a partire dalle 
 Le politiche disponibili sono due: quella del protocollo, che usa le decisioni di FULL\_LLM, e quella conservativa, in cui solo identità di stringa e alias dichiarati nel testo producono \texttt{SAME\_AS} (Capitolo~\ref{chap:er}). Sul grafo v6.1 la politica conservativa produce 114.521 entità canoniche, 9.441 delle quali compaiono in più report, 1.567 archi \texttt{SAME\_AS}, 432 \texttt{POSSIBLY\_SAME\_AS} e 51.338 \texttt{DISTINCT\_FROM}, e 44.466 relazioni osservate, di cui 263 sostenute da più di un report.
 
 \noindent
-Due dettagli di costruzione hanno effetto sulle query. Le date dei report compaiono in due formati (giorno/mese/anno e ISO), e vengono normalizzate in una chiave unica. I nomi di file come \emph{cmd.exe}, che il riconoscimento deterministico degli indicatori classifica come domini, vengono ritipizzati come nomi di file (6.400 entità) in base all'estensione; la modifica non tocca l'entity resolution, perché queste mention erano unite solo per identità esatta. La mappa dei predicati usata nella valutazione (Sezione~\ref{sec:impl_harness}) copre i predicati del gold; per il corpus completo è stata estesa con la stessa regola deterministica (una chiave normalizzata già nota riceve il suo predicato canonico, altrimenti diventa canonica di sé stessa), in un file separato che non modifica quello del gold.
+Due dettagli di costruzione hanno effetto sulle query. Le date dei report compaiono in due formati (giorno/mese/anno e ISO), e vengono normalizzate in una chiave unica. I nomi di file come \emph{cmd.exe}, che il riconoscimento deterministico degli indicatori classifica come domini, vengono ritipizzati come nomi di file (6.400 entità) in base all'estensione; la modifica non tocca l'entity resolution, perché queste menzioni erano unite solo per identità esatta. La mappa dei predicati usata nella valutazione (Sezione~\ref{sec:impl_harness}) copre i predicati del gold; per il corpus completo è stata estesa con la stessa regola deterministica (una chiave normalizzata già nota riceve il suo predicato canonico, altrimenti diventa canonica di sé stessa), in un file separato che non modifica quello del gold.
 
 \section{Livello 4: correlazione, community e query}
 \label{sec:impl_livello4}

@@ -79,7 +79,7 @@ Il framework funziona sia con uno schema target sia senza; nel secondo caso la s
 
 
 \noindent
-La canonicalizzazione dello schema, però, non risolve l'identità delle entità. L'\emph{entity resolution} ha l'obiettivo di determinare quando due o più mention si riferiscono alla stessa entità del mondo reale, ed è un problema distinto dalla normalizzazione lessicale: due stringhe simili possono indicare entità diverse, e due nomi del tutto diversi possono indicare la stessa entità.
+La canonicalizzazione dello schema, però, non risolve l'identità delle entità. L'\emph{entity resolution} ha l'obiettivo di determinare quando due o più menzioni si riferiscono alla stessa entità del mondo reale, ed è un problema distinto dalla normalizzazione lessicale: due stringhe simili possono indicare entità diverse, e due nomi del tutto diversi possono indicare la stessa entità.
 
 
 \noindent
@@ -87,7 +87,7 @@ Nel dominio CTI il fenomeno è evidente per i threat actor. HiP costruisce clust
 
 
 \noindent
-In un Knowledge Graph un errore di entity resolution può assumere due forme principali. Si ha un \emph{under-merge} quando due mention della stessa entità restano separate, e il grafo perde una possibile connessione. Si ha un \emph{over-merge} quando due entità diverse vengono fuse per errore. Nel dominio CTI questo secondo caso può essere particolarmente problematico, perché introduce nel grafo collegamenti che le fonti non supportano.
+In un Knowledge Graph un errore di entity resolution può assumere due forme principali. Si ha un \emph{missed merge} (o \emph{under-merge}) quando due menzioni della stessa entità restano separate, e il grafo perde una possibile connessione. Si ha un \emph{false merge} (o \emph{over-merge}) quando due entità diverse vengono fuse per errore. Nel dominio CTI questo secondo caso può essere particolarmente problematico, perché introduce nel grafo collegamenti che le fonti non supportano.
 
 
 \noindent

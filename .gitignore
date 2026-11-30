@@ -217,3 +217,6 @@ outputs/week4/week4a/week4-v1_2-relation-r1-coordinator/
 
 # Week5 v2.1 - local copies of Gold report texts (rebuilt by src/week5_build_gold25_v2_1.py)
 /outputs/week5/gold25-v2_1/inputs/reports/
+
+# Thesis backups made before each revision (kept locally, not versioned)
+thesis/**/*_backup_*

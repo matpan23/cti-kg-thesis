@@ -102,7 +102,7 @@ La valutazione usa la specifica v2.1 (Sezione~\ref{sec:protocollo_valutazione}).
 Si confrontano quattro configurazioni:
 \begin{itemize}
     \item la pipeline v5.2, cioè il grafo di produzione congelato;
-    \item la pipeline v6.1, con prompt allineato alle linee guida, separazione delle occorrenze prima del grounding e deduplicazione;
+    \item la pipeline v6.1, con prompt allineato alle linee guida, separazione delle occorrenze prima dell'ancoraggio e deduplicazione;
     \item la baseline Neo4j GraphRAG (componente \texttt{LLMEntityRelationExtractor}, schema vuoto, stesso modello e stessa temperatura), con la regola di localizzazione ufficiale (occorrenza unica nel chunk);
     \item la stessa baseline con localizzazione alla prima occorrenza, come variante diagnostica.
 \end{itemize}
@@ -138,7 +138,7 @@ Pipeline v6.1 & 0{,}474 & 0{,}634 & 0{,}227 & 0{,}084 & \textbf{0{,}171} & 0{,}0
 Il Cancello~4 non è superato: la configurazione migliore, la v6.1, raggiunge F1 0{,}171 sul Relation Partial contro una soglia di 0{,}75 (Tabella~\ref{tab:gate4}). Entrambe le pipeline della tesi superano la baseline su tutte le metriche di relazione. La v6.1 migliora la v5.2 su ogni colonna.
 
 \paragraph{La v6.1 corregge la sovra-estrazione.}
-Nella v5.2 le entità avevano precisione inferiore al recall (Exact: P 0{,}305, R 0{,}381; Partial: P 0{,}482, R 0{,}603): il modello estraeva molte mention generiche o ripetute. Nella v6.1 precisione e recall sono allineati (Exact: P 0{,}458, R 0{,}491; Partial: P 0{,}613, R 0{,}657).
+Nella v5.2 le entità avevano precisione inferiore al recall (Exact: P 0{,}305, R 0{,}381; Partial: P 0{,}482, R 0{,}603): il modello estraeva molte menzioni generiche o ripetute. Nella v6.1 precisione e recall sono allineati (Exact: P 0{,}458, R 0{,}491; Partial: P 0{,}613, R 0{,}657).
 
 \paragraph{Il limite principale è l'individuazione delle coppie.}
 Una relazione può essere corretta solo se la coppia di entità è corretta, quindi il Pair Detection fa da tetto al Relation Partial. Per la v6.1 il Pair Detection vale P 0{,}239, R 0{,}215, F1 0{,}227. La Tabella~\ref{tab:predicato} misura la correttezza del predicato sulle sole coppie corrette.
@@ -201,7 +201,7 @@ Tutte le asserzioni caricate nel grafo superano la verifica della Sezione~\ref{s
 I vincoli di provenienza della pipeline richiedono che entrambi gli estremi di una relazione si trovino nello span di evidenza e che la relazione non attraversi più di due unità di evidenza. Nell'esecuzione v6.1 sul gold, delle 1.731 relazioni proposte dal modello:
 \begin{itemize}
     \item 316 (18\%) sono scartate perché un estremo è fuori dallo span di evidenza, cioè la relazione dipende da una coreferenza;
-    \item 303 sono scartate in fase di grounding perché collegano estremi in più di due unità di evidenza.
+    \item 303 sono scartate in fase di ancoraggio perché collegano estremi in più di due unità di evidenza.
 \end{itemize}
 Tra le 1.201 relazioni che arrivano alla valutazione, solo 4 hanno come estremo un'espressione anaforica (\emph{the RYUK group}, \emph{this server}), perché il prompt chiede di usare il nome dell'antecedente. Altre 114 collegano entità del gold che si trovano in unità di evidenza diverse; poiché anche l'universo R1 del gold è limitato a coppie interne a un'unità, queste contano necessariamente come falsi positivi. Le relazioni a distanza e quelle che richiedono coreferenza sono quindi in gran parte fuori dal compito misurato: costano recall in estrazione e precisione in valutazione. La risoluzione della coreferenza tra unità di evidenza è indicata come sviluppo futuro (Capitolo~\ref{chap:conclusioni}).
 
@@ -533,6 +533,8 @@ Il Cancello~6 non è superato nella forma in cui era scritto, che richiedeva ris
 \noindent
 Le risposte attese non erano state scritte a partire dai report prima di interrogare il grafo; per questo la misura è di precisione con evidenza e non di recall. Q08 vuota, per esempio, è coerente con il livello~1, ma non dice se nei report esistano relazioni incerte su Winnti.
 
+\todo[inline,color=yellow!30]{In attesa del secondo annotatore: su un campione cieco di 40 delle righe valutate a mano (seme 42) l'ing.~Formato ripete la valutazione; il $\kappa$ di Cohen con intervallo bootstrap sarà riportato qui.}
+
 \paragraph{Il giudice LLM non sostituisce la valutazione umana.}
 Prima della valutazione umana completa si è provato a usare un giudice LLM~\cite{Zheng2023} con una rubrica per tipo di query, validandolo sulle righe valutate a mano. La regola, fissata prima di vedere i risultati, richiedeva $\kappa \geq 0{,}60$ sulla distinzione corretto/non corretto, con limite inferiore dell'intervallo $\geq 0{,}40$.
 
@@ -554,6 +556,41 @@ Llama-3.3-70B (famiglia diversa) & 131 & 0{,}56 & 0{,}04 & $-$0{,}13--0{,}22 \\
 
 \noindent
 Nessuno dei due giudici supera la soglia (Tabella~\ref{tab:giudici}). La validazione usa tutte le righe valutate a mano, cioè le 155 del Cancello~6 meno le 24 corrette per costruzione. Sul primo campione di 30 righe il giudice della stessa famiglia aveva $\kappa = 0{,}08$; sulle 131 righe sale a 0{,}30, sempre lontano dalla soglia. Il giudice di famiglia diversa va peggio di quello della stessa famiglia. I disaccordi riguardano soprattutto la definizione del compito più che l'evidenza: il giudice considera la variante di un malware la stessa entità del malware (Q02, Q15), accetta come indicatori servizi generici perché compaiono in più report (Q17), e pretende che il verbo dell'evidenza coincida parola per parola con il predicato canonico, senza seguire i passaggi attraverso gli alias (Q18, Q20). Nessun giudice LLM è quindi usato come evidenza nella tesi.
+
+\subsection{Un fatto seguito dal report alla risposta}
+\label{subsec:esempio_provenienza}
+
+La provenienza è uno dei contributi dichiarati, e il controllo automatico della Sezione~\ref{sec:ris_rq1} garantisce che ogni asserzione abbia uno span esatto nel testo. Per mostrare che cosa questo significa per chi usa il grafo, il riquadro segue un fatto reale, \emph{APT28 usa Zebrocy}, dalla frase dei report fino alla riga della Q04, la vista su APT28.
+La Figura~\ref{fig:apt28} mostra il contesto: un frammento reale del livello~3 intorno ad APT28.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{Figure/apt28_frammento.pdf}
+\caption{Frammento del grafo v6.1 (politica conservativa) intorno all'entità canonica APT28: alias, malware, bersagli e un indicatore, con il predicato canonico, il numero di report e gli editori che sostengono ogni arco. I vicini sono una selezione; per gli \emph{alias\_of} i report sono contati in entrambe le direzioni. Il predicato \emph{use in by} è uno di quelli che la canonicalizzazione non ha ricondotto a \emph{uses}.}
+\label{fig:apt28}
+\end{figure}
+
+\begin{center}
+\fbox{\begin{minipage}{0.94\textwidth}
+\small
+\textbf{Report.} Due report di editori diversi. Quointelligence, 22/09/2020, \emph{APT28 Delivers Zebrocy Malware Campaign using NATO Theme as Lure}: ``Zebrocy is a malware used by APT28 (also known as Sofacy)'' (caratteri 1.688--1.769 del testo, chunk~2). 360, 09/01/2019, rapporto annuale in cinese: una frase che dice che APT28 ha continuato a usare il suo malware Zebrocy contro governi, forze armate e diplomazie (caratteri 5.395--5.513, chunk~5). Ogni testo è identificato dal suo hash SHA-256.
+
+\smallskip
+\textbf{Livello 1, evidenza.} Due asserzioni: \texttt{Zebrocy | is used by | APT28} e \texttt{APT28 | uses | Zebrocy}. Ciascuna conserva report, chunk, offset e testo dello span; il caricamento verifica che lo span coincida con il testo a quegli offset.
+
+\smallskip
+\textbf{Livello 2, schema.} Il predicato \emph{is used by} è mappato sul predicato canonico \emph{uses} con direzione invertita, \emph{uses} sullo stesso predicato in direzione diretta: le due asserzioni diventano \texttt{APT28 uses Zebrocy}.
+
+\smallskip
+\textbf{Livello 3, entità canoniche.} Le menzioni \emph{APT28} dei due report risolvono sulla stessa entità canonica (169 menzioni in 45 report; alias \emph{apt28}, \emph{apt-28}, \emph{apt group 28}, \emph{sednit apt}, \emph{russian hackers}), le menzioni di \emph{Zebrocy} su un'altra (16 menzioni in 6 report). Le due asserzioni sono aggregate in una sola \texttt{OBSERVED\_RELATION}, con l'elenco dei due report e dei due identificativi di asserzione: è una delle 263 relazioni sostenute da più di un report.
+
+\smallskip
+\textbf{Query Q04.} La quarta riga della risposta è \emph{Zebrocy, MALWARE, uses, 2 report, 360 e Quointelligence}. Gli identificativi di asserzione riportano a ciascuna frase con editore e data; è da qui che la riga è stata valutata a mano come corretta.
+\end{minipage}}
+\end{center}
+
+\noindent
+Ogni passaggio si può ripercorrere all'indietro, dalla riga alla frase e alla sua posizione nel testo. La stessa traccia mostra anche i limiti del livello~3. La frase di Quointelligence dichiara l'alias \emph{Sofacy}, ma nel grafo \emph{Sofacy} e \emph{Fancy Bear} formano un'altra entità canonica: l'unione con APT28, dichiarata in più report, è stata bloccata da un vincolo \texttt{DISTINCT\_FROM} ereditato dalla regola sui numeri nei nomi (Sezione~\ref{sec:er_impostazione}). La Q04 la mostra infatti nella prima riga come relazione \emph{alias\_of} sostenuta da quattro report, non come la stessa entità. Inoltre l'entità APT28 contiene l'alias generico \emph{russian hackers}: la seconda riga della Q04, \emph{APT28 targets NATO}, conta due report, ma in uno dei due l'evidenza è il titolo di un articolo di Reuters citato in bibliografia. La riga resta sostenuta dall'altro report, ma il conteggio è gonfiato. Senza la provenienza nessuno dei due problemi sarebbe visibile dalla sola risposta.
 
 \subsection{Sintesi della RQ4}
 \label{subsec:sintesi_rq4}
@@ -609,7 +646,7 @@ La regola di decisione fissata in anticipo (differenza aperto $-$ chiuso su Copp
 
 \subsection{A4 -- Modello cloud, modello open-weight e GLiNER}
 
-Il prompt v6.1 congelato è stato eseguito anche con Llama-3.3-70B-Instruct, distribuito in modalità serverless su Azure AI Foundry, sugli stessi 317 chunk del gold. Poiché l'output strutturato non è disponibile per questo modello, lo schema JSON del modello Pydantic è aggiunto al prompt, si richiede la modalità JSON e l'output è validato con la stessa classe, con un solo tentativo di riparazione. Il resto della pipeline (separazione delle occorrenze, grounding, deduplicazione, valutazione) è identico. Le etichette di predicato di Llama assenti dalla mappa sono state aggiunte con la stessa regola deterministica, in un file separato.
+Il prompt v6.1 congelato è stato eseguito anche con Llama-3.3-70B-Instruct, distribuito in modalità serverless su Azure AI Foundry, sugli stessi 317 chunk del gold. Poiché l'output strutturato non è disponibile per questo modello, lo schema JSON del modello Pydantic è aggiunto al prompt, si richiede la modalità JSON e l'output è validato con la stessa classe, con un solo tentativo di riparazione. Il resto della pipeline (separazione delle occorrenze, ancoraggio, deduplicazione, valutazione) è identico. Le etichette di predicato di Llama assenti dalla mappa sono state aggiunte con la stessa regola deterministica, in un file separato.
 
 \begin{table}[ht]
 \centering

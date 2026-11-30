@@ -44,6 +44,8 @@ Le liste di MITRE ATT\&CK e Malpedia riportano le associazioni accettate da alcu
 \paragraph{Valutazioni con un solo annotatore umano.}
 La precisione delle fusioni tra tipi, l'allineamento con STIX e ATT\&CK, il Cancello~6 e il campione dell'entity resolution sono stati valutati da una sola persona, l'autore della tesi, che ha anche sviluppato il sistema, senza un secondo annotatore e quindi senza $\kappa$. I giudici LLM avrebbero potuto sostituire o affiancare la valutazione umana, ma nessuno ha superato la validazione.
 
+\todo[inline,color=yellow!30]{In attesa del secondo annotatore: su un campione cieco di 30 coppie dell'entity resolution e 40 righe del Cancello~6 (seme 42) l'ing.~Formato ripete la valutazione; il $\kappa$ di Cohen con intervallo bootstrap sarà riportato qui.}
+
 \paragraph{Ground truth del recupero.}
 Le domande temporali e globali e la ground truth secondaria della correlazione sono costruite dalla presenza degli alias pubblici nel testo, e favoriscono il recupero basato sui nomi. Le risposte attese delle 20 query del Cancello~6 non erano scritte prima a partire dai report, per cui quella misura è di precisione e non di recall. La generazione e la valutazione delle risposte finali non sono state misurate.
 

@@ -1,0 +1,26 @@
+\chapter*{Glossario}
+\addcontentsline{toc}{chapter}{Glossario}
+
+\noindent
+I termini sono usati sempre con il significato indicato qui. Dove esiste, si usa la forma italiana; nomi di metriche e di errori restano in inglese, come nella letteratura.
+
+\begin{description}[style=nextline, leftmargin=0.6cm, itemsep=2pt, font=\normalfont\bfseries]
+\item[Ancoraggio (\emph{grounding})] Verifica che ogni menzione e ogni relazione estratta corrisponda a uno span esatto del testo del report; ciò che non si ancora viene scartato.
+\item[Asserzione] Ciò che un report afferma su due entità: soggetto, predicato, oggetto, stato (\texttt{ASSERTED}, \texttt{HEDGED}, \texttt{NEGATED}) ed evidenza. È l'unità del livello~1.
+\item[Cancello] Criterio di successo (soglia o regola di decisione) fissato prima di una fase; se non è raggiunto, il risultato è riportato come non superato (Sezione~\ref{sec:protocollo_valutazione}).
+\item[Canonicalizzazione] Riduzione dei predicati e dei tipi liberi a un insieme di forme canoniche (livello~2); non riguarda l'identità delle entità.
+\item[Chunk] Porzione contigua del testo di un report, unità di elaborazione dell'estrazione.
+\item[Cluster collegati] Cluster di riferimento attestati in almeno due report le cui menzioni finiscono tutte nella stessa entità canonica.
+\item[Cross-alias recall] Recall dell'entity resolution sulle sole coppie di menzioni con nomi diversi e di report diversi.
+\item[Entità canonica] Nodo del livello~3 che raggruppa le menzioni ritenute la stessa entità reale.
+\item[Entity resolution] Decisione su quali menzioni, anche con nomi diversi e in report diversi, indicano la stessa entità.
+\item[Evidence graph] Livello~1 del grafo: menzioni e asserzioni con il loro span nel testo, senza fusioni né inferenze.
+\item[False merge / missed merge] Errori dell'entity resolution: due entità diverse unite (\emph{over-merge}) o due menzioni della stessa entità lasciate separate (\emph{under-merge}). Il false-merge rate è la quota di coppie unite che appartengono a cluster di riferimento diversi.
+\item[Gold set] Insieme di 25 report annotati con entità e relazioni da due modelli linguistici di famiglie diverse, con arbitro umano sui disaccordi (Sezione~\ref{sec:gold_set}); è il riferimento per l'estrazione.
+\item[Menzione] Occorrenza di un'entità nel testo, identificata da report e offset.
+\item[Pair Detection] Precisione, recall e F1 nell'individuare le coppie di entità del gold collegate da una relazione, indipendentemente dal predicato (nelle tabelle: \emph{Coppie}). È un tetto per il Relation Partial.
+\item[Provenienza] Collegamento di ogni fatto del grafo alle frasi, ai report, agli editori e alle date da cui deriva.
+\item[Relation Exact, Partial, Strict] Criteri di valutazione delle relazioni (Sezione~\ref{sec:protocollo_valutazione}). Exact: span uguali e predicato uguale dopo normalizzazione, direzione ignorata. Partial: span sovrapposti e predicati equivalenti dopo la canonicalizzazione. Strict: span uguali, direzione corretta e stesso predicato canonico. Il Cancello~4 è misurato sul Relation Partial.
+\item[\texttt{SAME\_AS}, \texttt{POSSIBLY\_SAME\_AS}, \texttt{DISTINCT\_FROM}] Relazioni di identità del livello~3: stessa entità con certezza, stessa entità probabile, entità diverse.
+\item[$\kappa$ di Cohen] Accordo tra due annotatori corretto per l'accordo dovuto al caso; nella tesi la soglia è 0{,}70.
+\end{description}

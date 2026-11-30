@@ -22,7 +22,7 @@ dove ciascun documento $d_i$ contiene informazioni testuali relative a entità, 
 
 
 \noindent
-Da ogni documento il sistema produce un insieme di mention di entità:
+Da ogni documento il sistema produce un insieme di menzioni di entità:
 
 \[
 M_i = \{m_1,m_2,\ldots,m_k\}
@@ -38,11 +38,11 @@ R_i = \{(m_s,p,m_o)\}
 
 
 \noindent
-dove $m_s$ e $m_o$ sono rispettivamente le mention associate al soggetto e all'oggetto, mentre $p$ è il predicato estratto dal testo.
+dove $m_s$ e $m_o$ sono rispettivamente le menzioni associate al soggetto e all'oggetto, mentre $p$ è il predicato estratto dal testo.
 
 
 \noindent
-Poiché l'estrazione avviene senza un vocabolario completo di relazioni definito a priori, predicati semanticamente equivalenti possono comparire in forme diverse; allo stesso modo, mention diverse possono riferirsi alla stessa entità reale. La costruzione del Knowledge Graph richiede quindi due trasformazioni. La prima è la \textbf{canonicalizzazione dello schema}, che associa forme diverse di uno stesso concetto o predicato a una rappresentazione condivisa. La seconda è l'\textbf{entity resolution}, che associa le mention estratte a un insieme di entità canoniche:
+Poiché l'estrazione avviene senza un vocabolario completo di relazioni definito a priori, predicati semanticamente equivalenti possono comparire in forme diverse; allo stesso modo, menzioni diverse possono riferirsi alla stessa entità reale. La costruzione del Knowledge Graph richiede quindi due trasformazioni. La prima è la \textbf{canonicalizzazione dello schema}, che associa forme diverse di uno stesso concetto o predicato a una rappresentazione condivisa. La seconda è l'\textbf{entity resolution}, che associa le menzioni estratte a un insieme di entità canoniche:
 
 \[
 f : M \rightarrow E
@@ -50,27 +50,27 @@ f : M \rightarrow E
 
 
 \noindent
-dove $M$ è l'insieme complessivo delle mention presenti nel corpus ed $E$ l'insieme delle entità canoniche.
+dove $M$ è l'insieme complessivo delle menzioni presenti nel corpus ed $E$ l'insieme delle entità canoniche.
 
 
 \noindent
-La difficoltà principale sta nel determinare correttamente questa funzione quando le mention provengono da report diversi e possono avere denominazioni, contesti e informazioni associate non uniformi. Una fusione troppo conservativa produce \emph{under-merge} e lascia separate mention della stessa entità; una fusione troppo permissiva produce \emph{over-merge} e unifica entità diverse. Nel dominio CTI il secondo errore pesa di più, perché può propagare nel grafo relazioni e attribuzioni che le evidenze originali non supportano.
+La difficoltà principale sta nel determinare correttamente questa funzione quando le menzioni provengono da report diversi e possono avere denominazioni, contesti e informazioni associate non uniformi. Una fusione troppo conservativa produce \emph{missed merge} e lascia separate menzioni della stessa entità; una fusione troppo permissiva produce \emph{false merge} e unifica entità diverse. Nel dominio CTI il secondo errore pesa di più, perché può propagare nel grafo relazioni e attribuzioni che le evidenze originali non supportano.
 
 
 \noindent
-Per questo il sistema tiene l'evidenza estratta dal testo separata dalle successive decisioni di consolidamento e conserva la provenance delle informazioni lungo tutta la pipeline.
+Per questo il sistema tiene l'evidenza estratta dal testo separata dalle successive decisioni di consolidamento e conserva la provenienza delle informazioni lungo tutta la pipeline.
 
 \section{Research Questions}
 \label{sec:rq_metodologia}
 
 La valutazione sperimentale segue le Research Questions introdotte nel Capitolo~\ref{chap:introduzione}, a partire dalla domanda generale:
 \begin{quote}
-\textit{In che misura l'induzione dinamica dello schema e un processo di entity resolution provenance-aware migliorano la qualità, la correlazione cross-report e l'utilità di retrieval di un Knowledge Graph di Cyber Threat Intelligence costruito direttamente da testo non strutturato?}
+\textit{In che misura l'induzione dinamica dello schema e un processo di entity resolution che tiene conto della provenienza migliorano la qualità, la correlazione cross-report e l'utilità di retrieval di un Knowledge Graph di Cyber Threat Intelligence costruito direttamente da testo non strutturato?}
 \end{quote}
 Di seguito ciascuna Research Question viene tradotta in obiettivi sperimentali.
 
 \paragraph{RQ1 -- Estrazione della conoscenza.}
-La prima domanda valuta la capacità del sistema di individuare correttamente entità e relazioni direttamente dai report. L'analisi considera separatamente il riconoscimento delle mention, l'individuazione delle coppie di entità coinvolte in una relazione e la corretta estrazione delle triple.
+La prima domanda valuta la capacità del sistema di individuare correttamente entità e relazioni direttamente dai report. L'analisi considera separatamente il riconoscimento delle menzioni, l'individuazione delle coppie di entità coinvolte in una relazione e la corretta estrazione delle triple.
 
 \paragraph{RQ2 -- Canonicalizzazione dello schema.}
 La seconda domanda valuta se normalizzazione e canonicalizzazione riducano davvero la frammentazione dello schema senza fondere relazioni semanticamente diverse. Oltre al grado di compressione dello schema si considera quindi la correttezza delle fusioni effettuate.
@@ -103,7 +103,7 @@ In questa fase le liste pubbliche di alias servono solo a misurare quanto il pro
     \item il numero di vendor differenti nei quali tali denominazioni compaiono;
     \item la presenza di coppie lessicalmente simili che appartengono invece a entità differenti.
 \end{itemize}
-Quest'ultima categoria viene usata per costruire casi negativi difficili, utili a valutare il rischio di over-merge.
+Quest'ultima categoria viene usata per costruire casi negativi difficili, utili a valutare il rischio di false merge.
 
 Il corpus finale è composto da 988 report, ottenuti unendo tre collezioni: APTnotes~\cite{APTnotes} (258 report), CyberMonitor APT Campaign Collection~\cite{CyberMonitor} (635) e una raccolta di report recenti fornita per la tesi (95). La deduplicazione ha rimosso prima i duplicati esatti e poi 52 near-duplicate confermati manualmente, cioè ripubblicazioni dello stesso report con formattazione diversa. Il testo di ciascun report è ricostruito dal documento originale ed è identificato da un hash SHA-256, così che ogni offset successivo faccia riferimento a una rappresentazione immutabile.
 
@@ -150,11 +150,11 @@ Sono stati ammessi al più due report per vendor e al più 12 per collezione. Un
 Il secondo e il terzo strato usano i conteggi dell'estrazione preliminare, quindi la scelta dei report dipende in parte da una versione precedente del sistema. I conteggi sono serviti solo a scegliere testi con molte o poche relazioni: gli annotatori non hanno mai visto le asserzioni estratte.
 
 \noindent
-Le linee guida di annotazione non impongono tipi di entità o predicati predefiniti. Gli annotatori hanno stabilito se una mention rappresenta un'entità rilevante e se una relazione è espressa nel testo, in modo coerente con la natura schema-free dell'estrazione.
+Le linee guida di annotazione non impongono tipi di entità o predicati predefiniti. Gli annotatori hanno stabilito se una menzione rappresenta un'entità rilevante e se una relazione è espressa nel testo, in modo coerente con la natura schema-free dell'estrazione.
 
 \subsection{Generazione dei candidati}
 
-Per ridurre il carico di annotazione, le mention candidate sono state proposte da GLiNER~\cite{GLiNER}. Essere proposta da GLiNER non bastava perché una mention entrasse nel gold set: ogni candidato è stato valutato in modo indipendente da entrambi gli annotatori, che potevano anche proporre mention assenti dall'insieme iniziale. Le etichette e i punteggi di GLiNER non erano visibili agli annotatori. La versione del modello, le etichette usate e la soglia sono registrate nella configurazione dell'esperimento.
+Per ridurre il carico di annotazione, le menzioni candidate sono state proposte da GLiNER~\cite{GLiNER}. Essere proposta da GLiNER non bastava perché una menzione entrasse nel gold set: ogni candidato è stato valutato in modo indipendente da entrambi gli annotatori, che potevano anche proporre menzioni assenti dall'insieme iniziale. Le etichette e i punteggi di GLiNER non erano visibili agli annotatori. La versione del modello, le etichette usate e la soglia sono registrate nella configurazione dell'esperimento.
 
 \subsection{Annotatori}
 \label{subsec:annotatori}
@@ -172,13 +172,13 @@ Ogni report è stato annotato in una sessione separata e senza memoria delle pre
 Ogni report è passato per le fasi seguenti.
 
 \paragraph{E1 -- Entità.}
-Ogni annotatore ha valutato ciascun candidato con una decisione \texttt{PRESENT} o \texttt{ABSENT} e ha potuto proporre mention valide non presenti tra i candidati.
+Ogni annotatore ha valutato ciascun candidato con una decisione \texttt{PRESENT} o \texttt{ABSENT} e ha potuto proporre menzioni valide non presenti tra i candidati.
 
-\paragraph{E2 -- Mention aggiunte.}
-Le mention proposte dai due annotatori sono state raccolte, rese anonime rispetto alla provenienza e deduplicate solo sullo span esatto. Entrambi gli annotatori hanno poi valutato le nuove mention, senza modificare le decisioni della fase E1.
+\paragraph{E2 -- Menzioni aggiunte.}
+Le menzioni proposte dai due annotatori sono state raccolte, rese anonime rispetto alla provenienza e deduplicate solo sullo span esatto. Entrambi gli annotatori hanno poi valutato le nuove menzioni, senza modificare le decisioni della fase E1.
 
 \paragraph{Accordo sulle entità.}
-L'accordo è stato calcolato sull'universo completo dei candidati, cioè le mention proposte da GLiNER più quelle aggiunte, con il coefficiente $\kappa$ di Cohen~\cite{Cohen1960}. La soglia di affidabilità, fissata prima del pilota, era:
+L'accordo è stato calcolato sull'universo completo dei candidati, cioè le menzioni proposte da GLiNER più quelle aggiunte, con il coefficiente $\kappa$ di Cohen~\cite{Cohen1960}. La soglia di affidabilità, fissata prima del pilota, era:
 
 \[
 \kappa \geq 0{,}70
@@ -193,7 +193,7 @@ Congelato l'inventario delle entità, per ogni coppia di entità nella stessa un
 \subsection{Pilota, linee guida e campagna}
 \label{subsec:pilota_campagna}
 
-Il protocollo è stato provato su un pilota di tre report (G09, G11 e G24), eseguito due volte. La prima esecuzione, con le linee guida v1.1 e istruzioni operative in italiano, ha dato $\kappa = 0{,}108$ sulle entità: A segnava \texttt{PRESENT} circa il 58\% dei candidati, B circa il 94\%. Dei 170 disaccordi, 161 rientravano in quattro famiglie: parti strutturali del documento (titoli, didascalie), concetti generici, span parziali o concorrenti, materiale di riferimento. Le linee guida v1.2, in inglese, hanno introdotto la calibrazione obbligatoria, un test in cinque domande per decidere se una mention è un'entità e regole esplicite per queste famiglie. Con la v1.2 il pilota ha dato $\kappa = 0{,}899$ sulle entità. La prima esecuzione è conservata come diagnostica e non fa parte del gold.
+Il protocollo è stato provato su un pilota di tre report (G09, G11 e G24), eseguito due volte. La prima esecuzione, con le linee guida v1.1 e istruzioni operative in italiano, ha dato $\kappa = 0{,}108$ sulle entità: A segnava \texttt{PRESENT} circa il 58\% dei candidati, B circa il 94\%. Dei 170 disaccordi, 161 rientravano in quattro famiglie: parti strutturali del documento (titoli, didascalie), concetti generici, span parziali o concorrenti, materiale di riferimento. Le linee guida v1.2, in inglese, hanno introdotto la calibrazione obbligatoria, un test in cinque domande per decidere se una menzione è un'entità e regole esplicite per queste famiglie. Con la v1.2 il pilota ha dato $\kappa = 0{,}899$ sulle entità. La prima esecuzione è conservata come diagnostica e non fa parte del gold.
 
 \noindent
 La campagna sui 22 report restanti si è svolta in quattro lotti di cinque o sei report (L1--L4), con le linee guida v1.2 per le entità e R1 v1.2 per le relazioni. Le linee guida non sono state modificate durante la campagna, salvo le precisazioni sulle liste descritte qui sotto. L'accordo è stato calcolato per lotto e in modo cumulativo; i valori sono nella Sezione~\ref{sec:ris_gold}.
@@ -217,19 +217,19 @@ Prima di ogni fase il piano di lavoro fissa un criterio di successo, chiamato \e
 
 \subsection{Valutazione dell'estrazione}
 
-La prima parte della valutazione confronta le mention e le relazioni prodotte dalla pipeline con quelle del gold set. Per le entità si usano due criteri.
+La prima parte della valutazione confronta le menzioni e le relazioni prodotte dalla pipeline con quelle del gold set. Per le entità si usano due criteri.
 
 \paragraph{Exact match.}
 
-Una mention è corretta quando gli offset iniziale e finale coincidono con quelli della mention gold.
+Una menzione è corretta quando gli offset iniziale e finale coincidono con quelli della menzione gold.
 
 \paragraph{Partial match.}
 
-Una mention è parzialmente corretta quando il suo span si sovrappone almeno in parte a quello gold.
+Una menzione è parzialmente corretta quando il suo span si sovrappone almeno in parte a quello gold.
 
 
 \noindent
-L'abbinamento è uno a uno: ciascuna mention gold può essere associata al massimo a una mention predetta. Per entrambi i criteri si calcolano Precision, Recall e F1-score.
+L'abbinamento è uno a uno: ciascuna menzione gold può essere associata al massimo a una menzione predetta. Per entrambi i criteri si calcolano Precision, Recall e F1-score.
 
 \subsection{Valutazione delle relazioni}
 
@@ -253,7 +253,7 @@ Il criterio strict è un adattamento imposto dal gold set di questo lavoro: le e
 
 
 \noindent
-Si misura inoltre a parte la capacità dell'estrattore di individuare la coppia di entità corretta, indipendentemente dal predicato assegnato (\emph{pair detection}). Poiché il criterio partial richiede, oltre al predicato compatibile, che la coppia sia corretta, la pair detection è anche un limite superiore per il partial. Anche le relazioni negate sono trattate separatamente: una predizione positiva che corrisponde a una relazione marcata come \texttt{NEGATED} viene contabilizzata a parte.
+Si misura inoltre a parte la capacità dell'estrattore di individuare la coppia di entità corretta, indipendentemente dal predicato assegnato (\emph{Pair Detection}). Poiché il criterio partial richiede, oltre al predicato compatibile, che la coppia sia corretta, la Pair Detection è anche un limite superiore per il partial. Anche le relazioni negate sono trattate separatamente: una predizione positiva che corrisponde a una relazione marcata come \texttt{NEGATED} viene contabilizzata a parte.
 
 \paragraph{Unità di valutazione e varianti degli annotatori.}
 Per le coppie di entità su cui entrambi gli annotatori hanno indicato una relazione, il gold conserva entrambe le formulazioni (predicato, direzione, evidenza) senza sceglierne una. L'unità di valutazione è quindi la relazione presente tra due entità, con una o più asserzioni alternative: quelle dei due annotatori per le coppie concordi, quella dell'arbitro per le coppie arbitrate. Una predizione è corretta se soddisfa il criterio rispetto ad almeno una delle alternative, e ogni unità conta una sola volta. La regola è stata fissata e versionata prima di calcolare qualsiasi punteggio sulle relazioni; come analisi di sensibilità si riportano anche i risultati ottenuti usando le sole asserzioni dell'annotatore A o del solo B.
@@ -261,7 +261,7 @@ Per le coppie di entità su cui entrambi gli annotatori hanno indicato una relaz
 \paragraph{Soglia di accettazione (Cancello~4).}\label{subsec:valutazione_relazioni_soglia}
 Prima di costruire l'entity resolution sull'output dell'estrazione si richiede un F1 partial sulle relazioni, calcolato sull'intero gold set, di almeno 0{,}75. Se la soglia non è raggiunta, sono ammessi solo interventi sull'estrazione (prompt o chunking), sviluppati su report esterni al gold set e valutati con un'unica esecuzione finale.
 
-\subsection{Provenance}
+\subsection{Provenienza}
 
 Poiché il sistema deve mantenere la tracciabilità verso il testo originale, si verifica che ogni asserzione del grafo sia collegata a uno span di evidenza che è una porzione esatta del testo del report. La misura è l'\emph{unsupported edge rate}, ossia la quota di archi del grafo che non possono essere ricondotti a una specifica evidenza testuale, e deve essere nulla. La precisione e il recall degli span di evidenza rispetto al gold non sono misurati separatamente.
 \section{Valutazione della canonicalizzazione}
@@ -283,7 +283,7 @@ La qualità delle fusioni viene valutata a parte su un campione di coppie di pre
 L'entity resolution è la componente centrale della valutazione. È stata misurata in due modi: su una ground truth automatica, derivata dalle liste pubbliche di alias, per le entità note; su un campione umano di coppie per le decisioni che quelle liste non coprono.
 
 \paragraph{Ground truth dagli alias pubblici.}
-In coerenza con la regola di non contaminazione, le liste di MITRE ATT\&CK Groups~\cite{MITREATTACK} e Malpedia~\cite{Malpedia} non sono mai usate dal resolver e servono solo a costruire il riferimento. Una mention del grafo è etichettata quando la sua forma normalizzata coincide con un alias non ambiguo di un cluster di riferimento; l'etichetta è l'identificativo del cluster. Sul grafo v6.1, su cui si misura il risultato principale, le mention etichettate sono 9.868 in 338 cluster, 124 dei quali attestati in più report con almeno due nomi diversi (sulla v5.2: 4.564 mention in 321 cluster). Il resolver raggruppa tutte le mention del corpus, ma le metriche sono calcolate sulle sole mention etichettate. Il riferimento si ottiene senza annotazione manuale ed è riproducibile.
+In coerenza con la regola di non contaminazione, le liste di MITRE ATT\&CK Groups~\cite{MITREATTACK} e Malpedia~\cite{Malpedia} non sono mai usate dal resolver e servono solo a costruire il riferimento. Una menzione del grafo è etichettata quando la sua forma normalizzata coincide con un alias non ambiguo di un cluster di riferimento; l'etichetta è l'identificativo del cluster. Sul grafo v6.1, su cui si misura il risultato principale, le menzioni etichettate sono 9.868 in 338 cluster, 124 dei quali attestati in più report con almeno due nomi diversi (sulla v5.2: 4.564 menzioni in 321 cluster). Il resolver raggruppa tutte le menzioni del corpus, ma le metriche sono calcolate sulle sole menzioni etichettate. Il riferimento si ottiene senza annotazione manuale ed è riproducibile.
 
 \paragraph{Divisione sviluppo/test.}
 I cluster di riferimento sono stati divisi in DEV e TEST secondo la parità dell'hash SHA-256 del loro identificativo. La divisione non dipende dai dati né dai risultati ed è la stessa per tutte le versioni del grafo. Le soglie della cascata sono state scelte su DEV, come la massima B$^3$ F1 tra quelle con un false-merge rate non superiore a quello della configurazione di partenza; tutte le cifre riportate sono su TEST.
@@ -291,11 +291,11 @@ I cluster di riferimento sono stati divisi in DEV e TEST secondo la parità dell
 \paragraph{Metriche.}
 Sono state usate due metriche standard di coreference e quattro misure legate all'obiettivo della tesi:
 \begin{itemize}
-    \item \textbf{B$^3$}~\cite{Bagga1998}: precision, recall e F1 calcolate per mention e mediate;
+    \item \textbf{B$^3$}~\cite{Bagga1998}: precision, recall e F1 calcolate per ogni menzione e poi mediate;
     \item \textbf{CEAF-e}~\cite{Luo2005}: F1 dopo l'allineamento uno a uno tra cluster predetti e cluster di riferimento;
-    \item \textbf{false-merge rate}: tra le coppie di mention etichettate che il sistema mette nello stesso cluster, la quota che appartiene a cluster di riferimento diversi. Il \textbf{missed-merge rate} è la quota di coppie dello stesso cluster di riferimento che il sistema lascia separate. Le due misure sono riportate anche al variare della soglia;
-    \item \textbf{cross-alias recall}: la recall sulle sole coppie di mention con nomi diversi e provenienti da report diversi. L'exact match ottiene zero per costruzione, quindi questa misura isola la capacità di scoprire gli alias;
-    \item \textbf{cluster collegati}: il numero di cluster di riferimento presenti in almeno due report le cui mention etichettate finiscono tutte nello stesso cluster predetto;
+    \item \textbf{false-merge rate}: tra le coppie di menzioni etichettate che il sistema mette nello stesso cluster, la quota che appartiene a cluster di riferimento diversi. Il \textbf{missed-merge rate} è la quota di coppie dello stesso cluster di riferimento che il sistema lascia separate. Le due misure sono riportate anche al variare della soglia;
+    \item \textbf{cross-alias recall}: la recall sulle sole coppie di menzioni con nomi diversi e provenienti da report diversi. L'exact match ottiene zero per costruzione, quindi questa misura isola la capacità di scoprire gli alias;
+    \item \textbf{cluster collegati}: il numero di cluster di riferimento presenti in almeno due report le cui menzioni etichettate finiscono tutte nello stesso cluster predetto;
     \item \textbf{negativi difficili}: coppie di nomi simili ma appartenenti a cluster diversi, individuate durante l'analisi del corpus; si conta quante vengono unite.
 \end{itemize}
 Il Cancello~5 è misurato su cluster collegati, cross-alias recall e false-merge rate (Capitolo~\ref{chap:er}).
@@ -405,7 +405,7 @@ File intermedi, configurazioni, annotazioni e metriche vengono conservati separa
 I limiti della metodologia sono discussi per esteso nella Sezione~\ref{sec:limiti}. Qui si richiamano quelli che condizionano la lettura dei risultati:
 \begin{itemize}
     \item il gold set copre 25 report ed è annotato da due modelli linguistici con un arbitro umano: il $\kappa$ misura l'accordo tra modelli, nel pilota l'annotatore B era della stessa famiglia dell'estrattore, e non si può escludere che un modello usi conoscenze acquisite durante l'addestramento;
-    \item le mention candidate vengono da GLiNER, che condiziona l'universo delle entità valutate anche se gli annotatori potevano aggiungerne;
+    \item le menzioni candidate vengono da GLiNER, che condiziona l'universo delle entità valutate anche se gli annotatori potevano aggiungerne;
     \item la ground truth dell'entity resolution copre le sole entità presenti nelle liste pubbliche e riflette ciò che i vendor riportano;
     \item diverse valutazioni (campione dell'entity resolution, Cancello~6, tipi di entità, allineamento a STIX e ATT\&CK) sono state fatte da una sola persona, l'autore;
     \item le risposte attese delle 20 query del Cancello~6 non sono state scritte prima di interrogare il grafo: quella misura è una precisione rispetto all'evidenza e non dice nulla sul recall.
