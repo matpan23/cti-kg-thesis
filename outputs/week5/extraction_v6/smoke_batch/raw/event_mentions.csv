@@ -1,0 +1,25 @@
+﻿report_id,chunk_id,local_id,trigger_surface,trigger_text_original,event_type,mention_unit_ids_model,mention_unit_ids_resolved,mention_match_mode,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_gap_count,evidence_text_original,chunk_start_char,chunk_end_char_exclusive,absolute_start_char,absolute_end_char_exclusive,confidence
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,EV1,masquerades,masquerades,Masquerade,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"undiscovered set of activity centers around a Python-compiled binary that masquerades as
+",523,534,523,534,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,EV2,targeting,targeting,Targeting,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"targeting Ukraine with Cobalt Strike, GrimPlant, and GraphSteel. This previously
+",368,377,368,377,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,EV1,drops and executes,drops and executes,malware behavior,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"On launch, the translator application drops and executes four malicious files. These correlate
+",814,832,1680,1698,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,EV1,exploited,exploited,exploitation,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"exploited the infamous Log4Shell vulnerability in VMware Horizon servers. The nature of targeting was
+",449,458,449,458,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,EV2,deployed,deployed,deployment,U018,U018,EXACT_WITHIN_MENTION_WINDOW,U018,U018,CONTIGUOUS,0,"Following exploitation, Deep Panda deployed a backdoor on the infected machines. Following forensic
+",783,791,783,791,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,EV1,spawned,spawned,process creation,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"spawned a new PowerShell process to download and execute a chain of scripts that ended with the
+",65,72,1477,1484,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,EV2,download and execute,download and execute,script download and execution,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"spawned a new PowerShell process to download and execute a chain of scripts that ended with the
+",101,121,1513,1533,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,EV3,downloads,downloads,script download,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"The encoded PowerShell command downloads another PowerShell script from a remote server and
+",321,330,1733,1742,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,EV5,loads,loads,library loading,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"syn.exe is a program that loads its first command-line argument using LoadLibrary, in this case, 1.dll.
+",838,843,2250,2255,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,EV6,copies itself,copies itself,file copy,U025,U025,EXACT_WITHIN_MENTION_WINDOW,U025,U025,CONTIGUOUS,0,"The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+",1111,1124,2523,2536,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,EV7,creates,creates,service creation,U025,U025,EXACT_WITHIN_MENTION_WINDOW,U025,U025,CONTIGUOUS,0,"The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+",1153,1160,2565,2572,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,EV1,copy,copy,file copy,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"differences in commands as well. For example, in the CMD command, some variants first copy cmd.exe
+",482,486,3286,3290,1.0

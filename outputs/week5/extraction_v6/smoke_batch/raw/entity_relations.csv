@@ -1,0 +1,149 @@
+﻿report_id,chunk_id,local_id,subject_entity_local_id,subject_surface,relation_label,object_entity_local_id,object_surface,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_gap_count,evidence_text_original,evidence_chunk_start_char,evidence_chunk_end_char_exclusive,evidence_absolute_start_char,evidence_absolute_end_char_exclusive,confidence
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,R1,E1,UAC-0056,is also known as,E2,SaintBear,U008,U008,CONTIGUOUS,0,"UAC-0056 (SaintBear, UNC2589, TA471) alert, in which the threat actor was observed
+",285,368,285,368,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,R2,E1,UAC-0056,is also known as,E3,UNC2589,U008,U008,CONTIGUOUS,0,"UAC-0056 (SaintBear, UNC2589, TA471) alert, in which the threat actor was observed
+",285,368,285,368,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,R3,E1,UAC-0056,is also known as,E4,TA471,U008,U008,CONTIGUOUS,0,"UAC-0056 (SaintBear, UNC2589, TA471) alert, in which the threat actor was observed
+",285,368,285,368,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,R6,E8,WhisperGate activity,impacts,E9,government agencies in Ukraine,U025,U025,CONTIGUOUS,0,"WhisperGate activity in early January 2022 impacting government agencies in Ukraine.
+",1283,1368,3474,3559,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,R1,E1,Microsoft Word document named 2017 Q4 Work Plan.docx,has hash,E2,292843976600e8ad2130224d70356bfc,U005|U006,U005|U006,CONTIGUOUS,0,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-
+",134,296,134,296,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,R2,E1,Microsoft Word document named 2017 Q4 Work Plan.docx,was created by user,E3,Admin,U005|U007,U005|U007,BOUNDING_SPAN_WITH_GAPS,1,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-
+11 by a user called “Admin’’, and first uploaded to VirusTotal, a website and file scanning 
+",134,389,134,389,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,R4,E4,VirusTotal,was uploaded by user in,E5,South Africa,U007|U008,U007|U008,CONTIGUOUS,0,"11 by a user called “Admin’’, and first uploaded to VirusTotal, a website and file scanning 
+service, on the same day, by a user in South Africa. 
+",296,443,296,443,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,R1,E1,debug.dll,has md5 hash,E2,64b2ac701a0d67da134e13b2efc46900,U015|U017,U015|U017,BOUNDING_SPAN_WITH_GAPS,1,"This debug.dll is a PE32 binary file with the following properties: 
+ 
+md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+",474,590,1483,1599,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,R2,E1,debug.dll,has sha1 hash,E3,1bb516d70591a5a0eb55ee71f9f38597f3640b14,U015|U019,U015|U019,BOUNDING_SPAN_WITH_GAPS,3,"This debug.dll is a PE32 binary file with the following properties: 
+ 
+md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+ 
+sha1 hash: 1bb516d70591a5a0eb55ee71f9f38597f3640b14 
+",474,646,1483,1655,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,R3,E1,debug.dll,has sha256 hash,E4,f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92,U015|U022,U015|U022,BOUNDING_SPAN_WITH_GAPS,6,"This debug.dll is a PE32 binary file with the following properties: 
+ 
+md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+ 
+sha1 hash: 1bb516d70591a5a0eb55ee71f9f38597f3640b14 
+ 
+sha256 hash: 
+f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92 
+",474,729,1483,1738,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,R4,E1,debug.dll,has file size,E5,"531,456 bytes",U015|U024,U015|U024,BOUNDING_SPAN_WITH_GAPS,8,"This debug.dll is a PE32 binary file with the following properties: 
+ 
+md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+ 
+sha1 hash: 1bb516d70591a5a0eb55ee71f9f38597f3640b14 
+ 
+sha256 hash: 
+f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92 
+ 
+size: 531,456 bytes 
+",474,753,1483,1762,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,R5,E1,debug.dll,has internal DLL name,E6,InstallClient.dll,U015|U026,U015|U026,BOUNDING_SPAN_WITH_GAPS,10,"This debug.dll is a PE32 binary file with the following properties: 
+ 
+md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+ 
+sha1 hash: 1bb516d70591a5a0eb55ee71f9f38597f3640b14 
+ 
+sha256 hash: 
+f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92 
+ 
+size: 531,456 bytes 
+ 
+internal DLL name: InstallClient.dll 
+",474,794,1483,1803,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,R6,E1,debug.dll,has compiler,E7,Microsoft,U015|U028,U015|U028,BOUNDING_SPAN_WITH_GAPS,12,"This debug.dll is a PE32 binary file with the following properties: 
+ 
+md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+ 
+sha1 hash: 1bb516d70591a5a0eb55ee71f9f38597f3640b14 
+ 
+sha256 hash: 
+f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92 
+ 
+size: 531,456 bytes 
+ 
+internal DLL name: InstallClient.dll 
+ 
+compiler: Microsoft 
+",474,818,1483,1827,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,R7,E1,debug.dll,has linker,E8,Microsoft Linker(14.0)[DLL32],U015|U030,U015|U030,BOUNDING_SPAN_WITH_GAPS,14,"This debug.dll is a PE32 binary file with the following properties: 
+ 
+md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+ 
+sha1 hash: 1bb516d70591a5a0eb55ee71f9f38597f3640b14 
+ 
+sha256 hash: 
+f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92 
+ 
+size: 531,456 bytes 
+ 
+internal DLL name: InstallClient.dll 
+ 
+compiler: Microsoft 
+ 
+linker: Microsoft Linker(14.0)[DLL32] 
+",474,860,1483,1869,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,R8,E1,debug.dll,has compilation time,E9,2017-07-06 08:50:10,U015|U032,U015|U032,BOUNDING_SPAN_WITH_GAPS,16,"This debug.dll is a PE32 binary file with the following properties: 
+ 
+md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+ 
+sha1 hash: 1bb516d70591a5a0eb55ee71f9f38597f3640b14 
+ 
+sha256 hash: 
+f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92 
+ 
+size: 531,456 bytes 
+ 
+internal DLL name: InstallClient.dll 
+ 
+compiler: Microsoft 
+ 
+linker: Microsoft Linker(14.0)[DLL32] 
+ 
+compilation time: 2017-07-06 08:50:10 
+",474,902,1483,1911,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,R5,E8,Chinese developer,develops,E9,HP-Socket,U043|U044|U045,U043|U044|U045,CONTIGUOUS,0,"ldcsaa@21cn.com. These belong to projects by a Chinese developer, where one of the 
+tools or libraries is named HP-Socket, which is a ‘High Performance TCP/UDP Socket 
+Component’. 
+",1398,1579,7478,7659,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,R1,E6,ikeext.dll,impersonates,E7,IKE and AuthIP IPsec Keying Modules,U019|U020|U021,U019|U020|U021,CONTIGUOUS,0,"ikeext.dll 
+IKE and AuthIP IPsec 
+Keying Modules
+",687,736,8149,8198,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,R2,E8,rasauto.dll,impersonates,E9,Remote Access Auto Connection Manager,U023|U024|U025,U023|U024|U025,CONTIGUOUS,0,"rasauto.dll 
+Remote Access Auto 
+Connection Manager
+",770,822,8232,8284,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,R3,E10,sinet.dll,impersonates,E11,Unknown,U031|U032,U031|U032,CONTIGUOUS,0,"sinet.dll
+Unknown
+",941,959,8403,8421,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,R4,E12,sinet.dll,impersonates,E13,Unknown,U034|U035,U034|U035,CONTIGUOUS,0,"sinet.dll
+Unknown
+",992,1010,8454,8472,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,R5,E14,Sinet.dll,may relate to,E15,SPlayer,U038,U038,CONTIGUOUS,0,"Sinet.dll may relate to SPlayer, a popular video player in China. 
+",1041,1108,8503,8570,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,R6,E8,657603405@qq[.]com,is linked to,E8,657603405@qq[.]com,U030,U030,CONTIGUOUS,0,"appears to jump out, which is linked to several domains: 657603405@qq[.]com. This 
+",1415,1498,10218,10301,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00009,R2,E2,Weblogic727.xxuz[.]com,relates to,E3,2017-07-27 campaign,U010,U010,CONTIGUOUS,0,"Weblogic727.xxuz[.]com (2017-07-27 campaign); and, 
+",371,423,10538,10590,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00009,R3,E4,Weblogic1709.zzux[.]com,relates to,E5,2017-09-17 campaign,U012,U012,CONTIGUOUS,0,"Weblogic1709.zzux[.]com (2017-09-17 campaign). 
+",426,474,10593,10641,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00001,R1,E4,Dell/Secureworks,reported,E3,Elirks,U178|U180,U178|U180,BOUNDING_SPAN_WITH_GAPS,1,"  Dell/Secureworks	  as	  Elirks	",1358,1394,1358,1394,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00002,R1,E1,Dell/Secureworks,reported,E2,Elirks,U013|U015,U013|U015,BOUNDING_SPAN_WITH_GAPS,1,"  Dell/Secureworks	  as	  Elirks	",72,108,1358,1394,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,R1,E3,icap yara plugin,is located in,E4,c_icap_yara,U114|U115|U116|U117|U118,U114|U115|U116|U117|U118,CONTIGUOUS,0,"icap	  yara	  plugin:	  hPps://github.com/fygrave/
+c_icap_yara	",646,713,4527,4594,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,R4,E6,kernel rootkit,signed with,E7,stolen digital certificate,U019,U019,CONTIGUOUS,0,"leads from the backdoor led us to discover a novel kernel rootkit signed with a stolen digital certificate.
+",848,956,848,956,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,R5,E8,syn.exe,loads,E9,1.dll,U022,U022,CONTIGUOUS,0,"syn.exe is a program that loads its first command-line argument using LoadLibrary, in this case, 1.dll.
+",812,916,2224,2328,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,R2,E2,CMD command,copies,E3,cmd.exe,U010,U010,CONTIGUOUS,0,"differences in commands as well. For example, in the CMD command, some variants first copy cmd.exe
+",396,495,3200,3299,1.0

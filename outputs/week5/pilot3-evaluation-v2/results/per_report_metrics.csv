@@ -1,0 +1,4 @@
+﻿report,report_id,gold_relations,pred_relations,pair_tp,pair_precision,pair_recall,pair_f1,exact_tp,exact_precision,exact_recall,exact_f1,partial_tp,partial_precision,partial_recall,partial_f1,strict_tp,strict_precision,strict_recall,strict_f1
+G09,CM:ca7fb7c0312305d20e41bff716082169ff5f5a01,24,2,0,0.0,0.0,0.0,,,,,,,,,,,,
+G11,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,58,15,8,0.533333,0.137931,0.219178,,,,,,,,,,,,
+G24,AN:d3549e1f2aad3cadcae13a201f5291cc3d2eaec6,87,0,0,0.0,0.0,0.0,,,,,,,,,,,,

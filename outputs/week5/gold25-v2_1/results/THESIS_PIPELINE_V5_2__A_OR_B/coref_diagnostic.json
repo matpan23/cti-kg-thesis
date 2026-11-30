@@ -1,0 +1,25 @@
+{
+ "system": "thesis_pipeline_v5_2",
+ "predicted_relations": 872,
+ "anaphoric_endpoint": 4,
+ "anaphoric_share": 0.0046,
+ "anaphoric_among_pair_matches": 2,
+ "pair_matches_total": 146,
+ "examples": [
+  [
+   "the RYUK group",
+   2
+  ],
+  [
+   "The script",
+   2
+  ]
+ ],
+ "endpoint_outside_evidence": 0,
+ "endpoint_outside_evidence_share": 0.0,
+ "endpoint_outside_evidence_among_pair_matches": 0,
+ "pair_precision_inside_vs_outside": {
+  "inside": 0.1674,
+  "outside": 0.0
+ }
+}

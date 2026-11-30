@@ -1,0 +1,19 @@
+﻿report_id,chunk_id,local_id,event_local_id,event_trigger_surface,argument_entity_local_id,argument_surface,role_label,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_gap_count,evidence_text_original,evidence_chunk_start_char,evidence_chunk_end_char_exclusive,evidence_absolute_start_char,evidence_absolute_end_char_exclusive,confidence
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,A1,EV1,masquerades,E9,Python-compiled binary,masquerading software,U010,U010,CONTIGUOUS,0,"undiscovered set of activity centers around a Python-compiled binary that masquerades as
+",449,538,449,538,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,A4,EV2,targeting,E5,Ukraine,target,U009,U009,CONTIGUOUS,0,"targeting Ukraine with Cobalt Strike, GrimPlant, and GraphSteel. This previously
+",368,449,368,449,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,A5,EV2,targeting,E6,Cobalt Strike,target,U009,U009,CONTIGUOUS,0,"targeting Ukraine with Cobalt Strike, GrimPlant, and GraphSteel. This previously
+",368,449,368,449,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,A2,EV1,exploited,E2,Log4Shell vulnerability,object,U015,U015,CONTIGUOUS,0,"exploited the infamous Log4Shell vulnerability in VMware Horizon servers. The nature of targeting was
+",449,551,449,551,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,A1,EV1,spawned,E1,PowerShell process,spawned process,U002,U002,CONTIGUOUS,0,"spawned a new PowerShell process to download and execute a chain of scripts that ended with the
+",65,161,1477,1573,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,A6,EV5,loads,E9,1.dll,loaded library,U022,U022,CONTIGUOUS,0,"syn.exe is a program that loads its first command-line argument using LoadLibrary, in this case, 1.dll.
+",812,916,2224,2328,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,A7,EV6,copies itself,E13,%APPDATA%\newdev.dll,copied file,U025,U025,CONTIGUOUS,0,"The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+",1098,1190,2510,2602,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,A8,EV7,creates,E14,msupdate2,created service,U025,U025,CONTIGUOUS,0,"The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+",1098,1190,2510,2602,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,A1,EV1,copy,E3,cmd.exe,source file,U010,U010,CONTIGUOUS,0,"differences in commands as well. For example, in the CMD command, some variants first copy cmd.exe
+",396,495,3200,3299,1.0

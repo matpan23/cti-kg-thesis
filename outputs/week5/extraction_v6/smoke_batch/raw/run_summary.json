@@ -1,0 +1,62 @@
+{
+  "experiment_id": "week5-schemafree-extraction-v6-1-smoke-batch",
+  "seed": 42,
+  "prompt_version": "week5-schemafree-cti-v6-1-guideline-aligned",
+  "prompt_sha256": "2ed6b30c8c1cc0ab68597807f0b16e70642a9d2fec7af9d72e11d154d91a49f8",
+  "deployment": "cti-gpt41mini-standard",
+  "run_scope": "SMOKE_20_BATCH",
+  "max_chunks_argument": null,
+  "max_workers": 2,
+  "chunks_attempted": 20,
+  "api_calls_completed": 20,
+  "chunk_status_counts": {
+    "VALID_WITH_REJECTIONS": 16,
+    "VALID_EMPTY": 1,
+    "VALID": 3
+  },
+  "usable_chunks": 20,
+  "invalid_or_failed_chunks": 0,
+  "proposed": {
+    "entities": 221,
+    "events": 13,
+    "entity_relations": 84,
+    "event_arguments": 25
+  },
+  "accepted": {
+    "entities": 191,
+    "events": 12,
+    "entity_relations": 30,
+    "event_arguments": 9
+  },
+  "item_rejections": 101,
+  "rejections_by_kind": {
+    "entity": 30,
+    "entity_relation": 54,
+    "event_argument": 16,
+    "event": 1
+  },
+  "mention_match_modes": {
+    "EXACT_WITHIN_MENTION_WINDOW": 189,
+    "WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW": 14
+  },
+  "usage": {
+    "prompt_tokens": 75327,
+    "completion_tokens": 15790,
+    "total_tokens": 91117
+  },
+  "v5_2_changes": {
+    "multiline_mentions_supported": true,
+    "mention_windows_must_be_contiguous": true,
+    "whitespace_only_surface_normalization": true,
+    "line_fragments_discouraged": true,
+    "entity_relation_event_argument_separation_preserved": true,
+    "long_distance_repeated_table_relations_discouraged": true
+  },
+  "grounding_policy": {
+    "fuzzy_matching": false,
+    "lexical_repair": false,
+    "spelling_repair": false,
+    "whitespace_only_normalization_within_model_cited_mention_window": true,
+    "all_offsets_derived_from_immutable_chunk": true
+  }
+}

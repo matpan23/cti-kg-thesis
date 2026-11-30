@@ -1,0 +1,2 @@
+﻿prediction_id,report_id,subject_surface,object_surface,subject_localization,object_localization,error
+AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c::chunk-00005::ENTITY_RELATION::R2,AN:3de01836586fa9b94c0ab55e84ad715b2af4aa3c,APT15,BS2005,LOCALIZED_UNIQUE,AMBIGUOUS_SURFACE_IN_EVIDENCE,ENDPOINT_LOCALIZATION_FAILED

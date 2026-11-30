@@ -1,0 +1,62 @@
+{
+  "experiment_id": "week11-a4-llama33-70b-gold25",
+  "seed": 42,
+  "prompt_version": "week5-schemafree-cti-v6-1-guideline-aligned",
+  "prompt_sha256": "2ed6b30c8c1cc0ab68597807f0b16e70642a9d2fec7af9d72e11d154d91a49f8",
+  "deployment": "Llama-3.3-70B-Instruct",
+  "run_scope": "A4_OPEN_WEIGHT_GOLD25_317",
+  "max_chunks_argument": null,
+  "max_workers": 2,
+  "chunks_attempted": 317,
+  "api_calls_completed": 320,
+  "chunk_status_counts": {
+    "VALID_WITH_REJECTIONS": 300,
+    "VALID": 15,
+    "VALID_EMPTY": 2
+  },
+  "usable_chunks": 317,
+  "invalid_or_failed_chunks": 0,
+  "proposed": {
+    "entities": 4052,
+    "events": 1307,
+    "entity_relations": 2330,
+    "event_arguments": 1930
+  },
+  "accepted": {
+    "entities": 3408,
+    "events": 1073,
+    "entity_relations": 770,
+    "event_arguments": 849
+  },
+  "item_rejections": 3519,
+  "rejections_by_kind": {
+    "entity_relation": 1560,
+    "entity": 644,
+    "event_argument": 1081,
+    "event": 234
+  },
+  "mention_match_modes": {
+    "EXACT_WITHIN_MENTION_WINDOW": 4429,
+    "WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW": 52
+  },
+  "usage": {
+    "prompt_tokens": 1274597,
+    "completion_tokens": 541208,
+    "total_tokens": 1815805
+  },
+  "v5_2_changes": {
+    "multiline_mentions_supported": true,
+    "mention_windows_must_be_contiguous": true,
+    "whitespace_only_surface_normalization": true,
+    "line_fragments_discouraged": true,
+    "entity_relation_event_argument_separation_preserved": true,
+    "long_distance_repeated_table_relations_discouraged": true
+  },
+  "grounding_policy": {
+    "fuzzy_matching": false,
+    "lexical_repair": false,
+    "spelling_repair": false,
+    "whitespace_only_normalization_within_model_cited_mention_window": true,
+    "all_offsets_derived_from_immutable_chunk": true
+  }
+}

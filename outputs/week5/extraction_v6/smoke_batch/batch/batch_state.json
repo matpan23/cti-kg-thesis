@@ -1,0 +1,15 @@
+{
+ "base_url": "https://mpanza13-8786-resource.services.ai.azure.com",
+ "deployment": "gpt41mini-batch",
+ "chunks": 20,
+ "files": [
+  {
+   "name": "requests_00.jsonl",
+   "file_id": "file-fd2fa7cb61fd41d8b5a467a44a87a224",
+   "batch_id": "batch_3eda9bc4-ba32-4ad6-b04d-7d6672789551",
+   "submitted_at": "2026-11-25T10:45:14"
+  }
+ ],
+ "prompt_sha256": "2ed6b30c8c1cc0ab68597807f0b16e70642a9d2fec7af9d72e11d154d91a49f8",
+ "limit": null
+}

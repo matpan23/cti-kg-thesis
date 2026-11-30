@@ -1,0 +1,102 @@
+﻿report_id,chunk_id,item_kind,local_id,reason
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity,E7,mention_unit_ids is not contiguous
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity,E8,mention_unit_ids is not contiguous
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity,E10,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity,E13,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity_relation,R4,relation evidence span does not contain subject entity
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity_relation,R5,relation evidence span does not contain subject entity
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity_relation,R6,object entity 'E7' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity_relation,R7,object entity 'E8' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,entity_relation,R8,object entity 'E10' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,event_argument,A2,argument entity 'E10' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,event_argument,A3,argument evidence span does not contain entity argument
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,event_argument,A6,argument entity 'E7' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,event_argument,A7,argument entity 'E8' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,entity,E3,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,entity,E9,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,entity,E11,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,entity,E12,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,entity_relation,R1,subject entity 'E11' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,entity_relation,R2,subject entity 'E11' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,entity_relation,R3,subject entity 'E11' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,entity_relation,R4,subject entity 'E11' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,event_argument,A1,argument evidence span does not contain entity argument
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,event_argument,A2,argument evidence span does not contain entity argument
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,event_argument,A3,argument evidence span does not contain entity argument
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,event_argument,A4,argument evidence span does not contain entity argument
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,entity,E5,surface/trigger is ambiguous in mention window: exact occurs 2 times
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,entity,E7,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,entity_relation,R1,relation evidence span does not contain subject entity
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,entity_relation,R2,relation evidence span does not contain object entity
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,entity_relation,R3,subject entity 'E5' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,entity_relation,R4,subject entity 'E5' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,entity_relation,R5,subject entity 'E5' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,entity_relation,R7,subject entity 'E5' was not accepted
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,entity,E4,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,entity,E6,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,entity_relation,R1,entity relation evidence_unit_ids is not in document order
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,entity_relation,R2,entity relation evidence_unit_ids is not in document order
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,entity_relation,R3,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,entity_relation,R5,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,entity_relation,R6,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,entity_relation,R7,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,entity_relation,R9,entity relation evidence_unit_ids is not in document order
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,entity_relation,R1,relation evidence span does not contain object entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,entity_relation,R2,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,entity_relation,R3,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,entity_relation,R4,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,entity,E8,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,entity,E9,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,entity,E13,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,entity_relation,R1,object entity 'E8' was not accepted
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,entity,E4,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,entity,E5,surface/trigger is ambiguous in mention window: exact occurs 2 times
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,entity,E7,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,entity_relation,R1,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,entity_relation,R2,object entity 'E4' was not accepted
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,entity_relation,R3,subject entity 'E5' was not accepted
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,entity_relation,R4,subject entity 'E5' was not accepted
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,entity,E4,mention_unit_ids is not contiguous
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,entity_relation,R1,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,entity_relation,R2,object entity 'E4' was not accepted
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,entity_relation,R3,subject entity 'E4' was not accepted
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,entity_relation,R4,object entity 'E4' was not accepted
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,entity_relation,R5,relation evidence span does not contain subject entity
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00009,entity_relation,R1,relation evidence span does not contain object entity
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00002,entity,E4,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00002,entity,E7,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,entity,E3,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,entity,E5,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,entity,E20,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,entity_relation,R1,relation evidence span does not contain object entity
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,entity_relation,R2,relation evidence span does not contain object entity
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,entity,E3,mention_unit_ids is not contiguous
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,entity,E5,surface/trigger is ambiguous in mention window: exact occurs 2 times
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,entity_relation,R1,relation evidence span does not contain subject entity
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,entity_relation,R2,object entity 'E3' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,entity_relation,R3,object entity 'E5' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,entity_relation,R5,relation evidence span does not contain object entity
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,event_argument,A1,argument evidence span does not contain entity argument
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,event_argument,A3,argument evidence span does not contain entity argument
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,event_argument,A4,argument entity 'E5' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,entity,E4,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,entity,E7,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,event,EV4,surface/trigger is ambiguous in mention window: exact occurs 2 times
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,entity_relation,R1,object entity 'E4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,entity_relation,R2,subject entity 'E4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,entity_relation,R3,subject entity 'E4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,entity_relation,R4,subject entity 'E4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,entity_relation,R6,relation evidence span does not contain subject entity
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,entity_relation,R7,relation evidence span does not contain subject entity
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,event_argument,A2,argument entity 'E4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,event_argument,A3,argument entity 'E4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,event_argument,A4,event 'EV4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,event_argument,A5,event 'EV4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,entity,E4,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,entity,E7,surface/trigger not found by exact or whitespace-normalized matching in mention window
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,entity_relation,R1,relation evidence span does not contain subject entity
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,entity_relation,R3,object entity 'E4' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,entity_relation,R4,relation evidence span does not contain object entity
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,entity_relation,R5,relation evidence span does not contain object entity
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,entity_relation,R6,subject entity 'E7' was not accepted
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,event_argument,A2,argument entity 'E4' was not accepted

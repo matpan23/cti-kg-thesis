@@ -1,0 +1,95 @@
+{
+  "version": "week5-evaluation-harness-v2",
+  "scope": "PILOT3",
+  "system_name": "THESIS_PIPELINE",
+  "run_status": "DIAGNOSTIC_ONLY",
+  "predicate_map": null,
+  "counts": {
+    "reports": 3,
+    "gold_entities": 259,
+    "pred_entities": 0,
+    "gold_relations": 169,
+    "pred_relations": 17,
+    "excluded_event_arguments": 57,
+    "relation_endpoint_failures": 1,
+    "entity_offset_failures": 0
+  },
+  "entity_exact": {
+    "status": "ASSESSED",
+    "gold": 259,
+    "predictions": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 259,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "entity_partial": {
+    "status": "ASSESSED",
+    "gold": 259,
+    "predictions": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 259,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "pair_detection": {
+    "status": "ASSESSED",
+    "gold": 169,
+    "predictions": 17,
+    "tp": 8,
+    "fp": 9,
+    "fn": 161,
+    "precision": 0.470588,
+    "recall": 0.047337,
+    "f1": 0.086022
+  },
+  "relation_exact": {
+    "status": "NOT_ASSESSED",
+    "reason": "WEEK4B_V2_PREDICATE_MAP_MISSING",
+    "gold": 169,
+    "predictions": 17,
+    "tp": null,
+    "fp": null,
+    "fn": null,
+    "precision": null,
+    "recall": null,
+    "f1": null
+  },
+  "relation_partial": {
+    "status": "NOT_ASSESSED",
+    "reason": "WEEK4B_V2_PREDICATE_MAP_MISSING",
+    "gold": 169,
+    "predictions": 17,
+    "tp": null,
+    "fp": null,
+    "fn": null,
+    "precision": null,
+    "recall": null,
+    "f1": null
+  },
+  "relation_strict": {
+    "status": "NOT_ASSESSED",
+    "reason": "WEEK4B_V2_PREDICATE_MAP_MISSING",
+    "gold": 169,
+    "predictions": 17,
+    "tp": null,
+    "fp": null,
+    "fn": null,
+    "precision": null,
+    "recall": null,
+    "f1": null
+  },
+  "negation": {
+    "gold_negated": 1,
+    "partial_matches_on_negated": null
+  },
+  "gate4": {
+    "status": "NOT_ASSESSED_PILOT",
+    "threshold": 0.75,
+    "metric": "pooled_relation_partial_f1"
+  }
+}

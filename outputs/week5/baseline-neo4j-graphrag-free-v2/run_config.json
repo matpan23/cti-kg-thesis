@@ -1,0 +1,22 @@
+{
+  "protocol_version": "week5-baselines-v2",
+  "patch_version": "week5-baselines-v2-v1-20261117",
+  "system": "NEO4J_GRAPHRAG_FREE",
+  "schema": "FREE",
+  "perform_entity_resolution": false,
+  "chunk_size_chars": 4000,
+  "chunk_overlap_chars": 200,
+  "run_id": "week5-baseline-neo4j-free-v2",
+  "chat_deployment": "cti-gpt41mini-standard",
+  "embedding": "constant local embedder (chunk vectors unused for extraction/scoring)",
+  "neo4j_database": "neo4j",
+  "reports": 25,
+  "relations_exported": 0,
+  "entities_exported": 0,
+  "localization_failures": 0,
+  "versions": {
+    "neo4j-graphrag": "1.24.0",
+    "neo4j": "6.4.1",
+    "openai": "2.54.0"
+  }
+}

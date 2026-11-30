@@ -1,0 +1,42 @@
+{
+ "tag": "thesis-freeze-2026-11-30",
+ "git_head_before_freeze_commit": "1a2cdf595938b3d0a029824c2e5410b512c78296",
+ "release_assets": {
+  "week2_chunks_and_v5_2_extraction.tar.gz": {
+   "files": 1323,
+   "bytes": 92687658,
+   "sha256": "90831e16f5404abb6f255d2e0c4055dbffe792b8a1ac842309514335fe2f277b"
+  },
+  "week5_v6_1_full_corpus_extraction.tar.gz": {
+   "files": 32,
+   "bytes": 61612261,
+   "sha256": "b37a7413ce770374ec0f7516b3d65ee4a51d7ee96442edfaf0af560f7f7ccf9f"
+  },
+  "week6_entity_resolution.tar.gz": {
+   "files": 52,
+   "bytes": 404502290,
+   "sha256": "1a0122a5c00028925bec8cb71639a7c83208f1df6bdc8e5c15b9f7b9bf94c0f0"
+  },
+  "week9_layer3.tar.gz": {
+   "files": 21,
+   "bytes": 38491939,
+   "sha256": "b7b85208d58d987bcb5345c95f6b110e373156d03a266bf77046113931e4fde5"
+  },
+  "week10_11_embeddings.tar.gz": {
+   "files": 3,
+   "bytes": 60496018,
+   "sha256": "4bd5996da4bcf452efcf798a8c3bb96dc9d244dfc5d9fb80fba19d4aa32963c3"
+  }
+ },
+ "excluded_patterns": [
+  "*/checkpoint_results*.jsonl",
+  "outputs/week5/extraction_v6/full/batch/requests_??.jsonl",
+  "outputs/_preview*",
+  "outputs/_preview*/*",
+  "*_backup_20??-??-??.tex",
+  "release/*",
+  "outputs/week12/second_annotator/*",
+  "outputs/week12/preview/*"
+ ],
+ "how_to_verify": "download the assets, check their sha256 here, extract at the repository root, then check each file against docs/FREEZE_MANIFEST.csv"
+}

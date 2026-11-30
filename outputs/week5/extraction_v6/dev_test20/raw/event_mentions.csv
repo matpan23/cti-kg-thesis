@@ -1,0 +1,516 @@
+﻿report_id,chunk_id,local_id,trigger_surface,trigger_text_original,event_type,mention_unit_ids_model,mention_unit_ids_resolved,mention_match_mode,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_gap_count,evidence_text_original,chunk_start_char,chunk_end_char_exclusive,absolute_start_char,absolute_end_char_exclusive,confidence
+AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00002,EV1,embedded,embedded,malware embedding,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"The malware embedded the well-known HTran packet redirection tool.
+",139,147,1365,1373,1.0
+AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00002,EV2,was signed,was signed,malware signing,U004,U004,EXACT_WITHIN_MENTION_WINDOW,U004,U004,CONTIGUOUS,0,"The malware was signed with digital certificates that were signed by Hangzhou Shunwang Technology Co., Ltd
+",206,216,1432,1442,1.0
+AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00002,EV3,launched,launched,remote shell launch,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"Figure 1 shows a session captured by Red Cloak™ where a BRONZE UNION threat actor launched a remote shell using
+",608,616,1834,1842,1.0
+AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00002,EV4,deployed,deployed,malware deployment,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"campaign, BRONZE UNION likely deployed modified Gh0st RAT malware to multiple systems within a compromised
+",901,909,2127,2135,1.0
+AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00006,EV1,downloads,downloads,malware download,U012|U013,U012|U013,EXACT_WITHIN_MENTION_WINDOW,U012|U013,U012|U013,CONTIGUOUS,0,"WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.116 Safari/537.36"". It downloads a file named
+m.bin using the HTTP GET method and injects this file into a new svchost.exe process without saving the file to disk. After
+",635,644,6350,6359,0.98
+AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1,AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00006,EV2,injects,injects,process injection,U013,U013,EXACT_WITHIN_MENTION_WINDOW,U013,U013,CONTIGUOUS,0,"m.bin using the HTTP GET method and injects this file into a new svchost.exe process without saving the file to disk. After
+",694,701,6409,6416,0.98
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00008,EV1,provides,provides,malware capability,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"This malware provides the attacker remote command and control of the victim system via a multifunctional backdoor capability. It communicates
+",249,257,9023,9031,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00008,EV2,communicates,communicates,network communication,U009|U010,U009|U010,EXACT_WITHIN_MENTION_WINDOW,U009|U010,U009|U010,CONTIGUOUS,0,"This malware provides the attacker remote command and control of the victim system via a multifunctional backdoor capability. It communicates
+via an encrypted tunnel on port 443 with the following IP addresses:
+",365,377,9139,9151,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00009,EV1,is dropped,is dropped,file drop,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"When the malicious document ﬁle is opened, the embedded VBScript (VBE) ﬁle is dropped in the Windows %temp% folder.
+",274,284,10368,10378,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00009,EV2,"drops, installs and executes","drops, installs and executes",script loader actions,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"The dropped VBE ﬁle is a loader script that drops, installs and executes a second layer VBScript payload in the victim's system.
+",379,407,10473,10501,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00009,EV3,creates,creates,folder creation,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"It creates a folder named ""WindowsUpdate_"" in the Window's %temp% directory, If the folder already exists, it will create the folder in the
+",467,474,10561,10568,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00009,EV4,is created,is created,registry key creation,U018,U018,EXACT_WITHIN_MENTION_WINDOW,U018,U018,CONTIGUOUS,0,"A registry key is created that points to the Loader's directory
+",998,1008,11092,11102,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00009,EV5,decodes,decodes,string decoding,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"The loader script decodes the base64 string. This is then saved to a ﬁle named ""AdobeUpdateManagementTool.vbs"" into the
+",1246,1253,11340,11347,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00012,EV1,is created,is created,creation of malicious script,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"A powershell script (ﬁlename: screenshot__.ps1) is created to screenshot victim's desktop.
+",156,166,14090,14100,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00012,EV3,terminating,terminating,process termination,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"The payload is also capable of terminating processes.
+",1031,1042,14965,14976,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00013,EV1,will query,will query,process query,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"Upon execution AdobeUpdateManagementTool.vbs will query the process in the infected system if it is already running, if an existing instance of
+",471,481,15974,15984,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00013,EV2,will quit,will quit,script termination,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"the script is already running, it will quit, otherwise it will proceed.
+",604,613,16107,16116,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00013,EV3,creates,creates,folder creation,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"The malicious script checks if the following folder exists otherwise it creates it:
+",1322,1329,16825,16832,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00014,EV1,will be dropped,will be dropped,File drop event,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"The following ﬁles will be dropped under this Folder, these ﬁles are only created if required by the command sent by the attacker:
+",80,95,16962,16977,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00014,EV2,is executed,is executed,Script execution,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"Every time this script is executed, it requests commands from the Attacker's control server using HTTP GET request.
+",556,567,17438,17449,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00014,EV3,requests,requests,Network request,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"Every time this script is executed, it requests commands from the Attacker's control server using HTTP GET request.
+",572,580,17454,17462,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00016,EV1,is saved,is saved,file save,U005|U006,U005|U006,EXACT_WITHIN_MENTION_WINDOW,U005|U006,U005|U006,CONTIGUOUS,0,"This command receives an accompanying VBScript updater. This script is saved to
+insatller.vbs and then executed, it then uninstalls its old version. The ﬁle is deleted 10
+",207,215,19708,19716,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00016,EV4,is saved,"is
+saved",file save,U010|U011,U010|U011,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U010|U011,U010|U011,CONTIGUOUS,0,"the attacker sends this command with an accompanying Powershell script that is
+saved to ps1__.ps. The script is executed and the result is returned by the script and
+",447,455,19948,19956,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00016,EV5,is executed,is executed,script execution,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"saved to ps1__.ps. The script is executed and the result is returned by the script and
+",480,491,19981,19992,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00016,EV6,is sent,is sent,data exfiltration,U012|U013,U012|U013,EXACT_WITHIN_MENTION_WINDOW,U012|U013,U012|U013,CONTIGUOUS,0,"is saved to a temporary ﬁle in the Windows %temp% folder. The result is sent to the
+control server through HTTP POST tunnel (see exﬁltration detail below). Both ﬁles
+",606,613,20107,20114,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00016,EV7,are deleted,are deleted,file deletion,U014,U014,EXACT_WITHIN_MENTION_WINDOW,U014,U014,CONTIGUOUS,0,"are deleted after the execution.
+",703,714,20204,20215,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00016,EV8,Removes,Removes,service removal,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"Removes the service running this script by running this command ""cmd.exe /c """"sc
+",1003,1010,20504,20511,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00016,EV9,deletes,deletes,file deletion,U024,U024,EXACT_WITHIN_MENTION_WINDOW,U024,U024,CONTIGUOUS,0,"script.). It then deletes this script.
+",1177,1184,20678,20685,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00017,EV1,is executed,is executed,script execution,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U001|U002,U001|U002,CONTIGUOUS,0,"but somewhat an indicator that will be sent to the control
+server each time a script is executed.
+",85,96,20849,20860,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00017,EV2,checks,checks,malware checks registry key,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"The malware checks for the following registry key if the command has the same cmduniq value. If it is the same, it terminates the script,
+",110,116,20874,20880,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00017,EV3,terminates,terminates,script termination,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"The malware checks for the following registry key if the command has the same cmduniq value. If it is the same, it terminates the script,
+",213,223,20977,20987,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00017,EV4,writes,writes,write registry key,U004,U004,EXACT_WITHIN_MENTION_WINDOW,U004|U005,U004|U005,CONTIGUOUS,0,"otherwise it writes the cmdunig value to this registry key:
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\c_last
+",249,255,21013,21019,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00017,EV6,is received,is received,command received,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"Following is the System information sent to the control server when the command ""INFO"" is received from the attacker.
+",450,461,21214,21225,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00020,EV3,are terminated,are terminated,process termination,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"Speciﬁc Kaspersky antivirus processes are terminated:
+",1489,1503,26077,26091,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00021,EV1,checks,checks,malware checks system OS,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"The malware checks the system OS:
+",229,235,26156,26162,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00021,EV2,attempts to exploit,attempts to exploit,exploit vulnerability,U027,U027,EXACT_WITHIN_MENTION_WINDOW,U027,U027,CONTIGUOUS,0,"If found, it attempts to exploit a vulnerability in ""win32k.sys"" identiﬁed as CVE-2013-3660 to escalate the privilege of the malware process.
+",507,526,26434,26453,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00021,EV3,gets,gets,malware gets proxy setting,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"The malware gets the proxy setting from the Internet Explorer registry key:
+",677,681,26604,26608,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00021,EV4,gets,gets,malware gets proxy setting,U031,U031,EXACT_WITHIN_MENTION_WINDOW,U031,U031,CONTIGUOUS,0,"It also gets the proxy setting stored in Mozilla's prefs.js ﬁle.
+",826,830,26753,26757,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00021,EV5,push,push,attacker pushes custom proxy settings,U032,U032,EXACT_WITHIN_MENTION_WINDOW,U032,U032,CONTIGUOUS,0,"The attacker however can push its own custom proxy settings to the malware.
+",908,912,26835,26839,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00021,EV6,enables,enables,malware enables Remote Desktop,U034,U034,EXACT_WITHIN_MENTION_WINDOW,U034,U034,CONTIGUOUS,0,"The malware enables the Remote Desktop by starting the Termservice service. It also sets the service to auto-mode so that the service will start
+",995,1002,26922,26929,1.0
+AN:35f1522128ae21490cc812f5929b961fe0cbdf5c,AN:35f1522128ae21490cc812f5929b961fe0cbdf5c::chunk-00021,EV7,sets,sets,malware sets service to auto-mode,U034,U034,EXACT_WITHIN_MENTION_WINDOW,U034,U034,CONTIGUOUS,0,"The malware enables the Remote Desktop by starting the Termservice service. It also sets the service to auto-mode so that the service will start
+",1067,1071,26994,26998,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00003,EV1,detected,detected,detection,U013,U013,EXACT_WITHIN_MENTION_WINDOW,U013,U013,CONTIGUOUS,0,"Recently, ANTIY Labs detected an APT attack targeting some government agency in China. The Shellcode for 
+",332,340,3148,3156,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00003,EV2,sending,sending,network communication,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"target, it sending a network heartbeat package every 60 seconds, and it also send data information via the Cookie 
+",653,660,3469,3476,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00003,EV4,downloads,downloads,download,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"The core step of APT-TOCS is downloading the script functionalities of Shellcode, which downloads a field of data 
+",1160,1169,3976,3985,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00003,EV5,loading,loading,loading,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"generated by Cobalt Strike (An automatic attack testing platform). After loading the script of Shellcode, the 
+",1375,1382,4191,4198,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00003,EV6,did,did,analysis,U023,U023,EXACT_WITHIN_MENTION_WINDOW,U023,U023,CONTIGUOUS,0,"Analysis Group of ANTIY did a series of correlation analysis, then we found a PE program that maybe act as a 
+",1437,1440,4253,4256,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00004,EV1,did a series of correlation analysis,did a series of correlation analysis,analysis,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"Analysis Group of ANTIY did a series of correlation analysis, then we found a PE program that maybe act as a 
+",68,104,4253,4289,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00004,EV2,used,used,execution,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,APT-TOCS used “powershell.exe” to execute Shellcode scripts to realize remote control on targeted system. ,1346,1350,5531,5535,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00005,EV1,used,used,malware execution,U004,U004,EXACT_WITHIN_MENTION_WINDOW,U004,U004,CONTIGUOUS,0,"APT-TOCS used “powershell.exe” to execute Shellcode scripts to realize remote control on targeted system. The 
+",101,105,5531,5535,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00005,EV2,was firstly uploaded,"was firstly 
+uploaded",file upload,U038|U039,U038|U039,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U038|U039,U038|U039,CONTIGUOUS,0,"script Antiy has acquired, while the encryption data of them differs from each other. This PE sample was firstly 
+uploaded to Virustotal on May 2, 2015: 
+",1227,1248,6657,6678,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00010,EV1,doubted,doubted,state of suspicion,U012|U013,U012|U013,EXACT_WITHIN_MENTION_WINDOW,U012|U013,U012|U013,CONTIGUOUS,0,"We found “Beacon” strings when analyzing “Module 1”. According to existed experience, we doubted that 
+Shellcode is closely related with automatic attack testing platform Cobalt Strike. Therefore, our analysts carried out 
+",434,441,11701,11708,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00010,EV2,carried out comparison analysis,"carried out 
+comparison analysis",analysis event,U013|U014,U013|U014,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U013|U014,U013|U014,CONTIGUOUS,0,"Shellcode is closely related with automatic attack testing platform Cobalt Strike. Therefore, our analysts carried out 
+comparison analysis on Beacon generated by Cobalt Strike, and authenticated the relationships between them. 
+",555,587,11822,11854,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00010,EV3,compared,compared,comparison event,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"We compared module 1 and the payload generated by using Beacon, and found only the following different data: 
+",1036,1044,12303,12311,1.0
+AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf,AN:42917d2bb4535fc6369cdd68bf82b7e7d28ebadf::chunk-00012,EV1,execute,execute,operation execution,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015|U016|U017,U015|U016|U017,CONTIGUOUS,0,"Using Cobalt Strike attack can execute various operations in the targeted systems, such as downloading and 
+uploading files, executing designated programs, injecting keyboard recorder, executing commands via PowerShell, 
+importing PowerShell script, executing commands via CMD, accessing system passwords and so on. 
+",440,447,14157,14164,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00001,EV1,was placed,was placed,malware placement,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"In 2010 Stuxnet malware was placed at a nuclear enrichment facility in Iran that 
+",540,550,540,550,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00001,EV2,was used to erase,was used to erase,malware data erasure,U014,U014,EXACT_WITHIN_MENTION_WINDOW,U014,U014,CONTIGUOUS,0,"damage. In 2012, malware was used to erase the data on 30,000 computers belonging 
+",712,729,712,729,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00001,EV3,were compromised,were compromised,control system compromise,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"In 2014 the control systems of a German steel mill were compromised denying view 
+",996,1012,996,1012,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00001,EV4,targeted,targeted,cyber-attack targeting,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"a sophisticated cyber-attack targeted the communications systems of France’s national 
+",1144,1152,1144,1152,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00006,EV1,were simultaneously attacked,"were 
+simultaneously attacked",Cyberattack,U037|U038,U037|U038,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U037|U038,U037|U038,CONTIGUOUS,0," The scale of the attack was able to cut power in a whole geographic area of Ukraine as three independent electricity distributors were 
+simultaneously attacked. 
+",1013,1042,7309,7338,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00006,EV2,performed a telephone denial-of-service attack,performed a telephone denial-of-service attack,Cyberattack,U041,U041,EXACT_WITHIN_MENTION_WINDOW,U041,U041,CONTIGUOUS,0," Finally, they performed a telephone denial-of-service attack on the call center. Citizens were not able to call their power operator thus 
+",1240,1286,7536,7582,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00007,EV1,performed,performed,cyber attack action,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012|U013|U014|U015,U012|U013|U014|U015,CONTIGUOUS,0,"Finally, they performed a 
+telephone denial-of-service 
+attack on the call center right 
+after the attack occurred.
+",408,417,8069,8078,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00007,EV2,infected,infected,malware infection,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"It infected the network using 
+",513,521,8174,8182,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00007,EV3,used,used,malware usage,U018,U018,EXACT_WITHIN_MENTION_WINDOW,U018,U018,CONTIGUOUS,0,"The attackers used KillDisk to 
+",578,582,8239,8243,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00007,EV4,disabled,disabled,system disruption,U028,U028,EXACT_WITHIN_MENTION_WINDOW,U028,U028,CONTIGUOUS,0,"They disabled backup power, 
+",831,839,8492,8500,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00007,EV5,opened,opened,device manipulation,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"opened grid breakers and 
+",855,861,8516,8522,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00007,EV6,overwrote,overwrote,firmware modification,U030,U030,EXACT_WITHIN_MENTION_WINDOW,U030|U031,U030|U031,CONTIGUOUS,0,"overwrote serial-to-ethernet 
+firmware which is used 
+",881,890,8542,8551,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00009,EV1,was replaced,was replaced,malware replacement,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"different and Black Energy was replaced 
+",96,108,9841,9853,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00009,EV2,contained,contained,email content,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"phishing email contained an invisible 
+",238,247,9983,9992,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00009,EV4,launched,launched,malware deployment,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"launched a “wiper” named “KillDisk” 
+",592,600,10337,10345,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00009,EV5,is able to kill,is able to kill,malware capability,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"malware. It is able to kill processes and 
+",684,699,10429,10444,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00009,EV6,was used,was used,malware usage,U027,U027,EXACT_WITHIN_MENTION_WINDOW,U027,U027,CONTIGUOUS,0,"Disakil was used against the service 
+",1010,1018,10755,10763,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00012,EV1,confirmed,confirmed,Confirmation of cause,U010|U011,U010|U011,EXACT_WITHIN_MENTION_WINDOW,U010|U011,U010|U011,CONTIGUOUS,0,"In the middle of January Ukrenergo 
+confirmed that the source cause of this 
+",404,413,13792,13801,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00012,EV2,indicate,indicate,Preliminary findings indicate,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016|U017|U018|U019|U020|U021|U022|U023|U024,U016|U017|U018|U019|U020|U021|U022|U023|U024,CONTIGUOUS,0,"Reuters: “Preliminary findings indicate that 
+workstations and Supervisory Control and 
+Data Acquisition (SCADA) systems, linked 
+to the 330 kilowatt sub-station ""North"", 
+were influenced by external sources outside 
+normal parameters. [...] The analysis of the 
+impact of symptoms on the initial data of 
+these systems indicates a premeditated and 
+multilevel invasion”
+",615,623,14003,14011,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00012,EV3,are still working,are still working,Ongoing investigation,U025|U026,U025|U026,EXACT_WITHIN_MENTION_WINDOW,U025|U026|U027|U028|U029|U030,U025|U026|U027|U028|U029|U030,CONTIGUOUS,0,"Law enforcement officials and cyber experts 
+are still working to compile a chronology 
+of events, draw up a list of compromised 
+accounts, and determine the penetration 
+point while tracing computers potentially 
+infected with malware in sleep mode.
+",1000,1017,14388,14405,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00012,EV4,shared,shared,Information sharing,U033|U034,U033|U034,EXACT_WITHIN_MENTION_WINDOW,U033|U034|U035,U033|U034|U035,CONTIGUOUS,0,"Indeed Marina Krotofil from Honeywell and 
+Oleskii Yasinskiy from ISSP shared some 
+information confirming the attack without 
+",1366,1372,14754,14760,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00013,EV1,shared,shared,information sharing,U001|U002,U001|U002,EXACT_WITHIN_MENTION_WINDOW,U001|U002,U001|U002,CONTIGUOUS,0,"Indeed Marina Krotofil from Honeywell and 
+Oleskii Yasinskiy from ISSP shared some 
+",71,77,14754,14760,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00013,EV3,infected,infected,target infection,U013,U013,EXACT_WITHIN_MENTION_WINDOW,U013,U013,CONTIGUOUS,0,"impressive. Once the target was infected 
+",512,520,15195,15203,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00013,EV4,deployed,deployed,malware deployment,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"the malware deployed, it retrieved a lot 
+",576,584,15259,15267,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00013,EV5,encrypted,encrypted,data encryption,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"encrypted with Blowfish using a “user-ID”. 
+",767,776,15450,15459,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00013,EV6,exfiltration was performed,exfiltration was performed,data exfiltration,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"The exfiltration was performed through 
+",815,841,15498,15524,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV1,has been hardcoded,has been hardcoded,configuration embedding,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"network. The fact that the local proxy has been hardcoded 
+",279,297,18536,18554,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV2,can conclude,can conclude,conclusion,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"the target. Due to this, we can conclude that it was a 
+",383,395,18640,18652,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV3,deploys,deploys,malware deployment,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"Another interesting thing is the way the malware deploys 
+",572,579,18829,18836,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV4,is executed,is executed,execution,U014,U014,EXACT_WITHIN_MENTION_WINDOW,U014,U014,CONTIGUOUS,0,"when the backdoor is executed on the victim, it stays in 
+",714,725,18971,18982,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV5,starts communicating,starts communicating,communication start,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"RAM and starts communicating with the C&C. At this 
+",762,782,19019,19039,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV6,is exfiltrated and analyzed,is exfiltrated and analyzed,information exfiltration and analysis,U016|U017,U016|U017,EXACT_WITHIN_MENTION_WINDOW,U016|U017,U016|U017,CONTIGUOUS,0,"moment, through the C&C, information related to the victim 
+is exfiltrated and analyzed to find vulnerabilities on the 
+",866,893,19123,19150,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV7,is sent,is sent,exploit delivery,U018,U018,EXACT_WITHIN_MENTION_WINDOW,U018,U018,CONTIGUOUS,0,"targeted system. Once found, the exploit is sent through 
+",967,974,19224,19231,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV8,is deployed,is deployed,backdoor deployment,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0," An initial persistent backdoor (the main) is deployed to 
+",1121,1132,19378,19389,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV9,is installed,is installed,backdoor installation,U023,U023,EXACT_WITHIN_MENTION_WINDOW,U023,U023,CONTIGUOUS,0," A second persistent backdoor (the backup) is installed 
+",1221,1233,19478,19490,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00016,EV10,is used,is used,backdoor execution trigger,U025,U025,EXACT_WITHIN_MENTION_WINDOW,U025,U025,CONTIGUOUS,0,"Each time the Notepad is used the backdoor is also 
+",1311,1318,19568,19575,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV1,reads,reads,software action,U001,U001,EXACT_WITHIN_MENTION_WINDOW,U001,U001,CONTIGUOUS,0,"the IEC101 payload, the DLL reads a configuration file 
+",28,33,20827,20832,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV2,connect to,connect to,network connection,U005,U005,EXACT_WITHIN_MENTION_WINDOW,U005,U005,CONTIGUOUS,0,"is to connect to a specified IP address and send packets 
+",230,240,21029,21039,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV3,send packets,send packets,network communication,U005|U006,U005|U006,EXACT_WITHIN_MENTION_WINDOW,U005|U006,U005|U006,CONTIGUOUS,0,"is to connect to a specified IP address and send packets 
+with the ASDU address to interact with the IOA to switch 
+",268,280,21067,21079,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV4,interact with,interact with,protocol interaction,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"with the ASDU address to interact with the IOA to switch 
+",307,320,21106,21119,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV5,communicate,communicate,network communication,U008|U009,U008|U009,EXACT_WITHIN_MENTION_WINDOW,U008|U009,U008|U009,CONTIGUOUS,0,"payload, the malware is able to communicate on the OT 
+network using the IEC104 protocol and to send orders to 
+",429,440,21228,21239,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV6,send orders,send orders,command transmission,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"network using the IEC104 protocol and to send orders to 
+",493,504,21292,21303,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV7,communicate,communicate,network communication,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"communicate on the IT network to receive orders from 
+",566,577,21365,21376,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV8,receive orders,receive orders,command reception,U011|U012,U011|U012,EXACT_WITHIN_MENTION_WINDOW,U011|U012,U011|U012,CONTIGUOUS,0,"communicate on the IT network to receive orders from 
+the C&C servers located outside of the target.
+",599,613,21398,21412,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV9,implements,implements,software implementation,U013|U014,U013|U014,EXACT_WITHIN_MENTION_WINDOW,U013|U014,U013|U014,CONTIGUOUS,0,"OPC DA PAYLOAD COMPONENT
+This last payload implements a client for the OPC Data 
+",710,720,21509,21519,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV10,enumerates,enumerates,software action,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"Access protocol. Once executed, the payload enumerates 
+",792,802,21591,21601,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV11,is looking for,is looking for,software search,U017|U018,U017|U018,EXACT_WITHIN_MENTION_WINDOW,U017|U018,U017|U018,CONTIGUOUS,0,"payload source code, we can see that it is looking for 
+specific strings in OPC item names (ctlSelOn, ctlOperOn...). 
+",898,912,21697,21711,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00018,EV12,changes,changes,state change,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"OPC items, the payload changes its states.
+",1106,1113,21905,21912,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00020,EV1,encrypts,encrypts,malware encryption,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"The main difference is the fact that it is not a ransomware. Once NotPetya is executed on a platform, it encrypts the whole hard drive but 
+",242,250,23304,23312,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00020,EV2,exfiltrate,exfiltrate,data exfiltration,U004,U004,EXACT_WITHIN_MENTION_WINDOW,U004,U004,CONTIGUOUS,0,"does not exfiltrate or embed a method to decrypt stored data. It means that NotPetya’s authors were not interested in money.
+",286,296,23348,23358,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00020,EV3,embeds,embeds,malware infection method embedding,U005,U005,EXACT_WITHIN_MENTION_WINDOW,U005,U005,CONTIGUOUS,0,"NotPetya embeds an effective infection method using the same exploits that Wannacry uses, targetting Windows SMB. Unlike Wannacry, 
+",411,417,23473,23479,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00020,EV4,tries to exploit,tries to exploit,exploit attempt,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"NotPetya tries to exploit remote machines located on the same local network. But the main point is NotPetya has functionalities to 
+",543,559,23605,23621,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00020,EV5,retrieve and exfiltrate,retrieve and exfiltrate,password retrieval and exfiltration,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"retrieve and exfiltrate passwords and some remote administration functionalities.
+",666,689,23728,23751,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00020,EV6,infected,infected,infection,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"M.E.Doc’s server update and infected an update with NotPetya.
+",1055,1063,24117,24125,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00020,EV7,have also been infected,have also been infected,infection,U011|U012,U011|U012,EXACT_WITHIN_MENTION_WINDOW,U011|U012,U011|U012,CONTIGUOUS,0,"This Ukrainian radio was not an isolated case. In fact, lots of Ukrainian institutions and companies have also been infected and, since 
+NotPetya continued to spread itself through SMB, the infection rate was quite high. Several French companies, like Saint Gobain, have also 
+",1190,1213,24252,24275,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00022,EV1,caused,caused,cause event,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"Sandworm caused this unprecedented 
+",140,146,25768,25774,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00022,EV2,claimed,claimed,claim event,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"Also, the FBI has already claimed that 
+",501,508,26129,26136,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00022,EV3,tried unsuccessfully to hack,tried unsuccessfully to hack,failed hacking attempt,U016|U017,U016|U017,EXACT_WITHIN_MENTION_WINDOW,U016|U017,U016|U017,CONTIGUOUS,0,"Daesh has tried unsuccessfully to hack 
+the national US power grid.
+",525,553,26153,26181,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00022,EV4,targeted,targeted,attack targeting,U019|U020,U019|U020,EXACT_WITHIN_MENTION_WINDOW,U019|U020,U019|U020,CONTIGUOUS,0,"attack was a coordinated effort which 
+targeted several power sub-companies 
+",661,669,26289,26297,1.0
+AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6,AN:821e2036f0c3d06c508ad8c3442ef789d86d5bd6::chunk-00022,EV5,raised doubts,"raised 
+doubts",doubt raising,U035|U036,U035|U036,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U035|U036,U035|U036,CONTIGUOUS,0," A Ukrainian telecoms engineer has raised 
+doubts about the widely reported link 
+",1287,1301,26915,26929,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00006,EV1,download and execute,download and execute,malware execution,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"proceeded to download and execute one of the CloudDuke trojans, ""OneDriveSolution"" or
+",102,122,6504,6524,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00006,EV2,skipping,skipping,process step skipping,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"thereby skipping one step from the process described for the other CloudDuke spear-phishing campaigns.
+",1163,1171,7565,7573,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00011,EV1,published research,published research,publication event,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"Last week, both Symantec and Palo Alto Networks published research on SeaDuke, a newer addition to the
+",94,112,13089,13107,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00011,EV2,written,written,malware development,U004,U004,EXACT_WITHIN_MENTION_WINDOW,U004,U004,CONTIGUOUS,0,"written with a combination of the C and C++ programming languages as well as assembly language,
+",252,259,13247,13254,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00011,EV3,compiled,compiled,compilation event,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"then compiled into Windows executables using py2exe or pyinstaller. However, the Python code itself has
+",458,466,13453,13461,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00011,EV4,suspect,suspect,assessment event,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"been designed to work on both Windows and Linux. We therefore suspect, that the Duke group is also
+",619,626,13614,13621,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00011,EV5,employ malware to target,employ malware to target,targeting event,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"group employ malware to target Linux platforms.
+",767,791,13762,13786,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00017,EV1,use,use,use of cloud services,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"CloudDuke is not the first time we have observed the Duke group use cloud services in general and
+",261,264,19759,19762,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00017,EV2,exfiltrate,exfiltrate,data exfiltration,U013|U014,U013|U014,EXACT_WITHIN_MENTION_WINDOW,U013|U014,U013|U014,CONTIGUOUS,0,"CozyDuke where we mentioned observing CozyDuke sometimes either directly use a OneDrive account to
+exfiltrate stolen data or alternatively CozyDuke downloading Visual Basic scripts that would copy stolen
+",499,509,19997,20007,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00017,EV3,downloading,downloading,downloading Visual Basic scripts,U013|U014,U013|U014,EXACT_WITHIN_MENTION_WINDOW,U013|U014,U013|U014,CONTIGUOUS,0,"CozyDuke where we mentioned observing CozyDuke sometimes either directly use a OneDrive account to
+exfiltrate stolen data or alternatively CozyDuke downloading Visual Basic scripts that would copy stolen
+",548,559,20046,20057,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00017,EV4,copy,copy,copying stolen files,U014,U014,EXACT_WITHIN_MENTION_WINDOW,U014,U014,CONTIGUOUS,0,"exfiltrate stolen data or alternatively CozyDuke downloading Visual Basic scripts that would copy stolen
+",592,596,20090,20094,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00017,EV5,retrieve,retrieve,retrieving files,U015|U016,U015|U016,EXACT_WITHIN_MENTION_WINDOW,U015|U016,U015|U016,CONTIGUOUS,0,"files to a OneDrive account and sometimes even retrieve files containing additional commands from the
+same OneDrive account.
+",651,659,20149,20157,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00017,EV6,relied on,relied on,reliance on communication channels,U017|U018,U017|U018,EXACT_WITHIN_MENTION_WINDOW,U017|U018,U017|U018,CONTIGUOUS,0,"In these previous cases the Duke group has only used OneDrive as a secondary communication channel
+but still relied on more traditional C&C channels for most of their actions. It is therefore interesting to
+",838,847,20336,20345,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00017,EV7,enables,enables,enabling sole reliance on OneDrive,U019|U020|U021,U019|U020|U021,EXACT_WITHIN_MENTION_WINDOW,U019|U020|U021,U019|U020|U021,CONTIGUOUS,0,"note that CloudDuke actually enables the Duke group to rely solely on OneDrive for every step of their
+operation from downloading the actual trojan, passing commands to the trojan and finally exfiltrating
+stolen data.
+",965,972,20463,20470,1.0
+AN:8ee4f88f4734adc592190027018a461471e8204a,AN:8ee4f88f4734adc592190027018a461471e8204a::chunk-00017,EV8,relying solely on,relying solely on,relying solely on 3rd party web services,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"By relying solely on 3rd party web services, such as OneDrive, as their command and control channel, we
+",1157,1174,20655,20672,1.0
+AN:bb8c51c9f8f64d656a65c3f7c3b34f2135f8264c,AN:bb8c51c9f8f64d656a65c3f7c3b34f2135f8264c::chunk-00002,EV1,have been using,"have been
+using",use of DNS hijacking technique,U009|U010,U009|U010,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U009|U010,U009|U010,CONTIGUOUS,0,"Talos now has moderate confidence that the threat actors behind Sea Turtle have been
+using another DNS hijacking technique. This new technique has been used very sparingly,
+",264,279,1538,1553,1.0
+AN:bb8c51c9f8f64d656a65c3f7c3b34f2135f8264c,AN:bb8c51c9f8f64d656a65c3f7c3b34f2135f8264c::chunk-00005,EV1,"performing a ""certificate impersonation"" technique","performing a ""certificate impersonation"" technique",technique execution,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"previously documented tradecraft, by performing a ""certificate impersonation"" technique.
+",600,650,5930,5980,1.0
+AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181,AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181::chunk-00011,EV1,manipulation or attack,manipulation or attack,attack on SIS,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U007|U010,U007|U010,BOUNDING_SPAN_WITH_GAPS,2,"A potential attack on SIS can have multiple implications. Two that immediately come to mind and represent 
+most-likely targets include the following scenarios:
+Attack Scenario #1: Plant Shutdown
+The most likely and operationally easy impact scenario from SIS manipulation or attack is a plant shut­
+",664,686,13030,13052,1.0
+AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181,AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181::chunk-00011,EV2,Create operational uncertainty,Create operational uncertainty,method of achieving operational mission kill,U014,U014,EXACT_WITHIN_MENTION_WINDOW,U014|U015|U016|U017|U018,U014|U015|U016|U017|U018,CONTIGUOUS,0,"1.	 Create operational uncertainty. By altering an SIS where some noticeable effect is produced, even 
+if only recognizing a configuration change or tripping a safety fault where no corresponding phys­
+ical condition is observed, doubt is introduced into operations as to safety system accuracy and 
+reliability. While the problem is investigated and troubleshooting takes place, operations will like­
+ly be significantly reduced if not outright stopped.
+",944,974,13310,13340,1.0
+AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181,AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181::chunk-00011,EV3,Trip safety ‘fail-safes’ to halt operations,Trip safety ‘fail-safes’ to halt operations,method of achieving operational mission kill,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,2.	 Trip safety ‘fail-safes’ to halt operations. ,1399,1442,13765,13808,1.0
+AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181,AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181::chunk-00018,EV1,deploy and execute TRISIS,deploy and execute TRISIS,malware deployment and execution,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"following steps to deploy and execute TRISIS as shown in figure 4 on the next page.
+",127,152,21279,21304,1.0
+AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181,AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181::chunk-00018,EV4,running the TRISIS executable,running the TRISIS executable,malware execution,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"Upon running the TRISIS executable, disguised as 
+",756,785,21908,21937,1.0
+AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181,AN:c9534efcbf1a9c020ba864ee090e0c0b03d32181::chunk-00018,EV6,uploads new ladder logic to SIS,uploads new ladder logic to SIS,logic upload,U030|U031,U030|U031,EXACT_WITHIN_MENTION_WINDOW,U030|U031,U030|U031,CONTIGUOUS,0,"then uploads new ladder logic to SIS
+Figure 4: TRISIS Attack Flow
+",1135,1166,22287,22318,1.0
+CM:6b624d6d80b412a10260344f244ed93e3718e003,CM:6b624d6d80b412a10260344f244ed93e3718e003::chunk-00003,EV2,injects,injects,malware behavior,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"Surtr creates either a new explorer or iexplore process and injects itself into this new process using CreateRemoteThread
+",265,272,2820,2827,1.0
+CM:6b624d6d80b412a10260344f244ed93e3718e003,CM:6b624d6d80b412a10260344f244ed93e3718e003::chunk-00003,EV4,downloads,downloads,malware behavior,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"Surtr connects to a command and control server (C2) and downloads a stage two component to %ALL USERS%/Application
+",1203,1212,3758,3767,1.0
+CM:6b624d6d80b412a10260344f244ed93e3718e003,CM:6b624d6d80b412a10260344f244ed93e3718e003::chunk-00005,EV1,adds,adds,persistence mechanism,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"For persistency, Surtr adds a key to the registry to ensure it runs when the infected computer is restarted. It also stores its C2
+",494,498,5760,5764,1.0
+CM:6b624d6d80b412a10260344f244ed93e3718e003,CM:6b624d6d80b412a10260344f244ed93e3718e003::chunk-00007,EV1,connects to,connects to,network connection,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"7fbdd7cb8b46291e944fcecd5f97d135 – connects to C2 domain www.flyoutside.com, campaign code kmlg-0409tb
+",231,242,7892,7903,1.0
+CM:6b624d6d80b412a10260344f244ed93e3718e003,CM:6b624d6d80b412a10260344f244ed93e3718e003::chunk-00007,EV2,connects to,connects to,network connection,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"58ff38412ebbedb611a3afe4b3dbd8b0 – connects to C2 IP 112.121.182.149 (similar to above), campaign code lly-0311
+",334,345,7995,8006,1.0
+CM:6b624d6d80b412a10260344f244ed93e3718e003,CM:6b624d6d80b412a10260344f244ed93e3718e003::chunk-00007,EV3,connects to,connects to,network connection,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"81bc8974967e1c911b107a9a91e3178b – connects to C2 domain www.paulfrank166.2waky.com (192.198.85.102), campaign code 0201-
+",446,457,8107,8118,1.0
+CM:6b624d6d80b412a10260344f244ed93e3718e003,CM:6b624d6d80b412a10260344f244ed93e3718e003::chunk-00007,EV4,connects to,connects to,network connection,U014,U014,EXACT_WITHIN_MENTION_WINDOW,U014,U014,CONTIGUOUS,0,"44758b9a7a6cafd1b8d1bd4c773a2577 – connects to C2 domain www.flyoutside.com (same as the first sample found on ThreatExpert),
+",573,584,8234,8245,1.0
+CM:6b624d6d80b412a10260344f244ed93e3718e003,CM:6b624d6d80b412a10260344f244ed93e3718e003::chunk-00007,EV5,connects to,connects to,network connection,U018,U018,EXACT_WITHIN_MENTION_WINDOW,U018,U018,CONTIGUOUS,0,"A second GmRemote sample was found via the web, called Trojan/Subxe.89E1 by Anchiva. This sample connects to
+",995,1006,8656,8667,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00002,EV1,leverages,leverages,tool usage,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"In one infection chain, the actor leverages the DynamixWrapperX tool to enable
+",375,384,1385,1394,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00002,EV3,sent,sent,sample sent,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"One of the samples is sent to users in the Ministry of Foreign Affairs of Uzbekistan. The
+",971,975,1981,1985,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00006,EV1,runs,runs,execution,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"file with a double extension. When a victim opens the shortcut file, it runs a command to
+",357,361,6752,6756,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00006,EV2,drops,drops,file drop,U007|U008,U007|U008,EXACT_WITHIN_MENTION_WINDOW,U007|U008,U007|U008,CONTIGUOUS,0,"drop and execute an embedded JavaScript file. The JavaScript eventually drops a
+decoy, an encrypted SugarGh0st payload, DLL loader and batch script. Then, the
+",447,452,6842,6847,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00006,EV3,executes,executes,execution,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"JavaScript executes the batch script to run the dropped DLL loader by sideloading it with
+",691,699,7086,7094,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00006,EV5,decrypt the encrypted SugarGh0st payload in memory and run it reflectively,"decrypt the encrypted SugarGh0st payload in
+memory and run it reflectively",decryption and reflective execution,U017|U018,U017|U018,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U017|U018,U017|U018,CONTIGUOUS,0,"a copied rundll32. The DLL loader will decrypt the encrypted SugarGh0st payload in
+memory and run it reflectively. 
+",809,883,7204,7278,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00007,EV1,drops,drops,drop action,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"drops the JavaScript into the %temp% location. After that, the dropped JavaScript is
+",44,49,7681,7686,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00007,EV3,decodes and drops,decodes and drops,decode and drop,U014|U015,U014|U015,EXACT_WITHIN_MENTION_WINDOW,U014|U015,U014|U015,CONTIGUOUS,0,"data of the other components of the attack. The JavaScript decodes and drops the
+embedded files into the %TEMP% folder, including a batch script, a customized DLL
+",532,549,8169,8186,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00007,EV4,opens,opens,open decoy document,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"loader, an encrypted SugarGh0st payload, and a decoy document. It first opens the
+",708,713,8345,8350,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00007,EV5,copies,copies,copy action,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"decoy document to masquerade as legitimate action, then copies the legitimate rundll32
+",774,780,8411,8417,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00007,EV6,executes,executes,execute batch script loader,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"executes the batch script loader from the %TEMP% location and runs the customized
+",887,895,8524,8532,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00007,EV7,deleted itself,deleted itself,self deletion,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"DLL loader. The JavaScript deleted itself from the file system afterward. 
+",996,1010,8633,8647,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00010,EV1,uses,uses,software usage,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"encrypted SugarGh0st. The JavaScript uses the legitimate DLL to enable running the
+",89,93,10395,10399,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00010,EV2,running,running,execution,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"embedded shellcode for running the SugarGh0st payload. 
+",158,165,10464,10471,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00010,EV3,drops,drops,file drop,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"When the JavaScript is executed, it drops an encrypted SugarGh0st, a DLL called
+",622,627,10928,10933,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00010,EV4,opens,opens,file open,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"“libeay32.dll” and the decoy document. The JavaScript opens the decoy document and
+",720,725,11026,11031,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00010,EV5,copies,copies,file copy,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"copies Wscript.exe to the %TEMP% folder as dllhost.exe. It runs the dropped JavaScript
+",749,755,11055,11061,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00010,EV6,runs,runs,execution,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"copies Wscript.exe to the %TEMP% folder as dllhost.exe. It runs the dropped JavaScript
+",808,812,11114,11118,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00010,EV9,developed,developed,software development,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"“dynwrapx.dll”) developed by Yuri Popov. This tool is an ActiveX component that enables
+",1264,1273,11570,11579,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00011,EV1,creates a mutex,creates a mutex,creation,U027,U027,EXACT_WITHIN_MENTION_WINDOW,U027,U027,CONTIGUOUS,0,"compiled on Aug. 23, 2023. During its initial execution, SugarGh0st creates a mutex on
+",1440,1455,13020,13035,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00011,EV3,creates a folder,creates a folder,creation,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"the keylogging function. The keylogger module creates a folder “WinRAR'' in the location
+",1591,1607,13171,13187,1.0
+CM:746840e505e79254363b985feb4398670af1a6dd,CM:746840e505e79254363b985feb4398670af1a6dd::chunk-00011,EV4,writes the keylogger file,writes the keylogger file,file write,U030,U030,EXACT_WITHIN_MENTION_WINDOW,U030,U030,CONTIGUOUS,0,"%Program Files% and writes the keylogger file “WinLog.txt.” 
+",1654,1679,13234,13259,1.0
+CM:865a943119a51537413db6f558af76559237a1ee,CM:865a943119a51537413db6f558af76559237a1ee::chunk-00016,EV1,writes,writes,file creation,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"First, the malware writes a batch file and an executable called ""DiscordSendWebhook""
+",1063,1069,20710,20716,0.95
+CM:865a943119a51537413db6f558af76559237a1ee,CM:865a943119a51537413db6f558af76559237a1ee::chunk-00016,EV2,executes,executes,file execution,U024,U024,EXACT_WITHIN_MENTION_WINDOW,U024|U026,U024|U026,BOUNDING_SPAN_WITH_GAPS,1,"Next, the malware executes the batch file, and writes the output of the various commands
+into text-based log files. It then sends the contents of the log files to the attacker using
+""DiscordSendWebhook.exe"" which was previously created and executed.
+",1250,1258,20897,20905,0.95
+CM:865a943119a51537413db6f558af76559237a1ee,CM:865a943119a51537413db6f558af76559237a1ee::chunk-00018,EV1,hijack,hijack,account hijacking,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"One of the most effective ways to remain anonymous while abusing Discord is to hijack
+",1118,1124,23352,23358,1.0
+CM:865a943119a51537413db6f558af76559237a1ee,CM:865a943119a51537413db6f558af76559237a1ee::chunk-00019,EV2,stolen,stolen,state,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"impersonation by way of a stolen access token. This has led to a large amount of Discord
+",174,180,23742,23748,1.0
+CM:865a943119a51537413db6f558af76559237a1ee,CM:865a943119a51537413db6f558af76559237a1ee::chunk-00019,EV3,impersonate,impersonate,malicious action,U023,U023,EXACT_WITHIN_MENTION_WINDOW,U023,U023,CONTIGUOUS,0,"Once a token has been stolen, the attacker now has the ability to impersonate its owner.
+",1489,1500,25057,25068,1.0
+CM:865a943119a51537413db6f558af76559237a1ee,CM:865a943119a51537413db6f558af76559237a1ee::chunk-00020,EV1,have been observed implementing,have been observed implementing,malware behavior observation,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"stealers like Masslogger have been observed implementing Discord token-stealing.
+",48,79,24935,24966,1.0
+CM:865a943119a51537413db6f558af76559237a1ee,CM:865a943119a51537413db6f558af76559237a1ee::chunk-00020,EV2,has been stolen,has been stolen,credential theft,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"Once a token has been stolen, the attacker now has the ability to impersonate its owner.
+",117,132,25004,25019,1.0
+CM:865a943119a51537413db6f558af76559237a1ee,CM:865a943119a51537413db6f558af76559237a1ee::chunk-00020,EV3,has the ability to impersonate,has the ability to impersonate,impersonation capability,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"Once a token has been stolen, the attacker now has the ability to impersonate its owner.
+",151,181,25038,25068,1.0
+CM:8e156a0a92cb4ed04111ced57054bf79b491cea1,CM:8e156a0a92cb4ed04111ced57054bf79b491cea1::chunk-00003,EV1,is executed,is executed,file execution,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"scriptlet file (googleofficechk.sct) is executed which is described in detail in the next
+",629,640,3182,3193,0.95
+CM:8e156a0a92cb4ed04111ced57054bf79b491cea1,CM:8e156a0a92cb4ed04111ced57054bf79b491cea1::chunk-00003,EV2,send,send,data transmission,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020|U021,U020|U021,CONTIGUOUS,0,"performed by the scriptlet file is to send a Base64 encoded list of running processes to
+the configured C2 server. It sends a POST request to the URL “http://signing-
+",838,842,3391,3395,0.95
+CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f,CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f::chunk-00007,EV1,used,used,malware usage,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"The Windows spyware was a variant of a malware family called Kerrdown and used
+",610,614,8771,8775,1.0
+CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f,CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f::chunk-00007,EV2,installs,installs,malware installation,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"exclusively by the Ocean Lotus group. Kerrdown is a downloader that installs additional
+",683,691,8844,8852,1.0
+CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f,CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f::chunk-00007,EV3,downloaded,downloaded,malware download,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"downloaded Cobalt Strike, a commercial spyware toolkit developed by the American
+",793,803,8954,8964,1.0
+CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f,CM:aad302df572c61e3f31f09ceac912cc6b4cf2e9f::chunk-00007,EV4,developed,developed,software development,U012|U013,U012|U013,EXACT_WITHIN_MENTION_WINDOW,U012|U013,U012|U013,CONTIGUOUS,0,"downloaded Cobalt Strike, a commercial spyware toolkit developed by the American
+company Strategy Cyber and routinely used to lawfully audit the security of organizations
+",848,857,9009,9018,1.0
+CM:b2d41d9df27085f0362d6ce402bd438191e44611,CM:b2d41d9df27085f0362d6ce402bd438191e44611::chunk-00013,EV1,creates,creates,persistence mechanism creation,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"dropper then creates a scheduled task to run the executable “wsc_proxy.exe” for every
+",81,88,14406,14413,1.0
+CM:b2d41d9df27085f0362d6ce402bd438191e44611,CM:b2d41d9df27085f0362d6ce402bd438191e44611::chunk-00013,EV2,gets executed,gets executed,execution,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"The benign executable “wsc_proxy.exe” gets executed by the scheduled task ""Avast
+",707,720,15032,15045,1.0
+CM:b2d41d9df27085f0362d6ce402bd438191e44611,CM:b2d41d9df27085f0362d6ce402bd438191e44611::chunk-00013,EV3,gets started,gets started,malicious payload start,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"Antivirus,"" and using DLL sideloading the malicious payload “wsc.dll” gets started. The
+",820,832,15145,15157,1.0
+CM:b2d41d9df27085f0362d6ce402bd438191e44611,CM:b2d41d9df27085f0362d6ce402bd438191e44611::chunk-00013,EV4,attempts to communicate,attempts to communicate,network communication attempt,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"malware attempts to communicate via HTTP to the C2 at vvcxvsdvx.dynamic-dns[.]net
+",846,869,15171,15194,1.0
+CM:b2d41d9df27085f0362d6ce402bd438191e44611,CM:b2d41d9df27085f0362d6ce402bd438191e44611::chunk-00013,EV5,drops,drops,file drop,U025,U025,EXACT_WITHIN_MENTION_WINDOW,U025,U025,CONTIGUOUS,0,"The malicious RTF drops embedded OLE package to “8.t” into the %TEMP% directory
+",1232,1237,15557,15562,1.0
+CM:b2d41d9df27085f0362d6ce402bd438191e44611,CM:b2d41d9df27085f0362d6ce402bd438191e44611::chunk-00013,EV6,drops,drops,file drop,U027,U027,EXACT_WITHIN_MENTION_WINDOW,U027,U027,CONTIGUOUS,0,"and encrypted via XOR cipher using the key “0xFC”. On execution it drops two ﬁles
+",1447,1452,15772,15777,1.0
+CM:edbd146351a40f307247b887b8f95e625cb62336,CM:edbd146351a40f307247b887b8f95e625cb62336::chunk-00001,EV1,shared,shared,information sharing,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"Resecurity has shared the acquired intelligence with law enforcement and partners for
+",343,349,343,349,1.0
+CM:edbd146351a40f307247b887b8f95e625cb62336,CM:edbd146351a40f307247b887b8f95e625cb62336::chunk-00001,EV2,reached out to,reached out to,contact,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"Friday, December 28, 2018 at 10:25 AM – Resecurity reached out to Citrix and shared an
+",477,491,477,491,1.0
+CM:edbd146351a40f307247b887b8f95e625cb62336,CM:edbd146351a40f307247b887b8f95e625cb62336::chunk-00001,EV3,planned and organized,planned and organized,attack planning,U013|U014,U013|U014,EXACT_WITHIN_MENTION_WINDOW,U013|U014,U013|U014,CONTIGUOUS,0,"and further dynamics, the attack was planned and organized speciﬁcally during Christmas
+period.
+",637,658,637,658,1.0
+CM:edbd146351a40f307247b887b8f95e625cb62336,CM:edbd146351a40f307247b887b8f95e625cb62336::chunk-00001,EV5,leveraged,leveraged,tool usage,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"Based our recent analysis, the threat actors leveraged a combination of tools, techniques
+",1026,1035,1026,1035,1.0
+CM:edbd146351a40f307247b887b8f95e625cb62336,CM:edbd146351a40f307247b887b8f95e625cb62336::chunk-00001,EV6,conduct a targeted network intrusion,conduct a targeted network intrusion,network intrusion,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"and procedures (TTPs) allowing them to conduct a targeted network intrusion to access at
+",1110,1146,1110,1146,1.0
+CM:edbd146351a40f307247b887b8f95e625cb62336,CM:edbd146351a40f307247b887b8f95e625cb62336::chunk-00001,EV7,forecast,forecast,forecasting,U024,U024,EXACT_WITHIN_MENTION_WINDOW,U024,U024,CONTIGUOUS,0,"We forecast a continued growth of targeted cyber-attacks on supply chains of government
+",1360,1368,1360,1368,1.0
+CM:edbd146351a40f307247b887b8f95e625cb62336,CM:edbd146351a40f307247b887b8f95e625cb62336::chunk-00003,EV1,conducted network intrusion,conducted network intrusion,Network intrusion,U037,U037,EXACT_WITHIN_MENTION_WINDOW,U037|U038,U037|U038,CONTIGUOUS,0,"As a result, threat actors conducted network intrusion to access data in Citrix infrastructure
+remotely.
+",1554,1581,3707,3734,1.0
+CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658,CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658::chunk-00002,EV1,makes a remote SQL query,"makes a remote
+SQL query",network communication,U020|U021,U020|U021,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U020|U021,U020|U021,CONTIGUOUS,0,"Kashmir_conflict_actions.docx contains a macro which in turn makes a remote
+SQL query to C2 server (Datroapp[.]mssql.somee.com) and writes the second
+",820,844,1721,1745,1.0
+CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658,CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658::chunk-00002,EV2,writes the second stage payload,"writes the second
+stage payload",file write,U021|U022,U021|U022,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U021|U022,U021|U022,CONTIGUOUS,0,"SQL query to C2 server (Datroapp[.]mssql.somee.com) and writes the second
+stage payload to ""\AppData\Roaming\Microsoft\Windows\Start
+",891,922,1792,1823,1.0
+CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658,CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658::chunk-00002,EV3,launches the payload,launches the payload,payload execution,U023,U023,EXACT_WITHIN_MENTION_WINDOW,U023,U023,CONTIGUOUS,0,"Menu\Programs\Startup\Trayicos.exe"" and launches the payload
+",1008,1028,1909,1929,1.0
+CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658,CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658::chunk-00003,EV1,writes,writes,file write,U001|U002|U003,U001|U002|U003,EXACT_WITHIN_MENTION_WINDOW,U001|U002|U003,U001|U002|U003,CONTIGUOUS,0,"query to C2 server (Datroapp[.]mssql.somee.com) and writes the second
+stage payload to ""\AppData\Roaming\Microsoft\Windows\Start
+Menu\Programs\Startup\Trayicos.exe"" and launches the payload
+",52,58,1792,1798,1.0
+CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658,CM:ff7e1ff5b450cfab95e1d2efeed6173e6f752658::chunk-00003,EV2,launches,launches,payload launch,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"Menu\Programs\Startup\Trayicos.exe"" and launches the payload
+",169,177,1909,1917,1.0
+PZ:681e1f35-7eab-46f7-868a-88737f5ddab3,PZ:681e1f35-7eab-46f7-868a-88737f5ddab3::chunk-00002,EV1,checks,checks,process startup check,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"On startup, the implant checks for a mutex named “BelievemeIamMustang-Panda” to ensure it is the first instance running. It then verifies its own execution path (as seen above) and confirms it is being run with the --DaDaBar argument. If both conditions are met, it fingerprints the machine and prepares a buffer as follows: [USERNAME]|[COMPUTERNAME] This buffer is sent to the server using the following communication protocol: [magic:4][cmd:4][len:4][data...], where the magic is an integer: 0xB2EBCFDF. Connections are made every 0.5 seconds, making this a fairly noisy implant.
+",614,620,2069,2075,1.0
+PZ:681e1f35-7eab-46f7-868a-88737f5ddab3,PZ:681e1f35-7eab-46f7-868a-88737f5ddab3::chunk-00002,EV2,verifies,verifies,self verification,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"On startup, the implant checks for a mutex named “BelievemeIamMustang-Panda” to ensure it is the first instance running. It then verifies its own execution path (as seen above) and confirms it is being run with the --DaDaBar argument. If both conditions are met, it fingerprints the machine and prepares a buffer as follows: [USERNAME]|[COMPUTERNAME] This buffer is sent to the server using the following communication protocol: [magic:4][cmd:4][len:4][data...], where the magic is an integer: 0xB2EBCFDF. Connections are made every 0.5 seconds, making this a fairly noisy implant.
+",719,727,2174,2182,1.0
+PZ:681e1f35-7eab-46f7-868a-88737f5ddab3,PZ:681e1f35-7eab-46f7-868a-88737f5ddab3::chunk-00002,EV3,confirms,confirms,argument confirmation,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"On startup, the implant checks for a mutex named “BelievemeIamMustang-Panda” to ensure it is the first instance running. It then verifies its own execution path (as seen above) and confirms it is being run with the --DaDaBar argument. If both conditions are met, it fingerprints the machine and prepares a buffer as follows: [USERNAME]|[COMPUTERNAME] This buffer is sent to the server using the following communication protocol: [magic:4][cmd:4][len:4][data...], where the magic is an integer: 0xB2EBCFDF. Connections are made every 0.5 seconds, making this a fairly noisy implant.
+",771,779,2226,2234,1.0
+PZ:681e1f35-7eab-46f7-868a-88737f5ddab3,PZ:681e1f35-7eab-46f7-868a-88737f5ddab3::chunk-00002,EV4,fingerprints,fingerprints,machine fingerprinting,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"On startup, the implant checks for a mutex named “BelievemeIamMustang-Panda” to ensure it is the first instance running. It then verifies its own execution path (as seen above) and confirms it is being run with the --DaDaBar argument. If both conditions are met, it fingerprints the machine and prepares a buffer as follows: [USERNAME]|[COMPUTERNAME] This buffer is sent to the server using the following communication protocol: [magic:4][cmd:4][len:4][data...], where the magic is an integer: 0xB2EBCFDF. Connections are made every 0.5 seconds, making this a fairly noisy implant.
+",856,868,2311,2323,1.0
+PZ:681e1f35-7eab-46f7-868a-88737f5ddab3,PZ:681e1f35-7eab-46f7-868a-88737f5ddab3::chunk-00002,EV5,prepares,prepares,buffer preparation,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"On startup, the implant checks for a mutex named “BelievemeIamMustang-Panda” to ensure it is the first instance running. It then verifies its own execution path (as seen above) and confirms it is being run with the --DaDaBar argument. If both conditions are met, it fingerprints the machine and prepares a buffer as follows: [USERNAME]|[COMPUTERNAME] This buffer is sent to the server using the following communication protocol: [magic:4][cmd:4][len:4][data...], where the magic is an integer: 0xB2EBCFDF. Connections are made every 0.5 seconds, making this a fairly noisy implant.
+",885,893,2340,2348,1.0
+PZ:681e1f35-7eab-46f7-868a-88737f5ddab3,PZ:681e1f35-7eab-46f7-868a-88737f5ddab3::chunk-00002,EV6,sent,sent,data transmission,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"On startup, the implant checks for a mutex named “BelievemeIamMustang-Panda” to ensure it is the first instance running. It then verifies its own execution path (as seen above) and confirms it is being run with the --DaDaBar argument. If both conditions are met, it fingerprints the machine and prepares a buffer as follows: [USERNAME]|[COMPUTERNAME] This buffer is sent to the server using the following communication protocol: [magic:4][cmd:4][len:4][data...], where the magic is an integer: 0xB2EBCFDF. Connections are made every 0.5 seconds, making this a fairly noisy implant.
+",956,960,2411,2415,1.0
+PZ:681e1f35-7eab-46f7-868a-88737f5ddab3,PZ:681e1f35-7eab-46f7-868a-88737f5ddab3::chunk-00002,EV7,establishes,establishes,network connection establishment,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"The malware establishes a connection to 103.79.77[.]181, an IP address located in Singapore. The HTTP connection is initialized while spoofing a Microsoft domain:
+",1197,1208,2652,2663,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00001,EV1,disclosed,disclosed,disclosure,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"On June 10, 2026, Splunk disclosed a critical security flaw in Splunk Enterprise that allows an unauthenticated attacker to achieve remote code execution [1]. Tracked as CVE-2026-20253, the vulnerability has a CVSS score of 9.8 (Critical). Since Splunk Enterprise sits at the heart of many security operations centers and ingests sensitive log data from across an organization, a pre-authentication remote code execution flaw in the product carries serious implications. The very platform that teams rely on to detect attacks can itself become the foothold.
+",205,214,205,214,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00001,EV2,allows,allows,vulnerability effect,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"On June 10, 2026, Splunk disclosed a critical security flaw in Splunk Enterprise that allows an unauthenticated attacker to achieve remote code execution [1]. Tracked as CVE-2026-20253, the vulnerability has a CVSS score of 9.8 (Critical). Since Splunk Enterprise sits at the heart of many security operations centers and ingests sensitive log data from across an organization, a pre-authentication remote code execution flaw in the product carries serious implications. The very platform that teams rely on to detect attacks can itself become the foothold.
+",266,272,266,272,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00001,EV3,is described as,is described as,vulnerability description,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"On June 10, 2026, Splunk disclosed a critical authentication flaw in the PostgreSQL sidecar service endpoint of Splunk Enterprise. The CVE-2026-20253 vulnerability is described as an unauthenticated arbitrary file creation and truncation flaw. The root cause is simple to state. The sidecar service exposes file operation endpoints that perform no application-level authentication, so any user who can reach the service over the network can invoke them without credentials.
+",1420,1435,1420,1435,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00005,EV1,dump,dump,data exfiltration,U001,U001,EXACT_WITHIN_MENTION_WINDOW,U001,U001,CONTIGUOUS,0,"attacker can have Splunk dump the contents of that remote attacker database onto the Splunk file system, this time with real content rather than an empty file.
+",25,29,5681,5685,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00005,EV2,authenticate,authenticate,authentication,U004,U004,EXACT_WITHIN_MENTION_WINDOW,U004,U004,CONTIGUOUS,0,"To achieve full compromise, the attacker still needs access to Splunk's local PostgreSQL instance. Researchers found that Splunk stores PostgreSQL credentials in a .pgpass file on disk at /opt/splunk/var/packages/data/postgres/.pgpass. PostgreSQL supports a parameter that tells it where to find such a credentials file. By pointing PostgreSQL to Splunk's own .pgpass file, the attacker can authenticate as the privileged database user without knowing the password.
+",589,601,6245,6257,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00005,EV3,loads,loads,file loading,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"The restore endpoint loads database backups and executes the SQL statements contained within them. Since the attacker controls the backup file, they also control the SQL that gets executed during restoration. Researchers created a malicious database backup containing SQL that writes attacker-controlled content to arbitrary files on the operating system. At this point, the vulnerability has evolved from file creation into a fully controlled arbitrary file write primitive.
+",745,750,6401,6406,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00005,EV4,executes,executes,code execution,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"The restore endpoint loads database backups and executes the SQL statements contained within them. Since the attacker controls the backup file, they also control the SQL that gets executed during restoration. Researchers created a malicious database backup containing SQL that writes attacker-controlled content to arbitrary files on the operating system. At this point, the vulnerability has evolved from file creation into a fully controlled arbitrary file write primitive.
+",772,780,6428,6436,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00005,EV5,writes,writes,file write,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"The restore endpoint loads database backups and executes the SQL statements contained within them. Since the attacker controls the backup file, they also control the SQL that gets executed during restoration. Researchers created a malicious database backup containing SQL that writes attacker-controlled content to arbitrary files on the operating system. At this point, the vulnerability has evolved from file creation into a fully controlled arbitrary file write primitive.
+",1001,1007,6657,6663,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00005,EV6,write,write,file write,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"Once an attacker can write arbitrary files, code execution becomes straightforward.
+",1262,1267,6918,6923,1.0
+PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022,PZ:68a9e8cb-9a16-4476-ad79-411d79d0b022::chunk-00005,EV7,replacing,replacing,file replacement,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"The researchers identified a Python script, located at /opt/splunk/etc/apps/splunk_secure_gateway/bin/ssg_enable_modular_input.py, within Splunk that is executed regularly. By replacing that script with attacker-controlled code, they ensured their payload would eventually run under the Splunk service account.
+",1502,1511,7158,7167,1.0
+PZ:d3101f46-171f-4a94-b0b1-3211974e125d,PZ:d3101f46-171f-4a94-b0b1-3211974e125d::chunk-00001,EV1,abuses,abuses,abuse of authentication protocol,U013,U013,EXACT_WITHIN_MENTION_WINDOW,U013,U013,CONTIGUOUS,0,"RL has discovered an active Microsoft 365 device code phishing campaign that abuses Microsoft's legitimate OAuth 2.0 Device Authorization Grant flow to obtain access to victim accounts.
+",399,405,399,405,1.0
+PZ:d3101f46-171f-4a94-b0b1-3211974e125d,PZ:d3101f46-171f-4a94-b0b1-3211974e125d::chunk-00001,EV2,persuades,persuades,persuasion to complete authentication,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"Rather than stealing passwords through a counterfeit login page, the phishing kit persuades victims to complete a legitimate Microsoft authentication process that authorizes an attacker-controlled device.
+",591,600,591,600,1.0

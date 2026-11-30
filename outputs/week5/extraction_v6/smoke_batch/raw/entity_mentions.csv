@@ -1,0 +1,453 @@
+﻿report_id,chunk_id,local_id,surface_form,surface_text_original,semantic_type,mention_unit_ids_model,mention_unit_ids_resolved,mention_match_mode,evidence_unit_ids_model,evidence_unit_ids_resolved,evidence_resolution_mode,evidence_gap_count,evidence_text_original,chunk_start_char,chunk_end_char_exclusive,absolute_start_char,absolute_end_char_exclusive,confidence
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E1,UAC-0056,UAC-0056,Threat Actor,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U007|U008,U007|U008,CONTIGUOUS,0,"SentinelOne has identified new malicious activity we assess to be closely associated with the
+UAC-0056 (SaintBear, UNC2589, TA471) alert, in which the threat actor was observed
+",285,293,285,293,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E2,SaintBear,SaintBear,Threat Actor,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"UAC-0056 (SaintBear, UNC2589, TA471) alert, in which the threat actor was observed
+",295,304,295,304,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E3,UNC2589,UNC2589,Threat Actor,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"UAC-0056 (SaintBear, UNC2589, TA471) alert, in which the threat actor was observed
+",306,313,306,313,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E4,TA471,TA471,Threat Actor,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"UAC-0056 (SaintBear, UNC2589, TA471) alert, in which the threat actor was observed
+",315,320,315,320,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E5,Ukraine,Ukraine,Geographic Location,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"targeting Ukraine with Cobalt Strike, GrimPlant, and GraphSteel. This previously
+",378,385,378,385,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E6,Cobalt Strike,Cobalt Strike,Malware,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"targeting Ukraine with Cobalt Strike, GrimPlant, and GraphSteel. This previously
+",391,404,391,404,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E9,Python-compiled binary,Python-compiled binary,Malicious Software,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"undiscovered set of activity centers around a Python-compiled binary that masquerades as
+",495,517,495,517,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E11,Dictionary Translator,Dictionary Translator,Software,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"Dictionary Translator
+",802,823,802,823,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E12,CERT-UA,CERT-UA,Organization,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"GrimPlant malware referred to in the report by CERT-UA.
+",963,970,963,970,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00001,E14,d77421caae67f4955529f91f229b31317dff0a95,d77421caae67f4955529f91f229b31317dff0a95,SHA1 Hash,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"d77421caae67f4955529f91f229b31317dff0a95
+",1019,1059,1019,1059,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E1,GraphSteel,GraphSteel,malware name,U001|U002,U001|U002,EXACT_WITHIN_MENTION_WINDOW,U001|U002,U001|U002,CONTIGUOUS,0,"names and paths correlating to the GraphSteel and
+GrimPlant malware referred to in the report by CERT-UA.
+",35,45,901,911,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E2,GrimPlant malware,GrimPlant malware,malware name,U001|U002,U001|U002,EXACT_WITHIN_MENTION_WINDOW,U001|U002,U001|U002,CONTIGUOUS,0,"names and paths correlating to the GraphSteel and
+GrimPlant malware referred to in the report by CERT-UA.
+",50,67,916,933,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E4,d77421caae67f4955529f91f229b31317dff0a95,d77421caae67f4955529f91f229b31317dff0a95,SHA1 hash,U005,U005,EXACT_WITHIN_MENTION_WINDOW,U005,U005,CONTIGUOUS,0,"d77421caae67f4955529f91f229b31317dff0a95
+",153,193,1019,1059,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E5,C:\Users\user\.java-sdk\oracle-java.exe,C:\Users\user\.java-sdk\oracle-java.exe,file path,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"C:\Users\user\.java-sdk\oracle-java.exe
+",201,240,1067,1106,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E6,ef5400f6dbf32bae79edb16c8f73a59999e605c7,ef5400f6dbf32bae79edb16c8f73a59999e605c7,SHA1 hash,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"ef5400f6dbf32bae79edb16c8f73a59999e605c7
+",241,281,1107,1147,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E7,2a60b4e1eb806f02031fe5f143c7e3b7,2a60b4e1eb806f02031fe5f143c7e3b7,SHA1 hash,U012|U013,U012|U013,EXACT_WITHIN_MENTION_WINDOW,U012|U013,U012|U013,CONTIGUOUS,0,"The two files identified are Go binaries dropped by the executable
+2a60b4e1eb806f02031fe5f143c7e3b7 (dictionary-translator.exe). Dictionary-translator is
+",349,381,1215,1247,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E8,dictionary-translator.exe,dictionary-translator.exe,file name,U013|U014,U013|U014,EXACT_WITHIN_MENTION_WINDOW,U013|U014,U013|U014,CONTIGUOUS,0,"2a60b4e1eb806f02031fe5f143c7e3b7 (dictionary-translator.exe). Dictionary-translator is
+a Python compiled binary that functions as a 45 MB translation application. Notably, this file
+",383,408,1249,1274,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E10,VirusTotal,VirusTotal,online malware scanning service,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"was first uploaded to VirusTotal on February 11th 2022.
+",553,563,1419,1429,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E13,translator application,translator application,software application,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"On launch, the translator application drops and executes four malicious files. These correlate
+",791,813,1657,1679,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E14,Ukrainian CERT,Ukrainian CERT,organization,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"to those described in the report by the Ukrainian CERT, three by name and path and one by
+",911,925,1777,1791,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E15,\Users\user\AppData\Local\Temp\tmpj43i5czq.exe,\Users\user\AppData\Local\Temp\tmpj43i5czq.exe,file path,U025,U025,EXACT_WITHIN_MENTION_WINDOW,U025,U025,CONTIGUOUS,0,"\Users\user\AppData\Local\Temp\tmpj43i5czq.exe
+",1029,1075,1895,1941,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E16,15c525b74b7251cfa1f7c471975f3f95,15c525b74b7251cfa1f7c471975f3f95,MD5 hash,U026,U026,EXACT_WITHIN_MENTION_WINDOW,U026,U026,CONTIGUOUS,0,"15c525b74b7251cfa1f7c471975f3f95
+",1076,1108,1942,1974,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E17,\Users\user\.java-sdk\java-sdk.exe,\Users\user\.java-sdk\java-sdk.exe,file path,U027,U027,EXACT_WITHIN_MENTION_WINDOW,U027,U027,CONTIGUOUS,0,"\Users\user\.java-sdk\java-sdk.exe
+",1109,1143,1975,2009,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E18,c8bf238641621212901517570e96fae7,c8bf238641621212901517570e96fae7,MD5 hash,U028,U028,EXACT_WITHIN_MENTION_WINDOW,U028,U028,CONTIGUOUS,0,"c8bf238641621212901517570e96fae7
+",1144,1176,2010,2042,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E19,\Users\user\.java-sdk\microsoft-cortana.exe,\Users\user\.java-sdk\microsoft-cortana.exe,file path,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"\Users\user\.java-sdk\microsoft-cortana.exe
+",1177,1220,2043,2086,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E20,9ea3aaaeb15a074cd617ee1dfdda2c26,9ea3aaaeb15a074cd617ee1dfdda2c26,MD5 hash,U030,U030,EXACT_WITHIN_MENTION_WINDOW,U030,U030,CONTIGUOUS,0,"9ea3aaaeb15a074cd617ee1dfdda2c26
+",1221,1253,2087,2119,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E21,\Users\user\.java-sdk\oracle-java.exe,\Users\user\.java-sdk\oracle-java.exe,file path,U031,U031,EXACT_WITHIN_MENTION_WINDOW,U031,U031,CONTIGUOUS,0,"\Users\user\.java-sdk\oracle-java.exe
+",1254,1291,2120,2157,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00002,E22,4f11abdb96be36e3806bada5b8b2b8f8,4f11abdb96be36e3806bada5b8b2b8f8,MD5 hash,U032,U032,EXACT_WITHIN_MENTION_WINDOW,U032,U032,CONTIGUOUS,0,"4f11abdb96be36e3806bada5b8b2b8f8
+",1292,1324,2158,2190,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,E1,GraphSteel variant of the malware,GraphSteel variant of the malware,malware variant,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"Upon execution, the GraphSteel variant of the malware will run a set of reconnaissance and
+",45,78,2236,2269,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,E2,Go downloader,Go downloader,malware downloader,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U015|U016,U015|U016,CONTIGUOUS,0,"Additionally, the malware achieves persistence by setting the current user’s registry
+CurrentVersion\Run value to execute the Go downloader at logon:
+",684,697,2875,2888,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,E3,SentinelOne,SentinelOne,security vendor,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"The variant discovered by SentinelOne attempts to connect to a different server using a
+",876,887,3067,3078,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,E4,91.242.229.35,91.242.229.35,IPv4 address,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"character letter URI: hxxp://91.242.229.35:443/i .
+",1052,1065,3243,3256,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,E6,UNC2589,UNC2589,threat actor alias,U023,U023,EXACT_WITHIN_MENTION_WINDOW,U023,U023,CONTIGUOUS,0,"UAC-0056 has a history of public reporting but is most commonly known as UNC2589
+",1186,1193,3377,3384,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,E8,WhisperGate activity,WhisperGate activity,malware campaign,U025,U025,EXACT_WITHIN_MENTION_WINDOW,U025,U025,CONTIGUOUS,0,"WhisperGate activity in early January 2022 impacting government agencies in Ukraine.
+",1283,1303,3474,3494,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,E9,government agencies in Ukraine,government agencies in Ukraine,target organization sector,U025,U025,EXACT_WITHIN_MENTION_WINDOW,U025,U025,CONTIGUOUS,0,"WhisperGate activity in early January 2022 impacting government agencies in Ukraine.
+",1336,1366,3527,3557,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00003,E10,GrimPlant and GraphSteel campaign,"GrimPlant
+and GraphSteel campaign",malware campaign,U026|U027,U026|U027,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U026|U027,U026|U027,CONTIGUOUS,0,"Based on our analysis, the actor was potentially building the infrastructure for the GrimPlant
+and GraphSteel campaign beginning in December 2021.
+",1453,1486,3644,3677,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E1,GrimPlant,GrimPlant,Malware,U001,U001,EXACT_WITHIN_MENTION_WINDOW,U001,U001,CONTIGUOUS,0,"building the infrastructure for the GrimPlant
+",36,45,3644,3653,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E2,GraphSteel campaign,GraphSteel campaign,Campaign,U001|U002,U001|U002,EXACT_WITHIN_MENTION_WINDOW,U001|U002,U001|U002,CONTIGUOUS,0,"building the infrastructure for the GrimPlant
+and GraphSteel campaign beginning in December 2021.
+",50,69,3658,3677,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E3,UAC-0056,UAC-0056,Threat Actor,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"Timeline Demonstrating Known UAC-0056 Activity
+",127,135,3735,3743,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E5,Dictionary-translator.exe,Dictionary-translator.exe,File,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"Dictionary-translator.exe Download
+",227,252,3835,3860,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E7,Go Downloader C2,Go Downloader C2,Command and Control Server,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"Go Downloader C2
+",291,307,3899,3915,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E8,3eec65c8ac25682d9e7d293ca9033c8a841f4958,3eec65c8ac25682d9e7d293ca9033c8a841f4958,SHA1 Hash,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"3eec65c8ac25682d9e7d293ca9033c8a841f4958
+",308,348,3916,3956,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E9,Go Downloader,Go Downloader,Malware,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"Go Downloader
+",349,362,3957,3970,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E10,d77421caae67f4955529f91f229b31317dff0a95,d77421caae67f4955529f91f229b31317dff0a95,SHA1 Hash,U018,U018,EXACT_WITHIN_MENTION_WINDOW,U018,U018,CONTIGUOUS,0,"d77421caae67f4955529f91f229b31317dff0a95
+",363,403,3971,4011,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E11,GraphSteel,GraphSteel,Malware,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"GraphSteel Linked
+",404,414,4012,4022,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E12,ef5400f6dbf32bae79edb16c8f73a59999e605c7,ef5400f6dbf32bae79edb16c8f73a59999e605c7,SHA1 Hash,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"ef5400f6dbf32bae79edb16c8f73a59999e605c7
+",422,462,4030,4070,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E13,GrimPlant,GrimPlant,Malware,U021,U021,EXACT_WITHIN_MENTION_WINDOW,U021,U021,CONTIGUOUS,0,"GrimPlant Linked
+",463,472,4071,4080,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E14,3847ca79b3fd52b105c5e43b7fc080aac7c5d909,3847ca79b3fd52b105c5e43b7fc080aac7c5d909,SHA1 Hash,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"3847ca79b3fd52b105c5e43b7fc080aac7c5d909
+",480,520,4088,4128,1.0
+AN:000215f424ffd26d7d1b06832490fec8a501e8eb,AN:000215f424ffd26d7d1b06832490fec8a501e8eb::chunk-00004,E15,Dictionary-translator Program,Dictionary-translator Program,Program,U023,U023,EXACT_WITHIN_MENTION_WINDOW,U023,U023,CONTIGUOUS,0,"Dictionary-translator Program
+",521,550,4129,4158,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,E1,Microsoft Word document named 2017 Q4 Work Plan.docx,Microsoft Word document named 2017 Q4 Work Plan.docx,document file,U005,U005,EXACT_WITHIN_MENTION_WINDOW,U005,U005,CONTIGUOUS,0,"Our analysis starts with a Microsoft Word document named 2017 Q4 Work Plan.docx 
+",161,213,161,213,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,E2,292843976600e8ad2130224d70356bfc,292843976600e8ad2130224d70356bfc,file hash,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"(with a hash of 292843976600e8ad2130224d70356bfc), which was created on 2017-10-
+",231,263,231,263,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,E3,Admin,Admin,user,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"11 by a user called “Admin’’, and first uploaded to VirusTotal, a website and file scanning 
+",317,322,317,322,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,E4,VirusTotal,VirusTotal,file scanning service website,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"11 by a user called “Admin’’, and first uploaded to VirusTotal, a website and file scanning 
+",348,358,348,358,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,E5,South Africa,South Africa,geographic location,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"service, on the same day, by a user in South Africa. 
+",428,440,428,440,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,E6,SensePost,SensePost,organization,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"it uses a technique recently reported on by SensePost, which allows an attacker to craft 
+",574,583,574,583,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,E7,Dynamic Data Exchange (DDE) protocol,"Dynamic Data Exchange 
+(DDE) protocol",protocol,U011|U012,U011|U012,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U011|U012,U011|U012,CONTIGUOUS,0,"a specifically created Microsoft Word document, which uses the Dynamic Data Exchange 
+(DDE) protocol. DDE traditionally allows for the sending of messages between 
+",683,720,683,720,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00001,E8,PowerShell,PowerShell,software tool,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"payloads, using PowerShell for example. 
+",971,981,971,981,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E1,debug.dll,debug.dll,PE32 binary file,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"This debug.dll is a PE32 binary file with the following properties: 
+",479,488,1488,1497,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E2,64b2ac701a0d67da134e13b2efc46900,64b2ac701a0d67da134e13b2efc46900,MD5 hash,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"md5 hash: 64b2ac701a0d67da134e13b2efc46900 
+",556,588,1565,1597,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E3,1bb516d70591a5a0eb55ee71f9f38597f3640b14,1bb516d70591a5a0eb55ee71f9f38597f3640b14,SHA1 hash,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"sha1 hash: 1bb516d70591a5a0eb55ee71f9f38597f3640b14 
+",604,644,1613,1653,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E4,f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92,f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92,SHA256 hash,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"f3f55c3df39b85d934121355bed439b53501f996e9b39d4abed14c7fe8081d92 
+",663,727,1672,1736,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E5,"531,456 bytes","531,456 bytes",file size,U024,U024,EXACT_WITHIN_MENTION_WINDOW,U024,U024,CONTIGUOUS,0,"size: 531,456 bytes 
+",738,751,1747,1760,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E6,InstallClient.dll,InstallClient.dll,internal DLL name,U026,U026,EXACT_WITHIN_MENTION_WINDOW,U026,U026,CONTIGUOUS,0,"internal DLL name: InstallClient.dll 
+",775,792,1784,1801,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E7,Microsoft,Microsoft,compiler,U028,U028,EXACT_WITHIN_MENTION_WINDOW,U028,U028,CONTIGUOUS,0,"compiler: Microsoft 
+",807,816,1816,1825,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E8,Microsoft Linker(14.0)[DLL32],Microsoft Linker(14.0)[DLL32],linker,U030,U030,EXACT_WITHIN_MENTION_WINDOW,U030,U030,CONTIGUOUS,0,"linker: Microsoft Linker(14.0)[DLL32] 
+",829,858,1838,1867,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E9,2017-07-06 08:50:10,2017-07-06 08:50:10,compilation time,U032,U032,EXACT_WITHIN_MENTION_WINDOW,U032,U032,CONTIGUOUS,0,"compilation time: 2017-07-06 08:50:10 
+",881,900,1890,1909,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00002,E10,InstallClient.dll,InstallClient.dll,internal DLL name,U042,U042,EXACT_WITHIN_MENTION_WINDOW,U042,U042,CONTIGUOUS,0,"We have analysed d6ddecdb823de235dd650c0f7a2f3d8f, which also has InstallClient.dll 
+",1396,1413,2405,2422,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,E1,InstallClient.dll,InstallClient.dll,malware DLL,U001,U001,EXACT_WITHIN_MENTION_WINDOW,U001,U001,CONTIGUOUS,0,"has InstallClient.dll 
+",4,21,2405,2422,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,E2,rasauto.dll,rasauto.dll,Windows system DLL,U013|U014,U013|U014,EXACT_WITHIN_MENTION_WINDOW,U013|U014,U013|U014,CONTIGUOUS,0,"Prepare target DLL, in this case rasauto.dll, for replacement in 
+C:\Windows\System32; 
+",570,581,2971,2982,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,E3,rasauto32.dll,rasauto32.dll,copied DLL file,U024,U024,EXACT_WITHIN_MENTION_WINDOW,U024,U024,CONTIGUOUS,0,"Copy the target DLL, rasauto.dll, to a new file named rasauto32.dll; 
+",1015,1028,3416,3429,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,E4,net.exe,net.exe,Windows executable,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"Start the now malicious service using net.exe and net1.exe; and, 
+",1175,1182,3576,3583,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,E5,net1.exe,net1.exe,Windows executable,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"Start the now malicious service using net.exe and net1.exe; and, 
+",1187,1195,3588,3596,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,E6,C:\Windows\System32,C:\Windows\System32,Windows system directory,U014,U014,EXACT_WITHIN_MENTION_WINDOW,U014,U014,CONTIGUOUS,0,"C:\Windows\System32; 
+",603,622,3004,3023,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,E7,C:\Windows\system32,C:\Windows\system32,Windows system directory,U031,U031,EXACT_WITHIN_MENTION_WINDOW,U031,U031,CONTIGUOUS,0,"Create configuration and keylogs in C:\Windows\system32, using an uncommon 
+",1242,1261,3643,3662,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00003,E8,C:\Programdata,C:\Programdata,Windows system directory,U032|U033,U032|U033,EXACT_WITHIN_MENTION_WINDOW,U032|U033,U032|U033,CONTIGUOUS,0,"extension, in this case .tsp, and additionally create a folder in C:\Programdata for 
+the purpose of screen captures. 
+",1348,1362,3749,3763,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E1,Windows File Protection,Windows File Protection,Windows system feature,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"disables Windows File Protection and thus any pop-ups, it may not be immediately 
+",207,230,4927,4950,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E2,DLL,DLL,file type,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"obvious to system administrators that a legitimate DLL was actually replaced. The 
+",331,334,5051,5054,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E3,Windows registry,Windows registry,Windows system component,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"Taking a look at the Windows registry for our service, RasAuto, short for Remote Access 
+",657,673,5377,5393,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E4,RasAuto,RasAuto,Windows service,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"Taking a look at the Windows registry for our service, RasAuto, short for Remote Access 
+",691,698,5411,5418,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E5,Remote Access Auto Connection Manager,"Remote Access 
+Auto Connection Manager",Windows service full name,U017|U018,U017|U018,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U017|U018,U017|U018,CONTIGUOUS,0,"Taking a look at the Windows registry for our service, RasAuto, short for Remote Access 
+Auto Connection Manager and historically used for connecting dial-up modems to the 
+",710,748,5430,5468,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E6,dial-up modems,dial-up modems,hardware device type,U018,U018,EXACT_WITHIN_MENTION_WINDOW,U018,U018,CONTIGUOUS,0,"Auto Connection Manager and historically used for connecting dial-up modems to the 
+",786,800,5506,5520,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E7,Dllhost.exe,Dllhost.exe,Windows executable,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"Dllhost.exe is additionally seen to call back or phone home to a hardcoded range of C2 
+",878,889,5598,5609,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E10,dllhost.exe,dllhost.exe,Windows executable,U028,U028,EXACT_WITHIN_MENTION_WINDOW,U028,U028,CONTIGUOUS,0,"Attaching a debugger to dllhost.exe, reveals the keylogger files and configuration, 
+",1211,1222,5931,5942,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E11,keylogger files,keylogger files,malware component,U028,U028,EXACT_WITHIN_MENTION_WINDOW,U028,U028,CONTIGUOUS,0,"Attaching a debugger to dllhost.exe, reveals the keylogger files and configuration, 
+",1236,1251,5956,5971,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E12,configuration,configuration,configuration data,U028,U028,EXACT_WITHIN_MENTION_WINDOW,U028,U028,CONTIGUOUS,0,"Attaching a debugger to dllhost.exe, reveals the keylogger files and configuration, 
+",1256,1269,5976,5989,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E14,another folder,another folder,storage folder,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"replaced DLL file, as well as another folder, which is likely used to store screenshots and 
+",1302,1316,6022,6036,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E15,screenshots,screenshots,data type,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"replaced DLL file, as well as another folder, which is likely used to store screenshots and 
+",1348,1359,6068,6079,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E16,ASCII string,ASCII string,data string,U030,U030,EXACT_WITHIN_MENTION_WINDOW,U030,U030,CONTIGUOUS,0,"other data. Another ASCII string can be discovered in the DLL’s config, 
+",1385,1397,6105,6117,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E17,DLL’s config,DLL’s config,configuration data,U030,U030,EXACT_WITHIN_MENTION_WINDOW,U030,U030,CONTIGUOUS,0,"other data. Another ASCII string can be discovered in the DLL’s config, 
+",1423,1435,6143,6155,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E18,MDDEFGEGETGIZ,MDDEFGEGETGIZ,ASCII string,U031,U031,EXACT_WITHIN_MENTION_WINDOW,U031,U031,CONTIGUOUS,0,"MDDEFGEGETGIZ, which likely pertains to the specific KeyBoy campaign, or target. 
+",1438,1451,6158,6171,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00005,E19,KeyBoy campaign,KeyBoy campaign,malware campaign,U031,U031,EXACT_WITHIN_MENTION_WINDOW,U031,U031,CONTIGUOUS,0,"MDDEFGEGETGIZ, which likely pertains to the specific KeyBoy campaign, or target. 
+",1491,1506,6211,6226,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,E1,KeyBoy,KeyBoy,Cyber Threat Actor Campaign,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"MDDEFGEGETGIZ, which likely pertains to the specific KeyBoy campaign, or target. 
+",131,137,6211,6217,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,E2,KeyBoy,KeyBoy,Malware,U011,U011,EXACT_WITHIN_MENTION_WINDOW,U011,U011,CONTIGUOUS,0,"The malware leveraged by KeyBoy has a plethora of functionality, including, but not 
+",218,224,6298,6304,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,E3,custom SSL libraries,custom SSL libraries,Software Component,U030,U030,EXACT_WITHIN_MENTION_WINDOW,U030,U030,CONTIGUOUS,0,"Usage of custom SSL libraries for masquerading C2 traffic. 
+",786,806,6866,6886,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,E6,jessma.org,jessma.org,Domain Name,U042,U042,EXACT_WITHIN_MENTION_WINDOW,U042,U042,CONTIGUOUS,0,"the DER format, we find strings pointing to jessma.org, and an email address, 
+",1363,1373,7443,7453,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,E8,Chinese developer,Chinese developer,Software Developer,U043,U043,EXACT_WITHIN_MENTION_WINDOW,U043,U043,CONTIGUOUS,0,"ldcsaa@21cn.com. These belong to projects by a Chinese developer, where one of the 
+",1445,1462,7525,7542,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00006,E9,HP-Socket,HP-Socket,Software Library,U044|U045,U044|U045,EXACT_WITHIN_MENTION_WINDOW,U044|U045,U044|U045,CONTIGUOUS,0,"tools or libraries is named HP-Socket, which is a ‘High Performance TCP/UDP Socket 
+Component’. 
+",1510,1519,7590,7599,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E1,ldcsaa@21cn.com,ldcsaa@21cn.com,email address,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"ldcsaa@21cn.com. These belong to projects by a Chinese developer, where one of the 
+",16,31,7478,7493,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E2,HP-Socket,HP-Socket,tool or library,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"tools or libraries is named HP-Socket, which is a ‘High Performance TCP/UDP Socket 
+",128,137,7590,7599,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E3,D:\Work\VS\Horse\TSSL\TSSL_v0.3.1_20170722\TClient\Release\TClient.pdb,D:\Work\VS\Horse\TSSL\TSSL_v0.3.1_20170722\TClient\Release\TClient.pdb,debug path,U006,U006,EXACT_WITHIN_MENTION_WINDOW,U006,U006,CONTIGUOUS,0,"D:\Work\VS\Horse\TSSL\TSSL_v0.3.1_20170722\TClient\Release\TClient.pdb 
+",260,330,7722,7792,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E4,dropper DLL,dropper DLL,malware component,U007,U007,EXACT_WITHIN_MENTION_WINDOW,U007,U007,CONTIGUOUS,0,"In addition to writing a Yara rule for the dropper DLL and finding additional samples as 
+",375,386,7837,7848,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E5,payload DLL,payload DLL,malware component,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"mentioned above, we repeated the same process for the payload DLL. In Table 1 below, 
+",476,487,7938,7949,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E6,ikeext.dll,ikeext.dll,Windows DLL,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"ikeext.dll 
+",687,697,8149,8159,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E7,IKE and AuthIP IPsec Keying Modules,"IKE and AuthIP IPsec 
+Keying Modules",Windows service,U020|U021,U020|U021,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U020|U021,U020|U021,CONTIGUOUS,0,"IKE and AuthIP IPsec 
+Keying Modules
+",699,735,8161,8197,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E8,rasauto.dll,rasauto.dll,Windows DLL,U023,U023,EXACT_WITHIN_MENTION_WINDOW,U023,U023,CONTIGUOUS,0,"rasauto.dll 
+",770,781,8232,8243,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E9,Remote Access Auto Connection Manager,"Remote Access Auto 
+Connection Manager",Windows service,U024|U025,U024|U025,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U024|U025,U024|U025,CONTIGUOUS,0,"Remote Access Auto 
+Connection Manager
+",783,821,8245,8283,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E10,sinet.dll,sinet.dll,Windows DLL,U031,U031,EXACT_WITHIN_MENTION_WINDOW,U031,U031,CONTIGUOUS,0,"sinet.dll
+",941,950,8403,8412,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E11,Unknown,Unknown,service,U032,U032,EXACT_WITHIN_MENTION_WINDOW,U032,U032,CONTIGUOUS,0,"Unknown
+",951,958,8413,8420,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E12,sinet.dll,sinet.dll,Windows DLL,U034,U034,EXACT_WITHIN_MENTION_WINDOW,U034,U034,CONTIGUOUS,0,"sinet.dll
+",992,1001,8454,8463,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E13,Unknown,Unknown,service,U035,U035,EXACT_WITHIN_MENTION_WINDOW,U035,U035,CONTIGUOUS,0,"Unknown
+",1002,1009,8464,8471,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E14,Sinet.dll,Sinet.dll,Windows DLL,U038,U038,EXACT_WITHIN_MENTION_WINDOW,U038,U038,CONTIGUOUS,0,"Sinet.dll may relate to SPlayer, a popular video player in China. 
+",1041,1050,8503,8512,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E15,SPlayer,SPlayer,video player,U038,U038,EXACT_WITHIN_MENTION_WINDOW,U038,U038,CONTIGUOUS,0,"Sinet.dll may relate to SPlayer, a popular video player in China. 
+",1065,1072,8527,8534,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E16,7d39cef34bdc751e9cf9d46d2f0bef95,7d39cef34bdc751e9cf9d46d2f0bef95,hash,U045,U045,EXACT_WITHIN_MENTION_WINDOW,U045,U045,CONTIGUOUS,0,"7d39cef34bdc751e9cf9d46d2f0bef95
+",1268,1300,8730,8762,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E17,D:\work\vs\UsbFerry_v2\bin\UsbFerry.pdb,D:\work\vs\UsbFerry_v2\bin\UsbFerry.pdb,debug path,U046,U046,EXACT_WITHIN_MENTION_WINDOW,U046,U046,CONTIGUOUS,0,"D:\work\vs\UsbFerry_v2\bin\UsbFerry.pdb
+",1301,1340,8763,8802,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E18,29e44cfa7bcde079e9c7afb23ca8ef86,29e44cfa7bcde079e9c7afb23ca8ef86,hash,U047,U047,EXACT_WITHIN_MENTION_WINDOW,U047,U047,CONTIGUOUS,0,"29e44cfa7bcde079e9c7afb23ca8ef86
+",1341,1373,8803,8835,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00007,E19,E:\Work\VS Project\cyassl-3.3.0\out\SSLClient_x64.pdb,E:\Work\VS Project\cyassl-3.3.0\out\SSLClient_x64.pdb,debug path,U048,U048,EXACT_WITHIN_MENTION_WINDOW,U048,U048,CONTIGUOUS,0,"E:\Work\VS Project\cyassl-3.3.0\out\SSLClient_x64.pdb
+",1374,1427,8836,8889,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,E1,29e44cfa7bcde079e9c7afb23ca8ef86,29e44cfa7bcde079e9c7afb23ca8ef86,file hash,U001,U001,EXACT_WITHIN_MENTION_WINDOW,U001|U008|U011,U001|U008|U011,BOUNDING_SPAN_WITH_GAPS,8,"29e44cfa7bcde079e9c7afb23ca8ef86
+E:\Work\VS Project\cyassl-3.3.0\out\SSLClient_x64.pdb
+Table 2 - Other debug paths 
+ 
+Both samples include references to a “work” folder, and a “VS” or “VS Project”. The latter 
+likely points to a Visual Studio project short name, or VS. While the connection initially 
+seems rather weak, it did hit the same Yara rule as mentioned before and the sample 
+with hash 29e44cfa7bcde079e9c7afb23ca8ef86 additionally includes an SSL certificate, 
+which, when converted, points to another custom SSL library, called WolfSSL, which is a 
+“a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud”. 
+The same hash or binary also includes what we assess to be a campaign name or 
+",0,32,8803,8835,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,E2,E:\Work\VS Project\cyassl-3.3.0\out\SSLClient_x64.pdb,E:\Work\VS Project\cyassl-3.3.0\out\SSLClient_x64.pdb,file path,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"E:\Work\VS Project\cyassl-3.3.0\out\SSLClient_x64.pdb
+",33,86,8836,8889,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,E3,WolfSSL,WolfSSL,custom SSL library,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009|U010,U009|U010,CONTIGUOUS,0,"which, when converted, points to another custom SSL library, called WolfSSL, which is a 
+“a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud”. 
+",541,548,9344,9351,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,E5,weblogic20170727,weblogic20170727,campaign name or version identifier,U011|U012,U011|U012,EXACT_WITHIN_MENTION_WINDOW,U011|U012,U011|U012,CONTIGUOUS,0,"The same hash or binary also includes what we assess to be a campaign name or 
+KeyBoy version identifier, which is weblogic20170727. 
+",765,781,9568,9584,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,E6,7aea7486e3a7a839f49ebc61f1680ba3,7aea7486e3a7a839f49ebc61f1680ba3,file hash,U013,U013,EXACT_WITHIN_MENTION_WINDOW,U013|U014|U015,U013|U014|U015,CONTIGUOUS,0,"Another sample which hit our Yara rule is 7aea7486e3a7a839f49ebc61f1680ba3, which 
+was first uploaded to VirusTotal on 2017-08-25. This sample appears to be an older 
+variant of KeyBoy, as there are several plain-text strings present, which are consistent 
+",826,858,9629,9661,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,E7,CitizenLab,CitizenLab,organization,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"with CitizenLab’s report referenced in the introduction. 
+",1046,1056,9849,9859,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00008,E8,657603405@qq[.]com,657603405@qq[.]com,email address,U030,U030,EXACT_WITHIN_MENTION_WINDOW,U030|U031,U030|U031,CONTIGUOUS,0,"appears to jump out, which is linked to several domains: 657603405@qq[.]com. This 
+email address does not appear to have been observed before. 
+",1472,1490,10275,10293,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00009,E1,657603405@qq[.]com,657603405@qq[.]com,email address,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002|U003,U002|U003,CONTIGUOUS,0,"appears to jump out, which is linked to several domains: 657603405@qq[.]com. This 
+email address does not appear to have been observed before. 
+",108,126,10275,10293,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00009,E2,Weblogic727.xxuz[.]com,Weblogic727.xxuz[.]com,domain name,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"Weblogic727.xxuz[.]com (2017-07-27 campaign); and, 
+",371,393,10538,10560,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00009,E3,2017-07-27 campaign,2017-07-27 campaign,campaign name,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"Weblogic727.xxuz[.]com (2017-07-27 campaign); and, 
+",395,414,10562,10581,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00009,E4,Weblogic1709.zzux[.]com,Weblogic1709.zzux[.]com,domain name,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"Weblogic1709.zzux[.]com (2017-09-17 campaign). 
+",426,449,10593,10616,1.0
+AN:02a369792c2bb0ac187236215efcf16f8c033c53,AN:02a369792c2bb0ac187236215efcf16f8c033c53::chunk-00009,E5,2017-09-17 campaign,2017-09-17 campaign,campaign name,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"Weblogic1709.zzux[.]com (2017-09-17 campaign). 
+",451,470,10618,10637,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00001,E1,Taiwan,Taiwan,Geographic Location,U077,U077,EXACT_WITHIN_MENTION_WINDOW,U077,U077,CONTIGUOUS,0,"Based in Taiwan 
+",548,554,548,554,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00001,E2,APT,APT,Cyber Threat Actor,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010|U144,U010|U144,BOUNDING_SPAN_WITH_GAPS,133,"  APT	  A=acks	  
+Fyodor	  Yarochkin,	  Academia	  Sinica	  
+Pei	  Kan	  PK	  Tsung,	  Academia	  Sinica	  
+Ming-­‐Chang	  Jeremy	  Chiu,	  Xecure	  Lab	  
+Ming-­‐Wei	  Benson	  Wu,	  Xecure	  Lab	  
+1 
+
+
+Agenda 
+•  Why	  Taiwan?	  
+•  The	  “Lstudio”	  player…	  fun	  J	  
+•  Taking	  a	  peek	  at	  Weaponry	  	  
+•  APT	  in	  a	  Cloud	  	  
+•  VicLmology	  or	  …	  chicken-­‐logy?	  	  	  
+2 
+
+
+whoweare	  
+Based in Taiwan 
+Interests in Computer Forensics 
+Access to some raw network traffic data (fun!) 
+Get to fish interesting things (PROFFFIIITT!) 
+@bensonwu 
+[secret] 
+@fygrave 
+  
+[censored] 
+3 
+
+
+Disclaimer	  
+A	  few	  words	  before	  we	  move	  on.	  
+-­‐	  With	  this	  research	  we	  are	  primarily	  interested	  in	  
+understanding	  the	  Ops	  and	  vicLms	  of	  discussed	  
+targeted	  aPacks.	  We	  DO	  NOT	  aPempt	  to	  
+perform	  any	  aPribuLon	  of	  potenLal	  aPackers.	  
+4 
+
+
+Taiwan	  has	  been	  a	  frontline	  of	  
+APT	",76,79,76,79,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00001,E3,Elirks,Elirks,Cyber Threat Campaign,U180,U180,EXACT_WITHIN_MENTION_WINDOW,U180,U180,CONTIGUOUS,0,"  Elirks	",1386,1392,1386,1392,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00001,E4,Dell/Secureworks,Dell/Secureworks,Organization,U178,U178,EXACT_WITHIN_MENTION_WINDOW,U178,U178,CONTIGUOUS,0,"  Dell/Secureworks	",1360,1376,1360,1376,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00002,E1,Dell/Secureworks,Dell/Secureworks,Organization,U013,U013,EXACT_WITHIN_MENTION_WINDOW,U013,U013,CONTIGUOUS,0,"  Dell/Secureworks	",74,90,1360,1376,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00002,E2,Elirks,Elirks,Threat Group,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"  Elirks	",100,106,1386,1392,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00002,E3,IP addresses,IP addresses,Network Infrastructure,U059,U059,EXACT_WITHIN_MENTION_WINDOW,U059,U059,CONTIGUOUS,0,"IP addresses 
+",650,662,1936,1948,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00002,E5,LStudio,LStudio,Threat Group,U129|U130,U129|U130,EXACT_WITHIN_MENTION_WINDOW,U129|U130,U129|U130,CONTIGUOUS,0,"  “LStudio”	  
+",1081,1088,2367,2374,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00002,E6,LStudio binaries,"LStudio	  binaries",Malware,U166|U167,U166|U167,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U166|U167,U166|U167,CONTIGUOUS,0,"LStudio	  binaries	",1373,1392,2659,2678,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E1,Lstudio,Lstudio,software backend data center,U003|U004|U005|U006|U007,U003|U004|U005|U006|U007,EXACT_WITHIN_MENTION_WINDOW,U003|U004|U005|U006|U007,U003|U004|U005|U006|U007,CONTIGUOUS,0,"  “Lstudio”	  
+backend	  data	  center	",16,23,2598,2605,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E2,LStudio binaries,"LStudio	  binaries",software binaries,U014|U015,U014|U015,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U014|U015|U016|U017|U018,U014|U015|U016|U017|U018,CONTIGUOUS,0,"LStudio	  binaries	  have	  cute	  things	",77,96,2659,2678,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E4,Evora,Evora,software or tool,U037,U037,EXACT_WITHIN_MENTION_WINDOW,U037,U037,CONTIGUOUS,0,"Evora 
+",222,227,2804,2809,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E6,“Lstudio” payload Generator,“Lstudio” payload Generator,payload generator,U054|U055,U054|U055,EXACT_WITHIN_MENTION_WINDOW,U054|U055,U054|U055,CONTIGUOUS,0,"“Lstudio” payload Generator 
+Generator	",303,330,2885,2912,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E7,APT Exploit delivery via email,"APT	  Exploit	  delivery	  via	  email",exploit delivery method,U064|U065|U066|U067|U068,U064|U065|U066|U067|U068,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U064|U065|U066|U067|U068,U064|U065|U066|U067|U068,CONTIGUOUS,0,"APT	  Exploit	  delivery	  via	  email	",395,437,2977,3019,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E8,APT advanced farming,APT advanced farming,botnet farming operation,U100,U100,EXACT_WITHIN_MENTION_WINDOW,U100|U101|U102|U103|U104|U105,U100|U101|U102|U103|U104|U105,CONTIGUOUS,0,"APT advanced farming :) 
+  Operated by roughly 25 “farmers” 
+  Has controlled over 5,884 machines 
+  International coverage over 30 countries 
+  Utilizes 4 different Botnet software families 
+  Active since 2007 
+",593,613,3175,3195,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E9,“Lstudio” Chicken Cloud,"“Lstudio”	  Chicken	  Cloud",cloud infrastructure,U111|U112|U113,U111|U112|U113,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U111|U112|U113,U111|U112|U113,CONTIGUOUS,0,"  “Lstudio”	  Chicken	  Cloud	",830,859,3412,3441,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E10,APT Cloud Backend Data Center,"APT Cloud 
+Backend Data Center",backend data center,U115|U116,U115|U116,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U115|U116,U115|U116,CONTIGUOUS,0,"APT Cloud 
+Backend Data Center 
+",867,897,3449,3479,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E11,Farmer,Farmer,botnet operator,U117,U117,EXACT_WITHIN_MENTION_WINDOW,U117,U117,CONTIGUOUS,0,"Farmer 
+",899,905,3481,3487,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E12,Boss,Boss,botnet operator,U118,U118,EXACT_WITHIN_MENTION_WINDOW,U118,U118,CONTIGUOUS,0,"Boss? 
+",907,911,3489,3493,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E13,Farmer Group B,Farmer Group B,botnet operator group,U119,U119,EXACT_WITHIN_MENTION_WINDOW,U119,U119,CONTIGUOUS,0,"Farmer Group B 
+",914,928,3496,3510,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E14,Farmer Group A,Farmer Group A,botnet operator group,U120,U120,EXACT_WITHIN_MENTION_WINDOW,U120,U120,CONTIGUOUS,0,"Farmer Group A 
+",930,944,3512,3526,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E15,Command Channel (Second phase backdoor),"Command Channel 
+(Second phase backdoor)",command channel backdoor,U121|U122,U121|U122,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U121|U122,U121|U122,CONTIGUOUS,0,"Command Channel 
+(Second phase backdoor) 
+",946,986,3528,3568,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E16,Data Channel (First phase backdoor),"Data Channel 
+(First phase backdoor)",data channel backdoor,U123|U124,U123|U124,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U123|U124,U123|U124,CONTIGUOUS,0,"Data Channel 
+(First phase backdoor) 
+",988,1024,3570,3606,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E17,Configurable Bounce,Configurable Bounce,network technique,U125,U125,EXACT_WITHIN_MENTION_WINDOW,U125,U125,CONTIGUOUS,0,"Configurable Bounce 
+",1026,1045,3608,3627,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E18,APT Botnet A,APT Botnet A,botnet,U126,U126,EXACT_WITHIN_MENTION_WINDOW,U126,U126,CONTIGUOUS,0,"APT Botnet A 
+",1047,1059,3629,3641,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00003,E19,APT Botnet B,APT Botnet B,botnet,U128,U128,EXACT_WITHIN_MENTION_WINDOW,U128,U128,CONTIGUOUS,0,"APT Botnet B 
+",1065,1077,3647,3659,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E1,XecScan,XecScan,software tool,U074,U074,EXACT_WITHIN_MENTION_WINDOW,U074,U074,CONTIGUOUS,0,"XecScan:	",398,405,4279,4286,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E2,Yara,Yara,software tool,U083,U083,EXACT_WITHIN_MENTION_WINDOW,U083,U083,CONTIGUOUS,0,"Yara:	",435,439,4316,4320,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E3,icap yara plugin,"icap	  yara	  plugin",software plugin,U114|U115|U116,U114|U115|U116,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U114|U115|U116,U114|U115|U116,CONTIGUOUS,0,"icap	  yara	  plugin:	",646,668,4527,4549,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E4,c_icap_yara,c_icap_yara,software repository,U117|U118,U117|U118,EXACT_WITHIN_MENTION_WINDOW,U117|U118,U117|U118,CONTIGUOUS,0,"  hPps://github.com/fygrave/
+c_icap_yara	",700,711,4581,4592,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E5,eyepkﬂow,eyepkﬂow,software project,U130,U130,EXACT_WITHIN_MENTION_WINDOW,U130,U130,CONTIGUOUS,0,"hPps://github.com/fygrave/eyepkﬂow	",829,837,4710,4718,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E6,Moloch,Moloch,software tool,U144,U144,EXACT_WITHIN_MENTION_WINDOW,U144,U144,CONTIGUOUS,0,"  Moloch	",886,892,4767,4773,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E7,yaraMail,yaraMail,software tool,U153,U153,EXACT_WITHIN_MENTION_WINDOW,U153,U153,CONTIGUOUS,0,"hPps://github.com/kevthehermit/yaraMail	",986,994,4867,4875,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E8,YaraPcap,YaraPcap,software tool,U161,U161,EXACT_WITHIN_MENTION_WINDOW,U161,U161,CONTIGUOUS,0,"hPps://github.com/kevthehermit/YaraPcap	",1056,1064,4937,4945,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E9,government,government,victim sector,U185,U185,EXACT_WITHIN_MENTION_WINDOW,U185,U185,CONTIGUOUS,0,"  government	",1228,1238,5109,5119,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E10,private sector,"private	  sector",victim sector,U187|U188,U187|U188,WHITESPACE_NORMALIZED_WITHIN_MENTION_WINDOW,U187|U188,U187|U188,CONTIGUOUS,0,"  private	  sector	",1249,1266,5130,5147,1.0
+AN:05f1beceab73155d552a5ee919aebc4c8e92c609,AN:05f1beceab73155d552a5ee919aebc4c8e92c609::chunk-00004,E11,Taiwan,Taiwan,geographic location,U191,U191,EXACT_WITHIN_MENTION_WINDOW,U191,U191,CONTIGUOUS,0,"  Taiwan	",1281,1287,5162,5168,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,E1,Deep Panda,Deep Panda,Chinese APT group,U014|U015,U014|U015,EXACT_WITHIN_MENTION_WINDOW,U014|U015,U014|U015,CONTIGUOUS,0,"During the past month, FortiEDR detected a campaign by Deep Panda, a Chinese APT group. The group
+exploited the infamous Log4Shell vulnerability in VMware Horizon servers. The nature of targeting was
+",406,416,406,416,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,E2,Log4Shell vulnerability,Log4Shell vulnerability,vulnerability,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"exploited the infamous Log4Shell vulnerability in VMware Horizon servers. The nature of targeting was
+",472,495,472,495,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,E4,"financial, academic, cosmetics, and travel industries","financial, academic, cosmetics, and travel industries",targeted industries,U017,U017,EXACT_WITHIN_MENTION_WINDOW,U017,U017,CONTIGUOUS,0,"same dates. The victims belong to the financial, academic, cosmetics, and travel industries.
+",693,746,693,746,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,E6,kernel rootkit,kernel rootkit,malware,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"leads from the backdoor led us to discover a novel kernel rootkit signed with a stolen digital certificate.
+",899,913,899,913,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,E7,stolen digital certificate,stolen digital certificate,digital certificate,U019,U019,EXACT_WITHIN_MENTION_WINDOW,U019,U019,CONTIGUOUS,0,"leads from the backdoor led us to discover a novel kernel rootkit signed with a stolen digital certificate.
+",928,954,928,954,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00001,E8,Winnti,Winnti,Chinese APT group,U020,U020,EXACT_WITHIN_MENTION_WINDOW,U020,U020,CONTIGUOUS,0,"We found that the same certificate was also used by another Chinese APT group, named Winnti, to sign
+",1041,1047,1041,1047,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E1,PowerShell process,PowerShell process,software process,U002,U002,EXACT_WITHIN_MENTION_WINDOW,U002,U002,CONTIGUOUS,0,"spawned a new PowerShell process to download and execute a chain of scripts that ended with the
+",79,97,1491,1509,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E2,malicious DLL,malicious DLL,malicious software module,U003,U003,EXACT_WITHIN_MENTION_WINDOW,U003,U003,CONTIGUOUS,0,"installation of a malicious DLL. 
+",179,192,1591,1604,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E3,PowerShell command,PowerShell command,software command,U009,U009,EXACT_WITHIN_MENTION_WINDOW,U009,U009,CONTIGUOUS,0,"The encoded PowerShell command downloads another PowerShell script from a remote server and
+",302,320,1714,1732,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E5,1.bat,1.bat,software file,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"The next stage PowerShell script downloads three additional files from the same server: 1.bat, syn.exe
+",524,529,1936,1941,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E6,syn.exe,syn.exe,software file,U012,U012,EXACT_WITHIN_MENTION_WINDOW,U012,U012,CONTIGUOUS,0,"The next stage PowerShell script downloads three additional files from the same server: 1.bat, syn.exe
+",531,538,1943,1950,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E8,syn.exe,syn.exe,software program,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"syn.exe is a program that loads its first command-line argument using LoadLibrary, in this case, 1.dll.
+",812,819,2224,2231,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E9,1.dll,1.dll,software module,U022,U022,EXACT_WITHIN_MENTION_WINDOW,U022,U022,CONTIGUOUS,0,"syn.exe is a program that loads its first command-line argument using LoadLibrary, in this case, 1.dll.
+",909,914,2321,2326,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E10,Milestone,Milestone,backdoor malware,U023,U023,EXACT_WITHIN_MENTION_WINDOW,U023,U023,CONTIGUOUS,0,"The 1.dll module is the final payload, a backdoor that we have dubbed Milestone. Its code is based on the
+",986,995,2398,2407,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E11,Gh0st RAT/Netbot Attacker,Gh0st RAT/Netbot Attacker,malware,U024,U024,EXACT_WITHIN_MENTION_WINDOW,U024,U024,CONTIGUOUS,0,"leaked source code of Gh0st RAT/Netbot Attacker and is packed with Themida.
+",1044,1069,2456,2481,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E12,Themida,Themida,software packer,U024,U024,EXACT_WITHIN_MENTION_WINDOW,U024,U024,CONTIGUOUS,0,"leaked source code of Gh0st RAT/Netbot Attacker and is packed with Themida.
+",1089,1096,2501,2508,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E13,%APPDATA%\newdev.dll,%APPDATA%\newdev.dll,file path,U025,U025,EXACT_WITHIN_MENTION_WINDOW,U025,U025,CONTIGUOUS,0,"The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+",1128,1148,2540,2560,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E14,msupdate2,msupdate2,service name,U025|U026,U025|U026,EXACT_WITHIN_MENTION_WINDOW,U025|U026,U025|U026,CONTIGUOUS,0,"The backdoor copies itself to %APPDATA%\newdev.dll and creates a service named msupdate2 by
+creating the service entry directly in the registry. Several other service names and descriptions have been
+",1177,1186,2589,2598,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E15,registry,registry,system registry,U026,U026,EXACT_WITHIN_MENTION_WINDOW,U026,U026,CONTIGUOUS,0,"creating the service entry directly in the registry. Several other service names and descriptions have been
+",1233,1241,2645,2653,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E16,Microsoft newdev.dll,Microsoft newdev.dll,legitimate software module,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"While it has the same name as the legitimate Microsoft newdev.dll, it has only two of the real
+",1431,1451,2843,2863,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00002,E17,newdev.dll,newdev.dll,software module,U029,U029,EXACT_WITHIN_MENTION_WINDOW,U029,U029,CONTIGUOUS,0,"While it has the same name as the legitimate Microsoft newdev.dll, it has only two of the real
+",1441,1451,2853,2863,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,E1,Gh0st RAT,Gh0st RAT,malware,U008,U008,EXACT_WITHIN_MENTION_WINDOW,U008,U008,CONTIGUOUS,0,"Overall, the backdoor has capabilities similar to Gh0st RAT’s, with notable differences. Its C2
+",252,261,3056,3065,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,E2,CMD command,CMD command,command,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"differences in commands as well. For example, in the CMD command, some variants first copy cmd.exe
+",449,460,3253,3264,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,E3,cmd.exe,cmd.exe,file name,U010,U010,EXACT_WITHIN_MENTION_WINDOW,U010,U010,CONTIGUOUS,0,"differences in commands as well. For example, in the CMD command, some variants first copy cmd.exe
+",487,494,3291,3298,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,E5,MileStone2016,MileStone2016,malware version string,U015,U015,EXACT_WITHIN_MENTION_WINDOW,U015,U015,CONTIGUOUS,0,"compiled in 2016 contain the version string MileStone2016, while those compiled in 2017 contain
+",912,925,3716,3729,1.0
+AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8,AN:065fe12cd3ae9dd718d0d2d9032ff16f2e12d7a8::chunk-00003,E6,MileStone2017,MileStone2017,malware version string,U016,U016,EXACT_WITHIN_MENTION_WINDOW,U016,U016,CONTIGUOUS,0,"MileStone2017. The samples used in the recent infections we detected are only the 2017 variants.
+",964,977,3768,3781,1.0

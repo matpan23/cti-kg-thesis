@@ -1,0 +1,10 @@
+{
+  "status": "ALL_CHUNKS_COMPLETED_IN_MEMORY_AND_CHECKPOINT",
+  "chunks_total": 20,
+  "checkpoint_loaded_at_process_start": 20,
+  "api_calls_this_process": 0,
+  "results_available": 20,
+  "usable": 20,
+  "invalid_or_failed": 0,
+  "checkpoint_path": "outputs\\week5\\extraction_v6\\smoke_batch\\raw\\checkpoint_results.jsonl"
+}
