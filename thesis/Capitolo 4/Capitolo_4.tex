@@ -127,17 +127,21 @@ Le relazioni tra entità canoniche sono di due tipi distinti. Una \texttt{OBSERV
 \subsection{La procedura di entity resolution}
 \label{subsec:cascade}
 
-L'entity resolution cross-report è organizzata come una sequenza di stadi, ciascuno attivabile o disattivabile in modo indipendente:
+L'entity resolution cross-report è organizzata come una sequenza di stadi, ciascuno attivabile o disattivabile in modo indipendente. Le decisioni sono prese da una struttura union-find con vincoli di separazione: due nomi marcati come distinti non finiscono mai nello stesso cluster, neanche per transitività.
 \begin{enumerate}
-    \item \textbf{blocking}: si confrontano solo menzioni di tipo compatibile; gli identificatori tecnici (CVE, hash, indirizzi IP, domini, URL) vengono normalizzati, ad esempio riportando \texttt{evil[.]com} alla forma \texttt{evil.com};
-    \item \textbf{similarità di stringa}: varianti ortografiche, acronimi e forme con o senza spazi;
+    \item \textbf{blocking e candidati}: si confrontano solo menzioni di famiglia compatibile (attori, malware, campagne), e solo le coppie proposte dalla vicinanza negli embedding o dalla similarità di stringa; gli identificatori tecnici (CVE, hash, indirizzi IP, domini, URL) vengono normalizzati, ad esempio riportando \texttt{evil[.]com} alla forma \texttt{evil.com}, e trattati a parte;
+    \item \textbf{vincoli di separazione}: nomi che contengono numeri diversi, come \emph{APT28} e \emph{APT29}, non possono essere fusi;
+    \item \textbf{similarità di stringa}: varianti ortografiche e forme con o senza spazi e trattini;
     \item \textbf{alias dichiarati nel testo}: equivalenze affermate dai report stessi, con espressioni come \emph{also known as} o \emph{tracked as} e con forme del tipo \emph{nome (alias)};
     \item \textbf{similarità semantica}: embedding del nome insieme al contesto testuale della menzione, cioè la frase di evidenza che la contiene;
-    \item \textbf{contesto nel grafo}: sovrapposizione di vicini, strumenti, vittime e infrastrutture;
-    \item \textbf{compatibilità temporale}: esclusione di fusioni tra entità attive in periodi incompatibili;
-    \item \textbf{adjudication con modello linguistico}: solo sui candidati vicini alla soglia, con le evidenze testuali affiancate; le risposte negative diventano vincoli di separazione, che impediscono la fusione anche per transitività;
+    \item \textbf{contesto nel grafo}: la sovrapposizione dei vicini nel grafo, pesata per rarità, si somma alla similarità semantica;
+    \item \textbf{compatibilità temporale}: un vincolo di separazione tra nomi i cui report distano più di tre anni;
+    \item \textbf{adjudication con modello linguistico}: solo sui candidati vicini alla soglia, con le evidenze testuali affiancate; le risposte negative diventano vincoli di separazione;
     \item \textbf{scrittura delle decisioni} come archi tipizzati e versionati.
 \end{enumerate}
+
+\noindent
+L'implementazione e i parametri sono descritti nella Sezione~\ref{sec:impl_er}. Nel grafo costruito per la tesi si adotta una politica conservativa: solo identità di stringa e alias dichiarati producono \texttt{SAME\_AS}, le coppie confermate dal modello diventano \texttt{POSSIBLY\_SAME\_AS} e gli embedding servono solo a generare candidati (Sezione~\ref{sec:er_regola}).
 
 \noindent
 Una regola di protezione si applica a tutti gli stadi: due identificatori tecnici diversi non vengono mai fusi, per quanto simili. \texttt{CVE-2023-38831} e \texttt{CVE-2023-38832} hanno una similarità di stringa altissima ma indicano vulnerabilità diverse; per questi elementi l'unica fusione ammessa è l'uguaglianza esatta dopo normalizzazione. Coerentemente con la regola di non contaminazione, nessuno stadio usa liste esterne di alias: le equivalenze devono emergere dal testo e dal grafo.
