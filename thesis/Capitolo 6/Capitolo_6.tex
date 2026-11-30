@@ -23,7 +23,7 @@ Criterio & Soglia o regola & Risultato & Esito & Lettura \\
 \endhead
 \bottomrule
 \endfoot
-Calibrazione degli annotatori del gold & $\geq 22/24$ e $\geq 3/4$ per famiglia di regole & A 24/24, B 24/24 (pilota) & Superato & Linee guida applicate prima di annotare. \\
+Calibrazione degli annotatori del gold & $\geq 22/24$ e $\geq 3/4$ per famiglia di regole & A 24/24, B 24/24 (v1.2) & Superato & Linee guida applicate prima di annotare. \\
 Cancello 3, entità & $\kappa \geq 0{,}70$ per lotto & $\kappa$ da 0{,}781 a 0{,}910 in tutti i lotti & Superato & Inventario delle entità affidabile. \\
 Cancello 3, relazioni & $\kappa \geq 0{,}70$ per lotto & due lotti sotto soglia (0{,}689; 0{,}462); dopo la revisione delle regole 0{,}880 e 0{,}741 su campioni di 60 item & Superato dopo riparazione & Causa: liste e tabelle (Sez.~\ref{subsec:pilota_campagna}). \\
 Canonicalizzazione semantica dei predicati & precisione $\geq 0{,}85$; $\kappa \geq 0{,}70$ & 0{,}265 ($\kappa$ 0{,}896); dopo la riparazione 0{,}474 ($\kappa$ 0{,}791) & Non superato & Il predicato cambia senso con gli argomenti. \\
@@ -192,7 +192,7 @@ Sulle entità che alimentano l'entity resolution, attori e malware/tool, la v6.1
 \end{itemize}
 
 \paragraph{Sensibilità all'annotatore.}
-Il gold di relazione conserva le formulazioni dei due annotatori, che sono modelli di due famiglie diverse tra loro; dal lotto L1 nessuno dei due è della famiglia dell'estrattore, mentre nel pilota l'annotatore B lo era (Sezione~\ref{subsec:annotatori}). Scegliere le formulazioni dell'uno o dell'altro avrebbe potuto cambiare il risultato. La misura esclude questo effetto: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
+Il gold di relazione conserva le formulazioni dei due annotatori, che sono modelli di due famiglie diverse tra loro e diverse da quella dell'estrattore (Sezione~\ref{subsec:annotatori}). Scegliere le formulazioni dell'uno o dell'altro avrebbe potuto cambiare il risultato. La misura esclude questo effetto: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
 
 \paragraph{Provenienza.}
 Tutte le asserzioni caricate nel grafo superano la verifica della Sezione~\ref{sec:impl_neo4j}: ognuna ha un chunk di origine, i due estremi e uno span di evidenza che è una porzione esatta del testo del report. L'\emph{unsupported edge rate} è quindi nullo per costruzione, perché l'ancoraggio scarta ciò che non riesce a verificare. Il costo di questa garanzia ricade sul recall, come mostra l'analisi seguente.
