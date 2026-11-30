@@ -14,7 +14,7 @@ Ogni esperimento ha un file di configurazione versionato e un seed. Gli artefatt
 \section{Corpus}
 \label{sec:impl_corpus}
 
-Il corpus nasce dall'unione di tre collezioni di report pubblici: APTnotes, la CyberMonitor APT Campaign Collection e una raccolta di report recenti. Il testo dei documenti PDF è estratto con PyMuPDF~\cite{PyMuPDF} (versione 1.28.2) e ricostruito in una rappresentazione unica, che diventa la sorgente di tutti gli offset successivi.
+Il corpus nasce dall'unione di tre collezioni di report pubblici: APTnotes~\cite{APTnotes}, la CyberMonitor APT Campaign Collection~\cite{CyberMonitor} e una raccolta di report recenti. Il testo dei documenti PDF è estratto con PyMuPDF~\cite{PyMuPDF} (versione 1.28.2) e ricostruito in una rappresentazione unica, che diventa la sorgente di tutti gli offset successivi.
 
 \noindent
 La deduplicazione avviene in due fasi. La prima elimina i file identici tramite hash esatto. La seconda individua i near-duplicate: ogni documento, normalizzato solo in memoria, è rappresentato da shingle di cinque parole, e per ogni coppia viene calcolata la similarità di Jaccard, con una firma MinHash~\cite{Broder1997} a 128 permutazioni a supporto. Le coppie con similarità almeno pari a 0{,}60 entrano in una coda di revisione manuale: nessun documento viene eliminato automaticamente. La revisione ha confermato 52 coppie come stesso report, portando il corpus finale a 988 documenti.

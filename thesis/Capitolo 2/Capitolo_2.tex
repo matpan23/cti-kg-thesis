@@ -104,6 +104,10 @@ CTINexus propone una pipeline basata su Large Language Models per estrarre conos
 
 
 \noindent
+Prima degli LLM, diversi sistemi hanno estratto dai report CTI il comportamento degli attaccanti per ricondurlo a un vocabolario noto. TTPDrill estrae le azioni di minaccia e le mappa su tecniche di ATT\&CK e CAPEC tramite un'ontologia~\cite{TTPDrill}. EXTRACTOR ricostruisce dai report il comportamento d'attacco sotto forma di grafo~\cite{EXTRACTOR}. AttacKG costruisce grafi d'attacco dai singoli report e li aggrega in un \emph{technique knowledge graph} usando modelli ricavati da ATT\&CK~\cite{AttacKG}. LADDER estrae pattern d'attacco dai report e li collega alle tecniche di ATT\&CK~\cite{LADDER}. Questi sistemi puntano a tecniche e procedure in uno schema dato; non affrontano l'estrazione a schema aperto né la riconciliazione delle entità tra report diversi.
+
+
+\noindent
 EDC affronta direttamente la Knowledge Graph Construction in assenza di uno schema predefinito \cite{EDC}. Il paradigma \emph{Extract, Define, Canonicalize} che introduce è un riferimento metodologico per la fase di canonicalizzazione sviluppata nella tesi.
 
 
@@ -116,11 +120,19 @@ HiP si occupa in modo specifico della nomenclatura dei threat actor, costruendo 
 
 
 \noindent
-Un altro filone riguarda l'uso dei Knowledge Graph per il retrieval. McGreivy et al. mostrano, in un dominio diverso dalla cybersecurity, che una rappresentazione a Knowledge Graph permette di recuperare relazioni globali e cross-documento difficili da ottenere con un retrieval basato solo su frammenti testuali \cite{Forest}. Il principio interessa anche questa tesi, che punta a usare il grafo consolidato per correlare informazioni distribuite tra più report.
+Un altro filone riguarda l'uso dei Knowledge Graph per il retrieval. La \emph{Retrieval-Augmented Generation} (RAG) affianca a un modello generativo i passaggi recuperati da un indice di documenti~\cite{RAG}. GraphRAG costruisce con un LLM un grafo delle entità del corpus, lo divide in comunità con l'algoritmo di Leiden e ne riassume ciascuna, per rispondere a domande globali che il recupero di singoli passaggi non copre~\cite{GraphRAG}. LightRAG combina un indice a grafo con il recupero vettoriale su due livelli, entità specifiche e temi generali~\cite{LightRAG}. La RQ4 della tesi confronta proprio un recupero basato sul grafo con quello sul testo e con la loro combinazione.
 
 
 \noindent
-Infine, il SoK di B{\"u}chel et al. analizza sistematicamente gli approcci all'estrazione automatica di Tattiche, Tecniche e Procedure da report CTI \cite{SoKTTP}. Gli autori rilevano che i sistemi sono difficili da confrontare perché usano dataset, ontologie e configurazioni sperimentali diversi, e indicano la necessità di valutazioni riproducibili e di confronti con baseline adeguate.
+McGreivy et al. mostrano, in un dominio diverso dalla cybersecurity, che una rappresentazione a Knowledge Graph permette di recuperare relazioni globali e cross-documento difficili da ottenere con un retrieval basato solo su frammenti testuali \cite{Forest}. Il principio interessa anche questa tesi, che punta a usare il grafo consolidato per correlare informazioni distribuite tra più report.
+
+
+\noindent
+Infine, questa tesi usa modelli linguistici come annotatori del gold e prova a usarli come giudici, e la letteratura offre indicazioni su entrambi gli usi. Gilardi et al. mostrano che ChatGPT supera i crowd worker in diversi compiti di annotazione di testi, sia in accuratezza sia in accordo tra annotatori, a un costo molto minore~\cite{Gilardi2023}. La survey di Tan et al. raccoglie gli usi degli LLM per annotare e generare dati e ne discute i limiti, tra cui i bias del modello e la difficoltà di valutare la qualità delle etichette senza un riferimento umano~\cite{Tan2024}. Zheng et al. trovano che un modello forte usato come giudice concorda con le preferenze umane quanto due persone tra loro, ma documentano bias di posizione, di lunghezza e di preferenza per le proprie risposte~\cite{Zheng2023}. Da qui le scelte della tesi: annotatori di famiglie diverse, calibrati e indipendenti, con un arbitro umano (Sezione~\ref{sec:gold_set}), e giudici usati solo dopo una validazione su giudizi umani con soglia fissata in anticipo.
+
+
+\noindent
+Il SoK di B{\"u}chel et al. analizza sistematicamente gli approcci all'estrazione automatica di Tattiche, Tecniche e Procedure da report CTI \cite{SoKTTP}. Gli autori rilevano che i sistemi sono difficili da confrontare perché usano dataset, ontologie e configurazioni sperimentali diversi, e indicano la necessità di valutazioni riproducibili e di confronti con baseline adeguate.
 
 \section{Research gap}
 \label{sec:research_gap}

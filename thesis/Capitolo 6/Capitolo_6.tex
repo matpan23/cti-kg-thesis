@@ -11,7 +11,7 @@ Prima di ogni misura il piano di lavoro e la specifica di valutazione hanno fiss
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.15}
-\begin{longtable}{>{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}p{2.9cm}}
+\begin{longtable}{>{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}p{2.2cm}}
 \caption{Criteri fissati prima dei risultati, con l'esito.}\label{tab:criteri}\\
 \toprule
 Criterio & Soglia o regola & Risultato & Esito & Lettura \\
@@ -23,19 +23,19 @@ Criterio & Soglia o regola & Risultato & Esito & Lettura \\
 \endhead
 \bottomrule
 \endfoot
-Calibrazione degli annotatori del gold & $\geq 22/24$ e $\geq 3/4$ per famiglia di regole & A 24/24, B 24/24 & Superato & Entrambi i modelli applicano le linee guida prima di annotare. \\
-Cancello 3, entità & $\kappa \geq 0{,}70$ per lotto & $\kappa$ da 0{,}781 a 0{,}910 in tutti i lotti & Superato & L'inventario delle entità del gold è affidabile. \\
-Cancello 3, relazioni & $\kappa \geq 0{,}70$ per lotto & due lotti sotto soglia (0{,}689; 0{,}462); dopo la revisione delle regole 0{,}880 e 0{,}741 su campioni di 60 item & Superato dopo riparazione & Il disaccordo nasceva da liste e tabelle; le decisioni originali non sono cambiate. \\
-Canonicalizzazione semantica dei predicati & precisione $\geq 0{,}85$; $\kappa \geq 0{,}70$ & 0{,}265 ($\kappa$ 0{,}896); dopo la riparazione 0{,}474 ($\kappa$ 0{,}791) & Non superato & Lo stesso predicato cambia significato con gli argomenti. \\
-Normalizzazione deterministica & precisione $\geq 0{,}85$; $\kappa \geq 0{,}70$ & 0{,}130 (solo A 0{,}110, solo B 0{,}185); $\kappa$ 0{,}548 & Non superato & Affidabile solo tra asserzioni con gli stessi estremi. \\
-Cancello 4 & Relation Partial F1 $\geq 0{,}75$ & 0{,}171 (v6.1) & Non superato & Il limite è l'individuazione delle coppie; la soglia non aveva un riferimento in letteratura. \\
-Vincolo sui false merge in DEV & false merge su DEV non superiore alla configurazione di partenza & v6.1: rispettato a ogni stadio; v5.2: non rispettabile negli stadi con contesto di grafo e modello & Superato (v6.1) & Le soglie di similarità restano alte, e gli stadi dopo gli alias aggiungono poco. \\
-Cancello 5 & cascata migliore di exact match e Neo4j GraphRAG sul collegamento cross-report, false merge non superiore a STRING & 51 cluster collegati contro 44 e 24; false merge 0{,}157 contro 0{,}000 & Non superato & Batte entrambi sul collegamento; i false merge sono alias contesi tra vendor. \\
-Precisione delle fusioni tra tipi di entità & $\geq 0{,}85$ & 0{,}33 & Non superato & Il modello fonde lungo la gerarchia: i tipi canonici sono categorie. \\
-Cancello 6 & risposte corrette a tutte le 20 query & precisione 0{,}74 sulle righe valutate & Non superato & Il grafo è utile sulle domande centrate sulle entità. \\
-Validazione del giudice LLM & $\kappa \geq 0{,}60$ con limite inferiore $\geq 0{,}40$ & gpt-4.1-mini 0{,}30; Llama-3.3-70B 0{,}04 & Non superato & La valutazione resta umana. \\
-Ablation A1, regola di decisione & aperto $-$ chiuso $\geq 0$ su Coppie e Partial, intervallo non tutto sotto zero & $+0{,}026$ e $+0{,}122$ & Superato & Lo schema aperto non perde sulle relazioni. \\
-Ablation A1, aspettativa & lo schema chiuso è favorito sullo Strict & Strict 0{,}017 contro 0{,}084 & Smentita & Le etichette STIX non coincidono con i predicati del gold. \\
+Calibrazione degli annotatori del gold & $\geq 22/24$ e $\geq 3/4$ per famiglia di regole & A 24/24, B 24/24 (pilota) & Superato & Linee guida applicate prima di annotare. \\
+Cancello 3, entità & $\kappa \geq 0{,}70$ per lotto & $\kappa$ da 0{,}781 a 0{,}910 in tutti i lotti & Superato & Inventario delle entità affidabile. \\
+Cancello 3, relazioni & $\kappa \geq 0{,}70$ per lotto & due lotti sotto soglia (0{,}689; 0{,}462); dopo la revisione delle regole 0{,}880 e 0{,}741 su campioni di 60 item & Superato dopo riparazione & Causa: liste e tabelle (Sez.~\ref{subsec:pilota_campagna}). \\
+Canonicalizzazione semantica dei predicati & precisione $\geq 0{,}85$; $\kappa \geq 0{,}70$ & 0{,}265 ($\kappa$ 0{,}896); dopo la riparazione 0{,}474 ($\kappa$ 0{,}791) & Non superato & Il predicato cambia senso con gli argomenti. \\
+Normalizzazione deterministica & precisione $\geq 0{,}85$; $\kappa \geq 0{,}70$ & 0{,}130 (solo A 0{,}110, solo B 0{,}185); $\kappa$ 0{,}548 & Non superato & Affidabile solo a estremi uguali. \\
+Cancello 4 & Relation Partial F1 $\geq 0{,}75$ & 0{,}171 (v6.1) & Non superato & Il limite è trovare le coppie. \\
+Vincolo sui false merge in DEV & false merge su DEV non superiore alla configurazione di partenza & v6.1: rispettato a ogni stadio; v5.2: non rispettabile negli stadi con contesto di grafo e modello & Superato (v6.1) & Soglie alte: oltre gli alias si aggiunge poco. \\
+Cancello 5 & cascata migliore di exact match e Neo4j GraphRAG sul collegamento cross-report, false merge non superiore a STRING & 51 cluster collegati contro 44 e 24; false merge 0{,}157 contro 0{,}000 & Non superato & Errori da alias contesi tra vendor. \\
+Precisione delle fusioni tra tipi di entità & $\geq 0{,}85$ & 0{,}33 & Non superato & Fusioni lungo la gerarchia. \\
+Cancello 6 & risposte corrette a tutte le 20 query & precisione 0{,}74 sulle righe valutate & Non superato & Utile sulle domande per entità. \\
+Validazione del giudice LLM & $\kappa \geq 0{,}60$ con limite inferiore $\geq 0{,}40$ & gpt-4.1-mini 0{,}30; Llama-3.3-70B 0{,}04 & Non superato & Valutazione umana. \\
+Ablation A1, regola di decisione & aperto $-$ chiuso $\geq 0$ su Coppie e Partial, intervallo non tutto sotto zero & $+0{,}026$ e $+0{,}122$ & Superato & Lo schema aperto non perde. \\
+Ablation A1, aspettativa & lo schema chiuso è favorito sullo Strict & Strict 0{,}017 contro 0{,}084 & Smentita & STIX non coincide con i predicati del gold. \\
 \end{longtable}
 }
 
@@ -192,7 +192,7 @@ Sulle entità che alimentano l'entity resolution, attori e malware/tool, la v6.1
 \end{itemize}
 
 \paragraph{Sensibilità all'annotatore.}
-Il gold di relazione conserva le formulazioni dei due annotatori, che sono modelli di due famiglie diverse tra loro e diverse da quella dell'estrattore. Scegliere le formulazioni dell'uno o dell'altro avrebbe potuto cambiare il risultato. La misura esclude questo effetto: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
+Il gold di relazione conserva le formulazioni dei due annotatori, che sono modelli di due famiglie diverse tra loro; dal lotto L1 nessuno dei due è della famiglia dell'estrattore, mentre nel pilota l'annotatore B lo era (Sezione~\ref{subsec:annotatori}). Scegliere le formulazioni dell'uno o dell'altro avrebbe potuto cambiare il risultato. La misura esclude questo effetto: il Relation Partial della v6.1 vale 0{,}171 con \texttt{A\_OR\_B}, 0{,}158 con le sole formulazioni di A e 0{,}157 con le sole formulazioni di B. Per la v5.2 i valori sono 0{,}100, 0{,}088 e 0{,}093.
 
 \paragraph{Provenienza.}
 Tutte le asserzioni caricate nel grafo superano la verifica della Sezione~\ref{sec:impl_neo4j}: ognuna ha un chunk di origine, i due estremi e uno span di evidenza che è una porzione esatta del testo del report. L'\emph{unsupported edge rate} è quindi nullo per costruzione, perché l'ancoraggio scarta ciò che non riesce a verificare. Il costo di questa garanzia ricade sul recall, come mostra l'analisi seguente.
@@ -534,7 +534,7 @@ Il Cancello~6 non è superato nella forma in cui era scritto, che richiedeva ris
 Le risposte attese non erano state scritte a partire dai report prima di interrogare il grafo; per questo la misura è di precisione con evidenza e non di recall. Q08 vuota, per esempio, è coerente con il livello~1, ma non dice se nei report esistano relazioni incerte su Winnti.
 
 \paragraph{Il giudice LLM non sostituisce la valutazione umana.}
-Prima della valutazione umana completa si è provato a usare un giudice LLM con una rubrica per tipo di query, validandolo sulle righe valutate a mano. La regola, fissata prima di vedere i risultati, richiedeva $\kappa \geq 0{,}60$ sulla distinzione corretto/non corretto, con limite inferiore dell'intervallo $\geq 0{,}40$.
+Prima della valutazione umana completa si è provato a usare un giudice LLM~\cite{Zheng2023} con una rubrica per tipo di query, validandolo sulle righe valutate a mano. La regola, fissata prima di vedere i risultati, richiedeva $\kappa \geq 0{,}60$ sulla distinzione corretto/non corretto, con limite inferiore dell'intervallo $\geq 0{,}40$.
 
 \begin{table}[ht]
 \centering

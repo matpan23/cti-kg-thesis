@@ -154,6 +154,21 @@ Una valutazione esplicita serve in particolare nel dominio CTI, dove, come osser
 \noindent
 I contributi sono ripresi nel Capitolo~\ref{chap:conclusioni} alla luce dei risultati sperimentali.
 
+\section{Risultati principali}
+\label{sec:risultati_principali}
+
+I risultati principali, discussi nei Capitoli~\ref{chap:risultati} e~\ref{chap:er}, sono cinque.
+\begin{enumerate}
+    \item \textbf{Estrazione verificabile ma incompleta.} Ogni asserzione del grafo è ancorata a uno span esatto del report. L'estrazione supera Neo4j GraphRAG sullo stesso gold (Relation Partial F1 0{,}171 contro 0{,}035), ma resta lontana dalla soglia fissata di 0{,}75.
+    \item \textbf{Schema emergente: tipi sì, predicati solo in parte.} I tipi indotti sono stabili e corrispondono per il 97\% a oggetti STIX~2.1. La normalizzazione dei predicati è affidabile solo tra asserzioni con gli stessi estremi; quella semantica produce categorie ampie anziché sinonimi.
+    \item \textbf{Entity resolution guidata dagli alias nei testi.} La cascata supera i resolver di Neo4j GraphRAG (B$^3$ F1 0{,}737 contro 0{,}640; 51 cluster collegati tra report contro 24), ma il guadagno viene quasi tutto dagli alias dichiarati nei report.
+    \item \textbf{Le fusioni errate hanno poche cause.} Il 99\% dei false merge deriva da dieci alias contesi tra vendor, e le fusioni proposte dagli embedding sono quasi sempre sbagliate. Per questo il grafo adotta una regola conservativa: solo identità di stringa e alias dichiarati producono \texttt{SAME\_AS}.
+    \item \textbf{Il grafo è un indice delle entità, non dei documenti.} Per trovare documenti correlati il testo funziona meglio; il grafo risponde alle domande centrate su un'entità con l'evidenza di origine e, insieme al recupero vettoriale, raddoppia l'evidenza trovata nelle domande multi-hop.
+\end{enumerate}
+
+\noindent
+Diversi criteri di successo fissati in partenza non sono superati, e sono riportati come tali.
+
 \section{Struttura della tesi}
 \label{sec:struttura_tesi}
 

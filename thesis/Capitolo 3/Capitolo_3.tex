@@ -105,7 +105,7 @@ In questa fase le liste pubbliche di alias servono solo a misurare quanto il pro
 \end{itemize}
 Quest'ultima categoria viene usata per costruire casi negativi difficili, utili a valutare il rischio di over-merge.
 
-Il corpus finale è composto da 988 report, ottenuti unendo tre collezioni: APTnotes (258 report), CyberMonitor APT Campaign Collection (635) e una raccolta di report recenti fornita per la tesi (95). La deduplicazione ha rimosso prima i duplicati esatti e poi 52 near-duplicate confermati manualmente, cioè ripubblicazioni dello stesso report con formattazione diversa. Il testo di ciascun report è ricostruito dal documento originale ed è identificato da un hash SHA-256, così che ogni offset successivo faccia riferimento a una rappresentazione immutabile.
+Il corpus finale è composto da 988 report, ottenuti unendo tre collezioni: APTnotes~\cite{APTnotes} (258 report), CyberMonitor APT Campaign Collection~\cite{CyberMonitor} (635) e una raccolta di report recenti fornita per la tesi (95). La deduplicazione ha rimosso prima i duplicati esatti e poi 52 near-duplicate confermati manualmente, cioè ripubblicazioni dello stesso report con formattazione diversa. Il testo di ciascun report è ricostruito dal documento originale ed è identificato da un hash SHA-256, così che ogni offset successivo faccia riferimento a una rappresentazione immutabile.
 
 \begin{table}[ht]
 \centering
@@ -133,78 +133,73 @@ La verifica preliminare conferma che il problema affrontato è presente nei dati
 \section{Costruzione del gold set}
 \label{sec:gold_set}
 
-Per valutare l'estrazione serve un insieme di riferimento indipendente dalle predizioni del sistema. Il gold set viene costruito su un sottoinsieme stratificato del corpus: la selezione prevista comprende fino a 25 report, bilanciati rispetto alle fonti, con un sovracampionamento dei documenti che contengono entità rilevanti per la correlazione cross-report. Il sovracampionamento è voluto: uno degli obiettivi principali della tesi è il collegamento tra documenti diversi, e il gold set deve contenere abbastanza casi in cui questo fenomeno si possa osservare.
+Per valutare l'estrazione serve un insieme di riferimento indipendente dalle predizioni del sistema. Il gold set è stato costruito su 25 report del corpus, scelti con una selezione stratificata e deterministica (seme 42), e annotato da due modelli linguistici con un arbitro umano.
 
+\subsection{Selezione dei report}
+\label{subsec:selezione_gold}
+
+La selezione è partita dai 891 report annotabili in tempi ragionevoli: al massimo 50 chunk e 80.000 caratteri, almeno un chunk ancorato al testo e non più del 10\% di chunk falliti nell'estrazione preliminare. I 25 report sono stati divisi in tre strati:
+\begin{itemize}
+    \item \textbf{multi-alias} (10 report): report che citano cluster di alias attestati presso più vendor (Sezione~\ref{sec:corpus}), ordinati per numero di cluster ogni 10 chunk e poi per densità di asserzioni. È il sovracampionamento voluto: uno degli obiettivi della tesi è il collegamento tra documenti diversi, e il gold deve contenere abbastanza casi in cui il fenomeno si osserva. I 10 report coprono 53 cluster di alias;
+    \item \textbf{densi di relazioni} (12 report): almeno 5 chunk, 20 asserzioni e 10 predicati distinti, per avere relazioni numerose e varie da valutare;
+    \item \textbf{controlli} (3 report): un report senza asserzioni e due con poche asserzioni (da 1 a 10), per osservare il comportamento su testi poveri di fatti.
+\end{itemize}
+Sono stati ammessi al più due report per vendor e al più 12 per collezione. Un controllo manuale della lingua ha poi sostituito un report scritto quasi interamente in coreano (G17) con il successivo candidato in inglese dello stesso strato. I tre report del pilota (G09, G11 e G24) appartengono ciascuno a uno strato diverso.
 
 \noindent
-Le linee guida di annotazione non impongono tipi di entità o predicati predefiniti. Gli annotatori stabiliscono se una mention rappresenta un'entità rilevante e se una relazione è effettivamente espressa nel testo, in modo coerente con la natura schema-free dell'estrazione.
+Il secondo e il terzo strato usano i conteggi dell'estrazione preliminare, quindi la scelta dei report dipende in parte da una versione precedente del sistema. I conteggi sono serviti solo a scegliere testi con molte o poche relazioni: gli annotatori non hanno mai visto le asserzioni estratte.
+
+\noindent
+Le linee guida di annotazione non impongono tipi di entità o predicati predefiniti. Gli annotatori hanno stabilito se una mention rappresenta un'entità rilevante e se una relazione è espressa nel testo, in modo coerente con la natura schema-free dell'estrazione.
 
 \subsection{Generazione dei candidati}
 
-Per ridurre il carico di annotazione, un insieme iniziale di mention candidate viene generato con GLiNER. Essere proposta da GLiNER non basta perché una mention entri nel gold set: ogni candidato viene valutato in modo indipendente dagli annotatori, che possono anche proporre mention assenti dall'insieme iniziale.
+Per ridurre il carico di annotazione, le mention candidate sono state proposte da GLiNER~\cite{GLiNER}. Essere proposta da GLiNER non bastava perché una mention entrasse nel gold set: ogni candidato è stato valutato in modo indipendente da entrambi gli annotatori, che potevano anche proporre mention assenti dall'insieme iniziale. Le etichette e i punteggi di GLiNER non erano visibili agli annotatori. La versione del modello, le etichette usate e la soglia sono registrate nella configurazione dell'esperimento.
 
+\subsection{Annotatori}
+\label{subsec:annotatori}
 
-\noindent
-La versione del modello, le etichette usate e la soglia di selezione vengono registrate nella configurazione dell'esperimento, così che la costruzione del gold set sia riproducibile.
-
-\subsection{Protocollo di annotazione}
-
-L'annotazione coinvolge due modelli linguistici appartenenti, per quanto possibile, a famiglie diverse, e i loro disaccordi vengono poi risolti da un arbitro umano. I ruoli sono:
+Non essendo disponibili due annotatori umani, il gold set è stato annotato da due modelli linguistici di famiglie diverse, e i disaccordi sono stati risolti da un arbitro umano:
 \begin{itemize}
-    \item \textbf{Annotatore A}: primo modello linguistico, Claude Opus 5.5 High;
-    \item \textbf{Annotatore B}: secondo modello linguistico, Gemini Hydrogen 4 High;
-    \item \textbf{Arbitro}: revisore umano che interviene esclusivamente sui disaccordi;
-    \item \textbf{Coordinatore}: prepara i pacchetti, valida i file e calcola le metriche di accordo.
+    \item \textbf{Annotatore A}: Claude Opus 5.5 High in tutte le fasi. È stato condotto dall'Ing.~Antonio Formato nel pilota e fino al lotto L1, poi dall'autore, con lo stesso modello, le stesse impostazioni e gli stessi prompt, copiati alla lettera. Chi lo conduceva caricava i file, incollava i prompt e controllava il formato, senza correggere alcuna decisione;
+    \item \textbf{Annotatore B}: GPT 5.6 Sol High nel pilota, Gemini Hydrogen 4 High nei lotti L1--L4. Nel pilota B apparteneva quindi alla stessa famiglia (OpenAI) del modello di estrazione; per la campagna è stato sostituito, così che nessuno dei due annotatori fosse della famiglia dell'estrattore;
+    \item \textbf{Arbitro e coordinatore}: l'autore, che ha preparato i pacchetti, validato i file, calcolato l'accordo e arbitrato i disaccordi.
 \end{itemize}
-Prima della campagna di annotazione si esegue una fase di calibrazione di 24 item. Per superarla servono almeno 22 risposte corrette su 24 e almeno 3 su 4 per ciascuna famiglia di esempi. La calibrazione viene ripetuta solo se cambia uno degli annotatori.
+Ogni report è stato annotato in una sessione separata e senza memoria delle precedenti, e nessun annotatore ha visto il lavoro dell'altro. Prima del pilota con le linee guida v1.2 entrambi gli annotatori hanno superato una calibrazione di 24 item, con almeno 22 risposte corrette e almeno 3 su 4 per ciascuna famiglia di regole.
 
+\subsection{Fasi di annotazione}
 
-\noindent
-L'annotazione di ciascun report procede nelle fasi seguenti.
+Ogni report è passato per le fasi seguenti.
 
 \paragraph{E1 -- Entità.}
-
-Ogni annotatore valuta ciascun candidato proposto da GLiNER con una decisione \texttt{PRESENT} o \texttt{ABSENT} e può proporre mention valide non individuate dal modello.
+Ogni annotatore ha valutato ciascun candidato con una decisione \texttt{PRESENT} o \texttt{ABSENT} e ha potuto proporre mention valide non presenti tra i candidati.
 
 \paragraph{E2 -- Mention aggiunte.}
-
-Le mention aggiuntive proposte dai due annotatori vengono raccolte, rese anonime rispetto alla loro provenienza e deduplicate esclusivamente sulla base dello span esatto. Entrambi gli annotatori valutano poi l'insieme delle nuove mention, senza modificare le decisioni già espresse nella fase E1.
+Le mention proposte dai due annotatori sono state raccolte, rese anonime rispetto alla provenienza e deduplicate solo sullo span esatto. Entrambi gli annotatori hanno poi valutato le nuove mention, senza modificare le decisioni della fase E1.
 
 \paragraph{Accordo sulle entità.}
-
-L'accordo viene calcolato sull'universo completo dei candidati, composto dalle mention proposte automaticamente e da quelle aggiunte durante l'annotazione. Come misura di inter-annotator agreement si usa il coefficiente di Cohen $\kappa$~\cite{Cohen1960}, e il gold set è considerato sufficientemente affidabile se:
+L'accordo è stato calcolato sull'universo completo dei candidati, cioè le mention proposte da GLiNER più quelle aggiunte, con il coefficiente $\kappa$ di Cohen~\cite{Cohen1960}. La soglia di affidabilità, fissata prima del pilota, era:
 
 \[
 \kappa \geq 0{,}70
 \]
 
-
 \noindent
-L'arbitraggio umano avviene solo dopo il calcolo dell'accordo, così che nessuno dei due annotatori possa modificare le proprie decisioni conoscendo quelle dell'altro.
+L'arbitraggio è avvenuto solo dopo il calcolo dell'accordo, così che nessun annotatore potesse cambiare decisione conoscendo quella dell'altro.
 
 \paragraph{R1 -- Relazioni.}
+Congelato l'inventario delle entità, per ogni coppia di entità nella stessa unità di evidenza gli annotatori hanno indicato se il testo esprime una relazione. In caso positivo hanno registrato soggetto, predicato, oggetto, stato dell'asserzione (\texttt{ASSERTED}, \texttt{HEDGED} o \texttt{NEGATED}) ed evidenza testuale. L'accordo è stato calcolato sulla sola decisione \texttt{PRESENT}/\texttt{ABSENT}, con la stessa soglia; dopo l'arbitraggio il gold del report è stato congelato.
 
-Una volta congelato l'inventario delle entità si passa alle relazioni. Per ogni coppia di entità appartenente alla stessa unità di evidenza, gli annotatori indicano se una relazione è presente o assente. Se è presente vengono registrati anche:
-\begin{itemize}
-    \item soggetto;
-    \item predicato;
-    \item oggetto;
-    \item stato dell'asserzione;
-    \item evidenza testuale.
-\end{itemize}
-Lo stato distingue tra relazioni \texttt{ASSERTED}, \texttt{HEDGED} e \texttt{NEGATED}.
+\subsection{Pilota, linee guida e campagna}
+\label{subsec:pilota_campagna}
 
+Il protocollo è stato provato su un pilota di tre report (G09, G11 e G24), eseguito due volte. La prima esecuzione, con le linee guida v1.1 e istruzioni operative in italiano, ha dato $\kappa = 0{,}108$ sulle entità: A segnava \texttt{PRESENT} circa il 58\% dei candidati, B circa il 94\%. Dei 170 disaccordi, 161 rientravano in quattro famiglie: parti strutturali del documento (titoli, didascalie), concetti generici, span parziali o concorrenti, materiale di riferimento. Le linee guida v1.2, in inglese, hanno introdotto la calibrazione obbligatoria, un test in cinque domande per decidere se una mention è un'entità e regole esplicite per queste famiglie. Con la v1.2 il pilota ha dato $\kappa = 0{,}899$ sulle entità. La prima esecuzione è conservata come diagnostica e non fa parte del gold.
 
 \noindent
-L'accordo sulle relazioni viene calcolato sulla decisione binaria \texttt{PRESENT}/\texttt{ABSENT}, ancora con Cohen $\kappa$ e soglia minima pari a 0{,}70. Solo dopo il calcolo dell'accordo vengono arbitrati i disaccordi e congelato il gold set definitivo del report.
+La campagna sui 22 report restanti si è svolta in quattro lotti di cinque o sei report (L1--L4), con le linee guida v1.2 per le entità e R1 v1.2 per le relazioni. Le linee guida non sono state modificate durante la campagna, salvo le precisazioni sulle liste descritte qui sotto. L'accordo è stato calcolato per lotto e in modo cumulativo; i valori sono nella Sezione~\ref{sec:ris_gold}.
 
-\subsection{Pilot e campagna di annotazione}
-
-Prima dell'annotazione completa, il protocollo è stato applicato a un pilot di tre report, identificati come G09, G11 e G24, per verificare la comprensibilità delle linee guida, il formato dei file e il funzionamento della procedura prima di estenderla al resto del gold set.
-
-
-\noindent
-La campagna completa viene eseguita in lotti di 5--6 report, così da monitorare l'accordo sia per singolo lotto sia in modo cumulativo. I risultati quantitativi del pilot e della campagna sono presentati nel Capitolo~\ref{chap:risultati}.
+\paragraph{Procedura di riparazione.}
+Un lotto sotto soglia non veniva arbitrato. Si chiarivano le regole e si faceva riannotare in modo indipendente, a entrambi gli annotatori, un campione cieco di 60 item: 40 disaccordi del lotto e 20 controlli su cui erano già d'accordo. Le decisioni originali non venivano modificate, e il $\kappa$ del lotto resta quello del primo passaggio. Solo se il campione superava la soglia si passava all'arbitraggio dei disaccordi originali. La procedura è servita per le relazioni dei lotti L1 e L3, in entrambi i casi a causa di liste e tabelle strutturate. In L3 la prima riparazione non è bastata ($\kappa = 0{,}121$): le regole sulle liste sono state chiarite una seconda volta, dopo aver visto i disaccordi del primo campione, e la seconda riannotazione ha dato $\kappa = 0{,}741$.
 
 \section{Protocollo di valutazione}
 \label{sec:protocollo_valutazione}
@@ -285,32 +280,31 @@ La qualità delle fusioni viene valutata a parte su un campione di coppie di pre
 \section{Valutazione dell'entity resolution}
 \label{sec:valutazione_er}
 
-L'entity resolution è la componente centrale della valutazione. In coerenza con la regola di non contaminazione fissata all'inizio del lavoro, le liste pubbliche di alias (MITRE ATT\&CK Groups e Malpedia) non sono mai usate dal resolver e servono solo a costruire il riferimento di valutazione. Una mention estratta dal corpus viene etichettata quando la sua forma superficiale normalizzata coincide con un alias non ambiguo di un cluster di riferimento; l'etichetta è l'identificativo del cluster. Sul grafo v6.1, su cui si misura il risultato principale, si ottengono così 9.868 mention etichettate appartenenti a 338 cluster, di cui 124 attestati in più report con almeno due denominazioni diverse (sulla v5.2: 4.564 mention in 321 cluster). Il riferimento si ottiene senza annotazione manuale ed è interamente riproducibile.
+L'entity resolution è la componente centrale della valutazione. È stata misurata in due modi: su una ground truth automatica, derivata dalle liste pubbliche di alias, per le entità note; su un campione umano di coppie per le decisioni che quelle liste non coprono.
 
+\paragraph{Ground truth dagli alias pubblici.}
+In coerenza con la regola di non contaminazione, le liste di MITRE ATT\&CK Groups~\cite{MITREATTACK} e Malpedia~\cite{Malpedia} non sono mai usate dal resolver e servono solo a costruire il riferimento. Una mention del grafo è etichettata quando la sua forma normalizzata coincide con un alias non ambiguo di un cluster di riferimento; l'etichetta è l'identificativo del cluster. Sul grafo v6.1, su cui si misura il risultato principale, le mention etichettate sono 9.868 in 338 cluster, 124 dei quali attestati in più report con almeno due nomi diversi (sulla v5.2: 4.564 mention in 321 cluster). Il resolver raggruppa tutte le mention del corpus, ma le metriche sono calcolate sulle sole mention etichettate. Il riferimento si ottiene senza annotazione manuale ed è riproducibile.
 
-\noindent
-Il resolver raggruppa tutte le mention del corpus, ma le metriche sono calcolate sul sottoinsieme etichettato. Le coppie molto simili come stringa ma appartenenti a cluster diversi, individuate durante l'analisi del corpus, costituiscono gli \emph{hard negative}.
+\paragraph{Divisione sviluppo/test.}
+I cluster di riferimento sono stati divisi in DEV e TEST secondo la parità dell'hash SHA-256 del loro identificativo. La divisione non dipende dai dati né dai risultati ed è la stessa per tutte le versioni del grafo. Le soglie della cascata sono state scelte su DEV, come la massima B$^3$ F1 tra quelle con un false-merge rate non superiore a quello della configurazione di partenza; tutte le cifre riportate sono su TEST.
 
-
-\noindent
-La valutazione usa due metriche comuni nei problemi di coreference, calcolate a livello di cluster: B$^3$~\cite{Bagga1998}, con precision, recall e F1, e CEAF-e~\cite{Luo2005}.
-
-
-\noindent
-Si distinguono in particolare:
+\paragraph{Metriche.}
+Sono state usate due metriche standard di coreference e quattro misure legate all'obiettivo della tesi:
 \begin{itemize}
-    \item \textbf{false-merge rate}, relativo a entità differenti fuse erroneamente;
-    \item \textbf{missed-merge rate}, relativo a mention equivalenti non riconciliate.
+    \item \textbf{B$^3$}~\cite{Bagga1998}: precision, recall e F1 calcolate per mention e mediate;
+    \item \textbf{CEAF-e}~\cite{Luo2005}: F1 dopo l'allineamento uno a uno tra cluster predetti e cluster di riferimento;
+    \item \textbf{false-merge rate}: tra le coppie di mention etichettate che il sistema mette nello stesso cluster, la quota che appartiene a cluster di riferimento diversi. Il \textbf{missed-merge rate} è la quota di coppie dello stesso cluster di riferimento che il sistema lascia separate. Le due misure sono riportate anche al variare della soglia;
+    \item \textbf{cross-alias recall}: la recall sulle sole coppie di mention con nomi diversi e provenienti da report diversi. L'exact match ottiene zero per costruzione, quindi questa misura isola la capacità di scoprire gli alias;
+    \item \textbf{cluster collegati}: il numero di cluster di riferimento presenti in almeno due report le cui mention etichettate finiscono tutte nello stesso cluster predetto;
+    \item \textbf{negativi difficili}: coppie di nomi simili ma appartenenti a cluster diversi, individuate durante l'analisi del corpus; si conta quante vengono unite.
 \end{itemize}
-Le due misure vengono riportate separatamente al variare della soglia decisionale.
+Il Cancello~5 è misurato su cluster collegati, cross-alias recall e false-merge rate (Capitolo~\ref{chap:er}).
 
+\paragraph{Campione umano.}
+La ground truth copre solo le entità presenti nelle liste. Per le altre, dal grafo v5.2 è stato estratto un campione cieco di 100 coppie decise dal sistema, stratificato per stadio della cascata (40 unite dal punteggio, 30 unite dal modello, 30 separate dal modello; seme 42) e valutato a mano senza conoscere né lo stadio né la decisione (Sezione~\ref{sec:er_campione}).
 
-\noindent
-Per l'obiettivo specifico della tesi si introducono anche due misure dedicate, sulle quali si misura il Cancello~5 (Capitolo~\ref{chap:er}). Il \emph{cross-report linking rate} è la quota di cluster di riferimento presenti in almeno due report le cui mention vengono ricondotte alla stessa entità canonica. La \emph{cross-alias recall} è la recall calcolata solo sulle coppie di mention con nomi diversi e provenienti da report diversi: un approccio basato sulla corrispondenza esatta delle stringhe ottiene zero per costruzione, quindi questa misura isola la capacità di scoprire gli alias.
-
-
-\noindent
-Le risorse esterne sugli alias riflettono quanto affermato dal reporting pubblico, non una verità assoluta sull'attribuzione degli attori. Inoltre il riferimento copre i threat actor presenti nelle liste: famiglie di malware e campagne sono valutate tramite la protezione sugli identificatori tecnici e l'analisi qualitativa.
+\paragraph{Limiti del riferimento.}
+Le liste di alias riportano quanto affermato dal reporting pubblico, non una verità sull'attribuzione degli attori. Inoltre coprono i threat actor: famiglie di malware e campagne sono valutate tramite la protezione sugli identificatori tecnici e l'analisi qualitativa.
 
 \section{Baseline}
 \label{sec:baseline}
@@ -408,30 +402,15 @@ File intermedi, configurazioni, annotazioni e metriche vengono conservati separa
 \section{Threats to validity}
 \label{sec:threats_validity}
 
-La metodologia ha alcuni limiti di cui tenere conto nell'interpretare i risultati.
-
-
-\noindent
-Il primo è la dimensione del gold set: la sua costruzione richiede un processo di annotazione articolato e viene quindi applicata solo a un sottoinsieme del corpus.
-
-
-\noindent
-Il secondo riguarda la natura degli annotatori. Il protocollo usa due modelli linguistici e un arbitro umano, quindi il coefficiente di Cohen $\kappa$ misura l'accordo tra i due modelli, non tra due annotatori umani indipendenti. Inoltre non si può garantire del tutto che un Large Language Model non usi conoscenze acquisite durante l'addestramento, anche quando le istruzioni chiedono di basarsi solo sul testo fornito.
-
-
-\noindent
-La generazione iniziale dei candidati tramite GLiNER è un'ulteriore possibile fonte di bias: anche se gli annotatori possono aggiungere mention mancanti, l'universo iniziale dei candidati dipende comunque dal comportamento del modello.
-
-
-\noindent
-Per l'entity resolution, le risorse esterne usate per validare gli alias riportano associazioni pubblicate da vendor e knowledge base, non una ground truth assoluta sull'identità o sull'attribuzione dei threat actor.
-
-
-\noindent
-Infine, il confronto con lavori precedenti va interpretato con cautela. Come osserva il SoK di B{\"u}chel et al., dataset, ontologie e protocolli di valutazione diversi rendono spesso non direttamente confrontabili i risultati numerici riportati in letteratura \cite{SoKTTP}. Per questo la valutazione principale si basa su confronti eseguiti sullo stesso corpus e con lo stesso protocollo sperimentale.
-
-\noindent
-Per le 20 query del Cancello~6 le query sono state fissate prima dell'esecuzione, ma le risposte attese non sono state scritte a partire dai report prima di interrogare il grafo. Scriverle dopo non le renderebbe indipendenti, perché gli output del sistema erano già noti. La misura del Cancello~6 è quindi una precisione rispetto all'evidenza allegata a ogni risposta, valutata a mano, e non dice nulla sul recall: una query vuota o con poche righe può dipendere da ciò che il grafo non contiene.
+I limiti della metodologia sono discussi per esteso nella Sezione~\ref{sec:limiti}. Qui si richiamano quelli che condizionano la lettura dei risultati:
+\begin{itemize}
+    \item il gold set copre 25 report ed è annotato da due modelli linguistici con un arbitro umano: il $\kappa$ misura l'accordo tra modelli, nel pilota l'annotatore B era della stessa famiglia dell'estrattore, e non si può escludere che un modello usi conoscenze acquisite durante l'addestramento;
+    \item le mention candidate vengono da GLiNER, che condiziona l'universo delle entità valutate anche se gli annotatori potevano aggiungerne;
+    \item la ground truth dell'entity resolution copre le sole entità presenti nelle liste pubbliche e riflette ciò che i vendor riportano;
+    \item diverse valutazioni (campione dell'entity resolution, Cancello~6, tipi di entità, allineamento a STIX e ATT\&CK) sono state fatte da una sola persona, l'autore;
+    \item le risposte attese delle 20 query del Cancello~6 non sono state scritte prima di interrogare il grafo: quella misura è una precisione rispetto all'evidenza e non dice nulla sul recall.
+\end{itemize}
+Infine, come osserva il SoK di B{\"u}chel et al., dataset, ontologie e protocolli diversi rendono spesso non confrontabili i numeri riportati in letteratura~\cite{SoKTTP}. Per questo i confronti principali sono fatti sullo stesso corpus e con lo stesso protocollo.
 
 \section{Sintesi della metodologia}
 \label{sec:sintesi_metodologia}
