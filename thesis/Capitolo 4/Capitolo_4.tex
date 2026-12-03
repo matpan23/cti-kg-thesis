@@ -30,7 +30,7 @@ Il sistema è organizzato in quattro livelli sovrapposti, riassunti nella Tabell
 
 \begin{table}[ht]
 \centering
-\begin{tabular}{p{3.2cm} p{5.3cm} p{5.3cm}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{4.3cm}}
 \toprule
 \textbf{Livello} & \textbf{Domanda a cui risponde} & \textbf{Elementi principali} \\
 \midrule
@@ -58,7 +58,8 @@ Il primo livello registra esclusivamente ciò che è scritto nei report. Il suo 
 \texttt{(:Chunk)-[:HAS\_ASSERTION]->(:RelationAssertion)} \\
 \texttt{(:RelationAssertion)-[:SUBJECT]->(:EntityMention|EventMention)} \\
 \texttt{(:RelationAssertion)-[:OBJECT]->(:EntityMention)} \\
-\texttt{(:EntityMention|EventMention|RelationAssertion)-[:EVIDENCED\_BY]->(:EvidenceSpan)} \\
+\texttt{(:EntityMention|EventMention|RelationAssertion)} \\
+\texttt{\quad -[:EVIDENCED\_BY]->(:EvidenceSpan)} \\
 \end{tabular}
 \end{center}
 
@@ -105,7 +106,7 @@ has been using, used, uses & \texttt{use} & nessuno \\
 Per le chiavi più frequenti, che coprono la maggior parte degli archi del grafo, un modello linguistico produce una definizione e i ruoli tipici di soggetto e oggetto. Le chiavi vengono poi raggruppate in ordine di frequenza confrontando le definizioni, non le stringhe: una chiave si aggancia a un predicato canonico esistente solo se definizione, ruoli e direzione coincidono. Le chiavi della coda della distribuzione restano canoniche di se stesse.
 
 \noindent
-Separare la definizione dal raggruppamento serve a evitare la sovra-generalizzazione degli approcci basati sul solo clustering, che tendono a unire predicati vicini nello spazio vettoriale ma con ruoli opposti \cite{CESI}. Il registro dei predicati canonici è versionato e ogni asserzione del livello 1 è collegata al proprio predicato canonico senza essere modificata.
+Separare la definizione dal raggruppamento serve a evitare la sovra-\hspace{0pt}generalizzazione degli approcci basati sul solo clustering, che tendono a unire predicati vicini nello spazio vettoriale ma con ruoli opposti \cite{CESI}. Il registro dei predicati canonici è versionato e ogni asserzione del livello 1 è collegata al proprio predicato canonico senza essere modificata.
 
 \section{Livello 3: conoscenza canonica}
 \label{sec:livello3}
@@ -122,7 +123,7 @@ Le decisioni sull'identità sono archi tipizzati tra menzioni o gruppi di menzio
 Ogni decisione porta il punteggio, lo stadio della procedura che l'ha prodotta e la versione della configurazione. Registrare esplicitamente anche le non fusioni permette di misurare separatamente i due tipi di errore descritti nel Capitolo~\ref{chap:metodologia}.
 
 \noindent
-Le relazioni tra entità canoniche sono di due tipi distinti. Una \texttt{OBSERVED\_RELATION} aggrega asserzioni presenti nel testo e conserva l'elenco delle evidenze che la sostengono; una \texttt{INFERRED\_RELATION} è prodotta da un'eventuale inferenza e non corrisponde a nessuna frase. Tenere separati i due tipi consente di riportare ogni metrica con e senza archi inferiti, e di garantire che ogni relazione osservata sia riconducibile al testo. Nella versione realizzata in questa tesi non vengono prodotte relazioni inferite: il tipo è previsto dall'architettura, ma tutte le misure riguardano solo relazioni osservate.
+Le relazioni tra entità canoniche sono di due tipi. Una \texttt{OBSERVED\_RELATION} aggrega asserzioni presenti nel testo e conserva l'elenco delle evidenze che la sostengono; una \texttt{INFERRED\_RELATION} è prodotta da un'eventuale inferenza e non corrisponde a nessuna frase. Tenere separati i due tipi consente di riportare ogni metrica con e senza archi inferiti, e di garantire che ogni relazione osservata sia riconducibile al testo. Nella versione realizzata in questa tesi non vengono prodotte relazioni inferite: il tipo è previsto dall'architettura, ma tutte le misure riguardano solo relazioni osservate.
 
 \subsection{La procedura di entity resolution}
 \label{subsec:cascade}

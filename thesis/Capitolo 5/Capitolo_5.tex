@@ -169,7 +169,7 @@ La ground truth è costruita in modo deterministico dalle liste pubbliche, che r
 
 I nodi della risoluzione sono le coppie (famiglia, nome normalizzato) delle menzioni di attori, malware e campagne. La famiglia è ricavata solo dal tipo semantico prodotto dal sistema, con regole a parole chiave, e serve unicamente a limitare i confronti. Le coppie candidate vengono da due fonti:
 \begin{itemize}
-    \item i 20 vicini più prossimi nello spazio degli embedding (\texttt{text-embedding-3-large} su nome e contesti), con similarità coseno almeno 0{,}55;
+    \item i 20 vicini più prossimi nello spazio degli embedding (\texttt{text-embedding-\allowbreak 3-large} su nome e contesti), con similarità coseno almeno 0{,}55;
     \item la similarità di stringa (\emph{token sort ratio} di RapidFuzz~\cite{RapidFuzz}) almeno 80.
 \end{itemize}
 Sul grafo v5.2 risultano 23.330 nodi e 253.907 coppie candidate, sul grafo v6.1 18.948 nodi e 195.820 coppie. Per ogni coppia si calcolano la similarità coseno, la similarità di stringa, l'uguaglianza a meno di spazi e trattini, il conflitto tra numeri, la sovrapposizione dei vicini nel grafo pesata per rarità (indice di Jaccard con pesi IDF), la distanza in anni tra le date dei report e il numero di report condivisi.
@@ -178,7 +178,7 @@ Sul grafo v5.2 risultano 23.330 nodi e 253.907 coppie candidate, sul grafo v6.1 
 
 Le decisioni sono prese da una struttura union-find con vincoli di separazione: due nodi marcati come distinti non possono finire nello stesso cluster, neanche per transitività. La base di partenza è l'identità del nome normalizzato. Gli stadi sono applicati in ordine di affidabilità:
 \begin{enumerate}
-    \item \textbf{vincoli di separazione}: coppie candidate con numeri diversi (\emph{APT28}/\emph{APT29}) o in cui solo un nome contiene un numero (\emph{APT28}/\emph{Fancy Bear}) e, negli stadi temporali, coppie con più di tre anni di distanza;
+    \item \textbf{vincoli di separazione}: coppie candidate con numeri diversi (\emph{APT28} e \emph{APT29}) o in cui solo un nome contiene un numero (\emph{APT28} e \emph{Fancy Bear}) e, negli stadi temporali, coppie con più di tre anni di distanza;
     \item \textbf{stringa}: uguaglianza a meno di spazi e trattini, oppure similarità di stringa almeno 95;
     \item \textbf{alias dichiarati nel testo}: relazioni del livello 1 con predicati di denominazione (\emph{also known as}, \emph{tracked as}, \emph{dubbed}; esclusi i predicati di sovrapposizione) e forme \emph{NOME (ALIAS, ALIAS)}. Tre filtri, che usano solo informazioni del sistema, scartano i casi in cui la parentesi indica il vendor che traccia il gruppo e non un alias (Capitolo~\ref{chap:er});
     \item \textbf{similarità}: coseno, più 0{,}2 volte la sovrapposizione dei vicini negli stadi con contesto di grafo, oltre una soglia $\tau$;

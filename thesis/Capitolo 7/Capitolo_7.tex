@@ -150,8 +150,6 @@ Sulla v5.2, il 95\% delle fusioni proposte dagli embedding e dal modello riguard
 \paragraph{Il campione.}
 Per stimare la qualità di queste decisioni è stato estratto dal grafo v5.2 un campione cieco di 100 coppie, stratificato per stadio (seme 42). La revisione umana è stata fatta senza conoscere né lo stadio né la decisione del sistema; ogni coppia mostrava i due nomi e al massimo due contesti per nome.
 
-\todo[inline,color=yellow!30]{In attesa del secondo annotatore: su un campione cieco di 30 delle 100 coppie, stratificate come il campione (seme 42) l'ing.~Formato ripete la valutazione; il $\kappa$ di Cohen con intervallo bootstrap sarà riportato qui.}
-
 \begin{table}[ht]
 \centering
 \resizebox{\textwidth}{!}{%
@@ -175,6 +173,9 @@ Il risultato cambia la lettura della Tabella~\ref{tab:er} (Tabella~\ref{tab:er_c
     \item le fusioni proposte dagli embedding sono quasi sempre sbagliate, anche se tutte hanno punteggio $\geq 0{,}99$. In 28 dei 35 errori i due nomi compaiono nella stessa frase, tipicamente come elementi della stessa lista (\emph{adbupd, AMTsol, Dipsind and JPIN}). La rappresentazione usata, nome più contesti, è dominata dal contesto condiviso, e anche i vicini nel grafo coincidono. Gli altri errori uniscono un nome a una descrizione generica (\emph{dropper malware});
     \item il modello è un buon filtro: nessuna delle 30 coppie che ha respinto era in realtà la stessa entità. Le sue fusioni sono corrette in meno della metà dei casi, e molti errori riguardano menzioni che non sono entità (funzionalità, vittime, descrizioni).
 \end{itemize}
+
+\paragraph{Secondo annotatore.}
+Su un sottocampione cieco di 30 delle 100 coppie, stratificato come il campione (seme 42), l'ing.~Formato ha ripetuto la valutazione senza conoscere lo stadio, la decisione del sistema né i giudizi dell'autore. I due valutatori concordano su 26 coppie su 30 e il $\kappa$ di Cohen sulla distinzione stessa entità/altro è 0{,}84; l'intervallo bootstrap al 95\% è largo (0{,}24; 1{,}00), perché le coppie giudicate uguali sono poche. I quattro disaccordi non cambiano la lettura: delle 12 fusioni da embedding del sottocampione il secondo annotatore non ne giudica corretta nessuna (l'autore una), delle 9 fusioni del modello entrambi ne giudicano corrette 3, e nessuno dei due trova la stessa entità tra le 9 coppie respinte dal modello.
 
 \noindent
 \section{Regola prudente per il livello 3}

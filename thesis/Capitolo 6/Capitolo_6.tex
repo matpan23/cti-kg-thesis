@@ -18,11 +18,11 @@ Precisione delle fusioni di predicati (\ref{sec:ris_rq2}) & v5.2 & campioni di c
 Ablation A2 sui predicati (\ref{sec:ris_rq2}) & v6.1 & gold e corpus & automatico \\
 Tipi di entità (\ref{subsec:ris_tipi}) & v6.1 & corpus; 100 fusioni; 36 tipi & l'autore \\
 Correlazione, community e retrieval (\ref{sec:ris_rq4}) & v6.1 & corpus; domande dal gold e dagli alias & automatico \\
-Cancello~6 e giudici LLM (\ref{sec:ris_rq4}) & v6.1 & 20 query & l'autore \\
+Cancello~6 e giudici LLM (\ref{sec:ris_rq4}) & v6.1 & 20 query & l'autore; secondo annotatore su 40 righe ($\kappa$ 0{,}36) \\
 Ablation A1 e A4 (\ref{sec:ris_ablation}) & v6.1 e varianti & gold & automatico, contro il gold \\
 Costi (\ref{sec:ris_operative}) & v6.1 & corpus e gold & misurati \\
 Entity resolution, RQ3 (Cap.~\ref{chap:er}) & v6.1 TEST; v5.2 per lo sviluppo & menzioni etichettate con MITRE e Malpedia & automatico \\
-Campione umano dell'ER (\ref{sec:er_campione}) & v5.2 & 100 coppie & l'autore \\
+Campione umano dell'ER (\ref{sec:er_campione}) & v5.2 & 100 coppie & l'autore; secondo annotatore su 30 coppie ($\kappa$ 0{,}84) \\
 \bottomrule
 \end{tabular}
 \captionof{table}{Versione del grafo, dati e valutatore di ogni misura.}
@@ -52,13 +52,13 @@ Criterio & Soglia o regola & Risultato & Esito & Lettura \\
 Calibrazione degli annotatori del gold & $\geq 22/24$ e $\geq 3/4$ per famiglia di regole & A 24/24, B 24/24 (v1.2) & Superato & Linee guida applicate prima di annotare. \\
 Cancello 3, entità & $\kappa \geq 0{,}70$ per lotto & $\kappa$ da 0{,}781 a 0{,}910 in tutti i lotti & Superato & Inventario delle entità affidabile. \\
 Cancello 3, relazioni & $\kappa \geq 0{,}70$ per lotto & due lotti sotto soglia (0{,}689; 0{,}462); dopo la revisione delle regole 0{,}880 e 0{,}741 su campioni di 60 item & Superato dopo riparazione & Causa: liste e tabelle (Sez.~\ref{subsec:pilota_campagna}). \\
-Canonicalizzazione semantica dei predicati & precisione $\geq 0{,}85$; $\kappa \geq 0{,}70$ & 0{,}265 ($\kappa$ 0{,}896); dopo la riparazione 0{,}474 ($\kappa$ 0{,}791) & Non superato & Il predicato cambia senso con gli argomenti. \\
+\hspace{0pt}Canonicalizzazione semantica dei predicati & precisione $\geq 0{,}85$; $\kappa \geq 0{,}70$ & 0{,}265 ($\kappa$ 0{,}896); dopo la riparazione 0{,}474 ($\kappa$ 0{,}791) & Non superato & Il predicato cambia senso con gli argomenti. \\
 Normalizzazione deterministica & precisione $\geq 0{,}85$; $\kappa \geq 0{,}70$ & 0{,}130 (solo A 0{,}110, solo B 0{,}185); $\kappa$ 0{,}548 & Non superato & Affidabile solo a estremi uguali. \\
 Cancello 4 & Relation Partial F1 $\geq 0{,}75$ & 0{,}171 (v6.1) & Non superato & Il limite è trovare le coppie. \\
 Vincolo sui false merge in DEV & false merge su DEV non superiore alla configurazione di partenza & v6.1: rispettato a ogni stadio; v5.2: non rispettabile negli stadi con contesto di grafo e modello & Superato (v6.1) & Soglie alte: oltre gli alias si aggiunge poco. \\
 Cancello 5 & cascata migliore di exact match e Neo4j GraphRAG sul collegamento cross-report, false merge non superiore a STRING & 51 cluster collegati contro 44 e 24; false merge 0{,}157 contro 0{,}000 & Non superato & Errori da alias contesi tra vendor. \\
 Precisione delle fusioni tra tipi di entità & $\geq 0{,}85$ & 0{,}33 & Non superato & Fusioni lungo la gerarchia. \\
-Cancello 6 & risposte corrette a tutte le 20 query & precisione 0{,}74 sulle righe valutate & Non superato & Utile sulle domande per entità. \\
+Cancello 6 & risposte corrette a tutte le 20 query & precisione 0{,}74 sulle righe valutate dall'autore; accordo basso con un secondo annotatore ($\kappa$ 0{,}36) & Non superato & Utile sulle domande per entità. \\
 Validazione del giudice LLM & $\kappa \geq 0{,}60$ con limite inferiore $\geq 0{,}40$ & gpt-4.1-mini 0{,}30; Llama-3.3-70B 0{,}04 & Non superato & Valutazione umana. \\
 Ablation A1, regola di decisione & aperto $-$ chiuso $\geq 0$ su Coppie e Partial, intervallo non tutto sotto zero & $+0{,}026$ e $+0{,}122$ & Superato & Lo schema aperto non perde. \\
 Ablation A1, aspettativa & lo schema chiuso è favorito sullo Strict & Strict 0{,}017 contro 0{,}084 & Smentita & STIX non coincide con i predicati del gold. \\
@@ -129,7 +129,7 @@ Si confrontano quattro configurazioni:
 \begin{itemize}
     \item la pipeline v5.2, cioè il grafo di produzione congelato;
     \item la pipeline v6.1, con prompt allineato alle linee guida, separazione delle occorrenze prima dell'ancoraggio e deduplicazione;
-    \item la baseline Neo4j GraphRAG (componente \texttt{LLMEntityRelationExtractor}, schema vuoto, stesso modello e stessa temperatura), con la regola di localizzazione ufficiale (occorrenza unica nel chunk);
+    \item la baseline Neo4j GraphRAG (componente \texttt{LLMEntity\allowbreak Relation\allowbreak Extractor}, schema vuoto, stesso modello e stessa temperatura), con la regola di localizzazione ufficiale (occorrenza unica nel chunk);
     \item la stessa baseline con localizzazione alla prima occorrenza, come variante diagnostica.
 \end{itemize}
 
@@ -493,6 +493,7 @@ Globali (10) & nDCG@10 / MAP & 0{,}428 / 0{,}235 & \textbf{0{,}780} / \textbf{0{
 
 \begin{table}[ht]
 \centering
+\small
 \begin{tabular}{lcc}
 \toprule
 Categoria (metrica) & Grafo $-$ vettoriale & Ibrido $-$ vettoriale \\
@@ -567,7 +568,8 @@ Il Cancello~6 non è superato nella forma in cui era scritto, che richiedeva ris
 \noindent
 Le risposte attese non erano state scritte a partire dai report prima di interrogare il grafo; per questo la misura è di precisione con evidenza e non di recall. Q08 vuota, per esempio, è coerente con il livello~1, ma non dice se nei report esistano relazioni incerte su Winnti.
 
-\todo[inline,color=yellow!30]{In attesa del secondo annotatore: su un campione cieco di 40 delle righe valutate a mano (seme 42) l'ing.~Formato ripete la valutazione; il $\kappa$ di Cohen con intervallo bootstrap sarà riportato qui.}
+\paragraph{Secondo annotatore.}
+Su un campione cieco di 40 righe valutate a mano, stratificato per query (seme 42), l'ing.~Formato ha ripetuto la valutazione senza conoscere i giudizi dell'autore. I due valutatori concordano su 27 righe su 40 e il $\kappa$ di Cohen sulla distinzione corretto/non corretto è 0{,}36, con intervallo bootstrap al 95\% (0{,}04; 0{,}64). Con la regola usata per validare i giudici LLM ($\kappa \geq 0{,}60$) questa valutazione non sarebbe considerata affidabile. Sul campione la precisione è 0{,}71 secondo l'autore (righe \texttt{UNSURE} escluse) e 0{,}63 secondo il secondo annotatore, che non ha usato \texttt{UNSURE}. I disaccordi vengono dal criterio, che lasciava margini di interpretazione: il secondo annotatore è più severo su sei righe giudicate corrette dall'autore, tra cui tre percorsi multi-hop (Q18, Q20) e una riga sostenuta da una citazione bibliografica (Q04); l'autore è più severo sulle menzioni generiche (\emph{RTF file}), che il criterio scritto non esclude; quattro delle cinque righe \texttt{UNSURE} dell'autore sono corrette per il secondo annotatore. La precisione 0{,}74 va quindi letta come la stima di un solo valutatore, e lo stesso vale per la validazione dei giudici LLM qui sotto, fatta rispetto ai giudizi dell'autore.
 
 \paragraph{Il giudice LLM non sostituisce la valutazione umana.}
 Prima della valutazione umana completa si è provato a usare un giudice LLM~\cite{Zheng2023} con una rubrica per tipo di query, validandolo sulle righe valutate a mano. La regola, fissata prima di vedere i risultati, richiedeva $\kappa \geq 0{,}60$ sulla distinzione corretto/non corretto, con limite inferiore dell'intervallo $\geq 0{,}40$.
@@ -594,7 +596,7 @@ Nessuno dei due giudici supera la soglia (Tabella~\ref{tab:giudici}). La validaz
 \subsection{Un fatto seguito dal report alla risposta}
 \label{subsec:esempio_provenienza}
 
-La provenienza è uno dei contributi dichiarati, e il controllo automatico della Sezione~\ref{sec:ris_rq1} garantisce che ogni asserzione abbia uno span esatto nel testo. Per mostrare che cosa questo significa per chi usa il grafo, il riquadro segue un fatto reale, \emph{APT28 usa Zebrocy}, dalla frase dei report fino alla riga della Q04, la vista su APT28.
+La provenienza è uno dei contributi dichiarati, e il controllo automatico della Sezione~\ref{sec:ris_rq1} garantisce che ogni asserzione abbia uno span esatto nel testo. Per mostrare che cosa questo significa per chi usa il grafo, il riquadro della Figura~\ref{fig:apt28_percorso} segue un fatto reale, \emph{APT28 usa Zebrocy}, dalla frase dei report fino alla riga della Q04, la vista su APT28.
 La Figura~\ref{fig:apt28} mostra il contesto: un frammento reale del livello~3 intorno ad APT28.
 
 \begin{figure}[ht]
@@ -604,7 +606,8 @@ La Figura~\ref{fig:apt28} mostra il contesto: un frammento reale del livello~3 i
 \label{fig:apt28}
 \end{figure}
 
-\begin{center}
+\begin{figure}[tbp]
+\centering
 \fbox{\begin{minipage}{0.94\textwidth}
 \small
 \textbf{Report.} Due report di vendor diversi. Quointelligence, 22/09/2020, \emph{APT28 Delivers Zebrocy Malware Campaign using NATO Theme as Lure}: ``Zebrocy is a malware used by APT28 (also known as Sofacy)'' (caratteri 1.688--1.769 del testo, chunk~2). 360, 09/01/2019, rapporto annuale in cinese: una frase che dice che APT28 ha continuato a usare il suo malware Zebrocy contro governi, forze armate e diplomazie (caratteri 5.395--5.513, chunk~5). Ogni testo è identificato dal suo hash SHA-256.
@@ -621,7 +624,9 @@ La Figura~\ref{fig:apt28} mostra il contesto: un frammento reale del livello~3 i
 \smallskip
 \textbf{Query Q04.} La quarta riga della risposta è \emph{Zebrocy, MALWARE, uses, 2 report, 360 e Quointelligence}. Gli identificativi di asserzione riportano a ciascuna frase con vendor e data; è da qui che la riga è stata valutata a mano come corretta.
 \end{minipage}}
-\end{center}
+\caption{Il fatto \emph{APT28 usa Zebrocy} seguito attraverso i livelli del grafo, dai due report alla riga della query Q04.}
+\label{fig:apt28_percorso}
+\end{figure}
 
 \noindent
 Ogni passaggio si può ripercorrere all'indietro, dalla riga alla frase e alla sua posizione nel testo. La stessa traccia mostra anche i limiti del livello~3. La frase di Quointelligence dichiara l'alias \emph{Sofacy}, ma nel grafo \emph{Sofacy} e \emph{Fancy Bear} formano un'altra entità canonica: l'unione con APT28, dichiarata in più report, è stata bloccata dalla regola sui numeri nei nomi, che separa anche un nome con un numero da uno senza: \emph{APT28} e \emph{Fancy Bear} erano una coppia candidata e sono stati marcati come distinti (Sezione~\ref{sec:er_impostazione}). La grafia \emph{apt 28}, invece, non era tra i candidati confrontati con Fancy Bear: l'alias dichiarato nel testo l'ha unita a Fancy Bear, e da quel momento il vincolo le ha impedito di unirsi ad \emph{apt28}, nonostante lo stadio di stringa. L'esito dipende quindi da quali grafie sono state confrontate: è un difetto della regola, dichiarato tra i limiti (Sezione~\ref{sec:limiti}). La Q04 la mostra infatti nella prima riga come relazione \emph{alias\_of}, sostenuta da quattro report nella direzione da APT28 a Fancy Bear (nove contando anche la direzione opposta, come nella Figura~\ref{fig:apt28}), non come la stessa entità. Inoltre l'entità APT28 contiene l'alias generico \emph{russian hackers}: la seconda riga della Q04, \emph{APT28 targets NATO}, conta due report, ma in uno dei due l'evidenza è il titolo di un articolo di Reuters citato in bibliografia. La riga resta sostenuta dall'altro report, ma il conteggio è gonfiato. Senza la provenienza nessuno dei due problemi sarebbe visibile dalla sola risposta.

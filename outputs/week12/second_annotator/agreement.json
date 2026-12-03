@@ -1,0 +1,49 @@
+{
+ "er": {
+  "n": 30,
+  "agreement": 0.867,
+  "kappa_3class": 0.542,
+  "kappa_3class_ci95": [
+   -0.026,
+   0.889
+  ],
+  "kappa_binary_SAME": 0.839,
+  "kappa_binary_ci95": [
+   0.242,
+   1.0
+  ],
+  "confusion_first|second": {
+   "DIFFERENT|DIFFERENT": 23,
+   "DIFFERENT|UNSURE": 1,
+   "SAME|DIFFERENT": 1,
+   "SAME|SAME": 3,
+   "UNSURE|DIFFERENT": 2
+  }
+ },
+ "gate6": {
+  "n": 40,
+  "agreement": 0.675,
+  "kappa_3class": 0.37,
+  "kappa_3class_ci95": [
+   0.122,
+   0.608
+  ],
+  "kappa_binary_CORRECT": 0.36,
+  "kappa_binary_ci95": [
+   0.043,
+   0.641
+  ],
+  "confusion_first|second": {
+   "CORRECT|CORRECT": 19,
+   "CORRECT|INCORRECT": 6,
+   "INCORRECT|CORRECT": 2,
+   "INCORRECT|INCORRECT": 8,
+   "UNSURE|CORRECT": 4,
+   "UNSURE|INCORRECT": 1
+  }
+ },
+ "missing": {
+  "er": 0,
+  "gate6": 0
+ }
+}

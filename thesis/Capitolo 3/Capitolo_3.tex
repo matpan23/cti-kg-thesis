@@ -162,7 +162,7 @@ Per ridurre il carico di annotazione, le menzioni candidate sono state proposte 
 Non essendo disponibili due annotatori umani, il gold set è stato annotato da due modelli linguistici di famiglie diverse, e i disaccordi sono stati risolti da un arbitro umano:
 \begin{itemize}
     \item \textbf{Annotatore A}: Claude Opus 5.5 High in tutte le fasi. È stato condotto dall'ing.~Antonio Formato nel pilota e fino al lotto L1, poi dall'autore, con lo stesso modello, le stesse impostazioni e gli stessi prompt, copiati alla lettera. Chi lo conduceva caricava i file, incollava i prompt e controllava il formato, senza correggere alcuna decisione;
-    \item \textbf{Annotatore B}: Gemini Hydrogen 4 High in tutto il gold set, dalla calibrazione v1.2 in poi. Nella prima esecuzione del pilota (linee guida v1.1), conservata solo come diagnostica, B era GPT 5.6 Sol High, della stessa famiglia (OpenAI) del modello di estrazione; è stato sostituito proprio per questo, così che nessuno dei due annotatori del gold fosse della famiglia dell'estrattore;
+    \item \textbf{Annotatore B}: Gemini 4 Hydrogen High in tutto il gold set, dalla calibrazione v1.2 in poi. Nella prima esecuzione del pilota (linee guida v1.1), conservata solo come diagnostica, B era GPT 5.6 Sol High, della stessa famiglia (OpenAI) del modello di estrazione; è stato sostituito proprio per questo, così che nessuno dei due annotatori del gold fosse della famiglia dell'estrattore;
     \item \textbf{Arbitro e coordinatore}: l'autore, che ha preparato i pacchetti, validato i file, calcolato l'accordo e arbitrato i disaccordi.
 \end{itemize}
 Entrambi i modelli sono stati usati dall'interfaccia chat del rispettivo servizio, non tramite API, con il nome indicato sopra. Ogni report è stato annotato in una chat nuova, in modalità incognito, quindi senza memoria delle conversazioni precedenti né accesso alle chat sugli altri report; i prompt sono stati copiati alla lettera e nessun annotatore ha visto il lavoro dell'altro. La calibrazione con le linee guida v1.2 risale al 6 ottobre 2026; i lotti L1--L4 sono stati annotati in circa due settimane, fino al 24 novembre 2026. Poiché le chat non espongono un identificativo di versione più preciso del nome del modello, le annotazioni non sono riproducibili alla lettera; i file prodotti sono conservati nel repository. Prima del pilota con le linee guida v1.2 entrambi gli annotatori hanno superato una calibrazione di 24 item (soglia: almeno 22 risposte corrette e almeno 3 su 4 per ciascuna famiglia di regole), entrambi con 24 risposte corrette su 24.
@@ -193,7 +193,7 @@ Congelato l'inventario delle entità, per ogni coppia di entità nella stessa un
 \subsection{Pilota, linee guida e campagna}
 \label{subsec:pilota_campagna}
 
-Il protocollo è stato provato su un pilota di tre report (G09, G11 e G24), eseguito due volte. La prima esecuzione, con le linee guida v1.1, istruzioni operative in italiano e GPT 5.6 Sol High come annotatore B, ha dato $\kappa = 0{,}108$ sulle entità: A segnava \texttt{PRESENT} circa il 58\% dei candidati, B circa il 94\%. Dei 170 disaccordi, 161 rientravano in quattro famiglie: parti strutturali del documento (titoli, didascalie), concetti generici, span parziali o concorrenti, materiale di riferimento. Le linee guida v1.2, in inglese, hanno introdotto la calibrazione obbligatoria, un test in cinque domande per decidere se una menzione è un'entità e regole esplicite per queste famiglie. Con la v1.2, e Gemini Hydrogen 4 High come annotatore B, il pilota ha dato $\kappa = 0{,}899$ sulle entità. La prima esecuzione è conservata come diagnostica e non fa parte del gold.
+Il protocollo è stato provato su un pilota di tre report (G09, G11 e G24), eseguito due volte. La prima esecuzione, con le linee guida v1.1, istruzioni operative in italiano e GPT 5.6 Sol High come annotatore B, ha dato $\kappa = 0{,}108$ sulle entità: A segnava \texttt{PRESENT} circa il 58\% dei candidati, B circa il 94\%. Dei 170 disaccordi, 161 rientravano in quattro famiglie: parti strutturali del documento (titoli, didascalie), concetti generici, span parziali o concorrenti, materiale di riferimento. Le linee guida v1.2, in inglese, hanno introdotto la calibrazione obbligatoria, un test in cinque domande per decidere se una menzione è un'entità e regole esplicite per queste famiglie. Con la v1.2, e Gemini 4 Hydrogen High come annotatore B, il pilota ha dato $\kappa = 0{,}899$ sulle entità. La prima esecuzione è conservata come diagnostica e non fa parte del gold.
 
 \noindent
 La campagna sui 22 report restanti si è svolta in quattro lotti di cinque o sei report (L1--L4), con le linee guida v1.2 per le entità e R1 v1.2 per le relazioni. Le linee guida non sono state modificate durante la campagna, salvo le precisazioni sulle liste descritte qui sotto. L'accordo è stato calcolato per lotto e in modo cumulativo; i valori sono nella Sezione~\ref{sec:ris_gold}.
@@ -336,7 +336,7 @@ Per il retrieval il riferimento è un approccio RAG basato solo su recupero vett
 Per isolare il contributo delle principali componenti vengono definiti quattro ablation study.
 \begin{table}[ht]
 \centering
-\begin{tabular}{p{1cm} p{5.5cm} p{7cm}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.7cm} >{\raggedright\arraybackslash}p{4.9cm} >{\raggedright\arraybackslash}p{5.6cm}}
 \hline
 \textbf{ID} & \textbf{Confronto} & \textbf{Obiettivo} \\
 \hline
@@ -408,7 +408,7 @@ I limiti della metodologia sono discussi per esteso nella Sezione~\ref{sec:limit
     \item il gold set copre 25 report ed è annotato da due modelli linguistici con un arbitro umano: il $\kappa$ misura l'accordo tra modelli, e non si può escludere che un modello usi conoscenze acquisite durante l'addestramento;
     \item le menzioni candidate vengono da GLiNER, che condiziona l'universo delle entità valutate anche se gli annotatori potevano aggiungerne;
     \item la ground truth dell'entity resolution copre le sole entità presenti nelle liste pubbliche e riflette ciò che i vendor riportano;
-    \item diverse valutazioni (campione dell'entity resolution, Cancello~6, tipi di entità, allineamento a STIX e ATT\&CK) sono state fatte da una sola persona, l'autore;
+    \item diverse valutazioni (campione dell'entity resolution, Cancello~6, tipi di entità, allineamento a STIX e ATT\&CK) sono state fatte dall'autore; per il campione dell'entity resolution e il Cancello~6 un secondo annotatore ha ripetuto la valutazione su un campione, con accordo buono sul primo ($\kappa$ 0{,}84) e basso sul secondo ($\kappa$ 0{,}36);
     \item le risposte attese delle 20 query del Cancello~6 non sono state scritte prima di interrogare il grafo: quella misura è una precisione rispetto all'evidenza e non dice nulla sul recall.
 \end{itemize}
 Infine, come osserva il SoK di B{\"u}chel et al., dataset, ontologie e protocolli diversi rendono spesso non confrontabili i numeri riportati in letteratura~\cite{SoKTTP}. Per questo i confronti principali sono fatti sullo stesso corpus e con lo stesso protocollo.
