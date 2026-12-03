@@ -87,6 +87,10 @@ Nel dominio CTI il fenomeno è evidente per i threat actor. HiP costruisce clust
 
 
 \noindent
+Fuori dal dominio CTI, due filoni sono vicini all'entity resolution di questa tesi. Nell'\emph{entity matching} con modelli generativi, Peeters, Steiner e Bizer mostrano che i migliori LLM, senza esempi o con pochi, raggiungono i matcher basati su modelli pre-addestrati e ottimizzati su migliaia di esempi~\cite{Peeters2025}. La coreferenza cross-documento collega le menzioni della stessa entità o evento in documenti diversi; Cattan et al. propongono il primo modello end-to-end che lavora su menzioni predette dal testo invece che su quelle annotate~\cite{Cattan2021}. Questa tesi affronta lo stesso problema tra report, ma lo risolve sui nomi e sugli alias dichiarati, usa il modello solo per le coppie vicine alla soglia e ne misura gli errori con un campione umano.
+
+
+\noindent
 In un Knowledge Graph un errore di entity resolution può assumere due forme principali. Si ha un \emph{missed merge} (o \emph{under-merge}) quando due menzioni della stessa entità restano separate, e il grafo perde una possibile connessione. Si ha un \emph{false merge} (o \emph{over-merge}) quando due entità diverse vengono fuse per errore. Nel dominio CTI questo secondo caso può essere particolarmente problematico, perché introduce nel grafo collegamenti che le fonti non supportano.
 
 
@@ -100,7 +104,7 @@ Diversi lavori recenti affrontano parti del problema considerato in questa tesi.
 
 
 \noindent
-CTINexus propone una pipeline basata su Large Language Models per estrarre conoscenza da report CTI e costruire Cybersecurity Knowledge Graph \cite{CTINexus}. Il sistema usa in-context learning, entity alignment e relation prediction, e mostra che gli LLM possono trasformare report testuali in rappresentazioni strutturate. L'approccio resta però legato a un'ontologia fornita al sistema, mentre questo lavoro considera uno scenario in cui lo schema emerge dal corpus.
+CTINexus propone una pipeline basata su Large Language Models per estrarre conoscenza da report CTI e costruire Cybersecurity Knowledge Graph \cite{CTINexus}. Il sistema usa in-context learning, entity alignment e relation prediction, e mostra che gli LLM possono trasformare report testuali in rappresentazioni strutturate. L'approccio resta però legato a un'ontologia fornita al sistema, mentre questo lavoro considera uno scenario in cui lo schema emerge dal corpus. LLM-TIKG usa GPT per annotare e ampliare i dati con cui ottimizza un modello più piccolo (7B), che estrae entità e relazioni e riconduce le descrizioni degli attacchi alle TTP~\cite{LLMTIKG}.
 
 
 \noindent

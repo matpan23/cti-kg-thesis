@@ -107,7 +107,7 @@ La domanda di ricerca principale è la seguente:
 \begin{quote}
 \textit{In che misura l'induzione dinamica dello schema e un processo di entity resolution che tiene conto della provenienza migliorano la qualità, la correlazione cross-report e l'utilità di retrieval di un Knowledge Graph di Cyber Threat Intelligence costruito direttamente da testo non strutturato?}
 \end{quote}
-Da questa domanda derivano quattro Research Questions.
+Da questa domanda derivano quattro domande di ricerca.
 
 \paragraph{RQ1 -- Estrazione della conoscenza.}
 Quanto efficacemente un approccio a schema aperto riesce a estrarre entità e relazioni rilevanti dai report CTI preservando il collegamento con l'evidenza originale?
@@ -123,7 +123,7 @@ In che misura il Knowledge Graph consolidato migliora la capacità di individuar
 
 
 \noindent
-Ciascuna Research Question riguarda una fase diversa del problema, così che la qualità finale del grafo non venga valutata come un unico risultato aggregato.
+Ciascuna domanda di ricerca riguarda una fase diversa del problema, così che la qualità finale del grafo non venga valutata come un unico risultato aggregato.
 
 \section{Contributi del lavoro}
 \label{sec:contributi}
@@ -144,7 +144,7 @@ Il terzo è la metodologia di valutazione: un gold set di 25 report annotato da 
 
 
 \noindent
-Il quarto è l'insieme dei risultati, compresi quelli negativi. Funzionano gli alias dichiarati nei testi, la normalizzazione dei predicati tra asserzioni con gli stessi estremi, e il grafo come indice delle entità e delle loro affermazioni, utile sulle domande centrate sulle entità e, insieme al testo, nel recupero dell'evidenza. Non funzionano, alle condizioni misurate, la canonicalizzazione semantica di predicati e tipi, le fusioni basate sugli embedding, i giudici LLM come sostituti della valutazione umana e il grafo come strumento per trovare documenti correlati.
+Il quarto è l'insieme dei risultati, compresi quelli negativi. Funzionano gli alias dichiarati nei testi, la normalizzazione dei predicati, soprattutto tra asserzioni con gli stessi estremi, e il grafo come indice delle entità e delle loro affermazioni, utile sulle domande centrate sulle entità e, insieme al testo, nel recupero dell'evidenza. Non funzionano, alle condizioni misurate, la canonicalizzazione semantica di predicati e tipi, le fusioni basate sugli embedding, i giudici LLM come sostituti della valutazione umana e il grafo come strumento per trovare documenti correlati.
 
 
 \noindent
@@ -160,9 +160,9 @@ I contributi sono ripresi nel Capitolo~\ref{chap:conclusioni} alla luce dei risu
 I risultati principali, discussi nei Capitoli~\ref{chap:risultati} e~\ref{chap:er}, sono cinque.
 \begin{enumerate}
     \item \textbf{Estrazione verificabile ma incompleta.} Ogni asserzione del grafo è ancorata a uno span esatto del report. L'estrazione supera Neo4j GraphRAG sullo stesso gold (Relation Partial F1 0{,}171 contro 0{,}035), ma resta lontana dalla soglia fissata di 0{,}75.
-    \item \textbf{Schema emergente: tipi sì, predicati solo in parte.} I tipi indotti sono stabili e corrispondono per il 97\% a oggetti STIX~2.1. La normalizzazione dei predicati è affidabile solo tra asserzioni con gli stessi estremi; quella semantica produce categorie ampie anziché sinonimi.
-    \item \textbf{Entity resolution guidata dagli alias nei testi.} La cascata supera i resolver di Neo4j GraphRAG (B$^3$ F1 0{,}737 contro 0{,}640; 51 cluster collegati tra report contro 24), ma il guadagno viene quasi tutto dagli alias dichiarati nei report.
-    \item \textbf{Le fusioni errate hanno poche cause.} Il 99\% dei false merge deriva da dieci alias contesi tra vendor, e le fusioni proposte dagli embedding sono quasi sempre sbagliate. Per questo il grafo adotta una regola conservativa: solo identità di stringa e alias dichiarati producono \texttt{SAME\_AS}.
+    \item \textbf{Schema emergente: tipi sì, predicati solo in parte.} I tipi indotti sono stabili, e i 36 più frequenti corrispondono per il 97\% a oggetti STIX~2.1 (il 76\% dei 201 tipi canonici, senza verifica umana). La normalizzazione dei predicati è utile soprattutto tra asserzioni con gli stessi estremi; quella semantica produce categorie ampie anziché sinonimi.
+    \item \textbf{Entity resolution guidata dagli alias nei testi.} La cascata supera i resolver di Neo4j GraphRAG (B$^3$ F1 0{,}737 contro 0{,}640; 51 cluster collegati tra report contro 24). Buona parte della differenza c'è già con l'exact match sui nomi, che ignora il tipo (0{,}696 e 44 cluster); rispetto a questo, il guadagno viene quasi tutto dagli alias dichiarati nei report (+0{,}034), e il resto della cascata aggiunge 0{,}005.
+    \item \textbf{Le fusioni errate hanno poche cause.} Il 99\% dei false merge deriva da alias dichiarati nei testi, che un'analisi a posteriori riconduce a 10 legami affermati ciascuno da un solo report, e le fusioni proposte dagli embedding sono quasi sempre sbagliate. Per questo il grafo adotta una regola conservativa: solo identità di stringa e alias dichiarati producono \texttt{SAME\_AS}.
     \item \textbf{Il grafo è un indice delle entità, non dei documenti.} Per trovare documenti correlati il testo funziona meglio; il grafo risponde alle domande centrate su un'entità con l'evidenza di origine e, insieme al recupero vettoriale, raddoppia l'evidenza trovata nelle domande multi-hop.
 \end{enumerate}
 
@@ -182,7 +182,7 @@ Il \textbf{Capitolo~2} riassume il background necessario a comprendere il lavoro
 \vspace{0.4cm}
 
 \noindent
-Il \textbf{Capitolo~3} formalizza il problema di ricerca e descrive la metodologia sperimentale: il corpus, la procedura di costruzione del gold set, le baseline, le metriche di valutazione e gli ablation study usati per rispondere alle Research Questions.
+Il \textbf{Capitolo~3} formalizza il problema di ricerca e descrive la metodologia sperimentale: il corpus, la procedura di costruzione del gold set, le baseline, le metriche di valutazione e gli ablation study usati per rispondere alle domande di ricerca.
 
 \vspace{0.4cm}
 
@@ -207,5 +207,5 @@ Il \textbf{Capitolo~7} è dedicato all'entity resolution cross-report (RQ3), pre
 \vspace{0.4cm}
 
 \noindent
-Il \textbf{Capitolo~8} riassume i risultati rispetto alle Research Questions, ne discute i limiti e indica le direzioni di sviluppo futuro.
+Il \textbf{Capitolo~8} riassume i risultati rispetto alle domande di ricerca, ne discute i limiti e indica le direzioni di sviluppo futuro.
 \newpage

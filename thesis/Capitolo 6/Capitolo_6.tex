@@ -3,6 +3,32 @@
 
 Questo capitolo riporta i risultati delle valutazioni descritte nel Capitolo~\ref{chap:metodologia} per RQ1, RQ2 e RQ4, le ablation e le metriche operative; l'entity resolution cross-report (RQ3) ha un capitolo dedicato, il Capitolo~\ref{chap:er}. Prima delle RQ si presenta l'affidabilità del gold set, che è la base di tutte le misure successive. Ogni numero è prodotto da script versionati sugli artefatti congelati; gli script e i file prodotti sono elencati nel README del repository.
 
+La Tabella~\ref{tab:mappa_misure} indica, per ogni misura, su quale versione del grafo è calcolata, su quali dati e chi l'ha valutata. La v6.1 è la versione finale; la v5.2 compare dove una misura era stata fatta prima della correzione dell'estrattore e non è stata ripetuta.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.5cm} >{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{2.6cm}}
+\toprule
+Misura & Grafo & Dati & Chi valuta \\
+\midrule
+Accordo sul gold (\ref{sec:ris_gold}) & -- & 25 report & due modelli, arbitro umano \\
+Estrazione, RQ1 (\ref{sec:ris_rq1}) & v6.1; v5.2 e GraphRAG come confronto & gold & automatico, contro il gold \\
+Precisione delle fusioni di predicati (\ref{sec:ris_rq2}) & v5.2 & campioni di coppie di predicati & due annotatori e arbitro, con $\kappa$ \\
+Ablation A2 sui predicati (\ref{sec:ris_rq2}) & v6.1 & gold e corpus & automatico \\
+Tipi di entità (\ref{subsec:ris_tipi}) & v6.1 & corpus; 100 fusioni; 36 tipi & l'autore \\
+Correlazione, community e retrieval (\ref{sec:ris_rq4}) & v6.1 & corpus; domande dal gold e dagli alias & automatico \\
+Cancello~6 e giudici LLM (\ref{sec:ris_rq4}) & v6.1 & 20 query & l'autore \\
+Ablation A1 e A4 (\ref{sec:ris_ablation}) & v6.1 e varianti & gold & automatico, contro il gold \\
+Costi (\ref{sec:ris_operative}) & v6.1 & corpus e gold & misurati \\
+Entity resolution, RQ3 (Cap.~\ref{chap:er}) & v6.1 TEST; v5.2 per lo sviluppo & menzioni etichettate con MITRE e Malpedia & automatico \\
+Campione umano dell'ER (\ref{sec:er_campione}) & v5.2 & 100 coppie & l'autore \\
+\bottomrule
+\end{tabular}
+\captionof{table}{Versione del grafo, dati e valutatore di ogni misura.}
+\label{tab:mappa_misure}
+\end{center}
+
 \section{Criteri fissati prima dei risultati}
 \label{sec:ris_criteri}
 
@@ -118,6 +144,7 @@ L'output della baseline è stato letto direttamente dal componente di estrazione
 \begin{table}[ht]
 \centering
 \small
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccccc}
 \toprule
 Sistema & \multicolumn{2}{c}{Entità} & Coppie & \multicolumn{3}{c}{Relazioni} \\
@@ -128,9 +155,16 @@ GraphRAG (ufficiale) & 0{,}267 & 0{,}327 & 0{,}049 & 0{,}018 & 0{,}035 & 0{,}011
 GraphRAG (prima occ.) & 0{,}334 & 0{,}412 & 0{,}072 & 0{,}026 & 0{,}048 & 0{,}017 \\
 Pipeline v5.2 & 0{,}339 & 0{,}535 & 0{,}132 & 0{,}035 & 0{,}100 & 0{,}022 \\
 Pipeline v6.1 & 0{,}474 & 0{,}634 & 0{,}227 & 0{,}084 & \textbf{0{,}171} & 0{,}084 \\
+\midrule
+\multicolumn{7}{l}{\emph{Differenza della v6.1, con IC 95\% del bootstrap appaiato}} \\
+$-$ v5.2 & $+0{,}136$ & $+0{,}099$ & $+0{,}094$ & $+0{,}049$ & $+0{,}072$ & $+0{,}062$ \\
+ & {\scriptsize (0{,}112; 0{,}173)} & {\scriptsize (0{,}071; 0{,}134)} & {\scriptsize (0{,}055; 0{,}142)} & {\scriptsize (0{,}021; 0{,}085)} & {\scriptsize (0{,}038; 0{,}115)} & {\scriptsize (0{,}037; 0{,}096)} \\
+$-$ GraphRAG (uff.) & $+0{,}208$ & $+0{,}307$ & $+0{,}178$ & $+0{,}066$ & $+0{,}137$ & $+0{,}073$ \\
+ & {\scriptsize (0{,}106; 0{,}324)} & {\scriptsize (0{,}236; 0{,}388)} & {\scriptsize (0{,}138; 0{,}243)} & {\scriptsize (0{,}031; 0{,}119)} & {\scriptsize (0{,}098; 0{,}204)} & {\scriptsize (0{,}039; 0{,}126)} \\
 \bottomrule
-\end{tabular}
-\caption{F1 sul gold set completo (25 report), variante \texttt{A\_OR\_B}.}
+\end{tabular}%
+}
+\caption{F1 sul gold set completo (25 report), variante \texttt{A\_OR\_B}. In basso le differenze della v6.1 rispetto alla v5.2 e alla baseline ufficiale, con l'intervallo di confidenza al 95\% del bootstrap appaiato sui report (2.000 ricampionamenti, seme 42), la stessa procedura usata per A1 e A4: tutti gli intervalli escludono lo zero.}
 \label{tab:gate4}
 \end{table}
 
@@ -198,19 +232,19 @@ Il gold di relazione conserva le formulazioni dei due annotatori, che sono model
 Tutte le asserzioni caricate nel grafo superano la verifica della Sezione~\ref{sec:impl_neo4j}: ognuna ha un chunk di origine, i due estremi e uno span di evidenza che è una porzione esatta del testo del report. L'\emph{unsupported edge rate} è quindi nullo per costruzione, perché l'ancoraggio scarta ciò che non riesce a verificare. Il costo di questa garanzia ricade sul recall, come mostra l'analisi seguente.
 
 \paragraph{Analisi secondaria: coppie tra unità diverse e coreferenza.}
-I vincoli di provenienza della pipeline richiedono che entrambi gli estremi di una relazione si trovino nello span di evidenza e che la relazione non attraversi più di due unità di evidenza. Nell'esecuzione v6.1 sul gold, delle 1.731 relazioni proposte dal modello:
+I vincoli di provenienza della pipeline richiedono che entrambi gli estremi di una relazione si trovino nello span di evidenza e che la relazione non attraversi più di due unità di evidenza. Nell'esecuzione v6.1 sul gold il modello propone 1.731 relazioni. Nel primo controllo dell'evidenza 316 (18\%) hanno un estremo fuori dallo span indicato dal modello, cioè dipendono da una coreferenza. L'ancoraggio finale, dopo la separazione delle occorrenze, ne recupera una parte estendendo l'evidenza alle unità adiacenti (Sezione~\ref{sec:impl_grounding}), e ripete il controllo su tutte le 1.731:
 \begin{itemize}
-    \item 316 (18\%) sono scartate perché un estremo è fuori dallo span di evidenza, cioè la relazione dipende da una coreferenza;
-    \item 303 sono scartate in fase di ancoraggio perché collegano estremi in più di due unità di evidenza.
+    \item 303 sono scartate perché collegano estremi in più di due unità di evidenza;
+    \item 157 sono scartate perché un estremo non si ancora al testo.
 \end{itemize}
-Tra le 1.201 relazioni che arrivano alla valutazione, solo 4 hanno come estremo un'espressione anaforica (\emph{the RYUK group}, \emph{this server}), perché il prompt chiede di usare il nome dell'antecedente. Altre 114 collegano entità del gold che si trovano in unità di evidenza diverse; poiché anche l'universo R1 del gold è limitato a coppie interne a un'unità, queste contano necessariamente come falsi positivi. Le relazioni a distanza e quelle che richiedono coreferenza sono quindi in gran parte fuori dal compito misurato: costano recall in estrazione e precisione in valutazione. La risoluzione della coreferenza tra unità di evidenza è indicata come sviluppo futuro (Capitolo~\ref{chap:conclusioni}).
+Le 1.271 accettate diventano 1.201 dopo la deduplicazione. Tra queste 1.201, che sono quelle valutate, solo 4 hanno come estremo un'espressione anaforica (\emph{the RYUK group}, \emph{this server}), perché il prompt chiede di usare il nome dell'antecedente. Altre 114 collegano entità del gold che si trovano in unità di evidenza diverse; poiché anche l'universo R1 del gold è limitato a coppie interne a un'unità, queste contano necessariamente come falsi positivi. Le relazioni a distanza e quelle che richiedono coreferenza sono quindi in gran parte fuori dal compito misurato: costano recall in estrazione e precisione in valutazione. La risoluzione della coreferenza tra unità di evidenza è indicata come sviluppo futuro (Capitolo~\ref{chap:conclusioni}).
 
 \subsection{Discussione}
 
 Tre osservazioni aiutano a leggere il mancato superamento del Cancello~4.
 
 \noindent
-\textbf{La soglia.} Il valore 0{,}75 era stato fissato prima degli esperimenti, ma non aveva un riferimento in letteratura per l'estrazione schema-free di relazioni a livello di documento, dove i risultati pubblicati sono di norma molto più bassi. La soglia resta quella dichiarata e il risultato è riportato come non superato.
+\textbf{La soglia.} Il valore 0{,}75 era stato fissato prima degli esperimenti, senza un riferimento in letteratura. Il riferimento più vicino è CTINexus, che riporta F1 0{,}877 sull'estrazione di triple da 150 report con GPT-4~\cite{CTINexus}. Il numero non è confrontabile con il Relation Partial: è misurato su un altro dataset, con un'ontologia fissata e un proprio criterio di corrispondenza tra triple, mentre qui una relazione è corretta solo se i suoi estremi si sovrappongono agli span del gold e il predicato è equivalente~\cite{SoKTTP}. La soglia resta quella dichiarata e il risultato è riportato come non superato.
 
 \noindent
 \textbf{L'uso del gold.} Il gold set è stato usato per due valutazioni: quella della v5.2, che ha portato alla diagnosi, e quella della v6.1. La correzione v6.1 è stata però sviluppata su 18 report esterni al gold (310 chunk, nessuna sovrapposizione), senza usare report o etichette del gold. Dopo la diagnosi è stata eseguita una sola esecuzione ufficiale della v6.1, e l'estrattore è stato poi congelato.
@@ -302,10 +336,10 @@ Tipi di relazione distinti & 16.685 & 7.702 & 7.567 \\
 La normalizzazione ha un effetto misurabile, la canonicalizzazione semantica quasi nullo (Tabella~\ref{tab:a2}). Con un bootstrap appaiato~\cite{Efron1993} sui 25 report, la differenza C1$-$C0 è $+0{,}026$ (IC 95\% $[+0{,}015; +0{,}035]$), mentre C2$-$C1 è $+0{,}002$ ($[0{,}000; +0{,}005]$). Le corrispondenze aggiunte da C1 sono quasi tutte varianti di forma dello stesso fatto (\emph{loaded}/\emph{loads}, \emph{is used by}/\emph{was used by}). Nel grafo, la normalizzazione aumenta del 32\% i fatti confermati da più report e dimezza i tipi di relazione.
 
 \noindent
-La precisione bassa della Tabella~\ref{tab:precisione_fusioni} e l'effetto positivo della Tabella~\ref{tab:a2} non si contraddicono. Quando i due estremi della relazione coincidono, unire due varianti dello stesso predicato è quasi sempre corretto. Quando invece si uniscono asserzioni qualsiasi del corpus, lo stesso verbo può esprimere relazioni diverse a seconda degli argomenti. Il valore del livello~2 viene quindi quasi tutto dalla normalizzazione deterministica, mentre la canonicalizzazione semantica, a questa scala, è un risultato negativo.
+La precisione bassa della Tabella~\ref{tab:precisione_fusioni} e l'effetto positivo della Tabella~\ref{tab:a2} non si contraddicono. Quando i due estremi della relazione coincidono, unire due varianti dello stesso predicato è in genere corretto: è un'osservazione fatta leggendo le corrispondenze aggiunte da C1, non una misura con un campione e una precisione. Quando invece si uniscono asserzioni qualsiasi del corpus, lo stesso verbo può esprimere relazioni diverse a seconda degli argomenti. Il valore del livello~2 viene quindi quasi tutto dalla normalizzazione deterministica, mentre la canonicalizzazione semantica, a questa scala, è un risultato negativo.
 
 \noindent
-Per il progetto, la normalizzazione va quindi applicata per consolidare le asserzioni che riguardano la stessa coppia di entità, dove le sue fusioni sono affidabili, e non per costruire un vocabolario globale dei tipi di relazione, dove sbaglia quasi sempre. Il rapporto di compressione, da solo, non misura la qualità dello schema: nel grafo v6.1 la normalizzazione riduce i tipi di relazione da 16.685 a 7.702, ma le fusioni che produce tra asserzioni qualsiasi, misurate a campione, sono sbagliate nell'87\% dei casi.
+Per il progetto, la normalizzazione va quindi applicata per consolidare le asserzioni che riguardano la stessa coppia di entità, dove le sue fusioni sono in genere corrette, e non per costruire un vocabolario globale dei tipi di relazione, dove sbaglia quasi sempre. Il rapporto di compressione, da solo, non misura la qualità dello schema: nel grafo v6.1 la normalizzazione riduce i tipi di relazione da 16.685 a 7.702, ma le fusioni che produce tra asserzioni qualsiasi, misurate a campione, sono sbagliate nell'87\% dei casi.
 
 \subsection{Tipi di entità}
 \label{subsec:ris_tipi}
@@ -411,7 +445,7 @@ Ibrido BM25 + grafo & 0{,}667 (0{,}54--0{,}78) & 0{,}733 & 0{,}691 (0{,}59--0{,}
 \end{table}
 
 \noindent
-Sulla ground truth principale, che è indipendente dal sistema, il testo vince e la differenza è significativa (Tabella~\ref{tab:correlazione}): per trovare i report correlati a un report dato, il grafo non serve. La differenza di P@1 rispetto a BM25, con bootstrap appaiato, ha intervallo $[-0{,}35; -0{,}09]$ per il grafo e $[-0{,}26; -0{,}04]$ per l'ibrido; anche sulla MAP tutti gli intervalli escludono lo zero. Sulla v5.2, in 14 delle 54 query il report interrogato e i suoi correlati non condividevano nessuna entità canonica di tipo attore, malware, campagna o IoC: un ranking per entità non può raggiungerli, mentre la similarità testuale sì, grazie al lessico, ai settori e ai temi condivisi.
+Sulla ground truth principale, che è indipendente dal sistema, il testo vince e la differenza è significativa (Tabella~\ref{tab:correlazione}): per trovare i report correlati a un report dato, il grafo non serve. La differenza di P@1 rispetto a BM25, con bootstrap appaiato, ha intervallo $[-0{,}35; -0{,}09]$ per il grafo e $[-0{,}26; -0{,}04]$ per l'ibrido; anche sulla MAP tutti gli intervalli escludono lo zero. Sul grafo v6.1, in 16 delle 54 query (14 sulla v5.2) il report interrogato e i suoi correlati non condividono nessuna entità canonica di tipo attore, malware, campagna o IoC: un ranking per entità non può raggiungerli, mentre la similarità testuale sì, grazie al lessico, ai settori e ai temi condivisi.
 
 \noindent
 Il vantaggio del grafo compare solo sulla ground truth degli attori, dove l'ibrido è il metodo migliore (P@1 0{,}690, MAP 0{,}454). Questa ground truth però favorisce per costruzione i metodi basati sui nomi. L'entity resolution aggiunge poco rispetto ai nomi esatti: sulle campagne nessun guadagno, sugli attori la MAP sale da 0{,}405 a 0{,}418 ma la P@1 scende.
@@ -485,7 +519,7 @@ Tre domande non si collegano a nessuna entità, perché il grafo non contiene il
 
 \subsection{Cancello 6: le 20 query}
 
-Le 20 query sono state scritte prima dell'esecuzione e coprono ricerca diretta, aggregazione, provenienza, modalità (relazioni incerte e negate), decisioni di identità e percorsi multi-hop tra report diversi. Le prime 10 righe di ogni query sono state valutate a mano rispetto all'evidenza allegata (l'asserzione del livello~1 con frase, editore e data). Tre query contano identità esatte e sono corrette per costruzione. Una riga multi-hop è corretta solo se ogni passo è supportato e i passi citano almeno due report diversi.
+Le 20 query sono state scritte prima dell'esecuzione e coprono ricerca diretta, aggregazione, provenienza, modalità (relazioni incerte e negate), decisioni di identità e percorsi multi-hop tra report diversi. Le prime 10 righe di ogni query sono state valutate a mano rispetto all'evidenza allegata (l'asserzione del livello~1 con frase, vendor e data). Tre query contano identità esatte e sono corrette per costruzione. Una riga multi-hop è corretta solo se ogni passo è supportato e i passi citano almeno due report diversi.
 
 \begin{table}[ht]
 \centering
@@ -507,7 +541,7 @@ Q13 provenienza APT28 $\rightarrow$ malware & provenienza & 6 & 0{,}83 \\
 Q14 relazioni negate & negazione & 10 & 0{,}56 \\
 Q15 nomi tenuti distinti da APT28/29 & non-fusione & 10 & 1{,}00 \\
 Q16 malware condivisi da più attori & multi-hop & 10 & 0{,}71 \\
-Q17 indicatori condivisi tra editori & multi-hop & 10 & 0{,}00 \\
+Q17 indicatori condivisi tra vendor & multi-hop & 10 & 0{,}00 \\
 Q18 attore $\rightarrow$ malware $\rightarrow$ CVE & multi-hop & 10 & 0{,}63 \\
 Q20 percorso APT28 $\leftrightarrow$ APT29 & multi-hop & 5 & 0{,}75 \\
 \midrule
@@ -566,14 +600,14 @@ La Figura~\ref{fig:apt28} mostra il contesto: un frammento reale del livello~3 i
 \begin{figure}[ht]
 \centering
 \includegraphics[width=\textwidth]{Figure/apt28_frammento.pdf}
-\caption{Frammento del grafo v6.1 (politica conservativa) intorno all'entità canonica APT28: alias, malware, bersagli e un indicatore, con il predicato canonico, il numero di report e gli editori che sostengono ogni arco. I vicini sono una selezione; per gli \emph{alias\_of} i report sono contati in entrambe le direzioni. Il predicato \emph{use in by} è uno di quelli che la canonicalizzazione non ha ricondotto a \emph{uses}.}
+\caption{Frammento del grafo v6.1 (politica conservativa) intorno all'entità canonica APT28: alias, malware, bersagli e un indicatore, con il predicato canonico, il numero di report e i vendor che sostengono ogni arco. I vicini sono una selezione; per gli \emph{alias\_of} i report sono contati in entrambe le direzioni. Il predicato \emph{use in by} è uno di quelli che la canonicalizzazione non ha ricondotto a \emph{uses}.}
 \label{fig:apt28}
 \end{figure}
 
 \begin{center}
 \fbox{\begin{minipage}{0.94\textwidth}
 \small
-\textbf{Report.} Due report di editori diversi. Quointelligence, 22/09/2020, \emph{APT28 Delivers Zebrocy Malware Campaign using NATO Theme as Lure}: ``Zebrocy is a malware used by APT28 (also known as Sofacy)'' (caratteri 1.688--1.769 del testo, chunk~2). 360, 09/01/2019, rapporto annuale in cinese: una frase che dice che APT28 ha continuato a usare il suo malware Zebrocy contro governi, forze armate e diplomazie (caratteri 5.395--5.513, chunk~5). Ogni testo è identificato dal suo hash SHA-256.
+\textbf{Report.} Due report di vendor diversi. Quointelligence, 22/09/2020, \emph{APT28 Delivers Zebrocy Malware Campaign using NATO Theme as Lure}: ``Zebrocy is a malware used by APT28 (also known as Sofacy)'' (caratteri 1.688--1.769 del testo, chunk~2). 360, 09/01/2019, rapporto annuale in cinese: una frase che dice che APT28 ha continuato a usare il suo malware Zebrocy contro governi, forze armate e diplomazie (caratteri 5.395--5.513, chunk~5). Ogni testo è identificato dal suo hash SHA-256.
 
 \smallskip
 \textbf{Livello 1, evidenza.} Due asserzioni: \texttt{Zebrocy | is used by | APT28} e \texttt{APT28 | uses | Zebrocy}. Ciascuna conserva report, chunk, offset e testo dello span; il caricamento verifica che lo span coincida con il testo a quegli offset.
@@ -585,19 +619,19 @@ La Figura~\ref{fig:apt28} mostra il contesto: un frammento reale del livello~3 i
 \textbf{Livello 3, entità canoniche.} Le menzioni \emph{APT28} dei due report risolvono sulla stessa entità canonica (169 menzioni in 45 report; alias \emph{apt28}, \emph{apt-28}, \emph{apt group 28}, \emph{sednit apt}, \emph{russian hackers}), le menzioni di \emph{Zebrocy} su un'altra (16 menzioni in 6 report). Le due asserzioni sono aggregate in una sola \texttt{OBSERVED\_RELATION}, con l'elenco dei due report e dei due identificativi di asserzione: è una delle 263 relazioni sostenute da più di un report.
 
 \smallskip
-\textbf{Query Q04.} La quarta riga della risposta è \emph{Zebrocy, MALWARE, uses, 2 report, 360 e Quointelligence}. Gli identificativi di asserzione riportano a ciascuna frase con editore e data; è da qui che la riga è stata valutata a mano come corretta.
+\textbf{Query Q04.} La quarta riga della risposta è \emph{Zebrocy, MALWARE, uses, 2 report, 360 e Quointelligence}. Gli identificativi di asserzione riportano a ciascuna frase con vendor e data; è da qui che la riga è stata valutata a mano come corretta.
 \end{minipage}}
 \end{center}
 
 \noindent
-Ogni passaggio si può ripercorrere all'indietro, dalla riga alla frase e alla sua posizione nel testo. La stessa traccia mostra anche i limiti del livello~3. La frase di Quointelligence dichiara l'alias \emph{Sofacy}, ma nel grafo \emph{Sofacy} e \emph{Fancy Bear} formano un'altra entità canonica: l'unione con APT28, dichiarata in più report, è stata bloccata da un vincolo \texttt{DISTINCT\_FROM} ereditato dalla regola sui numeri nei nomi (Sezione~\ref{sec:er_impostazione}). La Q04 la mostra infatti nella prima riga come relazione \emph{alias\_of} sostenuta da quattro report, non come la stessa entità. Inoltre l'entità APT28 contiene l'alias generico \emph{russian hackers}: la seconda riga della Q04, \emph{APT28 targets NATO}, conta due report, ma in uno dei due l'evidenza è il titolo di un articolo di Reuters citato in bibliografia. La riga resta sostenuta dall'altro report, ma il conteggio è gonfiato. Senza la provenienza nessuno dei due problemi sarebbe visibile dalla sola risposta.
+Ogni passaggio si può ripercorrere all'indietro, dalla riga alla frase e alla sua posizione nel testo. La stessa traccia mostra anche i limiti del livello~3. La frase di Quointelligence dichiara l'alias \emph{Sofacy}, ma nel grafo \emph{Sofacy} e \emph{Fancy Bear} formano un'altra entità canonica: l'unione con APT28, dichiarata in più report, è stata bloccata dalla regola sui numeri nei nomi, che separa anche un nome con un numero da uno senza: \emph{APT28} e \emph{Fancy Bear} erano una coppia candidata e sono stati marcati come distinti (Sezione~\ref{sec:er_impostazione}). La grafia \emph{apt 28}, invece, non era tra i candidati confrontati con Fancy Bear: l'alias dichiarato nel testo l'ha unita a Fancy Bear, e da quel momento il vincolo le ha impedito di unirsi ad \emph{apt28}, nonostante lo stadio di stringa. L'esito dipende quindi da quali grafie sono state confrontate: è un difetto della regola, dichiarato tra i limiti (Sezione~\ref{sec:limiti}). La Q04 la mostra infatti nella prima riga come relazione \emph{alias\_of}, sostenuta da quattro report nella direzione da APT28 a Fancy Bear (nove contando anche la direzione opposta, come nella Figura~\ref{fig:apt28}), non come la stessa entità. Inoltre l'entità APT28 contiene l'alias generico \emph{russian hackers}: la seconda riga della Q04, \emph{APT28 targets NATO}, conta due report, ma in uno dei due l'evidenza è il titolo di un articolo di Reuters citato in bibliografia. La riga resta sostenuta dall'altro report, ma il conteggio è gonfiato. Senza la provenienza nessuno dei due problemi sarebbe visibile dalla sola risposta.
 
 \subsection{Sintesi della RQ4}
 \label{subsec:sintesi_rq4}
 
 Il grafo non serve a trovare documenti correlati: sulla ground truth indipendente delle campagne il recupero testuale è significativamente migliore, e anche l'ibrido resta sotto il testo. Il suo valore emerge sulle domande centrate sulle entità, quelle a cui un indice di documenti non risponde direttamente:
 \begin{itemize}
-    \item la vista unificata su un attore, con l'editore di ogni fatto (Q04, precisione 1{,}00);
+    \item la vista unificata su un attore, con il vendor di ogni fatto (Q04, precisione 1{,}00);
     \item le decisioni di identità e di non-fusione, con la loro motivazione (Q02 e Q15, precisione 1{,}00);
     \item i fatti confermati da più report indipendenti (Q11, precisione 0{,}90);
     \item il recupero dei report che parlano di un attore, anche in un anno dato (+0{,}28 e +0{,}35 di nDCG@10 rispetto al recupero vettoriale).
@@ -697,7 +731,7 @@ A4 Llama-3.3-70B, gold & 50.984 / 21.648 & 0{,}052 \$ & 385 s & 0{,}0\% & 0{,}6\
 \bottomrule
 \end{tabular}%
 }
-\caption{Metriche operative dell'estrazione. Per il corpus completo i chunk falliti sono i 16 bloccati dal filtro dei contenuti più i 154 senza nessun elemento valido dopo l'ancoraggio, su 24.570.}
+\caption{Metriche operative dell'estrazione. \emph{Chunk vuoti}: risposte valide in cui il modello non propone nessun elemento (sul corpus completo 5.269 su 24.570); non indicano un errore. \emph{Chunk falliti o senza output valido}: richieste bloccate dal filtro dei contenuti (16) più chunk la cui risposta non contiene nessun elemento valido dopo l'ancoraggio (154, Sezione~\ref{sec:impl_v61}).}
 \label{tab:operative}
 \end{table}
 

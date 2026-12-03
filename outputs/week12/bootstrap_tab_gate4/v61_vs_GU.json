@@ -1,0 +1,63 @@
+{
+ "a": "THESIS_PIPELINE_V6_1_OS_DEDUP",
+ "b": "NEO4J_GRAPHRAG_FREE_UNIQUE",
+ "reports": 25,
+ "draws": 2000,
+ "seed": 42,
+ "metrics": {
+  "entity_exact": {
+   "f1_a": 0.474,
+   "f1_b": 0.267,
+   "diff_a_minus_b": 0.208,
+   "ci95": [
+    0.106,
+    0.324
+   ]
+  },
+  "entity_partial": {
+   "f1_a": 0.634,
+   "f1_b": 0.327,
+   "diff_a_minus_b": 0.307,
+   "ci95": [
+    0.236,
+    0.388
+   ]
+  },
+  "relation_pair": {
+   "f1_a": 0.227,
+   "f1_b": 0.049,
+   "diff_a_minus_b": 0.178,
+   "ci95": [
+    0.138,
+    0.243
+   ]
+  },
+  "relation_exact": {
+   "f1_a": 0.084,
+   "f1_b": 0.018,
+   "diff_a_minus_b": 0.066,
+   "ci95": [
+    0.031,
+    0.119
+   ]
+  },
+  "relation_partial": {
+   "f1_a": 0.171,
+   "f1_b": 0.035,
+   "diff_a_minus_b": 0.137,
+   "ci95": [
+    0.098,
+    0.204
+   ]
+  },
+  "relation_strict": {
+   "f1_a": 0.084,
+   "f1_b": 0.011,
+   "diff_a_minus_b": 0.073,
+   "ci95": [
+    0.039,
+    0.126
+   ]
+  }
+ }
+}

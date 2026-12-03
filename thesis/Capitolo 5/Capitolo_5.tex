@@ -6,10 +6,10 @@ Questo capitolo descrive come l'architettura del Capitolo~\ref{chap:architettura
 \section{Ambiente e riproducibilità}
 \label{sec:ambiente}
 
-La pipeline è scritta in Python e il grafo è memorizzato in Neo4j Community, eseguito localmente in un container Docker. I modelli linguistici sono raggiunti tramite Azure OpenAI: l'estrazione usa \texttt{gpt-4.1-mini} con temperatura 0 e seed fissato a 42, mentre gli embedding usano \texttt{text-embedding-3-large}. Le chiamate al modello sono vincolate da \emph{Structured Outputs}: lo schema della risposta è definito con Pydantic e il servizio garantisce che l'output sia JSON conforme a quello schema.
+La pipeline è scritta in Python e il grafo è memorizzato in Neo4j Community, eseguito localmente in un container Docker. I modelli linguistici sono raggiunti tramite Azure OpenAI: l'estrazione usa \texttt{gpt-4.1-mini} con temperatura 0 e seme fissato a 42, mentre gli embedding usano \texttt{text-embedding-3-large}. Le chiamate al modello sono vincolate da \emph{Structured Outputs}: lo schema della risposta è definito con Pydantic e il servizio garantisce che l'output sia JSON conforme a quello schema.
 
 \noindent
-Ogni esperimento ha un file di configurazione versionato e un seed. Gli artefatti congelati, come il testo dei report, i chunk e l'output dell'estrazione, sono identificati da un hash SHA-256 registrato insieme ai risultati, e ogni passo successivo verifica gli hash prima di usarli. Codice, configurazioni, annotazioni e metriche sono conservati in un repository Git, pubblicato insieme al gold set e ai testi dei report all'indirizzo \url{https://github.com/matpan23/cti-kg-thesis}. Il tag \texttt{thesis-final-2026-12-06} identifica la versione da cui sono prodotti tutti i numeri della tesi; gli artefatti troppo grandi per Git (chunk, estrazioni sull'intero corpus, entity resolution, livello~3, embedding) sono allegati alla release \texttt{thesis-freeze-2026-11-30}, con l'hash SHA-256 di ogni file.
+Ogni esperimento ha un file di configurazione versionato e un seme. Gli artefatti congelati, come il testo dei report, i chunk e l'output dell'estrazione, sono identificati da un hash SHA-256 registrato insieme ai risultati, e ogni passo successivo verifica gli hash prima di usarli. Codice, configurazioni, annotazioni e metriche sono conservati in un repository Git, pubblicato insieme al gold set e ai testi dei report all'indirizzo \url{https://github.com/matpan23/cti-kg-thesis}. Il tag \texttt{thesis-final-2026-12-06} identifica la versione da cui sono prodotti tutti i numeri della tesi; gli artefatti troppo grandi per Git (chunk, estrazioni sull'intero corpus, entity resolution, livello~3, embedding) sono allegati alla release \texttt{thesis-freeze-2026-11-30}, con l'hash SHA-256 di ogni file.
 
 \section{Corpus}
 \label{sec:impl_corpus}
@@ -136,10 +136,10 @@ Il modello tende a citare tutte le righe in cui compare un nome, e l'ancoraggio 
 All'esportazione vengono rimosse le relazioni di una menzione con se stessa e i duplicati creati dalla sovrapposizione di 200 caratteri tra chunk consecutivi.
 
 \noindent
-La versione corretta è stata congelata ed eseguita una sola volta sul gold set. Lo stesso modello, la stessa temperatura e lo stesso seed della v5.2 rendono il confronto diretto.
+La versione corretta è stata congelata ed eseguita una sola volta sul gold set. Lo stesso modello, la stessa temperatura e lo stesso seme della v5.2 rendono il confronto diretto.
 
 \paragraph{Riesecuzione sul corpus completo.}
-Per l'entity resolution la v6.1 è stata rieseguita su tutti i 24.570 chunk con la Batch API di Azure OpenAI, che elabora le richieste in modo asincrono a metà prezzo. Il runner congelato non è stato modificato. Uno script costruisce le stesse richieste, con lo stesso prompt, lo stesso schema, la temperatura 0 e il seed 42, le invia a un deployment di tipo \emph{Global Batch} dello stesso modello e della stessa versione, e scrive le risposte nel checkpoint del runner. Il runner riprende dal checkpoint, produce gli stessi file di output e richiama il modello solo per eventuali chunk mancanti. Il deployment accetta al massimo 50 milioni di token in coda, mentre il corpus ne richiede circa 92 milioni di input. Le richieste sono quindi divise in sette file da circa 4.000 chunk, inviati al più due alla volta.
+Per l'entity resolution la v6.1 è stata rieseguita su tutti i 24.570 chunk con la Batch API di Azure OpenAI, che elabora le richieste in modo asincrono a metà prezzo. Il runner congelato non è stato modificato. Uno script costruisce le stesse richieste, con lo stesso prompt, lo stesso schema, la temperatura 0 e il seme 42, le invia a un deployment di tipo \emph{Global Batch} dello stesso modello e della stessa versione, e scrive le risposte nel checkpoint del runner. Il runner riprende dal checkpoint, produce gli stessi file di output e richiama il modello solo per eventuali chunk mancanti. Il deployment accetta al massimo 50 milioni di token in coda, mentre il corpus ne richiede circa 92 milioni di input. Le richieste sono quindi divise in sette file da circa 4.000 chunk, inviati al più due alla volta.
 \noindent
 La riesecuzione ha completato tutti i 24.570 chunk, con circa 88,6 milioni di token in ingresso e 16,5 milioni in uscita. 16 chunk sono stati bloccati dal filtro dei contenuti del servizio e contano come falliti. I chunk senza nessun elemento valido erano 539 prima della separazione delle occorrenze e scendono a 154 dopo l'ancoraggio. Il risultato finale contiene 231.058 menzioni e 50.513 relazioni tra entità ancorate al testo. L'output è stato congelato con un manifest che registra le impronte dei file e caricato in una seconda istanza di Neo4j, separata da quella della v5.2. Durante il caricamento è emerso che alcuni testi contengono il carattere nullo, che nei file intermedi era stato sostituito con il simbolo visibile U+2400: il caricatore lo riconverte prima di confrontare l'evidenza con il testo del report, senza modificare i file congelati.
 
@@ -156,7 +156,7 @@ I tipi di relazione della baseline (ad esempio \texttt{HAS\_WEBSITE}) vengono tr
 
 \subsection{Menzioni e ground truth}
 
-L'entity resolution lavora sulle menzioni del livello 1. Ogni menzione porta il report, la data e il fornitore del report, la forma superficiale, quella normalizzata (minuscolo, spazi e punteggiatura uniformati), il tipo semantico libero e il testo di evidenza. Le menzioni che sono indicatori di compromissione (hash, CVE, IPv4, URL, domini) vengono riconosciute da pattern esatti dopo il \emph{refang} e ricevono un identificatore canonico. Sul grafo v5.2 le menzioni sono 256.960, di cui 51.506 indicatori; sul grafo v6.1 sono 231.058, di cui 57.152 indicatori.
+L'entity resolution lavora sulle menzioni del livello 1. Ogni menzione porta il report, la data e il vendor del report, la forma superficiale, quella normalizzata (minuscolo, spazi e punteggiatura uniformati), il tipo semantico libero e il testo di evidenza. Le menzioni che sono indicatori di compromissione (hash, CVE, IPv4, URL, domini) vengono riconosciute da pattern esatti dopo il \emph{refang} e ricevono un identificatore canonico. Sul grafo v5.2 le menzioni sono 256.960, di cui 51.506 indicatori; sul grafo v6.1 sono 231.058, di cui 57.152 indicatori.
 
 \noindent
 La ground truth è costruita in modo deterministico dalle liste pubbliche, che restano solo dal lato della valutazione:
@@ -178,9 +178,9 @@ Sul grafo v5.2 risultano 23.330 nodi e 253.907 coppie candidate, sul grafo v6.1 
 
 Le decisioni sono prese da una struttura union-find con vincoli di separazione: due nodi marcati come distinti non possono finire nello stesso cluster, neanche per transitività. La base di partenza è l'identità del nome normalizzato. Gli stadi sono applicati in ordine di affidabilità:
 \begin{enumerate}
-    \item \textbf{vincoli di separazione}: coppie con numeri diversi (\emph{APT28}/\emph{APT29}) e, negli stadi temporali, coppie con più di tre anni di distanza;
+    \item \textbf{vincoli di separazione}: coppie candidate con numeri diversi (\emph{APT28}/\emph{APT29}) o in cui solo un nome contiene un numero (\emph{APT28}/\emph{Fancy Bear}) e, negli stadi temporali, coppie con più di tre anni di distanza;
     \item \textbf{stringa}: uguaglianza a meno di spazi e trattini, oppure similarità di stringa almeno 95;
-    \item \textbf{alias dichiarati nel testo}: relazioni del livello 1 con predicati di denominazione (\emph{also known as}, \emph{tracked as}, \emph{dubbed}; esclusi i predicati di sovrapposizione) e forme \emph{NOME (ALIAS, ALIAS)}. Tre filtri, che usano solo informazioni del sistema, scartano i casi in cui la parentesi indica il fornitore che traccia il gruppo e non un alias (Capitolo~\ref{chap:er});
+    \item \textbf{alias dichiarati nel testo}: relazioni del livello 1 con predicati di denominazione (\emph{also known as}, \emph{tracked as}, \emph{dubbed}; esclusi i predicati di sovrapposizione) e forme \emph{NOME (ALIAS, ALIAS)}. Tre filtri, che usano solo informazioni del sistema, scartano i casi in cui la parentesi indica il vendor che traccia il gruppo e non un alias (Capitolo~\ref{chap:er});
     \item \textbf{similarità}: coseno, più 0{,}2 volte la sovrapposizione dei vicini negli stadi con contesto di grafo, oltre una soglia $\tau$;
     \item \textbf{arbitraggio del modello}: per le coppie con punteggio entro 0{,}05 dalla soglia, il modello riceve i due nomi, la famiglia e fino a tre frasi di evidenza per ciascuno, e risponde \texttt{SAME}, \texttt{DIFFERENT} o \texttt{UNSURE} con output strutturato. Le risposte \texttt{DIFFERENT} diventano vincoli di separazione.
 \end{enumerate}
@@ -191,7 +191,7 @@ La soglia $\tau$ è scelta tra 0{,}70 e 0{,}94 sulla parte di sviluppo, come la 
 I resolver di Neo4j GraphRAG lavorano dentro il database, unendo nodi con la stessa etichetta tramite APOC. Per valutarli con lo stesso strumento sono stati riprodotti offline: si usano le funzioni di similarità della libreria (\emph{WRatio} di RapidFuzz e coseno dei vettori spaCy \texttt{en\_core\_web\_lg}), la sua procedura di consolidamento delle coppie e la soglia di default 0{,}8, con confronti tra tutti i nodi della stessa etichetta.
 
 \noindent
-Le decisioni su nomi assenti dalle liste pubbliche sono stimate con un campione cieco di 100 coppie, stratificato per stadio e estratto con seed fisso. Chi rivede vede solo i nomi e i contesti, in ordine casuale; la decisione del sistema è in un file separato, letto solo dopo la revisione.
+Le decisioni su nomi assenti dalle liste pubbliche sono stimate con un campione cieco di 100 coppie, stratificato per stadio e estratto con seme fisso. Chi rivede vede solo i nomi e i contesti, in ordine casuale; la decisione del sistema è in un file separato, letto solo dopo la revisione.
 
 \section{Livello 3 in Neo4j}
 \label{sec:impl_livello3}
@@ -202,7 +202,7 @@ Il livello~3 è costruito sopra il livello~1 senza modificarlo, a partire dalle 
     \item \textbf{archi \texttt{RESOLVES\_TO}} da ogni menzione alla sua entità canonica;
     \item \textbf{gruppi di nomi}, che raccolgono le forme superficiali diverse di un'entità;
     \item \textbf{archi di identità} \texttt{SAME\_AS}, \texttt{POSSIBLY\_SAME\_AS} e \texttt{DISTINCT\_FROM}, con lo stadio e il punteggio che li hanno prodotti;
-    \item \textbf{relazioni osservate} (\texttt{OBSERVED\_RELATION}), che aggregano le asserzioni con lo stesso soggetto canonico, lo stesso predicato canonico e lo stesso oggetto canonico, e conservano gli identificativi delle asserzioni, dei report e degli editori che le sostengono.
+    \item \textbf{relazioni osservate} (\texttt{OBSERVED\_RELATION}), che aggregano le asserzioni con lo stesso soggetto canonico, lo stesso predicato canonico e lo stesso oggetto canonico, e conservano gli identificativi delle asserzioni, dei report e dei vendor che le sostengono.
 \end{itemize}
 Le politiche disponibili sono due: quella del protocollo, che usa le decisioni di FULL\_LLM, e quella conservativa, in cui solo identità di stringa e alias dichiarati nel testo producono \texttt{SAME\_AS} (Capitolo~\ref{chap:er}). Sul grafo v6.1 la politica conservativa produce 114.521 entità canoniche, 9.441 delle quali compaiono in più report, 1.567 archi \texttt{SAME\_AS}, 432 \texttt{POSSIBLY\_SAME\_AS} e 51.338 \texttt{DISTINCT\_FROM}, e 44.466 relazioni osservate, di cui 263 sostenute da più di un report.
 
@@ -219,7 +219,7 @@ Uno script deterministico, senza chiamate al modello, ordina per ogni report int
 Il grafo per Leiden contiene le entità canoniche di tipo attore, malware, campagna e indicatore; gli archi sono le relazioni osservate e la co-occorrenza nello stesso chunk, limitata ai chunk con al più 30 entità per non creare archi da tabelle di indicatori. Si usano \texttt{igraph} e \texttt{leidenalg}, che implementa l'algoritmo di Leiden~\cite{Leiden}, con la funzione di qualità RBConfiguration, risoluzione 1 e seme 42.
 
 \paragraph{Query del Cancello~6.}
-Le 20 query sono scritte in Cypher in un unico script, fissato prima dell'esecuzione. Ogni riga restituita porta con sé l'evidenza del livello~1 (soggetto, predicato e oggetto come estratti, frase, editore e data), così che la valutazione umana possa verificarla senza tornare al grafo. Da queste righe viene generato il foglio di valutazione.
+Le 20 query sono scritte in Cypher in un unico script, fissato prima dell'esecuzione. Ogni riga restituita porta con sé l'evidenza del livello~1 (soggetto, predicato e oggetto come estratti, frase, vendor e data), così che la valutazione umana possa verificarla senza tornare al grafo. Da queste righe viene generato il foglio di valutazione.
 
 \section{Ablation, giudice e tipi di entità}
 \label{sec:impl_ablation}

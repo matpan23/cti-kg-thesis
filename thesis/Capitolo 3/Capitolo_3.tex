@@ -60,14 +60,14 @@ La difficoltà principale sta nel determinare correttamente questa funzione quan
 \noindent
 Per questo il sistema tiene l'evidenza estratta dal testo separata dalle successive decisioni di consolidamento e conserva la provenienza delle informazioni lungo tutta la pipeline.
 
-\section{Research Questions}
+\section{Domande di ricerca}
 \label{sec:rq_metodologia}
 
-La valutazione sperimentale segue le Research Questions introdotte nel Capitolo~\ref{chap:introduzione}, a partire dalla domanda generale:
+La valutazione sperimentale segue le domande di ricerca introdotte nel Capitolo~\ref{chap:introduzione}, a partire dalla domanda generale:
 \begin{quote}
 \textit{In che misura l'induzione dinamica dello schema e un processo di entity resolution che tiene conto della provenienza migliorano la qualità, la correlazione cross-report e l'utilità di retrieval di un Knowledge Graph di Cyber Threat Intelligence costruito direttamente da testo non strutturato?}
 \end{quote}
-Di seguito ciascuna Research Question viene tradotta in obiettivi sperimentali.
+Di seguito ciascuna domanda di ricerca viene tradotta in obiettivi sperimentali.
 
 \paragraph{RQ1 -- Estrazione della conoscenza.}
 La prima domanda valuta la capacità del sistema di individuare correttamente entità e relazioni direttamente dai report. L'analisi considera separatamente il riconoscimento delle menzioni, l'individuazione delle coppie di entità coinvolte in una relazione e la corretta estrazione delle triple.
@@ -76,7 +76,7 @@ La prima domanda valuta la capacità del sistema di individuare correttamente en
 La seconda domanda valuta se normalizzazione e canonicalizzazione riducano davvero la frammentazione dello schema senza fondere relazioni semanticamente diverse. Oltre al grado di compressione dello schema si considera quindi la correttezza delle fusioni effettuate.
 
 \paragraph{RQ3 -- Entity resolution cross-report.}
-La terza Research Question è il nucleo del lavoro. Si verifica se l'uso progressivo di segnali lessicali, semantici, strutturali e contestuali permetta di riconoscere entità equivalenti tra report diversi meglio di strategie più semplici, distinguendo in particolare tra false merge e missed merge.
+La terza domanda di ricerca è il nucleo del lavoro. Si verifica se l'uso progressivo di segnali lessicali, semantici, strutturali e contestuali permetta di riconoscere entità equivalenti tra report diversi meglio di strategie più semplici, distinguendo in particolare tra false merge e missed merge.
 
 \paragraph{RQ4 -- Utilità del Knowledge Graph.}
 La quarta domanda valuta l'effetto del consolidamento sui task downstream: si verifica se il Knowledge Graph consolidato permetta di recuperare più efficacemente informazioni distribuite tra documenti diversi e di identificare collegamenti cross-report che non emergerebbero analizzando i report singolarmente.
@@ -114,7 +114,7 @@ Il corpus finale è composto da 988 report, ottenuti unendo tre collezioni: APTn
 \textbf{Caratteristica} & \textbf{Valore} \\
 \midrule
 Report dopo la deduplicazione & 988 \\
-Publisher distinti (dopo normalizzazione) & 317 \\
+Vendor distinti (dopo normalizzazione) & 317 \\
 Periodo coperto & 2006--2026 \\
 Lunghezza media / mediana (caratteri) & 30.799 / 19.995 \\
 Chunk prodotti (Sezione~\ref{sec:impl_chunking}) & 24.570 \\
@@ -138,7 +138,7 @@ Per valutare l'estrazione serve un insieme di riferimento indipendente dalle pre
 \subsection{Selezione dei report}
 \label{subsec:selezione_gold}
 
-La selezione è partita dai 891 report annotabili in tempi ragionevoli: al massimo 50 chunk e 80.000 caratteri, almeno un chunk ancorato al testo e non più del 10\% di chunk falliti nell'estrazione preliminare. I 25 report sono stati divisi in tre strati:
+La selezione è partita dagli 891 report annotabili in tempi ragionevoli: al massimo 50 chunk e 80.000 caratteri, almeno un chunk ancorato al testo e non più del 10\% di chunk falliti nell'estrazione preliminare. I 25 report sono stati divisi in tre strati:
 \begin{itemize}
     \item \textbf{multi-alias} (10 report): report che citano cluster di alias attestati presso più vendor (Sezione~\ref{sec:corpus}), ordinati per numero di cluster ogni 10 chunk e poi per densità di asserzioni. È il sovracampionamento voluto: uno degli obiettivi della tesi è il collegamento tra documenti diversi, e il gold deve contenere abbastanza casi in cui il fenomeno si osserva. I 10 report coprono 53 cluster di alias;
     \item \textbf{densi di relazioni} (12 report): almeno 5 chunk, 20 asserzioni e 10 predicati distinti, per avere relazioni numerose e varie da valutare;
@@ -161,11 +161,11 @@ Per ridurre il carico di annotazione, le menzioni candidate sono state proposte 
 
 Non essendo disponibili due annotatori umani, il gold set è stato annotato da due modelli linguistici di famiglie diverse, e i disaccordi sono stati risolti da un arbitro umano:
 \begin{itemize}
-    \item \textbf{Annotatore A}: Claude Opus 5.5 High in tutte le fasi. È stato condotto dall'Ing.~Antonio Formato nel pilota e fino al lotto L1, poi dall'autore, con lo stesso modello, le stesse impostazioni e gli stessi prompt, copiati alla lettera. Chi lo conduceva caricava i file, incollava i prompt e controllava il formato, senza correggere alcuna decisione;
-    \item \textbf{Annotatore B}: GPT 5.6 Sol High nel pilota, Gemini Hydrogen 4 High nei lotti L1--L4. Nel pilota B apparteneva quindi alla stessa famiglia (OpenAI) del modello di estrazione; per la campagna è stato sostituito, così che nessuno dei due annotatori fosse della famiglia dell'estrattore;
+    \item \textbf{Annotatore A}: Claude Opus 5.5 High in tutte le fasi. È stato condotto dall'ing.~Antonio Formato nel pilota e fino al lotto L1, poi dall'autore, con lo stesso modello, le stesse impostazioni e gli stessi prompt, copiati alla lettera. Chi lo conduceva caricava i file, incollava i prompt e controllava il formato, senza correggere alcuna decisione;
+    \item \textbf{Annotatore B}: Gemini Hydrogen 4 High in tutto il gold set, dalla calibrazione v1.2 in poi. Nella prima esecuzione del pilota (linee guida v1.1), conservata solo come diagnostica, B era GPT 5.6 Sol High, della stessa famiglia (OpenAI) del modello di estrazione; è stato sostituito proprio per questo, così che nessuno dei due annotatori del gold fosse della famiglia dell'estrattore;
     \item \textbf{Arbitro e coordinatore}: l'autore, che ha preparato i pacchetti, validato i file, calcolato l'accordo e arbitrato i disaccordi.
 \end{itemize}
-Ogni report è stato annotato in una sessione separata e senza memoria delle precedenti, e nessun annotatore ha visto il lavoro dell'altro. Prima del pilota con le linee guida v1.2 entrambi gli annotatori hanno superato una calibrazione di 24 item, con almeno 22 risposte corrette e almeno 3 su 4 per ciascuna famiglia di regole.
+Entrambi i modelli sono stati usati dall'interfaccia chat del rispettivo servizio, non tramite API, con il nome indicato sopra. Ogni report è stato annotato in una chat nuova, in modalità incognito, quindi senza memoria delle conversazioni precedenti né accesso alle chat sugli altri report; i prompt sono stati copiati alla lettera e nessun annotatore ha visto il lavoro dell'altro. La calibrazione con le linee guida v1.2 risale al 6 ottobre 2026; i lotti L1--L4 sono stati annotati in circa due settimane, fino al 24 novembre 2026. Poiché le chat non espongono un identificativo di versione più preciso del nome del modello, le annotazioni non sono riproducibili alla lettera; i file prodotti sono conservati nel repository. Prima del pilota con le linee guida v1.2 entrambi gli annotatori hanno superato una calibrazione di 24 item (soglia: almeno 22 risposte corrette e almeno 3 su 4 per ciascuna famiglia di regole), entrambi con 24 risposte corrette su 24.
 
 \subsection{Fasi di annotazione}
 
@@ -193,7 +193,7 @@ Congelato l'inventario delle entità, per ogni coppia di entità nella stessa un
 \subsection{Pilota, linee guida e campagna}
 \label{subsec:pilota_campagna}
 
-Il protocollo è stato provato su un pilota di tre report (G09, G11 e G24), eseguito due volte. La prima esecuzione, con le linee guida v1.1 e istruzioni operative in italiano, ha dato $\kappa = 0{,}108$ sulle entità: A segnava \texttt{PRESENT} circa il 58\% dei candidati, B circa il 94\%. Dei 170 disaccordi, 161 rientravano in quattro famiglie: parti strutturali del documento (titoli, didascalie), concetti generici, span parziali o concorrenti, materiale di riferimento. Le linee guida v1.2, in inglese, hanno introdotto la calibrazione obbligatoria, un test in cinque domande per decidere se una menzione è un'entità e regole esplicite per queste famiglie. Con la v1.2 il pilota ha dato $\kappa = 0{,}899$ sulle entità. La prima esecuzione è conservata come diagnostica e non fa parte del gold.
+Il protocollo è stato provato su un pilota di tre report (G09, G11 e G24), eseguito due volte. La prima esecuzione, con le linee guida v1.1, istruzioni operative in italiano e GPT 5.6 Sol High come annotatore B, ha dato $\kappa = 0{,}108$ sulle entità: A segnava \texttt{PRESENT} circa il 58\% dei candidati, B circa il 94\%. Dei 170 disaccordi, 161 rientravano in quattro famiglie: parti strutturali del documento (titoli, didascalie), concetti generici, span parziali o concorrenti, materiale di riferimento. Le linee guida v1.2, in inglese, hanno introdotto la calibrazione obbligatoria, un test in cinque domande per decidere se una menzione è un'entità e regole esplicite per queste famiglie. Con la v1.2, e Gemini Hydrogen 4 High come annotatore B, il pilota ha dato $\kappa = 0{,}899$ sulle entità. La prima esecuzione è conservata come diagnostica e non fa parte del gold.
 
 \noindent
 La campagna sui 22 report restanti si è svolta in quattro lotti di cinque o sei report (L1--L4), con le linee guida v1.2 per le entità e R1 v1.2 per le relazioni. Le linee guida non sono state modificate durante la campagna, salvo le precisazioni sulle liste descritte qui sotto. L'accordo è stato calcolato per lotto e in modo cumulativo; i valori sono nella Sezione~\ref{sec:ris_gold}.
@@ -213,7 +213,7 @@ Poiché il sistema non usa uno schema fisso imposto a priori, la valutazione non
 A questi si aggiungono metriche operative sul costo e sulle prestazioni della pipeline.
 
 \paragraph{Cancelli.}
-Prima di ogni fase il piano di lavoro fissa un criterio di successo, chiamato \emph{cancello}: una soglia o una regola di decisione che il risultato deve rispettare. Nella tesi ricorrono quattro cancelli: il Cancello~3 richiede un accordo $\kappa \geq 0{,}70$ tra gli annotatori del gold (Sezione~\ref{sec:gold_set}); il Cancello~4 una soglia sull'estrazione delle relazioni (Sezione~\ref{subsec:valutazione_relazioni_soglia}); il Cancello~5 che l'entity resolution superi le baseline sul collegamento tra report senza aumentare le fusioni errate (Sezione~\ref{sec:valutazione_er}); il Cancello~6 risposte corrette alle 20 query di prova (Sezione~\ref{sec:downstream}). Quando un cancello non è superato, la soglia non viene modificata a posteriori e il risultato è riportato come non superato. La Tabella~\ref{tab:criteri} raccoglie tutti i criteri con il loro esito.
+Prima di ogni fase il piano di lavoro fissa un criterio di successo, chiamato \emph{cancello}: una soglia o una regola di decisione che il risultato deve rispettare. I Cancelli~1 e~2 riguardavano la preparazione e sono stati superati: almeno 300 report utilizzabili dopo la deduplicazione, con una mediana di almeno due vendor per cluster di alias attestato (Sezione~\ref{sec:corpus}), e tutti gli archi del grafo riconducibili a una frase del report (Sezione~\ref{subsec:provenienza}). Nei risultati ricorrono gli altri quattro: il Cancello~3 richiede un accordo $\kappa \geq 0{,}70$ tra gli annotatori del gold (Sezione~\ref{sec:gold_set}); il Cancello~4 una soglia sull'estrazione delle relazioni (Sezione~\ref{subsec:valutazione_relazioni_soglia}); il Cancello~5 che l'entity resolution superi le baseline sul collegamento tra report senza aumentare le fusioni errate (Sezione~\ref{sec:valutazione_er}); il Cancello~6 risposte corrette alle 20 query di prova (Sezione~\ref{sec:downstream}). Quando un cancello non è superato, la soglia non viene modificata a posteriori e il risultato è riportato come non superato. La Tabella~\ref{tab:criteri} raccoglie tutti i criteri con il loro esito.
 
 \subsection{Valutazione dell'estrazione}
 
@@ -262,6 +262,7 @@ Per le coppie di entità su cui entrambi gli annotatori hanno indicato una relaz
 Prima di costruire l'entity resolution sull'output dell'estrazione si richiede un F1 partial sulle relazioni, calcolato sull'intero gold set, di almeno 0{,}75. Se la soglia non è raggiunta, sono ammessi solo interventi sull'estrazione (prompt o chunking), sviluppati su report esterni al gold set e valutati con un'unica esecuzione finale.
 
 \subsection{Provenienza}
+\label{subsec:provenienza}
 
 Poiché il sistema deve mantenere la tracciabilità verso il testo originale, si verifica che ogni asserzione del grafo sia collegata a uno span di evidenza che è una porzione esatta del testo del report. La misura è l'\emph{unsupported edge rate}, ossia la quota di archi del grafo che non possono essere ricondotti a una specifica evidenza testuale, e deve essere nulla. La precisione e il recall degli span di evidenza rispetto al gold non sono misurati separatamente.
 \section{Valutazione della canonicalizzazione}
@@ -345,7 +346,7 @@ Valutare il costo dell'estrazione schema-free rispetto a uno schema predefinito.
 A2 & Open senza canonicalizzazione vs canonicalizzazione &
 Misurare il contributo del consolidamento dello schema. \\
 
-A3 & Stringa $\rightarrow$ embedding $\rightarrow$ graph context $\rightarrow$ LLM adjudication &
+A3 & Stringa $\rightarrow$ alias dichiarati nel testo $\rightarrow$ embedding $\rightarrow$ contesto nel grafo $\rightarrow$ veto temporale $\rightarrow$ arbitraggio LLM &
 Misurare il contributo progressivo dei segnali utilizzati nell'entity resolution. \\
 
 A4 & Modello cloud vs modello open-weight vs GLiNER &
@@ -355,7 +356,7 @@ Valutare la dipendenza delle prestazioni dalla famiglia di modelli utilizzata. \
 \caption{Ablation study previsti nella metodologia sperimentale.}
 \label{tab:ablation}
 \end{table}
-L'ablation A3 è la più importante per la tesi, perché verifica se il miglioramento dell'entity resolution derivi davvero dalle informazioni semantiche e strutturali introdotte o semplicemente da un matching più permissivo.
+Lo stadio degli alias dichiarati nel testo non era nel piano iniziale: è stato aggiunto dopo la prima esecuzione di A3, con un emendamento registrato della specifica di valutazione, e fa parte di tutte le configurazioni successive (Capitolo~\ref{chap:er}). L'ablation A3 è la più importante per la tesi, perché verifica se il miglioramento dell'entity resolution derivi davvero dalle informazioni semantiche e strutturali introdotte o semplicemente da un matching più permissivo.
 \newpage
 
 \section{Valutazione downstream}
@@ -393,7 +394,7 @@ Oltre alle metriche di qualità vengono raccolti indicatori sul costo operativo 
     \item costo di elaborazione;
     \item percentuale di estrazioni fallite.
 \end{itemize}
-Ogni esperimento è associato a una configurazione versionata e a un seed, così che le esecuzioni siano riproducibili.
+Ogni esperimento è associato a una configurazione versionata e a un seme, così che le esecuzioni siano riproducibili.
 
 
 \noindent
@@ -404,7 +405,7 @@ File intermedi, configurazioni, annotazioni e metriche vengono conservati separa
 
 I limiti della metodologia sono discussi per esteso nella Sezione~\ref{sec:limiti}. Qui si richiamano quelli che condizionano la lettura dei risultati:
 \begin{itemize}
-    \item il gold set copre 25 report ed è annotato da due modelli linguistici con un arbitro umano: il $\kappa$ misura l'accordo tra modelli, nel pilota l'annotatore B era della stessa famiglia dell'estrattore, e non si può escludere che un modello usi conoscenze acquisite durante l'addestramento;
+    \item il gold set copre 25 report ed è annotato da due modelli linguistici con un arbitro umano: il $\kappa$ misura l'accordo tra modelli, e non si può escludere che un modello usi conoscenze acquisite durante l'addestramento;
     \item le menzioni candidate vengono da GLiNER, che condiziona l'universo delle entità valutate anche se gli annotatori potevano aggiungerne;
     \item la ground truth dell'entity resolution copre le sole entità presenti nelle liste pubbliche e riflette ciò che i vendor riportano;
     \item diverse valutazioni (campione dell'entity resolution, Cancello~6, tipi di entità, allineamento a STIX e ATT\&CK) sono state fatte da una sola persona, l'autore;

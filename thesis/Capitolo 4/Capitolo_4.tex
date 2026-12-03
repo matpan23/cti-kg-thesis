@@ -1,7 +1,7 @@
 \chapter{Architettura del sistema}
 \label{chap:architettura}
 
-Questo capitolo descrive l'architettura progettata per rispondere alle Research Questions. Il principio che la guida è la separazione tra ciò che il testo afferma e le interpretazioni che il sistema costruisce sopra di esso: le evidenze estratte dai report non vengono mai modificate, e ogni operazione di consolidamento è uno strato aggiuntivo, versionato e reversibile. Le scelte implementative e i dettagli delle singole componenti sono presentati nel Capitolo~5.
+Questo capitolo descrive l'architettura progettata per rispondere alle domande di ricerca. Il principio che la guida è la separazione tra ciò che il testo afferma e le interpretazioni che il sistema costruisce sopra di esso: le evidenze estratte dai report non vengono mai modificate, e ogni operazione di consolidamento è uno strato aggiuntivo, versionato e reversibile. Le scelte implementative e i dettagli delle singole componenti sono presentati nel Capitolo~5.
 
 \section{Principi di progetto}
 \label{sec:principi}
@@ -21,7 +21,7 @@ Durante l'estrazione non viene imposto un vocabolario chiuso di tipi o predicati
 Le decisioni di consolidamento, in particolare quelle sull'identità delle entità, sono archi espliciti con un punteggio e una versione. Per cambiare una soglia o un algoritmo basta ricalcolare questi archi, senza ri-estrarre il corpus.
 
 \noindent
-Poiché le menzioni originali restano disponibili, l'entity resolution può essere rieseguita con configurazioni diverse a costo quasi nullo. Gli studi di ablazione e la calibrazione della soglia descritti nel Capitolo~\ref{chap:metodologia} dipendono da questa possibilità.
+Poiché le menzioni originali restano disponibili, l'entity resolution può essere rieseguita con configurazioni diverse a costo quasi nullo. Gli ablation study e la calibrazione della soglia descritti nel Capitolo~\ref{chap:metodologia} dipendono da questa possibilità.
 
 \section{Panoramica a quattro livelli}
 \label{sec:quattro_livelli}
@@ -130,7 +130,7 @@ Le relazioni tra entità canoniche sono di due tipi distinti. Una \texttt{OBSERV
 L'entity resolution cross-report è organizzata come una sequenza di stadi, ciascuno attivabile o disattivabile in modo indipendente. Le decisioni sono prese da una struttura union-find con vincoli di separazione: due nomi marcati come distinti non finiscono mai nello stesso cluster, neanche per transitività.
 \begin{enumerate}
     \item \textbf{blocking e candidati}: si confrontano solo menzioni di famiglia compatibile (attori, malware, campagne), e solo le coppie proposte dalla vicinanza negli embedding o dalla similarità di stringa; gli identificatori tecnici (CVE, hash, indirizzi IP, domini, URL) vengono normalizzati, ad esempio riportando \texttt{evil[.]com} alla forma \texttt{evil.com}, e trattati a parte;
-    \item \textbf{vincoli di separazione}: nomi che contengono numeri diversi, come \emph{APT28} e \emph{APT29}, non possono essere fusi;
+    \item \textbf{vincoli di separazione}: nomi che contengono numeri diversi, come \emph{APT28} e \emph{APT29}, o in cui solo uno dei due contiene un numero, come \emph{APT28} e \emph{Fancy Bear}, non possono essere fusi;
     \item \textbf{similarità di stringa}: varianti ortografiche e forme con o senza spazi e trattini;
     \item \textbf{alias dichiarati nel testo}: equivalenze affermate dai report stessi, con espressioni come \emph{also known as} o \emph{tracked as} e con forme del tipo \emph{nome (alias)};
     \item \textbf{similarità semantica}: embedding del nome insieme al contesto testuale della menzione, cioè la frase di evidenza che la contiene;
@@ -166,5 +166,5 @@ Il flusso di elaborazione è il seguente:
 \end{enumerate}
 
 \noindent
-Ogni passo legge input versionati, produce output versionati e registra configurazione e seed, così che qualsiasi risultato riportato nella tesi possa essere riprodotto a partire dal corpus originale.
+Ogni passo legge input versionati, produce output versionati e registra configurazione e seme, così che qualsiasi risultato riportato nella tesi possa essere riprodotto a partire dal corpus originale.
 \newpage

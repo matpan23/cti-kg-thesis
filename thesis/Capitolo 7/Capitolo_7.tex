@@ -12,7 +12,7 @@ Il risultato principale è misurato sul grafo v6.1, ottenuto riestraendo l'inter
 Le configurazioni sono cumulative:
 \begin{itemize}
     \item \textbf{EXACT}: stesso nome normalizzato; gli IoC sono uniti solo se identici dopo il refang;
-    \item \textbf{STRING}: aggiunge l'uguaglianza a meno di spazi e trattini e la similarità di stringa $\geq 95$, con il divieto di unire nomi con numeri diversi (\emph{APT28}/\emph{APT29});
+    \item \textbf{STRING}: aggiunge l'uguaglianza a meno di spazi e trattini e la similarità di stringa $\geq 95$, con il divieto di unire nomi con numeri diversi (\emph{APT28}/\emph{APT29}) o in cui solo uno dei due contiene un numero (\emph{APT28}/\emph{Fancy Bear});
     \item \textbf{ALIAS\_TEXT}: aggiunge gli alias dichiarati nei report stessi, da relazioni di denominazione (\emph{also known as}, \emph{tracked as}) e da forme \emph{NOME (ALIAS)};
     \item \textbf{EMB}: aggiunge la similarità tra embedding di nome e contesti;
     \item \textbf{EMB\_GRAPH}: aggiunge la sovrapposizione dei vicini nel grafo;
@@ -54,7 +54,7 @@ La libreria~\cite{Neo4jGraphRAG} offre tre resolver, che lavorano dentro Neo4j u
     \item Fuzzy unisce quasi tutto: il WRatio confronta anche sottostringhe, e nomi brevi come \emph{apt} risultano simili a decine di altri. Il recall cross-alias sale a 0{,}485, ma con un false merge del 94\%.
     \item SpaCy usa vettori di parola generici, senza conoscenza dei nomi CTI, e aggiunge false merge recuperando pochissimi alias.
 \end{itemize}
-La cascata supera tutte e tre le baseline sulla B$^3$ F1 (0{,}737 contro 0{,}640), con precisione paragonabile a quella di SpaCy e recall più alto di 12 punti.
+La cascata supera tutte e tre le baseline sulla B$^3$ F1 (0{,}737 contro 0{,}640), con precisione paragonabile a quella di SpaCy e recall più alto di 12 punti. La differenza va però scomposta: 0{,}056 c'è già con EXACT, che ignora il tipo; STRING aggiunge 0{,}002, gli alias dichiarati nei testi 0{,}034 e gli stadi successivi 0{,}005. Lo stesso vale per i cluster collegati: 24 con i resolver Exact e SpaCy di GraphRAG, 44 con EXACT e STRING, 49 con ALIAS\_TEXT e 51 con la cascata completa.
 
 \section{Ablation della cascata: gli alias dichiarati nei testi}
 \label{sec:er_ablation}
@@ -105,7 +105,7 @@ Il 99\% dei false merge nasce da alias che i report dichiarano davvero ma che le
 I false merge a coppie sopravvalutano il peso di una singola affermazione. Le coppie crescono con il prodotto delle dimensioni dei cluster uniti, e l'unione è transitiva: un alias che collega due nomi unisce interi cluster, con tutte le menzioni che contengono. Per misurarlo, su ciascun cluster predetto che mescola cluster di riferimento diversi si è rimosso un legame di alias alla volta, contando le coppie sbagliate che la rimozione separa. L'analisi è stata fatta dopo la lettura dei risultati su TEST ed è quindi a posteriori.
 
 \noindent
-Le 24.147 coppie sbagliate di ALIAS\_TEXT sul TEST stanno in 4 cluster predetti. Dei 463 legami di alias applicati in tutto il corpus, solo 10 separano coppie sbagliate se rimossi, e ognuno è affermato da un solo report. Il legame tra APT37 e Lazarus Group da solo separa 21.497 coppie, l'89\% del totale. Gli altri formano catene di alias attraverso nomi intermedi: \emph{Group A} -- \emph{Red Eyes} -- APT37 -- Lazarus Group, oppure Goblin Panda -- Hellsing -- Lotus Panda -- Naikon. Il false merge a coppie misura quindi soprattutto la dimensione dei cluster che poche affermazioni collegano; la B$^3$ precision, che pesa ogni menzione allo stesso modo, resta 0{,}953.
+Le 24.147 coppie sbagliate di ALIAS\_TEXT sul TEST stanno in 4 cluster predetti. Dei 628 legami di alias estratti dai testi in tutto il corpus, 25 sono scartati perché i due nomi contengono numeri diversi e 140 sono bloccati da un vincolo \texttt{DISTINCT\_FROM}, che in questa configurazione nasce sempre dalla regola sui numeri nei nomi (Sezione~\ref{sec:er_impostazione}); i 463 restanti sono applicati. Di questi, solo 10 separano coppie sbagliate se rimossi, e ognuno è affermato da un solo report. Il legame tra APT37 e Lazarus Group da solo separa 21.497 coppie, l'89\% del totale. Gli altri formano catene di alias attraverso nomi intermedi: \emph{Group A} -- \emph{Red Eyes} -- APT37 -- Lazarus Group, oppure Goblin Panda -- Hellsing -- Lotus Panda -- Naikon. Il false merge a coppie misura quindi soprattutto la dimensione dei cluster che poche affermazioni collegano; la B$^3$ precision, che pesa ogni menzione allo stesso modo, resta 0{,}953.
 
 \paragraph{Analisi esplorativa: alias confermati da più report.}
 Se un singolo report basta a produrre migliaia di false merge, una regola naturale è accettare un alias solo quando lo affermano almeno $k$ report diversi. Dei 628 legami di alias estratti dai testi, 569 (91\%) compaiono in un solo report, 39 in due e 20 in tre o più. La variante è stata misurata con la stessa procedura, scegliendo $k$ su DEV e leggendo il risultato su TEST; anche questa analisi è a posteriori.
@@ -137,6 +137,9 @@ Il protocollo non avrebbe scelto questa regola: su DEV gli alias affermati da un
 \label{sec:er_ioc}
 
 Un test di regressione verifica su tutte le configurazioni e su tutte le 57.152 menzioni di IoC della v6.1 che le menzioni con lo stesso identificatore siano nello stesso cluster, che identificatori diversi non siano mai uniti e che nessun IoC sia unito a un nome. Il test, che include anche casi quasi identici (hash che differiscono in un carattere, indirizzi IP consecutivi, domini simili), non ha rilevato violazioni, né sulla v5.2 né sulla v6.1.
+
+\paragraph{Negativi difficili.}
+Delle 100 coppie di nomi simili ma appartenenti a gruppi diversi individuate nell'analisi del corpus (Sezione~\ref{sec:corpus}), 12 hanno entrambi i nomi tra le menzioni del grafo v6.1. EXACT non ne unisce nessuna. Da STRING in poi ne vengono unite 3, tutte varianti di spaziatura o di maiuscole che le liste di riferimento attribuiscono a cluster diversi: \emph{LotusBlossom} e \emph{Lotus BLossom}, \emph{COLDRIVER} e \emph{Cold River}, \emph{Dark Halo} e \emph{DarkHalo}. Le 9 coppie che differiscono per un numero, come \emph{Group 3} e \emph{Group 13}, restano tutte separate grazie alla regola sui numeri nei nomi; il resolver SpaCy di GraphRAG ne unisce 7 e il Fuzzy 10 su 12.
 
 \section{Campione umano sulle entità non coperte}
 \label{sec:er_campione}
@@ -220,5 +223,5 @@ Il Cancello~5 non è superato (Tabella~\ref{tab:gate5}).
 \end{itemize}
 
 \noindent
-Per questo l'entity resolution è presentata come benchmark con analisi comparativa. Il contributo si regge su quattro risultati: la cascata batte i resolver di Neo4j GraphRAG (B$^3$ F1 0{,}737 contro 0{,}640, 51 cluster collegati contro 24); l'ablation A3 mostra che il guadagno viene quasi tutto dagli alias scritti nei report; il campione umano mostra che le fusioni da embedding sono corrette solo nel 12,5\% dei casi e che il modello è un buon filtro ma conferma male; quasi tutti i false merge sono alias dei vendor rifiutati da MITRE e Malpedia.
+Per questo l'entity resolution è presentata come benchmark con analisi comparativa. Il contributo si regge su quattro risultati: la cascata batte i resolver di Neo4j GraphRAG (B$^3$ F1 0{,}737 contro 0{,}640, 51 cluster collegati contro 24), anche se buona parte della differenza c'è già con l'exact match sui nomi (0{,}696, 44 cluster); l'ablation A3 mostra che, rispetto all'exact match, il guadagno viene quasi tutto dagli alias scritti nei report; il campione umano mostra che le fusioni da embedding sono corrette solo nel 12,5\% dei casi e che il modello è un buon filtro ma conferma male; quasi tutti i false merge sono alias dei vendor rifiutati da MITRE e Malpedia.
 \newpage
