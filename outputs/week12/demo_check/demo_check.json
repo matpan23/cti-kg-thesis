@@ -1,0 +1,1304 @@
+{
+ "layer3": "v6_1_conservative",
+ "health": {
+  "reports": {
+   "value": 988,
+   "expected": 988,
+   "ok": true
+  },
+  "chunks": {
+   "value": 24570,
+   "expected": 24570,
+   "ok": true
+  },
+  "relation_assertions": {
+   "value": 64142,
+   "expected": null,
+   "ok": null
+  },
+  "canonical_entities": {
+   "value": 114521,
+   "expected": 114521,
+   "ok": true
+  },
+  "name_groups": {
+   "value": 77796,
+   "expected": null,
+   "ok": null
+  },
+  "same_as": {
+   "value": 1567,
+   "expected": 1567,
+   "ok": true
+  },
+  "possibly_same_as": {
+   "value": 432,
+   "expected": 432,
+   "ok": true
+  },
+  "distinct_from": {
+   "value": 51338,
+   "expected": 51338,
+   "ok": true
+  },
+  "observed_relations": {
+   "value": 44466,
+   "expected": 44466,
+   "ok": true
+  },
+  "observed_multi_report": {
+   "value": 263,
+   "expected": null,
+   "ok": null
+  },
+  "layer3_versions": {
+   "value": [
+    "v6_1_conservative"
+   ],
+   "expected": null,
+   "ok": null
+  }
+ },
+ "gate6": {
+  "Q01": {
+   "rows": 1,
+   "saved_rows": 1,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 603
+  },
+  "Q02": {
+   "rows": 25,
+   "saved_rows": 25,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 589
+  },
+  "Q03": {
+   "rows": 17,
+   "saved_rows": 17,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 1306
+  },
+  "Q04": {
+   "rows": 15,
+   "saved_rows": 15,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 364
+  },
+  "Q05": {
+   "rows": 9,
+   "saved_rows": 9,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 188
+  },
+  "Q06": {
+   "rows": 15,
+   "saved_rows": 15,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 217
+  },
+  "Q07": {
+   "rows": 15,
+   "saved_rows": 15,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 106
+  },
+  "Q08": {
+   "rows": 0,
+   "saved_rows": 0,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 122
+  },
+  "Q09": {
+   "rows": 10,
+   "saved_rows": 10,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 132
+  },
+  "Q10": {
+   "rows": 4,
+   "saved_rows": 4,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 183
+  },
+  "Q11": {
+   "rows": 12,
+   "saved_rows": 12,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 140
+  },
+  "Q12": {
+   "rows": 10,
+   "saved_rows": 10,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 118
+  },
+  "Q13": {
+   "rows": 6,
+   "saved_rows": 6,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 197
+  },
+  "Q14": {
+   "rows": 15,
+   "saved_rows": 15,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 122
+  },
+  "Q15": {
+   "rows": 20,
+   "saved_rows": 20,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 78
+  },
+  "Q16": {
+   "rows": 10,
+   "saved_rows": 10,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 189
+  },
+  "Q17": {
+   "rows": 10,
+   "saved_rows": 10,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 1162
+  },
+  "Q18": {
+   "rows": 15,
+   "saved_rows": 15,
+   "identical": false,
+   "same_rows_any_order": true,
+   "ms": 138
+  },
+  "Q19": {
+   "rows": 0,
+   "saved_rows": 0,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 230
+  },
+  "Q20": {
+   "rows": 5,
+   "saved_rows": 5,
+   "identical": true,
+   "same_rows_any_order": true,
+   "ms": 143
+  }
+ },
+ "extra": {
+  "E1": {
+   "q": "Quali entità canoniche portano i nomi del gruppo APT28 (Fancy Bear, Sofacy, Sednit, Pawn Storm…)?",
+   "p": {
+    "names": [
+     "apt28",
+     "apt 28",
+     "apt-28",
+     "fancy bear",
+     "sofacy",
+     "sednit",
+     "pawn storm",
+     "strontium",
+     "forest blizzard",
+     "tsar team"
+    ]
+   },
+   "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE any(a IN c.aliases WHERE a IN $names)\n  RETURN c.name AS entity, c.kind AS kind, c.aliases[..10] AS aliases, c.n_reports AS reports ORDER BY reports DESC LIMIT 15",
+   "ms": 127,
+   "rows": [
+    {
+     "entity": "APT28",
+     "kind": "ACTOR",
+     "aliases": [
+      "apt group 28",
+      "apt-28",
+      "apt28",
+      "russian hackers",
+      "sednit apt"
+     ],
+     "reports": 45
+    },
+    {
+     "entity": "FANCY BEAR",
+     "kind": "ACTOR",
+     "aliases": [
+      "apt 28",
+      "fancy bear",
+      "fancybear",
+      "sofacy",
+      "sofacy group",
+      "strontium"
+     ],
+     "reports": 29
+    },
+    {
+     "entity": "Pawn Storm",
+     "kind": "ACTOR",
+     "aliases": [
+      "forest blizzard",
+      "pawn storm"
+     ],
+     "reports": 12
+    },
+    {
+     "entity": "Sednit",
+     "kind": "ACTOR",
+     "aliases": [
+      "sednit"
+     ],
+     "reports": 11
+    },
+    {
+     "entity": "Tsar Team",
+     "kind": "ACTOR",
+     "aliases": [
+      "tsar team"
+     ],
+     "reports": 4
+    }
+   ]
+  },
+  "E2": {
+   "q": "In quali anni e da quali editori è citato APT28?",
+   "p": {
+    "name": "apt28"
+   },
+   "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases\n  MATCH (rep:Report)-[:HAS_CHUNK]->(:Chunk)-[:HAS_ENTITY_MENTION]->(:EntityMention)-[:RESOLVES_TO]->(c)\n  RETURN CASE WHEN rep.date CONTAINS '/' THEN right(rep.date, 4) ELSE left(rep.date, 4) END AS year,\n         count(DISTINCT rep) AS reports, collect(DISTINCT rep.publisher_raw)[..8] AS publishers ORDER BY year",
+   "ms": 143,
+   "rows": [
+    {
+     "year": "2008",
+     "reports": 2,
+     "publishers": [
+      "Georgia Gov",
+      "Jason Fritz"
+     ]
+    },
+    {
+     "year": "2009",
+     "reports": 1,
+     "publishers": [
+      "William C. Ashmore"
+     ]
+    },
+    {
+     "year": "2012",
+     "reports": 1,
+     "publishers": [
+      "DEA"
+     ]
+    },
+    {
+     "year": "2013",
+     "reports": 1,
+     "publishers": [
+      "CERIAS"
+     ]
+    },
+    {
+     "year": "2015",
+     "reports": 3,
+     "publishers": [
+      "RSA",
+      "NATO",
+      "root9b"
+     ]
+    },
+    {
+     "year": "2016",
+     "reports": 6,
+     "publishers": [
+      "RSA",
+      "Palo Alto",
+      "Secureworks",
+      "US-CERT",
+      "Booz Allen",
+      "ICIT"
+     ]
+    },
+    {
+     "year": "2017",
+     "reports": 5,
+     "publishers": [
+      "US-CERT",
+      "Treadstone 71",
+      "Citizen Lab",
+      "Cylance",
+      "tr1adx"
+     ]
+    },
+    {
+     "year": "2018",
+     "reports": 1,
+     "publishers": [
+      "Group-IB"
+     ]
+    },
+    {
+     "year": "2019",
+     "reports": 6,
+     "publishers": [
+      "Hackmageddon",
+      "Medium",
+      "SWISSCOM",
+      "360",
+      "PTsecurity",
+      "ThaiCERT"
+     ]
+    },
+    {
+     "year": "2020",
+     "reports": 6,
+     "publishers": [
+      "Quointelligence",
+      "BlackBerry",
+      "MalwareBytes",
+      "Qianxin",
+      "Intezer",
+      "IronNet"
+     ]
+    },
+    {
+     "year": "2021",
+     "reports": 4,
+     "publishers": [
+      "SentinelOne",
+      "Mandiant",
+      "MalwareBytes",
+      "QuoIntelligence"
+     ]
+    },
+    {
+     "year": "2022",
+     "reports": 3,
+     "publishers": [
+      "Mandiant",
+      "Trellix",
+      "Sentinelone"
+     ]
+    },
+    {
+     "year": "2023",
+     "reports": 2,
+     "publishers": [
+      "HKUK",
+      "IBM"
+     ]
+    },
+    {
+     "year": "2024",
+     "reports": 2,
+     "publishers": [
+      "Microsoft",
+      "Trend Micro"
+     ]
+    },
+    {
+     "year": "2026",
+     "reports": 2,
+     "publishers": [
+      "www.trendmicro.com",
+      "www.anomali.com"
+     ]
+    }
+   ]
+  },
+  "E3": {
+   "q": "Quali fusioni il modello ha confermato ma il grafo lascia come POSSIBLY_SAME_AS?",
+   "p": {},
+   "cypher": "MATCH (g:NameGroup {layer3:$l})-[d:POSSIBLY_SAME_AS]->(h:NameGroup)\n  RETURN g.name_key AS name, h.name_key AS other, d.stage AS stage, d.score AS score ORDER BY score DESC LIMIT 20",
+   "ms": 43,
+   "rows": [
+    {
+     "name": "down_new samples",
+     "other": "version rat",
+     "stage": "llm",
+     "score": 0.9401
+    },
+    {
+     "name": "usbstealer",
+     "other": "winids",
+     "stage": "llm",
+     "score": 0.94
+    },
+    {
+     "name": "chosun expo",
+     "other": "park jin hyok",
+     "stage": "llm",
+     "score": 0.9395
+    },
+    {
+     "name": "whmhl",
+     "other": "whmhl cluster",
+     "stage": "llm",
+     "score": 0.9393
+    },
+    {
+     "name": "blueotso",
+     "other": "callisto",
+     "stage": "llm",
+     "score": 0.9389
+    },
+    {
+     "name": "privately developed and customized rat tools",
+     "other": "rat tools",
+     "stage": "llm",
+     "score": 0.9386
+    },
+    {
+     "name": "kordllbot backdoor dropper",
+     "other": "kordllbot backdoor dropper, disguised as a korean windows hotpatch",
+     "stage": "llm",
+     "score": 0.9385
+    },
+    {
+     "name": "more_eggs jscript",
+     "other": "more_eggs jscript loader",
+     "stage": "llm",
+     "score": 0.9381
+    },
+    {
+     "name": "junkfiction-crypted",
+     "other": "junkfiction-crypted supper",
+     "stage": "llm",
+     "score": 0.9379
+    },
+    {
+     "name": "dewdrop",
+     "other": "incision backdoor",
+     "stage": "llm",
+     "score": 0.9379
+    },
+    {
+     "name": "heavyhand",
+     "other": "sigloader",
+     "stage": "llm",
+     "score": 0.9372
+    },
+    {
+     "name": "chongryon",
+     "other": "general association of korean residents in japan",
+     "stage": "llm",
+     "score": 0.9371
+    },
+    {
+     "name": "directsx - device",
+     "other": "directsx samples",
+     "stage": "llm",
+     "score": 0.9371
+    },
+    {
+     "name": "luder",
+     "other": "tapaoux",
+     "stage": "llm",
+     "score": 0.9361
+    },
+    {
+     "name": "credential stealers",
+     "other": "infostealers",
+     "stage": "llm",
+     "score": 0.9351
+    },
+    {
+     "name": "sphinx moth",
+     "other": "wild neutron",
+     "stage": "llm",
+     "score": 0.9349
+    },
+    {
+     "name": "sniscsg",
+     "other": "state network and information security coordination small group",
+     "stage": "llm",
+     "score": 0.9349
+    },
+    {
+     "name": "demon",
+     "other": "havoc demon implant",
+     "stage": "llm",
+     "score": 0.9347
+    },
+    {
+     "name": "zxshell",
+     "other": "zxshell remote access trojan",
+     "stage": "llm",
+     "score": 0.9342
+    },
+    {
+     "name": "oilbooster downloader",
+     "other": "oilrig downloader - oilbooster",
+     "stage": "llm",
+     "score": 0.9337
+    }
+   ]
+  },
+  "E4": {
+   "q": "Quali relazioni di attori sono espresse con incertezza (hedged) nei report?",
+   "p": {},
+   "cypher": "MATCH (a:CanonicalEntity {layer3:$l, kind:'ACTOR'})-[r:OBSERVED_RELATION {layer3:$l}]->(b:CanonicalEntity)\n  WHERE r.n_hedged > 0 AND r.polarity = 'positive'\n  RETURN a.name AS subject, r.predicate AS predicate, b.name AS object, r.n_hedged AS hedged, r.n_assertions AS assertions,\n         r.assertion_ids[..2] AS aids ORDER BY hedged DESC, assertions DESC LIMIT 15",
+   "ms": 85,
+   "rows": [
+    {
+     "subject": "Chinese Nation-State",
+     "predicate": "operated_by",
+     "object": "RedXOR",
+     "hedged": 4,
+     "assertions": 4,
+     "aids": [
+      "CM:b2470335bf38bddcffac494b053edf80751d74d9::chunk-00008::ENTITY_RELATION::R1",
+      "CM:b2470335bf38bddcffac494b053edf80751d74d9::chunk-00012::ENTITY_RELATION::R2"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:b2470335bf38bddcffac494b053edf80751d74d9::chunk-00008::ENTITY_RELATION::R1",
+       "s": "RedXOR",
+       "p": "is likely operated by",
+       "o": "Chinese Nation-State",
+       "ev": "Linux Backdoor RedXOR Likely Operated by Chinese Nation-State\n",
+       "pub": "Intezer",
+       "date": "2021-03-10",
+       "rid": "CM:b2470335bf38bddcffac494b053edf80751d74d9"
+      }
+     ]
+    },
+    {
+     "subject": "Donot Team",
+     "predicate": "launches",
+     "object": "yty framework",
+     "hedged": 2,
+     "assertions": 2,
+     "aids": [
+      "CM:a6a5420dfb31ba77269ecf7fec57c2524308f131::chunk-00002::ENTITY_RELATION::R2",
+      "CM:a6a5420dfb31ba77269ecf7fec57c2524308f131::chunk-00003::ENTITY_RELATION::R2"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:a6a5420dfb31ba77269ecf7fec57c2524308f131::chunk-00002::ENTITY_RELATION::R2",
+       "s": "Donot Team",
+       "p": "may start using",
+       "o": "yty framework",
+       "ev": "We assess with medium conÒdence that the yty framework is a replacement for\nthe EHDevel framework and that the Donot Team may start using it in campaigns\n",
+       "pub": "Arbor",
+       "date": "2018-03-08",
+       "rid": "CM:a6a5420dfb31ba77269ecf7fec57c2524308f131"
+      }
+     ]
+    },
+    {
+     "subject": "Kimsuky",
+     "predicate": "collaborate_with",
+     "object": "Lazarus",
+     "hedged": 2,
+     "assertions": 2,
+     "aids": [
+      "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00043::ENTITY_RELATION::R1",
+      "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00044::ENTITY_RELATION::R1"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00043::ENTITY_RELATION::R1",
+       "s": "Kimsuky",
+       "p": "is likely to be working together with",
+       "o": "Lazarus",
+       "ev": "with other Lazarus samples. Kimsuky and Lazarus are therefore likely to be working together, which is \nconfirmed by the fact that Kimsuky malware were found on Lazarus targets several times.\n",
+       "pub": "lexfo",
+       "date": "2020-02-19",
+       "rid": "CM:8a127514c633f3298d1eedc3ee1d7d439648950e"
+      }
+     ]
+    },
+    {
+     "subject": "Carbanak Threat Actor",
+     "predicate": "affiliate_with",
+     "object": "TelePort Crew",
+     "hedged": 1,
+     "assertions": 3,
+     "aids": [
+      "AN:b7dc94c416b4e9c080448f76a9cfbdfd211c1a8c::chunk-00001::ENTITY_RELATION::R7",
+      "AN:b7dc94c416b4e9c080448f76a9cfbdfd211c1a8c::chunk-00002::ENTITY_RELATION::R1"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:b7dc94c416b4e9c080448f76a9cfbdfd211c1a8c::chunk-00001::ENTITY_RELATION::R7",
+       "s": "TelePort Crew",
+       "p": "is closely affiliated with or may be",
+       "o": "Carbanak\nThreat Actor",
+       "ev": "Corerrelation of the TelePort Crew's TTPs and infrastructure leads us to believe the group is closely affiliated with, and may in fact be, the Carbanak\nThreat Actor.\n",
+       "pub": "tr1adx",
+       "date": "01/01/2017",
+       "rid": "AN:b7dc94c416b4e9c080448f76a9cfbdfd211c1a8c"
+      }
+     ]
+    },
+    {
+     "subject": "RomCom threat actor",
+     "predicate": "targets",
+     "object": "United Kingdom",
+     "hedged": 1,
+     "assertions": 2,
+     "aids": [
+      "CM:d6178c8c86d3dac48ddf678e2abf3d3235d91bad::chunk-00006::ENTITY_RELATION::R3",
+      "CM:d6178c8c86d3dac48ddf678e2abf3d3235d91bad::chunk-00008::ENTITY_RELATION::R4"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:d6178c8c86d3dac48ddf678e2abf3d3235d91bad::chunk-00006::ENTITY_RELATION::R3",
+       "s": "RomCom threat actor",
+       "p": "possibly targets",
+       "o": "United\nKingdom",
+       "ev": "The RomCom threat actor is actively deploying new campaigns targeting victims in Ukraine and\nEnglish-speaking targets worldwide. Based on the TOS, it is possible that victims in the United\nKingdom are a new target, while Ukraine continues to be the main focus.\n",
+       "pub": "BlackBerry",
+       "date": "2022-11-02",
+       "rid": "CM:d6178c8c86d3dac48ddf678e2abf3d3235d91bad"
+      }
+     ]
+    },
+    {
+     "subject": "Charming Kitten",
+     "predicate": "associated_with",
+     "object": "Mesri",
+     "hedged": 1,
+     "assertions": 2,
+     "aids": [
+      "AN:bba8af0fe4254863c86aafeedb7d86f7af7b0e99::chunk-00009::ENTITY_RELATION::R2",
+      "AN:bba8af0fe4254863c86aafeedb7d86f7af7b0e99::chunk-00010::ENTITY_RELATION::R2"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:bba8af0fe4254863c86aafeedb7d86f7af7b0e99::chunk-00009::ENTITY_RELATION::R2",
+       "s": "Mesri",
+       "p": "might be related to",
+       "o": "Charming Kitten",
+       "ev": "that Mesri might be related to Charming Kitten.  \n",
+       "pub": "Clearsky",
+       "date": "12/05/2017",
+       "rid": "AN:bba8af0fe4254863c86aafeedb7d86f7af7b0e99"
+      }
+     ]
+    },
+    {
+     "subject": "FIN7",
+     "predicate": "uses",
+     "object": "JavaScript backdoor",
+     "hedged": 1,
+     "assertions": 2,
+     "aids": [
+      "AN:2d4ba0588b082e5b07f41bc5245dc57bd61c9921::chunk-00006::ENTITY_RELATION::R3",
+      "AN:2d4ba0588b082e5b07f41bc5245dc57bd61c9921::chunk-00007::ENTITY_RELATION::R1"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:2d4ba0588b082e5b07f41bc5245dc57bd61c9921::chunk-00006::ENTITY_RELATION::R3",
+       "s": "Javascript backdoor",
+       "p": "is reportedly used by",
+       "o": "FIN7",
+       "ev": "After replacing the obfuscated values with the deobfuscated strings, the Javascript backdoor\nappears to have similar functionality with other backdoors reportedly used by FIN7.\n",
+       "pub": "Anomali",
+       "date": "09/02/2021",
+       "rid": "AN:2d4ba0588b082e5b07f41bc5245dc57bd61c9921"
+      }
+     ]
+    },
+    {
+     "subject": "Emissary Panda",
+     "predicate": "deploys",
+     "object": "Gh0st RAT malware",
+     "hedged": 1,
+     "assertions": 1,
+     "aids": [
+      "AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00002::ENTITY_RELATION::R5"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1::chunk-00002::ENTITY_RELATION::R5",
+       "s": "BRONZE UNION",
+       "p": "likely deployed",
+       "o": "Gh0st RAT malware",
+       "ev": "campaign, BRONZE UNION likely deployed modified Gh0st RAT malware to multiple systems within a compromised\n",
+       "pub": "Dell Secureworks",
+       "date": "02/27/2019",
+       "rid": "AN:1486155a4fdba37407cb86965e3a5e894a7fe0a1"
+      }
+     ]
+    },
+    {
+     "subject": "FIN7",
+     "predicate": "associated_with",
+     "object": "silverdiners[.]com",
+     "hedged": 1,
+     "assertions": 1,
+     "aids": [
+      "CM:75e144bb2f67929f91e7565ad9a75464d2fba7f7::chunk-00016::ENTITY_RELATION::R5"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:75e144bb2f67929f91e7565ad9a75464d2fba7f7::chunk-00016::ENTITY_RELATION::R5",
+       "s": "silverdiners[.]com",
+       "p": "is likely associated with",
+       "o": "FIN7",
+       "ev": "despanabrandfood[.]com and silverdiners[.]com (see Exhibit 18) - that iDefense current \nassesses with low confidence are likely associated with FIN7 due to the following: \n",
+       "pub": "Accenture",
+       "date": "2018-08-02",
+       "rid": "CM:75e144bb2f67929f91e7565ad9a75464d2fba7f7"
+      }
+     ]
+    },
+    {
+     "subject": "Deep Panda",
+     "predicate": "is_a",
+     "object": "Beijing IT security organization called Topsec",
+     "hedged": 1,
+     "assertions": 1,
+     "aids": [
+      "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00030::ENTITY_RELATION::R5"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:6cc38d03649b53205ea47fad7672a39480be93ab::chunk-00030::ENTITY_RELATION::R5",
+       "s": "Deep Panda",
+       "p": "is believed to be",
+       "o": "Beijing IT security organization called Topsec",
+       "ev": "2012. Deep Panda is believed to be a Chinese state sponsored group. Symantec believes \nthat Black Vine may be affiliated with a Beijing IT security organization called Topsec. \n",
+       "pub": "ICIT",
+       "date": "02/08/2016",
+       "rid": "AN:6cc38d03649b53205ea47fad7672a39480be93ab"
+      }
+     ]
+    },
+    {
+     "subject": "Mustang Panda",
+     "predicate": "operate on of",
+     "object": "People’s Republic of China (PRC) government",
+     "hedged": 1,
+     "assertions": 1,
+     "aids": [
+      "CM:59031d3fff5445b8aa9f1384206288dba535f3c6::chunk-00003::ENTITY_RELATION::R5"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:59031d3fff5445b8aa9f1384206288dba535f3c6::chunk-00003::ENTITY_RELATION::R5",
+       "s": "RedDelta",
+       "p": "likely operates on behalf of",
+       "o": "People’s Republic of \nChina (PRC) government",
+       "ev": "the group likely operates on behalf of the People’s Republic of \nChina (PRC) government.\nThe identified RedDelta intrusions feature infrastructure, tooling, \n",
+       "pub": "Recorded Future",
+       "date": "2020-07-28",
+       "rid": "CM:59031d3fff5445b8aa9f1384206288dba535f3c6"
+      }
+     ]
+    },
+    {
+     "subject": "Mustang Panda",
+     "predicate": "based_in",
+     "object": "PRC",
+     "hedged": 1,
+     "assertions": 1,
+     "aids": [
+      "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00003::ENTITY_RELATION::R7"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e::chunk-00003::ENTITY_RELATION::R7",
+       "s": "BRONZE PRESIDENT",
+       "p": "likely based in",
+       "o": "PRC",
+       "ev": "It is highly likely that BRONZE PRESIDENT is based in the PRC due to the following\n",
+       "pub": "Dell",
+       "date": "2019-12-29",
+       "rid": "CM:1a37382df05d162c04564b538f7bd0229f1f8e7e"
+      }
+     ]
+    },
+    {
+     "subject": "Lazarus Group",
+     "predicate": "is_a",
+     "object": "Operation ProgamsByMe",
+     "hedged": 1,
+     "assertions": 1,
+     "aids": [
+      "CM:149418e27ac9b1965b9ab713c26dc4671a207e70::chunk-00020::ENTITY_RELATION::R1"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:149418e27ac9b1965b9ab713c26dc4671a207e70::chunk-00020::ENTITY_RELATION::R1",
+       "s": "Red Eyes",
+       "p": "may be behind",
+       "o": "Operation ProgamsByMe",
+       "ev": "and “Work.” Red Eyes may very well be behind Operation ProgamsByMe, which took place in 2015; it is \n",
+       "pub": "Ahnlab",
+       "date": "2018-05-03",
+       "rid": "CM:149418e27ac9b1965b9ab713c26dc4671a207e70"
+      }
+     ]
+    },
+    {
+     "subject": "APT28",
+     "predicate": "owns",
+     "object": "exploit for the CVE-2017-0262 vulnerability",
+     "hedged": 1,
+     "assertions": 1,
+     "aids": [
+      "CM:ab329ec81cc6bbc20a38b69ae91c1327a390ecd5::chunk-00019::ENTITY_RELATION::R1"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:ab329ec81cc6bbc20a38b69ae91c1327a390ecd5::chunk-00019::ENTITY_RELATION::R1",
+       "s": "exploit for the CVE-2017-0262 \nvulnerability",
+       "p": "is believed to be owned by",
+       "o": "APT28",
+       "ev": "A unique feature of the campaign is the use of an exploit for the CVE-2017-0262 \nvulnerability. The exploit is believed to be owned by the state-sponsored hacker \ngroup APT28. To conduct the campaign, the hackers used a compromised server.\n",
+       "pub": "Group-IB",
+       "date": "2018-09-04",
+       "rid": "CM:ab329ec81cc6bbc20a38b69ae91c1327a390ecd5"
+      }
+     ]
+    },
+    {
+     "subject": "attackers",
+     "predicate": "targets",
+     "object": "Indian Army",
+     "hedged": 1,
+     "assertions": 1,
+     "aids": [
+      "AN:d99516fc275a38c063de39c0188a9dc829491e11::chunk-00001::ENTITY_RELATION::R3"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:d99516fc275a38c063de39c0188a9dc829491e11::chunk-00001::ENTITY_RELATION::R3",
+       "s": "attackers",
+       "p": "possibly targeted",
+       "o": "Indian Army",
+       "ev": "attackers impersonated identity of Indian think tank IDSA (Institute for Defence Studies and Analyses) and sent out\nspear-phishing emails to target officials of the Central Bureau of Investigation (CBI) and possibly the officials of\nIndian Army.\n",
+       "pub": "Cysinfo",
+       "date": "05/11/2017",
+       "rid": "AN:d99516fc275a38c063de39c0188a9dc829491e11"
+      }
+     ]
+    }
+   ]
+  },
+  "E5": {
+   "q": "Che nomi ha Lazarus nel grafo? (alias contesi tra vendor, es. APT37)",
+   "p": {
+    "name": "lazarus group"
+   },
+   "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases\n  RETURN c.name AS entity, c.aliases[..25] AS aliases, c.n_reports AS reports",
+   "ms": 103,
+   "rows": [
+    {
+     "entity": "Lazarus Group",
+     "aliases": [
+      "a group",
+      "apt37",
+      "group a",
+      "inkysquid",
+      "konni",
+      "labyrinth chollima",
+      "lazarus group",
+      "lazarus groups",
+      "reaper",
+      "red eyes",
+      "red eyes attack group",
+      "ricochet chollima",
+      "scarcruft",
+      "scarcurf"
+     ],
+     "reports": 49
+    }
+   ]
+  },
+  "E6": {
+   "q": "Che cosa dicono i report su un attore qualsiasi (vista Q04 su Lazarus)?",
+   "p": {
+    "name": "lazarus group"
+   },
+   "cypher": "MATCH (c:CanonicalEntity {layer3:$l}) WHERE $name IN c.aliases MATCH (c)-[r:OBSERVED_RELATION {layer3:$l}]->(t:CanonicalEntity) WHERE r.polarity='positive'\n  UNWIND r.report_ids AS rid MATCH (rep:Report {report_id:rid})\n  RETURN t.name AS target, t.kind AS kind, r.predicate AS predicate, count(DISTINCT rep) AS reports,\n         collect(DISTINCT rep.publisher_raw) AS publishers, r.assertion_ids[..2] AS aids\n  ORDER BY reports DESC, target LIMIT 15",
+   "ms": 214,
+   "rows": [
+    {
+     "target": "South Korea",
+     "kind": "OTHER",
+     "predicate": "targets",
+     "reports": 3,
+     "publishers": [
+      "Novetta",
+      "ESET",
+      "Ahnlab"
+     ],
+     "aids": [
+      "AN:29d015e736a3012277f84f1b1bedc9bcac060648::chunk-00025::ENTITY_RELATION::R6",
+      "AN:7873f4b161d89a40f97a4b4104f212f4d556459a::chunk-00027::ENTITY_RELATION::R1"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:29d015e736a3012277f84f1b1bedc9bcac060648::chunk-00025::ENTITY_RELATION::R6",
+       "s": "Lazarus Group",
+       "p": "has targeted",
+       "o": "South Korea",
+       "ev": "According to previous public research and reporting, the Lazarus Group has targeted a number of industry verticals over \nthe years, including government, military, financial, media and entertainment, and critical infrastructure. These victims \nhave largely been limited to South Korea and the United States. Based on three months of telemetry gathered from initial \n",
+       "pub": "Novetta",
+       "date": "02/24/2016",
+       "rid": "AN:29d015e736a3012277f84f1b1bedc9bcac060648"
+      }
+     ]
+    },
+    {
+     "target": "AES",
+     "kind": "OTHER",
+     "predicate": "uses",
+     "reports": 1,
+     "publishers": [
+      "lexfo"
+     ],
+     "aids": [
+      "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00022::ENTITY_RELATION::R3"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00022::ENTITY_RELATION::R3",
+       "s": "Lazarus group",
+       "p": "uses",
+       "o": "AES",
+       "ev": "The Lazarus group uses standard and custom encryption algorithms. Custom algorithms are usually \nbased on several XOR operations with constant values, while standard ones are common such as RC4, \nAES and DES.\n",
+       "pub": "lexfo",
+       "date": "2020-02-19",
+       "rid": "CM:8a127514c633f3298d1eedc3ee1d7d439648950e"
+      }
+     ]
+    },
+    {
+     "target": "Adobe Flash Player vulnerability (CVE-2018-4878)",
+     "kind": "OTHER",
+     "predicate": "exploits",
+     "reports": 1,
+     "publishers": [
+      "Ahnlab"
+     ],
+     "aids": [
+      "CM:149418e27ac9b1965b9ab713c26dc4671a207e70::chunk-00006::ENTITY_RELATION::R1"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:149418e27ac9b1965b9ab713c26dc4671a207e70::chunk-00006::ENTITY_RELATION::R1",
+       "s": "Red Eyes",
+       "p": "exploited",
+       "o": "Adobe Flash Player vulnerability (CVE-2018-4878)",
+       "ev": "2017,3 but Red Eyes received more attention at the end of January 2018, when it launched an attack \nthat exploited the zero-day Adobe Flash Player vulnerability (CVE-2018-4878). 4  Soon after, \n",
+       "pub": "Ahnlab",
+       "date": "2018-05-03",
+       "rid": "CM:149418e27ac9b1965b9ab713c26dc4671a207e70"
+      }
+     ]
+    },
+    {
+     "target": "Andariel1",
+     "kind": "ACTOR",
+     "predicate": "have affiliated sub-group",
+     "reports": 1,
+     "publishers": [
+      "ClearSky"
+     ],
+     "aids": [
+      "CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7::chunk-00010::ENTITY_RELATION::R4"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7::chunk-00010::ENTITY_RELATION::R4",
+       "s": "Lazarus group",
+       "p": "has affiliated sub-group",
+       "o": "Andariel1",
+       "ev": "The Lazarus group, also tracked as APT37 and HIDDEN COBRA, and two affiliated sub-groups \nBluenoroff and Andariel1, are North Korean espionage groups which gained notoriety for the first time \n",
+       "pub": "ClearSky",
+       "date": "2020-08-13",
+       "rid": "CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7"
+      }
+     ]
+    },
+    {
+     "target": "Bluenoroff",
+     "kind": "ACTOR",
+     "predicate": "have affiliated sub-group",
+     "reports": 1,
+     "publishers": [
+      "ClearSky"
+     ],
+     "aids": [
+      "CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7::chunk-00010::ENTITY_RELATION::R3"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7::chunk-00010::ENTITY_RELATION::R3",
+       "s": "Lazarus group",
+       "p": "has affiliated sub-group",
+       "o": "Bluenoroff",
+       "ev": "The Lazarus group, also tracked as APT37 and HIDDEN COBRA, and two affiliated sub-groups \nBluenoroff and Andariel1, are North Korean espionage groups which gained notoriety for the first time \n",
+       "pub": "ClearSky",
+       "date": "2020-08-13",
+       "rid": "CM:dbd58d46b251bb8850045e8a0c9588fb480f5ad7"
+      }
+     ]
+    },
+    {
+     "target": "C2 server",
+     "kind": "OTHER",
+     "predicate": "uses",
+     "reports": 1,
+     "publishers": [
+      "Novetta"
+     ],
+     "aids": [
+      "AN:29d015e736a3012277f84f1b1bedc9bcac060648::chunk-00074::ENTITY_RELATION::R1"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:29d015e736a3012277f84f1b1bedc9bcac060648::chunk-00074::ENTITY_RELATION::R1",
+       "s": "Lazarus Group",
+       "p": "use",
+       "o": "C2 server",
+       "ev": "Several of the malware families under the Lazarus Group umbrella use a common function for connecting to a C2 server. \n",
+       "pub": "Novetta",
+       "date": "02/24/2016",
+       "rid": "AN:29d015e736a3012277f84f1b1bedc9bcac060648"
+      }
+     ]
+    },
+    {
+     "target": "COVID-19 warnings",
+     "kind": "OTHER",
+     "predicate": "begin",
+     "reports": 1,
+     "publishers": [
+      "MalwareBytes"
+     ],
+     "aids": [
+      "CM:969ec8174de828cf9016983138f6b929d2e2b9bd::chunk-00011::ENTITY_RELATION::R5"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:969ec8174de828cf9016983138f6b929d2e2b9bd::chunk-00011::ENTITY_RELATION::R5",
+       "s": "Konni",
+       "p": "began sending lure content",
+       "o": "COVID-19 warnings",
+       "ev": "Konni is known to use spear phishing emails, strategic \nweb compromises, and torrent file-sharing sites to \ncompromise its victims. In mid-March, they began \nsending spear phishes with COVID-19 warnings, \n",
+       "pub": "MalwareBytes",
+       "date": "2020-04-07",
+       "rid": "CM:969ec8174de828cf9016983138f6b929d2e2b9bd"
+      }
+     ]
+    },
+    {
+     "target": "CVE-2018-4878",
+     "kind": "IOC_CVE",
+     "predicate": "uses",
+     "reports": 1,
+     "publishers": [
+      "lexfo"
+     ],
+     "aids": [
+      "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00057::ENTITY_RELATION::R12"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00057::ENTITY_RELATION::R12",
+       "s": "APT37",
+       "p": "uses",
+       "o": "CVE-2018-4878",
+       "ev": "CVE-2018-4878\t\nYes\t\nFlash exploit used by APT37 and Lazarus\n",
+       "pub": "lexfo",
+       "date": "2020-02-19",
+       "rid": "CM:8a127514c633f3298d1eedc3ee1d7d439648950e"
+      }
+     ]
+    },
+    {
+     "target": "CVE-2023-38831",
+     "kind": "IOC_CVE",
+     "predicate": "exploits_2",
+     "reports": 1,
+     "publishers": [
+      "Trend Micro"
+     ],
+     "aids": [
+      "CM:edb8c33bf3b3cf5cf4ae6236d90fc3b6ea5210c1::chunk-00003::ENTITY_RELATION::R8"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:edb8c33bf3b3cf5cf4ae6236d90fc3b6ea5210c1::chunk-00003::ENTITY_RELATION::R8",
+       "s": "CVE-2023-38831",
+       "p": "is exploited by",
+       "o": "Konni",
+       "ev": "2023 — months before disclosure. Since its disclosure, CVE-2023-38831 has also been exploited by\nother APT groups such as APT28 (FROZENLAKE), APT29 (Cozy Bear), APT40, Dark Pink, Ghostwriter,\nKonni, and Sandworm.\n",
+       "pub": "Trend Micro",
+       "date": "2024-02-13",
+       "rid": "CM:edb8c33bf3b3cf5cf4ae6236d90fc3b6ea5210c1"
+      }
+     ]
+    },
+    {
+     "target": "Cambodia",
+     "kind": "OTHER",
+     "predicate": "employs",
+     "reports": 1,
+     "publishers": [
+      "BAE Systems"
+     ],
+     "aids": [
+      "AN:0d9aab08a0ef223d0fba363b8c2ed4d0093ee291::chunk-00013::ENTITY_RELATION::R5"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:0d9aab08a0ef223d0fba363b8c2ed4d0093ee291::chunk-00013::ENTITY_RELATION::R5",
+       "s": "Lazarus group",
+       "p": "uses destination beneficiary accounts in",
+       "o": "Cambodia",
+       "ev": "The attack this month on Taiwanese Far Eastern International Bank has some of the hallmarks of the Lazarus group:\n  •  Destination beneficiary accounts in Sri Lanka and Cambodia – both countries have been used previously as\n",
+       "pub": "BAE Systems",
+       "date": "10/16/2017",
+       "rid": "AN:0d9aab08a0ef223d0fba363b8c2ed4d0093ee291"
+      }
+     ]
+    },
+    {
+     "target": "Caracachs",
+     "kind": "OTHER",
+     "predicate": "uses",
+     "reports": 1,
+     "publishers": [
+      "Novetta"
+     ],
+     "aids": [
+      "AN:29d015e736a3012277f84f1b1bedc9bcac060648::chunk-00051::ENTITY_RELATION::R2"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "AN:29d015e736a3012277f84f1b1bedc9bcac060648::chunk-00051::ENTITY_RELATION::R2",
+       "s": "Caracachs",
+       "p": "is used by",
+       "o": "Lazarus group",
+       "ev": "a minimum of 20 characters (160-bits) as the key. The C source code for Caracachs is freely available on the Internet,57 but \nwith respect to the implementation of Caracachs within the malware used by the Lazarus group, Caracachs is typically \n",
+       "pub": "Novetta",
+       "date": "02/24/2016",
+       "rid": "AN:29d015e736a3012277f84f1b1bedc9bcac060648"
+      }
+     ]
+    },
+    {
+     "target": "Credential Guard",
+     "kind": "OTHER",
+     "predicate": "enables",
+     "reports": 1,
+     "publishers": [
+      "F-Secure"
+     ],
+     "aids": [
+      "CM:ae100f502bae1c22ccbaafc930363da92fee7af6::chunk-00013::ENTITY_RELATION::R4"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:ae100f502bae1c22ccbaafc930363da92fee7af6::chunk-00013::ENTITY_RELATION::R4",
+       "s": "Lazarus Group",
+       "p": "enabled",
+       "o": "Credential Guard",
+       "ev": "To enable this Lazarus Group was observed disabling Credential Guard and enabling the storage of credentials \n",
+       "pub": "F-Secure",
+       "date": "2020-08-18",
+       "rid": "CM:ae100f502bae1c22ccbaafc930363da92fee7af6"
+      }
+     ]
+    },
+    {
+     "target": "Credential Guard",
+     "kind": "OTHER",
+     "predicate": "disables",
+     "reports": 1,
+     "publishers": [
+      "F-Secure"
+     ],
+     "aids": [
+      "CM:ae100f502bae1c22ccbaafc930363da92fee7af6::chunk-00013::ENTITY_RELATION::R3"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:ae100f502bae1c22ccbaafc930363da92fee7af6::chunk-00013::ENTITY_RELATION::R3",
+       "s": "Lazarus Group",
+       "p": "disabled",
+       "o": "Credential Guard",
+       "ev": "To enable this Lazarus Group was observed disabling Credential Guard and enabling the storage of credentials \n",
+       "pub": "F-Secure",
+       "date": "2020-08-18",
+       "rid": "CM:ae100f502bae1c22ccbaafc930363da92fee7af6"
+      }
+     ]
+    },
+    {
+     "target": "DDoS botnets",
+     "kind": "MALWARE",
+     "predicate": "uses",
+     "reports": 1,
+     "publishers": [
+      "AT&T"
+     ],
+     "aids": [
+      "CM:47b5872e770ab60fbb0567c160ebd2fd71de9d5a::chunk-00001::ENTITY_RELATION::R4"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:47b5872e770ab60fbb0567c160ebd2fd71de9d5a::chunk-00001::ENTITY_RELATION::R4",
+       "s": "Lazarus Group",
+       "p": "uses",
+       "o": "DDoS botnets",
+       "ev": "Since 2009, the known tools and capabilities believed to have been used by the Lazarus Group include DDoS botnets, keyloggers,\n",
+       "pub": "AT&T",
+       "date": "2021-07-06",
+       "rid": "CM:47b5872e770ab60fbb0567c160ebd2fd71de9d5a"
+      }
+     ]
+    },
+    {
+     "target": "DES",
+     "kind": "OTHER",
+     "predicate": "uses",
+     "reports": 1,
+     "publishers": [
+      "lexfo"
+     ],
+     "aids": [
+      "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00022::ENTITY_RELATION::R4"
+     ],
+     "_evidence": [
+      {
+       "assertion_id": "CM:8a127514c633f3298d1eedc3ee1d7d439648950e::chunk-00022::ENTITY_RELATION::R4",
+       "s": "Lazarus group",
+       "p": "uses",
+       "o": "DES",
+       "ev": "The Lazarus group uses standard and custom encryption algorithms. Custom algorithms are usually \nbased on several XOR operations with constant values, while standard ones are common such as RC4, \nAES and DES.\n",
+       "pub": "lexfo",
+       "date": "2020-02-19",
+       "rid": "CM:8a127514c633f3298d1eedc3ee1d7d439648950e"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "views": {
+  "V1_apt28_2report_facts": 4,
+  "V2_paths_apt28_apt29": 10,
+  "V3_plugx_actors": 24,
+  "V4_actor_malware_cve": 36
+ }
+}

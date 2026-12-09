@@ -1,0 +1,725 @@
+{
+ "T1_trova_entita": {
+  "params": {
+   "testo": "turla"
+  },
+  "ms": 196,
+  "error": null,
+  "rows": [
+   {
+    "entita": "Turla",
+    "tipo": "MALWARE",
+    "alias": [
+     "epic turla",
+     "ouruborus",
+     "russian apt group",
+     "russian apt groups",
+     "snake",
+     "snake rootkit",
+     "snake/turla",
+     "spyware snake"
+    ],
+    "report": 29
+   },
+   {
+    "entita": "Turla group",
+    "tipo": "ACTOR",
+    "alias": [
+     "turla group"
+    ],
+    "report": 4
+   },
+   {
+    "entita": "Turla Driver Loader (TDL)",
+    "tipo": "MALWARE",
+    "alias": [
+     "turla driver loader (tdl"
+    ],
+    "report": 2
+   },
+   {
+    "entita": "Penguin Turla",
+    "tipo": "MALWARE",
+    "alias": [
+     "penguin turla",
+     "penguin’ turla"
+    ],
+    "report": 2
+   },
+   {
+    "entita": "a variant of Win32/Turla.AC",
+    "tipo": "MALWARE",
+    "alias": [
+     "a variant of win32/turla.ac"
+    ],
+    "report": 1
+   },
+   {
+    "entita": "Turla mosquito",
+    "tipo": "MALWARE",
+    "alias": [
+     "turla mosquito"
+    ],
+    "report": 1
+   },
+   {
+    "entita": "Backdoor.TurlaCarbon.A",
+    "tipo": "MALWARE",
+    "alias": [
+     "backdoor.turlacarbon.a"
+    ],
+    "report": 1
+   },
+   {
+    "entita": "Turla activity",
+    "tipo": "OTHER",
+    "alias": [
+     "turla activity"
+    ],
+    "report": 1
+   },
+   {
+    "entita": "SNAKE (Turla)",
+    "tipo": "ACTOR",
+    "alias": [
+     "snake (turla"
+    ],
+    "report": 1
+   },
+   {
+    "entita": "Russian-attributed threat group Turla",
+    "tipo": "ACTOR",
+    "alias": [
+     "russian-attributed threat group turla"
+    ],
+    "report": 1
+   }
+  ]
+ },
+ "T2_chi_usa": {
+  "params": {
+   "nome": "cobalt strike"
+  },
+  "ms": 174,
+  "error": null,
+  "rows": [
+   {
+    "chi": "Mustang Panda",
+    "tipo": "ACTOR",
+    "relazione": "uses",
+    "report": 3
+   },
+   {
+    "chi": "BEACON",
+    "tipo": "MALWARE",
+    "relazione": "part_of",
+    "report": 2
+   },
+   {
+    "chi": "05CF906B750EB335125695DA42F4EAFC",
+    "tipo": "IOC_HASH",
+    "relazione": "have payload",
+    "report": 1
+   },
+   {
+    "chi": "206.221.181.253",
+    "tipo": "IOC_IPV4",
+    "relazione": "uses",
+    "report": 1
+   },
+   {
+    "chi": "Advanced Wildfire",
+    "tipo": "OTHER",
+    "relazione": "identifies_2",
+    "report": 1
+   },
+   {
+    "chi": "BlackCat",
+    "tipo": "ACTOR",
+    "relazione": "uses",
+    "report": 1
+   },
+   {
+    "chi": "Browser Exploitation Framework (BeEF)",
+    "tipo": "MALWARE",
+    "relazione": "employs",
+    "report": 1
+   },
+   {
+    "chi": "Conti operators",
+    "tipo": "ACTOR",
+    "relazione": "uses",
+    "report": 1
+   },
+   {
+    "chi": "CopyKittens",
+    "tipo": "ACTOR",
+    "relazione": "uses",
+    "report": 1
+   },
+   {
+    "chi": "Earth Lusca",
+    "tipo": "ACTOR",
+    "relazione": "deploys",
+    "report": 1
+   },
+   {
+    "chi": "Earth Lusca",
+    "tipo": "ACTOR",
+    "relazione": "distributes",
+    "report": 1
+   },
+   {
+    "chi": "Earth Lusca",
+    "tipo": "ACTOR",
+    "relazione": "performs",
+    "report": 1
+   },
+   {
+    "chi": "Emotet",
+    "tipo": "MALWARE",
+    "relazione": "deploys",
+    "report": 1
+   },
+   {
+    "chi": "FIN7",
+    "tipo": "ACTOR",
+    "relazione": "uses",
+    "report": 1
+   },
+   {
+    "chi": "GlassFish servers",
+    "tipo": "OTHER",
+    "relazione": "deployed_on",
+    "report": 1
+   }
+  ]
+ },
+ "T3_cosa_dice_un_vendor": {
+  "params": {
+   "nome": "turla",
+   "vendor": "kaspersky"
+  },
+  "ms": 163,
+  "error": null,
+  "rows": [
+   {
+    "soggetto": "Epic Turla",
+    "predicato": "has code similarities with",
+    "oggetto": "Kazuar",
+    "frase": "during multiple breaches in the past few years, and is still in use. Also, Epic Turla resolves imports with another customized\nversion of the FNV-1a hash and has code similarities with Kazuar’s shellcode.\n",
+    "data": "2021-01-11"
+   },
+   {
+    "soggetto": "Kazuar",
+    "predicato": "was used together with",
+    "oggetto": "Turla",
+    "frase": "although no solid attribution link has been made public. Our own observations indeed confirm that Kazuar was used together with\nother Turla tools during multiple breaches in past years.\n",
+    "data": "2021-01-11"
+   },
+   {
+    "soggetto": "Kazuar",
+    "predicato": "was used with",
+    "oggetto": "Turla",
+    "frase": "and other Turla second stage backdoors. Our own observations confirm that Kazuar was used, together with other Turla tools,\nduring multiple breaches in the past few years, and is still in use. Also, Epic Turla resolves imports with another customized\n",
+    "data": "2021-01-11"
+   }
+  ]
+ },
+ "T4_report_per_periodo": {
+  "params": {
+   "nome": "apt29",
+   "da": "2020"
+  },
+  "ms": 529,
+  "error": null,
+  "rows": [
+   {
+    "anno": "2020",
+    "editore": "IronNet",
+    "titolo": "Russian Cyber Attack Campaigns and Actors"
+   },
+   {
+    "anno": "2020",
+    "editore": "NCSC",
+    "titolo": "Advisory: APT29 targets COVID-19 vaccine development"
+   },
+   {
+    "anno": "2021",
+    "editore": "Microsoft",
+    "titolo": "Breaking down NOBELIUM’s latest early-stage toolset"
+   },
+   {
+    "anno": "2021",
+    "editore": "Microsoft",
+    "titolo": "FoggyWeb: Targeted NOBELIUM malware leads to persistent backdoor"
+   },
+   {
+    "anno": "2021",
+    "editore": "NCSC",
+    "titolo": "Further TTPs associated with SVR cyber actors"
+   },
+   {
+    "anno": "2021",
+    "editore": "Microsoft",
+    "titolo": "New sophisticated email-based attack from NOBELIUM"
+   },
+   {
+    "anno": "2021",
+    "editore": "Kaspersky",
+    "titolo": "Sunburst backdoor – code overlaps with Kazuar"
+   },
+   {
+    "anno": "2021",
+    "editore": "Mandiant",
+    "titolo": "UNC1151 Assessed with High Confidence to have Links to Belarus, Ghostwriter Campaign Aligned with Belarusian Government Interests"
+   },
+   {
+    "anno": "2022",
+    "editore": "Inquest",
+    "titolo": "Nobelium - Israeli Embassy Maldoc"
+   },
+   {
+    "anno": "2022",
+    "editore": "crowdstrike",
+    "titolo": "Observations from the StellarParticle Campaign"
+   },
+   {
+    "anno": "2022",
+    "editore": "Fortinet",
+    "titolo": "Nobelium Returns to the Political World Stage"
+   },
+   {
+    "anno": "2022",
+    "editore": "Mandiant",
+    "titolo": "UNC3524: Eye Spy on Your Email"
+   },
+   {
+    "anno": "2023",
+    "editore": "CISA",
+    "titolo": "Russian Foreign Intelligence Service (SVR) Exploiting JetBrains TeamCity CVE Globally"
+   },
+   {
+    "anno": "2023",
+    "editore": "HKUK",
+    "titolo": "APT29 attacks Embassies using CVE-2023-38831"
+   },
+   {
+    "anno": "2026",
+    "editore": "www.acronis.com",
+    "titolo": "Behind Khmer Shadow: Targeted espionage against Cambodian government entities"
+   },
+   {
+    "anno": "2026",
+    "editore": "www.trendmicro.com",
+    "titolo": "Old WinRAR Flaw Fuels Attacks on Ukraine: How Unmanaged Software Keeps the Door Open"
+   }
+  ]
+ },
+ "T5_bersagli": {
+  "params": {
+   "testo": "ukrain"
+  },
+  "ms": 101,
+  "error": null,
+  "rows": [
+   {
+    "attore": "APT28",
+    "relazione": "targets",
+    "bersaglio": "Ukraine",
+    "report": 1
+   },
+   {
+    "attore": "CyberBerkut",
+    "relazione": "targets",
+    "bersaglio": "Ukrainian organizations and entities operating or doing business in Ukraine",
+    "report": 1
+   },
+   {
+    "attore": "CyberBerkut",
+    "relazione": "targets",
+    "bersaglio": "Major Ukrainian Bank",
+    "report": 1
+   },
+   {
+    "attore": "DexCone",
+    "relazione": "targets",
+    "bersaglio": "Ukraine",
+    "report": 1
+   },
+   {
+    "attore": "DexCone",
+    "relazione": "targets",
+    "bersaglio": "state-owned companies in Russia, Ukraine, Belarus, and Armenia",
+    "report": 1
+   },
+   {
+    "attore": "ELECTRUM",
+    "relazione": "targets",
+    "bersaglio": "entities in Ukraine",
+    "report": 1
+   },
+   {
+    "attore": "Earth Dahu (Gamaredon)",
+    "relazione": "targets",
+    "bersaglio": "Ukraine",
+    "report": 1
+   },
+   {
+    "attore": "FELIXROOT campaign",
+    "relazione": "targets",
+    "bersaglio": "Ukraine",
+    "report": 1
+   },
+   {
+    "attore": "Gamaredon",
+    "relazione": "targets",
+    "bersaglio": "Ukraine",
+    "report": 1
+   },
+   {
+    "attore": "Gamaredon",
+    "relazione": "targets",
+    "bersaglio": "Ukrainian government and military entities",
+    "report": 1
+   },
+   {
+    "attore": "Gamaredon",
+    "relazione": "targets",
+    "bersaglio": "Ukrainian government and law enforcement agencies",
+    "report": 1
+   },
+   {
+    "attore": "Gamaredon",
+    "relazione": "targets",
+    "bersaglio": "individuals related to the Ukrainian government",
+    "report": 1
+   },
+   {
+    "attore": "Gamaredon",
+    "relazione": "targets",
+    "bersaglio": "Ukrainian military forces",
+    "report": 1
+   },
+   {
+    "attore": "Gamaredon APT",
+    "relazione": "targets",
+    "bersaglio": "Ukrainian government agencies",
+    "report": 1
+   },
+   {
+    "attore": "Gamaredon APT",
+    "relazione": "targets",
+    "bersaglio": "Ukraine",
+    "report": 1
+   }
+  ]
+ },
+ "T6_collegamento": {
+  "params": {
+   "a": "turla",
+   "b": "apt29"
+  },
+  "ms": 47,
+  "error": null,
+  "rows": [
+   {
+    "percorso": [
+     "Turla",
+     "Turla group",
+     "military",
+     "CozyDuke"
+    ],
+    "relazioni": [
+     "have operated using",
+     "targets",
+     "have historically targeted"
+    ]
+   },
+   {
+    "percorso": [
+     "Turla",
+     "Russia",
+     "FANCY BEAR",
+     "CozyDuke"
+    ],
+    "relazioni": [
+     "develop in",
+     "have history of salting stolen emails with disinformation",
+     "implicate"
+    ]
+   },
+   {
+    "percorso": [
+     "Turla",
+     "Russia",
+     "FANCY BEAR",
+     "CozyDuke"
+    ],
+    "relazioni": [
+     "associated_with",
+     "have history of salting stolen emails with disinformation",
+     "implicate"
+    ]
+   },
+   {
+    "percorso": [
+     "Turla",
+     "Russia",
+     "FANCY BEAR",
+     "CozyDuke"
+    ],
+    "relazioni": [
+     "have most common attribution",
+     "have history of salting stolen emails with disinformation",
+     "implicate"
+    ]
+   },
+   {
+    "percorso": [
+     "Turla",
+     "Russia",
+     "FANCY BEAR",
+     "CozyDuke"
+    ],
+    "relazioni": [
+     "have russian connection",
+     "have history of salting stolen emails with disinformation",
+     "implicate"
+    ]
+   }
+  ]
+ },
+ "T7_chi_cita_cve": {
+  "params": {
+   "nome": "cve-2017-11882"
+  },
+  "ms": 265,
+  "error": null,
+  "rows": [
+   {
+    "editore": "RSA",
+    "data": "2018-02-13",
+    "titolo": "Lotus Blossom Continues ASEAN Targeting"
+   },
+   {
+    "editore": "Fortinet",
+    "data": "2018-07-08",
+    "titolo": "Hussarini – Targeted Cyber Attack in the Philippines"
+   },
+   {
+    "editore": "Fortinet",
+    "data": "2018-07-08",
+    "titolo": "Hussarini – Targeted Cyber Attack in the Philippines"
+   },
+   {
+    "editore": "Group-IB",
+    "data": "2018-09-04",
+    "titolo": "Silence: Moving into the darkside"
+   },
+   {
+    "editore": "Marco Ramilli",
+    "data": "2018-10-17",
+    "titolo": "MartyMcFly Malware: Targeting Naval Industry"
+   },
+   {
+    "editore": "Hackmageddon",
+    "data": "2019-01-15",
+    "titolo": "2018: A Year of Cyber Attacks"
+   },
+   {
+    "editore": "Hackmageddon",
+    "data": "2019-01-15",
+    "titolo": "2018: A Year of Cyber Attacks"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-02-05",
+    "titolo": "Analyzing Digital Quartermasters in Asia – Do Chinese and Indian APTs Have a Shared Supply Chain?"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-02-05",
+    "titolo": "Analyzing Digital Quartermasters in Asia – Do Chinese and Indian APTs Have a Shared Supply Chain?"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-02-05",
+    "titolo": "Analyzing Digital Quartermasters in Asia – Do Chinese and Indian APTs Have a Shared Supply Chain?"
+   },
+   {
+    "editore": "ThreatRecon",
+    "data": "2019-04-30",
+    "titolo": "SectorB06 using Mongolian language in lure document"
+   },
+   {
+    "editore": "Bitdefender",
+    "data": "2019-06-04",
+    "titolo": "An APT Blueprint: Gaining New Visibility into Financial Threats"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-07-03",
+    "titolo": "Multiple Chinese Threat Groups Exploiting CVE-2018-0798 Equation Editor Vulnerability Since Late 2018"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-07-03",
+    "titolo": "Multiple Chinese Threat Groups Exploiting CVE-2018-0798 Equation Editor Vulnerability Since Late 2018"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-07-03",
+    "titolo": "Multiple Chinese Threat Groups Exploiting CVE-2018-0798 Equation Editor Vulnerability Since Late 2018"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-07-03",
+    "titolo": "Multiple Chinese Threat Groups Exploiting CVE-2018-0798 Equation Editor Vulnerability Since Late 2018"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-07-03",
+    "titolo": "Multiple Chinese Threat Groups Exploiting CVE-2018-0798 Equation Editor Vulnerability Since Late 2018"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-07-03",
+    "titolo": "Multiple Chinese Threat Groups Exploiting CVE-2018-0798 Equation Editor Vulnerability Since Late 2018"
+   },
+   {
+    "editore": "Anomali",
+    "data": "2019-07-03",
+    "titolo": "Multiple Chinese Threat Groups Exploiting CVE-2018-0798 Equation Editor Vulnerability Since Late 2018"
+   },
+   {
+    "editore": "Group-IB",
+    "data": "2019-08-21",
+    "titolo": "Silence 2.0"
+   }
+  ]
+ },
+ "T8_nomi_e_decisioni": {
+  "params": {
+   "nome": "turla"
+  },
+  "ms": 257,
+  "error": null,
+  "rows": [
+   {
+    "nome": "snake",
+    "decisione": "SAME_AS",
+    "altro": "turla",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "snake rootkit",
+    "decisione": "SAME_AS",
+    "altro": "uroburos",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "russian apt group",
+    "decisione": "SAME_AS",
+    "altro": "russian apt groups",
+    "regola": "string"
+   },
+   {
+    "nome": "russian apt group",
+    "decisione": "SAME_AS",
+    "altro": "turla",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "turla",
+    "decisione": "SAME_AS",
+    "altro": "epic turla",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "turla",
+    "decisione": "SAME_AS",
+    "altro": "russian apt group",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "turla",
+    "decisione": "SAME_AS",
+    "altro": "snake",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "turla",
+    "decisione": "SAME_AS",
+    "altro": "uroburos",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "turla",
+    "decisione": "SAME_AS",
+    "altro": "spyware snake",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "uroburos",
+    "decisione": "POSSIBLY_SAME_AS",
+    "altro": "snakenet",
+    "regola": "llm"
+   },
+   {
+    "nome": "uroburos",
+    "decisione": "SAME_AS",
+    "altro": "snake rootkit",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "uroburos",
+    "decisione": "SAME_AS",
+    "altro": "snake/turla",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "uroburos",
+    "decisione": "SAME_AS",
+    "altro": "turla",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "epic turla",
+    "decisione": "SAME_AS",
+    "altro": "turla",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "snake/turla",
+    "decisione": "SAME_AS",
+    "altro": "uroburos",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "russian apt groups",
+    "decisione": "SAME_AS",
+    "altro": "russian apt group",
+    "regola": "string"
+   },
+   {
+    "nome": "ouruborus",
+    "decisione": "SAME_AS",
+    "altro": "spyware snake",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "spyware snake",
+    "decisione": "SAME_AS",
+    "altro": "ouruborus",
+    "regola": "text_alias"
+   },
+   {
+    "nome": "spyware snake",
+    "decisione": "SAME_AS",
+    "altro": "turla",
+    "regola": "text_alias"
+   }
+  ]
+ }
+}

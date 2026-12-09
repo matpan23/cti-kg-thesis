@@ -35,6 +35,9 @@ MITRE ATT\&CK è invece una knowledge base dei comportamenti osservati degli att
 
 
 \noindent
+Un lavoro precedente del gruppo di ricerca in cui si inserisce questa tesi usa STIX~2.1 proprio come schema di destinazione: un modello linguistico trasforma i report in bundle STIX~\cite{Castiglione2027}. Questa tesi ne esplora l'alternativa a schema aperto.
+
+\noindent
 In questo lavoro STIX 2.1 e MITRE ATT\&CK non vengono usati come schema imposto durante l'estrazione, ma come riferimenti esterni con cui confrontare la conoscenza prodotta dal sistema ed eventualmente esportarla. La scelta deriva dall'obiettivo della tesi: studiare una rappresentazione in cui la struttura emerga direttamente dal corpus, senza limitare in anticipo l'estrazione alle categorie di un'ontologia esistente.
 
 \section{Knowledge Graph Construction da testo}
@@ -104,7 +107,7 @@ Diversi lavori recenti affrontano parti del problema considerato in questa tesi.
 
 
 \noindent
-CTINexus propone una pipeline basata su Large Language Models per estrarre conoscenza da report CTI e costruire Cybersecurity Knowledge Graph \cite{CTINexus}. Il sistema usa in-context learning, entity alignment e relation prediction, e mostra che gli LLM possono trasformare report testuali in rappresentazioni strutturate. L'approccio resta però legato a un'ontologia fornita al sistema, mentre questo lavoro considera uno scenario in cui lo schema emerge dal corpus. LLM-TIKG usa GPT per annotare e ampliare i dati con cui ottimizza un modello più piccolo (7B), che estrae entità e relazioni e riconduce le descrizioni degli attacchi alle TTP~\cite{LLMTIKG}.
+CTINexus propone una pipeline basata su Large Language Models per estrarre conoscenza da report CTI e costruire Cybersecurity Knowledge Graph \cite{CTINexus}. Il sistema usa in-context learning, entity alignment e relation prediction, e mostra che gli LLM possono trasformare report testuali in rappresentazioni strutturate. L'approccio resta però legato a un'ontologia fornita al sistema, mentre questo lavoro considera uno scenario in cui lo schema emerge dal corpus. LLM-TIKG usa GPT per annotare e ampliare i dati con cui ottimizza un modello più piccolo (7B), che estrae entità e relazioni e riconduce le descrizioni degli attacchi alle TTP~\cite{LLMTIKG}. Castiglione et al., in un lavoro precedente dello stesso gruppo di ricerca, usano i modelli linguistici per generare dai report bundle STIX~2.1, cioè per estrarre la CTI in uno schema dato~\cite{Castiglione2027}. Come per CTINexus, i loro risultati non sono confrontati numericamente con quelli della tesi, perché dataset e metriche sono diversi.
 
 
 \noindent

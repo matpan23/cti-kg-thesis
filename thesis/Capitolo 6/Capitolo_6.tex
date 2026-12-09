@@ -683,6 +683,9 @@ Il risultato è diviso tra entità e relazioni (Tabella~\ref{tab:a1}).
 \end{itemize}
 La regola di decisione fissata in anticipo (differenza aperto $-$ chiuso su Coppie e Partial non negativa, con intervallo non interamente sotto lo zero) è soddisfatta. Era stato invece previsto che lo schema chiuso fosse avvantaggiato sul criterio Strict, che confronta predicati canonici: la previsione è smentita (0{,}017 contro 0{,}084). Lo schema chiuso ha anche più chunk scartati (12 non validi e 88 vuoti, contro 1 e 47).
 
+\noindent
+La variante a schema chiuso corrisponde all'impostazione di un lavoro precedente del gruppo, che genera bundle STIX~2.1 dai report con modelli linguistici~\cite{Castiglione2027}. Il risultato va letto come complementare: lo schema chiuso produce entità più precise e già nel formato di scambio, quello aperto conserva le relazioni, gli alias e le incertezze che STIX non esprime. I numeri non sono confrontati con quelli dell'articolo, che usa dataset e metriche diversi.
+
 \subsection{A4 -- Modello cloud, modello open-weight e GLiNER}
 
 Il prompt v6.1 congelato è stato eseguito anche con Llama-3.3-70B-Instruct, distribuito in modalità serverless su Azure AI Foundry, sugli stessi 317 chunk del gold. Poiché l'output strutturato non è disponibile per questo modello, lo schema JSON del modello Pydantic è aggiunto al prompt, si richiede la modalità JSON e l'output è validato con la stessa classe, con un solo tentativo di riparazione. Il resto della pipeline (separazione delle occorrenze, ancoraggio, deduplicazione, valutazione) è identico. Le etichette di predicato di Llama assenti dalla mappa sono state aggiunte con la stessa regola deterministica, in un file separato.
